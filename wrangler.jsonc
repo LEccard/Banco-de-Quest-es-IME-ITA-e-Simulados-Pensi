@@ -1,0 +1,10 @@
+{
+  // Configuração da Cloudflare (Workers): publica a pasta do projeto como site estático.
+  "name": "banco-de-quest-es-ime-ita-e-simulados-pensi",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "."
+  }
+}
