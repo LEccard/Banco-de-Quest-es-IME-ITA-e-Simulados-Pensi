@@ -215,7 +215,7 @@ document.addEventListener('change',e=>{const c=e.target;if(c.dataset.s){const k=
 $('#reset').onclick=reset;
 $('#q').addEventListener('input',e=>{S.q=e.target.value.trim();if(Q.length)render()});
 $('#d-x').onclick=()=>{const d=$('#dlg');d.close?d.close():d.removeAttribute('open')};
-if(matchMedia('(max-width:820px)').matches)$('#fold').open=false;
+const mq=matchMedia('(max-width:820px)'),syncFold=()=>{$('#fold').open=!mq.matches};syncFold();mq.addEventListener('change',syncFold);
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
 Promise.all([J('data/assuntos.json'),J('data/provas.json')]).then(([t,ps])=>Promise.all(ps.map(p=>J('data/'+p))).then(qs=>{
  TAX=t;KEYS=new Set(TAX.flatMap(F=>F.topicos.flatMap(T=>T.subtopicos.map(x=>T.nome+'|'+x))));Q=qs.flat();
