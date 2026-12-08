@@ -1,0 +1,484 @@
+[
+ {
+  "id": "ime26-f16",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/ime-2026/ime26-f16.png",
+  "st": "{{fig}}\n\nNum determinado instante, uma partícula de carga negativa está com velocidade horizontal ortogonal a um fio infinito, por onde circula uma corrente elétrica constante, provocando na posição dela nesse instante um campo magnético de módulo $B$. Sabe-se que a partícula vai passar por um dos 5 pontos indicados na figura.\n\n**Observações:**\n\n- despreze os efeitos gravitacionais;\n- as linhas tracejadas e o fio estão no mesmo plano;\n- as linhas tracejadas desenhadas na figura definem 4 quadrados;\n- caso o fio fosse substituído por um gerador de campo magnético constante de módulo $B$, ortogonal ao plano, a partícula descreveria uma circunferência de raio igual ao lado de cada quadrado.\n\nA partícula passará então pelo ponto:",
+  "alts": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f17",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2026/ime26-f17.png",
+  "st": "{{fig}}\n\nO circuito da Figura 1 é empregado para medir a temperatura de um cômodo. Um dos componentes do circuito é o termistor, que é um resistor cuja resistência varia com a temperatura. Considerando o comportamento da resistência dado pelo gráfico da Figura 2 e o fato da potência fornecida pela fonte de $15\\ \\mathrm{V}$ ser de $22{,}5\\ \\mathrm{W}$, a temperatura do cômodo, em $^\\circ\\mathrm{C}$, é:",
+  "alts": [
+   "$100$",
+   "$80$",
+   "$60$",
+   "$40$",
+   "$20$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f18",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Considere duas máquinas térmicas onde a potência de acionamento de um ciclo de refrigeração é obtida integralmente através da potência disponibilizada por um ciclo motor.\n\n**Dados:**\n\n- temperatura de fonte quente do ciclo motor: $727\\ ^\\circ\\mathrm{C}$;\n- temperatura de fonte fria do ciclo motor: $27\\ ^\\circ\\mathrm{C}$;\n- temperatura de fonte quente do ciclo de refrigeração: $27\\ ^\\circ\\mathrm{C}$;\n- taxa de calor rejeitado da fonte quente no ciclo motor: $800\\ \\mathrm{kJ/min}$;\n- taxa de calor rejeitado do ciclo de refrigeração para a fonte quente: $5040\\ \\mathrm{kJ/min}$.\n\n**Observação:**\n\n- admita que os dois ciclos são compostos por processos termodinamicamente reversíveis.\n\nNo contexto das informações acima, a temperatura da fonte fria do ciclo de refrigeração, em $^\\circ\\mathrm{C}$, é:",
+  "alts": [
+   "$-1/3$",
+   "$9/2$",
+   "$22/3$",
+   "$-19/3$",
+   "$-5/2$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f19",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2026/ime26-f19.png",
+  "st": "{{fig}}\n\nTrês partículas puntiformes de mesmas cargas positivas são fixadas, todas sobre o eixo $x$, no interior do círculo tracejado centrado em uma delas. Uma quarta partícula de carga negativa é fixada por uma haste isolante sobre o eixo $y$, seguindo a geometria indicada.\n\n**Dados:**\n\n- cargas das partículas positivas: $+Q$;\n- carga da partícula negativa: $-Q$;\n- constante eletrostática do meio: $k$.\n\n**Observação:**\n\n- despreze as forças gravitacionais.\n\nA força de compressão na haste é:",
+  "alts": [
+   "$(1/12^2+24/13^3)(kQ^2/a^2)$",
+   "$(1/12^2+2/13^2)(kQ^2/a^2)$",
+   "$(1/12^2+5/13^3)(kQ^2/a^2)$",
+   "$(1/12^2+10/13^3)(kQ^2/a^2)$",
+   "$(1/12^2+12/13^3)(kQ^2/a^2)$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f20",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Dinâmica Curvilínea|Cálculo de Raio de Curvatura (Analogia ao lançamento oblíquo)"
+  ],
+  "fig": "figuras/ime-2026/ime26-f20.png",
+  "st": "{{fig}}\n\nDevido à interação gravitacional com uma estrela, localizada no ponto $(0,0)$, um asteroide desloca-se ao longo da seguinte trajetória, indicada na figura:\n\n$$y=\\frac{x^2}{2b}-\\frac{b}{2}$$\n\n**Dados:**\n\n- constante universal da gravitação: $G$;\n- massa da estrela: $M$;\n- massa do asteroide: $m$.\n\n**Observações:**\n\n- $M\\gg m$ para que se possa considerar a estrela fixa em $(0,0)$;\n- a circunferência de raio $b$ tem o mesmo raio de curvatura da parábola em seu vértice;\n- a velocidade do asteroide para $y\\gg b$ é desprezível.\n\nA velocidade escalar do asteroide quando ele passa pelo ponto mais próximo da estrela é:",
+  "alts": [
+   "$\\sqrt{2GM/b}$",
+   "$2\\sqrt{GM/b}$",
+   "$\\dfrac{1}{2}\\sqrt{GM/b}$",
+   "$\\sqrt{GM/(2b)}$",
+   "$\\sqrt{GM/b}$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f21",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ime-2026/ime26-f21.png",
+  "st": "{{fig}}\n\nUm tubo capilar de comprimento $5a$ é fechado em ambas as extremidades. Ele contém ar seco, que preenche o espaço no tubo não ocupado por uma coluna de mercúrio de densidade $d$ e comprimento $a$. Quando o tubo está na posição horizontal, as colunas de ar seco medem $2a$ cada. Levando lentamente o tubo para a posição vertical, sem que se passe ar de uma extremidade à outra, os comprimentos das colunas de ar tornam-se $a$ e $3a$. Nessas condições, considerando a temperatura constante e sendo $g$ a aceleração da gravidade, a pressão no tubo capilar, quando em posição horizontal (situação da Figura 1), é:",
+  "alts": [
+   "$\\dfrac{1}{4}dga$",
+   "$\\dfrac{1}{2}dga$",
+   "$\\dfrac{3}{4}dga$",
+   "$\\dfrac{3}{5}dga$",
+   "$\\dfrac{2}{3}dga$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f22",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2026/ime26-f22.png",
+  "st": "{{fig}}\n\nUm engenheiro militar precisa estimar o número de cunhetes de munição que podem ser levados para uma operação anfíbia com um veículo blindado de 6 rodas. Na operação, serão empregados 11 militares e as dimensões externas do veículo são apresentadas nas figuras acima.\n\n**Dados:**\n\n- massa média dos militares (com equipamento individual de combate): $100\\ \\mathrm{kg}$;\n- massa total do veículo blindado: $15000\\ \\mathrm{kg}$;\n- massa de um cunhete de munição: $5\\ \\mathrm{kg}$;\n- massa específica da água: $1000\\ \\mathrm{kg/m^3}$;\n- aceleração da gravidade (vertical): $g=10\\ \\mathrm{m/s^2}$;\n- $\\pi\\times0{,}6^2\\times0{,}4\\approx0{,}45$;\n- $0{,}8\\times6{,}6\\times2{,}7\\approx14{,}3$.\n\n**Observações:**\n\n- desconsidere os movimentos do veículo com relação à água e as restrições volumétricas para o acondicionamento dos cunhetes de munição;\n- o centro de massa do conjunto é tal que a linha limite indicada na figura esteja na horizontal e o ponto de aplicação do empuxo esteja na mesma vertical e acima do ponto de aplicação do peso.\n\nPara que o veículo flutue sem que a água atinja a linha limite indicada em sua vista lateral, o número máximo de cunhetes de munição a serem acondicionados no veículo deverá ser de, aproximadamente:",
+  "alts": [
+   "$160$",
+   "$180$",
+   "$200$",
+   "$220$",
+   "$240$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f23",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2026/ime26-f23.png",
+  "st": "{{fig}}\n\nDois cursores se movem sem atrito pelos eixos cartesianos, mantendo as molas indicadas na figura paralelas a eles. Presa em uma das extremidades de cada mola, uma partícula de massa $m$ percorre portanto uma trajetória elíptica. Seja $E_x$ a energia potencial elástica da mola com cursor deslizante sobre o eixo $x$.\n\n**Dados:**\n\n- equação da trajetória: $4x^2-32x+9y^2-54y+109=0$ (todas as distâncias em metros);\n- constante elástica de cada mola: $k$.\n\nO valor máximo de $E_x$ é:",
+  "alts": [
+   "$2\\,k$",
+   "$4\\,k$",
+   "$\\dfrac{9}{2}\\,k$",
+   "$9\\,k$",
+   "$\\dfrac{3}{2}\\,k$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f24",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo"
+  ],
+  "fig": "figuras/ime-2026/ime26-f24.png",
+  "st": "{{fig}}\n\nUm material radioativo é colocado num compartimento que viaja a uma velocidade muito alta. Assim, seu tempo de meia vida aumenta em relação ao referencial inercial, embora não seja afetado no referencial do compartimento, como mostra o gráfico acima. Um experimento é realizado com duas amostras iguais A e B desse material, sendo A colocada dentro do compartimento e B estando no referencial inercial.\n\n**Dados:**\n\n- velocidade da luz no vácuo: $c$;\n- tempo de meia vida do material radioativo no referencial inercial: $dt$.\n\nA velocidade aproximada, estimada pelo gráfico, necessária para a viagem do compartimento de forma que a quantidade percentual da amostra A remanescente da desintegração exponencial seja o dobro se comparada com a percentual remanescente da desintegração da amostra B, após 5 vezes o tempo de meia vida em referencial inercial, é:",
+  "alts": [
+   "$0{,}50\\,c$",
+   "$0{,}70\\,c$",
+   "$0{,}90\\,c$",
+   "$0{,}95\\,c$",
+   "$0{,}60\\,c$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f25",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Dinâmica Retilínea|Polias",
+   "Dinâmica Retilínea|Vínculo Geométrico",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2026/ime26-f25.png",
+  "st": "{{fig}}\n\nA figura mostra duas roldanas presas ao teto por hastes verticais, duas partículas de massa $m$ e uma barra horizontal funcionando como uma \"gangorra\". O sistema está inicialmente em repouso.\n\n**Dado:**\n\n- aceleração da gravidade: $g$.\n\n**Observações:**\n\n- as hastes, roldanas e barra possuem massas desprezíveis;\n- o fio que passa pelas roldanas é ideal e inextensível;\n- os segmentos de fio desenhados na figura estão na vertical.\n\nDe acordo com os dados listados, geometria apresentada e pelo princípio da conservação da energia, o sistema, ao ser liberado, provoca uma aceleração inicial instantânea para baixo na partícula da direita de aproximadamente:",
+  "alts": [
+   "$\\dfrac{30}{29}\\,g$",
+   "$\\dfrac{5}{7}\\,g$",
+   "$\\dfrac{15}{29}\\,g$",
+   "$\\dfrac{5}{21}\\,g$",
+   "$\\dfrac{1}{5}\\,g$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f26",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/ime-2026/ime26-f26.png",
+  "st": "{{fig}}\n\nUm drone quadricóptero de massa $m$ é controlado por seu operador, de forma a executar uma trajetória vertical com aceleração constante para cima. De repente, seus quatro motores falham ao mesmo tempo e param bruscamente. Por conta de sua velocidade vertical já adquirida, o quadricóptero ainda continua sua trajetória para cima após a falha, atingindo ao final uma altura máxima $h$ após $\\Delta t$ desde a partida do chão. Sabe-se que a força vertical $F$ gerada por cada motor do drone é diretamente proporcional ao quadrado da velocidade angular $\\omega$ do mesmo propulsor.\n\n**Dados:**\n\n- massa do drone: $m=190\\ \\mathrm{g}$;\n- altura máxima atingida pelo drone, incluindo aceleração e desaceleração: $h=9\\ \\mathrm{m}$;\n- tempo de voo total do drone desde a saída do chão até atingir a altura máxima: $\\Delta t=6\\ \\mathrm{s}$;\n- força vertical gerada por cada motor do drone: $F=C_T\\,\\omega^2$;\n- constante de proporcionalidade: $C_T=5\\times10^{-7}\\ \\mathrm{N\\cdot s^2/rad^2}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Observação:**\n\n- considere que os propulsores atinjam suas velocidades angulares instantaneamente assim que comandados.\n\nA velocidade angular dos propulsores imediatamente antes da falha, em $\\mathrm{rad/s}$, é",
+  "alts": [
+   "$4\\times10^{3}$",
+   "$1\\times10^{6}$",
+   "$1\\times10^{3}$",
+   "$2\\times10^{3}$",
+   "$2\\times10^{6}$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f27",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Vínculo Geométrico"
+  ],
+  "fig": "figuras/ime-2026/ime26-f27.png",
+  "st": "{{fig}}\n\nA figura ilustra uma cunha de massa $M$, cujo ângulo de inclinação em relação à horizontal é $\\alpha$, que repousa sobre a superfície do solo. Um bloco de massa $m$ é colocado sobre a cunha a uma altura arbitrária acima do solo. O sistema é liberado a partir do repouso.\n\n**Dado:**\n\n- aceleração da gravidade: $g$.\n\n**Observação:**\n\n- despreze os atritos entre o bloco e a cunha e entre a cunha e o solo.\n\nA tangente do ângulo entre o vetor velocidade do bloco e o eixo $x$ é:",
+  "alts": [
+   "$\\left(\\dfrac{M}{m+M}\\right)\\tan\\alpha$",
+   "$\\left(1+\\dfrac{m}{M}\\right)\\tan\\alpha$",
+   "$\\tan\\alpha$",
+   "$\\sqrt{1+\\dfrac{m}{M}}\\,\\tan\\alpha$",
+   "$\\left(1+\\sqrt{\\dfrac{m}{M}}\\right)\\tan\\alpha$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f28",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/ime-2026/ime26-f28.png",
+  "st": "{{fig}}\n\nUma placa de vidro é revestida com uma camada de plástico transparente de índice de refração $n$ para que o reflexo no vidro de uma onda incidente quase ortogonalmente de comprimento de onda $\\lambda$ no ar seja eliminado por interferência.\n\n**Dados:**\n\n- índice de refração da camada de plástico: $n=1{,}2$;\n- máxima espessura permitida para a camada de plástico: $D=1\\ \\mu\\mathrm{m}$;\n- comprimento de onda no ar da onda incidente: $\\lambda=500\\ \\mathrm{nm}$.\n\nSe a espessura $d$ da camada de plástico não pode ser maior que $D$, o número de valores possíveis para $d$ que eliminem o reflexo é:",
+  "alts": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f29",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Acústica|Doppler",
+   "Acústica|Batimento"
+  ],
+  "fig": "figuras/ime-2026/ime26-f29.png",
+  "st": "{{fig}}\n\nConsidere uma fonte sonora estacionária emitindo ondas de frequência $f_o=1000\\ \\mathrm{Hz}$, a $20\\ \\mathrm{m}$ de uma parede plana que se move afastando-se da fonte à velocidade constante $u=34\\ \\mathrm{m/s}$. Inicialmente, há um drone posicionado entre a fonte e a parede, a $15\\ \\mathrm{m}$ da fonte, que também se afasta da fonte à velocidade constante $v=17\\ \\mathrm{m/s}$.\n\n**Dado:**\n\n- velocidade do som no ar: $340\\ \\mathrm{m/s}$.\n\n**Observação:**\n\n- as ondas sonoras são completamente refletidas pela superfície da parede, não havendo absorção.\n\nA frequência de batimento percebida pelos sensores do drone devido à superposição entre os sons percebidos (direto da fonte e refletido na parede) é de, aproximadamente:",
+  "alts": [
+   "$132\\ \\mathrm{Hz}$",
+   "$66\\ \\mathrm{Hz}$",
+   "$81\\ \\mathrm{Hz}$",
+   "$91\\ \\mathrm{Hz}$",
+   "$101\\ \\mathrm{Hz}$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-f30",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2026/ime26-f30.png",
+  "st": "{{fig}}\n\nUm objeto é colocado entre uma lente convergente e um espelho côncavo, conforme mostra a geometria da figura. A imagem do objeto no espelho e o próprio objeto geram duas imagens *A* e *B* na lente.\n\n**Dados:**\n\n- distância focal da lente: $3\\ \\mathrm{m}$;\n- distância focal do espelho: $6\\ \\mathrm{m}$;\n- distância entre a lente e o espelho: $9\\ \\mathrm{m}$.\n\nA distância em metros entre *A* e *B*, quando $d=6\\ \\mathrm{m}$, é:",
+  "alts": [
+   "$1{,}50$",
+   "$3{,}75$",
+   "$3{,}50$",
+   "$0$",
+   "$2{,}25$"
+  ],
+  "g": null
+ },
+ {
+  "id": "ime26-d01",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "MHS|MHS Genérico",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2026/ime26-d01.png",
+  "st": "{{fig}}\n\nA figura mostra o aspecto da curva da energia potencial de uma partícula em movimento unidimensional, cuja equação é dada por\n\n$$E_p(x)=2x^2-x^3/3,$$\n\nsendo a força associada aplicada à partícula dada por\n\n$$F(x)=-4x+x^2.$$\n\n**Observação:**\n\n- todos os valores são dados em unidades SI.\n\nDado o exposto:\n\na) determine o intervalo de posições possíveis para a partícula para que seu movimento seja oscilatório;\n\nb) determine o supremo $E_{\\text{sup}}$ da energia mecânica abaixo do qual a partícula possa conservar-se em movimento oscilatório;\n\nc) esboce o gráfico da velocidade em função do tempo se, num instante inicial, em $x=0$, o sentido da velocidade da partícula é da direita para a esquerda e sua energia mecânica $E$ é tal que $E>E_{\\text{sup}}$.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d02",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Força Gravitacional",
+   "Gravitação Universal|Energia Mecânica",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Um sistema planetário muito distante é composto por dois planetas A e B que executam ambos órbitas circulares em torno da estrela S. Um cometa C estava em rota de colisão frontal com A. Depois da colisão, foi possível observar que o choque foi perfeitamente inelástico e quando os corpos se moviam em sentido contrário, gerando assim o novo planeta, chamado CA, agora com órbita elíptica em torno de S.\n\n**Dados:**\n\n- tempo de órbita completa de A em torno de S (antes da colisão): 160 dias de A;\n- 1 dia de A (antes da colisão): 4 dias terrestres;\n- tempo de órbita completa de B em torno de S: 90 dias de B;\n- 1 dia de B: 3 dias terrestres;\n- para um corpo fixo na superfície de CA, imediatamente após o choque, a força de gravidade provocada por S é $0{,}081\\%$ da força de gravidade provocada por CA;\n- para um corpo fixo na superfície de B, a força de gravidade provocada por S é $2{,}048\\%$ da força de gravidade provocada por B;\n- dimensões de CA (depois da colisão) = dimensões de A (antes da colisão) = dimensões de B;\n- a energia mecânica (cinética mais potencial gravitacional) de CA (após a colisão) é $7$ vezes a energia mecânica de B, sendo ambas negativas.\n\n**Observações:**\n\n- despreze o efeito gravitacional da aproximação do cometa C nas trajetórias dos planetas A e B;\n- despreze a interação gravitacional entre os planetas A e B;\n- o potencial gravitacional no infinito é nulo;\n- os raios de A e B são muito menores que os raios de suas órbitas.\n\nConsiderando o cenário descrito, determine:\n\na) a razão entre os raios das órbitas de A e B;\n\nb) a razão entre as velocidades das órbitas de A e B;\n\nc) a razão entre as massas de B e CA;\n\nd) a razão entre a velocidade de órbita de B e a velocidade de CA imediatamente após o choque;\n\ne) se, imediatamente após o choque, CA estará em apoastro (ponto da órbita mais afastado de S) ou em periastro (ponto da órbita mais próximo de S), justificando a sua resposta.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d03",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2026/ime26-d03.png",
+  "st": "{{fig}}\n\nUma pequena esfera é presa ao ponto $A$ indicado na figura por um fio de comprimento $\\ell$. Abaixo e na mesma vertical de $A$, a uma distância $d$, há o ponto $B$, de forma que uma barra delgada imóvel é fixada entre $A$ e $B$.\n\nEm um determinado momento, a esfera é posicionada à direita de $A$, de maneira que o fio esteja esticado na horizontal. Na sequência, a esfera é solta, passando a movimentar-se em uma trajetória que descreve um quarto de circunferência em torno de $A$ e, ao passar por baixo do ponto $B$, parte do fio encosta e gruda na barra e a esfera continua seu movimento.\n\n**Dado:**\n\n- aceleração da gravidade: $g$.\n\n**Observação:**\n\n- o fio é inextensível e de massa desprezível.\n\nDetermine, em função de $\\ell$ e de acordo com o contexto apresentado:\n\na) o valor mínimo de $d$ para que a trajetória descrita pela esfera após passar por baixo de B seja uma semicircunferência;\n\nb) o raio de curvatura instantâneo, caso $d=3/7\\,\\ell$, da trajetória da esfera em seu ponto mais alto após ter passado por baixo do ponto B.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d04",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação Infinita",
+   "Geradores e Receptores|Associação de Geradores",
+   "Geradores e Receptores|Thevenin"
+  ],
+  "fig": "figuras/ime-2026/ime26-d04.png",
+  "st": "{{fig}}\n\nConsidere o circuito da figura composto por três fontes iguais, três resistências de valor $R_1$, três chaves e uma malha infinita de resistências de valor $R_2$. Sabe-se que a chave $S_0$ é fechada em $t=0$, a chave $S_1$ é fechada em $t=20\\ \\mathrm{s}$, a chave $S_2$ é fechada em $t=40\\ \\mathrm{s}$ e que nenhuma das chaves muda seu estado após o fechamento.\n\n**Dados:**\n\n- $V=40\\ \\mathrm{V}$;\n- $R_1=6\\ \\Omega$;\n- $R_2=(\\sqrt{5}-1)\\ \\Omega$.\n\nDado o exposto, calcule o valor da energia total dissipada na malha infinita de resistências entre os instantes $t=0$ e $t=60\\ \\mathrm{s}$.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d05",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2026/ime26-d05.png",
+  "st": "{{fig}}\n\nUma viga homogênea de comprimento total $L$ e massa $M$ está apoiada horizontalmente em três apoios verticais simples indicados na figura por C, D e E. No trecho DE, repousa um bloco de massa $m$. No ponto G, localizado também no trecho DE, é instalada uma articulação que interrompe a continuidade estrutural da viga.\n\n**Dados:**\n\n- comprimento da viga: $L=10\\ \\mathrm{m}$;\n- massa da viga: $M=6\\ \\mathrm{kg}$;\n- distâncias entre os apoios: $CD=6\\ \\mathrm{m}$ e $DE=4\\ \\mathrm{m}$;\n- distância entre a articulação e o apoio E: $GE=2\\ \\mathrm{m}$;\n- distância entre o bloco de massa $m$ e o apoio E: $1\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Observações:**\n\n- a viga é considerada indeformável em todas as suas partes;\n- após a instalação da articulação, a seção da viga entre os pontos G e E passa a ser apoiada em dois pontos: o dente da articulação em G e o apoio E.\n\nMediante o contexto, determine:\n\na) as reações de apoio em C, D, E e G para $m=4\\ \\mathrm{kg}$;\n\nb) o maior valor de $m$ de forma que a articulação consiga manter a viga em equilíbrio.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d06",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Geradores e Receptores|Rendimento"
+  ],
+  "fig": "figuras/ime-2026/ime26-d06.png",
+  "st": "{{fig}}\n\nA Figura 1 mostra o esquemático de um dispositivo contendo uma fonte de tensão cujos terminais são conectados às extremidades de um trilho, sobre o qual se encontra apoiada uma barra, que é submetida a uma força horizontal variável $F(t)$. A região do trilho está sujeita a uma densidade de fluxo magnético $B$, com direção e sentido também indicados nessa figura. A característica terminal da fonte é mostrada na Figura 2 e a velocidade de deslocamento da barra sobre os trilhos é mostrada na Figura 3.\n\n**Dados:**\n\n- massa da barra: $5\\ \\mathrm{kg}$;\n- comprimento da barra: $1\\ \\mathrm{m}$;\n- módulo de $B=2{,}5\\ \\mathrm{T}$;\n- resistência da barra: $2\\ \\Omega$.\n\n**Observações:**\n\n- não há atrito no deslocamento da barra sobre os trilhos;\n- as resistências elétricas dos trilhos e das conexões são desprezíveis;\n- a força $F(t)$ é tal que estabeleça as condições apresentadas nos gráficos;\n- todas as grandezas indicadas nos gráficos estão em unidades do sistema internacional.\n\nDiante do exposto, determine:\n\na) o menor módulo de corrente no intervalo $0\\le t\\le 6\\ \\mathrm{s}$;\n\nb) a energia total dissipada pela resistência interna da fonte no intervalo $2\\ \\mathrm{s}\\le t\\le 4\\ \\mathrm{s}$;\n\nc) o módulo e o sentido de $F(t)$ em $t=5\\ \\mathrm{s}$.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d07",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/ime-2026/ime26-d07.png",
+  "st": "{{fig}}\n\nA Figura 1 mostra uma casca metálica condutora de espessura $a$ com uma partícula de carga $+Q$ fixada no centro de uma cavidade esférica no vácuo de raio $a$. Já a Figura 2 mostra uma casca de mesma espessura $a$, com uma cavidade esférica de raio $2a$ e também com uma partícula de mesma carga $+Q$ fixada em seu centro.\n\n**Dado:**\n\n- constante eletrostática do meio: $k$.\n\n**Observações:**\n\n- as hastes que fixam as cargas são constituídas por material isolante;\n- as cascas estão muito distantes uma da outra;\n- inicialmente, cada casca esférica possui carga total nula;\n- o potencial elétrico no infinito é nulo.\n\nConsiderando a geometria das figuras:\n\na) calcule o potencial elétrico em $r=a$ no circuito da Figura 1;\n\nb) esboce o gráfico de \"potencial elétrico *versus* $r$\" para o circuito da Figura 2, destacando os valores de potencial em $r=a$, $r=2a$ e $r=3a$;\n\nc) após curto-circuitar as cascas com um fio metálico muito longo (situação da Figura 3) e depois de algum tempo retirar o fio, determine as cargas resultantes, após o equilíbrio eletrostático, nas superfícies internas e externas de cada uma das duas cascas.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d08",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Um citricultor contrata os serviços de um engenheiro para especificar uma câmara frigorífica cujo objetivo é congelar certo suco de fruta para exportação. Uma tonelada de produto entra no equipamento na fase líquida e lá deve permanecer até atingir a temperatura de $-27\\ ^\\circ\\mathrm{C}$. Mais especificamente, o citricultor está interessado em uma estimativa inicial da potência de acionamento do compressor tendo em vista os custos crescentes da tarifa elétrica. O engenheiro afirma que um dispositivo com $30\\ \\mathrm{HP}$ de potência deve atender, com folga, ao requisito.\n\n**Dados:**\n\n- calor específico do suco na fase líquida: $1{,}0\\ \\mathrm{kcal/(kg\\cdot{}^\\circ C)}$;\n- calor específico do suco na fase sólida: $0{,}5\\ \\mathrm{kcal/(kg\\cdot{}^\\circ C)}$;\n- calor latente de solidificação do suco: $72{,}5\\ \\mathrm{kcal/kg}$;\n- temperatura inicial do suco: $33\\ ^\\circ\\mathrm{C}$;\n- ponto de congelamento do suco: $-2\\ ^\\circ\\mathrm{C}$;\n- temperatura no interior da câmara frigorífica: $-27\\ ^\\circ\\mathrm{C}$;\n- temperatura do ambiente onde se situa a câmara frigorífica: $34{,}5\\ ^\\circ\\mathrm{C}$;\n- coeficiente de desempenho do equipamento: $3/4$ do referente ao Ciclo de Carnot;\n- duração estimada do processo de congelamento: $96$ minutos;\n- $1\\ \\mathrm{cal}=4\\ \\mathrm{J}$;\n- $1\\ \\mathrm{HP}=3/4\\ \\mathrm{kW}$.\n\nEmpregando os dados listados acima:\n\na) realize uma análise termodinâmica do problema em questão e avalie a potência do compressor, em HP;\n\nb) compare seu resultado com o valor mencionado pelo engenheiro e discuta se a estimativa é procedente.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d09",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ime-2026/ime26-d09.png",
+  "st": "{{fig}}\n\nConsidere o sistema da figura com duas fontes de luz monocromática pontuais, $F_1$ e $F_2$, que estão em fase. A distância entre as fontes é denotada por $a$. A intensidade da fonte $F_1$ num ponto $P$ genérico do anteparo, dada por $I_1(\\theta)$, é $1/3$ da intensidade da fonte $F_2$ no mesmo ponto $P$.\n\n**Observação:**\n\n- a intensidade luminosa é proporcional ao quadrado da amplitude da onda.\n\n**Dados:**\n\n- comprimento de onda da luz emitida pelas fontes: $\\lambda$;\n- $L\\gg a$.\n\nDetermine a intensidade luminosa:\n\na) resultante em um ponto $P$ localizado no anteparo, em função de $I_1(\\theta)$, $\\theta$, $\\lambda$ e $a$;\n\nb) no primeiro máximo local de intensidade, para $\\theta>0$, em função de $I_1(\\theta)$;\n\nc) no primeiro mínimo local de intensidade, para $\\theta>0$, em função de $I_1(\\theta)$.",
+  "gab": null
+ },
+ {
+  "id": "ime26-d10",
+  "prova": "IME",
+  "ano": "2025/2026",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Espelhos Planos e Esféricos|Imagens Múltiplas"
+  ],
+  "fig": "figuras/ime-2026/ime26-d10.png",
+  "st": "{{fig}}\n\nSejam dois cilindros coaxiais de raios $R$ e $r$, com $R>r$. O cilindro de raio $R$ tem sua superfície interna espelhada, enquanto a superfície externa do cilindro de raio $r$ também é espelhada.\n\nUm feixe estreito de luz se propaga entre os espelhos em um plano perpendicular ao eixo dos cilindros. O feixe luminoso parte do ponto A, é refletido no ponto B e, a partir daí, continua sua trajetória entre os espelhos.\n\nConsiderando que o sistema esteja ajustado à razão $r/R=\\sqrt{3}/2$ para que haja $n$ pontos de reflexão em cada espelho, onde $n\\in\\mathbb{N}$, e que os raios se sobrepõem após uma volta, calcule:\n\na) a expressão de $\\tan\\theta$ em função de $n$.\n\nb) os valores possíveis de $n$.",
+  "gab": null
+ }
+]

@@ -1,0 +1,368 @@
+[
+ {
+  "frente": "Física 1",
+  "topicos": [
+   {
+    "nome": "Cinemática escalar",
+    "subtopicos": [
+     "MRU e MUV",
+     "Lançamento Vertical e Queda Livre",
+     "MCU e MCUV",
+     "Transmissão de Movimento",
+     "Gráficos",
+     "Derivada"
+    ]
+   },
+   {
+    "nome": "Cinemática vetorial",
+    "subtopicos": [
+     "Lançamento Horizontal",
+     "Lançamento Oblíquo",
+     "Parábola de Segurança"
+    ]
+   },
+   {
+    "nome": "Dinâmica Retilínea",
+    "subtopicos": [
+     "Polias",
+     "Plano Inclinado",
+     "Atrito",
+     "Força Elástica",
+     "Associação de Molas",
+     "Resistência do Ar",
+     "D'Alambert",
+     "Vínculo Geométrico"
+    ]
+   },
+   {
+    "nome": "Dinâmica Curvilínea",
+    "subtopicos": [
+     "Força Centrípeta",
+     "Globo da Morte",
+     "Centro Instantâneo de Rotação",
+     "Cálculo de Raio de Curvatura (Analogia ao lançamento oblíquo)"
+    ]
+   },
+   {
+    "nome": "Estática dos sólidos",
+    "subtopicos": [
+     "Equilíbrio de Torque",
+     "Centro de Massa",
+     "Torque 3D",
+     "Tipos de Equilíbrio"
+    ]
+   },
+   {
+    "nome": "Treliças",
+    "subtopicos": [
+     "Treliça",
+     "Cortar Barra",
+     "Treliça 3D",
+     "Estrutura"
+    ]
+   },
+   {
+    "nome": "Hidrostática",
+    "subtopicos": [
+     "Stevin",
+     "Tubo em U",
+     "Gravidade Aparente",
+     "Pascal/Prensa Hidráulica",
+     "Empuxo"
+    ]
+   },
+   {
+    "nome": "Trabalho Energia e Potência",
+    "subtopicos": [
+     "Conservação de Energia",
+     "Trabalho Externo"
+    ]
+   },
+   {
+    "nome": "Impulso e Quantidade de Movimento",
+    "subtopicos": [
+     "Teorema do Impulso",
+     "Conservação Quantidade de Movimento",
+     "Colisão Unidimensional",
+     "Colisão Bidimensional"
+    ]
+   }
+  ]
+ },
+ {
+  "frente": "Física 2",
+  "topicos": [
+   {
+    "nome": "Termometria e Dilatação",
+    "subtopicos": [
+     "Escalas de Temperatura",
+     "Dilatação",
+     "Dilatação Aparente",
+     "Lâmina bimetálica"
+    ]
+   },
+   {
+    "nome": "Calorimetria",
+    "subtopicos": [
+     "Fourier",
+     "Stefan-Boltzmann",
+     "Calor Sensível e Latente",
+     "Lei Zero",
+     "Diagrama de Fases",
+     "Umidade"
+    ]
+   },
+   {
+    "nome": "Termodinâmica",
+    "subtopicos": [
+     "Velocidade Quadrática Média",
+     "Energia Cinética Média",
+     "Primeira Lei",
+     "Transformações no PxV"
+    ]
+   },
+   {
+    "nome": "Máquinas Térmicas",
+    "subtopicos": [
+     "Motor",
+     "Refrigerador",
+     "Ciclo de Carnot",
+     "Entropia",
+     "Entropia Irreversível",
+     "Segunda Lei"
+    ]
+   },
+   {
+    "nome": "MHS",
+    "subtopicos": [
+     "Massa Mola",
+     "Pêndulo",
+     "Energia MHS",
+     "Velocidade/Aceleração Máxima",
+     "Fração de MHS",
+     "MHS Genérico",
+     "MHS em torno do CM"
+    ]
+   },
+   {
+    "nome": "Ondas 1",
+    "subtopicos": [
+     "Velocidade da Onda",
+     "Equação da Onda",
+     "Taylor",
+     "Refração",
+     "Harmônicos",
+     "Tubos Aberto e Fechado",
+     "Ressonância"
+    ]
+   },
+   {
+    "nome": "Ondas 2",
+    "subtopicos": [
+     "Interferência Película Transmitida",
+     "Interferência Película Refletida",
+     "Anéis de Newton",
+     "Fenda Dupla",
+     "Fenda Múltipla",
+     "Fenda Única",
+     "N Fendas",
+     "Polarização",
+     "Percurso óptico diferente"
+    ]
+   },
+   {
+    "nome": "Acústica",
+    "subtopicos": [
+     "Velocidade do Som",
+     "Decibéis",
+     "Doppler",
+     "Batimento",
+     "Cone de Mach"
+    ]
+   }
+  ]
+ },
+ {
+  "frente": "Física 3",
+  "topicos": [
+   {
+    "nome": "Eletrização, Força e Campo elétrico",
+    "subtopicos": [
+     "Conservação de Cargas",
+     "Lei de Coulomb",
+     "Indução",
+     "Campo Elétrico",
+     "Fio Infinito",
+     "Placa Infinita",
+     "Esfera Isolante"
+    ]
+   },
+   {
+    "nome": "Potencial elétrico",
+    "subtopicos": [
+     "Potencial e Equipotenciais",
+     "Capacitância",
+     "Equilíbrio de Condutores",
+     "Carga Imagem"
+    ]
+   },
+   {
+    "nome": "Eletrodinâmica e associação de resistores",
+    "subtopicos": [
+     "Potência Elétrica",
+     "Primeira Lei de Ohm",
+     "Segunda Lei de Ohm",
+     "Associação de Resistores",
+     "Ponte de Wheatstone",
+     "Simetria",
+     "Delta Estrela",
+     "Disjuntores e Fusíveis",
+     "Associação Infinita"
+    ]
+   },
+   {
+    "nome": "Geradores e Receptores",
+    "subtopicos": [
+     "Rendimento",
+     "Associação de Geradores",
+     "Leis de Kirchoff",
+     "Thevenin"
+    ]
+   },
+   {
+    "nome": "Capacitores",
+    "subtopicos": [
+     "Carga Armazenada",
+     "Energia Armazenada",
+     "Cálculo Capacitância",
+     "Associação de Capacitores",
+     "Carga e Descarga de Capacitores",
+     "Circuito RC (Thevenin)"
+    ]
+   },
+   {
+    "nome": "Eletromagnetismo 1",
+    "subtopicos": [
+     "Força Magnética",
+     "Força em condutor retilíneo",
+     "Raio e Período",
+     "Bússola"
+    ]
+   },
+   {
+    "nome": "Eletromagnetismo 2",
+    "subtopicos": [
+     "Biot Savart",
+     "Lei de Ampere",
+     "Fio Infinito",
+     "Espira Circular",
+     "Bobina",
+     "Solenoide",
+     "Força entre Fios",
+     "Binário em Espiras",
+     "Fem Induzida",
+     "Efeito Hall",
+     "Transformadores"
+    ]
+   }
+  ]
+ },
+ {
+  "frente": "Física 4",
+  "topicos": [
+   {
+    "nome": "Espelhos Planos e Esféricos",
+    "subtopicos": [
+     "Sombra e Eclipses",
+     "Posição e Aumento Imagem",
+     "Velocidade Imagem Plano",
+     "Rotação Espelho Plano",
+     "Velocidade Imagem Esférico",
+     "Imagens Múltiplas"
+    ]
+   },
+   {
+    "nome": "Refração, Dioptros e Prismas",
+    "subtopicos": [
+     "Lei de Snell",
+     "Ângulo Limite e Reflexão Total",
+     "Dispersão da Luz",
+     "Dioptro Plano",
+     "Dioptro Esférico",
+     "Lâminas de Faces Paralelas",
+     "Prismas"
+    ]
+   },
+   {
+    "nome": "Lentes",
+    "subtopicos": [
+     "Posição e Aumento Imagem",
+     "Foco Secundário",
+     "Fabricante de Lentes",
+     "Associação de Lentes",
+     "Visão",
+     "Lente em um Dioptro"
+    ]
+   },
+   {
+    "nome": "Relatividade Restrita",
+    "subtopicos": [
+     "Dilatação do Tempo",
+     "Contração do Comprimento",
+     "Relatividade da Simultaneidade",
+     "Equações de Lorentz",
+     "Composição de Velocidades",
+     "Doppler Relativístico",
+     "Massa Relativística",
+     "Energia e Momento Relativístico"
+    ]
+   },
+   {
+    "nome": "Física Quântica",
+    "subtopicos": [
+     "Efeito Fotoelétrico",
+     "Gráfico i x V",
+     "Efeito Compton",
+     "Pressão de Radiação",
+     "De Broglie",
+     "Heisenberg",
+     "Modelo de Bohr",
+     "Lei de Wien"
+    ]
+   },
+   {
+    "nome": "Gravitação Universal",
+    "subtopicos": [
+     "Primeira Lei de Kepler",
+     "Segunda Lei de Kepler",
+     "Terceira Lei de Kepler",
+     "Força Gravitacional",
+     "Força no interior do planeta",
+     "Gravidade Efetiva",
+     "Energia Potencial",
+     "Energia Interior do Planeta",
+     "Velocidade de Escape",
+     "Energia Mecânica",
+     "Momento Angular"
+    ]
+   },
+   {
+    "nome": "Análise Dimensional",
+    "subtopicos": [
+     "Análise Dimensional",
+     "Ordem de Grandeza"
+    ]
+   },
+   {
+    "nome": "Hidrodinâmica",
+    "subtopicos": [
+     "Continuidade",
+     "Bernoulli",
+     "Asa de Avião",
+     "Tubo de Pitot",
+     "Efeito Magnus"
+    ]
+   }
+  ]
+ }
+]
