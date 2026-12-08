@@ -169,14 +169,15 @@ const FIGMD='![](COLE-A-FIGURA-AQUI){width=68%}';
 const toMd=q=>{const m=q.st.includes('{{fig}}');let o=q.st.replace('{{fig}}',q.fig?FIGMD:'').replace(/\n{3,}/g,'\n\n')+'\n\n';if(q.fig&&!m)o+=FIGMD+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';return o.trim()+'\n'};
 const resMd=q=>q.res.trim()+'\n';
 const OPEN=new Set();
+const SHOW_RES=false; // resolução comentada: desligada por ora
 const tipoOf=q=>q.fase||'Objetiva';
 const pre=q=>(!S.prova||q.prova===S.prova)&&(!S.tipo||tipoOf(q)===S.tipo)&&(!S.ano||q.ano===S.ano);
 const match=q=>pre(q)&&(!S.subs.length||q.ass.some(k=>S.subs.includes(k)))&&(!S.q||norm([q.ass.join(' ').replace(/\|/g,' '),q.st,srcName(q),tipoOf(q)].join(' ')).includes(norm(S.q)));
 const seg=(el,key,vals)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const val=v==='Todas'?null:v;return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(S[key]===val)+'">'+esc(v)+'</button>'}).join('')};
-const gabHtml=q=>{if(q.alts)return q.g!=null?'<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>':'<div class="gab pend">Gabarito ainda não cadastrado</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':'<div class="gab pend">Gabarito ainda não cadastrado</div>'};
+const gabHtml=q=>{if(q.alts)return q.g!=null?'<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>':'';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+q.ass.map(a=>'<button type="button" class="tag" data-a="addsub" data-v="'+esc(a)+'" title="'+esc(a.split('|')[0])+'">'+esc(a.split('|')[1])+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
- +'<div class="acts"><button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar para o dastra</button>'+(q.fig?'<button class="btn" type="button" data-a="img" data-id="'+esc(q.id)+'">Copiar imagem</button>':'')+(q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'<button class="btn" type="button" disabled>Sem resolução ainda</button>')+'</div>'
- +(q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
+ +'<div class="acts"><button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(q.fig?'<button class="btn" type="button" data-a="img" data-id="'+esc(q.id)+'">Copiar imagem</button>':'')+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
+ +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
 function render(){
  seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)));seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.map(q=>q.ano))].sort().reverse());
  const base=Q.filter(pre),cnt={};
@@ -205,7 +206,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(a==='clrsub'){S.subs=[];render()}
  else if(a==='addsub'){if(!S.subs.includes(v))S.subs=[...S.subs,v];const t=v.split('|')[0],F=TAX.find(F=>F.topicos.some(T=>T.nome===t));if(!S.openT.includes(t))S.openT=[...S.openT,t];if(F&&!S.openF.includes(F.frente))S.openF=[...S.openF,F.frente];render();window.scrollTo({top:0})}
  else if(a==='reset')reset();
- else if(a==='md')copyText(toMd(q),'Questão copiada no formato do dastra');
+ else if(a==='md')copyText(toMd(q),'Texto da questão copiado');
  else if(a==='img')copyImg(q);
  else if(a==='res'){OPEN.has(q.id)?OPEN.delete(q.id):OPEN.add(q.id);render()}
  else if(a==='rmd')copyText(resMd(q),'Resolução copiada');
