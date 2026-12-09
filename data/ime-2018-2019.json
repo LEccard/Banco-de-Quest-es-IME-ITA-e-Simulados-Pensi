@@ -1,0 +1,494 @@
+[
+ {
+  "id": "ime19-f16",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": "figuras/ime-2019/ime19-f16.png",
+  "st": "{{fig}}\n\nConsiderando as Figuras 1 e 2 acima e, com relação às ondas sonoras em tubos, avalie as afirmações a seguir:\n\n**Afirmação I.** as ondas sonoras são ondas mecânicas, longitudinais, que necessitam de um meio material para se propagarem, como representado na Figura 1.\n\n**Afirmação II.** uma onda sonora propagando-se em um tubo sonoro movimenta as partículas do ar no seu interior na direção transversal, como representado na Figura 2.\n\n**Afirmação III.** os tubos sonoros com uma extremidade fechada, como representado na Figura 2, podem estabelecer todos os harmônicos da frequência fundamental.\n\nÉ correto o que se afirma em:",
+  "alts": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "II e III apenas.",
+   "I e III, apenas."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime19-f17",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2019/ime19-f17.png",
+  "st": "{{fig}}\n\nUma lanterna cilíndrica muito potente possui uma lente divergente em sua extremidade. Ela projeta uma luz sobre um anteparo vertical. O eixo central da lanterna e o eixo principal da lente estão alinhados e formam um ângulo de $45^\\circ$ com a horizontal. A lâmpada da lanterna gera raios de luz paralelos, que encontram a lente divergente, formando um feixe cônico de luz na sua saída. O centro óptico da lente $O$ está, aproximadamente, alinhado com as bordas frontais da lanterna. A distância horizontal entre o foco $F$ da lente e o anteparo é de $1\\ \\mathrm{m}$. Sabendo disto, pode-se observar que o contorno da luz projetada pela lanterna no anteparo forma uma seção plana cônica. Diante do exposto, o comprimento do semieixo maior do contorno dessa seção, em metros, é:\n\n**Dados:**\n\n- a lente é do tipo plano-côncava;\n- a face côncava está na parte mais externa da lanterna;\n- diâmetro da lanterna: $d=10\\ \\mathrm{cm}$;\n- índice de refração do meio externo (ar): $1$;\n- índice de refração da lente: $1{,}5$;\n- raio de curvatura da face côncava: $2{,}5\\sqrt{3}\\ \\mathrm{cm}$.",
+  "alts": [
+   "$3\\sqrt{2}$",
+   "$(\\sqrt{3}-1)$",
+   "$(\\sqrt{3}+1)$",
+   "$\\sqrt{3}$",
+   "$2\\sqrt{3}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime19-f18",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Polias",
+   "Dinâmica Retilínea|Força Elástica",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ime-2019/ime19-f18.png",
+  "st": "{{fig}}\n\nUm corpo encontra-se com $2/3$ de seu volume submerso. Uma de suas extremidades está presa por uma corda a um conjunto de roldanas que suspende uma carga puntiforme submetida a um campo elétrico uniforme. A outra extremidade está presa a uma mola distendida que está fixa no fundo do recipiente. Este sistema se encontra em equilíbrio e sua configuração é mostrada na figura acima. Desprezando os efeitos de borda no campo elétrico, a deformação da mola na condição de equilíbrio é:\n\n**Dados:**\n\n- a corda e as roldanas são ideais;\n- aceleração da gravidade: $g$;\n- massa específica do fluido: $\\rho$;\n- massa específica do corpo: $2\\rho$;\n- constante elástica da mola: $k$;\n- volume do corpo: $V$;\n- intensidade do campo elétrico uniforme: $E$;\n- massa da carga elétrica: $m$; e\n- carga elétrica: $+q$.",
+  "alts": [
+   "$\\dfrac{g}{k}\\left(\\dfrac{m}{2}-\\dfrac{4\\rho V}{3}\\right)+\\dfrac{qE}{2k}$",
+   "$\\dfrac{g}{k}\\left(\\dfrac{3m}{2}-\\dfrac{4\\rho V}{3}\\right)+\\dfrac{3qE}{2k}$",
+   "$\\dfrac{g}{3k}(m-4\\rho v+qE)+\\dfrac{qE}{k}$",
+   "$\\dfrac{g}{k}\\left(\\dfrac{mg}{2}-\\dfrac{4\\rho V}{3}\\right)+\\dfrac{qE}{2k}$",
+   "$\\dfrac{mg}{k}\\left(\\dfrac{qE}{d}-\\dfrac{2\\rho V}{3}\\right)$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime19-f19",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ime-2019/ime19-f19.png",
+  "st": "{{fig}}\n\nUma partícula desloca-se solidária a um trilho circular com $0{,}5\\ \\mathrm{m}$ de raio. Sabe-se que o ângulo $\\theta$, indicado na figura, segue a equação $\\theta=t^2$, onde $t$ é o tempo em segundos e $\\theta$ é o ângulo em radianos. O módulo do vetor aceleração da partícula, em $t=1\\ \\mathrm{s}$, é:",
+  "alts": [
+   "$\\sqrt{5}$",
+   "$\\sqrt{2}$",
+   "$1$",
+   "$2\\sqrt{5}$",
+   "$2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime19-f20",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": "figuras/ime-2019/ime19-f20.png",
+  "st": "{{fig}}\n\nA figura acima mostra três meios transparentes, de índices de refração $n_1$, $n_2$ e $n_3$, e o percurso de um raio luminoso. Observando a figura, é possível concluir que:",
+  "alts": [
+   "$n_2<n_3<n_1$",
+   "$n_1<n_2<n_3$",
+   "$n_3<n_1<n_2$",
+   "$n_1<n_3<n_2$",
+   "$n_2<n_1<n_3$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime19-f21",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": "figuras/ime-2019/ime19-f21.png",
+  "st": "{{fig}}\n\nDuas partículas A e B, ambas com carga positiva $+Q$ e massas $2m$ e $m$, respectivamente, viajam, em velocidades constantes $v$ e $2v$ e nas direções e sentidos mostrados na Figura 1, até se chocarem e ficarem grudadas no instante em que penetram numa região sujeita a um campo magnético constante $(0,0,B)$, sendo $B$ uma constante positiva. O comprimento da trajetória percorrida pelo conjunto A+B dentro da região sujeita ao campo magnético é:\n\n**Observações:**\n\n- despreze o efeito gravitacional;\n- antes do choque, a partícula B viaja tangenciando a região sujeita ao campo magnético;\n- o sistema de eixo adotado é o mostrado na Figura 2; e\n- despreze a interação elétrica entre as partículas A e B.",
+  "alts": [
+   "$\\dfrac{3\\sqrt{2}\\pi mv}{2QB}$",
+   "$\\dfrac{\\sqrt{2}\\pi mv}{QB}$",
+   "$\\dfrac{3\\sqrt{2}\\pi mv}{QB}$",
+   "$\\dfrac{3\\pi mv}{2QB}$",
+   "$\\dfrac{\\sqrt{2}\\pi mv}{2QB}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime19-f22",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Cinemática escalar|MRU e MUV",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ime-2019/ime19-f22.png",
+  "st": "{{fig}}\n\nA figura mostra um circuito montado sob um plano inclinado feito de material condutor ideal, sem atrito de ângulo $\\alpha$ com a horizontal. Um corpo é liberado do ponto A e, à medida que passa pelos sensores localizados nos pontos 1, 2, 3 e 4, as chaves $\\mathrm{Ch_1}$, $\\mathrm{Ch_2}$, $\\mathrm{Ch_3}$ e $\\mathrm{Ch_4}$ são fechadas instantaneamente. Diante do exposto, a energia elétrica dissipada durante a descida do corpo até o ponto B, em joules, é:\n\n**Dados:**\n\n- $R_1=10\\ \\Omega$;\n- $R_2=10\\ \\Omega$;\n- $R_3=5\\ \\Omega$;\n- $R_4=2{,}5\\ \\Omega$;\n- $E=10\\ \\mathrm{V}$;\n- $\\alpha=30^\\circ$; e\n- $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "$6$",
+   "$16$",
+   "$32$",
+   "$62$",
+   "$120$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime19-f23",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Considere as seguintes grandezas e suas dimensionais:\n\n- Calor específico – $[c]$\n- Coeficiente de dilatação térmica – $[\\alpha]$\n- Constante eletrostática – $[k]$\n- Permeabilidade magnética – $[\\mu]$\n\nA alternativa que expressa uma grandeza adimensional é:",
+  "alts": [
+   "$[c][\\alpha]^{-1}[k][\\mu]$",
+   "$[c][\\alpha]^{-1}[k]^{-1}[\\mu]$",
+   "$[c][\\alpha]^{-1}[k][\\mu]^{-1}$",
+   "$[c][\\alpha]^{-2}[k][\\mu]^{-2}$",
+   "$[c][\\alpha]^{-2}[k]^{-1}[\\mu]^{-2}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime19-f24",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2019/ime19-f24.png",
+  "st": "{{fig}}\n\nA figura mostra uma haste de massa desprezível com um apoio articulado em uma extremidade. A outra extremidade possui um recipiente apoiado em uma mola e amarrado ao solo por um fio. A haste é mantida na posição horizontal e a mola comprimida. Uma bola é colocada nesse recipiente e, após o corte do fio, o sistema é liberado com distensão instantânea da mola.\n\nA constante elástica da mola, em $\\mathrm{N/m}$, para que, quando a prancha estiver perpendicular ao solo, a bola seja lançada e acerte o cesto é:\n\n**Dados:**\n\n- comprimento da prancha: $1\\ \\mathrm{m}$;\n- distância do apoio ao cesto: $5\\ \\mathrm{m}$;\n- massa da bola: $200\\ \\mathrm{g}$;\n- deformação inicial da mola: $10\\ \\mathrm{cm}$; e\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\n**Observação:**\n\n- despreze as dimensões da bola.",
+  "alts": [
+   "$400$",
+   "$500$",
+   "$2900$",
+   "$3400$",
+   "$12900$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime19-f25",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Hidrostática|Tubo em U",
+   "Hidrostática|Stevin"
+  ],
+  "fig": null,
+  "st": "Um manômetro de reservatório é composto por dois tubos verticais comunicantes pelas respectivas bases e abertos em suas extremidades. Esse conjunto é preenchido parcialmente por um fluido e, como o dispositivo encontra-se no ar à pressão atmosférica padrão, o nível de fluido nos dois tubos é o mesmo. Em um dado momento, no tubo à esquerda, é adicionada uma pressão manométrica equivalente a $12\\ \\mathrm{mm}$ de coluna de água. Considerando que não haja vazamento no manômetro, a ascensão de fluido no tubo à direita, em $\\mathrm{mm}$, é igual a:\n\n**Dados:**\n\n- diâmetro do tubo à esquerda: $20\\ \\mathrm{mm}$;\n- diâmetro do tubo à direita: $10\\ \\mathrm{mm}$; e\n- densidade do fluido: $1{,}2$.",
+  "alts": [
+   "$20$",
+   "$40$",
+   "$8$",
+   "$4$",
+   "$10$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime19-f26",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2019/ime19-f26.png",
+  "st": "{{fig}}\n\nUm cilindro de raio $R$ rola, sem deslizar, em velocidade angular $\\omega$, sobre uma superfície plana horizontal até atingir uma rampa. Considerando também que o rolamento na rampa seja sem deslizamento e chamando de $g$ a aceleração da gravidade, a altura máxima, $h$, que o eixo do cilindro alcança na rampa em relação à superfície plana é:",
+  "alts": [
+   "$R+\\dfrac{\\omega^2R^2}{g}$",
+   "$R+\\dfrac{\\omega^2R^2}{2g}$",
+   "$2R+\\dfrac{\\omega^2R^2}{g}$",
+   "$\\dfrac{\\omega^2R^2}{g}$",
+   "$\\dfrac{\\omega^2R^2}{2g}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime19-f27",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Espelhos Planos e Esféricos|Sombra e Eclipses"
+  ],
+  "fig": null,
+  "st": "Duas pessoas executam um experimento para medir o raio da Terra a partir da observação do pôr do Sol. No momento em que uma pessoa, deitada, observa o pôr do Sol a partir do nível do mar, uma outra pessoa, de pé, inicia a contagem do tempo até que ela observe o pôr do Sol a partir da altura dos seus olhos. Sabendo-se que o intervalo de tempo entre as duas observações é $\\Delta t$, o raio da Terra obtido por meio desse experimento é\n\n**Observações:**\n\n- considere a terra uma esfera perfeita;\n- considere o eixo de rotação do planeta perpendicular ao plano de translação;\n- o experimento foi executado na linha do Equador; e\n- desconsidere o movimento de translação da Terra.\n\n**Dados:**\n\n- período de rotação da Terra: $T$; e\n- distância vertical entre os olhos do segundo observador e o nível do mar: $h$.",
+  "alts": [
+   "$\\dfrac{h}{1-\\cos\\left(2\\pi\\frac{\\Delta t}{T}\\right)}$",
+   "$\\dfrac{h}{\\sec\\left(2\\pi\\frac{\\Delta t}{T}\\right)-1}$",
+   "$h\\,\\mathrm{cotg}\\left(2\\pi\\frac{\\Delta t}{T}\\right)$",
+   "$h\\,\\mathrm{cosec}\\left(2\\pi\\frac{\\Delta t}{T}\\right)$",
+   "$\\dfrac{h\\,\\mathrm{sen}\\left(2\\pi\\frac{\\Delta t}{T}\\right)}{1-\\cos\\left(2\\pi\\frac{\\Delta t}{T}\\right)}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime19-f28",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Disjuntores e Fusíveis",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2019/ime19-f28.png",
+  "st": "{{fig}}\n\nUma fonte de tensão com tensão interna $E$ e resistência interna $R_{int}=0{,}05\\ \\Omega$, protegida por um fusível, alimenta uma carga por meio de dois cabos com resistência linear igual a $1\\ \\Omega/\\mathrm{km}$, como mostra a Figura 1. A Figura 2 mostra a aproximação da reta característica de operação do fusível utilizado na fonte.\n\nInicialmente, a carga que consome $10\\ \\mathrm{kW}$ e opera com tensão terminal $V_T$ igual a $100\\ \\mathrm{V}$, mas, subitamente, um curto circuito entre os cabos que alimentam a carga faz com que o fusível se rompa, abrindo o circuito.\n\nSabendo-se que o tempo de abertura do fusível foi de $1{,}25\\ \\mathrm{ms}$, a energia total dissipada nos cabos, em joules, durante o período de ocorrência do curto circuito é, aproximadamente:",
+  "alts": [
+   "$41$",
+   "$55$",
+   "$73$",
+   "$90$",
+   "$98$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime19-f29",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Treliças|Treliça",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2019/ime19-f29.png",
+  "st": "{{fig}}\n\nA figura mostra uma estrutura composta pelas barras AB, AC, AD e CD e BD articuladas em suas extremidades. O apoio no ponto A impede os deslocamentos nas direções $x$ e $y$, enquanto o apoio no ponto C impede o deslocamento apenas na direção $x$. No ponto D dessa estrutura encontra-se uma partícula elétrica de carga positiva $q$. Uma partícula elétrica de carga positiva $Q$ encontra-se posicionada no ponto indicado na figura. Uma força de $10\\ \\mathrm{N}$ é aplicada no ponto B, conforme indicada na figura. Para que a força de reação no ponto C seja zero, o produto $q\\cdot Q$ deve ser igual a:\n\n**Observação:**\n\n- as barras e partículas possuem massa desprezível; e\n- as distâncias nos desenhos estão representadas em metros.\n\n**Dado:**\n\n- constante eletrostática do meio: $k$.",
+  "alts": [
+   "$\\dfrac{1250}{7k}$",
+   "$\\dfrac{125}{70k}$",
+   "$\\dfrac{7}{1250k}$",
+   "$\\dfrac{1250}{k}$",
+   "$\\dfrac{k}{1250}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime19-f30",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Ressonância"
+  ],
+  "fig": "figuras/ime-2019/ime19-f30.png",
+  "st": "{{fig}}\n\nUm tubo sonoro de comprimento total $L=1\\ \\mathrm{m}$, aberto nas duas extremidades, possui uma parede móvel em seu interior, conforme a figura. Essa parede é composta de material refletor de ondas sonoras e pode ser transladada para diferentes posições, dividindo o tubo em duas câmaras de comprimento $L_1$ e $L_2$. Duas ondas sonoras distintas adentram nesse tubo, uma pela abertura da esquerda, com $f_1=2{,}89\\ \\mathrm{kHz}$, e outra pela abertura da direita, com $f_2=850\\ \\mathrm{Hz}$. Em relação às ondas sonoras, os valores de $L_1$ e $L_2$, em $\\mathrm{cm}$, que possibilitarão a formação de ondas ressonantes em ambas as cavidades são, respectivamente:\n\n**Dado:**\n\n- O meio no interior do tubo é o ar, onde o som se propaga com velocidade $340\\ \\mathrm{m/s}$.",
+  "alts": [
+   "$14{,}7$ e $85{,}3$",
+   "$44{,}1$ e $55{,}9$",
+   "$50{,}0$ e $50{,}0$",
+   "$70{,}0$ e $30{,}0$",
+   "$90{,}0$ e $10{,}0$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime19-d01",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Refração, Dioptros e Prismas|Prismas",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total",
+   "Lentes|Posição e Aumento Imagem",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ime-2019/ime19-d01.png",
+  "st": "{{fig}}\n\nUm conjunto óptico é formado por uma lente convergente e um **prisma de Amici**, conforme mostra a Figura 1. O conjunto está totalmente integrado, sendo formado pelo mesmo vidro. A lente possui centro óptico $O$ e foco $F$ situado sobre a face-hipotenusa do prisma. Nesse prisma, os raios incidentes sobre a face-hipotenusa sofrem reflexão interna total. Uma lanterna cilíndrica muito potente, com potência óptica de $P=\\pi\\sqrt{3}\\ \\mathrm{W}$ e diâmetro $d=10\\ \\mathrm{cm}$, gera raios de luz paralelos ao eixo principal da lente. A lanterna está solidária ao sistema óptico e seus raios são focalizados pela lente e refletidos pelo prisma, até a sua face-cateto plana, saindo do prisma e projetando a luz sobre um anteparo plano alinhado verticalmente. Conforme mostra a Figura 2, no intervalo $0\\le t<12\\ \\mathrm{s}$, todo o conjunto óptico começa a girar, a partir do instante em que $P$ coincide com $T$, em velocidade angular constante $\\omega=\\pi/36\\ \\mathrm{rad/s}$. Dessa forma, o contorno da luz projetada no anteparo passa a ser uma curva plana, conhecida na matemática.\n\nDiante do exposto, determine:\n\na) o ângulo de abertura $\\theta$ do cone formado na saída do prisma, quando o índice de refração do conjunto óptico é o mínimo para que o feixe luminoso seja totalmente refletido na face-hipotenusa;\n\nb) a expressão da velocidade escalar $v(t)$ com que o ponto $P$ (interseção do eixo do cone com o anteparo) desloca-se verticalmente ao longo do anteparo; e\n\nc) a densidade de potência, em $\\mathrm{W/m^2}$, da luz projetada no anteparo, em $t=9\\ \\mathrm{s}$. Neste caso, considere que todas as dimensões do prisma são muito pequenas em relação à distância para o anteparo, ou seja, o ângulo de abertura é $\\theta$ ao longo de todo o cone de saída, a partir de $F$.\n\n**Dados:**\n\n- o meio externo é o ar: $n_1=1$;\n- $\\overline{OF}=\\overline{FA}=5(1+2\\sqrt{2})\\ \\mathrm{cm}$; e\n- a separação horizontal entre o foco $F$ da lente e o anteparo, no ponto $T$, é $\\overline{FT}=10\\ \\mathrm{m}$.\n\n**Observação:**\n\n- a linha $\\overline{FP}$, prolongamento de $\\overline{FA}$, é o eixo do cone;\n- o ângulo $\\theta$ é o ângulo entre o eixo e qualquer geratriz do cone de luz de saída do prisma; e\n- desconsidere qualquer perda da intensidade luminosa ao longo de todo o percurso até o anteparo.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d02",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2019/ime19-d02.png",
+  "st": "{{fig}}\n\nA Figura 1 ilustra um tanque industrial contendo duas entradas e uma saída, além de um circuito de aquecimento. A temperatura do líquido no interior do tanque deve ser controlada, a fim de alimentar o processo industrial conectado na saída do tanque. O agitador mistura continuamente os líquidos que chegam pelas entradas, de maneira que o volume total de líquido dentro do tanque esteja sempre numa única temperatura. A perda térmica do tanque pode ser desprezada.\n\nConsidere o tanque inicialmente vazio, com a válvula de saída fechada e o sistema de aquecimento desligado. Em $t=0$ a válvula da entrada 1 é aberta com uma vazão de água de $1\\ \\mathrm{L/min}$ à temperatura de $10\\ ^\\circ\\mathrm{C}$ e a válvula da entrada 2 com uma vazão de água de $0{,}25\\ \\mathrm{L/min}$ à temperatura de $30\\ ^\\circ\\mathrm{C}$. Nessas condições, determine:\n\na) a temperatura da água no interior do tanque em $t=50\\ \\mathrm{min}$;\n\nb) a temperatura da água no interior do tanque em $t=150\\ \\mathrm{min}$, se o circuito de aquecimento é ligado em $t=50\\ \\mathrm{min}$ e a potência dissipada na resistência $R_2$, $P_{R_2}$, varia de acordo com o gráfico da Figura 2; e\n\nc) a tensão $V_F$ que deverá ser ajustada na fonte para manter a temperatura da água na saída em $22\\ ^\\circ\\mathrm{C}$ após um longo tempo de funcionamento do sistema ($t\\gg150\\ \\mathrm{min}$), sabendo que a válvula da entrada 2 foi fechada, o volume no interior do tanque encontra-se nessa mesma temperatura de $22\\ ^\\circ\\mathrm{C}$ e a válvula de saída foi aberta com a mesma vazão da válvula da entrada 1.\n\n**Dados:**\n\n- $R_1=2\\ \\Omega$;\n- $R_2=10\\ \\Omega$;\n- $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm{J}$;\n- calor específico da água $(c)=1\\ \\mathrm{cal/g\\,^\\circ C}$; e\n- densidade da água $=1\\ \\mathrm{kg/L}$.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d03",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ime-2019/ime19-d03.png",
+  "st": "{{fig}}\n\nUma partícula carregada efetua um movimento circular na região onde há um campo magnético, conforme mostra a figura. Durante todo o movimento, uma antena situada no ponto mais à esquerda da trajetória acompanha rigorosamente a imagem da partícula refletida em um espelho plano, que se desloca para a esquerda em velocidade constante, conforme mostra a figura. Em função do tempo $t$ e dos dados da questão, determine:\n\na) as componentes $x$ e $y$ da posição da imagem da partícula em relação à antena;\n\nb) as componentes $x$ e $y$ da velocidade da imagem da partícula; e\n\nc) a velocidade angular da antena, a partir dos resultados obtidos nos itens anteriores.\n\n**Considerações:**\n\n- no instante $t=0$, a partícula está no ponto mais à direita da trajetória;\n- no instante $t=0$, o espelho parte da posição onde está situada a antena; e\n- despreze o efeito gravitacional.\n\n**Dados:**\n\n- carga da partícula: $+Q$;\n- massa da partícula: $m$;\n- módulo da velocidade do espelho: $u$;\n- módulo da densidade de campo magnético da região: $B$; e\n- raio da trajetória: $r$.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d04",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Dinâmica Retilínea|Associação de Molas"
+  ],
+  "fig": "figuras/ime-2019/ime19-d04.png",
+  "st": "{{fig}}\n\nComo mostra a figura, uma lente convergente, que está pendurada no teto por duas molas ideais de constante elástica $k$, é submetida a uma força vertical $F$ para baixo. Determine:\n\na) para que valores de $F$ a lente produz uma imagem real de uma figura colada no teto; e\n\nb) o valor de $F$ para o qual a imagem real tem o dobro do tamanho da figura colada no teto.\n\n**Dados:**\n\n- distância entre o centro óptico da lente e o teto para $F=0$: $d$; e\n- distância focal da lente: $f=3d$",
+  "gab": null
+ },
+ {
+  "id": "ime19-d05",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Capacitores|Associação de Capacitores",
+   "Eletrodinâmica e associação de resistores|Associação Infinita"
+  ],
+  "fig": "figuras/ime-2019/ime19-d05.png",
+  "st": "{{fig}}\n\nO circuito da figura acima possui potencial $V>0$ em seu nó central. Esse circuito estende-se em direção ao infinito, com suas resistências sendo reduzidas à metade, gradativamente, e as capacitâncias todas iguais a $C$. Enquanto isso, o potencial vai se reduzindo também em direção ao infinito até atingir o valor nulo.\n\nConsiderando um tempo infinito de funcionamento do circuito, determine a energia total armazenada nos capacitores.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d06",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Ondas 2|Polarização",
+   "MHS|Pêndulo"
+  ],
+  "fig": "figuras/ime-2019/ime19-d06.png",
+  "st": "{{fig}}\n\nUm estroboscópio foi montado utilizando-se uma fonte de luz branca e três polarizadores, conforme mostra a figura. Os polarizadores $P_1$ e $P_3$ estão com seus planos de polarização ortogonais e o polarizador $P_2$ gira com frequência angular constante $\\omega$, em torno do eixo, e no sentido, conforme indicados na figura. Em um ambiente completamente escuro, a luz estroboscópica ilumina a massa de um pêndulo simples sempre que ela passa no ponto A, indicado na figura, dando a impressão de que a massa está parada na posição inferior do pêndulo. Sabendo que a aceleração da gravidade é $g$, determine:\n\na) a intensidade da luz estroboscópica em função do ângulo $\\theta$, entre os planos de polarização de $P_1$ e $P_2$;\n\nb) o comprimento $L$ do pêndulo.\n\n**Dado:**\n\n- intensidade máxima da luz estroboscópica iluminando o pêndulo, se os três polarizadores estivessem alinhados: $I_0$.\n\n**Observação:**\n\n- estroboscópio: instrumento usado para iluminar, de maneira intermitente, um objeto; e\n- considere que a visão humana só é capaz de perceber a intensidade luminosa quando ela é máxima.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d07",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Considere uma corda de densidade linear constante $\\mu$ e comprimento $2\\pi R$. A corda tem as suas extremidades unidas e é posta a girar no espaço em velocidade angular $\\omega$. Após um leve toque em um ponto da corda, um pulso ondulatório passa a percorrê-la. Calcule as possíveis velocidades do pulso para um observador que vê a corda girar.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d08",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ime-2019/ime19-d08.png",
+  "st": "{{fig}}\n\nA figura acima mostra um braço robótico, com duas juntas ($J_1$ e $J_2$) e dois braços ($B_1$ e $B_2$), que é usado para pegar um bloco que é liberado do alto de uma rampa sem atrito, a partir do repouso.\n\nNo instante em que o bloco é liberado, a junta $J_1$ é acionada com velocidade angular constante $\\omega_1=\\frac{\\pi}{12}\\ \\mathrm{rad/s}$ e a junta $J_2$ é acionada com velocidade angular $\\omega_2$.\n\nDiante do exposto:\n\na) determine o comprimento do braço $B_2$ para que a garra do manipulador alcance o bloco no exato instante em que ele atinge o ponto A;\n\nb) determine a velocidade angular $\\omega_2$, em $\\mathrm{rad/s}$, em que a junta $J_2$ deverá ser acionada para que a garra do manipulador chegue no ponto A no mesmo instante do bloco; e\n\nc) faça um esboço da configuração final do manipulador, mostrando todas as cotas, no momento em que a garra do manipulador pega o bloco.\n\n**Dado:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d09",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Máquinas Térmicas|Motor",
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/ime-2019/ime19-d09.png",
+  "st": "{{fig}}\n\nAlguns animais têm mecanismos de defesa muito curiosos. Os besouros-bombardeiros, por exemplo, são insetos que disparam jatos de uma substância superquente pelos seus traseiros quando se sentem ameaçados. Seus corpos são equipados com duas glândulas nas extremidades de seus abdomens e essas estruturas contêm diferentes substâncias químicas. Quando os insetos são provocados, essas substâncias são combinadas em uma câmara de reação e são produzidas explosões na forma de um intenso jato – aquecido de $20\\ ^\\circ\\mathrm{C}$ para $100\\ ^\\circ\\mathrm{C}$ pelo calor da reação – para afugentar suas presas. A pressão elevada permite que o composto seja lançado para fora com velocidade de $240\\ \\mathrm{cm/s}$. Uma formiga se aproxima do besouro, pela retaguarda deste e em linha reta, a uma velocidade média de $0{,}20\\ \\mathrm{cm/s}$ e o besouro permanece parado com seu traseiro a uma distância de $1\\ \\mathrm{mm}$ do chão. Quando pressente o inimigo, o besouro lança o jato em direção à formiga.\n\nDetermine:\n\na) o calor latente da reação das substâncias, em $\\mathrm{J/kg}$;\n\nb) o rendimento da máquina térmica, representada pelo besouro;\n\nc) a distância mínima, em $\\mathrm{cm}$, entre os insetos, para que o jato do besouro atinja a formiga; e\n\nd) a velocidade, em $\\mathrm{cm/s}$, que a formiga adquire ao ser atingida pelo jato do besouro (assumindo que todo o líquido fique impregnado na formiga).\n\n**Dados:**\n\n- calores específicos das substâncias e do líquido borrifado: $c=4{,}19\\times10^3\\ \\mathrm{J/kg\\cdot K}$;\n- massa da formiga: $m_{formiga}=6{,}0\\ \\mathrm{mg}$;\n- massa do besouro: $m_{besouro}=290\\ \\mathrm{mg}$;\n- massa do jato: $m_{jato}=0{,}30\\ \\mathrm{mg}$;\n- velocidade média da formiga: $v_{formiga}=0{,}20\\ \\mathrm{cm/s}$; e\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime19-d10",
+  "prova": "IME",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2019/ime19-d10.png",
+  "st": "{{fig}}\n\nA figura acima mostra um sistema em equilíbrio composto por três corpos presos por tirantes de comprimento $L$ cada, carregados com cargas iguais a $Q$. Os corpos possuem massas $m_1$ e $m_2$, conforme indicados na figura. Sabendo que o tirante conectado à massa $m_2$ não está tensionado, determine os valores de $m_1$ e $m_2$ em função de $k$ e $Q$.\n\n**Dados:**\n\n- constante dielétrica do meio: $k\\ [\\mathrm{Nm^2/C^2}]$;\n- carga elétrica dos corpos: $Q\\ [\\mathrm{C}]$;\n- comprimento dos tirantes: $L=2\\ \\mathrm{m}$;\n- altura: $h=\\left(2-\\frac{\\sqrt{3}}{3}\\right)\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$; e\n- $\\alpha=30^\\circ$.",
+  "gab": null
+ }
+]

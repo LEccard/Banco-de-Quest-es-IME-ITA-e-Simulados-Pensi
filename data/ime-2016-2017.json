@@ -1,0 +1,491 @@
+[
+ {
+  "id": "ime17-f16",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Calorimetria|Umidade"
+  ],
+  "fig": null,
+  "st": "Um meteorologista mediu por duas vezes em um mesmo dia a umidade relativa do ar e a temperatura do ar quando estava em um pequeno barco a remo no meio de um grande lago. Os dados encontram-se apresentados na tabela a seguir:\n\n| Medida | Período do dia | Umidade relativa | Temperatura do ar |\n|---|---|---|---|\n| 1 | Manhã | 40% | 300 K |\n| 2 | Tarde | 70% | 300 K |\n\nDiante do exposto, a razão entre as taxas de evaporação de água do lago calculadas na primeira e na segunda medida de umidade relativa do ar é:",
+  "alts": [
+   "$16/13$",
+   "$17/14$",
+   "$2$",
+   "$7/4$",
+   "$4$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime17-f17",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um gás ideal e monoatômico contido em uma garrafa fechada com $0{,}1\\ \\mathrm{m^3}$ está inicialmente a $300\\ \\mathrm{K}$ e a $100\\ \\mathrm{kPa}$. Em seguida, esse gás é aquecido, atingindo $600\\ \\mathrm{K}$. Nessas condições, o calor fornecido ao gás, em kJ, foi:",
+  "alts": [
+   "5",
+   "10",
+   "15",
+   "30",
+   "45"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime17-f18",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Uma partícula $A$, de carga positiva $+Q$, está presa a um veículo em movimento, cujas coordenadas de sua posição $X_A$ e $Y_A$, em metros, estão descritas abaixo em função do tempo $t$, em segundos.\n\n$$X_A(t)=3\\sqrt{2}\\,t+2\\sqrt{2}$$\n\n$$Y_A(t)=t^2+t-11$$\n\nA força elétrica provocada pela interação entre a partícula $A$ e uma partícula $B$, de mesma carga, fixada no ponto de coordenadas $(X_A,Y_A)=(0,1)$, será ortogonal à trajetória do veículo quando o instante $t>0$ for igual a:",
+  "alts": [
+   "1",
+   "1/2",
+   "3/4",
+   "5/8",
+   "1/8"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime17-f19",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Acústica|Doppler",
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ime-2017/ime17-f19.png",
+  "st": "{{fig}}\n\nUm patinador em velocidade constante de $18\\ \\mathrm{km/h}$ vai ao encontro de uma escadaria, batendo palma. O som produzido pela palma é refletido horizontalmente em cada degrau de $1\\ \\mathrm{m}$ de largura, fazendo com que o patinador perceba um som composto por vários tons. A menor componente de frequência da onda sonora refletida percebida com um máximo de intensidade pelo patinador, em Hz, é:\n\n**Dado:**\n\n- velocidade de propagação do som: $340\\ \\mathrm{m/s}$.",
+  "alts": [
+   "167,5",
+   "170,0",
+   "172,5",
+   "340,0",
+   "345,0"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime17-f20",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2017/ime17-f20.png",
+  "st": "{{fig}}\n\nUm corpo preso a uma corda elástica é abandonado em queda livre do topo de um edifício, conforme apresentado na figura acima. Ao atingir o solo, penetra numa distância $x$ abaixo do nível do solo até atingir o repouso. Diante do exposto, a força de resistência média que o solo exerce sobre o corpo é:\n\n**Dados:**\n\n- aceleração gravitacional: $g$;\n- constante elástica da corda: $k$;\n- massa do corpo: $M$;\n- altura do edifício em relação ao solo: $H$;\n- comprimento da corda: $L$;\n- distância que o corpo penetra no solo até atingir o repouso: $x$.\n\n**Observação:**\n\n- a corda elástica relaxada apresenta comprimento menor que a altura do edifício.",
+  "alts": [
+   "$Mg+\\dfrac{MgH+k(HL+Lx-Hx)}{x}-k\\dfrac{H^2+x^2+L^2}{2x}$",
+   "$Mg+\\dfrac{MgH+k(HL-Lx-Hx)}{2x}-k\\dfrac{H^2+x^2+L^2}{x}$",
+   "$Mg+\\dfrac{MgH-k(HL+Lx+Hx)}{2x}+k\\dfrac{H^2+x^2+L^2}{x}$",
+   "$Mg-\\dfrac{MgH-k(HL-Lx-Hx)}{x}+k\\dfrac{H^2+x^2+L^2}{2x}$",
+   "$Mg+\\dfrac{MgH-k(HL+Lx-Hx)}{x}-k\\dfrac{H^2+x^2+L^2}{2x}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime17-f21",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2017/ime17-f21.png",
+  "st": "{{fig}}\n\nA figura acima apresenta uma estrutura em equilíbrio, formada por uma barra horizontal $CE$ e duas barras verticais rotuladas $AC$ e $BD$. Todas as barras possuem material uniforme e homogêneo e as barras $AC$ e $BD$ têm peso desprezível, enquanto a barra $CE$ tem densidade linear de massa $\\mu$. Na extremidade da barra $CE$, há uma carga concentrada vertical, de cima para baixo, de $1{,}8\\ \\mathrm{kN}$. Para que a força de tração na barra $BD$ seja $8{,}1\\ \\mathrm{kN}$, a densidade linear de massa $\\mu$ da barra $CE$, em kg/m, e a força em módulo na barra $AC$, em kN, devem ser iguais a:\n\n**Dado:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "40 e 3,6",
+   "40 e 4,5",
+   "60 e 3,6",
+   "400 e 4,5",
+   "600 e 3,5"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime17-f22",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Hidrostática|Pascal/Prensa Hidráulica",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2017/ime17-f22.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um bloco preso a um cabo inextensível e apoiado em um plano inclinado. O cabo passa por uma roldana de dimensões desprezíveis, tendo sua outra extremidade presa à estrutura de um sistema de vasos comunicantes. Os vasos estão preenchidos com um líquido e fechados por dois pistões de massas desprezíveis e equilibrados à mesma altura. O sistema é montado de forma que a força de tração no cabo seja paralela ao plano inclinado e que não haja esforço de flexão na haste que prende a roldana. A expressão da força $F$ que mantém o sistema em equilíbrio, em função dos dados a seguir, é:\n\n**Dados:**\n\n- Aceleração da gravidade: $g$;\n- Massa do corpo: $m$;\n- Inclinação do plano de apoio: $\\theta$;\n- Áreas dos pistões: $A_1$ e $A_2$.",
+  "alts": [
+   "$\\dfrac{A_1}{A_2}mg\\,\\mathrm{sen}^2(\\theta)$",
+   "$\\dfrac{A_1}{A_2}mg\\cos^2(\\theta)$",
+   "$2\\dfrac{A_1}{A_2}mg\\,\\mathrm{sen}^2(\\theta)$",
+   "$2\\dfrac{A_1}{A_2}mg\\cos^2(\\theta)$",
+   "$\\dfrac{A_1}{A_2}mg\\,\\mathrm{sen}(2\\theta)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime17-f23",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": null,
+  "st": "Deseja-se minimizar a taxa de transferência de calor em uma parede feita de um determinado material, de espessura conhecida, submetendo-a a um diferencial de temperatura. Isso é feito adicionando-se uma camada isolante refratária de $15\\%$ da espessura da parede, de forma que cuidadosas medidas experimentais indicam que a taxa de transferência de calor passa a ser $40\\%$ em relação à situação original. Supondo que o diferencial de temperatura entre as extremidades livres da parede original e da parede composta seja o mesmo, pode-se afirmar que a condutividade térmica do material refratário é numericamente igual a",
+  "alts": [
+   "10 % da condutividade térmica do material da parede.",
+   "15 % da condutividade térmica do material da parede.",
+   "4,5 % da condutividade térmica do material da parede.",
+   "22,22 % da condutividade térmica do material da parede.",
+   "33,33 % da condutividade térmica do material da parede."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime17-f24",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Ondas 1|Refração",
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": null,
+  "st": "Uma corda mista sobre o eixo horizontal tem uma densidade linear para a coordenada $x<0$ e outra para $x\\ge0$. Uma onda harmônica, dada por $A\\,\\mathrm{sen}(\\omega t-k_1x)$, onde $t$ é o instante de tempo, propaga-se na região onde $x<0$ e é parcialmente refletida e parcialmente transmitida em $x=0$. Se a onda refletida e a transmitida são dadas por $B\\,\\mathrm{sen}(\\omega t+k_1x)$ e $C\\,\\mathrm{sen}(\\omega t-k_2x)$, respectivamente, onde $\\omega$, $k_1$ e $k_2$ são constantes, então a razão entre as amplitudes da onda refletida e da incidente, dada por $\\left|B/A\\right|$, é igual a:\n\n**Observação:**\n\n- considere $\\dfrac{\\mathrm{sen}(ax)}{x}=a$, para $|x|$ próximo a zero.",
+  "alts": [
+   "$\\left|\\dfrac{k_1-k_2}{k_1+2k_2}\\right|$",
+   "$\\left|\\dfrac{k_1-k_2}{2k_1+k_2}\\right|$",
+   "$\\left|\\dfrac{k_1-k_2}{k_1}\\right|$",
+   "$\\left|\\dfrac{k_1-k_2}{k_2}\\right|$",
+   "$\\left|\\dfrac{k_1-k_2}{k_1+k_2}\\right|$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime17-f25",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Física Quântica|Pressão de Radiação"
+  ],
+  "fig": "figuras/ime-2017/ime17-f25.png",
+  "st": "{{fig}}\n\nA figura acima apresenta uma placa fotovoltaica em forma de hexágono sustentada por uma estrutura em forma de cubo, que pode girar em torno do eixo de rotação assinalado. Esta placa tem a capacidade máxima de $100\\ \\mathrm{W}$ de potência e sua tensão de saída é constante em $10\\ \\mathrm{V}$. A potência máxima é atingida quando a radiação solar incide na placa perpendicularmente. Sabe-se que a radiação incide perpendicularmente à aresta $\\overline{AB}$ e ao eixo de rotação ($\\theta=0$ na figura). A maior inclinação $\\theta$ que a estrutura cúbica pode sofrer, diminuindo a potência fornecida pela placa, e ainda assim permitindo que a mesma alimente um resistor de $2{,}5\\ \\Omega$, é:",
+  "alts": [
+   "$\\mathrm{asen}(0{,}4)-\\mathrm{asen}\\left(\\sqrt{3}/2\\right)$",
+   "$\\mathrm{acos}(0{,}4)-\\mathrm{acos}\\left(\\sqrt{3}/2\\right)$",
+   "$\\mathrm{acos}(0{,}4)-\\mathrm{acos}\\left(\\sqrt{3}/3\\right)$",
+   "$\\mathrm{acos}(0{,}4)-\\mathrm{asen}\\left(\\sqrt{3}/3\\right)$",
+   "$\\mathrm{asen}(0{,}4)-\\mathrm{acos}\\left(\\sqrt{3}/3\\right)$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime17-f26",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ime-2017/ime17-f26.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um arranjo de resistores composto por $N$ módulos formados por resistores iguais a $R$. Esses módulos possuem os nós A, B e C, sendo que todos os nós A são conectados entre si por meio de condutores ideais, conforme apresentado na figura, o mesmo acontecendo com os nós B entre si. No primeiro módulo, existem duas baterias com ddp iguais a $U$. A relação numérica $U^2/R$ para que a potência total dissipada pelo arranjo seja igual a $N$ watts é:",
+  "alts": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{2}{3}$",
+   "$1$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{3}{2}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime17-f27",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ime-2017/ime17-f27.png",
+  "st": "{{fig}}\n\nUma partícula de carga positiva $+Q$ penetra numa região de comprimento $d_1$ sujeita a um campo magnético de baixa intensidade e ortogonal ao plano da figura acima. Em seguida, penetra numa região de comprimento $d_2$, onde não existe campo magnético. Ao longo das regiões de comprimento $d_1$ e $d_2$, a partícula percorre a trajetória indicada pela linha tracejada da figura acima. Dadas as informações a seguir, a distância $a$, indicada na figura entre a origem e o ponto de passagem da partícula pelo eixo $Y$, é aproximadamente:\n\n**Dados:**\n\n- velocidade inicial da partícula: ortogonal ao eixo $Y$ e de módulo $v$;\n- módulo do campo magnético da região: $B$;\n- distância entre o fim da região do campo magnético e o eixo $Y$: $d_2$;\n- massa da partícula: $m$;\n- $d_2\\gg d_1$;\n- deslocamento vertical da partícula dentro da região magnetizada $\\ll d_1$.",
+  "alts": [
+   "$\\dfrac{d_1d_2QB}{mv}$",
+   "$\\dfrac{d_2mv}{QBd_1}$",
+   "$\\dfrac{2d_1d_2QB}{mv}$",
+   "$\\dfrac{d_2mv}{2QBd_1}$",
+   "$\\dfrac{d_1d_2QB}{2mv}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime17-f28",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Uma mancha de óleo em forma circular, de raio inicial $r_0$, flutua em um lago profundo com água cujo índice de refração é $n$. Considere que a luz que atinge a mancha e a superfície da água seja difusa e que o raio da mancha cresça com a aceleração constante $a$. Partindo do repouso em $t=0$, o volume de água abaixo da mancha que não recebe luz, após um intervalo de tempo $t$, é:",
+  "alts": [
+   "$\\dfrac{\\pi r_0}{3\\tan\\left(\\mathrm{sen}^{-1}\\left(\\frac{1}{n}\\right)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]^2$",
+   "$\\dfrac{\\pi}{2\\tan\\left(\\mathrm{sen}^{-1}\\left(\\frac{1}{n}\\right)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]^3$",
+   "$\\dfrac{\\pi}{3\\tan\\left(\\mathrm{sen}^{-1}\\left(\\frac{1}{n}\\right)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]^3$",
+   "$\\dfrac{\\pi r_0}{3\\tan\\left(\\mathrm{sen}^{-1}(n)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]^2$",
+   "$\\dfrac{\\pi r_0^2}{3\\tan\\left(\\mathrm{sen}^{-1}(n)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime17-f29",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Cinemática escalar|MCU e MCUV",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um projétil é lançado obliquamente de um canhão, atingindo um alcance igual a $1000\\ \\mathrm{m}$ no plano horizontal que contém a boca do canhão. Nesse canhão, o projétil parte do repouso executando um movimento uniformemente variado dentro do tubo até sair pela boca do canhão. Ademais, a medida que o projétil se desloca no interior do tubo, ele executa um movimento uniformemente variado de rotação, coaxial ao tubo. Tendo sido o projétil rotacionado de $1\\ \\mathrm{rad}$ durante seu deslocamento dentro do canhão, sua aceleração angular, em $\\mathrm{rad/s^2}$, ao deixar o canhão é:\n\n**Dados:**\n\n- ângulo do tubo do canhão em relação à horizontal: $45^\\circ$;\n- comprimento do tubo: $2\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Consideração:**\n\n- despreze a resistência do ar.",
+  "alts": [
+   "12,5",
+   "25",
+   "1250",
+   "2500",
+   "500"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime17-f30",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": "figuras/ime-2017/ime17-f30.png",
+  "st": "{{fig}}\n\nConsidere um feixe homogêneo de pequenos projéteis deslocando-se na mesma direção e na mesma velocidade constante até atingir a superfície de uma esfera que está sempre em repouso.\n\nA esfera pode ter um ou dois tipos de superfícies: uma superfície totalmente refletora (colisão perfeitamente elástica entre a esfera e o projétil) e/ou uma superfície totalmente absorvedora (colisão perfeitamente inelástica entre a esfera e o projétil).\n\nEm uma das superfícies (refletora ou absorvedora), o ângulo $\\alpha$ da figura pertence ao intervalo $[0,\\beta]$, enquanto na outra superfície (absorvedora ou refletora) $\\alpha$ pertence ao intervalo $(\\beta,\\pi/2]$.\n\nPara que a força aplicada pelos projéteis sobre a esfera seja máxima, o(s) tipo(s) de superfície(s) é(são):",
+  "alts": [
+   "refletora em $[0,\\pi/3]$ e absorvedora em $(\\pi/3,\\pi/2]$.",
+   "refletora em $[0,\\pi/4]$ e absorvedora em $(\\pi/4,\\pi/2]$.",
+   "absorvedora em $[0,\\pi/6]$ e refletora em $(\\pi/6,\\pi/2]$.",
+   "absorvedora em $[0,\\pi/4]$ e refletora em $(\\pi/4,\\pi/2]$.",
+   "absorvedora em $[0,\\pi/2]$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime17-d01",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "MHS|Massa Mola",
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ime-2017/ime17-d01.png",
+  "st": "{{fig}}\n\nComo mostra a figura acima, a fonte sonora $F_1$ está presa ao teto por uma haste vertical. Outra fonte sonora $F_2$ está pendurada, em equilíbrio, por uma mola ideal na fonte $F_1$. As duas fontes emitem sons de mesma frequência $f$ e em mesma fase. Se, em uma reta horizontal passando pela fonte $F_2$, a intensidade do som é máxima no ponto P (primeiro máximo de intensidade), situado a uma distância $d$ de $F_2$, determine:\n\na) A frequência $f$ das fontes, em função dos demais parâmetros;\n\nb) A equação que expressa a posição vertical da fonte $F_2$ em função do tempo, a partir do instante em que a fonte $F_2$ foi liberada, caso a fonte $F_2$ seja deslocada para baixo por uma força externa até que a intensidade do som seja mínima no ponto P (primeiro mínimo de intensidade) e depois liberada.\n\n**Dados:**\n\n- $d=1\\ \\mathrm{m}$;\n- Peso da fonte: $F_2=10\\ \\mathrm{N}$;\n- Comprimento da mola relaxada: $90\\ \\mathrm{cm}$;\n- Constante elástica da mola: $100\\ \\mathrm{N/m}$;\n- Velocidade do som: $340\\ \\mathrm{m/s}$;\n- Aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- $\\sqrt{2}=1{,}4$.\n- $\\sqrt{0{,}11}=0{,}33$",
+  "gab": null
+ },
+ {
+  "id": "ime17-d02",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Retilínea|Força Elástica",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2017/ime17-d02.png",
+  "st": "{{fig}}\n\nUma partícula de massa $m$ e com carga elétrica $q$ entra em um campo magnético $B$, movimentando-se no plano da figura de forma a atingir frontalmente (direção $x$) um corpo de massa $M$ fixo a uma mola. O campo magnético é ortogonal ao plano da figura e é desligado em um determinado instante durante o movimento da partícula. A partícula colide com o corpo num choque perfeitamente inelástico, de forma a comprimir a mola que estava inicialmente relaxada. Uma lente, representada na figura, é utilizada para amplificar a imagem da mola, permitindo observar na tela a mola em sua compressão máxima decorrente do choque supracitado. Determine:\n\na) O intervalo de tempo durante o qual o campo magnético permaneceu ligado após a entrada da partícula no campo magnético;\n\nb) A intensidade do campo magnético;\n\nc) A velocidade $v$ da partícula ao entrar no campo magnético, em função dos demais parâmetros;\n\nd) A deformação máxima da mola; e\n\ne) A distância $C$ entre a mola e a lente, em função dos demais parâmetros.\n\n**Dados:**\n\n- tamanho da imagem na tela da mola em sua máxima compressão: $i=9\\ \\mathrm{mm}$;\n- distância entre a lente e a tela: $D=100\\ \\mathrm{mm}$;\n- distância focal: $f=10\\ \\mathrm{mm}$;\n- massa da partícula: $m=1\\ \\mathrm{g}$;\n- massa do corpo inicialmente fixo à mola: $M=9\\ \\mathrm{g}$;\n- $H=10\\ \\mathrm{m}$;\n- comprimento da mola relaxada: $L=11\\ \\mathrm{mm}$;\n- carga da partícula: $q=+5\\ \\mathrm{C}$; e\n- constante elástica da mola: $k=40\\ \\mathrm{N/mm}$.\n\n**Consideração:**\n\n- O plano da figura é ortogonal ao vetor aceleração da gravidade.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d03",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2017/ime17-d03.png",
+  "st": "{{fig}}\n\nO sistema apresentado na figura encontra-se em equilíbrio estático, sendo composto por quatro corpos homogêneos, com seção reta na forma \"+ I M E\". O corpo \"+\" está totalmente imerso em um líquido e sustentado pela extremidade A de um fio flexível ABC, de peso desprezível, que passa sem atrito por polias fixas ideais. Sabe-se que, no ponto B, o fio forma um ângulo de $90^\\circ$ e sustenta parcialmente o peso do corpo \"M\". Finalmente, na extremidade C, o fio é fixado a uma plataforma rígida de peso desprezível e ponto de apoio O, onde os corpos \"I M E\" estão apoiados. Diante do exposto, determine:\n\na) a intensidade da força de tração no fio BD;\n\nb) a intensidade da força de cada base do corpo \"M\" sobre a plataforma.\n\n**Observação:**\n\n- dimensão das cotas dos corpos \"+ I M E\" na figura em unidade de comprimento (u.c.);\n- considere fios e polias ideais; e\n- existem dois meios cubos compondo a letra \"M\"\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- massa específica dos corpos \"+ I M E\": $\\rho$;\n- massa específica do líquido: $\\rho_L=\\rho/9$;\n- espessura dos corpos \"+ I M E\": $1$ u.c.; e\n- comprimento dos fios $DE=DF$.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d04",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2017/ime17-d04.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um circuito elétrico composto por duas baterias iguais e oito resistores. Determine o valor das baterias para que a potência elétrica no resistor $R$ seja igual a $6\\ \\mathrm{W}$.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d05",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Calorimetria|Fourier"
+  ],
+  "fig": null,
+  "st": "Um pesquisador recebeu a incumbência de projetar um sistema alternativo para o fornecimento de energia elétrica visando ao acionamento de compressores de geladeiras a serem empregadas no estoque de vacinas. De acordo com os dados de projeto, a temperatura ideal de funcionamento da geladeira deve ser $4\\ ^\\circ\\mathrm{C}$ durante 10 horas de operação contínua, sendo que a mesma possui as seguintes dimensões: $40\\ \\mathrm{cm}$ de altura, $30\\ \\mathrm{cm}$ de largura e $80\\ \\mathrm{cm}$ de profundidade. Após estudo, o pesquisador recomenda que, inicialmente, todas as faces da geladeira sejam recobertas por uma camada de $1{,}36\\ \\mathrm{cm}$ de espessura de um material isolante, de modo a se ter um melhor funcionamento do dispositivo. Considerando que este projeto visa a atender comunidades remotas localizadas em regiões com alto índice de radiação solar, o pesquisador sugere empregar um painel fotovoltaico que converta a energia solar em energia elétrica. Estudos de viabilidade técnica apontam que a eficiência térmica da geladeira deve ser, no mínimo, igual a $50\\%$ do máximo teoricamente admissível. Baseado em uma análise termodinâmica e levando em conta os dados abaixo, verifique se a solução proposta pelo pesquisador é adequada.\n\n**Dados:**\n\n- Condutividade térmica do material isolante: $0{,}05\\ \\mathrm{W/m\\,^\\circ C}$;\n- Temperatura ambiente da localidade: $34\\ ^\\circ\\mathrm{C}$;\n- Insolação solar média na localidade: $18\\ \\mathrm{MJ/m^2}$, em 10 horas de operação contínua;\n- Rendimento do painel fotovoltaico: $10\\%$;\n- Área do painel fotovoltaico: $2\\ \\mathrm{m^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d06",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Geradores e Receptores|Rendimento",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ime-2017/ime17-d06.png",
+  "st": "{{fig}}\n\nUma fonte de tensão com uma resistência interna, $R_{int}$, tem as barras $B_1$ e $B_2$ condutoras conectadas aos seus terminais A e B, conforme apresentado na Figura 1. A barra $B_3$, de $30\\ \\mathrm{m}$ de comprimento, pode mover-se sem atrito sobre as barras $B_1$ e $B_2$ e inicialmente encontra-se em repouso na posição $x=0\\ \\mathrm{m}$.\n\nNo instante $t=0$, a barra $B_3$ começa a deslocar-se para a direita, com velocidade $v(t)$ dada pelo gráfico apresentado na Figura 2.\n\nA fonte de tensão possui característica terminal dada pelo gráfico apresentado na Figura 3, onde $I_{fonte}$ é a corrente fornecida pela fonte de tensão e $V_{AB}$ é a tensão medida entre os seus terminais A e B.\n\nDiante do exposto, determine:\n\na) O valor da resistência $R_{int}$ da fonte de tensão (que é desprezível quando comparado com a da barra $B_3$);\n\nb) A distância percorrida pela barra $B_3$ no instante em que a tensão entre suas extremidades for igual a metade da tensão $V_{int}$;\n\nc) Em que instante de tempo a barra atingirá a distância percorrida no item (b);\n\nd) A corrente $I_{fonte}$ no instante calculado no item (c).\n\n**Dados:**\n\n- resistividades das barras $B_1$, $B_2$ e $B_3$: $\\rho=0{,}5\\ \\Omega\\mathrm{m}$;\n- área da seção transversal das $B_1$, $B_2$ e $B_3$: $2{,}5\\ \\mathrm{mm^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d07",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ime-2017/ime17-d07.png",
+  "st": "{{fig}}\n\nA figura acima mostra um recipiente com paredes transparentes de espessuras desprezíveis. Esse recipiente contém um gás ideal hipotético e é fechado por um êmbolo opaco. Inicialmente, um corpo encontra-se apoiado sobre o êmbolo, em sua extremidade, mantendo todo o sistema em equilíbrio. Uma microcâmera, posicionada no ponto O (interior do recipiente) e direcionada para o ponto A, consegue filmar o ponto B no corpo.\n\nO corpo é, então, lançado com velocidade horizontal $v$ e sem atrito. Após o lançamento do corpo, o gás se expande até que o êmbolo atinja o equilíbrio novamente em um intervalo de tempo desprezível. A temperatura permanece constante durante todo o fenômeno. Determine em quanto tempo, após o lançamento, o corpo voltará a ser filmado pela microcâmera.\n\n**Observação:**\n\n- o êmbolo tem altura suficiente para permanecer vedando o recipiente durante toda a expansão do gás;\n- considere que o gás obedeça à lei de Gladstone-Dale, que diz que a relação entre seu índice de refração $n$ e sua densidade $\\rho$ é constante e dada pela expressão: $\\dfrac{n-1}{\\rho}=cte$.\n\n**Dados:**\n\n- Altura inicial do ponto B: $90\\ \\mathrm{cm}$;\n- Altura do ponto A: $30\\ \\mathrm{cm}$;\n- Base do recipiente: Quadrado de lado $40\\ \\mathrm{cm}$;\n- Massa do corpo = Massa do êmbolo;\n- Velocidade $v$: $1{,}5\\ \\mathrm{m/s}$;\n- Índice de refração do vácuo: $1{,}0$; e\n- Aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d08",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Treliças|Treliça",
+   "Treliças|Cortar Barra"
+  ],
+  "fig": "figuras/ime-2017/ime17-d08.png",
+  "st": "{{fig}}\n\nA figura acima apresenta uma estrutura em equilíbrio, formada por oito barras AC, BC, AF, CF, CD, DE, DF e EF conectadas por articulações e apoiadas nos pontos A e B. Os apoios A e B impedem as translações nas direções dos eixos $x$ e $y$. Todas as barras são constituídas por material uniforme e homogêneo e possuem pesos desprezíveis. No ponto D, há uma carga concentrada, paralela à direção do eixo $x$, da direita para esquerda, de $20\\ \\mathrm{kN}$, e, no ponto E existe uma carga concentrada, paralela à direção do eixo $y$, de cima para baixo, de $30\\ \\mathrm{kN}$. Determine:\n\na) as componentes da reação do apoio A em kN;\n\nb) as componentes da reação do apoio B em kN;\n\nc) as barras que possuem forças de tração, indicando os módulos destas forças em kN;\n\nd) as barras que possuem forças de compressão, indicando os módulos destas forças em kN.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d09",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ime-2017/ime17-d09.png",
+  "st": "{{fig}}\n\nUma partícula de carga $+Q$ está presa a um espelho plano que se movimenta ortogonalmente ao plano $xy$. Em um instante $t$, onde $0<t<\\frac{1}{2}\\pi$, a interseção do espelho com o plano $xy$ encontra-se na reta de equação $y=\\mathrm{sen}(t)\\,x+\\cos^2(t)$. Sabe-se que a coordenada $y$ da partícula vale sempre $1$ e que toda a região está sujeita a um campo magnético de coordenadas $(0,0,B)$. Determine:\n\na) as coordenadas do vetor da força magnética sofrida pela partícula;\n\nb) o cosseno do ângulo entre o vetor da força magnética e o plano do espelho;\n\nc) as coordenadas do vetor da força magnética refletido no espelho.",
+  "gab": null
+ },
+ {
+  "id": "ime17-d10",
+  "prova": "IME",
+  "ano": "2016/2017",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Pressão de Radiação"
+  ],
+  "fig": "figuras/ime-2017/ime17-d10.png",
+  "st": "{{fig}}\n\nUm feixe de fotóns de frequência $f$ incide obliquamente, fazendo um ângulo $\\theta$ com a vertical, sobre uma superfície plana especular parcialmente absorvedora. A fração do número de fótons refletidos em relação ao número de fótons incidentes é igual a $k$ $(0<k<1)$, o número de fótons por volume no feixe incidente é igual a $n$. Calcule a pressão exercida pelos fótons sobre a superfície.\n\n**Dados:**\n\n- constante de Planck: $h$; e\n- velocidade da Luz: $c$.",
+  "gab": null
+ }
+]

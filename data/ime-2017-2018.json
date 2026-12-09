@@ -1,0 +1,500 @@
+[
+ {
+  "id": "ime18-f16",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2018/ime18-f16.png",
+  "st": "{{fig}}\n\nAs fibras ópticas funcionam pelo Princípio da Reflexão Total, que ocorre quando os raios de luz que seguem determinados percursos dentro da fibra são totalmente refletidos na interface núcleo-casca, permanecendo no interior do núcleo. Considerando apenas a incidência de raios meridionais e que os raios refratados para a casca são perdidos, e ainda, sabendo que os índices de refração do ar, do núcleo e da casca são dados, respectivamente, por $n_0$, $n_1$ e $n_2$ $(n_1>n_2>n_0)$, o ângulo máximo de incidência $\\theta_a$, na interface ar-núcleo, para o qual ocorre a reflexão total no interior da fibra é:\n\n**Considerações:**\n\n- raios meridionais são aqueles que passam pelo centro do núcleo; e\n- todas as opções abaixo correspondem a números reais.",
+  "alts": [
+   "$\\mathrm{arc\\,sen}\\left(\\dfrac{n_2^2-n_0^2}{n_1}\\right)$",
+   "$\\mathrm{arc\\,sen}\\left(\\dfrac{n_1^2-n_2^2}{n_0}\\right)$",
+   "$\\mathrm{arc\\,sen}\\left(\\dfrac{\\sqrt{n_1^2-n_2^2}}{n_0}\\right)$",
+   "$\\mathrm{arc\\,sen}\\left(\\dfrac{\\sqrt{n_2^2-n_0^2}}{n_1}\\right)$",
+   "$\\mathrm{arc\\,cos}\\left(\\dfrac{\\sqrt{n_1^2-n_2^2}}{n_0}\\right)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime18-f17",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2018/ime18-f17.png",
+  "st": "{{fig}}\n\nConforme a figura acima, um corpo, cuja velocidade é nula no ponto A da superfície circular de raio $R$, é atingido por um projétil, que se move verticalmente para cima, e fica alojado no corpo. Ambos passam a deslizar sem atrito na superfície circular, perdendo o contato com a superfície no ponto B. A seguir, passam a descrever uma trajetória no ar até atingirem o ponto C, indicado na figura. Diante do exposto, a velocidade do projétil é:\n\n**Dados:**\n\n- massa do projétil: $m$;\n- massa do corpo: $9m$; e\n- aceleração da gravidade: $g$.",
+  "alts": [
+   "$10\\sqrt{\\dfrac{5Rg}{2}}$",
+   "$10\\sqrt{\\dfrac{3Rg}{2}}$",
+   "$10\\sqrt{\\dfrac{5Rg}{3}}$",
+   "$10\\sqrt{\\dfrac{3Rg}{5}}$",
+   "$10\\sqrt{\\dfrac{2Rg}{3}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime18-f18",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ime-2018/ime18-f18.png",
+  "st": "{{fig}}\n\nComo mostra a Figura 1, uma partícula de carga positiva se move em um trilho sem atrito e sofre a interação de forças elétricas provocadas por outras partículas carregadas fixadas nos pontos A, B, C e D. Sabendo que as cargas das partículas situadas em B e D são iguais e que uma parte do gráfico da velocidade da partícula sobre o trilho, em função do tempo, está esboçada na Figura 2, o gráfico completo que expressa a velocidade da partícula está esboçado na alternativa:\n\n**Observações:**\n\n- $r \\ll d$;\n- em $t=0$, a partícula que se move no trilho está à esquerda da partícula situada no ponto A;\n- considera-se positiva a velocidade da partícula quando ela se move no trilho da esquerda para a direita.",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime18-f19",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ime-2018/ime18-f19.png",
+  "st": "{{fig}}\n\nComo mostra a figura, dois corpos de massa $m$ e volume $V$ estão em equilíbrio estático. Admita que $\\mu$ é a massa específica do líquido, que não existe atrito entre o corpo e o plano inclinado e que as extremidades dos fios estão ligadas a polias, sendo que duas delas são solidárias, com raios menor e maior $r$ e $R$, respectivamente. A razão $R/r$ para que o sistema esteja em equilíbrio é:",
+  "alts": [
+   "$\\dfrac{m\\,\\mathrm{sen}(\\alpha+\\beta)}{m-\\mu V}$",
+   "$\\dfrac{m\\cos(\\alpha+\\beta)}{m-\\mu V}$",
+   "$\\dfrac{\\mathrm{sen}(\\alpha)}{\\cos(\\beta)}\\left(1-\\dfrac{\\mu V}{m}\\right)^{-1}$",
+   "$\\dfrac{\\cos(\\alpha)}{\\mathrm{sen}(\\beta)}\\left(1-\\dfrac{\\mu V}{m}\\right)^{-1}$",
+   "$\\cos(\\alpha+\\beta)\\left(1-\\dfrac{\\mu V}{m}\\right)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime18-f20",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Acústica|Doppler",
+   "MHS|Massa Mola",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": "figuras/ime-2018/ime18-f20.png",
+  "st": "{{fig}}\n\nComo mostra a figura acima, um microfone M está pendurado no teto, preso a uma mola ideal, verticalmente acima de um alto-falante A, que produz uma onda sonora cuja frequência é constante. O sistema está inicialmente em equilíbrio. Se o microfone for deslocado para baixo de uma distância $d$ e depois liberado, a frequência captada pelo microfone ao passar pela segunda vez pelo ponto de equilíbrio será:\n\n**Dados:**\n\n- frequência da onda sonora produzida pelo alto-falante: $f$;\n- constante elástica da mola: $k$;\n- massa do microfone: $m$; e\n- velocidade do som: $v_s$.",
+  "alts": [
+   "$f\\left[1-\\dfrac{d}{v_s}\\sqrt{\\dfrac{2k}{m}}\\right]$",
+   "$f\\left[1+\\dfrac{d}{v_s}\\sqrt{\\dfrac{k}{m}}\\right]$",
+   "$f\\left[1-\\dfrac{d}{v_s}\\sqrt{\\dfrac{k}{m}}\\right]$",
+   "$f\\left[1+\\dfrac{d}{v_s}\\sqrt{\\dfrac{2k}{m}}\\right]$",
+   "$f\\left[1-\\dfrac{d}{v_s}\\sqrt{\\dfrac{k}{2m}}\\right]$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime18-f21",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Considere as afirmações abaixo, relativas a uma máquina térmica que executa um ciclo termodinâmico durante o qual há realização de trabalho.\n\n**Afirmação I.** Se as temperaturas das fontes forem $27\\ ^\\circ\\mathrm{C}$ e $427\\ ^\\circ\\mathrm{C}$, a máquina térmica poderá apresentar um rendimento de $40\\%$.\n\n**Afirmação II.** Se o rendimento da máquina for $40\\%$ do rendimento ideal para temperaturas das fontes iguais a $27\\ ^\\circ\\mathrm{C}$ e $327\\ ^\\circ\\mathrm{C}$ e se o calor rejeitado pela máquina for $0{,}8\\ \\mathrm{kJ}$, o trabalho realizado será $1{,}8\\ \\mathrm{kJ}$.\n\n**Afirmação III.** Se a temperatura de uma das fontes for $727\\ ^\\circ\\mathrm{C}$ e se a razão entre o calor rejeitado pela máquina e o calor recebido for $0{,}4$, a outra fonte apresentará uma temperatura de $-23\\ ^\\circ\\mathrm{C}$ no caso de o rendimento da máquina ser $80\\%$ do rendimento ideal.\n\nEstá(ão) correta(s) a(s) seguinte(s) afirmação(ões):",
+  "alts": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "III, apenas."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime18-f22",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Ondas 1|Velocidade da Onda",
+   "Ondas 1|Taylor"
+  ],
+  "fig": null,
+  "st": "Considere uma corda pendurada no teto de uma sala. O intervalo de tempo para um pulso ondulatório percorrer toda a corda é dado por:\n\n**Dados:**\n\n- comprimento da corda: $L$;\n- densidade linear da corda: $\\mu$; e\n- aceleração da gravidade: $g$.",
+  "alts": [
+   "$\\sqrt{\\dfrac{L}{2g}}$",
+   "$2\\sqrt{\\dfrac{2L}{g}}$",
+   "$\\sqrt{\\dfrac{2L}{3g}}$",
+   "$\\dfrac{2}{3}\\sqrt{\\dfrac{L}{g}}$",
+   "$2\\sqrt{\\dfrac{L}{g}}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime18-f23",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": null,
+  "st": "Um veículo de combate tem, como armamento principal, um canhão automático eletromagnético, o qual está municiado com 50 projéteis. Esse veículo se desloca em linha reta, inicialmente, em velocidade constante sobre um plano horizontal. Como o veículo está sem freio e descontrolado, um engenheiro sugeriu executar disparos a fim de reduzir a velocidade do veículo. Após realizar 10 disparos na mesma direção e no mesmo sentido da velocidade inicial do veículo, este passou a se deslocar com metade da velocidade inicial. Diante do exposto, a massa do veículo, em kg, é:\n\n**Dados:**\n\n- velocidade inicial do veículo: $20\\ \\mathrm{m/s}$;\n- velocidade do projétil ao sair do canhão: $800\\ \\mathrm{m/s}$; e\n- massa do projétil: $2\\ \\mathrm{kg}$.\n\n**Observação:**\n\n- não há atrito entre o plano horizontal e o veículo.",
+  "alts": [
+   "1.420",
+   "1.480",
+   "1.500",
+   "1.580",
+   "1.680"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime18-f24",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ime-2018/ime18-f24.png",
+  "st": "{{fig}}\n\nA figura acima mostra um circuito formado por quatro resistores e duas baterias. Sabendo que a diferença de potencial entre os terminais do resistor de $1\\ \\Omega$ é zero, o valor da tensão $U$, em volts, é:",
+  "alts": [
+   "$154/15$",
+   "$30/4$",
+   "$70/9$",
+   "$10$",
+   "$154/30$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime18-f25",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Lentes|Foco Secundário"
+  ],
+  "fig": "figuras/ime-2018/ime18-f25.png",
+  "st": "{{fig}}\n\nConforme a figura acima, duas lanternas muito potentes, cilíndricas, com diâmetro $D=4\\ \\mathrm{cm}$, estão alinhadas no plano vertical. Ambas possuem lentes nas extremidades, cujos centros ópticos $O$ estão alinhados verticalmente e cujas distâncias focais são $f=3\\ \\mathrm{cm}$. Uma das lentes é convergente e a outra é divergente. Suas lâmpadas geram raios de luz horizontais, que encontram as lentes das respectivas lanternas e são projetados até um anteparo vertical. Sabendo que a distância entre os centros ópticos das duas lentes é $y=12\\ \\mathrm{cm}$, a distância máxima $x$ entre os centros ópticos das lentes $O$ e o anteparo, em centímetros, que faz com que a luz projetada pelas lanternas não se sobreponha é:",
+  "alts": [
+   "6",
+   "9",
+   "12",
+   "15",
+   "18"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime18-f26",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Duas partículas A e B, carregadas eletricamente com mesmos valores de cargas positivas, partem da origem em velocidade nula no instante $t=0$, e têm suas componentes de aceleração em relação aos eixos $X$ e $Y$ regidas pelas seguintes equações temporais:\n\nPartícula A: $\\begin{cases}a_x(t)=\\cos(t)\\\\ a_y(t)=\\mathrm{sen}(t)\\end{cases}$\n\nPartícula B: $\\begin{cases}a_x(t)=-\\cos(t)\\\\ a_y(t)=\\mathrm{sen}(t)-\\cos(t)\\end{cases}$\n\nO instante $t_{\\min}$, onde $0\\le t_{\\min}<2\\pi$, em que a força de repulsão entre as cargas é mínima é",
+  "alts": [
+   "$\\dfrac{3}{2}\\pi$",
+   "$\\dfrac{1}{4}\\pi$",
+   "$\\dfrac{1}{2}\\pi$",
+   "$\\dfrac{3}{4}\\pi$",
+   "$\\pi$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime18-f27",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/ime-2018/ime18-f27.png",
+  "st": "{{fig}}\n\nO sistema mostrado na figura acima encontra-se em equilíbrio estático, sendo composto por seis cubos idênticos, cada um com massa específica $\\mu$ uniformemente distribuída e de aresta $a$, apoiados em uma alavanca composta por uma barra rígida de massa desprezível. O comprimento $L$ da barra para que o sistema esteja em equilíbrio é:",
+  "alts": [
+   "$\\dfrac{9}{4}a$",
+   "$\\dfrac{13}{4}a$",
+   "$\\dfrac{7}{2}a$",
+   "$\\dfrac{15}{4}a$",
+   "$\\dfrac{17}{4}a$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime18-f28",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ime-2018/ime18-f28.png",
+  "st": "{{fig}}\n\nO sistema mostrado na figura gira em torno de um eixo central em velocidade angular constante $\\omega$. Dois cubos idênticos, de massa uniformemente distribuída, estão dispostos simetricamente a uma distância $r$ do centro ao eixo, apoiados em superfícies inclinadas de ângulo $\\theta$. Admitindo que não existe movimento relativo dos cubos em relação às superfícies, a menor velocidade angular $\\omega$ para que o sistema se mantenha nessas condições é:\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- massa de cada cubo: $m$;\n- aresta de cada cubo: $a$; e\n- coeficiente de atrito entre os cubos e as superfícies inclinadas: $\\mu$.",
+  "alts": [
+   "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mu\\cos(\\theta)}{\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta)}\\right)\\right]^{\\frac{1}{2}}$",
+   "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mu\\cos(\\theta)}{\\cos(\\theta)+\\mu\\,\\mathrm{sen}(\\theta)}\\right)\\right]^{\\frac{1}{2}}$",
+   "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mu\\,\\mathrm{sen}(\\theta)+\\cos(\\theta)}{\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta)}\\right)\\right]^{\\frac{1}{2}}$",
+   "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mathrm{sen}(\\theta)-\\mu\\cos(\\theta)}{\\cos(\\theta)+\\mu\\,\\mathrm{sen}(\\theta)}\\right)\\right]^{\\frac{1}{2}}$",
+   "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mathrm{sen}(\\theta)-\\mu\\cos(\\theta)}{\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta)}\\right)\\right]^{\\frac{1}{2}}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime18-f29",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": null,
+  "st": "Uma partícula elétrica de carga unitária, dotada de massa e inicialmente parada, sofre a ação de um impulso, entrando imediatamente em uma região do espaço na qual o campo magnético é uniforme, passando a realizar um movimento no sistema de coordenadas $XYZ$, descrito pelas seguintes funções do tempo $t$:\n\n$$\\begin{cases}x(t)=3\\,\\mathrm{sen}(2t)\\\\ y(t)=8t\\\\ z(t)=3\\cos(2t)\\end{cases}$$\n\nConsiderando todas as grandezas no Sistema Internacional de Unidades, o módulo do campo magnético é:\n\n**Dado:**\n\n- impulso: $10$.\n\n**Observação:**\n\n- despreze a força gravitacional.",
+  "alts": [
+   "1,00",
+   "1,50",
+   "2,00",
+   "3,00",
+   "4,00"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime18-f30",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Hidrodinâmica|Continuidade"
+  ],
+  "fig": "figuras/ime-2018/ime18-f30.png",
+  "st": "{{fig}}\n\nA figura acima mostra dois geradores de corrente contínua, denominados $G_1$ e $G_2$, que possuem resistências internas $R_1$ e $R_2$ e a mesma tensão induzida $E$. Os geradores estão conectados a uma resistência $R$ por meio de uma chave S. A resistência $R_1$ é um cilindro não condutor que possui um êmbolo condutor em sua parte superior e que se encontra, inicialmente, totalmente preenchido por um líquido condutor. O êmbolo desce junto com o nível do líquido condutor no interior do cilindro, mantendo a continuidade do circuito. No instante em que a chave S é fechada, o líquido começa a escoar pelo registro cuja vazão volumétrica é $Q$. Diante do exposto, o instante de tempo $t$, no qual o gerador $G_1$ fornece $40\\%$ da corrente demandada pela carga é:\n\n**Dados:**\n\n- antes do fechamento da chave S: $R_1=4R_2$;\n- resistividade do líquido condutor: $\\rho$; e\n- área da base do cilindro: $A$.",
+  "alts": [
+   "$0{,}5\\,\\dfrac{A^2R_2}{\\rho Q}$",
+   "$1{,}0\\,\\dfrac{A^2R_2}{\\rho Q}$",
+   "$1{,}5\\,\\dfrac{A^2R_2}{\\rho Q}$",
+   "$2{,}0\\,\\dfrac{A^2R_2}{\\rho Q}$",
+   "$2{,}5\\,\\dfrac{A^2R_2}{\\rho Q}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime18-d01",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Hidrodinâmica|Tubo de Pitot",
+   "Termometria e Dilatação|Dilatação",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ime-2018/ime18-d01.png",
+  "st": "{{fig}}\n\nA figura acima mostra esquematicamente um tipo de experimento realizado em um túnel de vento com um tubo de Pitot, utilizado para medir a velocidade $v$ do ar que escoa no túnel de vento. Para isso, a diferença de nível $h$ entre as colunas do líquido é registrada. Em um dia frio, o experimento foi realizado e foi obtido o valor de $10{,}00\\ \\mathrm{cm}$ para a diferença de nível $h$. Em um dia quente, o experimento foi repetido e foi obtido o valor de $10{,}05\\ \\mathrm{cm}$ para a diferença de nível $h$. Determine:\n\na) o valor do coeficiente de dilatação volumétrica do líquido no interior do tubo, sabendo que a variação de temperatura entre o dia quente e o dia frio foi de $25\\ \\mathrm{K}$;\n\nb) a velocidade do ar $v$.\n\n**Dados:**\n\n- a massa específica do líquido é $1.000$ vezes maior que a massa específica do ar no dia frio; e\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Considerações:**\n\n- a velocidade do ar no túnel de vento foi a mesma nos dois experimentos;\n- a massa específica do ar foi a mesma nos dois experimentos;\n- a aceleração da gravidade foi a mesma nos dois experimentos; e\n- despreze a dilatação térmica da estrutura do tubo de Pitot.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d02",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Cinemática escalar|Derivada",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": null,
+  "st": "Uma partícula carregada tem sua posição no sistema de eixos $XY$ regida pelas seguintes equações temporais, que expressam, em metros, as coordenadas $X$ e $Y$ da partícula em função do tempo $t$:\n\n$$X(t)=\\sqrt{1+\\cos^2(t)-\\mathrm{sen}^2(t)}$$\n\n$$Y(t)=\\sqrt{2+2\\,\\mathrm{sen}^2(t)}$$\n\nDetermine:\n\na) a equação de uma curva que contenha a trajetória da partícula;\n\nb) o comprimento da curva formada por todos os pontos por onde a partícula passa;\n\nc) o tempo mínimo gasto pela partícula para trafegar por todos os pontos da curva do item anterior;\n\nd) as coordenadas de dois pontos nos quais a velocidade da partícula é nula;\n\ne) o gráfico do módulo da força elétrica sofrida por uma segunda partícula de mesma carga, fixada na origem, em função do tempo;\n\nf) o gráfico da função $Q$ do vetor força magnética $F_m$ à qual estaria submetida a partícula, caso houvesse um campo magnético positivo e paralelo ao eixo $Z$, ortogonal ao plano $XY$, onde:\n\n$$Q(F_m)=\\begin{cases}1,\\ \\text{se } 0\\le \\text{fase de } F_m<\\frac{\\pi}{2}\\\\ 2,\\ \\text{se } \\frac{\\pi}{2}\\le \\text{fase de } F_m<\\pi\\\\ 3,\\ \\text{se } \\pi\\le \\text{fase de } F_m<\\frac{3\\pi}{2}\\\\ 4,\\ \\text{se } \\frac{3\\pi}{2}\\le \\text{fase de } F_m<2\\pi\\end{cases}$$\n\n**Dados:**\n\n- carga da partícula: $+4\\times10^{-4}\\ \\mathrm{C}$; e\n- constante de Coulomb: $9\\times10^{9}\\ \\mathrm{\\dfrac{Nm^2}{C^2}}$.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d03",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos",
+   "Acústica|Batimento",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2018/ime18-d03.png",
+  "st": "{{fig}}\n\nUm pêndulo balístico é formado por uma barra uniforme de massa $M$ e comprimento $d$. As duas hastes que suspendem a barra são idênticas, de comprimento $L$ e massa específica $\\mu$ constante.\n\na) Sabendo que um projétil de massa $m$ atinge a barra e ambos sobem de uma altura $h$, determine a velocidade do projétil;\n\nb) Após o pêndulo atingir o repouso, as hastes recebem petelecos simultaneamente em seus centros, passando a vibrar em suas frequências fundamentais, produzindo uma frequência de batimento $f_{\\mathrm{bat}}$. Determine a penetração horizontal $x$ do projétil na barra, em função das demais grandezas fornecidas.\n\n**Dado:**\n\n- aceleração da gravidade: $g$.\n\n**Consideração:**\n\n- a massa das hastes é desprezível em comparação com as massas da barra e a do projétil.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d04",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática escalar|Transmissão de Movimento",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2018/ime18-d04.png",
+  "st": "{{fig}}\n\nA figura acima mostra um dispositivo composto por um motor elétrico, cujo eixo se encontra ligado a uma polia ideal de raio $R$, solidária a uma segunda polia de raio $r$, sem deslizamento. Solidário ao segundo eixo há um disco rígido metálico de raio $r$. Em duas extremidades opostas deste disco, foram fixados dois pêndulos compostos idênticos, com fios ideais e esferas homogêneas, de massa $m$. Existe um fio extensível ligando as esferas inferiores, provendo uma força elástica $F_{\\text{elástica}}$ que as mantém na configuração mostrada na figura. Determine, em função de $g$, $m$, $r$ e $R$:\n\na) a velocidade angular $\\omega$ do motor elétrico;\n\nb) a força elástica $F_{\\text{elástica}}$ do fio extensível.\n\n**Dado:**\n\n- aceleração da gravidade: $g$.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d05",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Acústica|Doppler",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2018/ime18-d05.png",
+  "st": "{{fig}}\n\nComo mostra a figura, uma fonte sonora com uma frequência de $400\\ \\mathrm{Hz}$ é liberada em velocidade inicial nula, escorrega com atrito desprezível em um plano inclinado e passa a se mover em uma superfície horizontal, também com atrito desprezível. Diante do exposto, determine:\n\na) a altura inicial $h$ da fonte em relação à superfície horizontal, em função dos demais parâmetros;\n\nb) o tempo decorrido, em segundos, entre o instante em que a fonte é liberada e o instante em que a fonte passa pelo observador.\n\n**Dados:**\n\n- frequência ouvida pelo observador quando a fonte sonora passa por ele: $420\\ \\mathrm{Hz}$;\n- ângulo entre o plano inclinado e a superfície horizontal: $\\theta=30^\\circ$;\n- distância entre o observador e a base do plano inclinado: $d=4\\ \\mathrm{m}$;\n- velocidade do som: $340\\ \\mathrm{m/s}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- $\\sqrt{13}\\cong 3{,}6$; e\n- $\\sqrt{5}\\cong 2{,}2$.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d06",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Durante um turno de 8 horas, uma fábrica armazena $200\\ \\mathrm{kg}$ de um rejeito na fase vapor para que posteriormente seja liquefeito e estocado para descarte seguro. De modo a promover uma melhor eficiência energética da empresa, um inventor propõe o seguinte esquema: **a energia proveniente do processo de liquefação pode ser empregada em uma máquina térmica que opera em um ciclo termodinâmico de tal forma que uma bomba industrial de potência 6,4 HP seja acionada continuamente 8 horas por dia**. Por meio de uma análise termodinâmica, determine se a proposta do inventor é viável, tomando como base os dados abaixo.\n\n**Dados:**\n\n- calor latente do rejeito: $2.160\\ \\mathrm{\\dfrac{kJ}{kg}}$;\n- temperatura do rejeito antes de ser liquefeito: $127\\ ^\\circ\\mathrm{C}$;\n- temperatura do ambiente onde a máquina térmica opera: $27\\ ^\\circ\\mathrm{C}$;\n- rendimento da máquina térmica: $80\\%$ do máximo teórico;\n- perdas associadas ao processo de acionamento da bomba: $20\\%$; e\n- $1\\ \\mathrm{HP}=3/4\\ \\mathrm{kW}$.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d07",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Treliças|Treliça",
+   "Treliças|Cortar Barra"
+  ],
+  "fig": "figuras/ime-2018/ime18-d07.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma estrutura em equilíbrio formada por onze barras. Todas as barras têm peso desprezível. O apoio A impede deslocamentos nas direções horizontal e vertical, enquanto o apoio B somente impede deslocamentos na direção vertical. Nos pontos C e D há cargas concentradas verticais e no ponto F é aplicada uma carga horizontal. Determine os valores das forças, em kN, a que estão submetidas as barras BG e EG.\n\n**Dados:**\n\n- $\\sqrt{2}\\cong 1{,}4$; e\n- $\\sqrt{5}\\cong 2{,}2$.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d08",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Eletrodinâmica e associação de resistores|Associação Infinita",
+   "Eletrodinâmica e associação de resistores|Delta Estrela"
+  ],
+  "fig": "figuras/ime-2018/ime18-d08.png",
+  "st": "Determine a energia total armazenada pelos capacitores do circuito infinito da figura abaixo.\n\n{{fig}}\n\n**Dados:**\n\n- $R=3\\ \\Omega$\n- $U=8\\ \\mathrm{V}$\n- $C=1\\ \\mathrm{F}$",
+  "gab": null
+ },
+ {
+  "id": "ime18-d09",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Solenoide",
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2018/ime18-d09.png",
+  "st": "{{fig}}\n\nA Figura 1 mostra um material ferromagnético envolto por um solenóide, ao qual é aplicado o pulso de tensão senoidal de duração $T$, conforme mostrado na Figura 2. O pulso produz um aquecimento no material ferromagnético, cuja energia, em joules, é dada por:\n\n$$E=140\\left(\\frac{B_{max}}{T}\\right)^2$$\n\nonde:\n\n- energia de aquecimento: $E$;\n- duração do pulso de tensão senoidal aplicado ao solenóide: $T$;\n- densidade máxima do fluxo magnético: $B_{max}$.\n\nA energia proveniente do aquecimento do material ferromagnético é usada para aquecer $15\\ \\mathrm{L}$ de água de $20\\ ^\\circ\\mathrm{C}$ para $100\\ ^\\circ\\mathrm{C}$, sendo que o rendimento desse processo de transferência de calor é $90\\%$.\n\nDe acordo com os dados do problema, determine:\n\na) a densidade máxima do fluxo magnético $B_{max}$;\n\nb) a energia produzida no aquecimento do material ferromagnético $E$;\n\nc) a duração do pulso de tensão senoidal $T$.\n\n**Dados:**\n\n- comprimento do solenóide: $40\\ \\mathrm{cm}$;\n- número de espiras do solenóide: $2.000$ espiras;\n- calor específico da água: $1\\ \\mathrm{\\dfrac{cal}{g\\,^\\circ C}}$;\n- $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm{J}$; e\n- permeabilidade magnética do material ferromagnético: $20\\times10^{-7}\\ \\mathrm{\\dfrac{Wb}{A.m}}$.\n\n**Considerações:**\n\n- o comprimento do solenóide é consideravelmente maior que seu raio interno; e\n- despreze o efeito indutivo do solenóide.",
+  "gab": null
+ },
+ {
+  "id": "ime18-d10",
+  "prova": "IME",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": "figuras/ime-2018/ime18-d10.png",
+  "st": "{{fig}}\n\nA atmosfera densa de um planeta hipotético possui um índice de refração dependente das condições meteorológicas do local, tais como pressão, temperatura e umidade. Considere um modelo no qual a região da atmosfera é formada por $k+1$ camadas de índice de refração diferentes, $n_0, n_1, \\ldots, n_k$, de $1\\ \\mathrm{km}$ de altura cada, onde o índice de refração decai $10\\%$ a cada quilômetro de aumento na altitude. Considerando somente os efeitos da reflexão e da refração na atmosfera, se um raio luminoso, proveniente de um *laser* muito potente for disparado da superfície do planeta, formando um ângulo de $60^\\circ$ com a tangente à superfície, verifique se este raio alcançará o espaço, e, em caso negativo, determine qual será a altitude máxima alcançada pelo raio.\n\n**Dados:**\n\n- o planeta é esférico com raio $R_P=6.370\\ \\mathrm{km}$;\n- $\\log_{10}(9)=0{,}95$ e $\\log_{10}(2)=0{,}3$; e\n- $k=9$.",
+  "gab": null
+ }
+]

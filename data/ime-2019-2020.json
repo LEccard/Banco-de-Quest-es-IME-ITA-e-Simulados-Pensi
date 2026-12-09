@@ -1,0 +1,491 @@
+[
+ {
+  "id": "ime20-f16",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Uma fonte sonora de frequência $f_0$ é arremessada verticalmente para cima, com velocidade inicial $v_0$, de um ponto da superfície terrestre no qual a aceleração da gravidade é $g$.\n\n**Dados:**\n\n- aceleração da gravidade: $g=9{,}8\\ \\mathrm{m/s^2}$; e\n- velocidade inicial da fonte sonora: $v_0=98\\ \\mathrm{m/s}$.\n\n**Nota:** despreze a resistência do ar e a variação da aceleração da gravidade com a altitude.\n\nA frequência $f$ percebida $10$ segundos mais tarde por um observador estático situado no local do arremesso é tal que",
+  "alts": [
+   "$0<f<f_0$",
+   "$f=f_0$",
+   "$f_0<f<2f_0$",
+   "$f=2f_0$",
+   "$f>2f_0$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime20-f17",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "MHS|Massa Mola",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": "figuras/ime-2020/ime20-f17.png",
+  "st": "{{fig}}\n\nUm sistema mecânico, composto por um corpo de massa $M$ conectado a uma mola, está inicialmente em equilíbrio mecânico e em repouso sobre uma superfície horizontal sem atrito, conforme mostra a figura. Um projétil esférico de massa $m$ é disparado na direção horizontal contra a massa $M$, provocando um choque perfeitamente inelástico que inicia uma oscilação no sistema.\n\n**Dados:**\n\n- $M=10\\ \\mathrm{kg}$;\n- $m=2\\ \\mathrm{kg}$;\n- amplitude de oscilação do sistema $=0{,}4\\ \\mathrm{m}$; e\n- frequência angular $=2\\ \\mathrm{rad/s}$\n\nA velocidade do projétil antes do choque entre as massas $M$ e $m$, em $\\mathrm{m/s}$, é:",
+  "alts": [
+   "$0{,}8$",
+   "$1{,}6$",
+   "$2{,}4$",
+   "$4{,}8$",
+   "$9{,}6$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime20-f18",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Ondas 2|Polarização"
+  ],
+  "fig": "figuras/ime-2020/ime20-f18.png",
+  "st": "Um indivíduo instalou uma fonte de luz monocromática linearmente polarizada na roda do seu carro, irradiando em direção ortogonal à roda e paralela ao solo. O veículo está em movimento retilíneo em velocidade constante. Um detector linearmente polarizado desloca-se, acompanhando o eixo da roda, na mesma velocidade e sentido do carro. O gráfico da intensidade luminosa ($I_L$) captada pelo detector, em função do ângulo ($\\theta$), em graus, entre os planos de polarização da luz e do detector, é:\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f19",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ime-2020/ime20-f19.png",
+  "st": "{{fig}}\n\nEm um experimento, uma fonte laser emite um pulso luminoso instantâneo, que é refletido por um espelho plano ($M_R$), girando em velocidade angular constante $\\omega$. Um outro espelho fixo, côncavo e circular ($M_F$), encontra-se acima da fonte laser, ambos localizados a uma distância $L=3\\ \\mathrm{km}$ de $M_R$, conforme mostra a figura. O centro de curvatura (C) de $M_F$ localiza-se no ponto onde a luz do laser encontra $M_R$ e coincide com seu centro de rotação.\n\n**Dado:**\n\n- velocidade da luz: $c=3\\times10^8\\ \\mathrm{m/s}$.\n\n**Observações:**\n\n- a posição de $M_R$ e $M_F$ são tais que o feixe consegue chegar a $M_F$, pelo menos, duas vezes; e\n- despreze o comprimento da fonte laser.\n\nPara que o pulso luminoso seja refletido em $M_F$ pela 2ª vez, a um comprimento de arco $\\Delta s=30\\ \\mathrm{cm}$ do 1º ponto de reflexão, o valor de $\\omega$, em $\\mathrm{rad/s}$, é:",
+  "alts": [
+   "$1{,}25$",
+   "$2{,}50$",
+   "$3{,}33$",
+   "$5{,}00$",
+   "$10{,}00$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f20",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2020/ime20-f20.png",
+  "st": "{{fig}}\n\nUma barra de metal de massa $M$ uniformemente distribuída e seção reta quadrada de lado $L$ encontra-se totalmente submersa e sustentada pela estrutura na figura, composta por uma haste e por fios inextensíveis com massas desprezíveis. Em determinado instante, a haste começa a ser puxada lentamente pelo fio central em D, de modo que a barra começa a emergir. Esse movimento durou até que apenas $25\\%$ da barra estivesse imersa, momento em que ocorreu o rompimento do fio AB.\n\n**Dados:**\n\n- comprimento da barra: $h$;\n- aceleração da gravidade: $g$; e\n- massa específica da água: $\\mu$.\n\nA força de tração que leva à ruptura do fio AB é:",
+  "alts": [
+   "$\\sqrt{3}(2M-\\mu hL^2)g/6$",
+   "$\\sqrt{3}(4M-\\mu hL^2)g/12$",
+   "$\\sqrt{3}(4M-\\mu hL^2)g/6$",
+   "$\\sqrt{3}(2M-\\mu hL^2)g/3$",
+   "$\\sqrt{3}(8M-\\mu hL^2)g/6$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f21",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Cinemática escalar|MRU e MUV",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ime-2020/ime20-f21.png",
+  "st": "{{fig}}\n\nA figura acima mostra a energia cinética de um atleta de $60\\ \\mathrm{kg}$, durante uma corrida de $2700\\ \\mathrm{m}$, em função da distância percorrida. O tempo gasto para o atleta completar a corrida foi de:",
+  "alts": [
+   "09 min e 00 s",
+   "08 min e 10 s",
+   "08 min e 20 s",
+   "08 min e 34 s",
+   "08 min e 50 s"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime20-f22",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Esfera Isolante",
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ime-2020/ime20-f22.png",
+  "st": "{{fig}}\n\nUma partícula com carga positiva viaja em velocidade constante até aproximar-se de uma esfera oca com carga negativa uniformemente distribuída em sua casca. Ao encontrar a esfera, a partícula entra em seu interior por um pequeno furo, passa pelo centro e deixa a esfera por um segundo furo, prosseguindo o movimento. Bem distante da esfera, a partícula se aproxima de uma placa metálica plana de grande dimensão, com carga negativa uniformemente distribuída pela placa, conforme esquema da figura.\n\n**Observações:**\n\n- a carga da partícula não redistribui a carga da casca esférica e nem da placa plana; e\n- a distribuição das cargas da casca esférica e da placa plana não interferem entre si.\n\nO gráfico que melhor exprime a velocidade da partícula em função de sua posição é (alternativas na parte de baixo da figura):",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f23",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/ime-2020/ime20-f23.png",
+  "st": "{{fig}}\n\nUma fonte luminosa A emite uma luz com comprimento de onda $\\lambda=500\\ \\mathrm{nm}$, no vácuo, na direção de um anteparo localizado em C. Em frente ao espelho localizado em B, encontra-se a película $P_1$ com índice de refração $n_1=1{,}25$ e, em frente ao espelho localizado em D, encontra-se uma película $P_2$ com índice de refração $n_2$.\n\n**Observações:**\n\n- os espelhos equidistam do centro do anteparo C;\n- após ser emitido do ponto A, o feixe de luz reflete em direção a B e refrata em direção a D;\n- após refletir em B, o feixe refrata diretamente em direção a E; e\n- após refletir em D, o feixe volta a refletir totalmente em C em direção a E.\n\nO menor índice de refração $n_2$ para que ocorra interferência totalmente destrutiva para um observador localizado em E, é",
+  "alts": [
+   "$1{,}00$",
+   "$1{,}05$",
+   "$1{,}15$",
+   "$1{,}20$",
+   "$1{,}25$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f24",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": null,
+  "st": "Duas partículas com cargas elétricas $q_1$ e $q_2$ movem-se no plano $xy$ e suas posições em função do tempo $t$ são dadas pelos pares ordenados $p_1(t)=[x_1(t),y_1(t)]$ e $p_2(t)=[x_2(t),y_2(t)]$, respectivamente.\n\n**Dados:**\n\n- constante de Coulomb: $k=9{,}0\\times10^9$;\n- cargas elétricas: $q_1=2{,}0\\times10^{-6}$ e $q_2=2{,}5\\times10^{-6}$; e\n- posições das partículas: $p_1(t)=\\left(\\dfrac{5}{\\sqrt{t}},\\dfrac{1}{\\sqrt{t}}-1\\right)$, $p_2(t)=\\left(\\dfrac{1}{\\sqrt{t}},\\dfrac{4}{\\sqrt{t}}-1\\right)$\n\nConsiderando todas as grandezas dadas no Sistema Internacional de Unidades, o módulo da componente $y$ do impulso da força que uma partícula exerce sobre a outra no intervalo de tempo de $1{,}0$ a $6{,}0$ é:",
+  "alts": [
+   "$13{,}5\\times10^{-3}$",
+   "$18{,}9\\times10^{-3}$",
+   "$25{,}2\\times10^{-3}$",
+   "$31{,}5\\times10^{-3}$",
+   "$37{,}8\\times10^{-3}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f25",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": null,
+  "st": "Um escritório de patentes analisa as afirmativas de um inventor que deseja obter os direitos sobre três máquinas térmicas reais que trabalham em um ciclo termodinâmico. Os dados sobre o calor rejeitado para a fonte fria e o trabalho produzido pela máquina térmica – ambos expressos em Joules – encontram-se na tabela abaixo.\n\n| Máquina Térmica | Calor Rejeitado [J] | Trabalho Produzido [J] |\n|---|---|---|\n| A | 40 | 60 |\n| B | 15 | 30 |\n| C | 8 | 12 |\n\nAs afirmativas do inventor são:\n\n**Afirmativa 1:** O rendimento das máquinas A e C são os mesmos para quaisquer temperaturas de fonte quente e de fonte fria.\n\n**Afirmativa 2:** As máquinas A, B e C obedecem à Segunda Lei da Termodinâmica.\n\n**Afirmativa 3:** Se o calor rejeitado nas três situações acima for dobrado e se for mantida a mesma produção de trabalho, a máquina B apresentará rendimento superior aos das máquinas A e C, supondo atendidos os princípios da termodinâmica.\n\nTomando sempre as temperaturas dos reservatórios das fontes quente e fria das máquinas como $900\\ \\mathrm{K}$ e $300\\ \\mathrm{K}$, está(ão) correta(s) a(s) afirmativa(s):",
+  "alts": [
+   "1, apenas.",
+   "2, apenas.",
+   "1, 2 e 3.",
+   "1 e 3, apenas.",
+   "2 e 3, apenas."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime20-f26",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "MHS|Pêndulo",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ime-2020/ime20-f26.png",
+  "st": "{{fig}}\n\n**Obs:** as dimensões do corpo preso ao pêndulo são desprezíveis em relação ao seu comprimento.\n\nUm foguete desloca-se com aceleração constante $a$, que forma um ângulo $\\alpha$ com a vertical, como mostra a figura, em uma região cujo campo gravitacional local é $g$. No interior do foguete há um pêndulo simples de comprimento $L$. Na condição de equilíbrio, o período $\\tau$ do pêndulo para oscilações de pequenas amplitudes é:",
+  "alts": [
+   "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2+2ag\\,\\mathrm{sen}\\alpha}}}$",
+   "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2-2ag\\cos\\alpha}}}$",
+   "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2-ag\\,\\mathrm{sen}\\alpha}}}$",
+   "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2+ag\\cos\\alpha}}}$",
+   "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2+2ag\\cos\\alpha}}}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime20-f27",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2020/ime20-f27.png",
+  "st": "{{fig}}\n\nUm feixe de luz hipotético, mostrado na figura acima, propaga-se ao longo do plano $xy$ em um meio não homogêneo, cujo índice de refração é função da coordenada $y$ ($n=n(y)$). Considerando que o feixe tangencia o eixo $x$ no ponto $(0,0)$, onde $n(0)=n_o$. Sabendo que a velocidade da luz no vácuo é $c$, o valor máximo absoluto possível da componente $y$ para a velocidade do feixe passível de ser atingida é:",
+  "alts": [
+   "$\\dfrac{c}{2n_o^2}$",
+   "$\\dfrac{c}{2n_o}$",
+   "$\\dfrac{c}{4n_o^2}$",
+   "$\\dfrac{c}{n_o}$",
+   "$\\dfrac{c}{4n_o}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f28",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Capacitores|Energia Armazenada"
+  ],
+  "fig": "figuras/ime-2020/ime20-f28.png",
+  "st": "{{fig}}\n\nUm capacitor previamente carregado com energia de $4{,}5\\ \\mathrm{J}$ foi inserido no circuito, resultando na configuração mostrada na figura acima. No instante $t=0$, a chave S é fechada e começa a circular no circuito a corrente $i(t)$, com $i(0)>2\\ \\mathrm{A}$.\n\nDiante do exposto, ao ser alcançado o regime permanente, ou seja $i(t\\to\\infty)=0$, o módulo da variação de tensão, em volts, entre os terminais capacitor desde o instante $t=0$ é:",
+  "alts": [
+   "$0$",
+   "$2$",
+   "$3$",
+   "$5$",
+   "$8$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime20-f29",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2020/ime20-f29.png",
+  "st": "{{fig}}\n\nUma partícula de massa $m$ e carga elétrica $+q$ percorre a trajetória tracejada na figura em velocidade constante $v$. No instante em que a partícula alcança o ponto A, surge um campo magnético uniforme com intensidade constante $B$, emergindo do plano do papel. A intensidade do campo magnético $B$ para que a partícula alcance o ponto D na continuação de sua trajetória é:",
+  "alts": [
+   "$\\dfrac{(x^2+y^2)mv}{2xq}$",
+   "$\\dfrac{2ymv}{(x^2+y^2)q}$",
+   "$\\dfrac{2xmv}{(x^2+y^2)q}$",
+   "$\\dfrac{2xq}{(x^2+y^2)mv}$",
+   "$\\dfrac{(x^2+y^2)mv}{2yq}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime20-f30",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ime-2020/ime20-f30.png",
+  "st": "{{fig}}\n\nUma partícula emite um feixe laser horizontal de encontro a uma lente convergente de distância focal $f$. Após ser desviado, o feixe atinge um anteparo localizado depois do foco da lente. Sabendo que a partícula, a lente e o anteparo estão em movimento em velocidade escalar $v$ nos respectivos sentidos indicados na figura, a aceleração do ponto de impacto do feixe, no referencial do anteparo, é:",
+  "alts": [
+   "$v^2/4f$",
+   "$v^2/3f$",
+   "$v^2/2f$",
+   "$2v^2/f$",
+   "$4v^2/f$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime20-d01",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Ondas 2|Fenda Única",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": "figuras/ime-2020/ime20-d01.png",
+  "st": "{{fig}}\n\nA figura mostra um sistema usado em um laboratório de física para demonstrar a difração de luz por uma fenda. A luz de um laser de comprimento de onda $\\lambda$ passa por uma fenda de largura $d$, formada pelo espaço entre as extremidades de duas barras de comprimento $L$. A outra extremidade de cada barra é mantida fixa. Depois de passar pela fenda, a luz incide em uma tela distante, na qual é observado um padrão de difração formado por regiões claras e escuras.\n\na) Dado que na tela são observados exatamente 3 mínimos de intensidade luminosa em cada lado do máximo central de intensidade, determine o intervalo de valores da largura $d$ da fenda que são compatíveis com essa observação.\n\nb) A temperatura do laboratório normalmente é mantida em $24{,}0\\ ^\\circ\\mathrm{C}$ por um aparelho de ar condicionado. Em um dia no qual o experimento foi realizado com o aparelho de ar condicionado desligado, observou-se na tela apenas 1 mínimo de intensidade luminosa em cada lado do máximo central de intensidade, o que foi atribuído à dilatação térmica das barras. Sabendo que o coeficiente de dilatação linear das barras é $\\alpha$, determine o intervalo de temperaturas do laboratório, no dia em que o aparelho de ar condicionado foi desligado, que são compatíveis com essa observação.\n\n**Dados:**\n\n- comprimento de onda do laser: $\\lambda=532\\ \\mathrm{nm}$;\n- comprimento de cada barra a $24{,}0\\ ^\\circ\\mathrm{C}$: $L=50\\ \\mathrm{cm}$;\n- coeficiente de dilatação linear de cada barra: $\\alpha=10^{-7}\\ ^\\circ\\mathrm{C^{-1}}$.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d02",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Um produtor rural constata que suas despesas mensais de eletricidade estão altas e decide contratar um pesquisador para que ele especifique formas alternativas de acionamento simultâneo de duas bombas empregadas para irrigação de suas lavouras. O pesquisador constata que, na fazenda, existe uma máquina refrigeradora que opera em um ciclo termodinâmico, bem como outro dispositivo que atua como um ciclo motor e propõe a solução descrita a seguir:\n\n\"**A potência disponibilizada pelo ciclo motor deverá ser integralmente utilizada para o acionamento da máquina refrigeradora e a energia rejeitada para o ambiente de ambos os dispositivos – de acordo com os seus cálculos – é mais do que suficiente para o acionamento simultâneo das duas bombas.**\"\n\nDe acordo com os dados abaixo, determine se a solução encaminhada pelo pesquisador é viável, com base em uma análise termodinâmica da proposição.\n\n**Dados:**\n\n- temperatura do ambiente: $27\\ ^\\circ\\mathrm{C}$;\n- temperatura no interior da máquina refrigeradora: $-\\frac{19}{3}\\ ^\\circ\\mathrm{C}$;\n- temperatura da fonte térmica referente ao ciclo motor: $927\\ ^\\circ\\mathrm{C}$;\n- potência de cada bomba empregada na irrigação: $5\\ \\mathrm{HP}$;\n- estimativa da taxa de energia recebida pelo motor térmico: $80\\ \\mathrm{kJ/min}$;\n- $1\\ \\mathrm{HP}=\\frac{3}{4}\\ \\mathrm{kW}$.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d03",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "MHS|MHS Genérico",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/ime-2020/ime20-d03.png",
+  "st": "{{fig}}\n\nUma partícula, inicialmente em repouso sobre o plano horizontal XY, está presa a duas molas idênticas, cada uma solidária em sua outra extremidade a um cursor que pode movimentar-se sobre seu respectivo eixo, como mostrado na figura. As molas são rígidas o suficiente para se deflexionarem apenas nas direções ortogonais de seus respectivos eixos aos quais estão presas. No instante $t=0$, a partícula é puxada para o ponto de coordenadas $\\left(\\frac{11}{10}L,\\frac{12}{10}L\\right)$ e é lançada com velocidade inicial $\\left(\\frac{\\sqrt{3}}{10}\\omega L,0\\right)$.\n\nDetermine:\n\na) as equações das componentes de posição, velocidade e aceleração da partícula nos eixos X e Y, em função do tempo;\n\nb) a área no interior da trajetória percorrida pela partícula durante o movimento.\n\n**Dados:**\n\n- massa da partícula: $m$;\n- constante elástica das molas: $k$;\n- $\\omega=\\sqrt{\\frac{k}{m}}$;\n- comprimento das molas não flexionadas: $L$.\n\n**Observações:**\n\n- o plano XY é totalmente liso;\n- não há influência da gravidade no movimento da partícula;\n- os cursores deslizam sem atrito pelos eixos;\n- as coordenadas X e Y da partícula são sempre positivas.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d04",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Termodinâmica|Transformações no PxV",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ime-2020/ime20-d04.png",
+  "st": "{{fig}}\n\nUm tubo rígido aberto nas extremidades, com seção reta de área constante, é preenchido com um fluido de massa específica $\\mu_1$ até alcançar a altura $h_1$. O tubo é lacrado em uma das extremidades, conforme ilustra a Figura 1, imediatamente acima de uma válvula, que se encontra fechada, de modo que a coluna de ar também tenha altura $h_1$ e esteja com a mesma pressão atmosférica externa. A haste da válvula mantém presa uma esfera que se ajusta bem ao duto de saída, com seção reta $S_d$ circular. Um segundo fluido, de massa específica $\\mu_2<\\mu_1$, é lentamente colocado na extremidade aberta até formar uma coluna de altura $h_2$, conforme mostra a Figura 2. Em determinado instante, a válvula é subitamente aberta, liberando a esfera, que é impulsionada pelo ar comprimido por um breve intervalo de tempo $\\Delta t$, até atingir o ponto P. A esfera percorre o trajeto dentro do duto até alcançar uma mola, de constante elástica $k$, que se deforma $\\Delta x$. Com relação à situação apresentada, determine:\n\na) a pressão da coluna confinada de ar, em $\\mathrm{N/m^2}$, supondo a temperatura constante, após a inserção do segundo fluido e antes da abertura da válvula.\n\nb) a força de atrito média a partir do ponto P, em $\\mathrm{N}$, que age na esfera em sua trajetória até alcançar a mola.\n\n**Observações:**\n\n- considere constante a pressão que impulsiona a esfera durante seu movimento até o ponto P;\n- após o ponto P, o interior do duto encontra-se à pressão atmosférica;\n- não há força de atrito durante a compressão da mola;\n- não há atrito no movimento da esfera entre a válvula e o ponto P.\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- alturas: $h_1=1\\ \\mathrm{m}$; $h_2=1{,}75\\ \\mathrm{m}$; e $h_3=4\\ \\mathrm{m}$;\n- ângulo $\\alpha=30^\\circ$;\n- área da seção reta do duto: $S_d=1\\ \\mathrm{cm^2}$;\n- constante elástica da mola: $k=2.000\\ \\mathrm{N/m}$;\n- deformação máxima da mola: $\\Delta x=2{,}5\\ \\mathrm{cm}$;\n- distância $d_1=1\\ \\mathrm{m}$;\n- intervalo de tempo que a esfera é impulsionada: $\\Delta t=0{,}1\\ \\mathrm{s}$;\n- massa da esfera: $m=50\\ \\mathrm{g}$;\n- massas específicas: $\\mu_1=2.500\\ \\mathrm{kg/m^3}$; e $\\mu_2=2.000\\ \\mathrm{kg/m^3}$;\n- pressão atmosférica local: $P_a=10^5\\ \\mathrm{N/m^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d05",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2020/ime20-d05.png",
+  "st": "{{fig}}\n\nUma partícula de massa $m$ e carga elétrica positiva $+q$ é lançada obliquamente com inclinação $\\alpha$ em $t=0$, no plano $z=z_0$, a uma velocidade inicial $v_0$ a partir da altura $y=h_0$, conforme ilustra a figura. Em determinado instante de sua trajetória, a partícula é submetida a um campo magnético uniforme $\\vec{B}=(0,B,0)$, cuja intensidade varia ao longo do tempo de acordo com o gráfico. Sabendo que $t_f$ representa o instante em que a partícula encerra seu movimento no ponto D de coordenadas $(x_D,0,0)$, ao atingir o plano $xz$; que A e C designam as posições da partícula, respectivamente, em $t=t_f-5\\ \\mathrm{s}$ e $t=t_f-2\\ \\mathrm{s}$; e que a resistência do ar pode ser desprezada, responda o que se pede:\n\na) faça um esboço do gráfico da altura $y$ da partícula *versus* o tempo $t$, desde seu lançamento até alcançar o ponto D, explicitando a altura máxima alcançada, a do ponto A e a do ponto C, com os correspondentes tempos; e\n\nb) determine as coordenadas $x_C$ e $z_C$ do ponto C.\n\n**Dados:**\n\n- plano de lançamento da partícula $z=z_0=\\dfrac{225\\sqrt{3}}{\\pi}\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- velocidade inicial: $v_0=100\\ \\mathrm{m/s}$;\n- ângulo de lançamento da partícula: $\\alpha=30^\\circ$;\n- altura inicial da partícula: $h_0=280\\ \\mathrm{m}$.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d06",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Ondas 1|Refração"
+  ],
+  "fig": null,
+  "st": "Um feixe de luz monocromática de seção reta de área $A$ vindo de um meio com índice de refração $n_1=2$ incide na superfície de separação entre dois meios. O ângulo de incidência é igual a $\\theta_1=45^\\circ$ em relação à normal de separação com o outro meio, cujo índice de refração é $n_2$. O feixe incidente separa-se em feixe refletido e feixe transmitido (refratado). Calcule o valor numérico do índice de refração $n_2$.\n\n**Dados:**\n\n- as intensidades dos feixes incidente, refletido e transmitido são iguais a $I_i=1$; $I_r=1/3$ e $I_t=\\sqrt{2/3}$, respectivamente.\n\n**Observação:**\n\n- despreze a energia absorvida.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d07",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Acústica|Doppler",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": "figuras/ime-2020/ime20-d07.png",
+  "st": "{{fig}}\n\nUm recipiente de vidro contendo gás tem uma lente convergente e uma fonte sonora presas a um suporte (A) que desliza no trilho (B) a velocidade constante. Um feixe laser (C), que ilumina o objeto (D), forma imagens reais nítidas por duas vezes em (E), separadas por uma diferença de tempo $\\Delta t$, sendo que, entre a formação dessas duas imagens, chegam $n$ bips (pulsos sonoros de mesma duração) no detector (F) e $n-1$ bips são emitidos pela fonte sonora. Considerando que o comprimento do recipiente é $L$ e a distância focal da lente é $f$, determine a velocidade do som no gás.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d08",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ime-2020/ime20-d08.png",
+  "st": "{{fig}}\n\nA figura apresenta três esferas de cargas positivas $Q$ fixas nos vértices de um triângulo equilátero ABC de centro O e localizado no plano horizontal. Um corpo de massa $m$, posicionado no ponto D em $t=0$, tem a ele grudadas milhares de micropartículas de cargas positivas e massas desprezíveis. O corpo sofre uma queda vertical até o ponto O. No intervalo $0\\le t<5/3\\ \\mathrm{s}$, diversas micropartículas vão se soltando gradativamente do corpo, de modo que sua velocidade permanece constante. O restante das micropartículas desprende-se totalmente em $t=5/3\\ \\mathrm{s}$, exatamente no ponto E, no qual o ângulo entre os segmentos AO e AE é de $30^\\circ$. O corpo continua em movimento até atingir o plano ABC no ponto O em $t=8/3\\ \\mathrm{s}$.\n\nDetermine:\n\na) a velocidade do corpo no intervalo $0\\le t<5/3\\ \\mathrm{s}$;\n\nb) a altura inicial do corpo (comprimento DO) em $t=0$;\n\nc) a carga do corpo imediatamente antes do instante $t=5/3\\ \\mathrm{s}$, quando o restante das micropartículas se desprendeu;\n\nd) a carga inicial do corpo em $t=0$.\n\n**Observações:**\n\n- considere a massa do corpo constante;\n- despreze as dimensões do corpo;\n- ao se desprenderem, as cargas das micropartículas não influenciam no movimento do corpo.\n\n**Dados:**\n\n- massa do corpo: $m=2{,}7\\ \\mathrm{kg}$;\n- cargas fixas nos vértices do triângulo: $Q=10^{-4}\\ \\mathrm{C}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- constante dielétrica do meio: $k=9\\times10^9\\ \\mathrm{N\\,m^2/C^2}$;\n- comprimentos dos lados do triângulo: $L=24\\ \\mathrm{m}$.",
+  "gab": null
+ },
+ {
+  "id": "ime20-d09",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Rendimento",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ime-2020/ime20-d09.png",
+  "st": "{{fig}}\n\nA figura mostra o diagrama esquemático de um conversor eletromecânico que transforma a energia elétrica de entrada, fornecida pela fonte $V_T$, em energia mecânica na saída, utilizada para acionar o eixo do rotor. Nesse conversor, toda a potência dissipada no resistor $R_2$ é transformada em potência mecânica empregada para acionar o eixo. Sabendo que a velocidade angular do eixo é $1800\\ \\mathrm{rpm}$, pede-se:\n\na) o torque no eixo do conversor, considerando que os reostatos $R_1$ e $R_C$ estão ajustados em $1\\ \\Omega$ e em $50\\ \\Omega$, respectivamente;\n\nb) a nova velocidade de rotação do eixo, em rpm, se o reostato $R_1$ for ajustado para $2\\ \\Omega$ e $R_C$ continuar ajustado em $50\\ \\Omega$, sabendo que o torque no eixo do motor é proporcional ao produto das correntes $I_c$ e $I_p$;\n\nc) o que deve ser feito para que o torque desenvolvido pelo eixo, com $R_1$ ajustado em $2\\ \\Omega$, volte a ser o mesmo das condições de funcionamento do item (a).\n\nd) o rendimento do sistema para as mesmas condições de funcionamento do item (c).",
+  "gab": null
+ },
+ {
+  "id": "ime20-d10",
+  "prova": "IME",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2020/ime20-d10.png",
+  "st": "{{fig}}\n\nUm profissional de iluminação deseja projetar um sistema de feixe de luz capaz de iluminar o fundo reflexível de uma piscina e o gramado posicionado logo após o lado A. Sua ideia é submergir parcialmente um bloco maciço em formato de paralelepípedo reto, com uma fonte luminosa presa em sua base submersa $B_1$, que emite um feixe de luz que percorre a trajetória mostrada na figura. O bloco é fixado por dois cabos horizontais presos a sua base não submersa $B_2$ e ortogonais ao lado A da piscina, sendo um deles amarrado, por meio de roldanas, na tampa articulada do compartimento onde é guardado o material de limpeza da piscina e o outro, na árvore. Considere que a piscina esteja completamente cheia com água e que a tração aplicada nos cabos seja metade do seu valor máximo para ruptura, especificado pelo fabricante. Calcule:\n\na) a altura $L$ do bloco;\n\nb) a distância $d$ em que o bloco deve ser posicionado, em relação ao lado A da piscina.\n\n**Dados:**\n\n- profundidade da piscina: $3\\ \\mathrm{m}$;\n- índice de refração do ar: $1$;\n- índice de refração da água da piscina: $5/3$;\n- massa específica da água: $1\\ \\mathrm{g/cm^3}$;\n- massa específica do material do bloco: $0{,}5\\ \\mathrm{g/cm^3}$;\n- comprimento $t$ da tampa: $1\\ \\mathrm{m}$;\n- massa da tampa: $8\\ \\mathrm{kg}$;\n- tração máxima até a ruptura nos cabos: $30\\ \\mathrm{N}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\n**Observações:**\n\n- despreze o atrito e as dimensões das quatro roldanas;\n- considere a árvore uma estrutura rígida;\n- as roldanas estão fixas.",
+  "gab": null
+ }
+]
