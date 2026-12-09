@@ -1,0 +1,584 @@
+[
+ {
+  "id": "ita18-f01",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "Considere uma estrela de neutrons com densidade média de $5\\times10^{14}\\ \\mathrm{g/cm^3}$, sendo que sua frequência de vibração radial $\\nu$ é função do seu raio $R$, de sua massa $m$ e da constante da gravitação universal $G$. Sabe-se que $\\nu$ é dada por uma expressão monomial, em que a constante adimensional de proporcionalidade vale aproximadamente 1. Então o valor de $\\nu$ é da ordem de",
+  "alts": [
+   "$10^{-2}$ Hz.",
+   "$10^{-1}$ Hz.",
+   "$10^{0}$ Hz.",
+   "$10^{2}$ Hz.",
+   "$10^{4}$ Hz."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita18-f02",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ita-2018/ita18-f02.png",
+  "st": "{{fig}}\n\nNuma quadra de volei de 18 m de comprimento, com rede de 2,24 m de altura, uma atleta solitária faz um saque com a bola bem em cima da linha de fundo, a 3,0 m de altura, num ângulo $\\theta$ de $15^\\circ$ com a horizontal, conforme a figura, com trajetória num plano perpendicular à rede. Desprezando o atrito, pode-se dizer que, com 12 m/s de velocidade inicial, a bola",
+  "alts": [
+   "bate na rede.",
+   "passa tangenciando a rede.",
+   "passa a rede e cai antes da linha de fundo.",
+   "passa a rede e cai na linha de fundo.",
+   "passa a rede e cai fora da quadra."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita18-f03",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2018/ita18-f03.png",
+  "st": "{{fig}}\n\nSobre uma prancha horizontal de massa desprezível e apoiada no centro, dois discos, de massas $m_A$ e $m_B$, respectivamente, rolam com as respectivas velocidades $v_A$ e $v_B$, constantes, em direção ao centro, do qual distam $L_A$ e $L_B$, conforme a figura. Com o sistema em equilíbrio antes que os discos colidam, a razão $v_A/v_B$ é dada por",
+  "alts": [
+   "1.",
+   "$m_A/m_B$.",
+   "$m_B/m_A$.",
+   "$L_Am_A/L_Bm_B$.",
+   "$L_Bm_B/L_Am_A$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita18-f04",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ita-2018/ita18-f04.png",
+  "st": "{{fig}}\n\nUma haste vertical de comprimento $L$, sem peso, é presa a uma articulação $T$ e dispõe em sua extremidade de uma pequena massa $m$ que, conforme a figura, toca levemente a quina de um bloco de massa $M$. Após uma pequena perturbação, o sistema movimenta-se para a direita. A massa $m$ perde o contato com $M$ no momento em que a haste perfaz um ângulo de $\\pi/6$ rad com a horizontal. Desconsiderando atritos, assinale a velocidade final do bloco.",
+  "alts": [
+   "$\\sqrt{\\dfrac{mgL}{M}}$",
+   "$\\sqrt{\\dfrac{mgL}{M+4m}}$",
+   "$\\sqrt{\\dfrac{mgL}{M+4m/3}}$",
+   "$\\sqrt{\\dfrac{2mgL}{M}}$",
+   "$\\sqrt{gL}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita18-f05",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Acústica|Doppler"
+  ],
+  "fig": null,
+  "st": "Em queixa à polícia, um músico depõe ter sido quase atropelado por um carro, tendo distinguido o som em Mi da buzina na aproximação do carro e em Ré, no seu afastamento. Então, com base no fato de ser de 10/9 a relação das frequências $\\nu_{\\mathrm{Mi}}/\\nu_{\\mathrm{Ré}}$, a perícia técnica conclui que a velocidade do carro, em km/h, deve ter sido aproximadamente de",
+  "alts": [
+   "64.",
+   "71.",
+   "83.",
+   "102.",
+   "130."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita18-f06",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Hidrodinâmica|Bernoulli",
+   "Hidrodinâmica|Continuidade"
+  ],
+  "fig": "figuras/ita-2018/ita18-f06.png",
+  "st": "{{fig}}\n\nNa figura, o tanque em forma de tronco de cone, com 10,0 cm de raio da base, contém água até o nível de altura $h=500\\ \\mathrm{cm}$, com 100 cm de raio da superfície livre. Removendo-se a tampa da base, a água começa a escoar e, nesse instante, a pressão no nível a 15,0 cm de altura é de",
+  "alts": [
+   "100 kPa.",
+   "102 kPa.",
+   "129 kPa.",
+   "149 kPa.",
+   "150 kPa."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita18-f07",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": null,
+  "st": "A partir de um mesmo ponto a uma certa altura do solo, uma partícula é lançada sequencialmente em três condições diferentes, mas sempre com a mesma velocidade inicial horizontal $\\boldsymbol{v}_0$. O primeiro lançamento é feito no vácuo e o segundo, na atmosfera com ar em repouso. O terceiro é feito na atmosfera com ar em movimento cuja velocidade em relação ao solo é igual em módulo, direção e sentido à velocidade $\\boldsymbol{v}_0$. Para os três lançamentos, designando-se respectivamente de $t_1$, $t_2$ e $t_3$ os tempos de queda da partícula e de $v_1$, $v_2$ e $v_3$ os módulos de suas respectivas velocidades ao atingir o solo, assinale a alternativa correta.",
+  "alts": [
+   "$t_1<t_3<t_2$; $v_1>v_3>v_2$",
+   "$t_1<t_2=t_3$; $v_1>v_3>v_2$",
+   "$t_1=t_3<t_2$; $v_1=v_3>v_2$",
+   "$t_1<t_2<t_3$; $v_1=v_3>v_2$",
+   "$t_1<t_2=t_3$; $v_1>v_2=v_3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita18-f08",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ita-2018/ita18-f08.png",
+  "st": "Os pontos no gráfico indicam a velocidade instantânea, quilômetro a quilômetro, de um carro em movimento retilíneo. Por sua vez, o computador de bordo do carro calcula a velocidade média dos últimos 9 km por ele percorridos. Então, a curva que melhor representa a velocidade média indicada no computador de bordo entre os quilômetros 11 e 20 é\n\n{{fig}}",
+  "alts": [
+   "a tracejada que termina acima de 50 km/h.",
+   "a cheia que termina acima de 50 km/h.",
+   "a tracejada que termina abaixo de 50 km/h.",
+   "a pontilhada.",
+   "a cheia que termina abaixo de 50 km/h."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita18-f09",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Uma massa $m$ de carga $q$ gira em órbita circular de raio $R$ e período $T$ no plano equatorial de um ímã. Nesse plano, a uma distância $r$ do ímã, a intensidade do campo magnético é $B(r)=\\mu/r^3$, em que $\\mu$ é uma constante. Se fosse de $4R$ o raio dessa órbita, o período seria de",
+  "alts": [
+   "$T/2$.",
+   "$2T$.",
+   "$8T$.",
+   "$32T$.",
+   "$64T$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita18-f10",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2018/ita18-f10.png",
+  "st": "{{fig}}\n\nUm tubo fino de massa 1225 g e raio $r=10{,}0\\ \\mathrm{cm}$ encontra-se inicialmente em repouso sobre um plano horizontal sem atrito. A partir do ponto mais alto, um corpo de massa 71,0 g com velocidade inicial zero desliza sem atrito pelo interior do tubo no sentido anti-horário, conforme a figura. Então, quando na posição mais baixa, o corpo terá uma velocidade relativa ao tubo, em cm/s, igual a",
+  "alts": [
+   "-11,3.",
+   "-206.",
+   "11,3.",
+   "206.",
+   "194."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita18-f11",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": null,
+  "st": "Num plano horizontal liso, presas cada qual a uma corda de massa desprezível, as massas $m_1$ e $m_2$ giram em órbitas circulares de mesma frequência angular uniforme, respectivamente com raios $r_1$ e $r_2=r_1/2$. Em certo instante essas massas colidem-se frontal e elasticamente e cada qual volta a perfazer um movimento circular uniforme. Sendo iguais os módulos das velocidades de $m_1$ e $m_2$ após o choque, assinale a relação $m_2/m_1$.",
+  "alts": [
+   "1",
+   "3/2",
+   "4/3",
+   "5/4",
+   "7/5"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita18-f12",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ita-2018/ita18-f12.png",
+  "st": "{{fig}}\n\nConsidere quatro cargas fixadas sobre o eixo $x$ orientado para a direita. Duas delas, $-q_1$ e $+q_1$, separadas por uma distância $a_1$, formam o sistema 1 e as outras duas, $-q_2$ e $+q_2$, separadas por uma distância $a_2$, formam o sistema 2. Considerando que ambos os sistemas estão separados por uma distância $r$ muito maior que $a_1$ e $a_2$, conforme a figura, e que $(1+z)^{-2}\\simeq1-2z+3z^2$ para $z\\ll1$, a força exercida pelo sistema 1 sobre o sistema 2 é",
+  "alts": [
+   "$\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{q_1q_2}{r^2}$.",
+   "$-\\dfrac{2}{4\\pi\\epsilon_0}\\dfrac{q_1q_2}{r^2}$.",
+   "$-\\dfrac{2}{4\\pi\\epsilon_0}\\dfrac{q_1q_2a_1a_2}{r^4}$.",
+   "$-\\dfrac{6}{4\\pi\\epsilon_0}\\dfrac{q_1q_2a_1a_2}{r^4}$.",
+   "$\\dfrac{8}{4\\pi\\epsilon_0}\\dfrac{q_1q_2a_1a_2}{r^4}$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita18-f13",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Quatro corpos pontuais, cada qual de massa $m$, atraem-se mutuamente devido à interação gravitacional. Tais corpos encontram-se nos vértices de um quadrado de lado $L$ girando em torno do seu centro com velocidade angular constante. Sendo $G$ a constante de gravitação universal, o período dessa rotação é dado por",
+  "alts": [
+   "$2\\pi\\sqrt{\\dfrac{L^3}{Gm}\\left(\\dfrac{4-\\sqrt{2}}{2}\\right)}$.",
+   "$\\dfrac{4\\pi}{3}\\sqrt{\\dfrac{\\sqrt{2}L^3}{3Gm}}$.",
+   "$\\sqrt{\\dfrac{L^3}{Gm}\\left(\\dfrac{4+\\sqrt{2}}{7}\\right)}$.",
+   "$2\\pi\\sqrt{\\dfrac{L^3}{Gm}\\left(\\dfrac{4-\\sqrt{2}}{7}\\right)}$.",
+   "$\\sqrt{\\dfrac{L^3}{Gm}\\left(\\dfrac{4+\\sqrt{2}}{2}\\right)}$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita18-f14",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Dois espelhos esféricos interdistantes de 50 cm, um côncavo, $E_1$, e outro convexo, $E_2$, são dispostos coaxialmente tendo a mesma distância focal de 16 cm. Uma vela é colocada diante dos espelhos perpendicularmente ao eixo principal, de modo que suas primeiras imagens conjugadas por $E_1$ e $E_2$ tenham o mesmo tamanho. Assinale a opção com as respectivas distâncias, em cm, da vela aos espelhos $E_1$ e $E_2$.",
+  "alts": [
+   "25 e 25",
+   "41 e 9",
+   "34 e 16",
+   "35 e 15",
+   "40 e 10"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita18-f15",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Física Quântica|De Broglie",
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/ita-2018/ita18-f15.png",
+  "st": "Com um certo material, cujas camadas atômicas interdistam de uma distância $d$, interage um feixe de radiação que é detectado em um ângulo $\\theta$ conforme a figura. Tal experimento é realizado em duas situações: **(I)** o feixe é de raios X monocromáticos, com sua intensidade de radiação medida por um detector, resultando numa distribuição de intensidade em função de $\\theta$, com valor máximo para $\\theta=\\alpha$, e **(II)** o feixe é composto por elétrons monoenergéticos, com a contagem do número de elétrons por segundo para cada ângulo medido, resultando no seu valor máximo para $\\theta=\\beta$. Assinale a opção com possíveis mudanças que implicam a alteração simultânea dos ângulos $\\alpha$ e $\\beta$ medidos.\n\n{{fig}}",
+  "alts": [
+   "Aumenta-se a intensidade do feixe de raio X e diminui-se a velocidade dos elétrons.",
+   "Aumenta-se a frequência dos raios X e triplica-se o número de elétrons no feixe.",
+   "Aumentam-se o comprimento de onda dos raios X e a energia cinética dos elétrons.",
+   "Dobram-se a distância entre camadas $d$ (pela escolha de outro material) e o comprimento de onda dos raios X. Além disso, diminui-se a velocidade dos elétrons pela metade.",
+   "Diminui-se a intensidade dos raios X e aumenta-se a energia dos elétrons."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita18-f16",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Dinâmica Retilínea|Associação de Molas",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2018/ita18-f16.png",
+  "st": "{{fig}}\n\nTrês molas idênticas, de massas desprezíveis e comprimentos naturais $\\ell$, são dispostas verticalmente entre o solo e o teto a $3\\ell$ de altura. Conforme a figura, entre tais molas são fixadas duas massas pontuais iguais. Na situação inicial de equilíbrio, retira-se a mola inferior (ligada ao solo) resultando no deslocamento da massa superior de uma distância $d_1$ para baixo, e da inferior, de uma distância $d_2$ também para baixo, alcançando-se nova posição de equilíbrio. Assinale a razão $d_2/d_1$.",
+  "alts": [
+   "2",
+   "3/2",
+   "5/3",
+   "4/3",
+   "5/4"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita18-f17",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": null,
+  "st": "No livro *Teoria do Calor* (1871), Maxwell, escreveu referindo-se a um recipiente cheio de ar:\n\n\"... *iniciando com uma temperatura uniforme, vamos supor que um recipiente é dividido em duas partes por uma divisória na qual existe um pequeno orifício, e que um ser que pode ver as moléculas individualmente abre e fecha esse orifício de tal modo que permite somente a passagem de moléculas rápidas de A para B e somente as lentas de B para A. Assim, sem realização de trabalho, ele aumentará a temperatura de B e diminuirá a temperatura de A em contradição com* ... \".\n\nAssinale a opção que melhor completa o texto de Maxwell.",
+  "alts": [
+   "a primeira lei da termodinâmica.",
+   "a segunda lei da termodinâmica.",
+   "a lei zero da termodinâmica.",
+   "o teorema da energia cinética.",
+   "o conceito de temperatura."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita18-f18",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios"
+  ],
+  "fig": "figuras/ita-2018/ita18-f18.png",
+  "st": "Dois fios longos de comprimento $L$ conduzem correntes iguais, $I$. O primeiro fio é fixo no eixo $x$ do sistema de referência enquanto o segundo gira lentamente com frequência angular $w$ num plano paralelo ao plano $xy$, com seu ponto médio fixo em $z=d$, sendo $d>0$. Supondo que os dois fios sejam paralelos com correntes no mesmo sentido em $t=0$, e definindo $K=\\mu_0I^2L/(2\\pi d)$, assinale a opção com a figura que melhor representa a dependência temporal da força $F$ que o fio fixo exerce sobre o outro.\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura.",
+   "gráfico (B) da figura.",
+   "gráfico (C) da figura.",
+   "gráfico (D) da figura.",
+   "gráfico (E) da figura."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita18-f19",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2018/ita18-f19.png",
+  "st": "Um pêndulo simples de massa $m$ e haste rígida de comprimento $h$ é articulado em torno de um ponto e solto de uma posição vertical, conforme a Figura 1. Devido à gravidade, o pêndulo gira atingindo uma membrana ligada a um tubo aberto em uma das extremidades, de comprimento $L$ e área da seção transversal $S$ (Figura 2). Após a colisão de reduzida duração, $\\Delta t$, o pêndulo recua atingindo um ângulo máximo $\\theta$ (Figura 3). Sejam $\\rho$ a densidade de equilíbrio do ar e $c$ a velocidade do som. Supondo que energia tenha sido transferida somente para a harmônica fundamental da onda sonora plana no tubo, assinale a opção com a amplitude da oscilação das partículas do ar.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{2L}{\\pi c}\\sqrt{\\dfrac{2mgh(1+\\cos\\theta)}{\\rho Sc\\Delta t}}$",
+   "$\\dfrac{L}{c}\\sqrt{\\dfrac{2mgh(1+\\cos\\theta)}{\\rho SL}}$",
+   "$\\dfrac{2L}{\\pi c}\\sqrt{\\dfrac{2mgh(1+\\cos\\theta)}{\\rho SL}}$",
+   "$\\dfrac{2L}{\\pi c}\\sqrt{\\dfrac{2mgh(1-\\cos\\theta)}{\\rho Sc\\Delta t}}$",
+   "$\\dfrac{L}{\\pi c}\\sqrt{\\dfrac{2mgh(1-\\cos\\theta)}{\\rho Sc\\Delta t}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita18-f20",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ita-2018/ita18-f20.png",
+  "st": "Dois recipientes $A$ e $B$ de respectivos volumes $V_A$ e $V_B=\\beta V_A$, constantes, contêm um gás ideal e são conectados por um tubo fino com válvula que regula a passagem do gás, conforme a figura. Inicialmente o gás em $A$ está na temperatura $T_A$ sob pressão $P_A$ e em $B$, na temperatura $T_B$ sob pressão $P_B$. A válvula é então aberta até que as pressões finais $P_{Af}$ e $P_{Bf}$ alcancem a proporção $P_{Af}/P_{Bf}=\\alpha$, mantendo as temperaturas nos seus valores iniciais. Assinale a opção com a expressão de $P_{Af}$.\n\n{{fig}}",
+  "alts": [
+   "$\\left[\\left(\\frac{P_B}{P_A}\\frac{T_A}{T_B}+\\beta\\right)/\\left(\\beta+\\frac{1}{\\alpha}\\frac{T_A}{T_B}\\right)\\right]P_A$",
+   "$\\left[\\left(1+\\beta\\frac{P_B}{P_A}\\frac{T_A}{T_B}\\right)/\\left(1-\\frac{\\beta}{\\alpha}\\frac{T_A}{T_B}\\right)\\right]P_A$",
+   "$\\left[\\left(1+\\beta\\frac{P_B}{P_A}\\frac{T_A}{T_B}\\right)/\\left(1+\\frac{\\beta}{\\alpha}\\frac{T_A}{T_B}\\right)\\right]P_A$",
+   "$\\left[\\left(1+\\beta\\frac{P_B}{P_A}\\frac{T_A}{T_B}\\right)/\\left(\\alpha+\\beta\\frac{T_A}{T_B}\\right)\\right]P_A$",
+   "$\\left[\\left(\\beta\\frac{P_B}{P_A}\\frac{T_A}{T_B}-1\\right)/\\left(\\alpha+\\beta\\frac{T_A}{T_B}\\right)\\right]P_A$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita18-d21",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "MHS|MHS Genérico",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2018/ita18-d21.png",
+  "st": "Uma prancha homogênea de massa $m$ é sustentada por dois roletes, interdistantes de $2\\ell$, que giram rapidamente em sentidos opostos, conforme a figura. Inicialmente o centro de massa da prancha dista $x$ da linha intermediária entre os roletes. Sendo $\\mu$ o coeficiente de atrito cinético entre os roletes e a prancha, determine a posição do centro de massa da prancha em função do tempo.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita18-d22",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": null,
+  "st": "Uma esfera sólida e homogênea de volume $V$ e massa específica $\\rho$ repousa totalmente imersa na interface entre dois líquidos imiscíveis. O líquido de cima tem massa específica $\\rho_c$ e o de baixo, $\\rho_b$, tal que $\\rho_c<\\rho<\\rho_b$. Determine a fração imersa no líquido superior do volume da esfera.",
+  "gab": null
+ },
+ {
+  "id": "ita18-d23",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Capacitores|Associação de Capacitores",
+   "Capacitores|Energia Armazenada"
+  ],
+  "fig": null,
+  "st": "Dois capacitores em paralelo de igual capacitância $C$ estão ligados a uma fonte cuja diferença de potencial é $U$. A seguir, com essa fonte desligada, introduz-se um dielétrico de constante dielétrica $k$ num dos capacitores, ocupando todo o espaço entre suas placas. Calcule:\n\na) a carga livre que flui de um capacitor para outro;\n\nb) a nova diferença de potencial entre as placas dos capacitores;\n\nc) a variação da energia total dos capacitores entre as duas situações.",
+  "gab": null
+ },
+ {
+  "id": "ita18-d24",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Gravitação Universal|Primeira Lei de Kepler",
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Seja um cometa numa órbita elíptica com as distâncias do afélio, $r_a$, e periélio, $r_p$. Com o Sol num dos focos como origem de um sistema de coordenadas polares, a equação que descreve o módulo do vetor posição $\\boldsymbol{r}$ em função do ângulo $\\theta$ medido a partir do periélio é $r(\\theta)=\\alpha/(1+\\epsilon\\cos\\theta)$, em que $\\alpha$ e $\\epsilon$ são constantes, sendo $0<\\epsilon<1$. Expresse a excentricidade $\\epsilon$, a constante $\\alpha$ e o período da órbita em função de $r_a$ e $r_p$.",
+  "gab": null
+ },
+ {
+  "id": "ita18-d25",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2018/ita18-d25.png",
+  "st": "Na figura, os dois trens se aproximam, um com velocidade constante $v_1=108\\ \\mathrm{km/h}$ e o outro com velocidade também constante $v_2=144\\ \\mathrm{km/h}$. Considere os trens condutores perfeitos e os trilhos interdistantes de $d=2{,}0\\ \\mathrm{m}$, com resistência elétrica por unidade de comprimento igual a $0{,}10\\ \\Omega/\\mathrm{km}$. Sabendo que em $t=0$ os trens estão a 10 km de distância entre si e que o componente vertical local do campo magnético da Terra é $B=5{,}0\\times10^{-5}\\ \\mathrm{T}$, determine a corrente nos trilhos em função do tempo.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita18-d26",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Física Quântica|Lei de Wien",
+   "Refração, Dioptros e Prismas|Dispersão da Luz"
+  ],
+  "fig": null,
+  "st": "Contando com um prisma e um contador de número de fótons por segundo, deseja-se medir a temperatura de uma estrela com base no seu espectro eletromagnético obtido por meio de um telescópio.\n\na) Projete esquematicamente esse experimento representando o prisma como um triângulo e o contador de fótons por segundo como um quadrado.\n\nb) Explique os conceitos usados em (a) para obter a temperatura da estrela.",
+  "gab": null
+ },
+ {
+  "id": "ita18-d27",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ita-2018/ita18-d27.png",
+  "st": "No circuito abaixo os medidores de corrente e de tensão elétrica possuem resistência interna. Sabendo-se que a fonte fornece a ddp $U$, o voltímetro mede 4,0 V, o amperímetro mede 1,0 A e que os valores das resistências $R_1$, $R_2$ e $R_3$ estão indicadas na figura, calcule o valor da resistência interna do voltímetro.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita18-d28",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ita-2018/ita18-d28.png",
+  "st": "{{fig}}\n\nNa figura, presa a um fio de comprimento de 1,0 m, uma massa de 1,0 kg gira com uma certa velocidade angular num plano vertical sob a ação da gravidade, com eixo de rotação a $h=6{,}0\\ \\mathrm{m}$ do piso. Determine a velocidade angular mínima dessa massa para a ruptura do fio que suporta no máximo a tração de 46 N, bem como a distância ao ponto P do ponto em que, nesse caso, a massa tocará o solo.",
+  "gab": null
+ },
+ {
+  "id": "ita18-d29",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "Um átomo de Hidrogênio emite um fóton de energia 2,55 eV na transição entre dois estados estacionários. A razão entre as velocidades dos elétrons nesses dois estados é 1/2. Determine a energia potencial do elétron no estado final desse átomo, sabendo que energia total no estado $n$ é $E_n=-13{,}6/n^2\\ \\mathrm{eV}$ e o raio é $r=n^2r_B$, em que $r_B$ é o raio de Bohr e $n=1,2,3\\cdots$.",
+  "gab": null
+ },
+ {
+  "id": "ita18-d30",
+  "prova": "ITA",
+  "ano": "2017/2018",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 2|Espira Circular",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ita-2018/ita18-d30.png",
+  "st": "A figura mostra um fio por onde passa uma corrente $I$ conectado a uma espira circular de raio $a$. A semicircunferência superior tem resistência igual a $2R$ e a inferior, igual a $R$. Encontre a expressão para o campo magnético no centro da espira em termos da corrente $I$.\n\n{{fig}}",
+  "gab": null
+ }
+]
