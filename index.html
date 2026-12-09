@@ -134,6 +134,7 @@ dialog textarea{width:100%;height:240px;font:13px/1.5 ui-monospace,Menlo,monospa
       <div class="grp"><h2>Prova</h2><div class="seg" id="f-prova"></div></div>
       <div class="grp"><h2>Tipo</h2><div class="seg" id="f-tipo"></div></div>
       <div class="grp"><h2>Ano</h2><div class="seg" id="f-ano"></div></div>
+      <div class="grp" id="g-ciclo" hidden><h2>Ciclo</h2><div class="seg" id="f-ciclo"></div></div>
       <div class="grp"><h2>Assunto</h2><div id="f-ass"></div></div>
       <div class="grp"><h2>Combinar assuntos</h2><div class="seg" id="f-modo"></div><p class="hint" id="modo-h"></p></div>
       <button class="clear" id="reset" type="button">Limpar filtros</button>
@@ -155,12 +156,13 @@ dialog textarea{width:100%;height:240px;font:13px/1.5 ui-monospace,Menlo,monospa
 <script>
 {
 // Dados: data/assuntos.json (lista de assuntos), data/provas.json (lista de arquivos), data/<prova>.json (questões)
-const ORD=['IME','ITA','Pensi'],L=['A','B','C','D','E'];
+const ORD=['IME','ITA','Pensi'],L=['A','B','C','D','E'],PN={Pensi:'Simulados Pensi'};
+const cicloN=c=>parseInt(String(c).replace(/\D+/g,''))||0;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 let TAX=[],Q=[],KEYS=new Set();
-const srcName=q=>q.prova+(q.sim?' · '+q.sim:'')+' '+q.ano;
+const srcName=q=>q.prova==='Pensi'?'Simulado Pensi '+q.ano+(q.ciclo?' · '+q.ciclo:''):q.prova+' '+q.ano;
 const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*/g,'$1<em>$2</em>');
 const figHtml=q=>q.fig?'<div class="fig"><img src="'+esc(q.fig)+'" alt="Figura da questão '+esc(q.n)+'" loading="lazy"></div>':'';
 const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';if(p==='{{fig}}')return q?figHtml(q):'';
@@ -178,16 +180,19 @@ const resMd=q=>q.res.trim()+'\n';
 const OPEN=new Set();
 const SHOW_RES=false; // resolução comentada: desligada por ora
 const tipoOf=q=>q.fase||'Objetiva';
-const pre=q=>(!S.prova||q.prova===S.prova)&&(!S.tipo||tipoOf(q)===S.tipo)&&(!S.ano||q.ano===S.ano);
+const pre=q=>(!S.prova||q.prova===S.prova)&&(!S.tipo||tipoOf(q)===S.tipo)&&(!S.ano||q.ano===S.ano)&&(S.prova!=='Pensi'||!S.ciclo||q.ciclo===S.ciclo);
 const topsOf=q=>[...new Set(q.ass.map(a=>a.split('|')[0]))];
 const match=q=>pre(q)&&(!S.tops.length||(S.modo==='e'?S.tops.every(t=>topsOf(q).includes(t)):topsOf(q).some(t=>S.tops.includes(t))))&&(!S.q||norm([q.ass.join(' ').replace(/\|/g,' '),q.st,srcName(q),tipoOf(q)].join(' ')).includes(norm(S.q)));
-const seg=(el,key,vals)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const val=v==='Todas'?null:v;return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(S[key]===val)+'">'+esc(v)+'</button>'}).join('')};
+const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const val=v==='Todas'?null:v;return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(S[key]===val)+'">'+esc((lb&&lb[v])||v)+'</button>'}).join('')};
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
  +'<div class="acts"><button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(q.fig?'<button class="btn" type="button" data-a="img" data-id="'+esc(q.id)+'">Copiar imagem</button>':'')+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
 function render(){
- seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)));seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.map(q=>q.ano))].sort().reverse());
+ seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)),PN);seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.filter(q=>!S.prova||q.prova===S.prova).map(q=>q.ano))].sort().reverse());
+ const cic=S.prova==='Pensi'?[...new Set(Q.filter(q=>q.prova==='Pensi'&&q.ciclo&&(!S.ano||q.ano===S.ano)).map(q=>q.ciclo))].sort((a,b)=>cicloN(a)-cicloN(b)):[];
+ if(S.ciclo&&!cic.includes(S.ciclo))S.ciclo=null;
+ $('#g-ciclo').hidden=S.prova!=='Pensi';seg('#f-ciclo','ciclo',cic);
  $('#f-modo').innerHTML=[['ou','Pelo menos um'],['e','Todos juntos']].map(([v,t])=>'<button type="button" data-k="modo" data-v="'+v+'" aria-pressed="'+((S.modo||'ou')===v)+'">'+t+'</button>').join('');
  $('#modo-h').textContent=S.modo==='e'?'Mostra só questões que têm todos os assuntos marcados.':'Mostra questões que têm pelo menos um dos assuntos marcados.';
  const cnt={},base=Q.filter(pre);
@@ -205,9 +210,9 @@ function showDlg(t,p,html){$('#d-t').textContent=t;$('#d-p').textContent=p;$('#d
 async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){showDlg('Copie o texto','A área de transferência foi bloqueada aqui. Selecione e copie (Ctrl+C).','<textarea readonly>'+esc(t)+'</textarea>')}}
 const pngBlob=src=>fetch(src).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>b.type==='image/png'?b:new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);c.toBlob(x=>x?ok(x):no(),'image/png')};i.onerror=no;i.src=URL.createObjectURL(b)}));
 async function copyImg(q){try{await navigator.clipboard.write([new ClipboardItem({'image/png':pngBlob(q.fig)})]);toast('Imagem copiada')}catch(e){showDlg('Figura da questão '+q.n,'Clique com o botão direito na imagem e escolha "Copiar imagem".','<img alt="Figura da questão" src="'+esc(q.fig)+'">')}}
-function reset(){Object.assign(S,{prova:null,tipo:null,ano:null,tops:[],q:'',modo:'ou'});$('#q').value='';render()}
+function reset(){Object.assign(S,{prova:null,tipo:null,ano:null,ciclo:null,tops:[],q:'',modo:'ou'});$('#q').value='';render()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!Q.length)return;
- if(b.dataset.k){const v=b.dataset.v;S[b.dataset.k]=v==='Todas'?null:v;render();return}
+ if(b.dataset.k){const k=b.dataset.k,v=b.dataset.v;S[k]=v==='Todas'?null:v;if(k==='prova'){S.ciclo=null;if(S.ano&&!Q.some(q=>(!S.prova||q.prova===S.prova)&&q.ano===S.ano))S.ano=null}render();return}
  if(b.dataset.f){const f=b.dataset.f;S.openF=S.openF.includes(f)?S.openF.filter(x=>x!==f):[...S.openF,f];render();return}
  const a=b.dataset.a,v=b.dataset.v,q=Q.find(x=>x.id===b.dataset.id);
  if(a==='rmtop'){S.tops=S.tops.filter(x=>x!==v);render()}
@@ -230,7 +235,7 @@ Promise.all([J('data/assuntos.json'),J('data/provas.json')]).then(([t,ps])=>Prom
  TAX=t;KEYS=new Set(TAX.flatMap(F=>F.topicos.flatMap(T=>T.subtopicos.map(x=>T.nome+'|'+x))));Q=qs.flat();
  const TN=new Set(TAX.flatMap(F=>F.topicos.map(T=>T.nome)));S.tops=(S.tops||[]).filter(t=>TN.has(t));S.openF=S.openF||[];if(S.ano&&!Q.some(q=>q.ano===S.ano))S.ano=null;
  $('#q').value=S.q||'';
- const nP=new Set(Q.map(q=>q.prova+q.ano)).size;
+ const nP=new Set(Q.map(q=>q.prova+q.ano+(q.ciclo||''))).size;
  $('#note').textContent=Q.length+' questões de Física cadastradas, de '+nP+(nP===1?' prova.':' provas.');
  render();
 })).catch(e=>{$('#note').textContent='';$('#list').innerHTML='<div class="empty">Não foi possível carregar as questões ('+esc(e.message||e)+').</div>'});
