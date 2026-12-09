@@ -1,0 +1,491 @@
+[
+ {
+  "id": "ime25-f16",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Cinemática escalar|Transmissão de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Vínculo Geométrico"
+  ],
+  "fig": "figuras/ime-2025/ime25-f16.png",
+  "st": "{{fig}}\n\nCinco discos A, B, C, D e E, de centros fixos, giram solidariamente conforme a geometria da figura. Duas partículas de massas $m$ e $2m$ enrolam ou desenrolam fios inextensíveis às mesmas velocidades escalares das bordas de seus respectivos discos.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n\n**Observações:**\n\n- os cinco discos estão inicialmente em repouso;\n- os cinco centros dos discos estão na mesma horizontal;\n- o disco A está engrenado ao disco B;\n- ao girar, o disco B faz o disco C girar à mesma velocidade angular, pois B e C são concêntricos;\n- o disco C está engrenado ao disco D;\n- ao girar, o disco D faz o disco E girar à mesma velocidade angular, pois D e E são concêntricos;\n- a partícula de menor massa está associada ao disco A e a de maior massa ao disco E;\n- despreze as massas dos discos e desconsidere quaisquer deslizamentos.\n\nPelo princípio da conservação da energia, a aceleração (módulo e sentido) da partícula de maior massa, após o início de seu movimento, é:",
+  "alts": [
+   "$2/19\\ g$, de baixo para cima (enrolando o fio)",
+   "$2/19\\ g$, de cima para baixo (desenrolando o fio)",
+   "$4/19\\ g$, de baixo para cima (enrolando o fio)",
+   "$4/11\\ g$, de cima para baixo (desenrolando o fio)",
+   "$4/11\\ g$, de baixo para cima (enrolando o fio)"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime25-f17",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2025/ime25-f17.png",
+  "st": "{{fig}}\n\nNa figura, são mostradas três partículas fixadas e uma quarta partícula pendurada por um fio inextensível. As quatro partículas estão carregadas eletricamente e em equilíbrio nos vértices de um quadrado de lado $L$.\n\n**Dado:**\n\n- constante elétrica do meio: $k$.\n\n**Observação:**\n\n- as cargas de cada partícula estão indicadas na figura.\n\nA tração no fio é:",
+  "alts": [
+   "$2\\,\\dfrac{kq^2}{L^2}$",
+   "$\\dfrac{9}{4}\\,\\dfrac{kq^2}{L^2}$",
+   "$\\dfrac{3}{2}\\,\\dfrac{kq^2}{L^2}$",
+   "$\\dfrac{1}{4}\\,\\dfrac{kq^2}{L^2}\\,(4+\\sqrt{2})$",
+   "$\\dfrac{1}{4}\\,\\dfrac{kq^2}{L^2}\\,(2+\\sqrt{2})$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime25-f18",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Hidrostática|Tubo em U",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ime-2025/ime25-f18.png",
+  "st": "{{fig}}\n\nNa Figura 1, é apresentado um manômetro de Hg, graduado em cm, que aprisiona uma certa massa de gás ideal em equilíbrio. Adiciona-se uma nova quantidade de Hg pela extremidade aberta do manômetro e, após o novo equilíbrio, obtém-se a configuração da Figura 2.\n\nSabendo que a temperatura ambiente se manteve constante, desprezando-se qualquer vazamento de gás e sendo $70\\ \\mathrm{cmHg}$ a pressão atmosférica, o valor da graduação $x$, em cm, é:",
+  "alts": [
+   "$30$",
+   "$15$",
+   "$42$",
+   "$21$",
+   "$10$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime25-f19",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2025/ime25-f19.png",
+  "st": "{{fig}}\n\nConsidere um sistema de carga de bateria hipotético, mostrado na Figura 1, no qual os gráficos da corrente $I(t)$ e da tensão $V(t)$ são mostrados nas Figuras 2a e 2b. Ao longo do período de carga, que é de $5\\ \\mathrm{h}$, a energia fornecida pelo carregador, em kJ, é:",
+  "alts": [
+   "$345{,}6$",
+   "$172{,}8$",
+   "$129{,}6$",
+   "$86{,}4$",
+   "$36{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime25-f20",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2025/ime25-f20.png",
+  "st": "{{fig}}\n\nPara simular o protótipo de um navio, um engenheiro constrói um prisma reto, com seção reta no formato de um triângulo equilátero, a partir de quatro chapas metálicas (duas triangulares de lado $L$, duas retangulares $6L \\times L$) e uma chapa retangular superior de massa desprezível e dimensões $6L \\times L$. A estrutura encontra-se bem vedada e contém ar em seu interior. Uma carga cúbica de aresta $0{,}5L$ é fixada simetricamente sobre o prisma e em conformidade com as figuras. Em seguida, a estrutura (prisma + carga) é colocada numa piscina, afundando $h$.\n\n**Dados:**\n\n- massa específica superficial das chapas metálicas: $8\\ \\mathrm{kg/m^2}$;\n- massa específica volumétrica da carga cúbica: $240\\ \\mathrm{kg/m^3}$;\n- massa específica da água: $1000\\ \\mathrm{kg/m^3}$;\n- $L = 20\\ \\mathrm{cm}$;\n- $\\sqrt{3} \\simeq 1{,}7$;\n- $\\dfrac{6}{5\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{5} \\approx 0{,}68$.\n\nSupondo que a estrutura flutue de forma equilibrada, o valor de $h$, em centímetros, pode ser arredondado para:",
+  "alts": [
+   "$8$",
+   "$10$",
+   "$12$",
+   "$14$",
+   "$16$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime25-f21",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2025/ime25-f21.png",
+  "st": "{{fig}}\n\nUma fonte sonora é lançada do ponto 1 indicado na figura e segue uma trajetória balística parabólica emitindo um tom de frequência constante $f_f$. Sejam $f_1$ a $f_5$ as frequências percebidas pelo observador \"o\" quando a fonte passa pelos pontos de 1 a 5, respectivamente, indicados na figura.\n\n**Observações:**\n\n- os pontos 1 e 5 estão no mesmo plano horizontal;\n- os pontos 2 e 4 estão na mesma altitude;\n- o ponto 3 é o de maior altitude na trajetória;\n- o ponto 1 é aquele imediatamente depois do lançamento;\n- o ponto 5 é aquele imediatamente antes do choque com o plano horizontal;\n- o observador \"o\" está na mesma vertical do ponto 3;\n- a fonte emite em todas as direções;\n- considere a velocidade da fonte muito menor que a do som.\n\nDesta forma, podemos afirmar que:",
+  "alts": [
+   "$f_1 \\geq f_2 \\geq f_3 = f_f \\geq f_4 \\geq f_5$",
+   "$f_1 = f_5 \\geq f_2 = f_4 \\geq f_3 = f_f$",
+   "$f_1 = f_5 \\leq f_2 = f_4 \\leq f_3 = f_f$",
+   "$f_1 \\geq f_2 \\geq f_3 \\geq f_4 \\geq f_5 \\geq f_f$",
+   "$f_1 = f_5 \\leq f_3 = f_f \\leq f_2 = f_4$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime25-f22",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 1|Raio e Período",
+   "MHS|Massa Mola",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": "figuras/ime-2025/ime25-f22.png",
+  "st": "{{fig}}\n\nNa figura, é apresentado um canhão oscilando preso ao teto por duas molas e disparando continuamente elétrons numa região sujeita a um campo magnético constante.\n\n**Dados:**\n\n- constante elástica de cada mola: $k$;\n- amplitude de oscilação do canhão / par de molas: $A$;\n- direção de oscilação do canhão / par de molas: $y$;\n- vetor campo magnético: $(-B,0,0)$;\n- velocidade relativa de disparo dos elétrons em relação ao canhão: $(-v,0,0)$;\n- massa do elétron: $m$;\n- massa do canhão: $M$;\n- carga do elétron: $-e$.\n\n**Observações:**\n\n- o canhão oscila no plano $xy$;\n- a velocidade inicial de um elétron disparado é obtida ao se somarem vetorialmente os efeitos da oscilação e do canhão parado;\n- despreze o efeito gravitacional no movimento dos elétrons;\n- $m \\ll M$;\n- despreze as interações elétricas entre os elétrons.\n\nNas condições acima, a maior coordenada $z$ que algum elétron pode alcançar é:",
+  "alts": [
+   "$\\dfrac{mA\\sqrt{2k\\dfrac{A^2}{M}+v^2}}{eB}$",
+   "$\\dfrac{m\\sqrt{k\\dfrac{A^2}{M}+v^2}}{eB}$",
+   "$\\dfrac{mA\\sqrt{2\\dfrac{k}{M}}}{eB}$",
+   "$\\dfrac{mA\\sqrt{\\dfrac{k}{M}}}{eB}$",
+   "$\\dfrac{2mA\\sqrt{2\\dfrac{k}{M}}}{eB}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime25-f23",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ime-2025/ime25-f23.png",
+  "st": "{{fig}}\n\nA figura mostra uma rampa inclinada, de massa desprezível, apoiada por dois suportes fixados nos pontos A e B. O apoio em A admite forças horizontais e verticais e o apoio em B apenas forças verticais. Um objeto de dimensões desprezíveis é liberado do ponto B a partir do repouso e se desloca sem atrito em direção a A.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- massa do objeto: $m$;\n- ângulo da rampa com a horizontal: $\\alpha$;\n- comprimento horizontal da rampa: $L$.\n\nO módulo da reação de apoio em A quando o objeto estiver passando pelo meio da rampa é igual a:",
+  "alts": [
+   "$\\dfrac{1}{2}\\,mg(\\cos\\alpha+\\operatorname{sen}\\alpha)$",
+   "$\\dfrac{1}{2}\\,mg$",
+   "$\\dfrac{1}{2}\\,mg\\cos\\alpha\\sqrt{\\cos^2\\alpha+\\dfrac{1}{2}\\operatorname{sen}^2\\alpha}$",
+   "$\\dfrac{1}{2}\\,mg\\cos\\alpha\\sqrt{\\cos^2\\alpha+\\dfrac{1}{4}\\operatorname{sen}^2\\alpha}$",
+   "$\\dfrac{1}{2}\\,mg\\cos\\alpha$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime25-f24",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ime-2025/ime25-f24.png",
+  "st": "{{fig}}\n\nDois feixes de luz em fase se propagam no vácuo para a direita paralelamente ao eixo $x$ desenhado na figura. Um dos feixes atravessa um bloco com a forma de um paralelepípedo, em cujo meio o índice de refração é variável, provocando uma diminuição de velocidade e consequente atraso no tempo de viagem.\n\n**Dados:**\n\n- comprimento de onda do feixe de luz no vácuo: $\\lambda$;\n- comprimento do paralelepípedo: $L$;\n- índice de refração no interior do paralelepípedo: $n(x)=\\sqrt{\\dfrac{2L}{L+x}}\\ ;\\ 0 \\leq x \\leq L$\n\nO menor valor de $L$, para que a interferência entre os feixes, em um anteparo à direita do bloco, seja destrutiva, é:",
+  "alts": [
+   "$\\dfrac{\\lambda}{2(2+3\\sqrt{2})}$",
+   "$\\dfrac{\\lambda}{3(2\\sqrt{2}-2)}$",
+   "$\\dfrac{\\lambda}{3(2-\\sqrt{2})}$",
+   "$\\dfrac{\\lambda}{2(3+2\\sqrt{2})}$",
+   "$\\dfrac{\\lambda}{2(3-2\\sqrt{2})}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime25-f25",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Relatividade Restrita|Composição de Velocidades"
+  ],
+  "fig": "figuras/ime-2025/ime25-f25.png",
+  "st": "{{fig}}\n\nNa figura, é mostrada a transformação de Lorentz para diversas velocidades ($0{,}3\\ \\mathrm{c}$ a $0{,}9\\ \\mathrm{c}$) de um referencial em movimento em relação a um referencial inercial. Essa transformação é usada para calcular a velocidade relativa (eixo vertical) de um outro objeto se movimentando no mesmo sentido do referencial que está em alta velocidade ($0{,}3\\ \\mathrm{c}$ a $0{,}9\\ \\mathrm{c}$). Repare que o eixo horizontal exibe uma escala de velocidade em relação ao referencial inercial e o eixo vertical informa a velocidade relativa entre objeto e referencial em movimento.\n\nUma nave X viaja a $0{,}5\\ \\mathrm{c}$ e atira um foguete Y, no mesmo sentido de seu movimento, a uma velocidade relativa a X de $0{,}3\\ \\mathrm{c}$. Por sua vez, o foguete Y atira um projétil Z, também no mesmo sentido dos movimentos, a uma velocidade relativa a Y de $0{,}1\\ \\mathrm{c}$.\n\n**Dado:**\n\n- velocidade da luz: $\\mathrm{c}$.\n\nEm relação ao referencial inercial, a velocidade de Z é aproximadamente:",
+  "alts": [
+   "$0{,}90\\ \\mathrm{c}$",
+   "$0{,}65\\ \\mathrm{c}$",
+   "$0{,}70\\ \\mathrm{c}$",
+   "$0{,}75\\ \\mathrm{c}$",
+   "$0{,}80\\ \\mathrm{c}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime25-f26",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Gravitação Universal|Energia Potencial",
+   "Gravitação Universal|Primeira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Para simular a órbita $(x(t),y(t))$ do satélite de um planeta, no referencial do planeta, utilizou-se um modelo unidimensional com as seguintes equações:\n\n$$x(t)=A\\cos(\\omega t) \\qquad y(t)=B\\operatorname{sen}(\\omega t)$$\n\nonde $A$, $B$ e $\\omega$ são constantes e $t$ é o instante de tempo.\n\n**Dados:**\n\n- massa do planeta: $M$;\n- massa do satélite: $m$, onde $m \\ll M$;\n- constante universal de gravitação: $G$;\n- $C=\\sqrt{A^2-B^2}$;\n- localização do centro do planeta: $(C,0)$.\n\nA diferença entre a maior e a menor energia potencial gravitacional do satélite é:",
+  "alts": [
+   "$2AGmM/B^2$",
+   "$CGmM/B^2$",
+   "$2CGmM/A^2$",
+   "$2CGmM/B^2$",
+   "$AGmM/C^2$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime25-f27",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2025/ime25-f27.png",
+  "st": "{{fig}}\n\nUm trapézio retângulo desloca-se para a direita à velocidade escalar constante $u$. No instante inicial, um de seus vértices está à distância $h$ do ponto P. Ainda nesse instante, um objeto parte do ponto P à velocidade constante $v$, indicada na figura juntamente com outras grandezas. O valor mínimo de $v$ para que o objeto não seja atingido pelo trapézio, onde $0<\\alpha<\\beta<\\dfrac{\\pi}{2}$, é:",
+  "alts": [
+   "$\\dfrac{u}{\\operatorname{sen}(\\beta-\\alpha)/\\operatorname{sen}\\beta+h\\operatorname{sen}\\alpha/L}$",
+   "$\\dfrac{u\\cos\\beta}{\\cos(\\alpha+\\beta)+h\\operatorname{sen}\\alpha/L}$",
+   "$\\dfrac{u\\operatorname{sen}\\beta}{\\operatorname{sen}\\beta+h\\operatorname{sen}\\alpha/L}$",
+   "$\\dfrac{u\\operatorname{sen}\\beta}{\\operatorname{sen}(\\beta+\\alpha)+h\\operatorname{sen}\\alpha/L}$",
+   "$\\dfrac{u}{\\cos\\alpha+h\\operatorname{sen}\\alpha\\cos\\beta/L}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime25-f28",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Uma lente convergente é construída usando um material de índice de refração $n$, podendo a sua distância focal $f$ ser calculada usando a equação dos fabricantes de lentes. Um objeto é posicionado no eixo da lente e muito distante da mesma.\n\n**Observações:**\n\n- $f$ é proporcional a $(n-1)^{-1}$;\n- $n>1$;\n- seja $x$ tal que $|x| \\ll 1$, então $(1-x)^{-1} \\simeq 1+x$.\n\nCaso haja uma ínfima variação na constituição do índice de refração do material ($n \\to n+\\Delta n$), a variação $\\Delta i$ na posição final da imagem do objeto ($i \\to i+\\Delta i$) é, aproximadamente:",
+  "alts": [
+   "$f\\Delta n/n$",
+   "$f\\Delta n/(n-1)$",
+   "$-f\\Delta n/(n-1)$",
+   "$-f\\Delta n/(n^2-1)$",
+   "$f\\Delta n/(n^2-1)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime25-f29",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Em uma prática de laboratório, a superfície externa de uma parede é integralmente recoberta com um material isolante térmico. Por sua vez, a superfície interna encontra-se exposta a uma chama.\n\n**Dados:**\n\n- condutividade térmica da parede: $3\\ \\mathrm{W/(m\\cdot ^\\circ C)}$;\n- condutividade térmica do material isolante: $0{,}02\\ \\mathrm{W/(m\\cdot ^\\circ C)}$;\n- espessura da parede: $15\\ \\mathrm{cm}$;\n- espessura do material isolante: $4\\ \\mathrm{mm}$;\n- temperatura na superfície livre do isolante: $45\\ ^\\circ\\mathrm{C}$;\n- temperatura na superfície da parede em contato com a chama: $295\\ ^\\circ\\mathrm{C}$;\n- calor latente de fusão do gelo: $336\\ \\mathrm{J/g}$;\n- dimensões da parede e da camada isolante: $2\\ \\mathrm{m} \\times 0{,}84\\ \\mathrm{m}$.\n\nA massa de gelo máxima, em kg, que a energia incidente na parede é capaz de fundir em uma hora de experimento é:",
+  "alts": [
+   "$1{,}5$",
+   "$1{,}8$",
+   "$15$",
+   "$18$",
+   "$20$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime25-f30",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Eletrização, Força e Campo elétrico|Esfera Isolante"
+  ],
+  "fig": null,
+  "st": "Em uma determinada região esférica do espaço, a distribuição volumétrica de cargas é tal que o campo elétrico em seu interior é o vetor $E(r)\\,\\hat{u}_r$, onde $\\hat{u}_r$ é o vetor unitário na direção radial e $E(r)$, em V/m, é igual a:\n\n$$E(r)=\\begin{cases} A\\cos\\left(\\dfrac{3r\\pi}{2R}\\right)+\\dfrac{(2-r)^2}{R}-1, & 0 \\leq r \\leq R;\\\\ 0, & r>R.\\end{cases}$$\n\nem que $A$ é uma constante, $r$ é a distância até o centro da esfera e $R$ é o raio da esfera, em metros.\n\n**Observação:**\n\n- $R<3\\ \\mathrm{m}$.\n\nCom as condições impostas acima, a constante $A$, em V/m, necessariamente é:",
+  "alts": [
+   "$-2$",
+   "$2$",
+   "$-3$",
+   "$3$",
+   "$0$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime25-d01",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Hidrostática|Tubo em U",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone"
+  ],
+  "fig": "figuras/ime-2025/ime25-d01.png",
+  "st": "{{fig}}\n\nA figura ilustra dois recipientes cilíndricos comunicantes. O primeiro recipiente possui seção reta circular de $3\\ \\mathrm{cm}$ de raio e está inicialmente fechado por uma tampa de vidro plana perfeitamente apoiada em sua face superior. Um líquido incompressível de massa específica $\\rho$ é lentamente despejado no segundo recipiente, fazendo-se variar a posição vertical de uma boia de massa e volume desprezíveis que flutua sobre a superfície do líquido.\n\nA boia está afixada a um cursor metálico de resistência nula que faz contato com uma barra resistiva homogênea, posicionada na vertical, cuja resistência total é de $10\\ \\Omega$ e cujo comprimento total é de $50\\ \\mathrm{cm}$.\n\n**Dados:**\n\n- massa da tampa apoiada: $1004{,}4\\ \\mathrm{g}$;\n- $\\pi \\approx 3{,}1$.\n\n**Observações:**\n\n- a tampa possui aproximadamente as dimensões da seção circular do primeiro recipiente;\n- a boia nunca estará abaixo do plano da tampa apoiada do primeiro recipiente;\n- a altura do ponto de contato do cursor metálico com a barra resistiva sempre coincide com a altura da boia;\n- a barra resistiva faz parte de um circuito elétrico por meio de ligações com fios condutores ideais.\n\nSabendo que, no instante em que o líquido começa a vazar por baixo da tampa apoiada, a tensão $u$ indicada na figura é $+9\\ \\mathrm{V}$, determine numericamente o valor de $\\rho$.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d02",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2025/ime25-d02.png",
+  "st": "{{fig}}\n\nVapor d'água pode ser utilizado para movimentar uma turbina, a qual aciona um gerador que produz energia elétrica. Para tal objetivo, pretende-se aquecer e ferver uma amostra de água pura, fazendo-se uso de um aquecedor elétrico acondicionado em um recipiente isolado do ambiente. Sua potência gerada está descrita na figura acima.\n\n**Dados:**\n\n- volume da amostra de água: $1/2\\ \\mathrm{L}$;\n- temperatura inicial da água e do recipiente: $20\\ ^\\circ\\mathrm{C}$;\n- capacidade térmica do recipiente isolado: $360\\ \\mathrm{J/^\\circ C}$;\n- calor de vaporização da água: $6400/3\\ \\mathrm{J/g}$;\n- calor específico da água: $4180\\ \\mathrm{J/(kg\\cdot ^\\circ C)}$;\n- massa específica da água: $1{,}0\\ \\mathrm{kg/L}$.\n\n**Observações:**\n\n- toda a potência do aquecedor elétrico é transferida para o conjunto água + recipiente;\n- todo o conjunto está instantaneamente à mesma temperatura.\n\nEm função dos dados acima, determine:\n\na) a energia necessária para que a amostra de água comece a ferver;\n\nb) o tempo necessário para que a amostra de água comece a ferver;\n\nc) a massa de água que poderá ser fervida no processo.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d03",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "MHS|Pêndulo",
+   "MHS|Energia MHS"
+  ],
+  "fig": "figuras/ime-2025/ime25-d03.png",
+  "st": "{{fig}}\n\nUma lente convergente está posicionada num plano horizontal e possui, presa a seu centro, um pêndulo composto por um fio ideal e uma partícula de massa $m$. O movimento da partícula provoca uma oscilação na posição de sua imagem gerada pela lente.\n\n**Dados:**\n\n- distância focal da lente: $30\\ \\mathrm{cm}$;\n- amplitude horizontal do movimento pendular da partícula: $4\\ \\mathrm{cm}$;\n- amplitude do movimento da imagem da partícula: $12\\ \\mathrm{cm}$;\n- massa da partícula: $1\\ \\mathrm{kg}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- $\\pi \\approx 3$.\n\n**Observação:**\n\n- a amplitude do movimento pendular da partícula é pequena a ponto de podermos aproximar sua trajetória a um segmento de reta.\n\nA partir dos dados acima, determine os valores aproximados para:\n\na) o comprimento do fio;\n\nb) o período de oscilação do pêndulo;\n\nc) a máxima energia cinética atingida pela partícula.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d04",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": "figuras/ime-2025/ime25-d04.png",
+  "st": "{{fig}}\n\nAo analisar um ciclo de refrigeração em funcionamento, um inventor propõe o aproveitamento do calor rejeitado para a fonte quente através do seguinte esquema: um motor térmico operando em ciclo termodinâmico é acoplado em série ao ciclo original, conforme esboço da figura, produzindo trabalho e rejeitando calor para um reservatório térmico adicional.\n\nO inventor argumenta que, sob condições de máximo desempenho do ciclo motor: (1) a potência gerada é de $2\\ \\mathrm{HP}$; (2) a taxa de transferência de calor para o reservatório térmico adicional é capaz de prover energia equivalente para acender $200$ lâmpadas de $50\\ \\mathrm{W}$ de potência cada.\n\n**Dados:**\n\n- taxa de transferência de calor da fonte fria para o ciclo de refrigeração: $720\\ \\mathrm{kJ/min}$;\n- temperatura da fonte quente comum ao ciclo de refrigeração e ao ciclo motor: $27\\ ^\\circ\\mathrm{C}$;\n- potência de acionamento do ciclo de refrigeração: $4\\ \\mathrm{HP}$;\n- temperatura da fonte fria do ciclo motor: $12\\ ^\\circ\\mathrm{C}$;\n- coeficiente de desempenho (COP) do ciclo de refrigeração: $12/22$ do equivalente ao ciclo de Carnot;\n- razão de aproveitamento da taxa de transferência de calor oriunda do ciclo de refrigeração para o ciclo motor: $2/3$;\n- $1\\ \\mathrm{HP} \\approx 3/4\\ \\mathrm{kW}$.\n\nBaseado em uma análise termodinâmica e nos dados listados:\n\na) argumente, justificando, sobre a acurácia das duas proposições do inventor;\n\nb) avalie a temperatura da fonte fria do ciclo de refrigeração, em $^\\circ\\mathrm{C}$.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d05",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletromagnetismo 2|Biot Savart",
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2025/ime25-d05.png",
+  "st": "{{fig}}\n\nA figura mostra um esquema contendo um par de fios infinitos dobrados com ângulos retos e duas partículas. Uma mola comprimida impulsiona a partícula maior até que se choque de forma perfeitamente inelástica com a outra partícula menor, carregada eletricamente e inicialmente em repouso.\n\n**Dados:**\n\n- massa da partícula maior: $M$;\n- massa da partícula menor: $m$;\n- carga da partícula menor: $+q$;\n- posição inicial da partícula menor: $(-d,0,0)$;\n- corrente elétrica em cada fio: $i$;\n- energia potencial da mola transferida para a partícula maior: $E_p$;\n- permeabilidade magnética do meio: $\\mu_0$.\n\n**Observações:**\n\n- a mola e todos os segmentos dos fios são paralelos aos eixos indicados;\n- após o choque, as partículas permanecem unidas;\n- os dois fios estão muito próximos, mas não se encostam;\n- a partícula maior desprende-se da mola ao atingir a maior energia cinética;\n- para efeito de cálculo de campo magnético, considere que um fio semi-infinito contribua com a metade do valor do campo produzido por um fio infinito na posição $(-d,0,0)$, exceto quando o prolongamento do fio semi-infinito passa pela posição em questão (contribuição nula).\n\nA partir dos dados acima, no instante imediatamente após o choque, determine:\n\na) o vetor velocidade das partículas;\n\nb) o vetor campo magnético produzido pelo conjunto dos dois fios na posição do choque;\n\nc) o vetor força magnética que age sobre as partículas unidas;\n\nd) o raio de giração do movimento das partículas unidas.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d06",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Energia Potencial",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Considere um corpo descrevendo uma órbita circular de raio $r$ e velocidade $v$, resultando num período $T$, em torno da Terra.\n\n**Dados:**\n\n- constante universal da gravitação: $G$;\n- massa do corpo: $m$;\n- massa da Terra: $M$.\n\n**Observação:**\n\n- $(1+x)^n \\approx 1+nx$, para $|x| \\ll 1$.\n\nQuando o corpo se move para uma órbita circular de raio $r+\\Delta r$, sendo $\\Delta r \\ll r$, seu novo período de órbita passa a ser $T+\\Delta T$ e sua nova velocidade orbital se torna $v+\\Delta v$.\n\nDetermine o valor aproximado:\n\na) de $\\Delta T$ em função de $\\Delta r$ e $v$;\n\nb) de $\\Delta v$ em função de $\\Delta r$ e $T$;\n\nc) da energia potencial gravitacional em função de $\\Delta r$, $r$, $G$, $m$ e $M$.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d07",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/ime-2025/ime25-d07.png",
+  "st": "{{fig}}\n\nUma onda de luz plana e monocromática propaga-se no vácuo e incide quase perpendicularmente sobre uma película depositada sobre uma placa de vidro. As ondas refletidas pela película e pelo vidro sofrem interferência completamente destrutiva ao retornarem ao vácuo para três valores de comprimento de onda da luz incidente, sendo dois deles conhecidos.\n\n**Dados:**\n\n- 1º comprimento de onda no vácuo conhecido para a ocorrência de interferência destrutiva: $\\lambda_1$;\n- 2º comprimento de onda no vácuo conhecido para a ocorrência de interferência destrutiva: $\\lambda_2$;\n- $\\lambda_1>\\lambda_2$;\n- índice de refração da película: $n$;\n- índice de refração do vidro: $n'$;\n- $n'>n$.\n\n**Observações:**\n\n- o ângulo de incidência pode não corresponder ao da figura meramente ilustrativa;\n- o valor do 3º comprimento de onda no vácuo para a ocorrência de interferência destrutiva está entre $\\lambda_1$ e $\\lambda_2$.\n\nDetermine:\n\na) a espessura $h$ da película, indicada na figura, em função dos dados acima listados;\n\nb) o valor do terceiro comprimento de onda para interferência destrutiva;\n\nc) os valores de comprimento de onda no vácuo para o caso de haver interferência construtiva.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d08",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Treliças|Treliça",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2025/ime25-d08.png",
+  "st": "{{fig}}\n\nA treliça estável da figura, composta por barras metálicas formando 3 triângulos isósceles, é apoiada nos pontos A e E. No ponto D é aplicada uma força vertical, de cima para baixo, de $8\\ \\mathrm{kN}$.\n\nDiante do exposto, determine:\n\na) as reações de apoio nos pontos A e E;\n\nb) as cargas a que são submetidas as barras AB, AC, CE e DE, além da natureza de cada uma delas (tração ou compressão);\n\nc) as cargas a que são submetidas as barras BC e CD, além da natureza de cada uma delas (tração ou compressão).",
+  "gab": null
+ },
+ {
+  "id": "ime25-d09",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Atrito",
+   "Cinemática escalar|Gráficos",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2025/ime25-d09.png",
+  "st": "{{fig}}\n\nConsidere um caixote que é puxado por um motor com bateria e que, em $t=0$, move-se em linha reta e no mesmo sentido ao longo de uma superfície horizontal com atrito. Durante a trajetória ao longo da superfície, a velocidade do caixote varia conforme o gráfico ilustrado na figura acima.\n\n**Dados:**\n\n- massa do caixote: $2\\ \\mathrm{kg}$;\n- diferença de potencial da bateria: $10\\ \\mathrm{V}$;\n- coeficiente de atrito cinético: $0{,}3$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\n**Observações:**\n\n- a força de atrito é constante durante todo o percurso do caixote;\n- toda a energia fornecida pela bateria é usada para mover o caixote;\n- a bateria descarrega-se totalmente em $t=4\\ \\mathrm{s}$.\n\nDiante do exposto, determine:\n\na) a energia total fornecida pela bateria ao longo de $4\\ \\mathrm{s}$;\n\nb) a corrente fornecida pela bateria em $t=1{,}5\\ \\mathrm{s}$;\n\nc) a distância percorrida pelo caixote desde o início de seu deslocamento, de $t=0$ a $t=4\\ \\mathrm{s}$;\n\nd) a potência instantânea máxima fornecida pelo motor em $0<t<4\\ \\mathrm{s}$.",
+  "gab": null
+ },
+ {
+  "id": "ime25-d10",
+  "prova": "IME",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2025/ime25-d10.png",
+  "st": "{{fig}}\n\nA figura mostra uma partícula de massa $m$ eletricamente carregada com carga $+q$ que realiza um movimento circular uniforme. Na reta normal ao plano da trajetória da partícula, passando pelo seu centro, está fixada outra partícula a uma altura $h$, de carga $-Q$. Ambas as partículas são unidas por uma haste.\n\n**Dados:**\n\n- massa da partícula: $m=1{,}25\\ \\mathrm{kg}$;\n- carga da partícula em movimento: $q=200\\ \\mu\\mathrm{C}$;\n- carga da partícula fixa: $-Q=-500\\ \\mu\\mathrm{C}$;\n- altura da partícula fixa: $h=3\\ \\mathrm{m}$;\n- constante elétrica do meio: $9\\times10^9\\ \\mathrm{C^{-2}m^2N}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\n**Observação:**\n\n- durante o movimento, a haste que une as duas partículas está com tensão/compressão nula.\n\nA partir dos dados listados, determine:\n\na) o ângulo resultante entre a haste e a normal ao plano da trajetória;\n\nb) a velocidade angular da partícula em movimento.",
+  "gab": null
+ }
+]
