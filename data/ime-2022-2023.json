@@ -1,0 +1,495 @@
+[
+ {
+  "id": "ime23-f16",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2023/ime23-f16.png",
+  "st": "{{fig}}\n\nUm cubo de arestas de comprimento $L$ é fabricado a partir de uma chapa metálica fina de densidade superficial de massa $S$. O cubo encontra-se bem vedado e possui $20\\%$ de seu volume interior preenchido com óleo e o restante preenchido com ar. Em certo momento, o cubo é colocado dentro de um reservatório de água e permanece em equilíbrio na posição ilustrada na figura.\n\n**Dados:**\n\n- massa específica da água: $1\\ \\mathrm{g/cm^3}$;\n- massa específica do óleo: $0{,}8\\ \\mathrm{g/cm^3}$.\n\n**Observações:**\n\n- a massa do ar no interior do cubo é desprezível;\n- a espessura da chapa é desprezível em relação ao comprimento $L$ das arestas;\n- a unidade de $L$ é $\\mathrm{cm}$;\n- a unidade de $S$ é $\\mathrm{g/cm^2}$.\n\nA relação $L/S$, em $\\mathrm{cm^3/g}$, é:",
+  "alts": [
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$",
+   "$10$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime23-f17",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2023/ime23-f17.png",
+  "st": "{{fig}}\n\nNa figura mostra-se um tanque sendo alimentado por uma bomba d'água, um agitador e um sistema de aquecimento.\n\n**Dados:**\n\n- massa específica da água: $1\\ \\mathrm{g/cm^3}$;\n- calor específico da água: $1\\ \\mathrm{cal/(g\\cdot{}^\\circ C)}$;\n- vazão de água da bomba: $10\\ \\mathrm{L/min}$;\n- $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm{J}$.\n\n**Observações:**\n\n- não há perdas de calor pelo tanque;\n- toda energia dissipada pela resistência aquece a água;\n- o agitador mistura toda a água do tanque, mantendo-a numa mesma temperatura.\n\nA água do tanque e a fornecida pela bomba encontram-se a $20\\ ^\\circ\\mathrm{C}$. Em determinado instante, o tanque contém $220\\ \\mathrm{L}$ de água e a chave $S$ do sistema de aquecimento é fechada. O tempo, em minutos, para que a água do tanque atinja $60\\ ^\\circ\\mathrm{C}$ será:",
+  "alts": [
+   "$8$",
+   "$11$",
+   "$14$",
+   "$17$",
+   "$20$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime23-f18",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Relatividade Restrita|Doppler Relativístico"
+  ],
+  "fig": null,
+  "st": "Um físico pilotando uma espaçonave foi multado por avanço de um semáforo de trânsito interestelar. Em sua defesa, alegou que via luz verde ao avançar o semáforo. Além de ter sua defesa indeferida, o físico ainda recebeu outra multa por excesso de velocidade.\n\n**Dados:**\n\n- velocidade da luz no vácuo: $c$;\n- comprimento de onda da cor verde (\"siga\"): $\\lambda_g$;\n- comprimento de onda da cor vermelho (\"pare\"): $\\lambda_r$.\n\nA velocidade mínima da espaçonave era:",
+  "alts": [
+   "$\\dfrac{1-\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)}{1+\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)}\\,c$",
+   "$\\dfrac{1-\\left(\\dfrac{\\lambda_r}{\\lambda_g}\\right)}{1+\\left(\\dfrac{\\lambda_r}{\\lambda_g}\\right)}\\,c$",
+   "$\\dfrac{1-\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)^2}{1+\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)^2}\\,c$",
+   "$\\dfrac{1-\\left(\\dfrac{\\lambda_r}{\\lambda_g}\\right)^2}{1+\\left(\\dfrac{\\lambda_r}{\\lambda_g}\\right)^2}\\,c$",
+   "$\\dfrac{1+\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)}{1-\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)}\\,c$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime23-f19",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/ime-2023/ime23-f19.png",
+  "st": "{{fig}}\n\nEm dois experimentos, A e B, uma partícula foi fixada à esquerda e outra partícula à direita foi solta com velocidade nula, conforme geometrias apresentadas nas figuras acima. Em cada experimento, mediu-se a velocidade final que a partícula da direita alcançou muito tempo após ser solta.\n\n**Observação:**\n\n- os movimentos das partículas nos experimentos ocorrem sempre na horizontal e sem a influência da gravidade.\n\nDefinindo $v_A$ como a velocidade escalar final da partícula solta no experimento A e $v_B$ como a velocidade escalar final da partícula solta no experimento B, a razão $v_A/v_B$ é",
+  "alts": [
+   "$16/9$",
+   "$\\sqrt{2}$",
+   "$2$",
+   "$4$",
+   "$2\\sqrt{3}/3$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime23-f20",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Acústica|Doppler",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "MHS|Pêndulo"
+  ],
+  "fig": "figuras/ime-2023/ime23-f20.png",
+  "st": "{{fig}}\n\nUma fonte sonora está pendurada por um fio ideal, conforme ilustrado na figura, realizando um movimento pendular.\n\n**Dados:**\n\n- frequência da fonte sonora: $f$;\n- comprimento do fio do pêndulo: $L$;\n- aceleração da gravidade: $g$;\n- velocidade do som: $v$.\n\nSe $\\theta_{max}$ é o ângulo máximo atingido pelo fio que sustenta a fonte com relação à vertical, a frequência máxima do som ouvido por um observador localizado a uma distância ínfima do ponto mais baixo da trajetória da fonte é:",
+  "alts": [
+   "$\\dfrac{fv}{v-\\sqrt{2gL[1-\\mathrm{sen}(\\theta_{max})]}}$",
+   "$\\dfrac{fv}{v-\\sqrt{2gL[1-\\cos(\\theta_{max})]}}$",
+   "$\\dfrac{f}{v}\\left\\{v-\\sqrt{2gL[1-\\mathrm{sen}(\\theta_{max})]}\\right\\}$",
+   "$\\dfrac{f}{v}\\left\\{v-\\sqrt{2gL[1-\\cos(\\theta_{max})]}\\right\\}$",
+   "$\\dfrac{fv}{v-\\sqrt{2gL\\cos(\\theta_{max})}}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime23-f21",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2023/ime23-f21.png",
+  "st": "{{fig}}\n\nUma balança de massa desprezível recebe a aplicação de 3 forças, como indicado na figura acima. A distância $x$ assinalada, em metros, que garante o equilíbrio, é aproximadamente:",
+  "alts": [
+   "$2{,}0$",
+   "$6{,}0$",
+   "$8{,}3$",
+   "$9{,}1$",
+   "$14{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime23-f22",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": "figuras/ime-2023/ime23-f22.png",
+  "st": "{{fig}}\n\nConsidere uma parede plana que apresenta temperaturas conhecidas e distintas em suas superfícies A e B (Figura 1), respectivamente iguais a $T_{A1}$ e $T_{B1}$. De modo a minimizar a taxa de transferência de calor, decide-se recobrir a superfície B com uma película isolante.\n\n**Dados:**\n\n- espessura da parede: $10\\ \\mathrm{cm}$;\n- espessura da película isolante: $6\\ \\mathrm{mm}$;\n- razão entre a taxa de transferência de calor da parede recoberta com a película isolante e a taxa de transferência de calor na situação não isolada: $0{,}4$.\n\n**Observações:**\n\n- com o recobrimento da superfície B (Figura 2), suponha as temperaturas externas iguais a $T_P$ (lado da película) e a $T_{A2}$;\n- a taxa de transferência de calor é constante ao longo das paredes nas duas situações.\n\nPara garantir-se $T_{B1}-T_{A1}=T_P-T_{A2}$, a razão entre as condutividades térmicas da película isolante e do material da parede é:",
+  "alts": [
+   "$0{,}04$",
+   "$0{,}06$",
+   "$0{,}40$",
+   "$0{,}60$",
+   "$0{,}80$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime23-f23",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Duas partículas A e B de massas iguais se deslocam no plano XY. As coordenadas de suas posições, em função do instante de tempo $t$, em que $0\\le t\\le t_{choque}$, são, respectivamente, $S_A=(t^2-9t+13,\\ t-2)$ e $S_B=(-2t+3,\\ t^2-7t+13)$. No instante $t=t_{choque}$, as partículas chocam-se elasticamente. Imediatamente após o choque, o módulo da soma de seus vetores de velocidade é:",
+  "alts": [
+   "$\\sqrt{5}$",
+   "$\\sqrt{10}$",
+   "$\\sqrt{13}$",
+   "$\\sqrt{17}$",
+   "$\\sqrt{53}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime23-f24",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ime-2023/ime23-f24.png",
+  "st": "{{fig}}\n\nUma partícula de carga negativa, inicialmente em repouso, está sujeita ao seu peso e ao campo elétrico $\\vec{E}$ vertical constante provocado por um plano infinito eletrizado. Como mostrado na figura, a partícula está presa por um fio ideal não condutor enrolado a uma roldana em forma de anel. Essa roldana pode girar de forma solidária a uma outra roldana com o dobro da massa e o dobro do raio. Ao girar, o fio é desenrolado à mesma velocidade escalar dos pontos do perímetro da roldana menor.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- módulo do campo elétrico vertical: $E$;\n- massa da partícula: $m$;\n- massa da roldana menor: $m$;\n- massa da roldana maior: $2m$;\n- carga da partícula: $-Q$;\n- raio da roldana menor: $r$;\n- raio da roldana maior: $2r$.\n\n**Observações:**\n\n- as roldanas estão sustentadas por hastes presas do teto aos respectivos centros;\n- as roldanas giram sempre em torno de seus centros e sem atrito;\n- todos os pontos do anel de cada roldana sempre estão à mesma velocidade escalar;\n- toda a massa de cada roldana está igualmente distribuída em seu respectivo perímetro.\n\nPelo princípio da conservação da energia, conclui-se que a aceleração da partícula eletrizada, ao iniciar seu movimento, é:",
+  "alts": [
+   "$\\dfrac{(mg+EQ)}{2m}$",
+   "$\\dfrac{(mg+EQ)}{4m}$",
+   "$\\dfrac{3(mg+EQ)}{4m}$",
+   "$\\dfrac{9(mg+EQ)}{4m}$",
+   "$\\dfrac{(mg+EQ)}{8m}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime23-f25",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Velocidade/Aceleração Máxima",
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano"
+  ],
+  "fig": "figuras/ime-2023/ime23-f25.png",
+  "st": "{{fig}}\n\nA figura mostra um esquema com dois espelhos planos verticais presos a blocos que oscilam na mesma direção sobre uma superfície horizontal sem atrito. Observa-se também a presença de uma partícula em repouso.\n\n**Dados:**\n\n- amplitude da oscilação de cada bloco: $A$;\n- massa de cada conjunto (bloco e espelho): $m$;\n- constante elástica de cada mola: $k$.\n\n**Observações:**\n\n- cada espelho chega a encostar com velocidade nula na partícula em repouso, porém em instantes diferentes;\n- quando o espelho da esquerda encosta na partícula em repouso, o espelho da direita está voltando, com a mola se comprimindo, e à sua maior velocidade escalar.\n\nA maior distância relativa entre as imagens da partícula nos espelhos e a maior velocidade escalar relativa entre elas são, respectivamente:",
+  "alts": [
+   "$6A$ e $\\sqrt{2}A\\sqrt{k/m}$",
+   "$6A$ e $4\\sqrt{2}A\\sqrt{k/m}$",
+   "$6A$ e $2\\sqrt{2}A\\sqrt{k/m}$",
+   "$2(2+\\sqrt{2})A$ e $\\sqrt{2}A\\sqrt{k/m}$",
+   "$2(2+\\sqrt{2})A$ e $2\\sqrt{2}A\\sqrt{k/m}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime23-f26",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2023/ime23-f26.png",
+  "st": "{{fig}}\n\nA figura acima mostra um aparato com uma barra de aço vertical, tendo sua extremidade superior presa ao teto e sua extremidade inferior encostada na ponta de uma gangorra em forma de \"L\". Por sua vez, a gangorra também encosta em um apoio elástico, que é preso na parede indicada. Após a montagem do aparato, a barra de aço é aquecida por igual.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- massa da barra de aço: $m$;\n- comprimento da barra de aço: $c$;\n- coeficiente de dilatação linear da barra de aço: $\\alpha$;\n- coeficiente elástico do apoio: $k$;\n- comprimento horizontal da gangorra: $2L$;\n- comprimento vertical da gangorra: $L$;\n- variação de temperatura após o aquecimento: $T$.\n\n**Observações:**\n\n- a deformação da barra de aço após a dilatação é muito menor que $L$;\n- o pino indicado na figura mantém-se fixo;\n- antes do aquecimento, o apoio elástico está encostado na gangorra e sem energia potencial armazenada.\n\nAo final do processo de aquecimento, o trabalho realizado pela força peso da barra de aço e a energia potencial armazenada no apoio elástico são, respectivamente:",
+  "alts": [
+   "$mg\\alpha cT$ e $k(\\alpha cT)^2/8$",
+   "$mg\\alpha cT/2$ e $k(\\alpha cT)^2/8$",
+   "$mg\\alpha cT$ e $k(\\alpha TL)^2/16$",
+   "$mg\\alpha cT/2$ e $k(\\alpha TL)^2/16$",
+   "$mg\\alpha cT$ e $k(\\alpha TL)^2/8$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime23-f27",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Simetria",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2023/ime23-f27.png",
+  "st": "{{fig}}\n\nO circuito acima é alimentado por uma fonte de $12\\ \\mathrm{V}$. Todos os valores de resistências apresentados encontram-se em $\\Omega$. A potência, em $\\mathrm{W}$, fornecida pela fonte é:",
+  "alts": [
+   "$18$",
+   "$36$",
+   "$54$",
+   "$72$",
+   "$96$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime23-f28",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Ondas 2|N Fendas"
+  ],
+  "fig": "figuras/ime-2023/ime23-f28.png",
+  "st": "{{fig}}\n\nUm feixe de luz propaga-se na horizontal e atravessa uma rede de difração disposta na vertical.\n\n**Observações:**\n\n- comprimento de onda da luz: $\\lambda=5{,}5\\times10^{-7}\\ \\mathrm{m}$;\n- número de fendas por centímetro da rede de difração: $4000$.\n\nOs valores mais próximos para os senos dos ângulos $\\theta$, indicados na figura, para $\\theta>0$, correspondentes aos dois primeiros pontos brilhantes projetados numa parede vertical são:",
+  "alts": [
+   "$0{,}26$ e $0{,}72$",
+   "$0{,}09$ e $0{,}44$",
+   "$0{,}22$ e $0{,}44$",
+   "$0{,}26$ e $0{,}59$",
+   "$0{,}22$ e $0{,}59$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime23-f29",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/ime-2023/ime23-f29.png",
+  "st": "{{fig}}\n\nTrês partículas carregadas, inicialmente em repouso no plano da página, estão posicionadas sobre uma região do espaço submetida a uma densidade de fluxo magnético uniforme $\\vec{B}$, que aponta para dentro do plano da página. No instante $t=0$, a partícula localizada no ponto 1 é submetida a um impulso $\\vec{I}$ e descreve a trajetória indicada pela linha tracejada na figura, até ocorrer um choque perfeitamente inelástico com a partícula localizada no ponto 2. Pouco depois, outro choque perfeitamente inelástico ocorrerá com a partícula localizada na posição 3.\n\n**Dados:**\n\n- massa de cada partícula: $m$;\n- carga da partícula inicialmente na posição 1: $Q$;\n- carga da partícula inicialmente na posição 2: $2Q$;\n- carga da partícula inicialmente na posição 3: $3Q$;\n- módulo da densidade de fluxo magnético: $B$;\n- intensidade do impulso: $I$.\n\n**Observações:**\n\n- não há efeito gravitacional;\n- o sinal de $Q$ está em conformidade com a geometria da figura;\n- todas as forças de repulsão entre as partículas são desprezíveis;\n- a trajetória tracejada na figura é composta pela união de três arcos de $1/4$ de circunferência.\n\nA distância total percorrida pela partícula impulsionada desde a posição 1 até o ponto identificado como final é:",
+  "alts": [
+   "$\\dfrac{1}{2}\\left(\\dfrac{I\\pi}{QB}\\right)$",
+   "$\\dfrac{1}{4}\\left(\\dfrac{I\\pi}{QB}\\right)$",
+   "$\\dfrac{7}{8}\\left(\\dfrac{I\\pi}{QB}\\right)$",
+   "$\\dfrac{3}{4}\\left(\\dfrac{I\\pi}{QB}\\right)$",
+   "$\\dfrac{7}{12}\\left(\\dfrac{I\\pi}{QB}\\right)$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime23-f30",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Refração, Dioptros e Prismas|Dispersão da Luz"
+  ],
+  "fig": "figuras/ime-2023/ime23-f30.png",
+  "st": "{{fig}}\n\nA figura mostra uma luneta, com foco ajustável, que possui em sua extremidade uma lente plano-convexa de raio de curvatura $R$. O índice de refração da lente varia com o comprimento de onda $\\lambda$ da luz incidente de acordo com a expressão:\n\n$$n(\\lambda)=A+\\frac{B}{\\lambda^2}$$\n\nA distância do plano da lente até o fundo da luneta é $L+\\Delta L$, com $L$ de valor fixo e $\\Delta L$ que pode ser ajustado, de forma a coincidir o ponto focal da lente sempre com o fundo, ou seja, onde se encontra o observador. A luneta deve possibilitar que se foquem as luzes de comprimento de onda no intervalo $0{,}4\\ \\mu\\mathrm{m}\\le\\lambda\\le0{,}7\\ \\mu\\mathrm{m}$.\n\n**Dados:**\n\n- raio de curvatura da superfície convexa da lente: $R=7\\ \\mathrm{cm}$;\n- constante A da expressão: $1{,}5$;\n- constante B da expressão: $0{,}00784\\ \\mu\\mathrm{m^2}$;\n- índice de refração à esquerda e à direita da lente: $1$.\n\n**Observação:**\n\n- a lente é plana à esquerda e convexa à direita.\n\nSabendo que $\\Delta L$ pode ser nulo, o seu maior valor possível é, em $\\mathrm{cm}$, aproximadamente:",
+  "alts": [
+   "$0{,}35$",
+   "$0{,}70$",
+   "$1{,}40$",
+   "$3{,}50$",
+   "$7{,}00$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime23-d01",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Retilínea|Força Elástica",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2023/ime23-d01.png",
+  "st": "{{fig}}\n\nUm sistema de medição da energia de um projétil funciona conforme a figura acima. No aparato mostrado, um provete, que pode ser equiparado a uma máquina térmica, recebe $250\\ \\mathrm{J}$ de uma fonte quente (pólvora) e possui rendimento de $40\\%$. Tal equipamento dispara um projétil à velocidade $v$ contra um alvo móvel de alumínio solidário a uma mola inicialmente relaxada de constante elástica $k$. O projétil aloja-se completamente no interior do alvo. Acoplado ao sistema alvo-mola, um mostrador permite a leitura direta da energia $E$ absorvida pela mola após o impacto, conforme a deflexão $x$ máxima experimentada.\n\n**Dados:**\n\n- constante elástica da mola: $k=5000\\ \\mathrm{N/m}$;\n- massa do projétil: $5\\ \\mathrm{g}$;\n- massa do alvo móvel de alumínio: $495\\ \\mathrm{g}$.\n\n**Observação:**\n\n- despreze o atrito entre o alvo móvel e o solo.\n\nDiante do exposto, determine:\n\na) a velocidade inicial $v$ do projétil;\n\nb) a deflexão $x$ máxima experimentada pela mola, após o impacto do projétil;\n\nc) o valor de energia $E$ indicada pelo mostrador acoplado ao sistema.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d02",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Calorimetria|Calor Sensível e Latente",
+   "Termometria e Dilatação|Dilatação",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2023/ime23-d02.png",
+  "st": "{{fig}}\n\nUm cubo, confeccionado com material volumetricamente homogêneo, foi colocado em um pequeno tanque com $38{,}75$ litros de água a $15\\ ^\\circ\\mathrm{C}$. O cubo encontra-se à mesma temperatura da água e flutuando, conforme ilustrado na figura. O tanque possui um sistema de aquecimento elétrico, representado na figura pelo circuito, que permite elevar a temperatura da água.\n\n**Dados:**\n\n- comprimento da aresta do cubo: $L=25\\ \\mathrm{cm}$;\n- calor específico do material do cubo: $0{,}8\\ \\mathrm{cal/(g\\cdot{}^\\circ C)}$;\n- coeficiente de dilatação térmica volumétrica do material do cubo: $1{,}248\\times10^{-2}\\ /^\\circ\\mathrm{C}$;\n- massa específica da água: $1{,}0\\ \\mathrm{g/cm^3}$;\n- calor específico da água: $1{,}0\\ \\mathrm{cal/(g\\cdot{}^\\circ C)}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm{J}$.\n\n**Observações:**\n\n- durante o aquecimento não haverá diferença de temperatura entre a água e o cubo;\n- as perdas de energia para o meio ambiente são desprezíveis nos eventos considerados;\n- toda a dissipação de energia elétrica no resistor imerso em água é transformada em calor;\n- o cubo mantém sua forma quando dilatado.\n\nEm determinado instante, a chave S do sistema de aquecimento é fechada por $35\\ \\mathrm{min}$. Após esse tempo, determine:\n\na) a quantidade de energia fornecida pelo sistema de aquecimento, em $\\mathrm{cal}$;\n\nb) a temperatura da água e do cubo, em $^\\circ\\mathrm{C}$;\n\nc) a porcentagem do volume do cubo que estará fora da água.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d03",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Dinâmica Retilínea|Polias",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2023/ime23-d03.png",
+  "st": "{{fig}}\n\nA figura mostra três roldanas ideais presas ao teto por hastes verticais e três partículas carregadas eletricamente. De acordo com a geometria apresentada, duas partículas de carga negativa $-Q$ estão penduradas por um fio ideal e uma terceira partícula de carga positiva desconhecida $+q$ está fixada ao centro da roldana maior por uma quarta haste. Todas as partículas estão sujeitas a um campo elétrico uniforme vertical provocado por um plano infinito horizontal uniformemente carregado positivamente.\n\n**Dados:**\n\n- massa de cada partícula: $m$;\n- raios das roldanas: $r$, $2r$ e $r$;\n- módulo do campo elétrico: $E$.\n\n**Observações:**\n\n- todos os quatro segmentos do fio desenrolados das roldanas estão na direção vertical;\n- as roldanas e as partículas estão num mesmo plano;\n- as três partículas estão inicialmente em equilíbrio na mesma reta paralela ao plano horizontal;\n- os efeitos gravitacionais e as massas das roldanas e das hastes são desprezíveis;\n- não há atrito entre o fio e as roldanas;\n- o fio que passa pelas roldanas é inextensível e isolante.\n\nDiante do exposto, determine:\n\na) o valor da carga $q$, em função de $Q$, para que o sistema fique na condição de equilíbrio imposta;\n\nb) a força de reação na haste vertical central na condição do sistema em equilíbrio, em função de $E$ e $Q$;\n\nc) as acelerações de cada partícula imediatamente após uma eventual ruptura da haste que sustenta a roldana central, em função de $E$, $m$ e $Q$;\n\nd) a força de reação nas hastes laterais imediatamente após uma eventual ruptura da haste central.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d04",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/ime-2023/ime23-d04.png",
+  "st": "{{fig}}\n\nUma corda de massa $m$ uniformemente distribuída pelo seu comprimento $L$ é mantida fixa em uma das extremidades e gira horizontalmente à velocidade angular $\\omega$.\n\n**Observações:**\n\n- a corda permanece sempre esticada;\n- a extremidade solta da corda percorre um círculo de raio $L$;\n- despreze a força peso sobre a corda.\n\nDetermine:\n\na) a força de reação no extremo fixo da corda;\n\nb) a tensão na corda, em função da posição $x$ indicada na figura, onde se encontra um pulso de onda transversal que se propaga a partir da extremidade solta;\n\nc) a velocidade de propagação do pulso de onda em função de $x$.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d05",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Acústica|Doppler",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": null,
+  "st": "Em uma experiência de campo, uma fonte sonora é deixada cair de um helicóptero a velocidade inicial nula. Um observador situado a uma distância desprezível do ponto de impacto no solo usa um instrumento para registrar a frequência da onda emitida pela fonte. Antes de a fonte atingir o solo, a frequência medida aumenta a princípio, mas depois se torna constante dentro do limite de precisão do instrumento.\n\n**Dados:**\n\n- massa da fonte sonora: $m$;\n- frequência da fonte sonora: $f_0$;\n- frequência máxima captada pelo instrumento do observador: $f_1$;\n- velocidade local do som: $v_s$;\n- aceleração da gravidade: $g$.\n\nSupondo que a força de arrasto que o ar exerce sobre a fonte sonora é dada por $F=cv^2$, no sentido oposto ao do movimento, em que $c$ é uma constante a ser calculada e $v$ é a velocidade escalar instantânea da fonte:\n\na) Determine a velocidade máxima da fonte medida pelo observador em função dos dados listados acima.\n\nb) Determine o valor da constante $c$.\n\nc) Ao tentar exprimir a velocidade $v$ em função do tempo $t$, em que $t=0$ é o instante em que a fonte deixa o repouso, indique quais das cinco funções abaixo, em que $k_1$ e $k_2$ são constantes positivas, não servem como aproximações de $v(t)$ por serem inconsistentes no início e na estabilização da velocidade.\n\n$$v(t)\\approx f_1(t)=\\frac{k_1t}{1+k_2t}$$\n\n$$v(t)\\approx f_2(t)=\\frac{k_1t^2}{1+k_2t}$$\n\n$$v(t)\\approx f_3(t)=\\frac{k_1}{1+k_2t}$$\n\n$$v(t)\\approx f_4(t)=k_1\\left(1-e^{-t/k_2}\\right)$$\n\n$$v(t)\\approx f_5(t)=\\frac{k_1\\left(1-e^{-t/k_2}\\right)}{1+e^{-t/k_2}}$$",
+  "gab": null
+ },
+ {
+  "id": "ime23-d06",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Atrito",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2023/ime23-d06.png",
+  "st": "{{fig}}\n\nA figura acima mostra dois caminhos 1 e 2. As partes iniciais de ambos são horizontais e lisas, sendo que, nos dois casos, os blocos A e B partem a mesma velocidade de uma mesma posição de referência.\n\nNo instante $t_1$, o bloco A começa a subir uma rampa lisa, lançando-se ao final da mesma. Nesse mesmo instante $t_1$, o bloco B passa a percorrer um trecho rugoso de comprimento igual ao da base da rampa. Após esse trecho, o caminho 2 volta a ser liso.\n\n**Dados:**\n\n- velocidade escalar inicial dos blocos: $v=8\\ \\mathrm{m/s}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\nConsiderando que, imediatamente após o lançamento do bloco A da rampa, as velocidades horizontais dos blocos são as mesmas e que o bloco B já passou o trecho rugoso, determine:\n\na) o coeficiente de atrito do trecho rugoso do caminho 2;\n\nb) a distância horizontal entre os blocos imediatamente após o lançamento do bloco A;\n\nc) o tempo total que o bloco A leva desde o início da subida da rampa até atingir o solo horizontal após o lançamento.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d07",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2023/ime23-d07.png",
+  "st": "{{fig}}\n\nA energia geotérmica tem recebido atenção nos últimos tempos de modo a mitigar a dependência de combustíveis oriundos de fontes não renováveis. Nesta perspectiva, um grupo de pesquisadores decide aproveitar a disponibilidade de uma nascente de água quente natural para ser empregada na situação descrita a seguir.\n\nA água quente é resfriada através de certo processo, sendo que a taxa de calor deste resfriamento é empregada para acionar um motor térmico A, que opera em um ciclo termodinâmico. Por sua vez, a potência disponibilizada pelo motor térmico A é utilizada para operar um ciclo de refrigeração. Torna-se necessário selecionar uma bomba hidráulica que transporte a água da nascente para o laboratório onde a experiência será conduzida. Um técnico experiente afirma que é possível aproveitar uma bomba B que se encontra em estoque, dispensando a necessidade de aquisição de outra bomba hidráulica.\n\n**Dados:**\n\n- temperatura da fonte quente associada ao ciclo do motor A: $97\\ ^\\circ\\mathrm{C}$;\n- temperatura no interior do laboratório: $27\\ ^\\circ\\mathrm{C}$;\n- queda de temperatura da corrente de água empregada no ciclo do motor A: $22{,}5\\ ^\\circ\\mathrm{C}$;\n- temperatura da fonte fria do ciclo de refrigeração: $-13\\ ^\\circ\\mathrm{C}$;\n- calor específico da água: $4\\ \\mathrm{kJ/(kg\\cdot K)}$;\n- taxa de transferência de calor da fonte fria para o ciclo de refrigeração: $23{,}4\\ \\mathrm{kJ/min}$;\n- índice de aproveitamento da potência recebida pelo refrigerador do ciclo do motor A: $20\\%$;\n- rendimento do ciclo do motor A: $111/210$ do possível via Ciclo de Carnot;\n- rendimento do ciclo de refrigeração: $2/5$ do possível via Ciclo de Carnot;\n- faixa de operação da bomba B disponível em estoque: $6\\ \\mathrm{kg}$ por minuto $\\pm20\\%$.\n\nBaseado nos dados listados acima e em uma análise justificada da situação descrita:\n\na) discuta se a afirmativa do técnico está correta;\n\nb) calcule a taxa de transferência de calor, em $\\mathrm{W}$, recebida pelo ambiente do laboratório.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d08",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Transformadores",
+   "Eletromagnetismo 2|Bobina"
+  ],
+  "fig": "figuras/ime-2023/ime23-d08.png",
+  "st": "{{fig}}\n\nA Figura 1 mostra um circuito magnético formado por um material ferromagnético de seção reta retangular $2\\ \\mathrm{cm}\\times20\\ \\mathrm{cm}$, uma bobina primária com $1000$ espiras e uma bobina secundária com $200$ espiras. A variação do módulo da densidade de fluxo magnético ($B$), em função da força magnetomotriz ($\\mathcal{F}_{mm}$), é mostrada na Figura 2.\n\n**Observação:**\n\n- considere o módulo do fluxo magnético $\\Phi(t)$ constante ao longo do material ferromagnético e com a orientação indicada na Figura 1.\n\nSabendo que a corrente $i(t)$, em função do tempo $t$, mostrada na Figura 3, é aplicada à bobina primária do circuito, esboce os gráficos do(a):\n\na) fluxo magnético $\\Phi(t)$ ao longo do material ferromagnético para $0\\le t\\le8\\ \\mathrm{s}$;\n\nb) tensão induzida $e_2(t)$ na bobina secundária para $0\\le t\\le8\\ \\mathrm{s}$.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d09",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Treliças|Treliça",
+   "Treliças|Treliça 3D"
+  ],
+  "fig": "figuras/ime-2023/ime23-d09.png",
+  "st": "{{fig}}\n\nUm reservatório com $4\\ \\mathrm{m}\\times5\\ \\mathrm{m}$ de base retangular contém $1000\\ \\mathrm{L}$ de água. Duas treliças iguais em planos paralelos verticais o sustentam na configuração mostrada na figura acima, por meio de quatro apoios que estão representados por pequenos triângulos. No instante $t=0$, a água passa a entrar no reservatório a uma vazão de $2\\ \\mathrm{m^3/min}$.\n\n**Dados:**\n\n- área transversal de cada barra das treliças: $0{,}04\\ \\mathrm{m^2}$;\n- pressão de ruptura de cada barra das treliças: $1\\ \\mathrm{MPa}$;\n- $\\sqrt{2}\\approx1{,}4$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- massa específica da água: $1000\\ \\mathrm{kg/m^3}$.\n\n**Observações:**\n\n- os quatro apoios do reservatório de água estão num mesmo plano horizontal;\n- as paredes laterais do reservatório de água estão contidas em planos verticais;\n- despreze o peso do reservatório;\n- a pressão em cada barra das treliças é constante em sua área;\n- cada treliça é indeformável e apenas pode se romper quando alguma pressão de ruptura for atingida.\n\nMediante os dados apresentados, determine:\n\na) o módulo da tensão em cada uma das barras das treliças na iminência do primeiro rompimento de barra devido ao aumento do peso acumulado no reservatório;\n\nb) o instante $t$ em que ocorre o primeiro rompimento de barra.",
+  "gab": null
+ },
+ {
+  "id": "ime23-d10",
+  "prova": "IME",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Gravitação Universal|Força no interior do planeta",
+   "Gravitação Universal|Energia Interior do Planeta",
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": "figuras/ime-2023/ime23-d10.png",
+  "st": "{{fig}}\n\nA figura acima ilustra um planeta esférico hipotético de raio $R$ e massa $M$ uniformemente distribuída em seu volume.\n\nSeja um corpo de massa $m$ que possa ser movimentado por meio de motores.\n\nEm uma primeira etapa A, o corpo descreve uma órbita circular de raio $r_2$ em uma cavidade estreita no interior do planeta.\n\nEm uma etapa B, os motores do corpo são acionados para transportá-lo, através de uma passagem não representada na figura acima, da órbita circular de raio $r_2$ para a órbita circular de raio $r_3$.\n\nEm uma etapa C, o corpo descreve uma órbita circular de raio $r_3$.\n\n**Dado:**\n\n- constante universal da gravitação: $G$.\n\n**Observações:**\n\n- despreze o atrito agindo no movimento do corpo;\n- para efeitos gravitacionais, despreze a falta de massa na cavidade de raio $r_2$.\n\nDiante do exposto, determine:\n\na) o trabalho realizado pela força gravitacional para o corpo dar uma volta pela órbita circular de raio $r_2$ durante a etapa A;\n\nb) a velocidade de órbita do corpo durante a etapa A;\n\nc) o trabalho realizado pelos motores para cumprir a etapa B, ou seja, mudar a trajetória do corpo da órbita circular de raio $r_2$ para a órbita circular de raio $r_3$;\n\nd) o período para completar uma volta em torno do planeta durante a etapa C.",
+  "gab": null
+ }
+]
