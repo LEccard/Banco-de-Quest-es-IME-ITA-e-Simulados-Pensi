@@ -1,0 +1,165 @@
+[
+ {
+  "id": "pensi26-c5-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "De uma planície horizontal, duas partículas são lançadas de posições opostas perfazendo trajetórias num mesmo plano vertical e se chocando elasticamente no ponto de sua altitude máxima — a mesma para ambas. A primeira partícula é lançada a $30^\\circ$ e aterriza a $90^\\circ$, também em relação ao solo, a uma distância $L$ de seu lançamento. A segunda é lançada a $60^\\circ$ em relação ao solo. Desprezando a resistência do ar, determine:\n\na) a relação entre as massas das partículas;\n\nb) a distância entre os pontos de lançamento;\n\nc) a distância horizontal percorrida pela segunda partícula.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Atrito",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d02.png",
+  "st": "A figura abaixo mostra uma barra homogênea de massa $M$ que se encontra em equilíbrio. Sabendo que a corda que está segurando a barra tem comprimento $L$ e massa $m \\ll M$, e que nesta corda tem um dispositivo que permite a medida de frequências sonoras pela observação da ressonância entre o som e a corda oscilando em seu modo fundamental, determine:\n\n{{fig}}\n\na) O coeficiente de atrito estático da barra com o solo.\n\nb) a frequência medida pelo dispositivo em função de $M$, $m$ e $L$.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d03.png",
+  "st": "Uma fonte pontual monocromática de luz encontra-se inicialmente na mediatriz formada pelo par de fendas dispostas em frente a um anteparo, as quais estão posicionadas a uma distância de $a = 2\\ \\mu\\mathrm{m}$ uma da outra.\n\n{{fig}}\n\nObservou-se que, após deslocar a fonte verticalmente, de modo que esta fique alinhada com uma das fendas, o máximo central foi deslocado em $4\\ \\mathrm{mm}$ no anteparo posicionado a uma distância $D = 10\\ \\mathrm{m}$. Para a situação proposta, determine:\n\na) A distância $L$ da fonte à fenda superior.\n\nb) O número de pontos escuros visualizados no anteparo, considerando que este possui um comprimento de $15\\ \\mathrm{m}$ centrado na mediatriz das fendas.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d04.png",
+  "st": "Em cima de uma mesa, um bloco de massa $m$ está conectado com a extremidade de uma mola ideal de constante elástica $k$ e comprimento natural $L$, que possui sua outra extremidade presa em uma articulação esférica. Tal articulação está fixa no espaço, porém gira em torno de si mesma com velocidade angular $\\omega$ constante. Dessa maneira, o corpo realiza um movimento circular em torno da articulação, com a mesma velocidade angular.\n\n{{fig}}\n\nEm certo instante $t = 0$, o corpo é deslocado por uma distância $D$ radial, no sentido de afastá-lo da articulação. A partir deste instante, é visto que o movimento do corpo é uma composição de um movimento circular uniforme com um movimento oscilatório radial. Dessa forma, determine:\n\na) A frequência de oscilações do movimento oscilatório do corpo.\n\nb) Considerando a articulação como origem de um sistema de coordenadas, e que no instante $t = 0$ o corpo estava na posição de coordenada $y = 0$ estando à direita da articulação, calcule a posição $(x, y)$ do corpo para um instante $t$ genérico.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Hidrostática|Tubo em U",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d05.png",
+  "st": "Observe o esquema de vasos comunicantes a seguir, fora de escala, em repouso, onde têm-se água (densidade $\\rho_1 = 1\\ \\mathrm{g/cm^3}$), óleo (densidade $\\rho_2 = 0{,}8\\ \\mathrm{g/cm^3}$) e uma câmara de gás com uma válvula fechada. Considere que todo o aparato se encontra em uma região de pressão atmosférica igual a $10^5\\ \\mathrm{Pa}$.\n\n{{fig}}\n\nInicialmente, a altura $h_0$ do desenho vale $0{,}25\\ \\mathrm{m}$, e o gás está a uma pressão de $103 \\cdot 10^3\\ \\mathrm{Pa}$. Em algum instante, a válvula é aberta e o gás é liberado para a atmosfera. Considerando as áreas das seções transversais dos vasos marcadas na figura, calcule:\n\na) A altura $d$ da situação inicial.\n\nb) O quanto o nível de água do vaso de maior área de seção se desloca ao abrir-se a válvula.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Termometria e Dilatação|Dilatação",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d06.png",
+  "st": "Um engenheiro do ITA, com o objetivo de gerar uma máquina para o aquecimento de água de massa $M$, produziu o esquema a seguir.\n\n{{fig}}\n\nA figura acima ilustra uma espira circular de raio $r$, massa $m$ e material de resistência desprezível submetida a um campo magnético uniforme $B$ em toda sua área. Um pedaço desta espira está submersa na água, o qual contém uma resistência $R$ constante com a temperatura. Em determinado momento é fornecida uma potência constante $P$ durante um tempo $t_1$ à espira, de modo que esta sofre dilatação térmica, ocasionando em uma corrente elétrica fluindo nela e no resistor, aquecendo a água. Em seguida, é desligada a fonte de calor, e retirada a espira da água, sendo esta resfriada até a temperatura original para, em seguida, repetir o ciclo. Considerando que o corpo da espira não troca calor com a água, e sendo o coeficiente de dilatação linear do material da espira igual a $\\alpha$, e seu calor específico $c$, determine:\n\na) O rendimento da máquina térmica.\n\nb) O aumento na temperatura da massa $M$ de água (calor específico $c_{água}$), após $n$ ciclos.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d07.png",
+  "st": "A figura abaixo ilustra um circuito composto por 5 resistores, 3 capacitores e 2 baterias, com resistências internas iguais a $1\\ \\Omega$ e $2\\ \\Omega$, respectivamente:\n\n{{fig}}\n\nEm determinado momento, ambas as baterias são conectadas simultaneamente ao circuito, em $t = 0$, estando todos os capacitores descarregados. Determine:\n\na) A corrente elétrica que atravessa os capacitores em $t = 0$.\n\nb) A carga final de cada capacitor, após atingido o estado estacionário.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d08.png",
+  "st": "A figura ilustra uma massa $M$ sustentada por um conjunto de barras metálicas de área $A$, sustentadas pelos dois apoios fixos representados:\n\n{{fig}}\n\nSabe-se que toda a região sofre o efeito de um campo magnético uniforme de componentes $\\vec{B} = (B_x,\\ k\\,t,\\ 0)$, $k > 0$. Além disso, as barras, de massa desprezível, possuem resistividade $\\rho$ e contam com uma haste móvel que pode deslocar-se uma distância $\\Delta x$ ao longo do eixo $x$, de modo a garantir o equilíbrio do sistema.\n\nDetermine:\n\na) O sentido de $B_x$, de modo a permitir o equilíbrio do sistema.\n\nb) O valor de $\\Delta x$ que garanta o equilíbrio das barras metálicas, em função de todos os parâmetros do enunciado.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Momento Angular"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-d09.png",
+  "st": "Um satélite orbita um corpo negro pontual de massa $M$ em uma órbita circular no sentido horário a uma distância $d$ de seu centro. Considere que a massa do corpo negro é muito maior que a massa do satélite. Em determinado ponto de sua trajetória, uma pequena massa é disparada com velocidade $v_0$ em relação ao satélite, formando um ângulo $\\alpha$ com a reta que o conecta ao corpo negro.\n\n{{fig}}\n\nPara a situação proposta, determine:\n\na) O período do movimento da massa ao redor do corpo negro, em função de $\\alpha$, $v_0$, $G$, $M$ e $d$.\n\nb) Caso a massa seja solta em repouso em relação ao corpo negro, quanto tempo levará para este atingir o corpo negro.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c5-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo",
+   "Relatividade Restrita|Equações de Lorentz"
+  ],
+  "fig": null,
+  "st": "Como uma forma de compensar a dificuldade de sua prova, um professor decide utilizar dos efeitos relativísticos para reduzir a extensão da prova. Para isso, ele posicionou um imenso relógio na posição $x = 3$ horas-luz. Iniciada a prova às 12 h no relógio do professor, em repouso, os alunos foram informados por este que, assim que visualizassem o relógio marcando 15 h, a prova seria finalizada. Sabendo que os alunos partiram da nave da posição $x = 0$, ao lado do professor, com uma velocidade $v_x = 0{,}8c$, determine:\n\na) O tempo de prova para os alunos.\n\nb) Considerando que os alunos param instantaneamente após finalizar a prova, a distância destes alunos ao professor ao final da prova.",
+  "gab": null
+ }
+]

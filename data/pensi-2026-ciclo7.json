@@ -1,0 +1,167 @@
+[
+ {
+  "id": "pensi26-c7-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d01.png",
+  "st": "{{fig}}\n\nUma mola comprimida por uma deformação $x$ está em contato com um corpo de massa $m$, que se encontra inicialmente em repouso no Ponto A da rampa circular. O corpo é liberado e inicia um movimento sem atrito na rampa. Ao atingir o ponto B sob um ângulo $\\theta$ indicado na figura, o corpo abandona a superfície da rampa. No ponto mais alto da trajetória, entra em contato com uma superfície plana horizontal com coeficiente de atrito cinético $\\mu$. Após deslocar-se por uma distância $d$ nesta superfície horizontal, o corpo atinge o repouso. Determine, em função dos parâmetros mencionados:\n\na) a altura final do corpo $H_f$ em relação ao solo;\n\nb) a distância $d$ percorrida ao longo da superfície plana horizontal.\n\n**Dados:** aceleração da gravidade: $g$; constante elástica da mola: $k$; raio da rampa circular: $h$.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Espelhos Planos e Esféricos|Sombra e Eclipses"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d02.png",
+  "st": "{{fig}}\n\nA figura apresenta uma fonte de luz e um objeto com carga $+q$ e massa $m$ que penetram numa região sujeita a um campo elétrico $E$ uniforme e sem a influência da força da gravidade. No instante $t = 0$, suas velocidades horizontais iniciais são $v$ e $2v$, respectivamente. Determine:\n\na) o instante $t$ em que o objeto se choca com o anteparo;\n\nb) a equação da posição da sombra do objeto no anteparo em função do tempo;\n\nc) a velocidade máxima da sombra do objeto no anteparo;\n\nd) a equação da velocidade da sombra do objeto no anteparo em função do tempo caso o campo elétrico esteja agindo horizontalmente da esquerda para a direita.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Ondas 1|Tubos Aberto e Fechado"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d03.png",
+  "st": "Considere o sistema mostrado abaixo onde um recipiente cilíndrico com gás ideal é mantido a uma temperatura $T$ por ação de uma placa quente. A tampa do recipiente, com massa $m$, é equilibrada pela ação do gás. Esta tampa está conectada, por meio de uma haste não deformável, ao êmbolo de um tubo de ar, aberto na extremidade inferior, mantendo os dois sempre na mesma altura. Sabendo-se que existe um diapasão vibrando a uma frequência $f$ na extremidade aberta, determine o menor número de mols do gás necessário para que seja observado o modo fundamental de ressonância do tubo de ar.\n\n{{fig}}\n\n**Dado:** velocidade de propagação do som no ar: $v$\n\n**Observação:** o conjunto haste-êmbolo possui massa desprezível.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Em visita a uma instalação fabril, um engenheiro observa o funcionamento de uma máquina térmica que produz trabalho e opera em um ciclo termodinâmico, extraindo energia de um reservatório térmico a $1000\\ \\mathrm{K}$ e rejeitando calor para um segundo reservatório a $600\\ \\mathrm{K}$. Os dados de operação da máquina indicam que seu índice de desempenho é $80\\%$. Ele afirma que é possível racionalizar a operação acoplando uma segunda máquina térmica ao reservatório de menor temperatura e fazendo com que esta rejeite calor para o ambiente, que se encontra a $300\\ \\mathrm{K}$. Ao ser informado de que apenas $60\\%$ do calor rejeitado pela primeira máquina pode ser efetivamente aproveitado, o engenheiro argumenta que, sob estas condições, a segunda máquina pode disponibilizar uma quantidade de trabalho igual a $30\\%$ da primeira máquina. Admite-se que o índice de desempenho da segunda máquina, que também opera em um ciclo termodinâmico, é metade do da primeira máquina. Por meio de uma análise termodinâmica do problema, verifique se o valor de $30\\%$ está correto.\n\n**Observação:** o índice de desempenho de uma máquina térmica é a razão entre o seu rendimento real e o rendimento máximo teoricamente admissível.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d05.png",
+  "st": "{{fig}}\n\nUma fonte de tensão com uma resistência interna, $R_{int}$, tem as barras $B_1$ e $B_2$ condutoras conectadas aos seus terminais A e B, conforme apresentado na Figura 1. A barra $B_3$, de $30\\ \\mathrm{m}$ de comprimento, pode mover-se sem atrito sobre as barras $B_1$ e $B_2$ e inicialmente encontra-se em repouso na posição $x = 0\\ \\mathrm{m}$.\n\nNo instante $t = 0$, a barra $B_3$ começa a deslocar-se para a direita, com velocidade $v(t)$ dada pelo gráfico apresentado na Figura 2.\n\nA fonte de tensão possui característica terminal dada pelo gráfico apresentado na Figura 3, onde $I_{fonte}$ é a corrente fornecida pela fonte de tensão e $V_{AB}$ é a tensão medida entre os seus terminais A e B.\n\nDiante do exposto, determine:\n\na) O valor da resistência $R_{int}$ da fonte de tensão (que é desprezível quando comparado com a da barra $B_3$);\n\nb) A distância percorrida pela barra $B_3$ no instante em que a tensão entre suas extremidades for igual a metade da tensão $V_{int}$;\n\nc) Em que instante de tempo a barra atingirá a distância percorrida no item b;\n\nd) A corrente $I_{fonte}$ no instante calculado no item c.\n\n**Dados:** resistividades das barras $B_1$, $B_2$ e $B_3$: $\\rho = 0{,}5\\ \\Omega\\mathrm{m}$; área da seção transversal das barras $B_1$, $B_2$ e $B_3$: $2{,}5\\ \\mathrm{mm^2}$.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa",
+   "Hidrostática|Pascal/Prensa Hidráulica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d06.png",
+  "st": "Os renomados engenheiros Eccard e Marins desejam equilibrar o símbolo do Pensi, formado por diversos cubos de aresta $a$, inteiros ou cortados, em uma grandiosa demonstração para seus alunos. A disposição dos objetos está representada na figura abaixo:\n\n{{fig}}\n\nConforme ilustrado acima, o símbolo é apoiado na extremidade de uma gangorra de massa $M$, sendo equilibrado por um cabo de aço horizontal preso à parede. Na outra extremidade, a gangorra é equilibrada por uma força $F$, acoplada por um sistema hidráulico. Dados:\n\n| Grandeza | Valor |\n|---|---|\n| Aresta dos cubos | $a = 2\\ \\mathrm{m}$ |\n| Massa de cada cubo | $m = 3{,}8\\ \\mathrm{kg}$ |\n| Comprimento da gangorra | $L = 15\\ \\mathrm{m}$ |\n| Massa da gangorra | $M = 36{,}2\\ \\mathrm{kg}$ |\n| Distância do apoio à base do P | $d = 5\\ \\mathrm{m}$ |\n| Área do pistão $A_1$ | $300\\ \\mathrm{cm^2}$ |\n| Área do pistão $A_2$ | $100\\ \\mathrm{cm^2}$ |\n\nConsidere o símbolo constituído por diversos cubos e prismas de profundidade $a$.\n\nPara a situação fornecida, determine:\n\na) A tensão mínima que o cabo de aço deve suportar para equilibrar o símbolo.\n\nb) O coeficiente de atrito mínimo entre o “P” e a gangorra para a situação descrita.\n\nc) A força $F$ exercida para equilibrar a gangorra.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "MHS|Massa Mola",
+   "MHS|Energia MHS"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d07.png",
+  "st": "{{fig}}\n\nNa Figura 1 é apresentado um corpo de massa $m$ e carga $+q$ imerso em um campo magnético $B$. O corpo possui uma velocidade $v$ perpendicular ao campo magnético. Nele incide um feixe de luz paralela que o ilumina, projetando a sua sombra em uma tela onde executa um movimento equivalente ao de um corpo com massa $m$ preso a uma mola, conforme apresentado na Figura 2. Determine:\n\na) o valor da constante elástica da mola;\n\nb) a energia potencial elástica máxima;\n\nc) a velocidade máxima do corpo;\n\nd) a frequência do movimento.\n\n**Observação:** despreze a ação da gravidade.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Simetria",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d08.png",
+  "st": "A malha de resistores apresentada na figura ao lado é conectada pelos terminais $A$ e $C$ a uma fonte de tensão constante. A malha é submersa em um recipiente com água e, após 20 minutos, observa-se que o líquido entra em ebulição. Repetindo as condições mencionadas, determine o tempo que a água levaria para entrar em ebulição, caso a fonte tivesse sido conectada aos terminais $A$ e $B$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Ondas 2|Fenda Única"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d09.png",
+  "st": "{{fig}}\n\nUma fenda é iluminada com luz monocromática cujo comprimento de onda é igual a $510\\ \\mathrm{nm}$. Em um grande anteparo, capaz de refletir toda a luz que atravessa a fenda, são observados apenas cinco mínimos de intensidade de cada lado do máximo central. Sabendo que um dos mínimos encontra-se em $\\theta$, tal que $\\mathrm{sen}(\\theta) = \\dfrac{3}{4}$ e $\\cos(\\theta) = \\dfrac{\\sqrt{7}}{4}$, sendo assim:\n\na) Determine a largura da fenda.\n\nb) Sabendo que a interferência no anteparo é causada pela diferença de caminhos entre dois raios de mesma intensidade, calcule a razão $I_1/I_2$ entre as intensidades luminosas medidas em dois pontos do anteparo, cujas posições angulares, medidas em relação ao eixo do máximo central, satisfazem: $\\mathrm{sen}\\,\\theta_1 = \\dfrac{1}{16}$ e $\\mathrm{sen}\\,\\theta_2 = \\dfrac{1}{8}$.\n\nConsidere a fenda uniformemente iluminada e adote a aproximação de anteparo distante, desprezando as variações dos fatores geométricos de propagação entre esses pontos.",
+  "gab": null
+ },
+ {
+  "id": "pensi26-c7-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Lentes|Posição e Aumento Imagem",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7-d10.png",
+  "st": "A figura abaixo ilustra uma lente convexo-côncava posicionada de frente para um anteparo vertical.\n\n{{fig}}\n\nÀ esquerda da lente, é posicionado um laser horizontalmente a uma altura $h$ do solo. No instante $t = 0$ a lente é solta a partir do repouso para cair sob a ação da gravidade.\n\n| Dado | Valor |\n|---|---|\n| Altura do laser | $h = 10\\ \\mathrm{m}$ |\n| Altura inicial da base da lente | $H = 11{,}25\\ \\mathrm{m}$ |\n| Largura da lente | $L = 10\\ \\mathrm{m}$ |\n| Distância da lente ao anteparo | $D = 4\\ \\mathrm{m}$ |\n| Raio da face esquerda da lente | $R_1 = 100\\ \\mathrm{m}$ |\n| Raio da face direita da lente | $R_2 = 20\\ \\mathrm{m}$ |\n| Índice de refração do material da lente | $n = 1{,}5$ |\n| Gravidade local | $g = 10\\ \\mathrm{m/s^2}$ |\n\nA partir desse instante, até o momento que a lente atinge o solo, determine:\n\na) O foco da lente.\n\nb) A altura em relação ao solo do ponto iluminado na parede.\n\nc) A velocidade do ponto iluminado na parede.",
+  "gab": null
+ }
+]
