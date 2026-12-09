@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ime24-f16",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "Um projétil de chumbo está a uma temperatura de $175\\ ^\\circ\\mathrm{C}$ quando atinge uma parede e nela se aloja. Considere que $25\\%$ da energia cinética do projétil imediatamente antes da colisão permaneça nele como energia interna.\n\n**Dados:**\n\n- calor específico do chumbo: $125\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$;\n- temperatura de fusão do chumbo: $327\\ ^\\circ\\mathrm{C}$;\n- calor latente de fusão do chumbo: $26.000\\ \\mathrm{J/kg}$.\n\nSe a energia interna que permanece após o projétil atingir a parede é justamente a mínima para que ocorra a fusão total do chumbo, a velocidade do projétil imediatamente antes da colisão, em $\\mathrm{m/s}$, é:",
+  "alts": [
+   "$30$",
+   "$150$",
+   "$400$",
+   "$450$",
+   "$600$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime24-f17",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2024/ime24-f17.png",
+  "st": "{{fig}}\n\nUm recipiente vazio de formato cônico está parcialmente imerso na água e em equilíbrio, como geometria apresentada na figura. Insere-se no interior do recipiente uma partícula de massa $m=K\\rho\\pi h^3$, onde $K$ é uma constante, $\\rho$ é a massa específica da água e $h$ está indicado na figura. Após essa inserção, o recipiente sofre um pequeno deslocamento, afundando uma altura $\\Delta h$.\n\n**Dado:**\n\n- aceleração da gravidade: $g$.\n\n**Observações:**\n\n- a espessura do recipiente é muito pequena;\n- $\\Delta h\\ll h$;\n- para $|\\alpha|\\ll1$, $(1+\\alpha)^n\\approx1+n\\alpha$.\n\nA altura $\\Delta h$ que o recipiente irá afundar até o novo ponto de equilíbrio é:",
+  "alts": [
+   "$Kh/3$",
+   "$Kh/6$",
+   "$Kh$",
+   "$3Kh$",
+   "$2Kh$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime24-f18",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ime-2024/ime24-f18.png",
+  "st": "{{fig}}\n\nA figura mostra dois raios paralelos de luz que viajam em fase no vácuo até que um deles encontra uma película.\n\n**Dados:**\n\n- espessura da película: $d$;\n- índice de refração da película: $n$;\n- frequência dos raios de luz: $f$;\n- velocidade da luz no vácuo: $c$.\n\n**Observação:**\n\n- a medida de diferença de fase entre os raios tem como referência um plano ortogonal a eles.\n\nA condição necessária e suficiente para que os raios continuem viajando em fase após o raio de baixo deixar a película é:",
+  "alts": [
+   "$\\dfrac{(n^2-1)df}{c}$ deve ser um número inteiro ímpar",
+   "$\\dfrac{(n^2-1)df}{c}$ deve ser um número inteiro par",
+   "$\\dfrac{(n-1)df}{c}$ deve ser um número inteiro",
+   "$\\dfrac{2(n-1)df}{c}$ deve ser um número inteiro ímpar",
+   "$\\dfrac{2(n+1)df}{c}$ deve ser um número inteiro par"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime24-f19",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/ime-2024/ime24-f19.png",
+  "st": "{{fig}}\n\nO sistema da figura é montado com o objetivo de determinar a resistência elétrica de uma espira condutora de área $A$. O centro dessa espira descreve uma trajetória circular de raio $R$ e período $t$, à velocidade angular constante, ao redor de um fio também condutor com uma corrente elétrica contínua $I$. A corrente elétrica na espira é medida e seu valor oscila harmonicamente entre $+i$ e $-i$.\n\n**Dados:**\n\n- área da espira: $A=1\\ \\mathrm{cm^2}$;\n- raio da trajetória do centro da espira: $R=10\\ \\mathrm{cm}$;\n- período da trajetória circular do centro da espira: $t=2\\ \\mathrm{s}$;\n- corrente elétrica contínua do fio condutor: $I=50\\ \\mathrm{A}$;\n- amplitude da corrente elétrica induzida medida na espira: $i=1\\ \\mathrm{mA}$;\n- permeabilidade magnética no vácuo: $\\mu=4\\pi\\cdot10^{-7}\\ \\mathrm{T\\cdot m/A}$.\n\n**Observações:**\n\n- o sistema segue a orientação dos eixos $xyz$ desenhados na figura;\n- o fio condutor é paralelo ao eixo $z$;\n- o eixo da espira está sempre paralelo ao eixo $y$;\n- o plano da espira é sempre paralelo ao plano $xz$;\n- o plano da trajetória do centro da espira é paralelo ao plano $xy$;\n- considere que as linhas de campo magnético que atravessam a espira estejam paralelas;\n- para toda frequência $f$, considere $\\dfrac{\\Delta\\,\\mathrm{sen}(2\\pi ft)}{\\Delta t}=2\\pi f\\cos(2\\pi ft)$.\n\nA resistência da espira, em $\\mu\\Omega$, é:",
+  "alts": [
+   "$20\\pi$",
+   "$2{,}5\\pi$",
+   "$4\\pi$",
+   "$5\\pi$",
+   "$10\\pi$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime24-f20",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ime-2024/ime24-f20.png",
+  "st": "{{fig}}\n\nDois gases perfeitos, $G_1$ e $G_2$, estão contidos em recipientes rígidos, separados por um êmbolo que se move sem atrito por um tubo longo de área de seção transversal $S$, conforme a figura. Cada um dos gases possui volume inicial $V$, a uma temperatura de $27\\ ^\\circ\\mathrm{C}$. Considere a seguinte transformação isobárica do conjunto: a temperatura de $G_1$ aumenta $100\\ ^\\circ\\mathrm{C}$ e a de $G_2$ diminui $100\\ ^\\circ\\mathrm{C}$. A expressão que representa o deslocamento $x$ do êmbolo até o novo ponto de equilíbrio é:",
+  "alts": [
+   "$2V/(3S)$",
+   "$3V/(2S)$",
+   "$V/(2S)$",
+   "$V/(3S)$",
+   "$V/(6S)$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime24-f21",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": "figuras/ime-2024/ime24-f21.png",
+  "st": "{{fig}}\n\nInicialmente, um poste, fabricado com material de coeficiente de dilatação volumétrica $\\gamma$, tem as dimensões indicadas na figura, estando o ponto A fixo. Ao ser submetido a um aumento de temperatura $T$, o ponto B é deslocado de:",
+  "alts": [
+   "$\\dfrac{\\sqrt{17}\\,\\gamma TL}{4}$",
+   "$\\dfrac{5\\gamma TL}{12}$",
+   "$\\dfrac{\\sqrt{17}\\,\\gamma TL}{21}$",
+   "$\\dfrac{\\sqrt{17}\\,\\gamma TL}{12}$",
+   "$\\dfrac{\\gamma TL}{4}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime24-f22",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios"
+  ],
+  "fig": "figuras/ime-2024/ime24-f22.png",
+  "st": "{{fig}}\n\nUm sistema de distribuição em corrente contínua contém um circuito com 2 cabos condutores rígidos idênticos ligados em paralelo, fixados por isoladores de borracha e posicionados conforme mostra a figura.\n\n**Dados:**\n\n- distância entre os centros dos cabos: $5\\ \\mathrm{cm}$;\n- permeabilidade magnética do meio: $8\\pi\\cdot10^{-7}\\ \\mathrm{T\\cdot m/A}$;\n- força máxima admissível nos isoladores por unidade de área: $625\\cdot10^{4}\\ \\mathrm{N/m^2}$;\n- comprimento de cada cabo: $10\\ \\mathrm{m}$;\n- área da seção transversal dos isoladores: $10\\ \\mathrm{mm^2}$.\n\n**Observação:**\n\n- use a aproximação de fios infinitos para o cálculo dos campos magnéticos.\n\nA máxima corrente do circuito $I$, em A, que pode circular simultaneamente em cada um dos cabos, sem o rompimento dos isoladores, é:",
+  "alts": [
+   "$625/\\sqrt{2}$",
+   "$625$",
+   "$625\\sqrt{3}$",
+   "$1250$",
+   "$2500$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime24-f23",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Treliças|Treliça",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ime-2024/ime24-f23.png",
+  "st": "{{fig}}\n\nA figura apresenta uma estrutura formada pelas barras AB, BC e CA. Essa estrutura está apoiada na parede vertical nos pontos A e B. O apoio A permite reações apenas na direção do eixo x, enquanto o apoio B permite reações nas direções dos eixos x e y. Na extremidade C da estrutura está posicionada uma partícula de carga $Q$ e massa $M$. A estrutura está em uma região do espaço submetida a um campo elétrico vertical de módulo $E$ e sentido de cima para baixo.\n\n**Dados:**\n\n- comprimento da barra BC: $4\\ \\mathrm{m}$;\n- comprimento da barra AB: $3\\ \\mathrm{m}$;\n- massa da barra BC: $2{,}5\\ \\mathrm{kg}$;\n- massa da partícula: $M=0{,}3\\ \\mathrm{kg}$;\n- carga da partícula: $Q=-5\\ \\mathrm{C}$;\n- intensidade do campo elétrico: $4{,}6\\ \\mathrm{N/C}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Observações:**\n\n- os apoios não admitem torque;\n- as massas das barras AB e AC são desprezíveis;\n- a distribuição de massa da barra BC é uniforme.\n\nO módulo da reação no apoio A, em N, é aproximadamente:",
+  "alts": [
+   "$10$",
+   "$17$",
+   "$19$",
+   "$21$",
+   "$23$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime24-f24",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Simetria",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2024/ime24-f24.png",
+  "st": "{{fig}}\n\nNo circuito da figura, os valores de resistência apresentados encontram-se em $\\Omega$. A potência, em W, fornecida pela fonte é:",
+  "alts": [
+   "$18$",
+   "$36$",
+   "$54$",
+   "$72$",
+   "$96$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime24-f25",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Gravitação Universal|Velocidade de Escape"
+  ],
+  "fig": null,
+  "st": "Um satélite artificial move-se por uma órbita aproximadamente circular estável em torno de um planeta. Posteriormente, o satélite acelera até a velocidade de escape do campo gravitacional em que se encontra devido ao impulso recebido pela ejeção de gases.\n\n**Dados:**\n\n- constante universal da gravitação: $G$;\n- raio da órbita circular estável original do satélite: $r$;\n- massa do planeta: $M$;\n- $\\sqrt{2}\\approx1{,}41$.\n\nA diferença entre o módulo da velocidade de escape do satélite e o módulo da sua velocidade na órbita estável original é de aproximadamente:",
+  "alts": [
+   "$0{,}59\\sqrt{GM/r}$",
+   "$1{,}41\\sqrt{GM/r}$",
+   "$0{,}41\\sqrt{GM/r}$",
+   "$2{,}41\\sqrt{GM/r}$",
+   "$2{,}82\\sqrt{GM/r}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime24-f26",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2024/ime24-f26.png",
+  "st": "{{fig}}\n\nUm objeto encontra-se sobre o eixo central de uma lente convergente delgada, em algum ponto à esquerda da lente. A imagem desse objeto produzida pela lente está indicada na figura como imagem \"a\". Um espelho plano reflete a imagem \"a\", produzindo uma imagem \"b\". Por sua vez, a imagem \"b\", ao passar de volta pela lente, produz a imagem \"c\".\n\n**Dado:**\n\n- distância focal da lente (em ambos os lados da lente): $4\\ \\mathrm{m}$.\n\nA distância $d$, indicada na figura, entre o objeto e a imagem \"c\" final, em centímetros, é:",
+  "alts": [
+   "$80$",
+   "$120$",
+   "$180$",
+   "$480$",
+   "$600$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime24-f27",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Refração, Dioptros e Prismas|Dioptro Plano",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ime-2024/ime24-f27.png",
+  "st": "{{fig}}\n\nUm navio de guerra encontra-se parado com um marinheiro de vigia em um posto de observação $9\\ \\mathrm{m}$ acima do nível do mar. Em um determinado instante, esse marinheiro avista um submarino aproximando-se na direção do eixo x, à velocidade constante e a $4\\ \\mathrm{m}$ de profundidade, conforme ilustra a figura. No instante em que o submarino é avistado, uma carga de profundidade é liberada do navio e, depois de um certo tempo, o submarino é destruído ao ser atingido pela carga de profundidade.\n\n**Dados:**\n\n- velocidade inicial da carga de profundidade: $0\\ \\mathrm{m/s}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- volume da carga de profundidade: $0{,}001\\ \\mathrm{m^3}$;\n- massa específica da água: $1000\\ \\mathrm{kg/m^3}$;\n- massa da carga de profundidade: $1{,}8\\ \\mathrm{kg}$;\n- índice de refração do ar: $1$;\n- índice de refração da água: $4/3$.\n\n**Observação:**\n\n- considere constante o empuxo sobre a carga de profundidade.\n\nDiante do exposto, a velocidade do submarino, em $\\mathrm{m/s}$, era de:",
+  "alts": [
+   "$5\\sqrt{5}$",
+   "$5\\sqrt{3}$",
+   "$6\\sqrt{5}$",
+   "$6\\sqrt{3}$",
+   "$4\\sqrt{3}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime24-f28",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano"
+  ],
+  "fig": "figuras/ime-2024/ime24-f28.png",
+  "st": "{{fig}}\n\nNa figura, uma partícula S e os pontos extremos A e B de um espelho plano movem-se no plano $xy$ de acordo com as seguintes equações paramétricas para as coordenadas (em metros) em função do instante $t>0$ (em segundos):\n\n$$\\begin{cases}x_A(t)=5+t\\\\y_A(t)=-5-2t\\end{cases}\\qquad\\begin{cases}x_B(t)=10+t\\\\y_B(t)=-5-2t\\end{cases}\\qquad\\begin{cases}x_S(t)=\\mathrm{sen}(t)\\\\y_S(t)=\\cos(t)\\end{cases}$$\n\n**Observação:**\n\n- o plano do espelho é ortogonal ao plano $xy$.\n\nA maior velocidade escalar atingida pela imagem da partícula no espelho, em $\\mathrm{m/s}$, é:",
+  "alts": [
+   "$3$",
+   "$\\sqrt{17}$",
+   "$2(1+\\sqrt{5})$",
+   "$5$",
+   "$2\\sqrt{5}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime24-f29",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2024/ime24-f29.png",
+  "st": "{{fig}}\n\nO arranjo da figura é composto por uma casca esférica condutora oca de espessura $a$ com uma partícula de carga negativa fixada em seu centro. A casca possui um túnel muito estreito em torno do eixo x, por onde uma partícula de carga positiva, inicialmente em repouso, pode atravessá-la.\n\n**Dados:**\n\n- massa da partícula de carga positiva: $m$;\n- carga da partícula positiva: $+q$;\n- carga da partícula negativa: $-Q$;\n- constante eletrostática do meio não condutor (vácuo): $k$;\n- raio interno da casca condutora: $a$;\n- raio externo da casca condutora: $2a$;\n- posição inicial da partícula positiva: $x=-3a$;\n- posição da partícula negativa: fixa em $x=0$.\n\n**Observações:**\n\n- $|q|\\ll|Q|$;\n- a carga da partícula positiva é pequena o suficiente para não afetar o equilíbrio eletrostático na casca esférica condutora;\n- despreze qualquer concentração de cargas nas paredes do túnel;\n- o eixo x passa pelo centro da casca;\n- a casca condutora está fixa e com carga total nula.\n\nAo ser liberada do repouso, a partícula positiva atinge a velocidade $v$ em $x=-a$. Pode-se afirmar que $v^2$ é:",
+  "alts": [
+   "$\\dfrac{kqQ}{2am}$",
+   "$\\dfrac{kqQ}{3am}$",
+   "$\\dfrac{4kqQ}{3am}$",
+   "$\\dfrac{3kqQ}{2am}$",
+   "$\\dfrac{kqQ}{am}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime24-f30",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo"
+  ],
+  "fig": null,
+  "st": "A espaçonave CEOS passa pelo corpo celeste Al-Quds com velocidade relativa de $0{,}6\\,c$, onde $c$ é a velocidade da luz no vácuo. No instante em que CEOS e Al-Quds estão alinhados, os relógios do comandante da espaçonave ($t_{CEOS}$) e de um observador situado em Al-Quds ($t_{QUDS}$) são sincronizados e zerados. A espaçonave emite uma luz muito intensa no instante em que o comandante da espaçonave marca $t_{CEOS}=4\\ \\mathrm{s}$ após sua passagem por Al-Quds.\n\n**Dado:**\n\n- $c=3\\times10^{8}\\ \\mathrm{m/s}$.\n\n**Observação:**\n\n- admita o corpo celeste Al-Quds como sendo um referencial inercial e que a espaçonave se movimente sempre em linha reta.\n\nTomando como referencial o observador em Al-Quds, o instante $t_{QUDS}$ do início da emissão da luz pela CEOS e a distância percorrida pela CEOS desde a passagem por Al-Quds até esse instante são, respectivamente:",
+  "alts": [
+   "$3{,}2\\ \\mathrm{s}$ e $7{,}2\\times10^{8}\\ \\mathrm{m}$",
+   "$3{,}2\\ \\mathrm{s}$ e $12{,}0\\times10^{8}\\ \\mathrm{m}$",
+   "$5{,}0\\ \\mathrm{s}$ e $11{,}25\\times10^{8}\\ \\mathrm{m}$",
+   "$5{,}0\\ \\mathrm{s}$ e $7{,}2\\times10^{8}\\ \\mathrm{m}$",
+   "$5{,}0\\ \\mathrm{s}$ e $9{,}0\\times10^{8}\\ \\mathrm{m}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime24-d01",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Hidrostática|Pascal/Prensa Hidráulica"
+  ],
+  "fig": "figuras/ime-2024/ime24-d01.png",
+  "st": "{{fig}}\n\nUm cilindro de $60\\ \\mathrm{cm^2}$ de área de seção transversal contém um gás ideal confinado em seu interior. Em cima do pistão do cilindro é colado um bloco de $15\\ \\mathrm{N}$ de peso. Na Figura 1, a distância do pistão à extremidade fechada do cilindro é de $3\\ \\mathrm{cm}$. Invertendo-se a posição do cilindro, conforme mostra a Figura 2, verifica-se que a distância do pistão à extremidade fechada do cilindro passa a valer $6\\ \\mathrm{cm}$.\n\n**Dados:**\n\n- constante universal dos gases: $R=8{,}314\\ \\mathrm{J/(mol\\cdot K)}$;\n- temperatura do gás: $T=433\\ \\mathrm{K}$.\n\n**Observações:**\n\n- desconsidere a área de contato do bloco;\n- considere a temperatura do gás constante.\n\nDiante do exposto, calcule:\n\na) a pressão atmosférica no local da experiência;\n\nb) as pressões do gás em cada uma das situações das figuras;\n\nc) o número de mols do gás no interior do cilindro.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d02",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Hidrostática|Empuxo",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2024/ime24-d02.png",
+  "st": "{{fig}}\n\nA figura ilustra um plano inclinado fazendo um ângulo $\\theta$ com a horizontal. O plano encontra-se dentro de um tanque contendo água, onde também estão um bloco de massa $m$ e uma mola de constante elástica $k$, inicialmente relaxada. O bloco parte do repouso a uma distância $2d$ da mola. Na primeira metade do percurso, não há atrito. Após essa parte, a superfície do plano passa a apresentar atrito. Ao atingir a mola, o bloco passa a mover-se solidariamente a ela.\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- massa do bloco: $m=0{,}1\\ \\mathrm{kg}$;\n- volume do bloco: $V=0{,}05\\ \\mathrm{L}$;\n- coeficiente de atrito cinético entre o bloco e a superfície: $\\mu_c=1/3$;\n- constante elástica da mola: $k=6{,}2\\ \\mathrm{N/m}$;\n- distância $d=4\\ \\mathrm{m}$;\n- massa específica da água: $\\mu_a=1\\ \\mathrm{g/cm^3}$;\n- $\\mathrm{sen}(\\theta)=0{,}8$.\n\n**Observação:**\n\n- com relação à água, considere apenas a força de empuxo.\n\nConsiderando a situação descrita, determine:\n\na) o módulo da velocidade do bloco ao alcançar a superfície com atrito;\n\nb) o módulo da velocidade do bloco ao atingir a mola;\n\nc) a máxima compressão da mola.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d03",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletromagnetismo 2|Efeito Hall",
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ime-2024/ime24-d03.png",
+  "st": "{{fig}}\n\nFios infinitos no plano $xy$ são paralelos ao eixo $y$ e conduzem correntes elétricas nos sentidos desenhados na figura de tal forma que o módulo do campo magnético na superfície de uma chapa metálica de carga total nula seja aproximadamente $B(x)=C-Kx$, onde $C$ e $K$ são constantes positivas.\n\nA chapa movimenta-se com velocidade constante na direção $y$ mantendo-se no plano $xy$ e induzindo assim o deslocamento de elétrons livres na chapa até que campos elétricos estacionários ao longo do eixo $x$ sejam criados para que o equilíbrio eletrostático seja alcançado.\n\n**Dados:**\n\n- largura da chapa: $L$;\n- $C>K\\cdot L$;\n- velocidade da chapa: $v$, no sentido positivo de $y$;\n- correntes nos fios: $i_1, i_2, \\ldots, i_n$;\n- distâncias dos fios ao eixo $y$: $d_1, d_2, \\ldots, d_n$;\n- posições dos fios: à esquerda do eixo;\n- permeabilidade magnética do meio: $\\mu_0$.\n\nDiante do exposto e justificando todas as respostas, determine:\n\na) para que lado da chapa (direito ou esquerdo) haverá maior deslocamento de elétrons;\n\nb) a expressão do módulo do campo elétrico $E(x)$ induzido na chapa no equilíbrio eletrostático em função da posição $x$;\n\nc) o módulo da diferença de potencial elétrico entre as posições $x=0$ e $x=L$;\n\nd) a relação entre a constante $C$ (campo magnético em $x=0$) e as correntes e distâncias listadas nos dados acima.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d04",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Em uma experiência de campo, um observador parado estuda o movimento de um veículo que se aproxima em sua direção. De tempos em tempos, o veículo emite simultaneamente um sinal acústico de frequência $f$ e um sinal luminoso. No instante $t=t_1$, o observador detecta um sinal luminoso; no instante $t=t_1+\\Delta t_1$, detecta o sinal acústico correspondente com uma frequência $f_1$. No instante $t=t_2$, o observador detecta outro sinal luminoso; no instante $t=t_2+\\Delta t_2$, detecta o sinal acústico correspondente com uma frequência $f_2$.\n\n**Dados:**\n\n- $f=300\\ \\mathrm{Hz}$;\n- $t_1=0\\ \\mathrm{s}$;\n- $\\Delta t_1=3\\ \\mathrm{s}$;\n- $f_1=310\\ \\mathrm{Hz}$;\n- $t_2=34\\ \\mathrm{s}$;\n- $\\Delta t_2=1\\ \\mathrm{s}$;\n- $f_2=320\\ \\mathrm{Hz}$;\n- velocidade do som: $340\\ \\mathrm{m/s}$.\n\n**Observação:**\n\n- a velocidade do veículo não sofre variações abruptas.\n\nPara o intervalo de tempo $t_1\\le t\\le t_2$, determine:\n\na) a velocidade média do veículo;\n\nb) a aceleração média do veículo.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d05",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/ime-2024/ime24-d05.png",
+  "st": "{{fig}}\n\nUm laboratório deve ser mantido refrigerado a certa temperatura e recebe fluxo de calor incidente no teto, sendo que o piso se encontra idealmente isolado. O fluxo de calor em cada parede lateral é tomado como metade daquele recebido pelo teto. O funcionamento do maquinário no interior do laboratório juntamente com a carga térmica relativa aos técnicos está estimado em $25\\%$ do fluxo de calor relativo ao teto mais paredes. Um técnico estima que o custo por jornada de 8 horas referente ao acionamento elétrico do aparelho de condicionamento do ar desta instalação é aproximadamente 40,00 reais.\n\n**Dados:**\n\n- temperatura de projeto no interior do laboratório: $23\\ ^\\circ\\mathrm{C}$;\n- temperatura do ambiente externo: $355/9\\ ^\\circ\\mathrm{C}$;\n- dimensões do laboratório: $4\\ \\mathrm{m}\\times10\\ \\mathrm{m}\\times4\\ \\mathrm{m}$;\n- fluxo de calor incidente no teto do laboratório nas condições de projeto: $300\\ \\mathrm{W/m^2}$;\n- razão entre o coeficiente de desempenho do aparelho de ar condicionado e o do refrigerador de um ciclo de Carnot: $1/6$;\n- custo de energia durante o acionamento do compressor do ar condicionado: 0,70 reais por kWh.\n\nBaseado nos dados listados e em uma análise termodinâmica do problema, avalie o custo e conclua se a estimativa do técnico está adequada, subestimada ou superestimada.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d06",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Conservação de Cargas",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ime-2024/ime24-d06.png",
+  "st": "{{fig}}\n\nDuas esferas condutoras A e B, inicialmente isoladas, com cargas positivas $Q_A$ e $Q_B$ e raios $R_A$ e $R_B$, são ligadas por meio de um fio condutor ideal e longo. Depois do sistema entrar em equilíbrio eletrostático, outro fio condutor, com pequena resistência elétrica, é conectado à esfera B no instante $t=t_0$ e o sistema é aterrado, conforme mostra a figura acima à esquerda. Durante o período em que o sistema permanece aterrado, circula pelo fio condutor de aterramento a corrente $i(t)$ variante com o tempo mostrada no gráfico à direita. Em $t=t_1$, o fio de aterramento é desconectado e, depois do sistema entrar novamente em equilíbrio eletrostático, o fio condutor que conecta as duas esferas é retirado.\n\n**Dados:**\n\n- carga da esfera A: $Q_A=6\\ \\mathrm{C}$;\n- carga da esfera B: $Q_B=4\\ \\mathrm{C}$;\n- raio da esfera A: $R_A=2\\ \\mathrm{m}$;\n- raio da esfera B: $R_B=1\\ \\mathrm{m}$;\n- corrente $i_0$: $5\\ \\mathrm{A}$;\n- corrente $i_1$: $3\\ \\mathrm{A}$;\n- instante de tempo $t_0$: $0\\ \\mathrm{s}$;\n- instante de tempo $t_1$: $1{,}5\\ \\mathrm{s}$.\n\nDiante do exposto, determine:\n\na) a densidade superficial de carga de cada esfera depois que são conectadas e antes do aterramento;\n\nb) a soma das cargas das esferas A e B após o fio de aterramento ter sido desconectado em $t=t_1$;\n\nc) a carga da esfera A depois do fio condutor que conecta as duas esferas ter sido retirado.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d07",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Treliças|Treliça",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2024/ime24-d07.png",
+  "st": "{{fig}}\n\nO guindaste da figura é montado com o auxílio da barra vertical BD, das barras horizontais AB e BC e das barras inclinadas AD e CD. O apoio A resiste a forças horizontais e verticais, enquanto o apoio B resiste apenas às forças verticais. Sabe-se que a reação normal no apoio B é $60\\ \\mathrm{kN}$ de baixo para cima e que são aplicadas forças externas indicadas nos pontos C e D.\n\n**Observações:**\n\n- as barras são rígidas e possuem massa desprezível;\n- a força P no ponto D é horizontal e a força de $52\\ \\mathrm{kN}$ no ponto C é vertical.\n\nNa condição de equilíbrio, determine:\n\na) a força horizontal P;\n\nb) o módulo da reação no apoio A;\n\nc) a força atuante na barra AD, discriminando se é de tração ou compressão.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d08",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": "figuras/ime-2024/ime24-d08.png",
+  "st": "{{fig}}\n\nUma fibra ótica tem uma seção transversal de espessura $a$ e possui o formato mostrado nas figuras, onde a curva externa $\\beta$ é um arco de $1/4$ de circunferência de raio $R$ e a curva interna $\\alpha$ é um arco de $1/4$ de circunferência de raio $R-a$. Considere duas situações: na situação da Figura 1, um raio de luz entra na fibra tangenciando a curva $\\alpha$; na situação da Figura 2, um raio de luz entra na fibra tangenciando a curva $\\beta$ por dentro.\n\n**Dados:**\n\n- índice de refração no interior da fibra: $n$;\n- índice de refração do meio externo à fibra: $1$;\n- velocidade da luz no vácuo: $c$.\n\n**Observação:**\n\n- em ambas as situações o raio de luz incide perpendicularmente à superfície da fibra.\n\nConsiderando as duas situações, determine:\n\na) o menor valor de $R$, em função de $a$ e $n$, de forma que o raio de luz mostrado na situação da Figura 1 fique confinado e não escape da fibra na primeira incidência na curva $\\beta$;\n\nb) o tempo de viagem do raio de luz confinado à fibra na situação da Figura 2.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d09",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Geradores e Receptores|Thevenin"
+  ],
+  "fig": "figuras/ime-2024/ime24-d09.png",
+  "st": "{{fig}}\n\nAs figuras ilustram dois circuitos. O Circuito 1 possui oito nós, numerados de $N_1$ a $N_8$, quatro resistores e apresenta algumas medidas realizadas por voltímetros e amperímetros, inclusive a corrente $i_1$ entre os nós $N_4$ e $N_5$. Já o Circuito 2 possui duas baterias de $62\\ \\mathrm{V}$, três resistores idênticos e um circuito que é ajustável de forma que por ele circule a mesma corrente $i_1$ indicada no Circuito 1.\n\nDetermine as correntes $i_1$, $i_2$, $i_3$ e $i_4$ do Circuito 2.",
+  "gab": null
+ },
+ {
+  "id": "ime24-d10",
+  "prova": "IME",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ime-2024/ime24-d10.png",
+  "st": "{{fig}}\n\nUm sistema automático de defesa contra um determinado tipo de blindado inimigo é instalado próximo a um morro, como mostra a figura. Nesse sistema, um observador comanda o disparo de um morteiro que se encontra escondido atrás desse mesmo morro, com base na imagem do blindado obtida através de uma lente convergente especial. O observador realiza duas medidas do tamanho da imagem do blindado em instantes diferentes e utiliza esses valores para calcular o instante de disparo do morteiro.\n\n**Dados:**\n\n- distância focal da lente do observador: $f=50\\ \\mathrm{m}$;\n- altura do morro: $H=320\\ \\mathrm{m}$;\n- altura do blindado inimigo: $h=2{,}7\\ \\mathrm{m}$;\n- distância horizontal entre a lente e o topo do morro: $L=110\\ \\mathrm{m}$;\n- velocidade de disparo do projétil: $v_0=100\\ \\mathrm{m/s}$;\n- intervalo de tempo entre as medidas dos tamanhos das imagens: $\\Delta t=25\\ \\mathrm{s}$;\n- tamanho da primeira medida da imagem invertida: $i_1=5{,}40\\ \\mathrm{cm}$;\n- tamanho da segunda medida da imagem invertida: $i_2=6{,}75\\ \\mathrm{cm}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s}$.\n\n**Observações:**\n\n- o blindado e o morteiro estão na mesma horizontal;\n- para efeito de cálculo do ponto de impacto do projétil, use o chão como referência.\n\nSabendo que o blindado se desloca com velocidade constante em direção à lente do observador e que o projétil atirado pelo morteiro atinge seu ponto máximo na trajetória exatamente no pico do morro, determine:\n\na) a que distância horizontal $D$ do pico do morro o morteiro deve ser posicionado;\n\nb) as distâncias entre o blindado e a lente nos momentos das duas medidas;\n\nc) a velocidade do blindado;\n\nd) o intervalo de tempo depois da segunda medida de imagem para que o disparo seja realizado e possa atingir o blindado.",
+  "gab": null
+ }
+]
