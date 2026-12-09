@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Banco de Questões IME, ITA e Pensi</title>
-<meta name="claude:search" content="Banco de questões de Física de vestibulares militares (IME, ITA) e simulados Pensi. A pessoa filtra por tópicos marcáveis em caixas, agrupados em Física 1 a 4, lê o enunciado com fórmulas e figura, vê o gabarito e copia a questão em Markdown com LaTeX no formato do editor HedgeDoc, além de copiar a figura como imagem. Visual de folha de prova com destaques em amarelo.">
+<meta name="claude:search" content="Banco de questões de Física de vestibulares militares (IME, ITA) e simulados Pensi. A pessoa filtra por prova, tipo (objetiva ou discursiva), ano e por capítulos marcáveis em caixas, agrupados em Física 1 a 4, lê o enunciado com fórmulas e figura, vê o gabarito e copia a questão em Markdown com LaTeX no formato do editor HedgeDoc, além de copiar a figura como imagem. Visual de folha de prova com destaques em amarelo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
@@ -129,6 +129,9 @@ dialog textarea{width:100%;height:240px;font:13px/1.5 ui-monospace,Menlo,monospa
   <aside>
     <details id="fold" open>
       <summary>Filtros</summary>
+      <div class="grp"><h2>Prova</h2><div class="seg" id="f-prova"></div></div>
+      <div class="grp"><h2>Tipo</h2><div class="seg" id="f-tipo"></div></div>
+      <div class="grp"><h2>Ano</h2><div class="seg" id="f-ano"></div></div>
       <div class="grp"><h2>Assunto</h2><div id="f-ass"></div></div>
       <button class="clear" id="reset" type="button">Limpar filtros</button>
     </details>
@@ -161,7 +164,7 @@ const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';if(p==
  const h=p.match(/^###\s+(.*)$/);if(h)return '<h4>'+inl(h[1])+'</h4>';
  const ls=p.split('\n');if(ls.every(l=>/^- /.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
  return '<p>'+inl(p.replace(/\n/g,' '))+'</p>'}).join('');
-let S={tops:[],openF:[],q:''};
+let S={prova:null,tipo:null,ano:null,tops:[],openF:[],q:''};
 try{Object.assign(S,JSON.parse(localStorage.getItem('bq-v4')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('bq-v4',JSON.stringify(S))}catch(e){}};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2200)};
@@ -171,17 +174,19 @@ const resMd=q=>q.res.trim()+'\n';
 const OPEN=new Set();
 const SHOW_RES=false; // resolução comentada: desligada por ora
 const tipoOf=q=>q.fase||'Objetiva';
+const pre=q=>(!S.prova||q.prova===S.prova)&&(!S.tipo||tipoOf(q)===S.tipo)&&(!S.ano||q.ano===S.ano);
 const topsOf=q=>[...new Set(q.ass.map(a=>a.split('|')[0]))];
-const match=q=>(!S.tops.length||topsOf(q).some(t=>S.tops.includes(t)))&&(!S.q||norm([q.ass.join(' ').replace(/\|/g,' '),q.st,srcName(q),tipoOf(q)].join(' ')).includes(norm(S.q)));
+const match=q=>pre(q)&&(!S.tops.length||topsOf(q).some(t=>S.tops.includes(t)))&&(!S.q||norm([q.ass.join(' ').replace(/\|/g,' '),q.st,srcName(q),tipoOf(q)].join(' ')).includes(norm(S.q)));
 const seg=(el,key,vals)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const val=v==='Todas'?null:v;return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(S[key]===val)+'">'+esc(v)+'</button>'}).join('')};
 const gabHtml=q=>{if(q.alts)return q.g!=null?'<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>':'';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
  +'<div class="acts"><button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(q.fig?'<button class="btn" type="button" data-a="img" data-id="'+esc(q.id)+'">Copiar imagem</button>':'')+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
 function render(){
- const cnt={};
- Q.forEach(q=>topsOf(q).forEach(t=>cnt[t]=(cnt[t]||0)+1));
- $('#f-ass').innerHTML=TAX.map(F=>{const f=F.frente,ts=F.topicos.map(T=>T.nome),of=S.openF.includes(f),nf=Q.filter(q=>topsOf(q).some(t=>ts.includes(t))).length,sf=ts.filter(t=>S.tops.includes(t)).length;
+ seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)));seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.map(q=>q.ano))].sort().reverse());
+ const cnt={},base=Q.filter(pre);
+ base.forEach(q=>topsOf(q).forEach(t=>cnt[t]=(cnt[t]||0)+1));
+ $('#f-ass').innerHTML=TAX.map(F=>{const f=F.frente,ts=F.topicos.map(T=>T.nome),of=S.openF.includes(f),nf=base.filter(q=>topsOf(q).some(t=>ts.includes(t))).length,sf=ts.filter(t=>S.tops.includes(t)).length;
   return '<button type="button" class="fr'+(sf?' has':'')+'" data-f="'+esc(f)+'" aria-expanded="'+of+'"><span><span class="ar">›</span> '+esc(f)+(sf?' ('+sf+')':'')+'</span><span class="c">'+nf+'</span></button>'+(of?'<div class="frb"><label class="ck all"><input type="checkbox" data-all="'+esc(f)+'"'+(sf===ts.length?' checked':'')+'><span>Toda a '+esc(f)+'</span></label>'+ts.map(t=>'<label class="ck'+(cnt[t]?'':' zero')+'"><input type="checkbox" data-t="'+esc(t)+'"'+(S.tops.includes(t)?' checked':'')+'><span>'+esc(t)+'</span><span class="c">'+(cnt[t]||0)+'</span></label>').join('')+'</div>':'')}).join('');
  $('#chips').innerHTML=S.tops.map(t=>'<button type="button" class="chip" data-a="rmtop" data-v="'+esc(t)+'" title="Tirar do filtro">'+esc(t)+' ×</button>').join('')+(S.tops.length>1?'<button type="button" class="clear" data-a="clrtop">Limpar assuntos</button>':'');
  const r=Q.filter(match);
@@ -194,7 +199,7 @@ function showDlg(t,p,html){$('#d-t').textContent=t;$('#d-p').textContent=p;$('#d
 async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){showDlg('Copie o texto','A área de transferência foi bloqueada aqui. Selecione e copie (Ctrl+C).','<textarea readonly>'+esc(t)+'</textarea>')}}
 const pngBlob=src=>fetch(src).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>b.type==='image/png'?b:new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);c.toBlob(x=>x?ok(x):no(),'image/png')};i.onerror=no;i.src=URL.createObjectURL(b)}));
 async function copyImg(q){try{await navigator.clipboard.write([new ClipboardItem({'image/png':pngBlob(q.fig)})]);toast('Imagem copiada')}catch(e){showDlg('Figura da questão '+q.n,'Clique com o botão direito na imagem e escolha "Copiar imagem".','<img alt="Figura da questão" src="'+esc(q.fig)+'">')}}
-function reset(){Object.assign(S,{tops:[],q:''});$('#q').value='';render()}
+function reset(){Object.assign(S,{prova:null,tipo:null,ano:null,tops:[],q:''});$('#q').value='';render()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!Q.length)return;
  if(b.dataset.k){const v=b.dataset.v;S[b.dataset.k]=v==='Todas'?null:v;render();return}
  if(b.dataset.f){const f=b.dataset.f;S.openF=S.openF.includes(f)?S.openF.filter(x=>x!==f):[...S.openF,f];render();return}
@@ -217,7 +222,7 @@ const mq=matchMedia('(max-width:820px)'),syncFold=()=>{$('#fold').open=!mq.match
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
 Promise.all([J('data/assuntos.json'),J('data/provas.json')]).then(([t,ps])=>Promise.all(ps.map(p=>J('data/'+p))).then(qs=>{
  TAX=t;KEYS=new Set(TAX.flatMap(F=>F.topicos.flatMap(T=>T.subtopicos.map(x=>T.nome+'|'+x))));Q=qs.flat();
- const TN=new Set(TAX.flatMap(F=>F.topicos.map(T=>T.nome)));S.tops=(S.tops||[]).filter(t=>TN.has(t));S.openF=S.openF||[];
+ const TN=new Set(TAX.flatMap(F=>F.topicos.map(T=>T.nome)));S.tops=(S.tops||[]).filter(t=>TN.has(t));S.openF=S.openF||[];if(S.ano&&!Q.some(q=>q.ano===S.ano))S.ano=null;
  $('#q').value=S.q||'';
  const nP=new Set(Q.map(q=>q.prova+q.ano)).size;
  $('#note').textContent=Q.length+' questões de Física cadastradas, de '+nP+(nP===1?' prova.':' provas.');
