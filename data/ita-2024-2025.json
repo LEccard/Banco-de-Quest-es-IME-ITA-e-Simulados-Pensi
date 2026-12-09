@@ -1,0 +1,426 @@
+[
+ {
+  "id": "ita25-f13",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Considere uma partícula cuja posição é dada pela função horária\n\n$$x(t)=\\sqrt{D^2+(Vt-D)^2},$$\n\nem que $V$ e $D$ são constantes positivas, com unidades adequadas. Seja $\\overline{v}(t)$ a velocidade média do móvel entre o instante inicial $t_0=0\\ \\mathrm{s}$ e um instante arbitrário $t$. Assinale a alternativa que contém a distância percorrida pela partícula desde o início do movimento até o instante no qual $\\overline{v}(t)=0\\ \\mathrm{m/s}$.",
+  "alts": [
+   "$(\\sqrt{2}-1)D$",
+   "$2(\\sqrt{2}-1)D$",
+   "$\\sqrt{2}D$",
+   "$2D$",
+   "$2\\sqrt{2}D$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita25-f14",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ita-2025/ita25-f14.png",
+  "st": "{{fig}}\n\nUm carrinho realiza um percurso sobre um trilho em um plano vertical, como mostra a figura ao lado. Partindo do repouso no ponto $A$, ele percorre uma distância $\\ell$ até o ponto $B$ com aceleração constante $a_0$. Ao chegar ao ponto $B$, segue uma trajetória circular de raio $R$ sob a ação da aceleração gravitacional até o ponto $C$. Então, passa a executar um movimento retilíneo uniforme. Ao chegar ao ponto $D$, realiza uma colisão perfeitamente inelástica com um outro carrinho de mesma massa.\n\nDesconsiderando efeitos de forças de atrito, assinale a alternativa que corresponde ao módulo da velocidade do carrinho após o choque.",
+  "alts": [
+   "$\\dfrac{1}{2}\\sqrt{2a_0\\ell+4gR}$",
+   "$\\sqrt{\\dfrac{1}{2}(a_0\\ell+gR)}$",
+   "$\\sqrt{a_0\\ell+2gR}$",
+   "$\\dfrac{1}{2}\\sqrt{a_0\\ell+2gR}$",
+   "$\\sqrt{2(a_0\\ell+2gR)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita25-f15",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": null,
+  "st": "Um explorador em um planeta exótico, circundado por um satélite natural, observa que o intervalo de tempo entre as fases cheia e nova de seu satélite é de 58 dias terrestres. Sabe-se que a massa desse planeta é igual à massa da Terra e muito maior que a massa de seu satélite.\n\nAssinale a alternativa que contém a estimativa correta da distância entre o planeta exótico e seu satélite.",
+  "alts": [
+   "$8\\times10^{8}\\ \\mathrm{m}$",
+   "$1\\times10^{9}\\ \\mathrm{m}$",
+   "$2\\times10^{9}\\ \\mathrm{m}$",
+   "$4\\times10^{9}\\ \\mathrm{m}$",
+   "$6\\times10^{9}\\ \\mathrm{m}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita25-f16",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "MHS|Massa Mola",
+   "Dinâmica Retilínea|Associação de Molas"
+  ],
+  "fig": null,
+  "st": "Considere três osciladores massa-mola independentes (1, 2 e 3) de massa $m$ e constantes elásticas $k_1$, $k_2$ e $k_3$, respectivamente. O tempo que o sistema massa-mola 1 leva para completar uma oscilação é igual ao tempo que o sistema massa-mola 2 leva para completar duas oscilações e ao tempo que o sistema massa-mola 3 leva para completar três oscilações. Agora considere um sistema composto por essas mesmas três molas acopladas em série e colocadas para oscilar junto a um objeto de massa $4m$.\n\nAssinale a alternativa que contém o valor numérico mais próximo da razão entre a frequência do sistema massa-mola 1 e a frequência do sistema massa-mola em série.",
+  "alts": [
+   "7,5",
+   "3,8",
+   "2,7",
+   "2,3",
+   "1,0"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita25-f17",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2025/ita25-f17.png",
+  "st": "Uma barra homogênea e fina de seção reta circular $A$ e comprimento $L$ tem uma de suas extremidades fixas a uma articulação, podendo girar sem atrito. As figuras abaixo mostram duas situações nas quais a barra se encontra em equilíbrio estático. No primeiro caso, a barra está parcialmente mergulhada em uma cuba preenchida com um líquido, de forma que $25\\%$ de seu comprimento ficam submersos, conforme a figura (a). No segundo caso, um objeto pontual, com $50\\%$ da massa da barra, está fixado em sua extremidade livre, como ilustra a figura (b).\n\n{{fig}}\n\nAssinale a alternativa correspondente ao novo comprimento submerso da barra na situação exposta na figura (b).",
+  "alts": [
+   "$L\\left(1-\\dfrac{\\sqrt{2}}{2}\\right)$",
+   "$L\\left(1-\\dfrac{\\sqrt{2}}{4}\\right)$",
+   "$\\dfrac{1}{2}L$",
+   "$\\dfrac{3}{8}L$",
+   "$\\dfrac{3}{4}L$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita25-f18",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2025/ita25-f18.png",
+  "st": "Um recipiente de paredes diatérmicas é dividido ao meio por um êmbolo de área $A$. O lado esquerdo do êmbolo é conectado ao recipiente por uma mola ideal de constante elástica $k$, em uma região onde há vácuo. No lado direito do êmbolo, há um gás ideal a uma pressão inicial $P_0$. Então, uma quantidade $Q$ de calor é transferida a esse gás por um processo reversível e isotérmico.\n\n{{fig}}\n\nAssinale a alternativa que fornece a diferença entre o comprimento natural da mola e o seu comprimento ao final do processo descrito.",
+  "alts": [
+   "$\\sqrt{\\dfrac{2Q}{k}}$",
+   "$\\sqrt{\\dfrac{2Q}{k}}+\\dfrac{P_0A}{k}$",
+   "$\\sqrt{\\dfrac{Q}{2k}}+\\dfrac{P_0A}{k}$",
+   "$\\sqrt{\\dfrac{Q}{k}+\\left(\\dfrac{P_0A}{k}\\right)^2}$",
+   "$\\sqrt{\\dfrac{2Q}{k}+\\left(\\dfrac{P_0A}{k}\\right)^2}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita25-f19",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Acústica|Decibéis",
+   "Hidrostática|Pascal/Prensa Hidráulica"
+  ],
+  "fig": "figuras/ita-2025/ita25-f19.png",
+  "st": "{{fig}}\n\nO estetoscópio é um instrumento amplamente utilizado por profissionais de saúde para auscultar sons internos do corpo humano, como batimentos cardíacos e fluxo sanguíneo. Considere o modelo simplificado de um estetoscópio, ilustrado na figura, composto de um cone truncado de bases circulares, cuja base maior possui raio $R_1$, e a base menor, raio $R_2$. Nos cilindros, perfeitamente conectados em cada base, há pistões finos e rígidos de massa desprezível, que podem se mover para cima e para baixo sem atrito. Considere que a onda sonora atinge toda a superfície do pistão maior e que sua energia é transferida integralmente para o pistão menor.\n\nAssinale a alternativa que corresponde à amplificação, em dB, em função dos raios das extremidades do estetoscópio.",
+  "alts": [
+   "$2\\log\\left(\\dfrac{R_1}{R_2}\\right)$",
+   "$4\\log\\left(\\dfrac{R_1}{R_2}\\right)$",
+   "$20\\log\\left(\\dfrac{R_1}{R_2}\\right)$",
+   "$40\\log\\left(\\dfrac{R_1}{R_2}\\right)$",
+   "$80\\log\\left(\\dfrac{R_1}{R_2}\\right)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita25-f20",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dispersão da Luz",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": null,
+  "st": "O arco-íris é um fenômeno meteorológico de grande beleza e com profundo simbolismo para diferentes culturas. Sua explicação física foi debatida desde a antiguidade até o início da idade moderna. A respeito desse fenômeno, são feitas as seguintes afirmações:\n\nI. Cada componente de comprimento de onda da luz do Sol que incide sobre uma gotícula de água suspensa na atmosfera emerge com o mesmo ângulo de espalhamento.\n\nII. Para a formação do arco-íris, são necessárias tanto a ocorrência de refração quanto a de reflexão da luz.\n\nIII. O efeito visual do arco-íris é resultado de a luz do Sol ser policromática e de a água ser um meio dispersivo na faixa do espectro eletromagnético visível.\n\nEstá(ão) correta(s):",
+  "alts": [
+   "apenas I.",
+   "apenas I e II.",
+   "apenas I e III.",
+   "apenas II e III.",
+   "I, II e III."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita25-f21",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ita-2025/ita25-f21.png",
+  "st": "{{fig}}\n\nConsidere um tanque cúbico metálico de lado $L+a$ $(L\\gg a)$, aberto no topo, preenchido com água e óleo. O tanque contém, no seu interior, um cubo metálico de lado $L$, com 5 de seus lados totalmente submersos e o outro emerso na superfície, centralizado com a face aberta do tanque. Uma diferença de potencial de $V$ é estabelecida entre o cubo e o tanque, de forma que o sistema atue como um capacitor. A vista frontal do sistema encontra-se ilustrada na figura ao lado. Sabe-se que o óleo possui uma densidade de $d_o=0{,}90\\ \\mathrm{g/cm^3}$ e constante dielétrica $\\kappa_o$, que a água tem uma densidade igual a $d_a=1{,}0\\ \\mathrm{g/cm^3}$ e constante dielétrica $\\kappa_a$ e que a densidade do cubo é $d_c=0{,}92\\ \\mathrm{g/cm^3}$.\n\nDesconsiderando efeitos de borda, assinale a alternativa que fornece a capacitância do sistema.",
+  "alts": [
+   "$\\dfrac{\\varepsilon_0L^2}{a}(6{,}4\\kappa_o+2{,}6\\kappa_a)$",
+   "$\\dfrac{\\varepsilon_0L^2}{a}(6{,}4\\kappa_o+1{,}6\\kappa_a)$",
+   "$\\dfrac{\\varepsilon_0L^2}{a}(3{,}2\\kappa_o+0{,}8\\kappa_a)$",
+   "$\\dfrac{\\varepsilon_0L^2}{a}(3{,}2\\kappa_o+1{,}8\\kappa_a)$",
+   "$\\dfrac{\\varepsilon_0L^2}{a}(1{,}6\\kappa_o+6{,}4\\kappa_a)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita25-f22",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ita-2025/ita25-f22.png",
+  "st": "Com o intuito de medir a resistência elétrica de um resistor $R_x$, foi montado o circuito mostrado na figura. Nesse circuito, sabe-se que os resistores $R_1$ e $R_3$ possuem resistências de $20\\ \\Omega$ e $30\\ \\Omega$, respectivamente, e que $R_2$ é um reostato cuja resistência pode variar de $0$ a $100\\ \\Omega$. Foi feito um experimento em que, à medida que a resistência $R_2$ era variada, a voltagem entre os pontos C e B era medida por um voltímetro V. Os resultados das medições estão apresentados no gráfico.\n\n{{fig}}\n\nSabendo que a tensão da fonte é contínua e possui um valor de $12{,}0\\ \\mathrm{V}$, assinale a alternativa que corresponde ao valor aproximado da resistência elétrica $R_x$.",
+  "alts": [
+   "$4\\ \\Omega$",
+   "$10\\ \\Omega$",
+   "$12\\ \\Omega$",
+   "$20\\ \\Omega$",
+   "$50\\ \\Omega$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita25-f23",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": null,
+  "st": "Um campo magnético diminui ao longo do tempo a uma taxa fixa de $(20\\,\\hat{\\imath}-10\\,\\hat{\\jmath}+12\\,\\hat{k})\\ \\mathrm{T/s}$. Considere uma circunferência feita com material cuja resistência por unidade de comprimento vale $3\\ \\Omega/\\mathrm{m}$ e que passa pela origem e pelos pontos $(4\\ \\mathrm{m},0\\ \\mathrm{m},0\\ \\mathrm{m})$ e $(2\\ \\mathrm{m},2\\ \\mathrm{m},0\\ \\mathrm{m})$.\n\nAssinale a alternativa que corresponde ao valor da corrente que flui pela circunferência.",
+  "alts": [
+   "2,0 A",
+   "3,3 A",
+   "4,0 A",
+   "6,7 A",
+   "8,5 A"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita25-f24",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Física Quântica|Efeito Compton",
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "O efeito Raman ocorre quando há o espalhamento inelástico da luz pela matéria, de forma que o fóton espalhado contém um pequeno decremento ou incremento de um *quantum* de energia relacionado a transições entre modos vibracionais na matéria. Em um experimento realizado a temperatura ambiente, um fóton incidente de comprimento de onda de $620\\ \\mathrm{nm}$ é espalhado por um cristal, resultando em um fóton espalhado com comprimento de onda de $590\\ \\mathrm{nm}$. Suponha que esse mesmo cristal, submetido à mesma radiação incidente, seja mantido a uma temperatura próxima ao zero absoluto, de tal forma que somente um modo vibracional esteja envolvido no espalhamento inelástico.\n\nAssinale a alternativa que corresponde ao comprimento de onda do fóton espalhado.",
+  "alts": [
+   "565 nm",
+   "590 nm",
+   "602 nm",
+   "640 nm",
+   "653 nm"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita25-d01",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Análise Dimensional|Análise Dimensional",
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": null,
+  "st": "O *quantum* de fluxo magnético $\\Phi_0$ pode ser definido como metade do fluxo magnético obtido a partir da combinação da constante de Planck $h$, da velocidade da luz $c$ e da carga fundamental $e$. Considere um elétron se movendo em uma órbita circular de raio $R$, sob a ação de um campo magnético de modo que o fluxo magnético dentro de sua órbita é igual a $\\Phi_0$. Faça o que se pede nos itens a seguir.\n\na) Obtenha a expressão para $\\Phi_0$.\n\nb) Sabendo que a velocidade do elétron é dada por $\\beta c$ $(\\beta\\ll1)$, calcule o raio $R$, em termos de $h$, $c$, $\\beta$ e $m_e$, a massa do elétron.",
+  "gab": null
+ },
+ {
+  "id": "ita25-d02",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": null,
+  "st": "Considere uma barra homogênea de comprimento $L$ e massa $M$, suspensa horizontalmente por uma corda vertical que tem um nó fixo no teto e outro numa das extremidade da barra $(x=0)$. Uma massa $m$ está pendurada na outra extremidade $(x=L)$, e uma distribuição de forças é aplicada ao longo da barra, de forma que o sistema se encontra em equilíbrio estático. Essa distribuição pode ser descrita por $N$ forças, que obedecem à relação de recorrência $\\vec{F}_n=\\dfrac{\\vec{F}_{n-1}}{2}$ $(n=0,1,\\ldots,N-1)$, aplicadas nos pontos $x_n=2^{-n}L$. Calcule, em termos de $M$, $m$, $g$, $L$ e $N$,\n\na) a força $F_0$;\n\nb) a força de tração da corda.",
+  "gab": null
+ },
+ {
+  "id": "ita25-d03",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ita-2025/ita25-d03.png",
+  "st": "{{fig}}\n\nConsidere um objeto de massa $m$ que se movimenta sobre uma cunha de massa $M$, inclinação $\\alpha$ e coeficiente de atrito $\\mu$. A cunha se move horizontalmente para a direita, sob a ação de uma força $\\vec{F}$ em uma superfície lisa. Considere que, inicialmente, o sistema se encontra em repouso, com esse objeto no topo da cunha. Sabe-se que o intervalo de tempo que ele leva para chegar ao solo com a cunha em movimento é o triplo do que levaria se a cunha estivesse fixa. Com base nessas informações, calcule, em função de $m$, $M$, $\\alpha$, $\\mu$ e $g$, a magnitude\n\na) da aceleração da cunha;\n\nb) da força normal que o plano inclinado faz no objeto;\n\nc) da força $\\vec{F}$.",
+  "gab": null
+ },
+ {
+  "id": "ita25-d04",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": "figuras/ita-2025/ita25-d04.png",
+  "st": "Um objeto de massa $m$ se movimenta em direção a outro objeto de massa $M$ inicialmente em repouso. Após a colisão, a velocidade dos objetos forma, respectivamente, ângulos $\\alpha$ e $\\theta$ com a horizontal. Faça o que se pede nos itens a seguir.\n\na) Determine as expressões para os módulos de $\\vec{v}_1$ e $\\vec{v}_2$ em função de $\\alpha$, $\\theta$ e $v$.\n\nb) Denotando a variação relativa entre a energia cinética final e inicial do sistema por $\\delta$, determine a razão $m/M$ em função de $\\theta$ e $\\delta$, para $\\alpha=90^\\circ$.\n\nc) Calcule o valor numérico da razão $M/m$, para $\\theta=30^\\circ$, $\\alpha=90^\\circ$ e perda relativa de $60\\%$ de energia cinética depois da colisão.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita25-d05",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Hidrodinâmica|Continuidade",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ita-2025/ita25-d05.png",
+  "st": "Considere um veículo lançador de nanossatélites (VLNS) de massa $M_V$ a uma altitude $h$ e com velocidade $v_0$, perpendicular ao raio da Terra em relação a um referencial inercial centrado na Terra. Um nanossatélite (NS) de massa $m$ encontra-se imerso em um fluido incompressível armazenado em um tubo localizado na extremidade do VLNS, conforme a figura. O tubo possui dois diâmetros distintos: um de valor $d_1$ e outro de valor $d_2<d_1$. Durante a ejeção, o NS acompanha a velocidade do fluido, que vale $v_1$ em $d_1$, em relação ao VLNS. Considere a massa e o raio da Terra como sendo, respectivamente, $M_T$ e $R_T$, a constante da gravitação universal como $G$ e a massa do fluido como desprezível. Determine\n\na) a velocidade de ejeção do NS, com relação ao VLNS, em termos de $v_0$, $v_1$, $d_1$ e $d_2$;\n\nb) qual diâmetro $d_2$ permite que o NS entre em órbita circular.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita25-d06",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/ita-2025/ita25-d06.png",
+  "st": "Uma sonda tripulada foi projetada para resistir ao calor da atmosfera de mercúrio, que pode atingir uma temperatura $T_0=430\\ ^\\circ\\mathrm{C}$. A sonda tem uma estrutura semelhante à de uma casca esférica composta por duas camadas, como mostra a figura. A camada externa, de espessura $d_1$, é composta por um material rígido de condutividade térmica $K_1$. A camada interna, de espessura $d_2$, é composta por um material termorresistente e isolante térmico de condutividade térmica $K_2$. O raio externo da estrutura é igual a $R$.\n\n{{fig}}\n\nConsiderando a situação descrita acima, faça o que se pede nos itens a seguir.\n\na) Expresse a condutividade térmica efetiva da sonda em função de $R$, $K_1$, $K_2$ e $d$, em que $d=d_1=d_2$ e $R\\gg d$.\n\nb) Estime a potência, em kW, que um refrigerador deve ter para manter a temperatura interna da sonda em $T_i=23\\ ^\\circ\\mathrm{C}$, assumindo que $R=20\\ \\mathrm{m}$, $d_1=d_2=30\\ \\mathrm{cm}$, $K_1=50\\ \\mathrm{W/(m}\\,{}^\\circ\\mathrm{C)}$, $K_2=0{,}020\\ \\mathrm{W/(m}\\,{}^\\circ\\mathrm{C)}$ e que a máquina refrigeradora tem um coeficiente de performance ideal.",
+  "gab": null
+ },
+ {
+  "id": "ita25-d07",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Física Quântica|De Broglie"
+  ],
+  "fig": "figuras/ita-2025/ita25-d07.png",
+  "st": "O interferômetro de Mach-Zehnder é um dispositivo óptico que, através do uso de espelhos semirrefletores, divide um feixe de luz em duas partes, uma refletida e uma transmitida, de igual intensidade. Essas duas partes percorrem dois caminhos distintos, C1 e C2, e depois são recombinadas, permitindo observar padrões de interferência. O interferômetro possui como componentes dois detectores, D1 e D2, dois espelhos semirrefletores, S1 e S2, e dois espelhos de reflexão total E, conforme ilustra a figura. A cada reflexão, ocorre um avanço de 1/4 de comprimento de onda, $\\lambda/4$. Por outro lado, a onda transmitida não sofre defasagem. Sabendo que o feixe incidente é uma onda senoidal de intensidade $I_0$, faça o que se pede nos itens a seguir.\n\n{{fig}}\n\na) Determine a intensidade medida por cada um dos detectores. Justifique.\n\nb) Considere agora que um material M, que causa um deslocamento de fase de $\\phi$ na onda transmitida, seja inserido no caminho entre E e S2. Esboce os gráficos de intensidade versus deslocamento de fase $\\phi$, correspondentes à detecção de fótons em D1 e D2, para $\\phi=[0,2\\pi]$.\n\nc) Se o feixe incidente fosse composto por apenas um fóton, discuta se ele iria percorrer um caminho específico até um dos detectores.",
+  "gab": null
+ },
+ {
+  "id": "ita25-d08",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Gravitação Universal|Força Gravitacional",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "$N$ partículas $(N>2)$ de massa $m$ e carga de módulo $q$ descrevem movimentos circulares uniformes de raio $R$ com a mesma velocidade angular. As partículas interagem gravitacional e eletricamente. Sabendo que todas as partículas descrevem a mesma trajetória e que apenas duas delas possuem cargas positivas, faça o que se pede nos itens a seguir.\n\na) Determine uma configuração para a qual a situação descrita seja fisicamente possível.\n\nb) Calcule o módulo da força resultante em cada partícula na configuração determinada.\n\nc) Calcule a velocidade angular de cada partícula na configuração determinada.",
+  "gab": null
+ },
+ {
+  "id": "ita25-d09",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ita-2025/ita25-d09.png",
+  "st": "Uma balança de corrente montada sobre uma base isolante horizontal é composta por um ímã, um circuito elétrico, uma massa móvel $m$ e um contrapeso, ambos isolantes. O circuito é constituído de um arranjo metálico móvel, apoiado sobre suportes metálicos, ligados a uma diferença de potencial (d.d.p.), um amperímetro e um potenciômetro. Uma extremidade do arranjo, com comprimento $\\ell=10\\ \\mathrm{cm}$ e situada a uma distância $L=1{,}0\\ \\mathrm{m}$ dos pontos de apoio, localiza-se entre os polos do ímã, sob a influência de seu campo magnético. Considere que o campo magnético, no interior do ímã, é uniforme, está na direção horizontal e é desprezível fora do ímã. A outra extremidade possui um contrapeso que equilibra o arranjo metálico. Uma massa móvel $m$, isolante, está posicionada a uma distância $d$ dos pontos de apoio no arranjo metálico, conforme ilustrado na figura. Durante o experimento, a distância $d$ do objeto é variada, então mede-se a corrente $i$ necessária para equilibrar a balança quando $m=10\\ \\mathrm{mg}$. Os resultados das medições são apresentados em um gráfico. A partir desses dados, estime o valor do campo magnético do ímã.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita25-d10",
+  "prova": "ITA",
+  "ano": "2024/2025",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Modelo de Bohr",
+   "Relatividade Restrita|Doppler Relativístico",
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": "figuras/ita-2025/ita25-d10.png",
+  "st": "Em uma câmara de alto vácuo, um feixe monoenergético de elétrons é misturado a um feixe colimado e monoenergético de íons totalmente ionizados, conforme mostra a figura. As velocidades dos elétrons e dos íons são iguais. A abertura de um detector de fótons é apontada perpendicularmente à direção dos feixes misturados. Foram feitos três experimentos a baixas energias: o primeiro com um feixe de prótons, o segundo com um feixe de hélio totalmente ionizado e o terceiro com um feixe de oxigênio totalmente ionizado. Em um quarto experimento, usando um feixe de prótons relativísticos, o detector de fótons é apontado paralelamente à direção dos feixes misturados.\n\nConsiderando essa situação experimental, determine\n\na) as energias máximas dos fótons em eV detectadas no primeiro, segundo e terceiro experimentos;\n\nb) um valor aproximado para o desvio percentual da máxima energia do fóton no quarto experimento com relação à máxima energia do fóton do primeiro experimento, considerando que a energia cinética dos íons, no referencial do laboratório, era de $234{,}5\\ \\mathrm{MeV}$ no quarto experimento.\n\n{{fig}}",
+  "gab": null
+ }
+]
