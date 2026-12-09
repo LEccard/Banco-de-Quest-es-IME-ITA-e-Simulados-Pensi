@@ -1,0 +1,483 @@
+[
+ {
+  "id": "ita20-f01",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Considere uma teoria na qual a força de interação entre duas \"cargas generalizadas\" $q_1$ e $q_2$ em universos $N$-dimensionais é expressa por $F_e=q_1q_2/(\\kappa r^{N-1})$, em que $\\kappa$ é uma constante característica do meio. A teoria também prevê uma força entre dois \"polos generalizados\" $p_1$ e $p_2$ expressa por $F_m=p_1p_2/(\\mu r^{N-1})$, na qual $\\mu$ é outra constante característica do meio. Sabe-se ainda que um polo $p$ pode interagir com uma corrente de carga, $i$, gerando uma força $F=ip/(r^{N-2})$. Em todos os casos, $r$ representa a distância entre os entes interagentes. Considerando as grandezas fundamentais massa, comprimento, tempo e corrente de carga, assinale a alternativa que corresponde à fórmula dimensional de $\\kappa\\mu$.",
+  "alts": [
+   "$L^2T^{-2}$",
+   "$L^{-2}T^2$",
+   "$L^{-2}T^{-2}$",
+   "$L^{1-N}T^2$",
+   "$L^{-2}T^{N-1}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita20-f02",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ita-2020/ita20-f02.png",
+  "st": "Um sistema de defesa aérea testa separadamente dois mísseis contra alvos móveis que se deslocam com velocidade $\\vec{v}_a$ constante ao longo de uma reta distante de $d$ do ponto de lançamento dos mísseis. Para atingir o alvo, o míssil 1 executa uma trajetória retilínea, enquanto o míssil 2, uma trajetória com velocidade sempre orientada para o alvo. A figura ilustra o instante de disparo de cada míssil, com o alvo passando pela origem do sistema de coordenadas $xy$. Sendo os módulos das velocidades dos mísseis iguais entre si, maiores que $v_a$ e mantidos constantes, considere as seguintes afirmações:\n\n**I.** Os intervalos de tempo entre o disparo e a colisão podem ser iguais para ambos os mísseis.\n\n**II.** Para que o míssil 1 acerte o alvo é necessário que o módulo da componente $y$ de sua velocidade seja igual a $v_a$.\n\n**III.** Desde o disparo até a colisão, o míssil 2 executa uma trajetória curva de concavidade positiva com relação ao sistema $xy$.\n\n{{fig}}\n\nConsiderando V como verdadeira e F como falsa, as afirmações I, II e III são, respectivamente,",
+  "alts": [
+   "V, V e V.",
+   "F, F e F.",
+   "V, F e V.",
+   "F, V e F.",
+   "F, V e V."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita20-f03",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Retilínea|Associação de Molas",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2020/ita20-f03.png",
+  "st": "{{fig}}\n\nUm bloco de massa $m$ sustentado por um par de molas idênticas, paralelas e de constante elástica $k$, desce verticalmente com velocidade constante e de módulo $v$ controlada por um motor, conforme ilustra a figura. Se o motor travar repentinamente, ocorrerá uma força de tração máxima no cabo com módulo igual a",
+  "alts": [
+   "$mg+\\sqrt{(mg)^2+2kmv^2}$.",
+   "$mg+\\sqrt{(mg)^2+kmv^2}$.",
+   "$mg+\\sqrt{2kmv^2}$.",
+   "$mg+\\sqrt{4kmv^2}$.",
+   "$mg+\\sqrt{kmv^2}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita20-f04",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Hidrodinâmica|Continuidade",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": null,
+  "st": "Por uma mangueira de diâmetro $D_1$ flui água a uma velocidade de 360 m/min, conectando-se na sua extremidade a 30 outras mangueiras iguais entre si, de diâmetro $D_2<D_1$. Assinale a relação $D_2/D_1$ para que os jatos de água na saída das mangueiras tenham alcance horizontal máximo de 40 m.",
+  "alts": [
+   "$1/10$.",
+   "$\\sqrt{3/10}$.",
+   "$4/5$.",
+   "$1/2$.",
+   "$\\sqrt{2/3}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita20-f05",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Velocidade de Escape"
+  ],
+  "fig": null,
+  "st": "Um satélite artificial viaja em direção a um planeta ao longo de uma trajetória parabólica. A uma distância $d$ desse corpo celeste, propulsores são acionados de modo a, a partir daquele instante, mudar o módulo da velocidade do satélite de $v_p$ para $v_e$ e também a sua trajetória, que passa a ser elíptica em torno do planeta, com semieixo maior $a$. Sendo a massa do satélite desproporcionalmente menor que a do planeta, a razão $v_e/v_p$ é dada por",
+  "alts": [
+   "$\\sqrt{\\dfrac{d}{a}-\\dfrac{1}{2}}$.",
+   "$\\sqrt{\\dfrac{d}{2a}}$.",
+   "$\\sqrt{1-\\dfrac{d}{2a}}$.",
+   "$\\sqrt{1+\\dfrac{d}{2a}}$.",
+   "$\\sqrt{1-\\dfrac{d}{a}}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita20-f06",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": null,
+  "st": "Uma pequena esfera com peso de módulo $P$ é arremessada verticalmente para cima com velocidade de módulo $V_0$ a partir do solo. Durante todo o percurso, atua sobre a esfera uma força de resistência do ar de módulo $F$ constante. A distância total percorrida pela esfera após muitas reflexões elásticas com o solo é dada aproximadamente por",
+  "alts": [
+   "$\\dfrac{V_0^2(P-F)}{2gF}$.",
+   "$\\dfrac{V_0^2(P+F)}{2gF}$.",
+   "$\\dfrac{2V_0^2P}{gF}$.",
+   "$\\dfrac{V_0^2P}{2gF}$.",
+   "$\\dfrac{V_0^2P}{gF}$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita20-f07",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Relatividade Restrita|Dilatação do Tempo"
+  ],
+  "fig": "figuras/ita-2020/ita20-f07.png",
+  "st": "{{fig}}\n\nA figura ilustra um experimento numa plataforma que, no referencial de um observador externo, se move com velocidade $\\vec{v}$ constante de módulo comparável ao da velocidade da luz. No instante $t_0$, a fonte F emite um pulso de luz de comprimento de onda $\\lambda$ que incide sobre a placa metálica A, sendo por ela absorvido e, em consequência, emitindo elétrons, que são desacelerados pela diferença de potencial $V_{AB}$. Considerando que os elétrons atingem a placa B a partir do instante $t$, assinale a alternativa que referencia apenas variações independentes que diminuem o intervalo de tempo $\\Delta t=t-t_0$ medido pelo observador.",
+  "alts": [
+   "Aumento de $\\lambda$, aumento de $V_{AB}$, diminuição de $v$.",
+   "Diminuição de $\\lambda$, diminuição de $V_{AB}$, diminuição de $v$.",
+   "Diminuição de $\\lambda$, aumento de $V_{AB}$, diminuição de $v$.",
+   "Diminuição de $\\lambda$, diminuição de $V_{AB}$, aumento de $v$.",
+   "Aumento de $\\lambda$, aumento de $V_{AB}$, aumento de $v$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita20-f08",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "MHS|Pêndulo",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": null,
+  "st": "Num ambiente controlado, o período de um pêndulo simples é medido a uma temperatura $T$. Sendo $\\alpha=2\\times10^{-4}\\ {}^\\circ\\mathrm{C}^{-1}$ o coeficiente de dilatação linear do fio do pêndulo, e considerando a aproximação binomial $(1+x)^n\\approx1+nx$, para $|x|\\ll1$, pode-se dizer que, com aumento de $10\\ {}^\\circ\\mathrm{C}$, o período do pêndulo",
+  "alts": [
+   "aumenta de 0,1%.",
+   "aumenta de 0,05%.",
+   "diminui de 0,1%.",
+   "diminui de 0,05%.",
+   "permanece inalterado."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita20-f09",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Uma certa quantidade de gás com temperatura inicial $T_0$, pressão $P_0$ e volume $V_0$, é aquecida por uma corrente elétrica que flui por um fio de platina num intervalo de tempo $\\Delta t$. Esse procedimento é feito duas vezes: primeiro, com volume constante $V_0$ e pressão variando de $P_0$ para $P_1$ e, a seguir, com pressão constante $P_0$ e volume variando de $V_0$ para $V_1$. Assinale a alternativa que explicita a relação $C_P/C_V$ do gás.",
+  "alts": [
+   "$\\dfrac{\\frac{P_0}{P_1}-1}{\\frac{V_0}{V_1}-1}$",
+   "$\\dfrac{\\frac{P_1}{P_0}-1}{\\frac{V_1}{V_0}-1}$",
+   "$\\dfrac{\\frac{2P_0}{P_1}-1}{\\frac{V_0}{V_1}-1}$",
+   "$\\dfrac{\\frac{2P_1}{P_0}-1}{\\frac{V_1}{V_0}-1}$",
+   "$\\dfrac{\\frac{P_1}{P_0}-1}{\\frac{2V_1}{V_0}-1}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita20-f10",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletromagnetismo 2|Binário em Espiras",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2020/ita20-f10.png",
+  "st": "{{fig}}\n\nAo redor de um cilindro de massa $m$, raio $a$ e comprimento $b$, são enroladas simétrica e longitudinalmente $N$ espiras. Estas são dispostas paralelamente a um plano inclinado onde se encontra um cilindro, que não desliza devido ao atrito com a superfície do plano. Considerando a existência de um campo magnético uniforme e vertical $\\vec{B}$ na região, assinale a intensidade da corrente $i$ que deve circular nas espiras para que o conjunto permaneça em repouso na posição indicada pela figura.",
+  "alts": [
+   "$\\dfrac{mg}{2bB}$.",
+   "$\\dfrac{Nmg}{2aB}$.",
+   "$\\dfrac{Nmg}{bB}$.",
+   "$\\dfrac{mg}{2aBN}$.",
+   "$\\dfrac{mg}{2bBN}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita20-f11",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Ondas 1|Velocidade da Onda",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": "figuras/ita-2020/ita20-f11.png",
+  "st": "{{fig}}\n\nO som produzido pelo alto-falante F (fonte) ilustrado na figura tem frequência de 10 kHz e chega a um microfone M através de dois caminhos diferentes. As ondas sonoras viajam simultaneamente pelo tubo esquerdo FXM, de comprimento fixo, e pelo tubo direito FYM, cujo comprimento pode ser alterado movendo-se a seção deslizante (tal qual um trombone). As ondas sonoras que viajam pelos dois caminhos interferem-se em M. Quando a seção deslizante do caminho FYM é puxada para fora por 0,025 m, a intensidade sonora detectada pelo microfone passa de um máximo para um mínimo. Assinale o módulo da velocidade do som no interior do tubo.",
+  "alts": [
+   "$5{,}0\\times10^2\\ \\mathrm{m/s}$",
+   "$2{,}5\\times10^2\\ \\mathrm{m/s}$",
+   "$1{,}0\\times10^3\\ \\mathrm{m/s}$",
+   "$2{,}0\\times10^3\\ \\mathrm{m/s}$",
+   "$3{,}4\\times10^2\\ \\mathrm{m/s}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita20-f12",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Capacitores|Carga Armazenada",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2020/ita20-f12.png",
+  "st": "Considere o circuito da figura no qual há uma chave elétrica, um reostato linear de comprimento total de 20 cm, uma fonte de tensão $V=1{,}5\\ \\mathrm{V}$ e um capacitor de capacitância $C=10\\ \\mu\\mathrm{F}$ conectado a um ponto intermediário do reostato, de modo a manter contato elétrico e permitir seu carregamento. A resistência $R$ entre uma das extremidades do reostato e o ponto de contato elétrico, a uma distância $x$, varia segundo o gráfico ao lado.\n\n{{fig}}\n\nCom a chave fechada e no regime estacionário, a carga no capacitor é igual a",
+  "alts": [
+   "$1{,}5\\ \\mathrm{mC}$.",
+   "$75\\ \\mu\\mathrm{C}$.",
+   "$75x\\ \\mu\\mathrm{C/cm}$.",
+   "$15x\\ \\mu\\mathrm{C/cm}$.",
+   "$7{,}5\\ \\mu\\mathrm{C}$."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita20-f13",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2020/ita20-f13.png",
+  "st": "{{fig}}\n\nTrês esferas idênticas de massa $m$, carga elétrica $Q$ e dimensões desprezíveis, são presas a extremidades de fios isolantes e inextensíveis de comprimento $l$. As demais pontas dos fios são fixadas a um ponto $P$, que sustenta as massas. Na condição de equilíbrio do sistema, verifica-se que o ângulo entre um dos fios e a direção vertical é $\\theta$, conforme mostra a figura. Sendo $\\varepsilon_0$ a permissividade elétrica do meio, o valor da carga elétrica $Q$ é dada por",
+  "alts": [
+   "$l\\sqrt{12\\pi\\varepsilon_0mg\\,\\mathrm{sen}\\,\\theta\\cos\\theta}$.",
+   "$l\\sqrt{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta\\sqrt{3}}$.",
+   "$l\\,\\mathrm{sen}\\,\\theta\\sqrt{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta\\sqrt{3}}$.",
+   "$l\\,\\mathrm{sen}\\,\\theta\\sqrt{\\dfrac{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta}{\\sqrt{3}}}$.",
+   "$l\\,\\mathrm{sen}\\,\\theta\\sqrt{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita20-f14",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Lentes|Lente em um Dioptro",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ita-2020/ita20-f14.png",
+  "st": "Dois raios luminosos paralelos e simétricos em relação ao eixo óptico, interdistantes de 2 mm, devem ser focados em um ponto P no interior de um bloco transparente, a 1 mm de sua superfície, conforme mostra a figura. Para tal, utiliza-se uma lente delgada convergente com distância focal de 1 mm. Considerando que o bloco tem índice de refração $n=\\sqrt{2}$, a distância $L$ entre o vértice V da lente e a superfície do bloco deve ser ajustada para\n\n{{fig}}",
+  "alts": [
+   "1 mm.",
+   "$\\sqrt{2}/2$ mm.",
+   "$(1-\\sqrt{2}/2)$ mm.",
+   "$\\sqrt{3}/3$ mm.",
+   "$(1-\\sqrt{3}/3)$ mm."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita20-f15",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Considere um sistema de três máquinas térmicas $M_1$, $M_2$ e $M_3$ acopladas, tal que o rejeito energético de uma é aproveitado pela seguinte. Sabe-se que a cada ciclo, $M_1$ recebe 800 kJ de calor de uma fonte quente a 300 K e rejeita 600 kJ, dos quais 150 kJ são aproveitados por $M_2$ para realização de trabalho. Por fim, $M_3$ aproveita o rejeito de $M_2$ e descarta 360 kJ em uma fonte fria a 6 K. São feitas as seguintes afirmações:\n\n**I.** É inferior a 225 K a temperatura da fonte fria de $M_1$.\n\n**II.** O rendimento do sistema é de 55%.\n\n**III.** O rendimento do sistema corresponde a 80% do rendimento de uma máquina de Carnot operando entre as mesmas temperaturas.\n\nConclui-se então que",
+  "alts": [
+   "somente a afirmação I está incorreta.",
+   "somente a afirmação II está incorreta.",
+   "somente a afirmação III está incorreta.",
+   "todas as afirmações estão corretas.",
+   "as afirmações I e III estão incorretas."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita20-d01",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ita-2020/ita20-d01.png",
+  "st": "{{fig}}\n\nNa figura, o anel de raio $R$ gira com velocidade angular $\\omega$ constante e dispõe de um alvo pontual $A$ que cruza o eixo $x$ no mesmo instante em que, do centro do anel, é disparado em sua direção um projétil puntiforme com velocidade $\\vec{v}_0$. Desconsiderando a resistência do ar,\n\na) determine o ângulo $\\theta$, em relação ao eixo $x$, em que o projétil acerta o alvo;\n\nb) determine o intervalo de tempo $\\Delta t$ dispendido pelo projétil para acertar o alvo;\n\nc) a velocidade angular $\\omega$ é determinada apenas por $\\theta$ e $\\Delta t$? Justifique.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d02",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ita-2020/ita20-d02.png",
+  "st": "{{fig}}\n\nUma prancha retangular de espessura uniforme, 5,0 m de comprimento, $1{,}5\\ \\mathrm{g/cm^3}$ de densidade e 10 kg de massa homogeneamente distribuída, é parcialmente submersa na piscina ilustrada na figura, em cuja parede (lisa) se apoia, formando um ângulo de $30^\\circ$ com o piso horizontal, cujo coeficiente de atrito com a prancha é $0{,}6\\sqrt{3}$. Determine para quais alturas $y$ do nível de água a prancha permanece em equilíbrio estático nessa posição.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d03",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "MHS|Massa Mola",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ita-2020/ita20-d03.png",
+  "st": "{{fig}}\n\nUma mola de constante elástica $k$ é presa a um bloco de massa $m$ sobre um plano inclinado de um ângulo $\\alpha$ em relação à horizontal, onde interage entre superfícies um atrito de coeficiente $\\mu$. Com o bloco deslocado forçadamente para baixo, a mola é distendida até um comprimento $x=D$ da sua posição $x=0$, quando livre em seu comprimento natural. A partir do repouso, o bloco é então liberado e se inicia um movimento oscilatório. Pedem-se:\n\na) As possíveis posições finais $x_f$ de parada do bloco após cessar o movimento oscilatório, em função das grandezas intervenientes.\n\nb) O gráfico da quantidade de movimento $p$ do bloco em função da coordenada $x$, considerando o intervalo de tempo compreendido entre o início do movimento e o instante de sua primeira parada.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d04",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Primeira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Um planeta esférico de massa $M$ e raio $R$ gira com velocidade angular constante ao redor de seu eixo norte-sul. De um ponto de sua linha equatorial é lançado um satélite artificial de massa $m\\ll M$ sob ação de seus propulsores, que realizam um trabalho $W$. Em consequência, o satélite passa a descrever uma órbita elíptica em torno do planeta, com semieixo maior $2R$. Calcule:\n\na) A excentricidade máxima da órbita do satélite para que este complete uma volta ao redor do planeta.\n\nb) O período de rotação do planeta, levando em conta as grandezas intervenientes, inclusive a constante universal da gravitação $G$.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d05",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Ondas 2|Fenda Múltipla"
+  ],
+  "fig": "figuras/ita-2020/ita20-d05.png",
+  "st": "{{fig}}\n\nFrentes de ondas planas de luz, de comprimento de onda $\\lambda$, incidem num conjunto de três fendas, com a do centro situando-se a uma distância $d$ das demais, conforme ilustra a figura. A uma distância $D\\gg d$, um anteparo registra o padrão de interferência gerado pela difração da onda devido às fendas. Calcule:\n\na) A razão entre a intensidade da franja clara central e a das franjas claras vizinhas.\n\nb) Os ângulos $\\theta_n$ para os quais ocorrem franjas escuras.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d06",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Hidrodinâmica|Tubo de Pitot",
+   "Hidrostática|Stevin",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ita-2020/ita20-d06.png",
+  "st": "Considere um dispositivo desenvolvido para simular condições de voo em que operam tubos de Pitot para a medição da velocidade de aeronaves. A pressão de estagnação $P_A$ dá-se na entrada $A$ do Pitot, onde se acopla um tubo contendo água cuja superfície livre encontra-se a $h=60\\ \\mathrm{cm}$ de altura no interior de um recipiente fechado sujeito a um vácuo parcial de $9{,}0\\times10^4\\ \\mathrm{Pa}$. Por sua vez, a pressão estática $P_B$ dá-se na entrada $B$ do corpo do tubo de Pitot, imerso numa câmara fechada contendo $\\frac{75}{16}$ mols de gás ideal a $T=27\\ {}^\\circ\\mathrm{C}$ que ocupa um volume total de $125\\ \\ell$. Sendo $\\rho=1{,}2\\ \\mathrm{kg/m^3}$ a densidade do ar atmosférico, calcule, em km/h, o valor a ser registrado por um velocímetro de aeronave que se baseia na leitura dos manômetros acoplados ao sistema ilustrado abaixo.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita20-d07",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Termodinâmica|Velocidade Quadrática Média",
+   "Calorimetria|Calor Sensível e Latente",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "De uma altura de 52,5 m é solto um frasco indeformável contendo um gás monoatômico formado de partículas com massa de $4{,}20\\times10^{-24}\\ \\mathrm{g}$, e de calor específico a volume constante igual a $1{,}25\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm{C}$. Ao atingir o solo, a energia cinética do sistema é dissipada na forma de calor no próprio gás. Para uma temperatura inicial do gás de $16\\ {}^\\circ\\mathrm{C}$, determine a variação da velocidade quadrática média das partículas do gás devida à queda. Se necessário, use a aproximação binomial $(1+x)^n\\approx1+nx$, para $|x|\\ll1$. Desconsidere a massa do frasco.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d08",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ita-2020/ita20-d08.png",
+  "st": "{{fig}}\n\nUm capacitor 1 de placas paralelas está submetido a uma d.d.p. $V_1=12\\ \\mathrm{V}$, e um capacitor 2, idêntico ao primeiro, a uma d.d.p. $V_2$. Um elétron em repouso parte do ponto $P$, atravessa um orifício no primeiro capacitor e adentra o segundo através de outro orifício, a $60^\\circ$ em relação à placa, conforme indica a figura. Desconsiderando a ação da gravidade, determine a d.d.p. $V_2$ para que o elétron tangencie a placa superior do capacitor 2.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d09",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": null,
+  "st": "Um sinal luminoso propaga-se no interior de uma fibra óptica retilínea de comprimento $L=3{,}00\\ \\mathrm{km}$, feita de um material com índice de refração igual a 1,50. Considere que a luz no interior da fibra é guiada por meio de sucessivas reflexões internas totais. Sendo a velocidade da luz no vácuo igual a $3{,}00\\times10^5\\ \\mathrm{km/s}$, calcule o tempo de propagação do sinal de ponta a ponta\n\na) se a fibra estiver envolta de ar;\n\nb) se o núcleo da fibra estiver envolvido por um revestimento feito de material com índice de refração de 1,45.",
+  "gab": null
+ },
+ {
+  "id": "ita20-d10",
+  "prova": "ITA",
+  "ano": "2019/2020",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": null,
+  "st": "Raios cósmicos interagem com átomos da atmosfera e produzem partículas instáveis $X$. Por meio de experimentos, constata-se que $X$ decai em uma partícula $Y$ e em um neutrino $\\nu$, conforme a equação de decaimento $X\\rightarrow Y+\\nu$. Considerando desprezível a massa de repouso do neutrino e $X$ inicialmente em repouso, determine a velocidade da partícula $Y$ em termos de $c$ e das massas de $X$ e de $Y$.",
+  "gab": null
+ }
+]

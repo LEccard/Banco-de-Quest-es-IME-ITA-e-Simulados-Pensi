@@ -1,0 +1,484 @@
+[
+ {
+  "id": "ita22-f01",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Em 2019, no 144º aniversário da Convenção do Metro, as unidades básicas do SI foram redefinidas pelo Escritório Internacional de Pesos e Medidas (BIPM). A seguir, são feitas algumas afirmações sobre as modificações introduzidas pela redefinição de 2019.\n\n**1.** São apenas sete as constantes da natureza definidas como exatas, a saber: a velocidade da luz ($c$), a frequência de transição de estrutura hiperfina do Césio-133 ($\\Delta\\nu_{\\mathrm{Cs}}$), a constante de Planck ($h$), a carga elementar ($e$), a constante de Boltzmann ($k_B$), o número de Avogrado ($N_A$) e a eficácia luminosa da radiação monocromática na frequência de 540 THz ($K_{\\mathrm{cd}}$).\n\n**2.** São apenas seis as constantes da natureza definidas como exatas, a saber: a velocidade da luz ($c$), a constante de Planck ($h$), a carga elementar ($e$), a constante de Boltzmann ($k_B$), o número de Avogrado ($N_A$) e a eficácia luminosa da radiação monocromática na frequência de 683 THz ($K_{\\mathrm{cd}}$).\n\n**4.** O protótipo de platina e irídio, conservado como padrão do kg, tornou-se obsoleto e o quilograma passou a ser definido apenas em termos de constantes fundamentais exatas.\n\n**8.** As sete unidades básicas na redefinição do SI são: segundo, metro, quilograma, coulomb, mol, Kelvin e candela.\n\nAssinale a alternativa que contém a soma dos números correspondentes às afirmações verdadeiras.",
+  "alts": [
+   "2",
+   "5",
+   "8",
+   "10",
+   "13"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita22-f02",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "A bola $A$, de massa $m$, é liberada a partir do repouso de um edifício exatamente quando a bola $B$, de massa $3m$, é lançada verticalmente para cima a partir do solo. As duas bolas colidem quando a bola $A$ tem o dobro da velocidade de $B$ e sentido oposto. O coeficiente de restituição da colisão é dado por $e=0{,}5$. Determine a razão das velocidades, $|v_A/v_B|$, logo após o choque.",
+  "alts": [
+   "0",
+   "1",
+   "5",
+   "11",
+   "13"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita22-f03",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2022/ita22-f03.png",
+  "st": "{{fig}}\n\nUma ponte levadiça uniforme com peso $P$ e comprimento $L$ é sustentada por uma corda vertical na sua extremidade $B$, que pode sustentar uma tensão máxima de $1{,}5\\,P$. A ponte é articulada no ponto fixo $A$. Um homem de peso $P_h$ começa a subir a ponte a partir do ponto $A$ até causar o rompimento da corda. Assinale a alternativa que contém a distância percorrida pelo homem ao longo da ponte.",
+  "alts": [
+   "$PL/P_h$",
+   "$P_hL/P$",
+   "$PL/P_h$",
+   "$2PL/P_h$",
+   "$3PL/P_h$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita22-f04",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2022/ita22-f04.png",
+  "st": "{{fig}}\n\nUm garoto de massa $m$ desliza sobre um escorregador de superfície lisa e com raio de curvatura constante dado por $R$. O platô superior de onde o menino inicia a sua descida encontra-se à altura $H$ do chão. Calcule a reação normal de contato que a rampa exerce sobre o garoto no instante iminentemente anterior à chegada aproximadamente horizontal dele ao chão.",
+  "alts": [
+   "$mg\\left(1+\\dfrac{2H}{R}\\right)$",
+   "$mg\\left(1+\\dfrac{H}{R}\\right)$",
+   "$mg$",
+   "$mg\\left(1-\\dfrac{H}{R}\\right)$",
+   "$mg\\left(1-\\dfrac{2H}{R}\\right)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita22-f05",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2022/ita22-f05.png",
+  "st": "Em seu experimento para medir a constante gravitacional $G$, Henry Cavendish utilizou uma balança de torção composta por uma haste leve e longa, de comprimento $L$, com duas massas $m$ em suas extremidades, suspensa por um fio fixado ao seu centro. Dois objetos de massa $M$ foram aproximados às extremidades da haste, conforme mostra a figura abaixo, de tal forma que a haste sofreu um pequeno ângulo de deflexão $\\Delta\\phi$ a partir da posição inicial de repouso, e foi medida a distância $b$ entre os centros das massas $m$ e $M$ mais próximos. Quando torcido de um ângulo $\\phi$, o fio gera um torque restaurador $\\tau=-\\kappa\\phi$. Determine a expressão aproximada de $G$, em termos dos parâmetros do sistema.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{b^2k\\Delta\\phi}{4LMm}$",
+   "$\\dfrac{b^2k\\Delta\\phi}{2LMm}$",
+   "$\\dfrac{b^2k\\Delta\\phi}{LMm}$",
+   "$\\dfrac{2b^2k\\Delta\\phi}{LMm}$",
+   "$\\dfrac{4b^2k\\Delta\\phi}{LMm}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita22-f06",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Hidrodinâmica|Continuidade",
+   "Hidrodinâmica|Bernoulli"
+  ],
+  "fig": null,
+  "st": "Um fluido de densidade $\\rho$, incompressível e homogêneo, move-se por um tubo horizontal com duas secções transversais de áreas $A_1$ e $A_2=kA_1$, em que $k$ é uma constante real positiva menor que 1. Um elemento de volume de fluido entra no tubo com velocidade $v_1$ na região onde a secção transversal de área é $A_1$ e sai através da outra extremidade. O estreitamento do tubo acontece em um curto intervalo de comprimento, muito menor do que o seu comprimento total. Assinale a alternativa que contém a diferença de pressão do fluido entre os pontos de entrada e saída do tubo.",
+  "alts": [
+   "$0$",
+   "$\\dfrac{\\rho v_1^2}{2}$",
+   "$\\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1-k^2}{k^2}\\right)$",
+   "$\\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1-k}{k}\\right)$",
+   "$\\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1-k^2}{k}\\right)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita22-f07",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "MHS|MHS em torno do CM",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": "figuras/ita-2022/ita22-f07.png",
+  "st": "{{fig}}\n\nNo laboratório de mecânica, carrinhos de massas $M$ e $2M$ são unidos por uma mola elástica ideal e oscilam livremente em um plano liso com período $T$. A seguir, o sistema é comprimido contra uma parede por uma força $F$ atuando sobre a massa $M$, conforme ilustra a figura. Nessa situação, a mola é sujeita a uma compressão $l$ com respeito ao seu comprimento natural. Em um determinado instante, a massa $M$ é liberada e o sistema entra em movimento. Assinale a alternativa que contém a máxima velocidade atingida pelo centro de massa no movimento subsequente.",
+  "alts": [
+   "$0$",
+   "$\\dfrac{2\\pi l}{T}$",
+   "$\\dfrac{2\\pi l}{3T}$",
+   "$\\sqrt{\\dfrac{8}{3}}\\times\\dfrac{\\pi l}{T}$",
+   "$\\sqrt{\\dfrac{8}{27}}\\times\\dfrac{\\pi l}{T}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita22-f08",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Termometria e Dilatação|Lâmina bimetálica",
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano"
+  ],
+  "fig": "figuras/ita-2022/ita22-f08.png",
+  "st": "Um pesquisador mergulha uma lâmina bimetálica de latão e ferro de 5 cm de comprimento, 0,3 mm de espessura e perfeitamente plana a 20 °C em um fluido para estimar a sua temperatura. Um feixe de laser incide sobre a extremidade superior da lâmina, como mostra a figura abaixo. A extremidade inferior é mantida fixa e sempre vertical. A lâmina bimetálica encontra-se à distância $d=20{,}0\\ \\mathrm{cm}$ de uma das paredes do recipiente, atravessada pelo feixe no ponto $P_1$. O laser reflete na extremidade da lâmina bimetálica e volta a incidir sobre a mesma parede no ponto $P_2$, distante $L=11{,}4\\ \\mathrm{cm}$ do ponto $P_1$. As lâminas superpostas têm a mesma espessura, o coeficiente de dilatação linear do latão é igual a $\\alpha_1=18\\times10^{-6}\\ \\mathrm{K^{-1}}$ e do ferro igual a $\\alpha_2=2\\times10^{-6}\\ \\mathrm{K^{-1}}$. Assinale a alternativa que apresenta o intervalo contendo a melhor estimativa da temperatura do fluido.\n\n{{fig}}",
+  "alts": [
+   "$30\\ {}^\\circ\\mathrm{C}\\le T\\le80\\ {}^\\circ\\mathrm{C}$",
+   "$80\\ {}^\\circ\\mathrm{C}\\le T\\le130\\ {}^\\circ\\mathrm{C}$",
+   "$130\\ {}^\\circ\\mathrm{C}\\le T\\le180\\ {}^\\circ\\mathrm{C}$",
+   "$180\\ {}^\\circ\\mathrm{C}\\le T\\le230\\ {}^\\circ\\mathrm{C}$",
+   "$230\\ {}^\\circ\\mathrm{C}\\le T\\le280\\ {}^\\circ\\mathrm{C}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita22-f09",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/ita-2022/ita22-f09.png",
+  "st": "Muitos instrumentos musicais, como o piano, geram sons a partir da excitação de cordas com extremidades fixas. Ao pressionar uma tecla do piano, um dispositivo mecânico percute uma corda tensionada, produzindo uma onda sonora. O som produzido pelo piano em um determinado instante de tempo é captado e a sua decomposição espectral é fornecida no gráfico a seguir, à respeito do qual são feitas três sentenças.\n\n**I.** Para gerar um espectro sonoro dessa natureza é necessário acionar 5 teclas do piano.\n\n**II.** A velocidade de propagação de cada nota no ar é proporcional à sua frequência característica.\n\n**III.** A frequência fundamental da corda, sujeita a uma tensão $T$, é inversamente proporcional à sua densidade linear de massa.\n\n{{fig}}\n\nAssinale a alternativa correta.",
+  "alts": [
+   "As sentenças I, II e III são falsas.",
+   "Apenas a sentença I é verdadeira.",
+   "Apenas a sentença II é verdadeira.",
+   "Apenas a sentença III é verdadeira.",
+   "Apenas as sentenças I e II são verdadeiras."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita22-f10",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Lentes|Associação de Lentes",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Uma lente delgada convergente, com distância focal de 5 cm, é alinhada à frente de um espelho côncavo, de distância focal de 2 cm, de forma a compartilhar o mesmo eixo óptico. Seja $x=0$ a posição do vértice do espelho e $x=8\\ \\mathrm{cm}$ a posição da lente. Quais as posições entre os elementos ópticos em que se pode colocar um objeto de forma que nenhuma imagem seja formada na região $x>8\\ \\mathrm{cm}$?",
+  "alts": [
+   "$0\\ \\mathrm{cm}\\le x\\le2{,}67\\ \\mathrm{cm}$",
+   "$3\\ \\mathrm{cm}\\le x\\le6\\ \\mathrm{cm}$",
+   "$3\\ \\mathrm{cm}\\le x\\le8\\ \\mathrm{cm}$",
+   "$5\\ \\mathrm{cm}\\le x\\le8\\ \\mathrm{cm}$",
+   "$6\\ \\mathrm{cm}\\le x\\le8\\ \\mathrm{cm}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita22-f11",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": null,
+  "st": "Considere uma montagem de um experimento de dupla fenda de Young, na qual as fendas estão afastadas de $d=2{,}0\\ \\mathrm{mm}$ e são iluminadas por luz azul ($\\lambda=480\\ \\mathrm{nm}$) e amarela ($\\lambda'=600\\ \\mathrm{nm}$) de mesma intensidade. O padrão de difração resultante é projetado sobre um anteparo localizado a 5,0 m das fendas. A que distância, contada a partir da região brilhante central, uma franja verde pode ser observada no anteparo.",
+  "alts": [
+   "1,2 mm",
+   "1,5 mm",
+   "6,0 mm",
+   "9,0 mm",
+   "Não é possível observar uma franja verde a partir desse arranjo experimental."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita22-f12",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": null,
+  "st": "Considere o movimento de um objeto de massa $m=1{,}0\\ \\mathrm{g}$, positivamente carregado, com carga $q=20{,}0\\ \\mu\\mathrm{C}$, na presença do campo gravitacional da superfície terrestre, $g$, e de um campo eletromagnético dado por\n\n$$\\vec{B}=B\\hat{k},\\quad\\vec{E}=E_y\\hat{j}+E_z\\hat{k},$$\n\nem que $B=1{,}00\\ \\mathrm{T}$, $E_x=100\\ \\mathrm{N/C}$ e $E_z=800\\ \\mathrm{N/C}$. O eixo $z$ corresponde à direção vertical para cima. Sabendo que a partícula partiu da origem do sistema de coordenada com velocidade $\\vec{v}$, escrita em termos de suas componentes paralela e perpendicular a $\\vec{B}$, ou seja, $\\vec{v}=\\vec{v}_\\parallel+\\vec{v}_\\perp$, sendo $v_\\parallel=2{,}0\\ \\mathrm{m/s}$ e $v_\\perp=1{,}0\\ \\mathrm{m/s}$, calcule o tempo necessário para ela atingir a posição $z=1{,}0\\ \\mathrm{m}$.",
+  "alts": [
+   "0,33 s",
+   "0,66 s",
+   "1,00 s",
+   "1,33 s",
+   "1,66 s"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita22-f13",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": null,
+  "st": "Considere um octaedro regular cujos vértices estão todos ligados por capacitores idênticos de capacitância $C$. Cada par de vértices, vizinhos ou não, está ligado por um capacitor. Calcule a capacitância equivalente entre dois vértices vizinhos do sólido.",
+  "alts": [
+   "$C$",
+   "$2C$",
+   "$3C$",
+   "$8C/3$",
+   "$8C$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita22-f14",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Eletromagnetismo 2|Solenoide",
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2022/ita22-f14.png",
+  "st": "{{fig}}\n\nConsidere um solenoide muito longo com $n_1$ voltas por unidade de comprimento e raio $a$. Situado no lado externo do solenoide, há outro solenoide de comprimento $L$, com $n_2$ voltas por unidade de comprimento e raio $b$ ($b>a$). Metade do solenoide externo possui resistividade $\\rho_1$ e a outra metade $\\rho_2$. Os fios que compõem o solenoide possuem uma área transversal $A$ e seus terminais estão ligados em curto. A corrente que passa pelo solenóide interno varia linearmente com o tempo, $I=I_0t$. Desprezando a auto-indutância dos solenoides, a corrente induzida no solenóide externo pode ser escrita por",
+  "alts": [
+   "$\\dfrac{n_1\\mu_0I_0a^2A}{b(\\rho_1+\\rho_2)}$.",
+   "$\\dfrac{n_1\\mu_0I_0bA}{(\\rho_1+\\rho_2)}$.",
+   "$\\dfrac{n_1n_2\\mu_0I_0\\pi a^2A}{b(\\rho_1+\\rho_2)}$.",
+   "$\\dfrac{n_1\\mu_0I_0a^2A(\\rho_1+\\rho_2)}{n_2Lb\\rho_1\\rho_2}$.",
+   "$\\dfrac{n_1\\mu_0I_0a^2A}{n_2Lb(\\rho_1+\\rho_2)}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita22-f15",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Calorimetria|Stefan-Boltzmann"
+  ],
+  "fig": null,
+  "st": "A energia produzida pelo Sol é resultante de reações de fusão nuclear de conversão de hidrogênio em hélio. São convertidas em radiação eletromagnética a cada segundo 4,3 milhões de toneladas. Essa energia pode ser parcialmente convertida em energia elétrica em painéis solares na superfície da Terra com rendimento da ordem de 25%. Sabendo que a potência elétrica média consumida no Brasil é de 54 GW, estime a área que precisaria ser coberta por painéis solares para atender a demanda energética nacional. Despreze perdas de armazenamento e transmissão de energia, assim como efeitos da interação entre a luz e a atmosfera.",
+  "alts": [
+   "$21\\ \\mathrm{km^2}$",
+   "$320\\ \\mathrm{km^2}$",
+   "$4.800\\ \\mathrm{km^2}$",
+   "$52.000\\ \\mathrm{km^2}$",
+   "$680.000\\ \\mathrm{km^2}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita22-d01",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ita-2022/ita22-d01.png",
+  "st": "Um bloco de massa $m_A$ encontra-se sobre a superfície de uma cunha de massa $m_B$, que desliza sem atrito em uma superfície plana devido à ação de uma força horizontal. O ângulo de inclinação da cunha é dado por $\\theta$. Sabendo que o coeficiente de atrito entre o bloco e a cunha é $\\mu$, calcule em função de $m_A$, $m_B$, $\\theta$, $\\mu$ e $g$:\n\na) a aceleração mínima à qual a cunha deve ser submetida para que o bloco inicie um movimento de subida;\n\nb) a intensidade da força de contato entre o bloco e a cunha.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita22-d02",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Existe um limite inferior da distância Terra-Lua para que o nosso satélite não se desintegre por efeitos de maré. Para determinar uma expressão aproximada dessa distância, considere a Lua como a composição de dois semi-satélites esféricos idênticos, homogêneos e em contato. Os corpos descritos realizam um movimento circular ao redor da Terra, cuja massa é dada por $M_T$, com os três centros sempre colineares. A estabilidade da Lua é associada à tendência natural dessas duas metades manterem o contato entre si por efeitos gravitacionais. Considerando que o raio da lua $R_L$ é muito menor do que a distância Terra-Lua $D$ e que $M_T$ é muito maior que a massa da Lua $M_L$, faça o que se pede.\n\nCaso necessário, use: $(1+x)^n\\approx1+nx$, se $|x|\\ll1$.\n\na) Considerando que os semi-satélites têm a mesma densidade da Lua, determine os seus raios $r$ e massas $m$. Deixe sua resposta em termos dos dados do enunciado.\n\nb) Estime o valor mínimo de $D$ para que a Lua não se desintegre. Deixe sua resposta em termos de $M_T$, $m$ e $r$.",
+  "gab": null
+ },
+ {
+  "id": "ita22-d03",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Acústica|Doppler",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": null,
+  "st": "As fontes $F_1$ e $F_2$ contém duas buzinas que geram ruídos de frequências próprias $f_1$ e $f_2$ ($f_2>f_1$), respectivamente. A fonte $F_1$ mantém-se em repouso, enquanto a fonte $F_2$ realiza um movimento harmônico simples de frequência $f_m$ e amplitude $A$ ao longo da reta que une os dois corpos. Um observador vizinho a $F_1$ registra um intervalo acústico entre os dois sons captados que varia de $5/4$ até $3/2$. Considere o tempo de propagação do som desprezível. Com base nas informações fornecidas, determine:\n\na) o intervalo acústico entre $f_1$ e $f_2$;\n\nb) a relação entre $f_m$, $A$ e a velocidade do som $v_0$.",
+  "gab": null
+ },
+ {
+  "id": "ita22-d04",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Acústica|Velocidade do Som",
+   "Hidrostática|Stevin",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ita-2022/ita22-d04.png",
+  "st": "Considere um cubo de lado $a$, que contém $n$ mols de um gás ideal em equilíbrio termodinâmico, sobre o qual é colocado um recipiente cilíndrico de altura $h$ e raio $r$, completamente preenchido de um fluido de densidade $\\rho$. O cilindro e o cubo são separados por uma membrana flexível. No topo do cilindro, há uma outra membrana flexível sobre a qual é colocada um corpo de massa $m$. Sabendo que a velocidade de propagação do som é $v_0$ a uma temperatura $T_0$, que a pressão atmosférica vale $P_{atm}$ e que uma fonte sonora gera uma onda com frequência $f$ no interior do cubo, determine:\n\n{{fig}}\n\na) a temperatura do gás no interior do cubo;\n\nb) uma expressão para o comprimento de onda dessa onda no meio gasoso.",
+  "gab": null
+ },
+ {
+  "id": "ita22-d05",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Calorimetria|Umidade"
+  ],
+  "fig": "figuras/ita-2022/ita22-d05.png",
+  "st": "Uma cidade localiza-se ao nível do mar, próxima à costa oceânica à oeste e a poucos quilômetros de uma cordilheira. Durante o dia, uma brisa constante úmida de ar flui da costa para a montanha. Um barômetro localizado na cidade indica uma pressão de 100 kPa a temperatura de 25 °C. Por sua vez, um outro barômetro localizado no ponto mais alto da cordilheira indica uma pressão de 80 kPa. Considere que o calor específico molar do ar a volume constante vale $2R$. Se necessário, considere: $\\sqrt[3]{2}\\approx1{,}26$ e $\\sqrt[3]{10}\\approx2{,}15$.\n\na) Estime a temperatura no ponto mais alto da cordilheira em Kelvin.\n\nb) Considerando uma umidade relativa $\\varphi_0=50\\%$ ao nível do mar e $\\varphi_1=10\\%$ no ponto mais alto da cordilheira, estime o volume de água em $\\mathrm{m^3}$ que precipita por hora na trajetória da brisa entre a cidade e o pico se o fluxo médio de ar seco que alcança o topo da cordilheira for de $2{,}0\\times10^9\\ \\mathrm{kg/h}$.\n\nc) Explique qualitativamente a razão pela qual desertos se formam no lado continental das cordilheiras e cite ao menos um exemplo em que isso ocorre no planeta Terra.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita22-d06",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ita-2022/ita22-d06.png",
+  "st": "O LIGO é um observatório de ondas gravitacionais baseado em interferômetros de Michelson-Morley. Considere um interferômetro no qual um feixe LASER monocromático de 300 nm é dividido em dois feixes que percorrem dois caminhos ópticos de 4,0 km. Quando uma onda gravitacional atravessa esse sistema com velocidade $c$, o espaço-tempo é perturbado. Esse efeito pode ser aproximado como movimentos harmônicos simples do espelho 1 e do espelho 2 ao longo dos caminhos ópticos de seus respectivos feixes incidentes. Enquanto um comprimento de um braço do interferômetro contrai, o outro se dilata na mesma amplitude. Durante a passagem da onda gravitacional, o sinal medido no detector, originalmente igual a $I_0$, passa a descrever um comportamento como o representado no gráfico abaixo.\n\n{{fig}}\n\nFaça o que se pede nos itens a seguir.\n\na) Determine o comprimento de onda da onda gravitacional detectada.\n\nb) Qual a máxima variação do comprimento de cada braço do interferômetro?",
+  "gab": null
+ },
+ {
+  "id": "ita22-d07",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Thevenin"
+  ],
+  "fig": "figuras/ita-2022/ita22-d07.png",
+  "st": "Considere o circuito ilustrado abaixo com uma fonte de corrente alternada senoidal de 60 Hz e tensão de pico de 120 V, um diodo ideal sujeito a uma diferença de potencial $V_d$, dois resistores, cujas resistências elétricas valem $50\\ \\Omega$ e $100\\ \\Omega$, e um reostato de resistência variável $R$. Um diodo é um dispositivo eletrônico que permite a passagem de corrente em apenas um sentido ($V_d>0$).\n\n{{fig}}\n\nFaça o que se pede nos itens a seguir.\n\na) Descreva e esboce o gráfico da corrente $i(t)$ que atravessa o reostato quando este está configurado para oferecer uma resistência elétrica de $R=25\\ \\Omega$.\n\nb) Determine o valor de $R$ que proporciona uma transferência máxima de potência da fonte alternada ao reostato.",
+  "gab": null
+ },
+ {
+  "id": "ita22-d08",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ita-2022/ita22-d08.png",
+  "st": "Em um espectrômetro de massa, íons de massa $m$ e carga $q$ são acelerados de uma fonte $S$ até uma fenda por uma diferença de potencial elétrico $V$. Assim que atravessam a fenda, acessam uma câmara na qual existe um campo magnético uniforme $B\\hat{z}$, perpendicular ao plano ilustrado pela figura abaixo. Em condições normais de funcionamento, os íons entram na câmara com velocidade perpendicular ao anteparo e têm o movimento completamente contido no plano da figura até atingir a placa detectora a uma distância horizontal $x$ da fenda de entrada.\n\nContudo, verificou-se um desvio horizontal $d_x$ nos valores esperados de suas medidas, resultando em uma distância $x-d_x$, associada a uma elevação vertical do ponto de detecção de $d_z$. Suspeita-se que as partículas carregadas tenham uma componente de velocidade vertical de tal forma que a velocidade de entrada das mesmas faz um ângulo $\\alpha$ com a direção normal ao anteparo. Assumindo essas considerações, calcule:\n\na) $\\cos\\alpha$ em termos de $d_x$, $B$, $q$, $m$ e $V$;\n\nb) a distância $d_z$ em termos de $B$, $q$, $m$, $V$ e $\\alpha$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita22-d09",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": "figuras/ita-2022/ita22-d09.png",
+  "st": "Considere uma haste condutora móvel de massa $m$ e resistência $R$ sobre trilhos fixos condutores em forma de U, conforme a figura abaixo. Esse sistema está em uma região com campo magnético $\\vec{B}$ uniforme e perpendicular ao plano do trilho. Em um determinado instante, a haste é solta do repouso e cai sob a influência da gravidade $\\vec{g}$ e de uma força de resistência do ar, proporcional à sua velocidade, $\\vec{F}_r=-\\alpha\\vec{v}$. Considerando que a resistência da haste é muito maior que a resistência do trilho, faça o que se pede.\n\na) Forneça o diagrama de forças que atuam na haste e indique suas intensidades.\n\nb) Determine a velocidade terminal da haste.\n\nc) Esboce o gráfico da velocidade $v(t)$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita22-d10",
+  "prova": "ITA",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "Uma placa metálica é iluminada com radiação de diferentes comprimentos de onda a fim de coletar fotoelétrons. Os elétrons emitidos são desacelerados por uma diferença de potencial, e os potenciais de corte para os quais a corrente elétrica deixa de ser detectada para cada comprimento de onda isolado são apresentados na tabela a seguir.\n\n| $\\lambda$ (Å) | $V_c$ (V) |\n|---|---|\n| 250 | 37 |\n| 150 | 70 |\n| 110 | 100 |\n| 50 | 235 |\n\nFaça o que se pede nos itens a seguir.\n\na) Determine, em eV, a função trabalho da placa metálica.\n\nb) Em seguida, foi utilizada uma lâmpada de hidrogênio para iluminar a mesma placa metálica. Determine de quais saltos quânticos dos elétrons do átomo de H é possível obter radiação capaz de emitir fotoelétrons da placa metálica considerada.",
+  "gab": null
+ }
+]

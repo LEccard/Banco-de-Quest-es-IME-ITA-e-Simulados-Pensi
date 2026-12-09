@@ -1,0 +1,477 @@
+[
+ {
+  "id": "ita21-f01",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "O sistema de unidades atômicas de Hartree é bastante útil para a descrição de sistemas quânticos microscópicos. Nele, faz-se com que a carga fundamental $e$, a massa do elétron $m_0$, a constante eletrostática do vácuo $K_0$ e a constante de Planck reduzida $\\hbar$ sejam todas numericamente iguais à unidade. Assinale a alternativa que contém a ordem de grandeza do valor numérico da velocidade da luz no vácuo $c$, nesse sistema de unidades.",
+  "alts": [
+   "$10^0$",
+   "$10^2$",
+   "$10^4$",
+   "$10^6$",
+   "$10^8$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita21-f02",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um trem parte do repouso sobre uma linha horizontal e deve alcançar a velocidade de 72 km/h. Até atingir essa velocidade, o movimento do trem tem aceleração constante de $0{,}50\\ \\mathrm{m/s^2}$, sendo que resistências passivas absorvem 5,0% da energia fornecida pela locomotiva. O esforço médio, em N, fornecido pela locomotiva para transportar uma carga de 1,0 ton é",
+  "alts": [
+   "$2{,}5\\times10^2$.",
+   "$4{,}8\\times10^2$.",
+   "$5{,}0\\times10^2$.",
+   "$5{,}3\\times10^2$.",
+   "$1{,}0\\times10^3$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita21-f03",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/ita-2021/ita21-f03.png",
+  "st": "{{fig}}\n\nUma bola de gude de raio $r$ e uma bola de basquete de raio $R$ são lançadas contra uma parede com velocidade horizontal $v$ e com seus centros a uma altura $h$. A bola de gude e a bola de basquete estão na iminência de contato entre si, assim como ambas contra a parede. Desprezando a duração de todas as colisões e quaisquer perdas de energia, calcule o deslocamento horizontal $\\Delta S$ da bolinha de gude ao atingir o solo.",
+  "alts": [
+   "$3v\\sqrt{\\dfrac{2(h-2r)}{g}}$",
+   "$3v\\sqrt{\\dfrac{2(h-r)}{g}}$",
+   "$v\\sqrt{\\dfrac{2(h-r)}{g}}$",
+   "$v\\sqrt{\\dfrac{2(h-2r)}{g}}$",
+   "$3v\\sqrt{\\dfrac{2(h-R-r)}{g}}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita21-f04",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Considere um sistema de três satélites idênticos de massa $m$ dispostos nos vértices de um triângulo equilátero de lado $d$. Considerando somente o efeito gravitacional que cada um exerce sobre os demais, calcule a velocidade orbital dos satélites com respeito ao centro de massa do sistema para que a distância entre eles permaneça inalterada.",
+  "alts": [
+   "$\\sqrt{\\dfrac{3Gm}{2d}}$",
+   "$\\sqrt{\\dfrac{Gm}{d}}$",
+   "$\\sqrt{\\dfrac{Gm}{2d}}$",
+   "$\\sqrt{\\dfrac{Gm}{3d}}$",
+   "$\\sqrt{\\dfrac{3Gm}{d}}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita21-f05",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Hidrodinâmica|Bernoulli",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/ita-2021/ita21-f05.png",
+  "st": "{{fig}}\n\nUm recipiente, de secção de área constante e igual a $A$, é preenchido por uma coluna de líquido de densidade $\\rho$ e altura $H$. Sobre o líquido encontra-se um pistão de massa $M$, que pode se deslocar verticalmente livre de atrito. Um furo no recipiente é feito a uma altura $h$, de tal forma que um filete de água é expelido conforme mostra a figura. Assinale a alternativa que contém o alcance horizontal $D$ do jato de água.",
+  "alts": [
+   "$2\\sqrt{(H-h)\\left(h+\\frac{m}{\\rho A}\\right)}$",
+   "$\\sqrt{2h\\left(H-h+\\frac{m}{\\rho A}\\right)}$",
+   "$2\\sqrt{h\\left(H-h+\\frac{m}{\\rho A}\\right)}$",
+   "$2\\sqrt{h\\left(H-h+\\frac{m}{2\\rho A}\\right)}$",
+   "$\\sqrt{h\\left(H-h+\\frac{m}{\\rho A}\\right)}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita21-f06",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "Um recipiente isolado é dividido em duas partes. A região A, com volume $V_A$, contém um gás ideal a uma temperatura $T_A$. Na região B, com volume $V_B=2V_A$, faz-se vácuo. Ao abrir um pequeno orifício entre as regiões, o gás da região A começa a ocupar a região B. Considerando que não há troca de calor entre o gás e o recipiente, a temperatura de equilíbrio final do sistema é",
+  "alts": [
+   "$T_A/3$.",
+   "$T_A/2$.",
+   "$T_A$.",
+   "$2T_A$.",
+   "$3T_A$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita21-f07",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "MHS|Massa Mola"
+  ],
+  "fig": null,
+  "st": "Um objeto de massa $M$, preso a uma mola ideal, realiza uma oscilação livre de frequência $f$. Em um determinado instante, um segundo objeto de massa $m$ é fixado ao primeiro. Verifica-se que o sistema tem sua frequência de oscilação reduzida de $\\Delta f$, muito menor que $f$. Sabendo que $(1+x)^n\\approx1+nx$, para $|x|\\ll1$, pode-se afirmar que $f$ é dada por",
+  "alts": [
+   "$\\dfrac{M\\Delta f}{2m}$.",
+   "$\\dfrac{\\sqrt{2}M\\Delta f}{2m}$.",
+   "$\\dfrac{M\\Delta f}{m}$.",
+   "$\\dfrac{\\sqrt{2}M\\Delta f}{m}$.",
+   "$\\dfrac{2M\\Delta f}{m}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita21-f08",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": null,
+  "st": "Um violão é um instrumento sonoro de seis cordas de diferentes propriedades, fixas em ambas as extremidades, acompanhadas de uma caixa de ressonância. Diferentes notas musicais são produzidas tangendo uma das cordas, podendo-se ou não alterar o seu comprimento efetivo, pressionando-a com os dedos em diferentes pontos do braço do violão. A respeito da geração de sons por esse instrumento são feitas quatro afirmações:\n\n**I.** Cordas mais finas, mantidas as demais propriedades constantes, são capazes de produzir notas mais agudas.\n\n**II.** O aumento de 1,00% na tensão aplicada sobre uma corda acarreta um aumento de 1,00% na frequência fundamental gerada.\n\n**III.** Uma corda de *nylon* e uma de aço, afinadas na mesma frequência fundamental, geram sons de timbres distintos.\n\n**IV.** Ao pressionar uma corda do violão, o musicista gera um som de frequência maior e comprimento de onda menor em comparação ao som produzido pela corda tocada livremente.\n\nConsiderando V como verdadeira e F como falsa, as afirmações I, II, III e IV são, respectivamente,",
+  "alts": [
+   "V V V V.",
+   "F V V V.",
+   "V F V V.",
+   "V V F V.",
+   "V V V F."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita21-f09",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Considere uma lente biconvexa feita de um material com índice de refração 1,2 e raios de curvatura de 5,0 cm e 2,0 cm. Ela é imersa dentro de uma piscina e utilizada para observar um objeto de 80 cm de altura, também submerso, que se encontra afastado a 1,0 m de distância. Sendo o índice de refração da água igual a 1,3, considere as seguintes afirmativas:\n\n**I.** A lente é convergente e a imagem é real.\n\n**II.** A lente é divergente e a imagem é virtual.\n\n**III.** A imagem está a 31 cm da lente e tem 25 cm de altura.\n\nConsiderando V como verdadeira e F como falsa, as afirmações I, II e III são, respectivamente,",
+  "alts": [
+   "V F F.",
+   "F V F.",
+   "F F V.",
+   "V V F.",
+   "F V V."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita21-f10",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": null,
+  "st": "No experimento de dupla fenda de Young, suponha que a separação entre as fendas seja de $16\\ \\mu\\mathrm{m}$. Um feixe de luz de comprimento de onda 500 nm atinge as fendas e produz um padrão de interferência. Quantos máximos haverá na faixa angular dada por $-30^\\circ\\le\\theta\\le30^\\circ$?",
+  "alts": [
+   "8",
+   "16",
+   "17",
+   "32",
+   "33"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita21-f11",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Conservação de Cargas"
+  ],
+  "fig": null,
+  "st": "Três esferas metálicas maciças $\\mathrm{E_1}$, $\\mathrm{E_2}$ e $\\mathrm{E_3}$, feitas de um mesmo material e de raios $R_1$, $R_2$ e $R_3$, respectivamente, podem trocar cargas elétricas entre si a partir do acionamento de contatos elétricos. Inicialmente apenas $\\mathrm{E_1}$ encontra-se eletricamente carregada. Em um primeiro momento estabelece-se contato elétrico entre $\\mathrm{E_1}$ e $\\mathrm{E_2}$, que é cortado quando o sistema atinge o equilíbrio elétrico. A seguir, estabelece-se contato entre $\\mathrm{E_2}$ e $\\mathrm{E_3}$. Ao final do processo, observa-se que a carga elétrica líquida das três esferas é igual. Desprezando a capacitância mútua entre as esferas, assinale a proporção entre as massas de $\\mathrm{E_1}$, $\\mathrm{E_2}$ e $\\mathrm{E_3}$, respectivamente.",
+  "alts": [
+   "1:1:1",
+   "1:2:2",
+   "2:1:1",
+   "8:1:1",
+   "1:8:8"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita21-f12",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2021/ita21-f12.png",
+  "st": "{{fig}}\n\nConsidere os resistores A, B, C e D, cujas resistências elétricas são dadas respectivamente por $R_A$, $R_B$, $R_C$ e $R_D$ e cujas curvas características são apresentadas na figura. Denotando a resistência equivalente de associações em série e em paralelo, respectivamente, por $A_S$ e $A_\\parallel$, assinale a alternativa que contém uma relação correta entre $R_A$, $R_B$, $R_C$ e $R_D$.",
+  "alts": [
+   "$R_B=A_\\parallel$ de ($R_C$ e $R_D$)",
+   "$R_D=A_S$ de ($R_A$ e $R_B$)",
+   "$R_A=A_\\parallel$ de ($R_C$ e $R_D$)",
+   "$R_A=A_S$ de ($R_B$ e $R_C$)",
+   "$R_D=A_S$ de ($R_A$ e $R_C$)"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita21-f13",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores"
+  ],
+  "fig": null,
+  "st": "Deseja-se capturar uma foto que ilustre um projétil, viajando a 500 m/s, atravessando uma maçã. Para isso, é necessário usar um *flash* de luz com duração compatível com o intervalo de tempo necessário para que o projétil atravesse a fruta. A intensidade do *flash* de luz está associada à descarga de um capacitor eletricamente carregado, de capacitância $C$, através de um tubo de resistência elétrica dada por $10\\ \\Omega$. Assinale a alternativa com o valor de capacitância mais adequado para a aplicação descrita.",
+  "alts": [
+   "800 pF",
+   "15 nF",
+   "800 nF",
+   "$15\\ \\mu\\mathrm{F}$",
+   "$800\\ \\mu\\mathrm{F}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita21-f14",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Eletromagnetismo 2|Lei de Ampere"
+  ],
+  "fig": "figuras/ita-2021/ita21-f14.png",
+  "st": "Um cilindro condutor oco de comprimento muito longo, cuja secção transversal tem raio interno $R/2$ e raio externo $R$, é atravessado por uma densidade de corrente elétrica uniforme e paralela ao eixo do cilindro. Qual representação gráfica abaixo melhor descreve a intensidade do campo magnético $|\\vec{B}|$ como função da coordenada radial $r$ a partir do eixo de simetria do sistema?\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura.",
+   "gráfico (B) da figura.",
+   "gráfico (C) da figura.",
+   "gráfico (D) da figura.",
+   "gráfico (E) da figura."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita21-f15",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2021/ita21-f15.png",
+  "st": "{{fig}}\n\nConsidere uma bobina circular de 200 voltas e 5,0 cm de raio, localizada em uma região onde existe um campo magnético uniforme de 1,25 T. A espira encontra-se inicialmente paralela ao campo magnético e é girada em um quarto de volta em 15 ms. Assinale a alternativa que contém o valor que melhor representa a força eletromotriz média induzida na espira durante o movimento de giro descrito.",
+  "alts": [
+   "5,0 V",
+   "15 V",
+   "30 V",
+   "60 V",
+   "130 V"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita21-d01",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ita-2021/ita21-d01.png",
+  "st": "{{fig}}\n\nDois aviões de combate, A e B, viajam a uma mesma altitude com velocidades constantes $\\vec{v}_A=(100\\ \\mathrm{m/s})\\hat{\\imath}$ e $\\vec{v}_B=(200\\ \\mathrm{m/s})\\hat{\\jmath}$, respectivamente. A figura ilustra as posições dos aviões no instante $t=0\\ \\mathrm{s}$, que estão separadas por uma distância $D=100\\ \\mathrm{m}$. Devido ao funcionamento de sua turbina, o avião A emite um som de frequência característica de 1000 Hz. A velocidade do som na região onde se encontram os aviões é de 300 m/s. Com base nessas informações, calcule:\n\na) a distância mínima entre os dois aviões ao longo do movimento;\n\nb) a frequência percebida no instante $t=0\\ \\mathrm{s}$, pelo piloto do avião B, devido ao som da turbina do avião A.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d02",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ita-2021/ita21-d02.png",
+  "st": "{{fig}}\n\nUma pequena esfera de massa $m$ e carga $+q$ está conectada por um fio inextensível preso num ponto O e se move num círculo de raio $r$ sobre um plano liso de inclinação $\\alpha$ com a horizontal. Na região existe um campo magnético $\\vec{B}$ uniforme e constante, perpendicular ao plano inclinado como ilustra a figura. Se a esfera possui uma velocidade $\\vec{v}$ no ponto mais alto da trajetória, determine a tração no fio quando a esfera passa pelas posições D e E indicadas na figura. Considere o sentido de $\\vec{v}$ indicado na figura.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d03",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Gravitação Universal|Energia Potencial",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": null,
+  "st": "Considere dois corpos celestes esféricos e uniformes, de raios $R_1$ e $R_2$, massas $m_1$ e $m_2$, respectivamente, cujos centros encontram-se inicialmente em repouso, a uma distância $r_0$. Devido à interação gravitacional mútua, os corpos iniciam um movimento de aproximação, que dura até o choque entre eles. Determine as velocidades finais dos corpos na iminência da colisão em função de $G$, $r_0$, seus raios e suas massas.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d04",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": null,
+  "st": "Um maratonista de 80 kg corre meia hora, em local protegido do Sol, mantendo velocidade constante de 20 km/h. O trabalho exigido pelo exercício, por unidade de massa e distância, é de 0,60 kcal/(kg.km). Desconsiderando o efeito de ganho ou perda de calor por radiação de corpo negro, faça o que se pede, levando em conta que 1,0 cal = 4,2 J.\n\na) Calcule o trabalho total dispendido, em kJ, no exercício.\n\nb) Define-se a eficiência do exercício como a razão entre o trabalho realizado e o custo metabólico total do exercício, que é a energia total consumida pelo organismo. Considerando que a eficiência da corrida descrita é de 60%, calcule o volume de água que precisa ser evaporado para manter constante a temperatura do corpo do atleta.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d05",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2021/ita21-d05.png",
+  "st": "{{fig}}\n\nA figura mostra uma barra AB de comprimento $L$, articulada na extremidade A e presa a uma parede por um cabo BC. Na extremidade B da barra, suspende-se uma massa $m$ por uma corda. O ângulo entre o cabo BC e a barra é dado por $\\theta_1$, e o ângulo entre a barra e a corda que suspende a carga é dado por $\\theta_2$, como mostra a figura. A barra, o cabo e a corda têm massas desprezíveis. Determine, em termos das grandezas físicas envolvidas:\n\na) o ângulo $\\phi$ entre a barra AB e a força $\\vec{F}$, exercida pela articulação sobre a barra;\n\nb) a intensidade da força $\\vec{F}$.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d06",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ita-2021/ita21-d06.png",
+  "st": "{{fig}}\n\nUm fio tem uma de suas extremidades presa ao teto e suspende um bloco de densidade $\\rho=10\\rho_a$, em que $\\rho_a$ representa a densidade da água. Na configuração descrita, $v_0$ é a velocidade de propagação de ondas mecânicas no fio. Em seguida, o bloco é mergulhado gradativamente em um recipiente contendo água, como mostra a figura, até ficar completamente submerso. Em nenhum momento o bloco toca as laterais e o fundo do recipiente. Denote por $f$ a fração do bloco submersa em água.\n\na) Calcule a expressão da velocidade de propagação $v$ das ondas mecânicas no fio em função de $f$ e $v_0$.\n\nb) Esboce um gráfico que descreva o comportamento de $(v/v_0)^2$ em função de $f$.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d07",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/ita-2021/ita21-d07.png",
+  "st": "Dois feixes de comprimento de onda $\\lambda$, paralelos e de intensidade $I_0$, incidem com inclinação $\\theta=60^\\circ$ com a vertical sobre dois espelhos horizontais, conforme ilustra a figura. O espelho superior encontra-se fixo enquanto o inferior, de massa $m$, está ligado a uma mola de constante elástica $k$ e realiza um movimento oscilatório de pequena amplitude. O espelho inferior é liberado para oscilar em $t=0\\ \\mu\\mathrm{s}$, a partir do repouso e da posição na qual a mola está relaxada. Os feixes são refletidos pelos espelhos e analisados em um detector, que registra a intensidade da onda resultante da superposição dos feixes. Os resultados coletados são mostrados no gráfico a seguir. Com base nas informações fornecidas, determine o maior valor possível de $\\lambda$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita21-d08",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2021/ita21-d08.png",
+  "st": "{{fig}}\n\nUm anel circular de raio $R$ e densidade linear de carga elétrica $\\lambda$ está localizado no plano $yz$ com o seu centro na origem do sistema de coordenadas $O$, como mostra a figura. Uma partícula de massa $m$ e carga $q$ é projetada a partir do ponto $P(-\\sqrt{3}R,0,0)$ em direção ao ponto $O$, com velocidade inicial $v$. Qual o menor valor de $v$ para que a partícula não retorne ao ponto P?",
+  "gab": null
+ },
+ {
+  "id": "ita21-d09",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2021/ita21-d09.png",
+  "st": "{{fig}}\n\nUma espira circular condutora de raio $R$, feita de um fio fino de resistividade elétrica $\\rho$ e massa específica $\\rho_m$, cuja secção transversal tem diâmetro $d$, está caindo, com velocidade $v$ variável, sob a ação da gravidade, em uma região de campo magnético não uniforme. A componente vertical do campo magnético obedece a relação $B_z=B_0(1+kz)$, em que $B_0$ e $k$ são constantes físicas de unidade adequadas e $z$ é a coordenada vertical. A espira mantém-se sempre paralela ao plano $xy$, como mostra a figura. Desprezando os efeitos da resistência do ar no movimento de queda da espira, faça o que se pede nos itens a seguir.\n\na) Calcule a potência elétrica instantânea dissipada na espira.\n\nb) Calcule a velocidade terminal de queda $v_t$ da espira.",
+  "gab": null
+ },
+ {
+  "id": "ita21-d10",
+  "prova": "ITA",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|De Broglie",
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": null,
+  "st": "Elétrons ultraenergéticos podem ser utilizados no estudo da estrutura subatômica da matéria desde que seus comprimentos de onda associados sejam compatíveis com as dimensões de um núcleo atômico. Levando em conta que o raio de um núcleo pesado pode ser aproximado por $R=R_0\\sqrt[3]{A}$, em que $R_0$ é uma distância característica e $A$ o número de massa do núcleo, faça o que se pede nos itens a seguir.\n\na) Estime a quantidade de movimento $P$ de um elétron que possa ser usado para estudar a estrutura de um núcleo de urânio ${}^{235}_{92}\\mathrm{U}$. Deixe sua resposta em termos de $R_0$ e de constantes físicas fundamentais.\n\nb) Considerando efeitos relativísticos, calcule a energia cinética dos elétrons descritos no item anterior. Deixe sua resposta em termos de $R_0$, da massa de repouso do elétron $m_0$ e de constantes físicas fundamentais.",
+  "gab": null
+ }
+]

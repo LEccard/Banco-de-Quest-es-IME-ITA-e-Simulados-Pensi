@@ -1,0 +1,429 @@
+[
+ {
+  "id": "ita24-f01",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Cinemática escalar|MRU e MUV",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2024/ita24-f01.png",
+  "st": "Em um centro de pesquisa foram desenvolvidos três equipamentos para medições de tempo, comprimento e massa, cujas leituras são $E_t$, $E_c$, $E_m$, respectivamente. As curvas de calibração de cada equipamento estão apresentadas na figura. Esses equipamentos foram utilizados para medir o movimento retilíneo uniforme de uma partícula pontual. A medição da massa indicou leitura de 3 contagens, e a medição do movimento mostrou que ele percorreu uma distância entre as posições indicadas pelas contagens 6 e 2, em um intervalo de tempo de 0 a 1 contagens.\n\n{{fig}}\n\nPode-se afirmar que a energia cinética da partícula é:",
+  "alts": [
+   "20 J.",
+   "10 J.",
+   "2,0 $\\mu$J.",
+   "1,0 $\\mu$J.",
+   "0,75 $\\mu$J."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita24-f02",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Espelhos Planos e Esféricos|Sombra e Eclipses",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ita-2024/ita24-f02.png",
+  "st": "Uma fonte luminosa está presa ao teto de um recinto fechado, a uma altura $H$ do solo, conforme mostra a figura. No recinto há um objeto de altura $h$ $(h<H/2)$ a uma distância $2a$ de uma das paredes. A lâmpada desprende-se, iniciando um movimento de queda livre, e atinge o solo a uma distância $3a$ da parede. Considere que o efeito de reflexão de luz nas paredes é desprezível e que a fonte de luz é pontual.\n\n{{fig}}\n\nAssinale a alternativa que apresenta a expressão correta do módulo da velocidade da sombra a partir do instante em que esta começa a ser projetada sobre a parede.",
+  "alts": [
+   "$\\sqrt{2g\\left(H-\\frac{3}{2}h\\right)}$",
+   "$\\sqrt{2g(H-h)}$",
+   "$\\frac{1}{2}\\sqrt{2g\\left(H-\\frac{3}{2}h\\right)}$",
+   "$2\\sqrt{2g\\left(H-\\frac{3}{2}h\\right)}$",
+   "$2\\sqrt{2g(H-h)}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita24-f03",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/ita-2024/ita24-f03.png",
+  "st": "{{fig}}\n\nUma esfera de raio $R$ possui uma cavidade esférica interna de raio $R/2$ conforme mostra a figura. A cavidade tangencia internamente a esfera no seu ápice A, que está a uma altura $H=15R$ do ponto S, localizado no solo verticalmente abaixo. Os dois centros de curvatura e o ponto A se encontram na linha vertical que passa por S. A esfera é então abandonada de seu repouso em queda livre, atinge o solo em S e inverte seu movimento.\n\nConsiderando que a distribuição de massa é homogênea na região sólida do objeto e que o coeficiente de restituição da colisão é $0{,}80$, a altura máxima alcançada pelo centro de massa da esfera após a colisão é aproximadamente igual a:",
+  "alts": [
+   "7,7R.",
+   "8,5R.",
+   "9,3R.",
+   "10,1R.",
+   "10,9R."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita24-f04",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Gravitação Universal|Velocidade de Escape",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": null,
+  "st": "Sejam duas bases de lançamento de foguete. A primeira localizada em uma cidade no equador terrestre e a segunda na latitude $60^\\circ$.\n\nAssinale a alternativa que corresponde à melhor estimativa da razão entre os impulsos necessários para que um foguete seja lançado ao espaço partindo da primeira base e da segunda base.",
+  "alts": [
+   "1,08",
+   "0,98",
+   "0,87",
+   "0,76",
+   "0,68"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita24-f05",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Na sua obra \"Diálogo sobre os Dois Principais Sistemas do Mundo\", Galileu Galilei cita a variação de tamanho aparente de Marte no céu como uma evidência de que os planetas não orbitavam a Terra:\n\n***Simplício:*** *Mas quais são os indícios de que eles se movem em torno do Sol?*\n\n***Salviati:*** *Isso se conclui, para os três planetas superiores, Marte, Júpiter e Saturno, a partir de eles se encontrarem sempre muito próximos à Terra quando estão em oposição ao Sol, e muito distantes quando estão em conjunção; e estas aproximação e afastamento têm tanta importância que, quando Marte está próximo, vê-se 60 vezes maior que quando está afastadíssimo* (MARICONDA, 2011, p. 404).\n\nCom base nos dados disponíveis no trecho e sabendo que a razão apontada por Galileu refere-se à área aparente de Marte visto da Terra, assinale a alternativa que contém a melhor estimativa do período de revolução de Marte ao redor do Sol em meses terrestres.",
+  "alts": [
+   "13 meses",
+   "18 meses",
+   "30 meses",
+   "42 meses",
+   "55 meses"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita24-f06",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "MHS|Pêndulo",
+   "Termometria e Dilatação|Dilatação",
+   "Acústica|Batimento"
+  ],
+  "fig": null,
+  "st": "Um professor montou um experimento com dois pêndulos simples, com fios de mesmo comprimento. Os pêndulos se mantiveram perfeitamente síncronos, cada qual com período de $2\\ \\mathrm{s}$, em um dia cuja temperatura local era de $10\\ ^\\circ\\mathrm{C}$. Num outro dia, passados alguns minutos, notou-se que os pêndulos perdiam a sincronicidade. O professor associou tal fenômeno à variação de temperatura local, já que o termômetro do laboratório marcava $30\\ ^\\circ\\mathrm{C}$ naquele dia e que o coeficiente de dilatação térmica dos fios era de $\\alpha_1=2\\times10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$ e $\\alpha_2=7\\times10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$.\n\nAssinale a alternativa que contém a melhor estimativa do intervalo de tempo entre o início do movimento e o instante em que os pêndulos apresentaram uma defasagem de meio ciclo pela primeira vez.",
+  "alts": [
+   "17 min",
+   "33 min",
+   "40 min",
+   "66 min",
+   "80 min"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita24-f07",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Lentes|Associação de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um microscópio óptico, formado por duas lentes convergentes, é utilizado para observar uma amostra biológica em laboratório. A lente objetiva tem uma distância focal de $5\\ \\mathrm{mm}$, enquanto a ocular tem uma distância focal de $70\\ \\mathrm{mm}$. A distância entre a objetiva e a ocular é ajustada para $190\\ \\mathrm{mm}$.\n\nSabendo que a amostra encontra-se a $5{,}2\\ \\mathrm{mm}$ da lente objetiva, assinale a alternativa que contém o módulo do aumento linear do microscópio descrito.",
+  "alts": [
+   "7",
+   "14",
+   "25",
+   "75",
+   "175"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita24-f08",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Ondas 2|Fenda Dupla",
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ita-2024/ita24-f08.png",
+  "st": "{{fig}}\n\nConsidere que no experimento de Young da dupla fenda, uma lente, composta de um material com índice de refração $n$ $(1<n<2)$, no formato de um semicírculo de raio $R$, é colocada na saída de uma das fendas, conforme mostra a figura.\n\nSabendo que o comprimento de onda $\\lambda$ é maior que $R$ e que a distância entre o anteparo e as fendas, $L$, é muito maior do que $\\lambda$, assinale a alternativa que corresponde à expressão da posição $x_m$ do $m$-ésimo pico do padrão de interferência acima do máximo central.",
+  "alts": [
+   "$(\\lambda m+(n-1)R)\\,\\dfrac{L}{a}$",
+   "$(\\lambda m-nR)\\,\\dfrac{L}{a}$",
+   "$\\lambda m\\dfrac{L}{a}+(n-1)R$",
+   "$(\\lambda m+nR)\\,\\dfrac{L}{a}$",
+   "$(\\lambda m-nR)\\,\\dfrac{L}{2a}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita24-f09",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Potencial elétrico|Carga Imagem",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/ita-2024/ita24-f09.png",
+  "st": "{{fig}}\n\nAo redor de uma carga elétrica $Q$, localizada no ponto $(0,R/2)$, existe uma casca metálica aterrada de raio $R$ e com centro localizado na origem do sistema de coordenadas, conforme ilustrado na figura.\n\nA respeito dessa situação física, são feitas as seguintes afirmações.\n\nI. O campo elétrico no exterior da casca metálica é nulo.\n\nII. A carga elétrica induzida na casca metálica é igual a $-Q$.\n\nIII. O campo elétrico no ponto $(0,3R/4)$ é mais intenso do que o campo elétrico no ponto $(0,R/4)$.\n\nAssinale a alternativa que contém todas as afirmações corretas com respeito ao sistema descrito.",
+  "alts": [
+   "I",
+   "I e II",
+   "I e III",
+   "II e III",
+   "I, II e III"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita24-f10",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ita-2024/ita24-f10.png",
+  "st": "{{fig}}\n\nUm próton com posição inicial $x=R$ e velocidade inicial $\\vec{v}_0$ na direção $y$ $(v_0\\ll c)$ adentra uma região $(x>0$ e $y>0)$ onde atua um campo magnético perpendicular ao plano $xy$, conforme mostra a figura. Considere que logo após acessar esta região a trajetória do próton apresenta um raio de curvatura $R$ $(L/2<R<L)$ e que um detetor suficientemente estreito é posicionado para sua contagem em $y=L/2$.\n\nDetermine a posição em $x$ que o detetor deve estar para a contagem deste próton.",
+  "alts": [
+   "$R\\cos(\\mathrm{arcsen}(L/R))$",
+   "$0$",
+   "$R\\,\\mathrm{sen}(\\arccos(L/(2R)))$",
+   "$R\\cos(\\mathrm{arcsen}(L/(2R)))$",
+   "$R\\,\\mathrm{sen}(\\arccos(L/R))$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita24-f11",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletromagnetismo 2|Solenoide",
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2024/ita24-f11.png",
+  "st": "Uma sonda composta por um conjunto de $m$ espiras de raio $r$ é colocada no interior de um solenoide de $n$ espiras circulares e comprimento $L$. O solenoide é conectado a um circuito $C$ composto por uma fonte de tensão variável $U$ e um resistor de resistência elétrica $R$. A tensão da fonte cresce linearmente com o tempo $t$, conforme a relação:\n\n$$U=\\left(\\frac{U_0}{t_0}\\right)t,\\qquad \\left(\\frac{U_0}{t_0}\\right)>0.$$\n\nA sonda é conectada a um voltímetro e orientada de modo que o eixo axial de suas espiras seja paralelo ao campo magnético. Considere que $R$ é muito maior do que a resistência/impedância proporcionada pelo solenoide e que a permeabilidade magnética do interior do solenoide é $\\mu_0$.\n\n{{fig}}\n\nA magnitude da tensão medida pelo voltímetro é:",
+  "alts": [
+   "$\\dfrac{mn\\mu_0}{2L}\\,\\dfrac{\\pi r^2}{R}\\,\\dfrac{U_0}{t_0}$",
+   "$\\dfrac{3mn\\mu_0}{2L}\\,\\dfrac{\\pi r^2}{R}\\,\\dfrac{U_0}{t_0}$",
+   "$\\dfrac{mn\\mu_0}{L}\\,\\dfrac{\\pi r^2}{R}\\,\\dfrac{U_0}{t_0}$",
+   "$\\dfrac{2mn\\mu_0}{L}\\,\\dfrac{\\pi r^2}{R}\\,\\dfrac{U_0}{t_0}$",
+   "$\\dfrac{2n\\mu_0}{L}\\,\\dfrac{\\pi r^2}{R}\\,\\dfrac{U_0}{t_0}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita24-f12",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Relatividade Restrita|Relatividade da Simultaneidade",
+   "Relatividade Restrita|Equações de Lorentz"
+  ],
+  "fig": null,
+  "st": "Um foguete de $700\\ \\mathrm{m}$ de comprimento se afasta de uma estação espacial a uma velocidade de $3\\times10^{3}\\ \\mathrm{km/s}$. Em cada extremo do foguete há um emissor de ondas de rádio que, para um observador no foguete, emitem pulsos simultâneos.\n\nDetermine o intervalo temporal entre as emissões dos sinais observado por um astronauta na estação espacial.",
+  "alts": [
+   "1 ns",
+   "4 ns",
+   "20 ns",
+   "1 $\\mu$s",
+   "2 $\\mu$s"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita24-d01",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Tipos de Equilíbrio",
+   "Estática dos sólidos|Torque 3D"
+  ],
+  "fig": "figuras/ita-2024/ita24-d01.png",
+  "st": "{{fig}}\n\nConsidere um banco de três pernas, todas de mesmo comprimento, com um assento em formato de disco de raio $R$ e massa $m$. Este banco está sobre uma superfície horizontal perfeitamente plana e os seus pés tocam o solo em três pontos que correspondem aos vértices de um triângulo equilátero de aresta $l$. O banco é construído de tal forma que o eixo de simetria do assento intercepta o centro geométrico do triângulo. Uma barra de massa $M$ e comprimento $L>2R$ é afixada sobre o banco, de modo que uma de suas extremidades permanece junto à borda do assento e a outra ultrapassa os seus limites. A barra passa pelo centro do assento e está orientada na mesma direção que uma das mediatrizes do triângulo equilátero. A figura mostra o banco, com a barra, em vista superior.\n\nConsiderando este sistema, responda aos seguintes itens:\n\na) supondo que o sistema está em condição de equilíbrio, determine a expressão da reação normal do piso sobre o pé do banco que está apoiado no ponto A;\n\nb) determine o intervalo de valores de $L$ para os quais o banco permanece em equilíbrio, mantidos todos os outros parâmetros fixos.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d02",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ita-2024/ita24-d02.png",
+  "st": "{{fig}}\n\nUm professor desenvolveu um projeto para o estudo de ondas estacionárias em cordas. Para tal, utilizou um gerador de frequência $f$, um fio de náilon de densidade linear de massa $\\mu$, dois pedestais universais, uma roldana e um bloco de massa $m$. A distância da roldana até o gerador é $l_0$. Toda a montagem foi acoplada sobre uma plataforma de madeira com rodas permitindo sua locomoção ao longo do eixo $x$, conforme mostra a figura. A massa total do sistema era $M$. Em repouso, o gerador de frequências foi ajustado para que a vibração na corda apresentasse uma única crista.\n\nUma vez que a frequência de ajuste no gerador seja dobrada com relação à frequência inicial, qual deve ser a força $\\vec{F}$ aplicada sobre o sistema para que se visualize uma única crista novamente? Despreze o atrito.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d03",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|MHS em torno do CM",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ita-2024/ita24-d03.png",
+  "st": "Considere duas situações: (i) uma partícula A de massa $m$ e carga $q$, sob influência de uma campo elétrico constante $\\vec{E}=E\\,\\hat{\\imath}$ é colocada para oscilar pela ação de uma mola de rigidez $k$ e comprimento livre $l_0$, ao longo do eixo $x$; (ii) uma segunda partícula, B, é conectada à A, pela mesma mola, na presença de $\\vec{E}$. A partícula B é neutra e tem massa $m$.\n\n{{fig}}\n\nDesconsiderando efeitos de radiação eletromagnética e de atrito, determine:\n\na) o período de oscilação do sistema massa-mola na situação (i);\n\nb) a frequência angular $\\omega$ de oscilação da massa A em relação ao centro de massa na situação (ii);\n\nc) a equação horária de cada partícula em (ii), sabendo que, inicialmente, a massa A está em repouso e passa pela origem do sistema de coordenadas, ao passo que a massa B também está em repouso e se encontra a uma distância $l_0$ de A.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d04",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Termodinâmica|Transformações no PxV",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ita-2024/ita24-d04.png",
+  "st": "Um grupo de estudantes estava trabalhando na concepção de termômetro a gás a volume constante, conforme a figura. Com intuito de calibrar o termômetro, os estudantes mediram a pressão do gás, $P_0$, a $0\\ ^\\circ\\mathrm{C}$. Em seguida, o bulbo de vidro do termômetro foi posto em contato com uma quantidade de água a $100\\ ^\\circ\\mathrm{C}$, resultando em uma elevação $h$ da coluna de mercúrio, constituindo assim uma escala de temperatura. Entretanto, notou-se que a altura $h$, atingida pelo mercúrio, não correspondia, de forma precisa, aos valores calculados inicialmente. Após muitas discussões os estudantes concluíram que a expansão térmica do bulbo foi a causa dessa discrepância.\n\n{{fig}}\n\nDado o exposto e assumindo que a densidade do mercúrio seja dada por $\\rho$ e a aceleração gravitacional por $g$, responda aos itens abaixo.\n\na) Assumindo que o gás no interior do bulbo seja ideal, calcule o valor relativo à altura $h$ desconsiderando o efeito de dilatação térmica do bulbo.\n\nb) Sabendo que $V_0$ é o volume do bulbo à $0\\ ^\\circ\\mathrm{C}$ e que $\\alpha$ é o coeficiente de dilatação linear do vidro, calcule qual deve ser a diferença entre o valor medido de $h$ e o valor calculado inicialmente se esta fosse a única causa da discrepância. Despreze as dimensões do orifício de contato entre o bulbo e o capilar.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d05",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Máquinas Térmicas|Entropia",
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": null,
+  "st": "Considere dois objetos idênticos inicialmente em equilíbrio térmico à temperatura $T_1$. Um refrigerador realiza trabalho $W$ e faz um dos objetos atingir a temperatura $T_2$. Considere que os objetos não trocam calor com o meio externo e tudo acontece a pressão constante. Sendo $C_p$ a capacidade térmica de cada objeto a pressão constante, qual o valor mínimo de $W$?\n\n**Dado:** A variação de entropia $\\Delta S$ a pressão constante entre temperaturas $T_i$ e $T_f$ é $\\Delta S=C_p\\ln\\dfrac{T_f}{T_i}$.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d06",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Acústica|Doppler",
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": "figuras/ita-2024/ita24-d06.png",
+  "st": "Um observatório analisa a frequência de uma emissão eletromagnética, de frequência natural $f_e$, proveniente de duas estrelas que formam um sistema binário com órbitas circulares. O gráfico obtido está representado na figura.\n\n{{fig}}\n\nCom base nesse gráfico, estime:\n\na) a distância que separa as duas estrelas em metros;\n\nb) a massa de cada uma das estrelas em quilogramas.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d07",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Ondas 2|Fenda Múltipla"
+  ],
+  "fig": "figuras/ita-2024/ita24-d07.png",
+  "st": "Deseja-se focalizar um feixe monocromático paralelo em torno de um ponto F. Devido ao baixo comprimento de onda $\\lambda$ e efeitos de absorção no material, não é possível utilizar uma lente convergente usual para focalizar essa radiação. Como alternativa, utiliza-se uma rede de difração constituída por um arranjo de anéis concêntricos em torno de um círculo absorvedor de raio $r_1$. Os anéis concêntricos intercalam regiões com obstáculos absorvedores (preto) e sem obstáculos absorvedores (cinza), como indicado na figura.\n\nObtenha uma expressão para os raios $r_n$ $(n>1)$ dos anéis concêntricos, que podem ser absorvedores ($n$ ímpar) ou sem obstáculos ($n$ par), em função de $\\lambda$, $r_1$, da distância $f$ do centro dos anéis ao ponto F e do índice inteiro $n$, de forma que o arranjo funcione como um focalizador.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita24-d08",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ita-2024/ita24-d08.png",
+  "st": "Quatro cargas idênticas de valor $q_1$ estão dispostas nos vértices de um quadrado de lado $2a$ e quatro cargas $q_2$ estão posicionadas nos pontos médios das arestas, conforme mostra a figura.\n\n{{fig}}\n\nConsiderando que o sistema esteja no vácuo, faça o que se pede nos itens a seguir.\n\na) Obtenha a energia potencial deste sistema de cargas em termos da permissividade elétrica no vácuo $\\varepsilon_0$, $q_1$, $q_2$ e $a$.\n\nb) Sabendo que as cargas $q_2$ estão fixas, determine qual deve ser a razão $q_1/q_2$ para que o sistema permaneça em equilíbrio estático.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d09",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Geradores e Receptores|Rendimento",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ita-2024/ita24-d09.png",
+  "st": "Um painel solar é um gerador elétrico capaz de converter energia luminosa em energia elétrica. Uma vez exposto à luz solar, processos físicos geram uma diferença de potencial elétrico capaz de gerar corrente elétrica. Uma curva característica $I$–$V$ de um dispositivo como esse é fornecida abaixo.\n\n{{fig}}\n\nFaça o que se pede nos itens a seguir.\n\na) Obtenha a força eletromotriz do painel solar.\n\nb) Determine a corrente elétrica gerada pela célula solar quando seus terminais são ligados por resistências de $2{,}5\\ \\Omega$, $5\\ \\Omega$ e $10\\ \\Omega$, respectivamente. Descreva o procedimento usado para chegar à resposta.\n\nc) Faça um esboço do gráfico da potência elétrica $P$ fornecida pela célula solar em função da tensão $V$ entre os terminais do gerador. Indique os pontos de potência nula e se há algum ponto de operação de potência máxima.",
+  "gab": null
+ },
+ {
+  "id": "ita24-d10",
+  "prova": "ITA",
+  "ano": "2023/2024",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": null,
+  "st": "Em um acelerador cíclotron uma partícula 1 carregada com carga $q$, massa $m_0$ e energia cinética $K$, submetida a um campo magnético $\\vec{B}=-B\\hat{z}$, percorre uma trajetória curvilínea de raio $r_1$ em um plano $xy$. No mesmo acelerador, uma partícula 2 carregada com carga $2q$, massa $2m_0$ e energia cinética $4K$, submetida ao mesmo campo magnético, percorre outra trajetória curvilínea de raio $r_2$. Considerando efeitos relativísticos, estime a razão $r_2/r_1$ em termos das energia cinética $K$, massa $m_0$ e velocidade da luz $c$.\n\n**Dado:** No referencial do acelerador, a expressão equivalente à resultante centrípeta no contexto da mecânica relativística é $p^2/(\\gamma m_0r)$, onde $p$ é o momento relativístico, $\\gamma$ é o fator de Lorentz e $r$ é o raio da trajetória circular.",
+  "gab": null
+ }
+]

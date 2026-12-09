@@ -1,0 +1,413 @@
+[
+ {
+  "id": "ita19-f01",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Ondas 2|Polarização",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Em férias no litoral, um estudante faz para um colega as seguintes observações:\n\n**I.** A luz solar consiste de uma onda eletromagnética transversal, não polarizada e policromática.\n\n**II.** A partir de um certo horário, toda a luz solar que incide sobre o mar sofre reflexão total.\n\n**III.** A brisa marítima é decorrente da diferença entre o calor específico da areia e o da água do mar.\n\nA respeito dessas observações, é correto afirmar que",
+  "alts": [
+   "todas são verdadeiras.",
+   "apenas I é falsa.",
+   "apenas II é falsa.",
+   "apenas III é falsa.",
+   "há mais de uma observação falsa."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita19-f02",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2019/ita19-f02.png",
+  "st": "{{fig}}\n\nConsidere duas partículas de massa $m$, cada qual presa numa das pontas de uma corda, de comprimento $l$ e massa desprezível, que atravessa um orifício de uma mesa horizontal lisa. Conforme mostra a figura, a partícula sobre a mesa descreve um movimento circular uniforme de raio $r$ e velocidade angular $\\omega_1$. A partícula suspensa também descreve esse mesmo tipo de movimento, mas com velocidade angular $\\omega_2$, estando presa a uma mola de constante elástica $k$ e comprimento natural desprezível, mantida na horizontal. Sendo $g$ o módulo da aceleração da gravidade e $\\theta$ o ângulo do trecho suspenso da corda com a vertical, a razão $(\\omega_2/\\omega_1)^2$ é dada por",
+  "alts": [
+   "$\\dfrac{r[mg+k(l-r)\\cos\\theta]}{mg(l-r)}$.",
+   "$\\dfrac{(l-r)(mg+kr\\cos\\theta)}{mgr\\,\\mathrm{sen}\\,\\theta}$.",
+   "$\\dfrac{(l-r)(mg+kr\\,\\mathrm{tg}\\,\\theta)}{kr^2}$.",
+   "$\\dfrac{k(l-r)\\cos\\theta}{mg+kr}$.",
+   "$\\dfrac{(l-r)k\\cos\\theta}{mg+k(l-r)\\cos\\theta}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita19-f03",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Gravitação Universal|Força no interior do planeta",
+   "MHS|MHS Genérico"
+  ],
+  "fig": null,
+  "st": "Considere um corpo celeste esférico e homogêneo de massa $M$ e raio $R$ atravessado de polo a polo por um túnel cilíndrico retilíneo de diâmetro desprezível. Em um desses polos um objeto pontual é solto a partir do repouso no instante $t=0$. Sendo $G$ a constante universal de gravitação, esse objeto vai alcançar o outro polo após o intervalo de tempo dado por",
+  "alts": [
+   "$\\left(\\dfrac{R^3}{GM}\\right)^{1/2}$.",
+   "$\\pi\\left(\\dfrac{R^3}{GM}\\right)^{1/2}$.",
+   "$\\left(\\dfrac{4R^3}{3GM}\\right)^{1/2}$.",
+   "$2\\pi\\left(\\dfrac{R^3}{GM}\\right)^{1/2}$.",
+   "$2\\pi\\left(\\dfrac{4R^3}{3GM}\\right)^{1/2}$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita19-f04",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "A imagem de um objeto formada por um espelho côncavo mede metade do tamanho do objeto. Se este é deslocado de uma distância de 15 cm em direção ao espelho, o tamanho da imagem terá o dobro do tamanho do objeto. Estime a distância focal do espelho e assinale a alternativa correspondente.",
+  "alts": [
+   "40 cm",
+   "30 cm",
+   "20 cm",
+   "10 cm",
+   "5,0 cm"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita19-f05",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Geradores e Receptores|Associação de Geradores",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": null,
+  "st": "Uma bateria composta por 50 células voltaicas em série é carregada por uma fonte de corrente contínua ideal de 220 V. Cada célula tem uma força eletromotriz de 2,30 V e resistência interna de $0{,}100\\ \\Omega$. Sendo a corrente de carregamento de 6,00 A, indique o valor da resistência extra que deve ser inserida em série com a fonte.",
+  "alts": [
+   "$23{,}0\\ \\Omega$",
+   "$36{,}6\\ \\Omega$",
+   "$12{,}5\\ \\Omega$",
+   "$5{,}00\\ \\Omega$",
+   "$19{,}2\\ \\Omega$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita19-f06",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2019/ita19-f06.png",
+  "st": "{{fig}}\n\nUma barra rígida, homogênea, fina e de comprimento $l$, é presa a uma corda horizontal sem massa e toca a quina de uma superfície horizontal livre de atrito, fazendo um ângulo $\\theta$ como mostra a figura. Considerando a barra em equilíbrio, assinale a opção correta para o valor da razão $d/l$, em que $d$ é a distância da quina ao centro de gravidade ($CG$) da barra.",
+  "alts": [
+   "$\\dfrac{\\mathrm{tg}^2\\theta}{2}$",
+   "$\\dfrac{\\cos^2\\theta}{4}$",
+   "$\\dfrac{\\mathrm{sen}^2\\theta}{4}$",
+   "$\\dfrac{\\cos^2\\theta}{2}$",
+   "$\\dfrac{\\mathrm{sen}^2\\theta}{2}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita19-f07",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Hidrodinâmica|Efeito Magnus"
+  ],
+  "fig": "figuras/ita-2019/ita19-f07.png",
+  "st": "Uma bola é deixada cair conforme mostra a figura. Inicialmente, ela gira com velocidade angular $\\omega$ no sentido anti-horário para quem a observa do leste, sendo nula a velocidade do seu centro de massa. Durante a queda, o eixo de rotação da bola permanece sempre paralelo à direção oeste-leste. Considerando o efeito do ar sobre o movimento de queda da bola, são feitas as seguintes afirmações:\n\n**I.** A bola está sujeita apenas a forças verticais e, portanto, cairá verticalmente.\n\n**II.** A bola adquire quantidade de movimento para o norte (N) ou para o oeste (O).\n\n**III.** A bola adquire quantidade de movimento para o leste (L) ou para o sul (S).\n\n**IV.** Quanto maior for a velocidade angular $\\omega$ da bola, mais ela se afastará do ponto $C$.\n\n{{fig}}\n\nEstá(ão) correta(s) apenas",
+  "alts": [
+   "I.",
+   "II e IV.",
+   "III e IV.",
+   "III.",
+   "II."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita19-f08",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Termodinâmica|Energia Cinética Média",
+   "Termodinâmica|Velocidade Quadrática Média"
+  ],
+  "fig": null,
+  "st": "Em um reservatório são armazenados 1 mol de gás hélio e 1 mol de gás oxigênio em equilíbrio térmico. Por meio de um orifício de dimensões muito menores que o comprimento livre médio das espécies gasosas, inicia-se um vazamento de gás para o exterior. Sobre essa situação são feitas as seguintes afirmações:\n\n**I.** No interior do reservatório, os átomos de hélio têm, em média, energia cinética menor em comparação à das moléculas de oxigênio.\n\n**II.** No interior do reservatório, os átomos de hélio têm, em média, velocidade de translação maior em comparação à das moléculas de oxigênio.\n\n**III.** A porção do gás que vaza e a que permanece no interior do reservatório têm a mesma fração molar de hélio.\n\nAssinale a opção correta.",
+  "alts": [
+   "Apenas a afirmação I é falsa.",
+   "Apenas a afirmação II é falsa.",
+   "Apenas a afirmação III é falsa.",
+   "Há mais de uma afirmação falsa.",
+   "Todas as afirmações são verdadeiras."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita19-f09",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ita-2019/ita19-f09.png",
+  "st": "{{fig}}\n\nNa figura mostra-se o valor do potencial elétrico para diferentes pontos $P(50\\ \\mathrm{V})$, $Q(60\\ \\mathrm{V})$, $R(130\\ \\mathrm{V})$ e $S(120\\ \\mathrm{V})$ situados no plano $xy$. Considere o campo elétrico uniforme nessa região e o comprimento dos segmentos $\\overline{OP}$, $\\overline{OQ}$, $\\overline{OR}$ e $\\overline{OS}$ igual a 5,0 m. Pode-se afirmar que a magnitude do campo elétrico é igual a",
+  "alts": [
+   "12,0 V/m.",
+   "8,0 V/m.",
+   "6,0 V/m.",
+   "10,0 V/m.",
+   "16,0 V/m."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita19-f10",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": null,
+  "st": "Seja uma partícula de massa $m$ e carga positiva $q$, imersa em um campo magnético uniforme $\\vec{B}$, com velocidade inicial $\\vec{v}$ no instante de tempo $t=0$. Sabe-se que $\\theta$ é o ângulo entre $\\vec{v}$ e $\\vec{B}$, cujos respectivos módulos são $v$ e $B$. Pode-se afirmar que a distância mínima percorrida pela partícula até que sua velocidade readquira a mesma direção e sentido iniciais é dada por",
+  "alts": [
+   "$\\pi\\dfrac{mv}{qB}\\cos\\theta$.",
+   "$2\\pi\\dfrac{mv}{qB}\\cos\\theta$.",
+   "$2\\pi\\dfrac{mv}{qB}\\,\\mathrm{sen}\\,\\theta$.",
+   "$\\pi\\dfrac{mv}{qB}$.",
+   "$2\\pi\\dfrac{mv}{qB}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita19-f11",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Gráfico i x V"
+  ],
+  "fig": "figuras/ita-2019/ita19-f11.png",
+  "st": "Dentro de uma câmara de vácuo encontra-se um filamento $F$ aquecido por meio de uma fonte elétrica externa de d.d.p. $V_1$. A radiação emitida por $F$ atinge o eletrodo metálico $E_1$, que passa a emitir elétrons que podem ser coletados no eletrodo $E_2$, acarretando a corrente $I$ medida num amperímetro. Uma segunda fonte externa, de d.d.p. $V_2$, é conectada ao circuito conforme ilustrado na figura. Um obstáculo $O$ impede que $E_2$ receba radiação do filamento $F$. Analise as seguintes afirmações:\n\n**I.** A corrente $I$ aumenta sempre que $V_2$ aumenta e tende a um valor assintótico $I_{max}$.\n\n**II.** Toda a radiação que incide em $E_1$ pode causar ejeção de elétrons.\n\n**III.** Para certo valor $V_2<0$, é possível obter uma corrente $I$ invertida em relação ao sentido mostrado na figura.\n\n**IV.** É possível ter $I\\neq0$ para $V_2=0$ com $I$ dependente de $V_1$.\n\n{{fig}}\n\nEstão corretas",
+  "alts": [
+   "todas as afirmações.",
+   "apenas I, II e III.",
+   "apenas I e IV.",
+   "apenas II e IV.",
+   "apenas I, II e IV."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita19-f12",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Solenoide"
+  ],
+  "fig": "figuras/ita-2019/ita19-f12.png",
+  "st": "{{fig}}\n\nA figura mostra uma espira circular, de raio $a$ e resistência $R$, com centro situado sobre o eixo de um solenóide muito longo, com $n$ voltas por unidade de comprimento e raio $b$ ($b<a$). No instante inicial, $t=0$, o eixo do solenóide encontra-se perpendicular ao plano da espira, que oscila segundo a expressão $\\theta=\\theta_{max}\\,\\mathrm{sen}(\\omega t)$, em que $\\omega$ é a frequência angular do movimento. Se a corrente que passa pelo solenóide cresce linearmente com o tempo, conforme $I=Kt$, e sendo $\\mu_0$ a permeabilidade magnética do vácuo, então a intensidade da corrente elétrica induzida na espira é",
+  "alts": [
+   "$\\dfrac{\\mu_0nK\\pi a^2}{R}$.",
+   "$\\dfrac{\\mu_0nK\\pi b^2}{R}$.",
+   "$\\dfrac{\\mu_0nK\\omega t\\theta_{max}\\pi b^2}{R}|\\mathrm{sen}(\\omega t)|$.",
+   "$\\dfrac{\\mu_0nK\\omega t\\theta_{max}\\pi b^2}{R}|\\cos(\\omega t)|$.",
+   "0."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita19-d01",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Gravitação Universal|Velocidade de Escape",
+   "Gravitação Universal|Energia Potencial"
+  ],
+  "fig": "figuras/ita-2019/ita19-d01.png",
+  "st": "{{fig}}\n\nConforme a figura, um veículo espacial, composto de um motor-foguete de massa $m_1$ e carga útil de massa $m_2$, é lançado verticalmente de um planeta esférico e homogêneo de massa $M$ e raio $R$. Após esgotar o combustível, o veículo permanece em voo vertical até atingir o repouso a uma distância $r$ do centro do planeta. Nesse instante um explosivo é acionado, separando a carga útil do motor-foguete e impulsionando-a verticalmente com velocidade mínima para escapar do campo gravitacional do planeta. Desprezando forças dissipativas, a variação de massa associada à queima do combustível do foguete e efeitos de rotação do planeta, e sendo $G$ a constante de gravitação universal, determine\n\na) o trabalho realizado pelo motor-foguete durante o 1º estágio do seu movimento de subida e\n\nb) a energia mecânica adquirida pelo sistema devido à explosão.",
+  "gab": null
+ },
+ {
+  "id": "ita19-d02",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2019/ita19-d02.png",
+  "st": "{{fig}}\n\nNa figura, um braço articulado de massa desprezível e de comprimento $l$ tem sua extremidade fixada a uma corda homogênea de massa $m$, que o mantém sempre na horizontal. Nessa mesma extremidade é fixado um fio inextensível, também de massa desprezível, que sustenta um objeto de massa $M$. Esse dispositivo permite a medida de frequências sonoras pela observação da ressonância entre o som e a corda oscilando em seu modo fundamental.\n\na) Determine a frequência medida pelo dispositivo em função das massas $m$ e $M$, do comprimento $l$, da aceleração da gravidade $g$ e do ângulo $\\theta$ entre a corda e o braço.\n\nb) Considere esse dispositivo instalado na única boca de um túnel inacabado em cujo interior são geradas ondas sonoras. Determine o comprimento $L$ do túnel, sabendo-se que dois modos consecutivos de vibração do ar são medidos, respectivamente, pela substituição de $M$ pelas massas $M_1$ e $M_2$, com $M_2>M_1$. A resposta deve ser explicitada em função de $m$, $l$, $\\theta$, $g$, $M_1$, $M_2$ e da velocidade do som no ar $v_s$.",
+  "gab": null
+ },
+ {
+  "id": "ita19-d03",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Uma estação espacial, Kepler, estuda um exoplaneta cujo satélite natural tem órbita elíptica de semieixo maior $a_0$ e período $T_0$, sendo $d=32a_0$ a distância entre a estação e o exoplaneta. Um objeto que se desprende de Kepler é atraído gravitacionalmente pelo exoplaneta e inicia um movimento de queda livre a partir do repouso em relação a este. Desprezando a rotação do exoplaneta, a interação gravitacional entre o satélite e o objeto, bem como as dimensões de todos os corpos envolvidos, calcule em função de $T_0$ o tempo de queda do objeto.",
+  "gab": null
+ },
+ {
+  "id": "ita19-d04",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Esférico"
+  ],
+  "fig": null,
+  "st": "Um espelho côncavo de distância focal 12 cm reflete a imagem de um objeto puntiforme situado no seu eixo principal a 30 cm de distância. O objeto, então, inicia um movimento com velocidade $\\vec{v}_o$ de módulo 9,0 m/s. Determine o módulo e o sentido do vetor velocidade inicial da imagem, $\\vec{v}_i$, nos seguintes casos:\n\na) o objeto desloca-se ao longo do eixo principal do espelho.\n\nb) o objeto desloca-se perpendicularmente ao eixo principal do espelho.\n\n**Dado:** $(1+x)^{-1}\\approx1-x$, para $|x|\\ll1$.",
+  "gab": null
+ },
+ {
+  "id": "ita19-d05",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Máquinas Térmicas|Refrigerador"
+  ],
+  "fig": null,
+  "st": "Uma empresa planeja instalar um sistema de refrigeração para manter uma sala de dimensões $4{,}0\\ \\mathrm{m}\\times5{,}0\\ \\mathrm{m}\\times3{,}0\\ \\mathrm{m}$ a uma temperatura controlada em torno de $10\\ {}^\\circ\\mathrm{C}$. A temperatura média do ambiente não controlado é de $20\\ {}^\\circ\\mathrm{C}$ e a sala é revestida com um material de 20 cm de espessura e coeficiente de condutibilidade térmica de $0{,}60\\ \\mathrm{W/m}\\,{}^\\circ\\mathrm{C}$. Sabendo que a eficiência do sistema de refrigeração escolhido é igual a 2,0 e que o custo de 1 kWh é de 0,50 reais, estime o custo diário de refrigeração da sala.",
+  "gab": null
+ },
+ {
+  "id": "ita19-d06",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/ita-2019/ita19-d06.png",
+  "st": "Um condutor muito longo $ABCDEF$ é interrompido num trecho, onde é ligado a guias metálicas pelas quais desliza sem atrito um condutor metálico rígido de comprimento $l=10\\ \\mathrm{cm}$ e massa $m=5{,}0\\ \\mathrm{mg}$, mantendo o contato elétrico e a passagem de corrente pelo sistema contido no plano vertical, conforme esquematizado na figura. O potencial elétrico no terminal $A$ é $V_0=1{,}0\\ \\mathrm{V}$ e o sistema como um todo possui resistência $R=0{,}10\\ \\Omega$. Sendo a distância $d=18\\ \\mathrm{cm}$ e considerando apenas o efeito dos segmentos longos $\\overline{AB}$ e $\\overline{CD}$ sobre o condutor móvel, determine a distância de equilíbrio $x$ indicada na figura.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita19-d07",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ita-2019/ita19-d07.png",
+  "st": "A figura mostra um circuito simples em que um gerador ideal fornece uma d.d.p. $V$ aos blocos retangulares A, B e C, sendo os dois últimos de mesmas dimensões. Esses três são constituídos por materiais distintos de respectivas condutividades elétricas $\\sigma_A$, $\\sigma_B$ e $\\sigma_C$, tais que $\\sigma_A=3\\sigma_C$ e $\\sigma_B=2\\sigma_C$. Considerando que a área da seção transversal à passagem de corrente do bloco A é o dobro da de B, e sendo $P_A$, $P_B$ e $P_C$ as respectivas potências dissipadas nos blocos, determine as razões $P_B/P_A$ e $P_C/P_A$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita19-d08",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": null,
+  "st": "Sejam $T$, $P$, $V$ e $\\rho$, respectivamente, a temperatura, a pressão, o volume e a densidade de massa de um meio gasoso no qual há propagação de ondas sonoras.\n\na) Supondo uma expressão empírica para a velocidade da onda sonora em um gás, $v_s=KT^aP^bV^c\\rho^d$, em que $K$ é um número real, determine os expoentes $a$, $b$, $c$ e $d$.\n\nb) Considere uma onda sonora que se propaga em um sistema composto por dois ambientes contendo, respectivamente, os gases neônio, mantido à temperatura $T_1$, e nitrogênio, à temperatura $T_2=5T_1/3$. Os ambientes estão separados entre si por uma membrana fina, impermeável e termoisolante, que permite a transmissão do som de um para outro ambiente. Considerando a constante do item anterior dada por $K=\\sqrt{\\gamma}$, em que $\\gamma$ é o coeficiente de Poisson do meio gasoso no qual o som se propaga, determine a razão numérica entre as respectivas velocidades de propagação do som nos gases.",
+  "gab": null
+ },
+ {
+  "id": "ita19-d09",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Relatividade Restrita|Contração do Comprimento",
+   "Relatividade Restrita|Relatividade da Simultaneidade"
+  ],
+  "fig": "figuras/ita-2019/ita19-d09.png",
+  "st": "Uma placa quadrada de vértices $A$, $B$, $C$, $D$ e lado $l$, medido em seu referencial de repouso, move-se em linha reta com velocidade de módulo $v$, próximo ao da velocidade da luz no vácuo $c$, em relação a um observador localizado a uma distância muito maior que $l$, conforme ilustra a figura. A imagem percebida pelo observador é formada a partir dos raios de luz que lhe chegam simultaneamente. Sabe-se que o movimento da placa faz com que o observador a perceba girada. Determine em função de $v$ e $c$ o ângulo de giro aparente da placa e indique o seu sentido, sabendo que esta e o observador se situam num mesmo plano.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita19-d10",
+  "prova": "ITA",
+  "ano": "2018/2019",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Heisenberg",
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "Considere um elétron confinado no interior de uma cavidade esférica de raio $a$ cuja fronteira é intransponível.\n\na) Estime o valor do módulo da velocidade ($v$) e a energia total ($E$) desse elétron em seu estado fundamental.\n\nb) De acordo com o modelo de Bohr, o estado de menor energia do elétron em um átomo de hidrogênio é caracterizado pela órbita circular de raio $r_B$, tendo o elétron a velocidade tangencial de módulo $v_B$. Obtenha a restrição em $a/r_B$ para que ocorra a desigualdade $v>v_B$.",
+  "gab": null
+ }
+]

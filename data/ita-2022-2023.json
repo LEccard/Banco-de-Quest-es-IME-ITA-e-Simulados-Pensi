@@ -1,0 +1,426 @@
+[
+ {
+  "id": "ita23-f01",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Dinâmica Retilínea|Resistência do Ar",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ita-2023/ita23-f01.png",
+  "st": "{{fig}}\n\nUma partícula é lançada horizontalmente de uma determinada altura em relação ao solo em duas situações: uma em vácuo e outra em ar atmosférico estático, mantendo todas as outras características, como altura e velocidade inicial idênticas. O gráfico do módulo de sua velocidade $v$ em função da distância horizontal $x$, no caso do lançamento no vácuo, é mostrado na figura pela curva em linha tracejada, juntamente com mais outras quatro curvas. O ponto no extremo de cada curva indica a posição em que a partícula atingiu o solo.\n\nPode(m) descrever de maneira correta o lançamento em ar atmosférico apenas a(s) curva(s)",
+  "alts": [
+   "II.",
+   "II, III e IV.",
+   "II e III.",
+   "II e IV.",
+   "I e III."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita23-f02",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Estática dos sólidos|Tipos de Equilíbrio",
+   "Dinâmica Retilínea|Força Elástica",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2023/ita23-f02.png",
+  "st": "{{fig}}\n\nUm disco de raio $R$ com centro em O pode girar livremente em um plano horizontal sem atrito em torno de um eixo fixo que passa por O. Uma mola de comprimento natural $L$ tem uma das suas extremidades articuladas a um ponto fixo na parede. Este ponto está localizado a uma distância $L$ do ponto O. A outra extremidade está articulada à borda do disco, em uma posição cujo movimento será analisado a seguir. Inicialmente, a mola se encontra em orientação perpendicular à parede e seu comprimento está reduzido a $x=L-R$, como mostra a figura. Considere que os pontos A e B são pontos fixos do espaço e que $R<L$. A seguir, são feitas algumas afirmações sobre esse sistema.\n\n**1.** O sistema tem apenas dois pontos de equilíbrio, A e B, sendo ambos instáveis.\n\n**2.** Se um pequeno torque impulsivo for aplicado ao disco, este último continuará completando voltas indefinidamente, contanto que não haja nenhuma dissipação de energia.\n\n**4.** Se um pequeno torque impulsivo for aplicado ao disco, este pode não completar uma volta se a sua massa for muito grande e a constante elástica for muito pequena, mesmo sem haver dissipação de energia.\n\n**8.** Seja C um ponto fixo no espaço a uma distância $R$ de O. Se $|\\angle AOC|<30^\\circ$, C nunca será um ponto de equilíbrio estável.\n\nAssinale a alternativa que contém a soma dos números correspondentes às afirmações verdadeiras.",
+  "alts": [
+   "2.",
+   "3.",
+   "5.",
+   "8.",
+   "10."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita23-f03",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Dinâmica Retilínea|D'Alambert",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": "figuras/ita-2023/ita23-f03.png",
+  "st": "{{fig}}\n\nConsidere um recipiente, sobre uma plataforma, sujeito à pressão atmosférica $P_{atm}$. Esse recipiente contém um volume inicial $V_i$ de um gás monoatômico ideal em equilíbrio e tem um êmbolo de seção transversal de área $A$ e de massa $m$. Para monitorar a aceleração do sistema, a plataforma foi suspensa por um dinamômetro, como ilustrado na figura. Por causa de uma ação de uma força externa vertical, o êmbolo atinge uma nova posição de equilíbrio. Nessa posição a leitura do dinamômetro indica que a aceleração do sistema é de $1/10$ de $g$ para cima.\n\nDetermine o módulo do deslocamento $\\Delta x$ do êmbolo, com relação ao fundo do recipiente, considerando que a transformação do gás é isentrópica.",
+  "alts": [
+   "$\\Delta x=\\dfrac{3V_i}{2A}\\left(\\dfrac{11mg}{50P_{atm}A+55mg}\\right)$.",
+   "$\\Delta x=\\dfrac{V_i}{A}\\left[1-\\left(\\dfrac{AP_{atm}+mg}{AP_{atm}+1{,}1mg}\\right)^{\\frac{5}{3}}\\right]$.",
+   "$\\Delta x=\\dfrac{3V_i}{A}\\left(\\dfrac{11mg}{50P_{atm}A+55mg}\\right)$.",
+   "$\\Delta x=\\dfrac{V_i}{A}\\left(\\dfrac{0{,}1mg}{AP_{atm}+1{,}1mg}\\right)$.",
+   "$\\Delta x=\\dfrac{V_i}{A}\\left[1-\\left(\\dfrac{AP_{atm}+mg}{AP_{atm}+1{,}1mg}\\right)^{\\frac{3}{5}}\\right]$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita23-f04",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ita-2023/ita23-f04.png",
+  "st": "{{fig}}\n\nUm corpo de massa $m$ é lançado em um plano horizontal sem atrito, sob ação da gravidade $g$, e, ao entrar em um tubo, executa uma trajetória circular de raio $R$. A força exercida no corpo pelo tubo logo após o início do movimento circular tem intensidade $F$. Após meia volta, o corpo percorre uma trajetória retilínea em movimento uniforme até certa distância e depois sobe até certa altura $h$. O corpo sai do tubo em movimento vertical e imediatamente passa a se mover dentro de um fluido viscoso até atingir altura máxima $H$, conforme mostra a figura. Considere que o corpo se desloca pelo tubo sem atrito; que o diâmetro do tubo é desprezível em relação a $R$, $h$ e $H$; e que o módulo do trabalho realizado pela força de atrito viscoso até a massa atingir $H$ é equivalente a um terço da energia cinética da partícula, quando esta adentra o fluido.\n\nAssinale a alternativa que expressa $H$ em função das variáveis fornecidas.",
+  "alts": [
+   "$\\dfrac{1}{3}\\left(h-4R+\\dfrac{FR}{mg}\\right)$.",
+   "$\\dfrac{1}{6}\\left(4h-5R+\\dfrac{FR}{mg}\\right)$.",
+   "$\\dfrac{1}{3}\\left(h-5R+\\dfrac{FR}{mg}\\right)$.",
+   "$\\dfrac{1}{6}\\left(2h-3R+\\dfrac{FR}{mg}\\right)$.",
+   "$\\dfrac{1}{6}\\left(h-2R+\\dfrac{FR}{mg}\\right)$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita23-f05",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Hidrostática|Tubo em U",
+   "Hidrostática|Gravidade Aparente",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ita-2023/ita23-f05.png",
+  "st": "{{fig}}\n\nConsidere um recipiente tubular fino, com área transversal constante, que contém dois líquidos imiscíveis A e B. As hastes verticais deste recipiente distam 20 cm uma da outra ($L=20\\ \\mathrm{cm}$). Quando o recipiente está em repouso, o líquido A atinge uma altura de 80 cm em relação à linha de separação dos líquidos. Quando o recipiente é colocado em movimento retilíneo uniformemente variado, a altura de A com relação à linha de separação dos líquidos passa a ser $H=76\\ \\mathrm{cm}$, conforme mostra a figura.\n\nConsiderando-se que o sistema parta do repouso, a distância percorrida pelo recipiente após um intervalo de 3,0 s é",
+  "alts": [
+   "$2{,}4\\ \\mathrm{m}$.",
+   "$4{,}6\\ \\mathrm{m}$.",
+   "$9{,}0\\ \\mathrm{m}$.",
+   "$1{,}3\\times10\\ \\mathrm{m}$.",
+   "$1{,}8\\times10\\ \\mathrm{m}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita23-f06",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "Considere uma máquina térmica que opera com um ciclo termodinâmico composto de quatro etapas: (i) expansão isotérmica, à temperatura $T_q$, saindo do volume inicial $V_0$ até o volume final $V_f$; (ii) resfriamento isocórico de $T_q$ até $T_f$; (iii) compressão isotérmica, à temperatura $T_f$, de $V_f$ até $V_0$; e (iv) aquecimento isocórico de $T_f$ até $T_q$. A máquina é inicialmente preparada para operar com o ar atmosférico como fluido de trabalho. Sobre esse sistema, são feitas as seguintes afirmações:\n\n**I.** Aumentando-se a razão de expansão, $r=V_f/V_i$, é possível aumentar o rendimento da máquina mantendo os demais parâmetros fixos.\n\n**II.** Se o fluido de trabalho fosse substituído por um gás nobre, então o rendimento dessa máquina seria aumentado.\n\n**III.** Considerando os parâmetros $r=10$, $T_f=300\\ \\mathrm{K}$ e $T_q=900\\ \\mathrm{K}$, o valor do rendimento da máquina é superior a 50%.\n\nSobre as afirmações I, II e III pode-se afirmar que",
+  "alts": [
+   "todas estão corretas.",
+   "apenas I está incorreta.",
+   "apenas II está incorreta.",
+   "apenas III está incorreta.",
+   "apenas I e III estão incorretas."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita23-f07",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 1|Velocidade da Onda",
+   "Acústica|Decibéis"
+  ],
+  "fig": null,
+  "st": "Em eventos esportivos, é comum que os espectadores realizem a coreografia da \"ola\". Os participantes erguem seus braços e os abaixam logo em seguida, em fileiras sucessivas, criando o efeito visual de uma onda. Os espectadores gritam juntos \"ola\" seguindo a propagação da onda. Assuma que a distância $D$ entre as cadeiras e o tempo $\\tau$ de deslocamento de braço são constantes. Assuma que um participante só inicia o movimento da \"ola\" quando o participante na fileira ao lado o encerra.\n\nA respeito da situação física descrita, são feitas as seguintes afirmações:\n\n**I.** Se um estádio com 30.000 pessoas gritando resulta em um ruído sonoro de 90 dB, o ruído de 60.000 pessoas gritando é de aproximadamente 93 dB.\n\n**II.** A onda resultante da coreografia é longitudinal.\n\n**III.** A velocidade da onda é diretamente proporcional a $\\tau$ e inversamente proporcional a $D$.\n\nSobre as afirmações I, II e III pode-se afirmar que",
+  "alts": [
+   "apenas I e II estão corretas.",
+   "apenas I está correta.",
+   "apenas II está correta.",
+   "apenas III está correta.",
+   "as três estão incorretas."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita23-f08",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Ondas 2|Polarização",
+   "MHS|Pêndulo"
+  ],
+  "fig": "figuras/ita-2023/ita23-f08.png",
+  "st": "{{fig}}\n\nConsidere um filtro polarizador linear no plano $S$, cuja polarização é paralela ao eixo $x$. Uma onda eletromagnética com polarização linear no eixo $z$ propaga-se na direção do eixo $y$. Um pêndulo é colocado na frente do filtro. A ponta do pêndulo contém uma pequena placa circular feita de um filtro de polarização linear. Quando o pêndulo está em repouso, a polarização é paralela ao eixo $x$. O pêndulo oscila no plano $S'$, de $-90^\\circ$ a $90^\\circ$, conforme mostra a figura. Uma chapa fotográfica capaz de absorver a onda eletromagnética é colocada atrás dos filtros de polarização. Despreze efeitos de difração e interferência. Considere que os planos $S$ e $S'$ são paralelos ao plano $xz$.\n\nAssinale a alternativa que melhor representa o que vai ser visto na chapa fotográfica.",
+  "alts": [
+   "imagem (A) da figura.",
+   "imagem (B) da figura.",
+   "imagem (C) da figura.",
+   "imagem (D) da figura.",
+   "imagem (E) da figura."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita23-f09",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ita-2023/ita23-f09.png",
+  "st": "Em vários ramos da ciência e da engenharia, sistemas de interesse são modelados por circuitos elétricos a eles equivalentes. Na biologia, por exemplo, a membrana de um neurônio é modelada por elementos de circuitos elétricos. Considere apenas as seguintes características:\n\n**I.** A membrana neuronal é constituída de duas camadas de lipídeos que separam os meios condutores intra e extracelular por uma fina camada isolante.\n\n**II.** As proteínas que cruzam a membrana de um neurônio atuam como poros, canais iônicos não seletivos.\n\n{{fig}}\n\nCom base nessas considerações, o sistema entre o interior e o exterior da membrana pode ser representado pelos seguintes elementos de circuitos elétricos:",
+  "alts": [
+   "resistores e fontes de corrente conectados em série.",
+   "fontes de corrente e capacitores conectados em paralelo.",
+   "fontes de corrente e capacitores conectados em série.",
+   "resistores e capacitores conectados em série.",
+   "resistores e capacitores conectados em paralelo."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita23-f10",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": null,
+  "st": "Considere um sistema de coordenadas $x,y,z$ com respectivos vetores de base $\\{\\hat{i},\\hat{j},\\hat{k}\\}$, sendo $z$ a coordenada vertical. Uma partícula de massa $m$ e carga elétrica de módulo $q$ é colocada em movimento no vácuo, com velocidade $\\vec{v}=v\\,\\mathrm{sen}\\,\\theta\\,\\hat{j}-v\\cos\\theta\\,\\hat{k}$, em um espaço tridimensional. Nesse espaço, existem um campo magnético uniforme, $\\vec{B}=B\\hat{i}$, e um campo gravitacional constante, $\\vec{g}=-g\\hat{k}$. O ângulo $\\theta$ é escolhido de tal forma que a energia cinética da partícula seja conservada.\n\nDadas essas informações, é possível inferir que a energia cinética da partícula é igual a",
+  "alts": [
+   "$\\dfrac{m^3g^2}{q^2B^2}$.",
+   "$\\dfrac{2}{3}\\dfrac{m^3g^2}{q^2B^2}$.",
+   "$\\dfrac{2m^3g^2}{q^2B^2}$.",
+   "$\\dfrac{1}{4}\\dfrac{m^3g^2}{q^2B^2}$.",
+   "$\\dfrac{1}{2}\\dfrac{m^3g^2}{q^2B^2}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita23-f11",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2023/ita23-f11.png",
+  "st": "{{fig}}\n\nConsidere um arranjo experimental, representado na figura, em que um ímã pode se movimentar ao longo das retas $\\overline{AB}$ ou $\\overline{A'B'}$, sempre com velocidade constante ($v\\ll c$). Uma espira retangular de auto-indutância desprezível é posicionada perpendicularmente a $\\overline{AB}$. Pelo centro da espira, o ponto $P$, passam as retas $\\overline{AB}$ e $\\overline{A'B'}$. A corrente elétrica na espira, observada desde a perspectiva de um observador no ponto $A$, é positiva, por convenção, se estiver no sentido horário. O polo norte do ímã sempre aponta ou para $A$ ou para $A'$.\n\nA respeito da situação física descrita, são feitas as seguintes afirmações:\n\n**I.** Quando o ímã se desloca de $A$ para $P$, a corrente na espira é negativa.\n\n**II.** No momento em que o centro do ímã passa pelo ponto $P$, a corrente na espira é zero.\n\n**III.** Durante a passagem do ímã de $A$ para $B$, haverá dois picos de corrente medidos.\n\n**IV.** Quando o ímã passa por $\\overline{A'B'}$, a corrente máxima na espira é maior do que a corrente máxima quando o ímã passa por $\\overline{AB}$.\n\nDas afirmações I a IV, acima destacadas, estão corretas",
+  "alts": [
+   "apenas I, III.",
+   "apenas II, III.",
+   "todas.",
+   "apenas III.",
+   "apenas I."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita23-f12",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo",
+   "Relatividade Restrita|Contração do Comprimento"
+  ],
+  "fig": null,
+  "st": "A todo instante, raios cósmicos atingem a atmosfera terrestre e colidem com núcleos atômicos. Dessas interações, é formada uma cascata de partículas que permeia nossa atmosfera. Muitas dessas partículas são instáveis, o que significa que, após determinado intervalo de tempo (tempo de vida), elas decaem. Seja um múon criado a uma altitude de 100 km e que se movimenta com uma velocidade vertical em direção ao solo de $0{,}9999c$.\n\nSabendo que seu tempo de vida, em repouso, é de $2{,}2\\ \\mu\\mathrm{s}$, a mínima altitude que essa partícula atinge, aproximadamente, é de",
+  "alts": [
+   "0 km.",
+   "0,66 km.",
+   "46 km.",
+   "53 km.",
+   "99 km."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita23-d01",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um bloco cúbico de aresta $l=4{,}5\\ \\mathrm{cm}$ desliza, sob o efeito da gravidade, sobre um plano inclinado de ângulo $\\alpha=60^\\circ$ relativamente à horizontal. O deslizamento acontece com as normais de duas de suas faces sempre paralelas à direção do movimento. Para estudar o movimento, um observador usa uma máquina fotográfica que captura em uma mesma imagem a posição do bloco em instantes diferentes. Para isso, a câmera é programada para abrir e fechar o diafragma periodicamente, a cada intervalo de tempo $\\Delta t=0{,}2\\ \\mathrm{s}$. O tempo de exposição $\\delta t$, isto é, o tempo em que o diafragma permanece aberto, é tal que $\\delta t\\ll\\Delta t$. O disparo da câmera é sincronizado com o movimento, de modo que a primeira exposição acontece no instante em que o bloco é solto. A foto registra quatro pontos, que correspondem à posição do objeto em diferentes instantes. O experimentador extrai da foto a distância entre pontos adjacentes, $\\Delta x_n=x_n-x_{n-1}$, com $n=1$, 2 e 3.\n\nConsidere que a foto capta o perfil lateral do plano inclinado sem distorções ópticas ou efeitos de paralaxe. Em seguida, faça o que se pede:\n\na) se $\\Delta x_3=0{,}75\\ \\mathrm{m}$, determine os valores de $\\Delta x_2$, $\\Delta x_1$ e o deslocamento total do bloco;\n\nb) estime o valor do coeficiente de atrito cinético entre a superfície do bloco e do plano inclinado;\n\nc) considere agora que $\\delta t$ ainda é pequeno, mas seu efeito já não é mais desprezível. Determine o valor de $\\delta t$ para que, na quarta captura, a imagem seja um retângulo de dimensões $l$ por $2l$.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d02",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": "figuras/ita-2023/ita23-d02.png",
+  "st": "{{fig}}\n\nConsidere uma partícula $P_1$, de massa $m_1$, inicialmente em repouso. Em seguida, essa partícula é acelerada por uma força constante $\\vec{F}_1$, durante um intervalo de tempo $\\Delta t_1$. Após este intervalo de tempo, $P_1$ move-se livremente sem atrito por um plano, até colidir com uma partícula $P_2$, de massa $m_2=2m_1$. Após a colisão, $P_2$ sai em uma trajetória que faz um ângulo de $\\theta=\\frac{\\pi}{6}\\ \\mathrm{rad}$ com relação à trajetória inicial (pré-colisão) de $P_1$. Após um breve deslocamento, uma força constante $\\vec{F}_2$, com direção contrária à da velocidade da partícula $P_2$, atua durante um intervalo de tempo $\\Delta t_2=\\sqrt{3}\\,\\Delta t_1$ até a parada total de $P_2$.\n\nSabendo que a colisão entre $P_1$ e $P_2$ é inelástica e resulta em uma perda de 25% da energia mecânica do sistema, determine a magnitude da força $F_1$ em termos da magnitude de $F_2$.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d03",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Hidrodinâmica|Bernoulli",
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Cinemática vetorial|Parábola de Segurança"
+  ],
+  "fig": "figuras/ita-2023/ita23-d03.png",
+  "st": "{{fig}}\n\nConsidere um recipiente que contém uma coluna de água de altura $H$. Um pequeno furo é feito na parede a uma altura $h$, de tal forma que um filete de água é expelido horizontalmente, como na figura. Considere a água um fluido incompressível e de viscosidade desprezível. A aceleração local da gravidade vale $g$.\n\nDetermine:\n\na) a trajetória $y(x)$ do filete de água descrito;\n\nb) o lugar geométrico dos pontos $P(x,y)$ que podem ser atingidos por um filete de água, considerando que a altura $h$ possa ser escolhida entre 0 e $H$.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d04",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Calorimetria|Stefan-Boltzmann",
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Considere uma nave espacial esférica, de raio $R$, com paredes de espessura $h\\ll R$. No espaço profundo, existe uma radiação cósmica de fundo de temperatura $T_0$ (aproximadamente 2,7 K). Seja a temperatura da parede interna da nave $T_i$, e a temperatura da parede externa $T_e$, com $T_i>T_e>T_0$. A condutividade térmica do material que compõe a parede da nave é $\\kappa$; o seu calor específico é $c$ e sua densidade de massa é $\\rho$. A emissividade da nave é unitária e a constante de Stefan-Boltzmann é dada por $\\sigma$. Quando ocorrem pequenas variações de temperatura na parede interna da nave, a condição de fluxo estacionário de calor é perturbada e o sistema tende a uma nova situação de fluxo estacionário de energia. A constante de tempo característica $\\tau$ desse processo pode ser estimada apenas em termos das características do material que compõem o revestimento da nave ($\\kappa$, $c$ e $\\rho$) bem como sua espessura $h$.\n\nFaça o que se pede:\n\na) obtenha a equação polinomial cuja raiz forneça $T_e$ com os coeficientes em termos de $\\kappa$, $\\sigma$, $h$, $T_i$ e $T_0$, considerando a condição de fluxo de calor estacionário;\n\nb) estime, por análise dimensional, uma expressão para $\\tau$.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d05",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ita-2023/ita23-d05.png",
+  "st": "{{fig}}\n\nUm emissor de onda sonora esférica de frequência $f_s$ executa um movimento circular uniforme com velocidade angular $\\omega$ e raio $r$ em torno da origem O do plano $xy$, de acordo com a figura. Ao mesmo tempo, um receptor sonoro executa um movimento no eixo $y$ de forma que sua posição sempre coincida com a coordenada $y$ do emissor. A velocidade do som é designada como $v_{som}$. Sabe-se que o gráfico da frequência da onda sonora detectada no receptor, $f_{ob}$, em função da coordenada $x$ do emissor, aproxima-se de uma cônica para o caso em que $\\omega r\\ll v_{som}$.\n\nDetermine:\n\na) a velocidade máxima alcançada pelo receptor;\n\nb) a cônica e sua equação.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d06",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Plano",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ita-2023/ita23-d06.png",
+  "st": "{{fig}}\n\nConsidere um metamaterial, de índice de refração $n_1<0$ e espessura $d_1$, depositado sobre um meio de índice de refração $n_2>0$. Nesse meio, um objeto A dista $d_2$ da interface com o metamaterial, como na figura. Considere pequeno o ângulo $\\theta$ que se forma entre o raio óptico que vai do objeto ao observador e a normal da interface entre o metamaterial e o ar. Nesse caso, vale a aproximação $\\mathrm{tg}\\,\\theta\\approx\\mathrm{sen}\\,\\theta$.\n\nDetermine $n_1$ em função de $n_2$, $d_1$ e $d_2$ para que a imagem final do objeto se forme na interface entre o ar e o metamaterial.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d07",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2023/ita23-d07.png",
+  "st": "Uma roda de raio $d$ pode girar livremente com relação ao seu centro O, a partir de $t=0$, partindo do repouso. Na roda, são fixadas oito cargas elétricas de magnitude $q$ ($q>0$), equiespaçadas, como na figura da direita. Na região, há um campo elétrico não uniforme no sentido positivo do eixo $x$. A magnitude desse campo é dada pelo gráfico à esquerda, sendo $y=0$ a extremidade inferior da roda, como na figura da direita.\n\n{{fig}}\n\nA respeito do movimento, determine:\n\na) o sentido de rotação da roda imediatamente após o início do movimento, justificando sua resposta;\n\nb) o módulo do torque por causa da força elétrica, em $t=0$, relativamente ao centro da roda.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d08",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ita-2023/ita23-d08.png",
+  "st": "Um laboratório de paredes adiabáticas possui $N$ computadores de alta performance que precisam ser mantidos a uma temperatura $T$. Para isso, é instalado um ar-condicionado que atua como uma máquina térmica de máxima eficiência possível, operando entre a temperatura do laboratório e a temperatura do meio externo $T_e$. Cada computador possui $n_c$ circuitos. A Figura 1 é o esquema de um circuito. Cada resistor de cada circuito é formado por um fio de cobre de diâmetro $\\epsilon$, com $n_v$ voltas por unidade de comprimento, enrolado em um cilindro de cerâmica de raio $r$ e comprimento $l$, como na Figura 2.\n\n{{fig}}\n\nDetermine:\n\na) a potência dissipada pelos computadores, considerando $\\rho_0$ a resistividade do cobre a uma temperatura padrão $T_0$ e $\\alpha$ o seu coeficiente de temperatura;\n\nb) a energia consumida pelo ar-condicionado em 1 dia.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d09",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios",
+   "MHS|Energia MHS",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2023/ita23-d09.png",
+  "st": "{{fig}}\n\nConsidere duas barras metálicas longas, 1 e 2, dispostas paralelamente uma à outra, em um plano horizontal sem atrito. Seja $L$ o comprimento das barras; $2r$, o diâmetro da seção transversal circular; $\\rho$, a densidade volumétrica de massa; e $\\sigma$, a condutividade elétrica. A barra 1 está conectada a uma fonte de tensão contínua $U_1$. A barra 2 é presa em seu centro de massa por uma mola de constante elástica $k$. Inicialmente, a barra 2 está conectada a uma fonte de corrente $I_2$ e encontra-se em equilíbrio estático a uma distância $d$ da barra 1. No instante $t_1$, a fonte de corrente é desconectada da barra 2, a qual passa a mover-se livremente no plano.\n\nCalcule a velocidade máxima adquirida pela barra 2.",
+  "gab": null
+ },
+ {
+  "id": "ita23-d10",
+  "prova": "ITA",
+  "ano": "2022/2023",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": null,
+  "st": "Feixes de luz de comprimentos de onda 590 nm, 450 nm e 380 nm incidem sobre uma superfície metálica. Com um aparato experimental, são medidas as velocidades dos fotoelétrons ejetados.\n\nSabendo que a maior velocidade detectada foi de 640 km/s, faça o que se pede:\n\na) determine a função trabalho do material;\n\nb) determine a frequência de corte;\n\nc) justifique se é possível que um elétron livre absorva um fóton, tal como ocorre no efeito fotoelétrico em um material. Um elétron livre é um elétron sem interações com outros corpos, além do referido fóton.",
+  "gab": null
+ }
+]
