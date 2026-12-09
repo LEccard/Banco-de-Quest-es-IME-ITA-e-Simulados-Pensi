@@ -1,0 +1,490 @@
+[
+ {
+  "id": "ime21-f16",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2021/ime21-f16.png",
+  "st": "{{fig}}\n\nDurante a fabricação de cubos de resina com arestas de $4{,}5\\ \\mathrm{cm}$, formaram-se cavidades com $50{,}0\\ \\mathrm{cm^3}$ de ar no interior de cada um deles. Um artesão agrupa oito cubos, gerando um cubo maior. Em seguida, envolve essa peça com uma camada de liga metálica, formando um cubo metálico com arestas de $10{,}0\\ \\mathrm{cm}$, conforme mostra o corte da Figura 1.\n\n**Dados:** massa específica da\n\n- água: $1{,}0\\ \\mathrm{g/cm^3}$;\n- resina: $0{,}8\\ \\mathrm{g/cm^3}$; e\n- liga metálica: $2{,}0\\ \\mathrm{g/cm^3}$.\n\nSe esse cubo metálico for colocado na água e estiver em equilíbrio, conforme mostra a Figura 2, o valor do comprimento $L$, em $\\mathrm{cm}$, que este ficará submerso será, aproximadamente:",
+  "alts": [
+   "$7{,}3$",
+   "$7{,}7$",
+   "$8{,}1$",
+   "$8{,}4$",
+   "$8{,}7$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime21-f17",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Ondas 2|Fenda Dupla",
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": "figuras/ime-2021/ime21-f17.png",
+  "st": "{{fig}}\n\nNa experiência de Thomas Young, também conhecida como experiência da fenda dupla, uma luz é difratada por uma fenda $F_0$ no anteparo $A_1$. Em seguida, o feixe de ondas difratado é novamente difratado por outras duas fendas, $F_1$ e $F_2$ no anteparo $A_2$, formando no anteparo $A_3$ um padrão de interferência constituído por franjas claras (interferência construtiva), alternadas por franjas escuras (interferência destrutiva), conforme mostra a figura. A distância $y$ que separa as franjas (claras ou escuras) do ponto central O, vistas sobre o anteparo $A_3$, pode ser definida em função da distância $D$ entre os anteparos $A_2$ e $A_3$, e da distância $d$ entre as fendas $F_1$ e $F_2$. Essa distância é dada pela equação:\n\n$$y=\\frac{n}{2d}Dv^xf^z,$$\n\nem que: $n$ é o número de ordem da interferência; e $f$ é a frequência da luz que se propaga com velocidade $v$ nos percursos ópticos $a$ e $b$. Para que a equação seja dimensionalmente correta e para que os raios que partem de $F_1$ e $F_2$ atinjam o ponto P, os valores de $n$, $x$ e $z$ são, respectivamente:",
+  "alts": [
+   "$1$, $1$ e $-1$",
+   "$1$, $1$ e $1$",
+   "$2$, $-1$ e $-1$",
+   "$3$, $1$ e $1$",
+   "$3$, $1$ e $-1$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime21-f18",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": "figuras/ime-2021/ime21-f18.png",
+  "st": "{{fig}}\n\nQuatro partículas, denominadas A, B, C e D, partem simultaneamente dos vértices de um quadrado de lado unitário. Todas as partículas apresentam velocidades escalares iguais durante suas trajetórias. A partícula A persegue a partícula B, de tal forma que o seu vetor velocidade está sempre na direção e sentido de A para B. O mesmo ocorre entre as partículas B e C, C e D e, finalmente, entre D e A. Tomando o centro do quadrado como origem do sistema de coordenadas, a tangente do ângulo entre vetor unitário do sentido positivo do eixo x e o vetor que une o ponto A ao ponto B, quando A se encontra em um ponto arbitrário $(x,y)$ da sua trajetória, é dada por:",
+  "alts": [
+   "$\\dfrac{x-y}{2x-2y+1}$",
+   "$-\\dfrac{1+x+y}{x+y}$",
+   "$-\\dfrac{x-y}{x+y}$",
+   "$\\dfrac{x}{y}-\\dfrac{y}{x}$",
+   "$\\dfrac{1+x+y}{1-x+y}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime21-f19",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ime-2021/ime21-f19.png",
+  "st": "{{fig}}\n\nO circuito mostrado acima, emprega um fio de $2\\ \\mathrm{mm^2}$ de seção transversal e resistividade de $0{,}4\\ \\Omega\\,\\mathrm{mm^2/m}$. A diferença de potencial (ddp) entre os pontos A e B, em volts, é:",
+  "alts": [
+   "$2{,}0$",
+   "$2{,}5$",
+   "$3{,}0$",
+   "$3{,}5$",
+   "$4{,}5$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime21-f20",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": null,
+  "st": "Analise as afirmativas abaixo, referentes ao funcionamento de duas máquinas de Carnot, em que uma é ciclo motor e a outra, ciclo de refrigeração.\n\n**1:** Levando em conta as temperaturas dos reservatórios térmicos e supondo que $80\\%$ da potência disponibilizada do ciclo motor seja empregada para o acionamento do ciclo de refrigeração, a quantidade de calor removida da fonte fria nesse ciclo será $120\\ \\mathrm{kJ/min}$.\n\n**2:** Considerando apenas o ciclo motor, se a temperatura da fonte fria for duplicada e, simultaneamente, a temperatura da fonte quente for quadruplicada, o motor térmico violará a Segunda Lei da Termodinâmica.\n\n**3:** Se a temperatura da fonte quente do ciclo motor for modificada para $500\\ \\mathrm{K}$, a quantidade máxima de calor removido da fonte fria do ciclo de refrigeração terá o mesmo valor numérico do apresentado na Afirmativa 1.\n\n**Dados:**\n\n- temperaturas, respectivamente, da fonte quente e da fonte fria do ciclo motor: $600\\ \\mathrm{K}$ e $300\\ \\mathrm{K}$;\n- temperaturas, respectivamente, da fonte quente e da fonte fria do ciclo de refrigeração: $300\\ \\mathrm{K}$ e $268\\ \\mathrm{K}$; e\n- calor adicionado à máquina térmica do ciclo motor: $\\frac{2400}{67}\\ \\mathrm{kJ/min}$.\n\nConsiderando que a operação do refrigerador térmico é efetuada pela potência disponibilizada pelo motor térmico, está(ão) correta(s) a(s) afirmativa(s)",
+  "alts": [
+   "1, apenas.",
+   "2, apenas.",
+   "3, apenas.",
+   "1 e 3, apenas.",
+   "1, 2 e 3."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime21-f21",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2021/ime21-f21.png",
+  "st": "{{fig}}\n\nUm corpo de gelo está disposto na extremidade de uma gangorra que possui uma barra de comprimento $C$, cuja massa é uniformemente distribuída. Inicialmente, o sistema está em repouso, conforme mostra a figura acima. Em $t=0$, o gelo é aquecido por um resistor de resistência $R$, percorrido por uma corrente elétrica contínua $i$.\n\n**Dados:**\n\n- calor latente de fusão do gelo $=L_f$;\n- massa da barra da gangorra: $m$; e\n- massa inicial do bloco de gelo: $4m$.\n\nConsiderando que a água proveniente do gelo não se acumula na gangorra e que todo o calor proveniente do aquecimento da resistência é empregado para aquecer o gelo, o instante de tempo $t$ em que a barra iniciará seu movimento será:",
+  "alts": [
+   "$\\dfrac{mL_f}{2Ri^2}$",
+   "$\\dfrac{3mL_f}{Ri^2}$",
+   "$\\dfrac{5mL_f}{2Ri^2}$",
+   "$\\dfrac{11mL_f}{2Ri^2}$",
+   "$\\dfrac{2mL_f}{Ri^2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime21-f22",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2021/ime21-f22.png",
+  "st": "{{fig}}\n\nUm projetil de massa $m$ é disparado com velocidade $v$ contra dois blocos A e B, de massas $M_A=800m$ e $M_B=199m$, que estão inicialmente em repouso, um sobre o outro, conforme mostra a figura. O projetil atinge o bloco A, fazendo o conjunto se movimentar de uma distância $d$, da posição O até a posição D. Considerando $g$ a aceleração da gravidade local, o coeficiente de atrito estático mínimo $\\mu_e$ entre os blocos, de modo que o bloco B não deslize sobre o bloco A, é:",
+  "alts": [
+   "$\\dfrac{v^2}{2\\cdot10^6gd}$",
+   "$\\dfrac{v}{2\\cdot10^6gd}$",
+   "$\\dfrac{v^2}{10^6gd}$",
+   "$\\dfrac{v}{3\\cdot10^6gd}$",
+   "$\\dfrac{v^2}{3\\cdot10^6gd}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime21-f23",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2021/ime21-f23.png",
+  "st": "{{fig}}\n\nUma partícula de massa $m$ e carga $q$ positiva é lançada obliquamente com velocidade $v_0$ e ângulo $\\alpha$ com a horizontal, conforme a figura. Em certo instante $t_1$, antes de alcançar a altura máxima de sua trajetória, quando está a uma distância horizontal $x_1$ do ponto de lançamento, a partícula é submetida a um campo magnético de intensidade $B$, na direção vertical. Considerando $g$ a aceleração da gravidade local, a menor intensidade $B$ do campo magnético para que a partícula atinja o solo na posição $(x_1,0)$ é:",
+  "alts": [
+   "$\\dfrac{2\\pi m}{q\\left(\\frac{2v_0\\,\\mathrm{sen}(\\alpha)}{g}-t_1\\right)}$",
+   "$\\dfrac{\\pi m}{q\\left(\\frac{2v_0\\,\\mathrm{sen}(\\alpha)}{g}-t_1\\right)}$",
+   "$\\dfrac{2\\pi m}{q\\left(\\frac{v_0\\,\\mathrm{sen}(\\alpha)}{g}-t_1\\right)}$",
+   "$\\dfrac{4\\pi m}{q\\left(\\frac{2v_0\\,\\mathrm{sen}(\\alpha)}{g}-t_1\\right)}$",
+   "$\\dfrac{\\pi m}{q\\left(\\frac{v_0\\,\\mathrm{sen}(\\alpha)}{2g}-t_1\\right)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime21-f24",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Ondas 2|Fenda Única",
+   "Capacitores|Cálculo Capacitância"
+  ],
+  "fig": "figuras/ime-2021/ime21-f24.png",
+  "st": "{{fig}}\n\nNa figura, ilustra-se um anteparo e um capacitor de placas paralelas cujo dielétrico é o ar. A luz de um laser incide no capacitor, paralelamente às placas. A figura de difração resultante é observada em um anteparo distante.\n\n**Dados:**\n\n- permissividade elétrica do ar: $\\varepsilon_0$;\n- área das placas: $A$; e\n- comprimento de onda da luz do laser: $\\lambda$.\n\nSe o primeiro mínimo da figura de difração é verificado para um ângulo $\\theta$, a capacitância do capacitor é:",
+  "alts": [
+   "$\\dfrac{\\varepsilon_0A\\,\\mathrm{sen}\\theta}{2\\lambda}$",
+   "$\\dfrac{\\varepsilon_0A\\,\\mathrm{sen}\\theta}{\\lambda}$",
+   "$\\dfrac{\\varepsilon_0A\\cos\\theta}{2\\lambda}$",
+   "$\\dfrac{\\varepsilon_0A\\cos\\theta}{\\lambda}$",
+   "$\\dfrac{\\varepsilon_0A\\,\\mathrm{sen}2\\theta}{2\\lambda}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime21-f25",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Ondas 1|Velocidade da Onda",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ime-2021/ime21-f25.png",
+  "st": "{{fig}}\n\nUm projetil atinge um colete balístico sem perfurá-lo. A ação da fibra do tecido balístico no projetil está representada na figura acima. A deformação da fibra é transmitida pela propagação de pulsos longitudinais e transversais que se afastam radialmente do ponto de impacto, em que o projetil produz uma deformação em forma de cone no tecido. O pulso longitudinal, que se propaga ao longo da fibra, faz com que ela se deforme, afinando na direção radial. O pulso transversal, que se propaga com velocidade menor que a velocidade longitudinal, está associado à depressão. À medida que o projetil penetra no tecido, o raio $r$ da depressão aumenta fazendo com que o material do colete se mova na mesma direção do projetil, mantendo o ângulo $\\theta$. Sabe-se que a velocidade do projetil logo após atingir o colete é dada pela função horária $v(t)=250-5\\times10^6t$ [m/s].\n\n**Dados:**\n\n- velocidade do projétil antes do impacto: $250\\ \\mathrm{m/s}$;\n- velocidade do pulso longitudinal na fibra: $2000\\ \\mathrm{m/s}$; e\n- ângulo $\\theta=60^\\circ$.\n\nNo instante em que a velocidade do projétil for nula, os raios aproximados das regiões deformadas pelo pulso transversal ($r$) e pelo longitudinal ($R$), são, respectivamente:",
+  "alts": [
+   "$0{,}1$ e $0{,}01$",
+   "$0{,}01$ e $0{,}01$",
+   "$0{,}01$ e $0{,}1$",
+   "$0{,}1$ e $0{,}001$",
+   "$0{,}001$ e $0{,}1$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime21-f26",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/ime-2021/ime21-f26.png",
+  "st": "{{fig}}\n\nTrês barras rígidas de aço AB, BC e CA são montadas de modo a formar um triângulo pitagórico, conforme apresentado na figura. O sistema está apoiado em um pino no ponto A e o lado BC encontra-se alinhado com a direção horizontal. A densidade linear de massa das barras é $\\mu$ e a aceleração da gravidade é $g$. A força horizontal aplicada para manter o sistema em equilíbrio deverá ter (módulo, ponto de aplicação e sentido):",
+  "alts": [
+   "módulo $6\\mu g$, ponto de aplicação B, sentido $\\rightarrow$",
+   "módulo $3\\mu g$, ponto de aplicação B, sentido $\\leftarrow$",
+   "módulo $3\\mu g$, ponto de aplicação B, sentido $\\rightarrow$",
+   "módulo $3\\mu g$, ponto de aplicação C, sentido $\\rightarrow$",
+   "módulo $6\\mu g$, ponto de aplicação C, sentido $\\leftarrow$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime21-f27",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Um físico precisa fundir $50\\ \\mathrm{kg}$ de um determinado material. Pensando em não desperdiçar energia, ele pega um bloco extra de $1\\ \\mathrm{kg}$ desse material como amostra, inicialmente na temperatura de $20\\ ^\\circ\\mathrm{C}$, e realiza duas etapas sucessivas de aquecimento, fornecendo $16\\ \\mathrm{kcal}$ em cada uma delas. Suas anotações são mostradas na tabela a seguir:\n\n| Etapas de Aquecimento (16 kcal) | Massa final do bloco | Temperatura final do sistema |\n|---|---|---|\n| 1ª Etapa | 1 kg | 60 °C |\n| 2ª Etapa | 0,92 kg | 90 °C |\n\n(massa e temperatura medidas após o sistema entrar em equilíbrio térmico)\n\nConsiderando a temperatura inicial do material em $20\\ ^\\circ\\mathrm{C}$ e que sua temperatura de fusão é constante, a quantidade mínima de energia, em $\\mathrm{kcal}$, necessária para fundir os $50\\ \\mathrm{kg}$ de material, é:",
+  "alts": [
+   "$800$",
+   "$1400$",
+   "$1600$",
+   "$2500$",
+   "$3900$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime21-f28",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": "figuras/ime-2021/ime21-f28.png",
+  "st": "{{fig}}\n\nConsidere as afirmativas abaixo:\n\n1) Um copo contém água e gelo flutuante, ambos a $0\\ ^\\circ\\mathrm{C}$. Quando o gelo se funde completamente, permanecendo o sistema a $0\\ ^\\circ\\mathrm{C}$, o nível da água no copo:\n\nI. aumenta.\n\nII. permanece constante.\n\nIII. diminui.\n\n2) Um copo contém água e gelo flutuante, ambos a $0\\ ^\\circ\\mathrm{C}$. O copo está no piso de um elevador que se encontra inicialmente em repouso. Se o elevador passa a subir com aceleração constante, o nível da água no copo:\n\nIV. aumenta.\n\nV. permanece constante.\n\nConsiderando que a configuração do copo é a mesma em ambas as afirmativas, as sentenças que respondem corretamente essas afirmativas são:",
+  "alts": [
+   "I e IV",
+   "II e IV",
+   "III e V",
+   "I e V",
+   "II e V"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime21-f29",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Gravitação Universal|Velocidade de Escape"
+  ],
+  "fig": null,
+  "st": "Considere um planeta hipotético X com massa $4M_T$, onde $M_T$ é a massa da Terra. Considerando os planetas esféricos, se a velocidade de escape do planeta X for o dobro da velocidade de escape da Terra, a razão entre a densidade do planeta X e a densidade da Terra é, aproximadamente:",
+  "alts": [
+   "$0{,}25$",
+   "$0{,}64$",
+   "$1{,}00$",
+   "$2{,}00$",
+   "$4{,}00$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime21-f30",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Eletromagnetismo 2|Bobina",
+   "Capacitores|Carga e Descarga de Capacitores"
+  ],
+  "fig": "figuras/ime-2021/ime21-f30.png",
+  "st": "{{fig}}\n\nA caixa preta acima possui a associação de um indutor, um capacitor e um resistor. Inicialmente, a chave S está aberta e não há energia armazenada nos componentes. Em $t=0$, a chave S é fechada. Em $t\\to\\infty$, a corrente $I_A=10\\ \\mathrm{A}$ e a tensão $V_1=80\\ \\mathrm{V}$. Sabendo que a energia total armazenada nos campos magnético e eletrostático do circuito é $370\\ \\mathrm{J}$, a alternativa correta que apresenta a topologia e os valores dos componentes na caixa preta é:",
+  "alts": [
+   "circuito (A) da figura",
+   "circuito (B) da figura",
+   "circuito (C) da figura",
+   "circuito (D) da figura",
+   "circuito (E) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime21-d01",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Eletromagnetismo 2|Binário em Espiras",
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2021/ime21-d01.png",
+  "st": "{{fig}}\n\nHá diversos meios de se medir a intensidade de um campo magnético. Usando-se uma balança de dois braços, com pratos $P_1$ e $P_2$, é possível fazer essa medição. A figura mostra um retângulo JKLM suspenso por um dos pratos de uma balança, o qual é constituído de um número $n$ de espiras superpostas. Cada uma das espiras é percorrida por uma corrente $i$, cujo sentido inicial é mostrado na figura. A parte inferior das espiras está inserida numa região de campo magnético $\\vec{B}$. Se o sentido da corrente for invertido, verifica-se a necessidade de colocar uma carga extra, de massa $m$, no prato da balança em que as espiras estão suspensas, para restaurar o equilíbrio do sistema. Considerando $g$ a aceleração da gravidade local, determine a intensidade de $\\vec{B}$.\n\n**Dados:**\n\n- $g=9{,}8\\ \\mathrm{m/s^2}$;\n- $n=100$ espiras;\n- $i=0{,}01\\ \\mathrm{A}$;\n- $a=5{,}00\\ \\mathrm{cm}$; e\n- $m=10{,}0\\ \\mathrm{g}$.",
+  "gab": null
+ },
+ {
+  "id": "ime21-d02",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ime-2021/ime21-d02.png",
+  "st": "{{fig}}\n\nUm circuito é composto por uma fonte de tensão constante que alimenta resistores por intermédio de seis chaves. As chaves estão inicialmente abertas e mudam de estado sequencialmente nas faixas de tempo da tabela até concluir um ciclo completo:\n\n| faixa de tempo | mudança |\n|---|---|\n| 01 | Ch 01 fecha |\n| 02 | Ch 01 abre - Ch 02 fecha |\n| 03 | Ch 01 fecha |\n| 04 | Ch 01 e Ch 02 abrem – Ch 03 fecha |\n| 05 | Ch 03 abre e Ch 04 fecha |\n| 06 | Ch 03 fecha |\n| 07 | Ch 03 e Ch 04 abrem – Ch 05 fecha |\n| 08 | Ch 05 abre e Ch 06 fecha |\n| 09 | Ch 05 fecha |\n| 10 | Ch 01, Ch 02, Ch 03, Ch 04 fecham |\n\n**Observações:**\n\n- as chaves são ideais;\n- todas as faixas possuem a mesma duração;\n- o ciclo se repete 10 vezes por minuto;\n- a mudança de estado das chaves acontece sempre, instantaneamente, no início de cada faixa de tempo; e\n- todas as chaves são abertas instantaneamente no final da faixa de tempo 10.\n\nDiante do exposto, pede-se:\n\na) a energia fornecida pela fonte, em joules, em 10 minutos;\n\nb) a curva de potência (Watt) em função do tempo (segundo), fornecida pela fonte durante um ciclo completo; e\n\nc) uma alternativa de configuração do circuito que, com chaves permanentemente fechadas, implica em um consumo de energia desde $t=0$ até $t=10\\ \\mathrm{min}$ igual ao consumo obtido no item a).",
+  "gab": null
+ },
+ {
+  "id": "ime21-d03",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Hidrostática|Tubo em U",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ime-2021/ime21-d03.png",
+  "st": "{{fig}}\n\nUm tubo com seção reta interna quadrada de lado $b$ contém dois fluidos incompressíveis em equilíbrio, separados por um êmbolo, conforme a situação ilustrada na figura. A cavidade em que o êmbolo se desloca, sem atrito, apresenta seção reta interna quadrada de lado $a$. O êmbolo é formado por um material indeformável, com massa, espessura e volume desprezíveis, e encontra-se, inicialmente, na posição superior dentro da cavidade. Em certo instante, a segunda extremidade do tubo é perfeitamente vedada com uma tampa, mantendo o ar confinado com a mesma pressão atmosférica externa.\n\n**Dados:**\n\n- massa específica do fluído 1: $1000\\ \\mathrm{kg/m^3}$;\n- massa específica do fluído 2: $2000\\ \\mathrm{kg/m^3}$;\n- pressão atmosférica: $P_{atm}=10^5\\ \\mathrm{N/m^2}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- $a=0{,}2\\ \\mathrm{m}$; e\n- $b=0{,}1\\ \\mathrm{m}$.\n\nConsiderando que não ocorrerão mudanças de temperatura nos fluidos e no ar confinado, para que o êmbolo entre em equilíbrio $5{,}00\\ \\mathrm{cm}$ abaixo da posição inicial, quantos litros do fluido 1 deverão ser inseridos na extremidade aberta do tubo?",
+  "gab": null
+ },
+ {
+  "id": "ime21-d04",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/ime-2021/ime21-d04.png",
+  "st": "{{fig}}\n\nCerta máquina térmica, operando em ciclo termodinâmico entre dois reservatórios térmicos com temperaturas de $600\\ \\mathrm{K}$ e $300\\ \\mathrm{K}$, fornece a potência necessária para o acionamento de motores em uma fábrica, conforme apresentado na figura 1. Devido a aspectos ambientais, ela deverá ser retirada de atividade, mas o corpo técnico realizou um estudo inicial e concluiu que ela poderia ser reaproveitada com a introdução de um reservatório térmico intermediário de $400\\ \\mathrm{K}$, conforme a figura 2. Dentro dessa proposição, o grupo propõe que se trabalhe com dois ciclos termodinâmicos em série, sendo que o ciclo superior deverá produzir uma potência de $40\\ \\mathrm{HP}$, enquanto que o ciclo inferior disponibilizará uma potência menor não especificada. O setor financeiro argumentou que a conversão proposta só seria economicamente viável se a potência associada ao ciclo inferior for no mínimo $10\\%$ do ciclo original e se o consumo diário do novo combustível, que alimentará o motor térmico do ciclo superior, estiver limitado a $500$ litros.\n\n**Dados:**\n\n- rendimento da máquina térmica no esquema original: $90\\%$ do máximo teoricamente admissível;\n- taxa de transferência de calor do reservatório térmico para a máquina térmica no esquema original: $540\\ \\mathrm{MJ/h}$;\n- rendimentos das máquinas térmicas superior e inferior para a modificação proposta: $90\\%$ e $80\\%$ do máximo teoricamente admissível, respectivamente;\n- tempo de operação diário das máquinas com a modificação proposta: $8$ horas;\n- massa específica e poder calorífico do novo combustível: $0{,}12\\ \\mathrm{kg/L}$ e $50\\ \\mathrm{MJ/kg}$;\n- taxa de energia empregada para o acionamento da máquina térmica inferior: $60\\%$ da taxa rejeitada pela máquina térmica superior; e\n- Considere $1\\ \\mathrm{HP}=3/4\\ \\mathrm{kW}$.\n\n**Observação:**\n\n- a taxa de calor recebida pela máquina térmica superior é proveniente da queima do novo combustível a ser empregado e o poder calorífico é definido como a quantidade de energia liberada no processo de combustão por unidade de massa.\n\nBaseado em uma análise termodinâmica do problema e nos dados acima, verifique se as condições do setor financeiro são atendidas. Em sua análise, expresse todas as potências em $\\mathrm{HP}$.",
+  "gab": null
+ },
+ {
+  "id": "ime21-d05",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Taylor",
+   "Ondas 1|Refração"
+  ],
+  "fig": "figuras/ime-2021/ime21-d05.png",
+  "st": "{{fig}}\n\nUm fio de comprimento $L_1$ e densidade linear $\\mu_1$ está ligado a outro fio com comprimento $L_2=14L_1$ e densidade $\\mu_2=\\mu_1/64$. O conjunto está preso pelas suas extremidades a duas paredes fixas e submetido a uma tensão $T$. Uma onda estacionária se forma no conjunto com a menor frequência possível, com um nó na junção dos dois fios. Incluindo os nós das extremidades, determine o número de nós que serão observados ao longo do conjunto.",
+  "gab": null
+ },
+ {
+  "id": "ime21-d06",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Acústica|Velocidade do Som",
+   "Termodinâmica|Velocidade Quadrática Média"
+  ],
+  "fig": null,
+  "st": "Para determinar a temperatura de um gás ideal, este foi inserido num tubo de comprimento $L$ com uma extremidade aberta e a outra fechada. Na extremidade fechada, foi colocado um pequeno alto-falante, que emite uma frequência $f_o$ no estado fundamental.\n\n**Dados:**\n\n- massa molar do gás: $M$;\n- coeficiente de Poisson: $\\gamma$;\n- número pertencente ao conjunto dos números naturais: $n$; e\n- constante universal dos gases perfeitos: $R$.\n\nDiante do exposto, determine:\n\na) a temperatura absoluta do gás; e\n\nb) a razão entre a temperatura do gás original e de um novo gás, cuja massa molar $\\overline{M}$ é maior que a massa molar $M$ do gás original, mantendo a mesma razão entre a pressão e a massa específica do gás anterior (considere que todo o gás do item a) foi retirado).",
+  "gab": null
+ },
+ {
+  "id": "ime21-d07",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Lentes|Associação de Lentes",
+   "Lentes|Posição e Aumento Imagem",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2021/ime21-d07.png",
+  "st": "{{fig}}\n\nO sistema óptico mostrado na figura é constituído por duas lentes convergentes, **A** e **B**, com distâncias focais, respectivamente, de $f$ e $2f$. A lente **A** é mantida fixa na posição $x_0$. A lente **B** está ligada rigidamente a um bloco que inicialmente se move da direta para a esquerda em velocidade constante $v_0$ sobre um piso liso. Quando o bloco atinge a posição $x_1$, o piso se torna rugoso. Sabe-se que a aceleração da gravidade no local é $g$ e que o coeficiente de atrito cinético entre o bloco e o piso rugoso é $\\mu$. Determine o maior valor de $v_0$ para o qual o bloco entra em repouso sem que o sistema produza uma imagem virtual de um objeto muito distante situado à esquerda da lente **A**.\n\n**Observação:** desconsidere as dimensões do bloco.",
+  "gab": null
+ },
+ {
+  "id": "ime21-d08",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Treliças|Treliça",
+   "Treliças|Cortar Barra",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2021/ime21-d08.png",
+  "st": "{{fig}}\n\nUma estrutura rígida (treliça), formada por barras de aço, encontra-se suspensa pelos pinos A e B, conforme mostrado na figura. Sabe-se que o pino A impede os movimentos vertical e horizontal e que o pino B impede o movimento horizontal. No ponto E é aplicada uma força $T$ na direção vertical e no ponto C é aplicada uma força $2T$ na direção horizontal. Desprezando o peso próprio da estrutura, calcule, em função de $T$, as:\n\na) reações nos apoios A e B; e\n\nb) forças que agem nas três barras que partem do ponto D.",
+  "gab": null
+ },
+ {
+  "id": "ime21-d09",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Eletromagnetismo 1|Raio e Período",
+   "Gravitação Universal|Força Gravitacional",
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": "figuras/ime-2021/ime21-d09.png",
+  "st": "{{fig}}\n\n\"Espaço: a fronteira final.\" Certa vez, esta conhecida nave interplanetária teve seu disco defletor destruído e entrou, logo em seguida, em movimento. Sabe-se que o disco defletor tem a funcionalidade de desviar qualquer partícula espacial que, mesmo pequena, em altas velocidades, poderia destruir a nave.\n\nConsidere uma outra nave espacial, de menor porte, que tenha sofrido o mesmo dano em seu disco defletor e seja obrigada a usar o escudo de força para se proteger. Seu escudo, ao invés de repelir, absorve a massa das partículas espaciais, como em choques perfeitamente inelásticos. O excesso de energia cinética, após cada choque, é dissipado pelo escudo, mas qualquer carga elétrica encontrada permanece no escudo, deixando-o carregado. A nave resolve se dirigir para o planeta ocupado mais próximo, para sofrer reparos. Por conta dos danos, só foi possível gerar uma velocidade inicial $v_0$ de $8\\%$ da velocidade da luz e seus motores foram desligados até o momento de entrar em órbita. Durante o percurso, a nave encontra uma nuvem de partículas eletricamente carregadas, realizando um trajeto retilíneo de comprimento $L$. Em média, uma partícula por quilômetro é encontrada pela nave. Essa nuvem localiza-se em uma região distante de qualquer influência gravitacional. Sabe-se que a nave permanecerá em uma orbita equatorial ao redor do planeta, cujo campo magnético apresenta intensidade uniforme, no sentido do polo Norte (N) para o polo Sul (S).\n\n**Dados:**\n\n- nave: massa inicial $m_0=300$ toneladas e carga inicial $q_0$ nula;\n- partículas: massa média $m=100\\ \\mathrm{mg}$ e carga elétrica média $q=715\\ \\mu\\mathrm{C}$;\n- planeta: massa $M=6{,}3\\times10^{24}\\ \\mathrm{kg}$, raio $R=7.000\\ \\mathrm{km}$ e intensidade do campo magnético $B=5\\times10^{-5}\\ \\mathrm{T}$;\n- constante de gravitação universal: $G=6{,}67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$;\n- velocidade da luz: $c=3\\times10^8\\ \\mathrm{m/s}$; e\n- comprimento da nuvem: $L=7{,}5\\times10^8\\ \\mathrm{km}$.\n\n**Observação:** despreze a intensidade da força de repulsão entre as cargas de mesmo sinal.\n\nDiante do exposto, pede-se a:\n\na) velocidade final da nave logo após o último choque;\n\nb) energia máxima dissipada pelo escudo em um único choque; e\n\nc) velocidade mínima da nave para manter uma órbita de altura $H=35\\times10^3\\ \\mathrm{km}$ acima da superfície do planeta.",
+  "gab": null
+ },
+ {
+  "id": "ime21-d10",
+  "prova": "IME",
+  "ano": "2020/2021",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ime-2021/ime21-d10.png",
+  "st": "{{fig}}\n\nUm recipiente de formato cúbico de aresta $a$ armazena $100\\ \\mathrm{L}$ de água. Um objeto cúbico de aresta $b$ é colocado no interior desse recipiente e fica com $75\\%$ de seu volume submerso, conforme mostrado na figura. No instante $t=0$, aplica-se na direção vertical uma força $\\vec{F}$, no centro da face superior do cubo, fazendo com que o objeto seja deslocado para cima.\n\n**Dados:**\n\n- massa específica da água: $1000\\ \\mathrm{kg/m^3}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- $a=0{,}5\\ \\mathrm{m}$; e\n- $b=0{,}2\\ \\mathrm{m}$.\n\nDesconsiderando o atrito entre o recipiente e a água e sabendo que a intensidade da força $\\vec{F}$ varia de forma que a altura da água no recipiente caia a uma taxa constante de $4\\ \\mathrm{mm/s}$, determine:\n\na) a massa específica do objeto, em $\\mathrm{kg/m^3}$;\n\nb) o volume do objeto cúbico submerso, em $t=5\\ \\mathrm{s}$; e\n\nc) o módulo da força $\\vec{F}$ no mesmo instante de tempo do item b).",
+  "gab": null
+ }
+]

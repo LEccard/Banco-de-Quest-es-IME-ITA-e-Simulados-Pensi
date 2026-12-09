@@ -1,0 +1,497 @@
+[
+ {
+  "id": "ime22-f16",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ime-2022/ime22-f16.png",
+  "st": "{{fig}}\n\nA figura mostra uma pequena esfera carregada, interligada por um cabo de comprimento $L$, inextensível e de massa desprezível, que gira em torno de um eixo vertical com velocidade angular $\\omega$. O movimento da esfera ocorre numa região submetida a um campo elétrico uniforme $\\vec{E}$, conforme indicado na figura.\n\n**Dados:**\n\n- massa da esfera: $m=50\\ \\mathrm{g}$;\n- carga elétrica da esfera: $q=-10\\ \\mathrm{C}$;\n- intensidade do campo elétrico: $|\\vec{E}|=0{,}07\\ \\mathrm{N/C}$;\n- velocidade angular do eixo: $\\omega=120\\ \\mathrm{rpm}$;\n- comprimento do cabo: $L=30\\ \\mathrm{cm}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$; e\n- $\\pi^2\\approx10$.\n\n**Observação:**\n\n- a espessura do eixo vertical é desprezível.\n\nO ângulo $\\theta$ formado entre o cabo e o eixo é aproximadamente:",
+  "alts": [
+   "$75^\\circ$",
+   "$60^\\circ$",
+   "$45^\\circ$",
+   "$30^\\circ$",
+   "$15^\\circ$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime22-f17",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ime-2022/ime22-f17.png",
+  "st": "{{fig}}\n\nConforme ilustrado na figura, uma fonte localizada na extremidade de um anteparo, que é reflexivo e tem a forma de uma semi-circunferência, emite raios luminosos de comprimento de onda constante, em fase, em todas as direções.\n\n**Observações:**\n\n- para cada ponto da semi-circunferência, considere apenas o efeito da interferência de uma única reflexão, como exemplificado na figura; e\n- considere que, na reflexão, o raio luminoso sofra uma inversão de fase.\n\nSabendo que a razão entre o raio da semi-circunferência e o comprimento de onda é $30$, o número $N$ de máximos locais de interferência que serão observados no anteparo é tal que:",
+  "alts": [
+   "$N<5$",
+   "$5\\le N<12$",
+   "$12\\le N<21$",
+   "$21\\le N<27$",
+   "$27\\le N$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime22-f18",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Uma fonte sonora A, que emite um som de frequência constante, e um observador B estão próximos um do outro e movem-se lentamente de acordo com as equações temporais no Plano $XY$ mostradas abaixo:\n\n$$X_A=\\cos(t)+\\log(1+t)$$\n\n$$Y_A=2t+3$$\n\n$$X_B=\\log(1+t)-\\mathrm{sen}(t)$$\n\n$$Y_B=2t-1$$\n\nConsiderando que a fonte sonora emita um som de frequência constante, a frequência percebida pelo observador, dentre as opções, é desprovida de efeito Doppler quando o instante $t$ for:",
+  "alts": [
+   "$0$",
+   "$\\pi/6$",
+   "$\\pi/2$",
+   "$3\\pi/4$",
+   "$\\pi$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime22-f19",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Refração, Dioptros e Prismas|Prismas",
+   "Refração, Dioptros e Prismas|Dispersão da Luz"
+  ],
+  "fig": "figuras/ime-2022/ime22-f19.png",
+  "st": "{{fig}}\n\nUm prisma possui um ângulo agudo $\\alpha$ e índice de refração variável de acordo com a expressão:\n\n$$n(\\lambda)=A+\\frac{B}{\\lambda^2}$$\n\nem que $A$ e $B$ são constantes e $\\lambda$ é o comprimento de onda.\n\nUma luz branca vinda do ar ($n_0=1$) incide sobre a face vertical do prisma e sofre dispersão cromática no seu interior, voltando para o ar ao sair do prisma. Tal luz, possui componentes espectrais no intervalo: $\\lambda_1\\le\\lambda\\le\\lambda_2$.\n\n**Consideração:**\n\n- os ângulos $\\theta_0$ e $\\alpha$ são tão pequenos que a aproximação $\\mathrm{sen}(x)\\cong x$ é válida, para $x=\\theta_0$ ou $x=\\alpha$.\n\nDiante do exposto, a maior abertura angular $\\Delta\\theta$ entre as componentes espectrais é aproximadamente:",
+  "alts": [
+   "$\\dfrac{\\alpha A(\\lambda_2^2-\\lambda_1^2)}{\\lambda_1\\lambda_2}$",
+   "$\\dfrac{\\theta_0A(\\lambda_2^2-\\lambda_1^2)}{\\lambda_1\\lambda_2}$",
+   "$\\dfrac{\\alpha B(\\lambda_2^2+\\lambda_1^2)}{(\\lambda_1\\lambda_2)^2}$",
+   "$\\dfrac{\\theta_0B(\\lambda_2^2-\\lambda_1^2)}{(\\lambda_1\\lambda_2)^2}$",
+   "$\\dfrac{\\alpha B(\\lambda_2^2-\\lambda_1^2)}{(\\lambda_1\\lambda_2)^2}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime22-f20",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": null,
+  "st": "| Gás | $v$ [m/s] |\n|---|---|\n| argônio | 319 |\n| criptônio | 221 |\n| hélio | 1007 |\n| hidrogênio | 1270 |\n| oxigênio | 326 |\n| xenônio | 178 |\n\nfonte: https://pages.mtu.edu/~suits/SpeedofSoundOther.html\n\nA tabela mostra a velocidade $v$ do som, a $20\\ ^\\circ\\mathrm{C}$ e $1\\ \\mathrm{atm}$, em seis gases diferentes. Quando um tubo aberto em uma das extremidades é enchido com oxigênio, a frequência do primeiro harmônico do som produzido pelo tubo é $163\\ \\mathrm{Hz}$. Quando o oxigênio é substituído por um dos cinco gases restantes, a frequência do quinto harmônico do som produzido pelo tubo é $2517{,}5\\ \\mathrm{Hz}$. Isso significa que o gás escolhido para o segundo experimento foi o:",
+  "alts": [
+   "argônio",
+   "criptônio",
+   "hélio",
+   "hidrogênio",
+   "xenônio"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime22-f21",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo",
+   "Relatividade Restrita|Equações de Lorentz"
+  ],
+  "fig": null,
+  "st": "Um aluno está em uma nave (referencial $S$) que viaja a uma velocidade $v$ relativa ao professor (referencial $S'$). Em $t=t'=0$ (tempo em cada um dos referenciais), a nave passa pelo professor e o aluno inicia uma prova de física. Em $t=\\tau$, um pulso de luz é emitido pelo aluno até o professor e é refletido de volta à nave, quando então a prova é encerrada. Sabendo que a velocidade da luz é $c$ e que $\\gamma=1/\\sqrt{1-v^2/c^2}$, a duração da prova no referencial do professor é:",
+  "alts": [
+   "$\\gamma\\tau/(1-v/c)$",
+   "$(1+v/c)\\gamma\\tau$",
+   "$\\gamma\\tau/(1+v/c)$",
+   "$\\gamma\\tau(1-v/c)/(1+v/c)$",
+   "$\\gamma\\tau(1+v/c)/(1-v/c)$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime22-f22",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Atrito",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ime-2022/ime22-f22.png",
+  "st": "{{fig}}\n\nUm bloco cúbico homogêneo de aresta $L$ parte do repouso em uma rampa de altura $h$. O bloco desliza sem atrito até que seu vértice P alcance a coordenada $x=0$ em uma superfície plana. Sabendo que o coeficiente de atrito cinético é $\\mu$ para $x\\ge0$, a coordenada $x_P$ do vértice P em que o bloco estaciona, considerando que $x_P\\ge L$, é:",
+  "alts": [
+   "$\\dfrac{h}{\\mu}+\\dfrac{L}{2}$",
+   "$\\dfrac{h}{\\mu}-\\dfrac{L}{2}$",
+   "$\\sqrt{\\dfrac{hL}{\\mu}}+\\dfrac{L}{2}$",
+   "$\\sqrt{\\dfrac{2hL}{\\mu}}$",
+   "$\\dfrac{h}{\\mu}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime22-f23",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ime-2022/ime22-f23.png",
+  "st": "{{fig}}\n\nO sistema da figura acima é composto por duas barras articuladas $B_1$ e $B_2$, uma roldana R e um fio inextensível, todos de massa desprezível, e dois objetos carregados eletricamente $O_1$ e $O_2$. $O_1$ e $O_2$ estão fixados cada um a uma extremidade livre do fio e também à extremidade livre de $B_1$ e $B_2$, respectivamente. O sistema encontra-se em equilíbrio e está estático na posição mostrada na figura.\n\n**Dados:**\n\n- comprimento total do fio $=31\\ \\mathrm{m}$;\n- massa de $O_1=4\\ \\mathrm{kg}$;\n- massa de $O_2=12\\ \\mathrm{kg}$; e\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Considerações:**\n\n- os objetos $O_1$ e $O_2$ estão carregados eletricamente com cargas opostas;\n- as dimensões de $O_1$, $O_2$ e da roldana são desprezíveis; e\n- $B_1$ e $B_2$ estão paralelas ao eixo horizontal.\n\nDiante do exposto, o módulo da força elétrica entre os objetos $O_1$ e $O_2$, em $\\mathrm{N}$, é aproximadamente:",
+  "alts": [
+   "$18$",
+   "$20$",
+   "$23$",
+   "$26$",
+   "$30$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime22-f24",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": null,
+  "st": "Você está desenvolvendo um sistema embarcado autônomo para desinfecção de ambientes. O sistema é composto por um carrinho elétrico com uma lâmpada e uma bateria. Para que o processo de desinfecção funcione apropriadamente, o sistema deverá deslocar-se com velocidade constante por um piso rugoso.\n\n**Dados:**\n\n- massa do carrinho: $6\\ \\mathrm{kg}$;\n- massa da bateria: $4\\ \\mathrm{kg}$;\n- tensão da bateria: $24\\ \\mathrm{V}$;\n- massa da lâmpada: $2\\ \\mathrm{kg}$;\n- coeficiente de atrito cinético: $0{,}2$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- velocidade do sistema: $0{,}5\\ \\mathrm{m/s}$; e\n- potência da lâmpada: $96\\ \\mathrm{W}$.\n\n**Considerações:**\n\n- as perdas do motor do carrinho são desprezíveis; e\n- a energia da bateria necessária para fazer o carrinho chegar a velocidade de funcionamento do sistema é desprezível.\n\nSabendo que a bateria fornece energia para o carrinho e para a lâmpada e que, para a perfeita desinfecção da sala, o sistema deve trabalhar durante $90$ minutos, a mínima capacidade da bateria do sistema, em $\\mathrm{mAh}$, é:",
+  "alts": [
+   "$6370$",
+   "$6375$",
+   "$6500$",
+   "$6625$",
+   "$6750$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime22-f25",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2022/ime22-f25.png",
+  "st": "{{fig}}\n\nAs Figuras 1 e 2 apresentam, respectivamente, as formas de onda da tensão $V_{carga}(t)$ e da corrente $i_{carga}(t)$ sobre o dispositivo eletrônico hipotético da Figura 3. Para o instante de tempo $t=3\\ \\mathrm{s}$, a potência fornecida ao circuito pela fonte de tensão ($V_F$), em $\\mathrm{W}$, é:",
+  "alts": [
+   "$-45$",
+   "$45$",
+   "$-57$",
+   "$57$",
+   "$60$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime22-f26",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ime-2022/ime22-f26.png",
+  "st": "{{fig}}\n\nUm objeto de formato cúbico, com aresta de comprimento $L$ e de massa específica $\\mu_{obj}$, encontra-se apoiado no fundo do mar, devendo ser içado por meio de um balão de borracha de massa $m_b$, que apresenta volume interno $V$ de ar ajustável. A figura ilustra a situação descrita, com o centro do balão posicionado a $10\\ \\mathrm{m}$ de profundidade. O volume $V$ do balão, em $\\mathrm{m^3}$, relaciona-se com a diferença de pressão $\\Delta p$, em $\\mathrm{atm}$, entre a pressão interna e a externa do balão pela seguinte equação:\n\n$$\\Delta p=1{,}4V^2-1{,}2V+1{,}8$$\n\npara $1\\le V\\le3$.\n\n**Dados:**\n\n- massa do balão: $m_b=50\\ \\mathrm{kg}$;\n- massa do cabo: $m_c=100\\ \\mathrm{kg}$;\n- comprimento da aresta do objeto cúbico: $L=1\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- massa específica do objeto: $\\mu_{obj}=2850\\ \\mathrm{kg/m^3}$;\n- massa específica da água: $\\mu_{agua}=1000\\ \\mathrm{kg/m^3}$; e\n- $1\\ \\mathrm{atm}=10^5\\ \\mathrm{Pa}$.\n\n**Observações:**\n\n- o ar acima da superfície da água encontra-se a $1\\ \\mathrm{atm}$ de pressão;\n- desconsidere o volume do cabo e a massa do ar internamente ao balão; e\n- para efeito do cálculo da pressão hidrostática sobre o balão, considere que todo o volume $V$ esteja posicionado na mesma profundidade de seu centro.\n\nA pressão interna mínima do balão, em $\\mathrm{atm}$, a partir da qual será iniciado o movimento do objeto é:",
+  "alts": [
+   "$3{,}0$",
+   "$4{,}2$",
+   "$5{,}5$",
+   "$7{,}0$",
+   "$8{,}5$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime22-f27",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ime-2022/ime22-f27.png",
+  "st": "{{fig}}\n\nEm um experimento, dois objetos de massas $m_1$ e $m_2$ partem, respectivamente, das posições $0$ e $30\\ \\mathrm{m}$ do mesmo eixo horizontal. Suas velocidades são programadas de acordo com os gráficos lineares mostrados nas Figuras 1 e 2, até que, na iminência de colisão perfeitamente inelástica entre elas, o sistema de controle das velocidades é desativado, mantendo-se a inércia de seus movimentos.\n\nA razão $m_2/m_1$ para que, após a colisão, os objetos retornem unidos à posição $0$ e com velocidade constante de módulo $2$ é:",
+  "alts": [
+   "$1/7$",
+   "$1/5$",
+   "$1/3$",
+   "$3/7$",
+   "$3/5$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime22-f28",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Um engenheiro recebe a tarefa de elaborar um anteprojeto para estabelecer alguns parâmetros de desempenho referentes a uma usina termelétrica a carvão que será empregada em situações emergenciais. Esta usina trabalhará segundo um ciclo termodinâmico e, em seu estudo, o engenheiro estabelece as afirmativas abaixo:\n\n**Afirmativa I:** Se a temperatura da fonte fria for de $300\\ \\mathrm{K}$ e se o ciclo apresentar rendimento real correspondente a $75\\%$ do rendimento do Ciclo de Carnot associado, então a temperatura da fonte quente será de $750\\ \\mathrm{K}$, para as condições de projeto.\n\n**Afirmativa II:** A taxa de transferência de calor para a fonte fria nas condições de projeto será de $55/3\\ \\mathrm{MW}$.\n\n**Afirmativa III:** Nas condições de projeto, o consumo de carvão necessário para garantir o funcionamento ininterrupto da usina durante uma semana será de $560$ toneladas.\n\n**Condições de projeto:**\n\n- rendimento do ciclo: $45\\%$;\n- calor de combustão do carvão: $36\\ \\mathrm{kJ/g}$; e\n- potência disponibilizada pela usina: $15\\ \\mathrm{MW}$.\n\nDiante do exposto, está(ão) correta(s) a(s) afirmativa(s):",
+  "alts": [
+   "I, apenas.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime22-f29",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Um planeta $P_1$ foi arremessado de sua órbita original $O_1$ ao redor de sua estrela $S_1$ no Sistema Solar 1 e desde então vaga pelo Universo com velocidade constante $v_1$. Em um determinado momento, ao passar pelo Sistema Solar 2, $P_1$ se choca frontalmente com um planeta $P_2$, que se encontra no afélio de sua órbita $O_2$ em torno de sua única estrela, $S_2$. O choque entre os dois planetas é perfeitamente inelástico e resulta na criação de um novo planeta $P_3$.\n\n**Dados:**\n\n- módulo da velocidade tangencial de $P_2$ no afélio de $O_2$: $v_2$;\n- módulo da velocidade de $P_1$: $v_1=3v_2$;\n- massa de $P_1=10^{-8}\\times$ massa da estrela $S_2$; e\n- massa de $P_2=$ massa de $P_1$.\n\nSobre a órbita $O_3$ de $P_3$ em torno de $S_2$, é verdadeiro afirmar que:",
+  "alts": [
+   "o período de sua órbita $O_3$ é igual ao da órbita $O_2$ de $P_2$.",
+   "o período de sua órbita $O_3$ é maior que o da órbita $O_2$ de $P_2$.",
+   "o período de sua órbita $O_3$ é menor que o da órbita $O_2$ de $P_2$.",
+   "não haverá órbita $O_3$, pois o planeta $P_3$ irá de encontro à estrela $S_2$.",
+   "não haverá órbita $O_3$, pois o planeta $P_3$ escapará de sua órbita em torno de $S_2$."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime22-f30",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ime-2022/ime22-f30.png",
+  "st": "{{fig}}\n\nUm feixe de elétrons penetra em uma região, dividida em camadas espaçadas de acordo com as dimensões mostradas na figura, que está sujeita a um campo magnético heterogêneo. Em cada camada, a direção e o sentido do campo magnético mudam (vide figura), mas seu módulo será sempre constante. Note que na figura existem áreas desprovidas de campo magnético. Sabendo que, após passar pela primeira camada, o feixe descreve um arco de $1/8$ de circunferência, ele sairá na camada 10 no ponto:",
+  "alts": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "V"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime22-d01",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ime-2022/ime22-d01.png",
+  "st": "{{fig}}\n\nO submarino, mostrado na Figura 1, está com os tanques de lastro vazios de água e, nestas condições, possui massa específica $\\mu_s=0{,}92\\ \\mathrm{g/cm^3}$, quando está sem tripulação e suprimentos.\n\nNa Figura 2, ilustra-se um dos dois tanques cilíndricos de lastro idênticos, que podem ser preenchidos com água do mar. Os êmbolos são acionados por motores elétricos, sendo movimentados entre os batentes, de modo a regular o volume de água do mar nesses tanques. Considere que o tanque de lastro esteja sem água com o êmbolo na posição 2 e com $59{,}5\\ \\mathrm{m^3}$ de água do mar com o êmbolo na posição 1, quando estiver cheio.\n\n**Dados:**\n\n- massa específica da água do mar: $\\mu_a=1{,}03\\ \\mathrm{g/cm^3}$;\n- volume do submarino: $V_s=840\\ \\mathrm{m^3}$; e\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Observação:**\n\n- os fluxos de água nos dutos dos tanques de lastro não interferem no movimento do submarino.\n\nAdmitindo que, em determinada missão, embarcaram tripulantes e suprimentos, perfazendo uma massa de $5880\\ \\mathrm{kg}$, determine:\n\na) a porcentagem do volume do submarino que ficará submersa após o embarque, supondo os tanques de lastro com os êmbolos na posição 2;\n\nb) a massa total de água do mar, em $\\mathrm{kg}$, que deverá ser introduzida nos tanques de lastro para que ocorra a completa submersão do submarino;\n\nc) os máximos módulos das acelerações verticais, em $\\mathrm{m/s^2}$, para emergir e para submergir o submarino, desconsiderando a força de resistência da água do mar e estando o submarino estabilizado em determinada profundidade.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d02",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Velocidade/Aceleração Máxima",
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ime-2022/ime22-d02.png",
+  "st": "{{fig}}\n\nNa figura, encontra-se ilustrado um experimento, em que o canhão preso ao bloco efetua um movimento harmônico simples (MHS) na região sujeita ao campo magnético constante, disparando horizontalmente e continuamente um feixe de elétrons. Nele, observou-se que, nos momentos em que o bloco está com a maior energia cinética, ora os elétrons colidem ortogonalmente contra o anteparo, ora colidem frontalmente contra a traseira do canhão, após tangenciarem o anteparo.\n\n**Dados:**\n\n- velocidade relativa de disparo do feixe de elétrons em relação ao canhão: $v$;\n- constante elástica da mola: $k$;\n- massa do conjunto bloco + canhão: $M$;\n- carga do elétron: $-e$;\n- massa do elétron: $m_e$;\n- distância entre o canhão e o anteparo: $d$.\n\nDetermine:\n\na) a amplitude de oscilação do bloco para que o experimento seja viável, em função de $v$, $M$ e $k$;\n\nb) o ângulo de impacto entre o anteparo e os elétrons disparados quando o bloco estiver com velocidade nula;\n\nc) a densidade de fluxo magnético do campo $\\vec{B}$, para que o experimento seja viável, em função de $e$, $m_e$, $v$ e $d$;\n\nd) os possíveis valores de $d$ em relação a $v$, $M$ e $k$ impostos pelo tempo de viagem dos elétrons até o choque frontal com a traseira do canhão.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d03",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2022/ime22-d03.png",
+  "st": "{{fig}}\n\nConsidere um meio hipotético onde os corpos $C_A$, $C_B$ e $C_C$, todos de massa $m$, estão fixados no espaço conforme mostra a Figura 1 e, inicialmente, carregados eletricamente com cargas $Q_A=+5\\ \\mathrm{C}$; $Q_B=-5\\ \\mathrm{C}$; e $Q_C=+30\\ \\mathrm{C}$, respectivamente. O corpo $C_B$ está na extremidade de uma barra feita com material isolante. Um dispositivo eletrônico controla a quantidade de cargas elétricas positivas em $C_A$, por meio de injeção de corrente no corpo.\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$; e\n- massa dos corpos: $m=0{,}2\\ \\mathrm{kg}$.\n\n**Considerações:**\n\n- o fluxo positivo de corrente do gráfico da Figura 2 indica que cargas positivas são injetadas em $C_A$; e\n- a mola tem por objetivo manter a barra sempre na posição vertical.\n\nDiante do exposto, determine:\n\na) a constante eletrostática do meio, sabendo que nas condições iniciais, a força de compressão na barra é $4\\ \\mathrm{N}$.\n\nConsidere agora que o dispositivo eletrônico comece a operar, injetando corrente no corpo $C_A$ (conforme gráfico da Figura 2) até que a tração na barra seja $0$ (zero). Para as novas condições de funcionamento, determine:\n\nb) o novo valor da carga $Q_A$; e\n\nc) o tempo necessário para o sistema chegar a este novo ponto de operação.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d04",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Calorimetria|Fourier"
+  ],
+  "fig": null,
+  "st": "O interior de um refrigerador hospitalar para armazenagem de medicamentos deve ser continuamente mantido a uma temperatura de $2\\ ^\\circ\\mathrm{C}$. Este equipamento possui três portas envidraçadas para acesso aos fármacos, sendo por isso afetado pelo calor ambiente. Além disso, estima-se que os outros ganhos térmicos pelas demais superfícies são equivalentes a $20\\%$ daquele associado ao total das três portas.\n\nA superintendência do hospital contratou uma empresa para elaborar o projeto de um sistema alternativo de fornecimento de energia elétrica, em caso de interrupção do serviço pela concessionária local. Após estudo, o técnico responsável pelo projeto afirmou que:\n\n*\"A potência de acionamento do refrigerador hospitalar é suprida com folga por um motor térmico operando em um ciclo termodinâmico que possui as seguintes características: o motor recebe energia de uma fonte, cuja temperatura é 327 °C, e rejeita energia para outras duas fontes. Uma dessas fontes se encontra à temperatura externa ao refrigerador e recebe 450 W, enquanto a outra deve estar a uma temperatura de 127 °C, recebendo 300 W.\"*\n\n**Dados:**\n\n- condutividade térmica do vidro: $0{,}85\\ \\mathrm{W\\cdot(m\\cdot{}^\\circ C)^{-1}}$;\n- espessura do vidro: $25\\ \\mathrm{mm}$;\n- temperatura do ambiente externo ao refrigerador: $27\\ ^\\circ\\mathrm{C}$;\n- coeficiente de desempenho do refrigerador: $\\frac{3}{11}$ do máximo admissível do ciclo de Carnot associado; e\n- dimensões de cada porta de vidro: $2\\ \\mathrm{m}$ (altura) $\\times$ $50\\ \\mathrm{cm}$ (largura).\n\nA partir de uma análise termodinâmica da situação, explique, de forma justificada, se a afirmação do técnico é correta.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d05",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Força Elástica",
+   "Treliças|Estrutura"
+  ],
+  "fig": "figuras/ime-2022/ime22-d05.png",
+  "st": "{{fig}}\n\nA ponte acima é escorada por quatro apoios verticais (A, B, E e F) e por dois engates (C e D), que permitem a transmissão de esforços verticais e horizontais. Um veículo de $100\\ \\mathrm{kN}$ atravessa essa ponte de peso linear constante de $10\\ \\mathrm{kN/m}$. Se nos apoios B e E são instaladas molas elásticas com $k=9000\\ \\mathrm{kN/m}$, calcule a máxima contração que surge nas molas, enquanto o veículo atravessa o trecho central CD da ponte.\n\n**Observações:**\n\n- o veículo é um objeto pontual;\n- desconsidere eventuais forças horizontais que surjam na ponte; e\n- considere que as deformações das molas sejam muito menores do que o comprimento da ponte.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d06",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ime-2022/ime22-d06.png",
+  "st": "{{fig}}\n\nNo espelho de Lloyd, observa-se em um anteparo a interferência entre a luz que vai da fonte puntiforme F a um ponto P do anteparo e a luz que vai de F a P, após ser refletida num espelho plano. A distância de F ao espelho é $d$ e de F ao anteparo é $D$.\n\n**Dados:**\n\n- comprimento de onda da luz: $\\lambda$; e\n- $D\\gg d$.\n\n**Consideração:**\n\n- $(1+u)^\\alpha\\approx1+\\alpha u$, se $|u|\\ll1$ (se necessário).\n\nDiante do exposto, determine o menor valor de $y$, indicado na figura, para que no ponto P haja um máximo de interferência construtiva.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d07",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2022/ime22-d07.png",
+  "st": "{{fig}}\n\nUm objeto $O_1$, preso por um fio ideal, é solto do ponto B. Ao atingir o ponto C, ele se choca de forma totalmente inelástica, colando no objeto $O_2$, conforme ilustrado na figura.\n\nApós o choque, o fio encontra o ponto D, que passa a ser o novo centro do movimento pendular do conjunto $O_1+O_2$.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- massa de $O_1=m_1$; e\n- massa de $O_2=m_2$.\n\n**Observações:**\n\n- considere que os objetos são partículas; e\n- desprezar os atritos e a resistência do ar.\n\nDiante do exposto, determine:\n\na) a distância $y_o$ mínima indicada na figura, em função de $d$, $m_1$, $m_2$ e $g$, de modo que o conjunto consiga atingir o ponto E;\n\nb) a velocidade do conjunto $O_1+O_2$ no ponto E, nas condições do item a; e\n\nc) a tração do fio no ponto C, imediatamente após o choque, nas condições do item a.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d08",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Cinemática escalar|Transmissão de Movimento",
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ime-2022/ime22-d08.png",
+  "st": "{{fig}}\n\nSeja o sistema composto por polias P1, P2 e P3, uma roda R1, uma corda inextensível C, um cubo B, um laser L e uma câmera fotográfica CF, dispostos conforme a figura acima. Nesse sistema, a face inferior do cubo B é reflexiva e pode ser considerada um espelho plano ideal. Tanto as polias quanto a roda estão fixadas em suas posições, de tal modo que podem girar livremente no plano que contém seus centros e a corda C. As polias P1 e P2 estão ligadas por uma correia, que corre sem deslizar, e a polia P2 e a roda R1 são concêntricas. A câmera fotográfica CF registra fotos do anteparo, a uma taxa de cinco fotos por segundo. Sabe-se que a velocidade angular da polia P1 só pode assumir valores inteiros de 1 até 10 rad/s, e que a primeira foto mostra um ponto luminoso.\n\n**Dados:**\n\n- raio de P1: $40\\ \\mathrm{cm}$;\n- raio de P2: $3{,}14\\ \\mathrm{cm}$;\n- raio de P3: desprezível;\n- raio de R1: $90\\ \\mathrm{cm}$;\n- comprimento de C: $9\\ \\mathrm{m}$;\n- aresta do cubo B: $10\\ \\mathrm{cm}$;\n- $\\mathrm{tg}(42^\\circ)=0{,}90$;\n- $\\pi=3{,}14$; e\n- $\\pi^2=10$.\n\nDetermine quais valores de velocidade angular da polia P1, em $\\mathrm{rad/s}$, farão com que todas as fotos tiradas pela câmara sejam iguais.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d09",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Delta Estrela"
+  ],
+  "fig": "figuras/ime-2022/ime22-d09.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um circuito composto por três baterias de $10\\ \\mathrm{V}$, seis resistores idênticos $R$ e três chaves S.\n\nAo fechar as três chaves simultaneamente, após $20$ segundos, o circuito consome $20\\ \\mathrm{kJ}$ de energia.\n\nConsiderando sempre a topologia do circuito original para cada pedido, determine:\n\na) o valor da resistência de cada resistor $R$, em $\\Omega$;\n\nb) a potência dissipada no circuito, em $\\mathrm{W}$, se 01 (uma) das baterias tiver seus terminais curto-circuitados; e\n\nc) a potência dissipada no circuito, em $\\mathrm{W}$, se os três resistores da região tracejada do circuito tiverem seus terminais abertos.",
+  "gab": null
+ },
+ {
+  "id": "ime22-d10",
+  "prova": "IME",
+  "ano": "2021/2022",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Relatividade Restrita|Doppler Relativístico",
+   "Relatividade Restrita|Composição de Velocidades"
+  ],
+  "fig": "figuras/ime-2022/ime22-d10.png",
+  "st": "{{fig}}\n\nUm sistema planetário hipotético é composto por uma estrela (S1) e dois planetas com órbitas elípticas de excentricidade tão pequenas que são aproximadas por circunferências no mesmo plano. Seus sentidos de translação são opostos, tal que o Planeta 1 (P1) orbita no sentido horário, enquanto o Planeta 2 (P2) no sentido anti-horário.\n\nP2 possui partículas de óxido de ferro em suspensão na sua atmosfera. Essas partículas absorvem a luz de S1 e irradiam uma luz colorida, cujos fótons possuem energia $E$. O povo de P1 é bastante desenvolvido tecnologicamente e decide lançar uma espaçonave, tangencialmente à sua própria órbita, para visitar P2. Para isso, de forma que chegue ao ponto futuro de P2, mantém uma trajetória retilínea, conforme mostra a figura.\n\n**Dados:**\n\n- Planeta 1: distância orbital $R_1$; velocidade orbital escalar $v_1=60\\sqrt{2}\\ \\mathrm{km/s}$;\n- Planeta 2: distância orbital $R_2=2\\times R_1$;\n- energia dos fótons: $E=3{,}125\\times10^{-19}\\ \\mathrm{J}$;\n- espaçonave: gera uma aceleração, a partir de $P_1$, de $a_e=180\\sqrt{2}\\ \\mathrm{m/s^2}$, durante $6{,}4$ horas. Depois disso, mantém velocidade constante até se aproximar de P2;\n- velocidade da luz no vácuo: $c=3\\times10^5\\ \\mathrm{km/s}$; e\n- constante de Planck: $h=6{,}63\\times10^{-34}\\ \\mathrm{J\\cdot s}$.\n\nDiante do exposto, determine:\n\na) a velocidade orbital escalar de P2 ($v_2$), em $\\mathrm{km/s}$;\n\nb) a cor da luz emitida por P2, observada de P1, quando ambos os planetas estiverem alinhados com S1 (use a tabela e desconsidere a possibilidade de eclipse); e\n\nc) a cor da luz de P2, observada da espaçonave, quando estiver próxima de P2.",
+  "gab": null
+ }
+]

@@ -86,6 +86,7 @@ button.tag:hover{border-color:var(--pen);color:var(--pen-ink)}
 .fig{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:12px 0;max-width:560px}
 .fig img{display:block;max-width:100%;height:auto;margin:0 auto}
 .st ul{margin:0 0 10px;padding-left:22px}
+.st .tw{overflow-x:auto;margin:0 0 10px}.st table{border-collapse:collapse;font-size:.95em}.st th,.st td{border:1px solid var(--line,#ccc);padding:4px 10px;text-align:center}.st th{font-weight:600}
 .st li{margin:2px 0}
 .gab.pend{color:var(--mute);border-left-color:var(--line)}
 .gab{margin-top:10px;font-size:15px;border-left:3px solid var(--pen);padding:4px 12px;background:var(--panel)}
@@ -162,7 +163,8 @@ const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|
 const figHtml=q=>q.fig?'<div class="fig"><img src="'+esc(q.fig)+'" alt="Figura da questão '+esc(q.n)+'" loading="lazy"></div>':'';
 const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';if(p==='{{fig}}')return q?figHtml(q):'';
  const h=p.match(/^###\s+(.*)$/);if(h)return '<h4>'+inl(h[1])+'</h4>';
- const ls=p.split('\n');if(ls.every(l=>/^- /.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
+ const ls=p.split('\n');if(ls.length>1&&ls.every(l=>/^\|/.test(l))){const cells=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());const body=ls.filter((l,i)=>i!==1);return '<div class="tw"><table>'+body.map((l,i)=>'<tr>'+cells(l).map(c=>i?'<td>'+inl(c)+'</td>':'<th>'+inl(c)+'</th>').join('')+'</tr>').join('')+'</table></div>'}
+ if(ls.every(l=>/^- /.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
  return '<p>'+inl(p.replace(/\n/g,' '))+'</p>'}).join('');
 let S={prova:null,tipo:null,ano:null,tops:[],openF:[],q:''};
 try{Object.assign(S,JSON.parse(localStorage.getItem('bq-v4')||'{}'))}catch(e){}
