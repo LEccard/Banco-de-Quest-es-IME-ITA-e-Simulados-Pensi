@@ -106,6 +106,7 @@ button.tag:hover{border-color:var(--pen);color:var(--pen-ink)}
 .lbtn b{background:var(--pen);color:#15171a;border-radius:999px;padding:0 8px;font-size:13px;min-width:24px;text-align:center}
 .btn.inl{border-color:var(--pen);background:color-mix(in srgb,var(--pen) 18%,var(--bg))}
 .fab{position:fixed;right:20px;bottom:20px;z-index:5;box-shadow:0 4px 14px rgb(0 0 0/.18);background:var(--bg)}
+.more{text-align:center;padding:18px 0}
 .lv{max-width:980px;margin:0 auto;padding:24px max(5vw,16px) 40px}
 .lv .bar h2{margin:0;font-size:24px}
 .lv .q .num{font-size:22px}
@@ -231,8 +232,8 @@ function render(){
  $('#chips').innerHTML=S.tops.map(t=>'<button type="button" class="chip" data-a="rmtop" data-v="'+esc(t)+'" title="Tirar do filtro">'+esc(t)+' ×</button>').join('')+(S.tops.length>1?'<button type="button" class="clear" data-a="clrtop">Limpar assuntos</button>':'');
  const r=Q.filter(match);
  $('#count').textContent=r.length+(r.length===1?' questão':' questões')+(S.tops.length?' em '+S.tops.length+(S.tops.length===1?' tópico':' tópicos')+(S.tops.length>1?(S.modo==='e'?' (todos juntos)':' (pelo menos um)'):''):'');
- $('#list').innerHTML=r.length?r.map(card).join(''):'<div class="empty">Nenhuma questão com esses filtros. <button class="clear" type="button" data-a="reset">Limpar filtros</button></div>';
- if(window.renderMathInElement)renderMathInElement($('#list'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+ RES=r;SHOWN=0;$('#list').innerHTML=r.length?'':'<div class="empty">Nenhuma questão com esses filtros. <button class="clear" type="button" data-a="reset">Limpar filtros</button></div>';
+ more();
  save();
 }
 function renderL(){const n=LISTA.length;$('#lcount').textContent=n;$('#fcount').textContent=n;$('#fab').hidden=!n||!$('#lv').hidden;if($('#lv').hidden)return;
@@ -243,7 +244,16 @@ function renderL(){const n=LISTA.length;$('#lcount').textContent=n;$('#fcount').
   +(n?'<div class="lv-end"><button class="btn pri" type="button" data-a="lcopy">Copiar lista</button><button class="btn dng" type="button" data-a="lclr">Limpar lista</button></div>':'');
  if(window.renderMathInElement)renderMathInElement($('#lv'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});}
 function view(){const l=location.hash==='#lista';$('#lv').hidden=!l;$('main.wrap').hidden=l;renderL();}
-function setL(a){LISTA=a;saveL();renderL();if(!$('#lv').hidden)return;render()}
+// Mostra as questões aos poucos: PAGE de cada vez, e o resto ao rolar a página (rápido mesmo com milhares de questões)
+const PAGE=30;let RES=[],SHOWN=0;
+const KX={delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false};
+function more(){const L0=$('#list'),old=L0.querySelector('.more');if(old)old.remove();if(SHOWN>=RES.length)return;
+ const d=document.createElement('div');d.innerHTML=RES.slice(SHOWN,SHOWN+PAGE).map(card).join('');SHOWN=Math.min(SHOWN+PAGE,RES.length);
+ if(window.renderMathInElement)renderMathInElement(d,KX);L0.append(...d.childNodes);
+ if(SHOWN<RES.length){const m=document.createElement('div');m.className='more';m.innerHTML='<button class="btn" type="button" data-a="more">Mostrar mais ('+(RES.length-SHOWN)+' restantes)</button>';L0.append(m);IO&&IO.observe(m)}}
+const IO=window.IntersectionObserver?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){IO.unobserve(e.target);more()}}),{rootMargin:'1200px'}):null;
+function refreshAdd(){document.querySelectorAll('#list article.q').forEach(a=>{const q=Q.find(x=>x.id===a.id),b=a.querySelector('[data-a=ladd],[data-a=ldel]');if(q&&b)b.outerHTML=addBtn(q)})}
+function setL(a){LISTA=a;saveL();renderL();if(!$('#lv').hidden)return;refreshAdd()}
 function showDlg(t,p,html){$('#d-t').textContent=t;$('#d-p').textContent=p;$('#d-b').innerHTML=html;const d=$('#dlg');if(d.showModal)d.showModal();else d.setAttribute('open','');const ta=d.querySelector('textarea');if(ta)ta.select()}
 async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){showDlg('Copie o texto','A área de transferência foi bloqueada aqui. Selecione e copie (Ctrl+C).','<textarea readonly>'+esc(t)+'</textarea>')}}
 const pngBlob=src=>fetch(src).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>b.type==='image/png'?b:new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);c.toBlob(x=>x?ok(x):no(),'image/png')};i.onerror=no;i.src=URL.createObjectURL(b)}));
@@ -257,6 +267,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(a==='clrtop'){S.tops=[];render()}
  else if(a==='addtop'){if(!S.tops.includes(v))S.tops=[...S.tops,v];const F=TAX.find(F=>F.topicos.some(T=>T.nome===v));if(F&&!S.openF.includes(F.frente))S.openF=[...S.openF,F.frente];render();window.scrollTo({top:0})}
  else if(a==='reset')reset();
+ else if(a==='more')more();
  else if(a==='lista'){location.hash='lista';window.scrollTo({top:0})}
  else if(a==='voltar'){location.hash=''}
  else if(a==='ladd'){if(!LISTA.includes(q.id))setL([...LISTA,q.id]);toast('Adicionada como questão '+LISTA.length+' da lista')}
