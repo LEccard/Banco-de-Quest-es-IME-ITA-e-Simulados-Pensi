@@ -187,17 +187,17 @@ let S={prova:null,tipo:null,ano:null,tops:[],openF:[],q:'',modo:'ou'};
 try{Object.assign(S,JSON.parse(localStorage.getItem('bq-v4')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('bq-v4',JSON.stringify(S))}catch(e){}};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2200)};
-const FIGMD='![](COLE-A-FIGURA-AQUI){width=68%}';
-const toMd=q=>{const m=q.st.includes('{{fig}}');let o=q.st.replace('{{fig}}',q.fig?FIGMD:'').replace(/\n{3,}/g,'\n\n')+'\n\n';if(q.fig&&!m)o+=FIGMD+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';return o.trim()+'\n'};
+const FIGW='{width=33%}';
+const absFig=q=>new URL(q.fig,location.href).href;
+const toMd=q=>{const FIGMD=q.fig?'![]('+absFig(q)+')'+FIGW:'';const m=q.st.includes('{{fig}}');let o=q.st.replace('{{fig}}',FIGMD).replace(/\n{3,}/g,'\n\n')+'\n\n';if(q.fig&&!m)o+=FIGMD+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';return o.trim()+'\n'};
 const resMd=q=>q.res.trim()+'\n';
 const OPEN=new Set();
 let LISTA=[];try{LISTA=JSON.parse(localStorage.getItem('bq-lista')||'[]')}catch(e){}
 const saveL=()=>{try{localStorage.setItem('bq-lista',JSON.stringify(LISTA))}catch(e){}};
-const fonteOf=q=>q.prova==='Pensi'?'Simulado Pensi '+q.ano+(q.ciclo?' '+q.ciclo:''):q.prova+' '+q.ano;
+const fonteOf=q=>q.prova==='Pensi'?'':q.prova+' '+q.ano;
 const attr=s=>String(s==null?'':s).replace(/"/g,"'").replace(/\n+/g,' ');
-const absFig=q=>new URL(q.fig,location.href).href;
 const listMd=()=>LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';const disc=tipoOf(q)==='Discursiva';
- const fm='![]('+absFig(q)+'){width=68%}';const m=q.st.includes('{{fig}}');
+ const fm='![]('+absFig(q)+')'+FIGW;const m=q.st.includes('{{fig}}');
  let b=(q.fig?q.st.replace('{{fig}}',fm):q.st.replace('{{fig}}',''));if(q.fig&&!m)b+='\n\n'+fm;
  b=b.replace(/(^|\n)([a-h])\) /g,'$1**$2)** ').replace(/\n{3,}/g,'\n\n').trim();
  if(q.alts)b+='\n\n'+q.alts.map((a,j)=>'- ['+(j===q.g?'x':' ')+'] '+a).join('\n');
@@ -211,7 +211,7 @@ const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const val
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const addBtn=q=>{const k=LISTA.indexOf(q.id);return k<0?'<button class="btn" type="button" data-a="ladd" data-id="'+esc(q.id)+'">+ Adicionar à lista</button>':'<button class="btn inl" type="button" data-a="ldel" data-id="'+esc(q.id)+'" title="Tirar da lista">✓ Questão '+(k+1)+' da lista · Tirar</button>'};
 const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
- +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(q.fig?'<button class="btn" type="button" data-a="img" data-id="'+esc(q.id)+'">Copiar imagem</button>':'')+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
+ +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
 function render(){
  seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)),PN);seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.filter(q=>!S.prova||q.prova===S.prova).map(q=>q.ano))].sort().reverse());
