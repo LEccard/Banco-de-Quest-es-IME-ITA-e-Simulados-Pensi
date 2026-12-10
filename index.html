@@ -169,7 +169,9 @@ dialog textarea{width:100%;height:240px;font:13px/1.5 ui-monospace,Menlo,monospa
 <script>
 {
 // Dados: data/assuntos.json (lista de assuntos), data/provas.json (lista de arquivos), data/<prova>.json (questões)
-const ORD=['IME','ITA','Pensi'],L=['A','B','C','D','E'],PN={Pensi:'Simulados Pensi'};
+// Provas na ordem dos botões. Só aparecem as que já têm questões em data/. Para uma prova nova, use o nome exato daqui no campo "prova".
+const ORD=['IME','ITA','AFA','EFOMM','EN','EsPCEx','Pensi'],L=['A','B','C','D','E'],PN={Pensi:'Simulados Pensi'};
+const MK=['prova','tipo','ano','ciclo'];
 const cicloN=c=>parseInt(String(c).replace(/\D+/g,''))||0;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -183,8 +185,10 @@ const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';if(p==
  const ls=p.split('\n');if(ls.length>1&&ls.every(l=>/^\|/.test(l))){const cells=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());const body=ls.filter((l,i)=>i!==1);return '<div class="tw"><table>'+body.map((l,i)=>'<tr>'+cells(l).map(c=>i?'<td>'+inl(c)+'</td>':'<th>'+inl(c)+'</th>').join('')+'</tr>').join('')+'</table></div>'}
  if(ls.every(l=>/^- /.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
  return '<p>'+inl(p.replace(/\n/g,' '))+'</p>'}).join('');
-let S={prova:null,tipo:null,ano:null,tops:[],openF:[],q:'',modo:'ou'};
+let S={prova:[],tipo:[],ano:[],ciclo:[],tops:[],openF:[],q:'',modo:'ou'};
 try{Object.assign(S,JSON.parse(localStorage.getItem('bq-v4')||'{}'))}catch(e){}
+MK.forEach(k=>{if(!Array.isArray(S[k]))S[k]=S[k]?[S[k]]:[]});
+const has=(k,v)=>!S[k].length||S[k].includes(v);
 const save=()=>{try{localStorage.setItem('bq-v4',JSON.stringify(S))}catch(e){}};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2200)};
 const FIGW='{width=33%}';
@@ -204,20 +208,20 @@ const listMd=()=>LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return ''
  return '# Questão '+(i+1)+' { fonte="'+attr(fonteOf(q))+'"'+(disc?' answer="'+attr(q.gab)+'"':'')+' }\n\n'+b+'\n'}).filter(Boolean).join('\n');
 const SHOW_RES=false; // resolução comentada: desligada por ora
 const tipoOf=q=>q.fase||'Objetiva';
-const pre=q=>(!S.prova||q.prova===S.prova)&&(!S.tipo||tipoOf(q)===S.tipo)&&(!S.ano||q.ano===S.ano)&&(S.prova!=='Pensi'||!S.ciclo||q.ciclo===S.ciclo);
+const pre=q=>has('prova',q.prova)&&has('tipo',tipoOf(q))&&has('ano',q.ano)&&(q.prova!=='Pensi'||!S.prova.includes('Pensi')||has('ciclo',q.ciclo));
 const topsOf=q=>[...new Set(q.ass.map(a=>a.split('|')[0]))];
 const match=q=>pre(q)&&(!S.tops.length||(S.modo==='e'?S.tops.every(t=>topsOf(q).includes(t)):topsOf(q).some(t=>S.tops.includes(t))))&&(!S.q||norm([q.ass.join(' ').replace(/\|/g,' '),q.st,srcName(q),tipoOf(q)].join(' ')).includes(norm(S.q)));
-const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const val=v==='Todas'?null:v;return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(S[key]===val)+'">'+esc((lb&&lb[v])||v)+'</button>'}).join('')};
+const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const on=v==='Todas'?!S[key].length:S[key].includes(v);return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+on+'">'+esc((lb&&lb[v])||v)+'</button>'}).join('')};
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const addBtn=q=>{const k=LISTA.indexOf(q.id);return k<0?'<button class="btn" type="button" data-a="ladd" data-id="'+esc(q.id)+'">+ Adicionar à lista</button>':'<button class="btn inl" type="button" data-a="ldel" data-id="'+esc(q.id)+'" title="Tirar da lista">✓ Questão '+(k+1)+' da lista · Tirar</button>'};
 const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
  +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
 function render(){
- seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)),PN);seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.filter(q=>!S.prova||q.prova===S.prova).map(q=>q.ano))].sort().reverse());
- const cic=S.prova==='Pensi'?[...new Set(Q.filter(q=>q.prova==='Pensi'&&q.ciclo&&(!S.ano||q.ano===S.ano)).map(q=>q.ciclo))].sort((a,b)=>cicloN(a)-cicloN(b)):[];
- if(S.ciclo&&!cic.includes(S.ciclo))S.ciclo=null;
- $('#g-ciclo').hidden=S.prova!=='Pensi';seg('#f-ciclo','ciclo',cic);
+ seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)),PN);seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.filter(q=>has('prova',q.prova)).map(q=>q.ano))].sort().reverse());
+ const pen=S.prova.includes('Pensi'),cic=pen?[...new Set(Q.filter(q=>q.prova==='Pensi'&&q.ciclo&&has('ano',q.ano)).map(q=>q.ciclo))].sort((a,b)=>cicloN(a)-cicloN(b)):[];
+ S.ciclo=S.ciclo.filter(c=>cic.includes(c));
+ $('#g-ciclo').hidden=!pen;seg('#f-ciclo','ciclo',cic);
  $('#f-modo').innerHTML=[['ou','Pelo menos um'],['e','Todos juntos']].map(([v,t])=>'<button type="button" data-k="modo" data-v="'+v+'" aria-pressed="'+((S.modo||'ou')===v)+'">'+t+'</button>').join('');
  $('#modo-h').textContent=S.modo==='e'?'Mostra só questões que têm todos os assuntos marcados.':'Mostra questões que têm pelo menos um dos assuntos marcados.';
  const cnt={},base=Q.filter(pre);
@@ -244,9 +248,9 @@ function showDlg(t,p,html){$('#d-t').textContent=t;$('#d-p').textContent=p;$('#d
 async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){showDlg('Copie o texto','A área de transferência foi bloqueada aqui. Selecione e copie (Ctrl+C).','<textarea readonly>'+esc(t)+'</textarea>')}}
 const pngBlob=src=>fetch(src).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>b.type==='image/png'?b:new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);c.toBlob(x=>x?ok(x):no(),'image/png')};i.onerror=no;i.src=URL.createObjectURL(b)}));
 async function copyImg(q){try{await navigator.clipboard.write([new ClipboardItem({'image/png':pngBlob(q.fig)})]);toast('Imagem copiada')}catch(e){showDlg('Figura da questão '+q.n,'Clique com o botão direito na imagem e escolha "Copiar imagem".','<img alt="Figura da questão" src="'+esc(q.fig)+'">')}}
-function reset(){Object.assign(S,{prova:null,tipo:null,ano:null,ciclo:null,tops:[],q:'',modo:'ou'});$('#q').value='';render()}
+function reset(){Object.assign(S,{prova:[],tipo:[],ano:[],ciclo:[],tops:[],q:'',modo:'ou'});$('#q').value='';render()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!Q.length)return;
- if(b.dataset.k){const k=b.dataset.k,v=b.dataset.v;S[k]=v==='Todas'?null:v;if(k==='prova'){S.ciclo=null;if(S.ano&&!Q.some(q=>(!S.prova||q.prova===S.prova)&&q.ano===S.ano))S.ano=null}render();return}
+ if(b.dataset.k){const k=b.dataset.k,v=b.dataset.v;if(k==='modo')S.modo=v;else{S[k]=v==='Todas'?[]:S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];if(k==='prova'){if(!S.prova.includes('Pensi'))S.ciclo=[];S.ano=S.ano.filter(a=>Q.some(q=>has('prova',q.prova)&&q.ano===a))}}render();return}
  if(b.dataset.f){const f=b.dataset.f;S.openF=S.openF.includes(f)?S.openF.filter(x=>x!==f):[...S.openF,f];render();return}
  const a=b.dataset.a,v=b.dataset.v,q=Q.find(x=>x.id===b.dataset.id);
  if(a==='rmtop'){S.tops=S.tops.filter(x=>x!==v);render()}
@@ -277,7 +281,7 @@ const mq=matchMedia('(max-width:820px)'),syncFold=()=>{$('#fold').open=!mq.match
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
 Promise.all([J('data/assuntos.json'),J('data/provas.json')]).then(([t,ps])=>Promise.all(ps.map(p=>J('data/'+p))).then(qs=>{
  TAX=t;KEYS=new Set(TAX.flatMap(F=>F.topicos.flatMap(T=>T.subtopicos.map(x=>T.nome+'|'+x))));Q=qs.flat();
- const TN=new Set(TAX.flatMap(F=>F.topicos.map(T=>T.nome)));S.tops=(S.tops||[]).filter(t=>TN.has(t));S.openF=S.openF||[];if(S.ano&&!Q.some(q=>q.ano===S.ano))S.ano=null;
+ const TN=new Set(TAX.flatMap(F=>F.topicos.map(T=>T.nome)));S.tops=(S.tops||[]).filter(t=>TN.has(t));S.openF=S.openF||[];S.ano=S.ano.filter(a=>Q.some(q=>q.ano===a));
  $('#q').value=S.q||'';
  const nP=new Set(Q.map(q=>q.prova+q.ano+(q.ciclo||''))).size;
  $('#note').textContent=Q.length+' questões de Física cadastradas, de '+nP+(nP===1?' prova.':' provas.');
