@@ -1,0 +1,356 @@
+[
+ {
+  "id": "afa16-f49",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2016/afa16-f49.png",
+  "st": "Dois móveis, *A* e *B*, partindo juntos de uma mesma posição, porém com velocidades diferentes, que variam conforme o gráfico abaixo, irão se encontrar novamente em um determinado instante.\n\n{{fig}}\n\nConsiderando que os intervalos de tempo $t_1 - t_0$, $t_2 - t_1$, $t_3 - t_2$, $t_4 - t_3$ e $t_5 - t_4$ são todos iguais, os móveis *A* e *B* novamente se encontrarão no instante",
+  "alts": [
+   "$t_4$",
+   "$t_5$",
+   "$t_2$",
+   "$t_3$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa16-f50",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/afa-2016/afa16-f50.png",
+  "st": "Um bloco é lançado com velocidade $v_0$ no ponto *P* paralelamente a uma rampa, conforme a figura. Ao escorregar sobre a rampa, esse bloco para na metade dela, devido à ação do atrito.\n\n{{fig}}\n\nTratando o bloco como partícula e considerando o coeficiente de atrito entre a superfície do bloco e da rampa, constante ao longo de toda descida, a velocidade de lançamento para que este bloco pudesse chegar ao final da rampa deveria ser, no mínimo,",
+  "alts": [
+   "$\\sqrt{2}\\,v_0$",
+   "$2v_0$",
+   "$2\\sqrt{2}\\,v_0$",
+   "$4v_0$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa16-f51",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Cinemática escalar|MCU e MCUV",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f51-1.png",
+   "figuras/afa-2016/afa16-f51-2.png"
+  ],
+  "st": "Dois mecanismos que giram com velocidades angulares $\\omega_1$ e $\\omega_2$ constantes são usados para lançar horizontalmente duas partículas de massas $m_1 = 1\\ \\mathrm{kg}$ e $m_2 = 2\\ \\mathrm{kg}$ de uma altura $h = 30\\ \\mathrm{m}$, como mostra a figura 1 abaixo.\n\n{{fig}}\n\nNum dado momento em que as partículas passam, simultaneamente, tangenciando o plano horizontal $\\alpha$, elas são desacopladas dos mecanismos de giro e, lançadas horizontalmente, seguem as trajetórias 1 e 2 (figura 1) até se encontrarem no ponto P.\n\nOs gráficos das energias cinéticas, em joule, das partículas 1 e 2 durante os movimentos de queda, até a colisão, são apresentados na figura 2 em função de $(h - y)$, em m, onde $y$ é a altura vertical das partículas num tempo qualquer, medida a partir do solo perfeitamente horizontal.\n\n{{fig2}}\n\nDesprezando qualquer forma de atrito, a razão $\\dfrac{\\omega_2}{\\omega_1}$ é",
+  "alts": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa16-f52",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/afa-2016/afa16-f52.png",
+  "st": "Um balão, cheio de um certo gás, que tem volume de $2{,}0\\ \\mathrm{m^3}$, é mantido em repouso a uma determinada altura de uma superfície horizontal, conforme a figura abaixo.\n\n{{fig}}\n\nSabendo-se que a massa total do balão (incluindo o gás) é de $1{,}6\\ \\mathrm{kg}$, considerando o ar como uma camada uniforme de densidade igual a $1{,}3\\ \\mathrm{kg/m^3}$, pode-se afirmar que ao liberar o balão, ele",
+  "alts": [
+   "ficará em repouso na posição onde está.",
+   "subirá com uma aceleração de $6{,}25\\ \\mathrm{m/s^2}$",
+   "subirá com velocidade constante.",
+   "descerá com aceleração de $6{,}25\\ \\mathrm{m/s^2}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa16-f53",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Gravitação Universal|Gravidade Efetiva",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2016/afa16-f53.png",
+  "st": "Considere a Terra um Planeta esférico, homogêneo, de raio *R*, massa *M* concentrada no seu centro de massa e que gira em torno do seu eixo *E* com velocidade angular constante $\\omega$, isolada do resto do universo.\n\nUm corpo de prova colocado sobre a superfície da Terra, em um ponto de latitude $\\varphi$, descreverá uma trajetória circular de raio *r* e centro sobre o eixo *E* da Terra, conforme a figura abaixo. Nessas condições, o corpo de prova ficará sujeito a uma força de atração gravitacional $\\vec{F}$, que admite duas componentes, uma centrípeta, $\\vec{F}_{cp}$, e outra que traduz o peso aparente do corpo, $\\vec{P}$.\n\n{{fig}}\n\nQuando $\\varphi = 0^\\circ$, então o corpo de prova está sobre a linha do equador e experimenta um valor aparente da aceleração da gravidade igual a $g_e$. Por outro lado, quando $\\varphi = 90^\\circ$, o corpo de prova se encontra em um dos Polos, experimentando um valor aparente da aceleração da gravidade igual a $g_p$.\n\nSendo *G* a constante de gravitação universal, a razão $\\dfrac{g_e}{g_p}$ vale",
+  "alts": [
+   "$1 - \\dfrac{\\omega^2 R^3}{GM}$",
+   "$\\dfrac{(GM - \\omega^2 r)R^2}{GM}$",
+   "$\\dfrac{1 - \\omega^2 r}{GM}$",
+   "$\\dfrac{GMR^2 - \\omega^2 r^2}{GM}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa16-f54",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": null,
+  "st": "Consultando uma tabela da dilatação térmica dos sólidos verifica-se que o coeficiente de dilatação linear do ferro é $13\\cdot 10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$. Portanto, pode-se concluir que",
+  "alts": [
+   "num dia de verão em que a temperatura variar $20\\ {}^\\circ\\mathrm{C}$ o comprimento de uma barra de ferro de $10{,}0\\ \\mathrm{m}$ sofrerá uma variação de $2{,}6\\ \\mathrm{cm}$",
+   "o coeficiente de dilatação superficial do ferro é $169\\cdot 10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$",
+   "para cada $1\\ {}^\\circ\\mathrm{C}$ de variação de temperatura, o comprimento de uma barra de $1{,}0\\ \\mathrm{m}$ desse material varia $13\\cdot 10^{-6}\\ \\mathrm{m}$",
+   "o coeficiente de dilatação volumétrica do ferro é $39\\cdot 10^{-18}\\ {}^\\circ\\mathrm{C}^{-1}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa16-f55",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Deseja-se aquecer $1{,}0\\ \\mathrm{L}$ de água que se encontra inicialmente à temperatura de $10\\ {}^\\circ\\mathrm{C}$ até atingir $100\\ {}^\\circ\\mathrm{C}$ sob pressão normal, em 10 minutos, usando a queima de carvão. Sabendo-se que o calor de combustão do carvão é $6000\\ \\mathrm{cal/g}$ e que 80% do calor liberado na sua queima é perdido para o ambiente, a massa mínima de carvão consumida no processo, em gramas, e a potência média emitida pelo braseiro, em watts, são",
+  "alts": [
+   "15; 600",
+   "75; 600",
+   "15; 3000",
+   "75; 3000"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa16-f56",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "MHS|Pêndulo"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f56-1.png",
+   "figuras/afa-2016/afa16-f56-2.png"
+  ],
+  "st": "Três pêndulos simples 1, 2 e 3 que oscilam em MHS possuem massas respectivamente iguais a $m$, $2m$ e $3m$ são mostrados na figura abaixo.\n\n{{fig}}\n\nOs fios que sustentam as massas são ideais, inextensíveis e possuem comprimento respectivamente $L_1$, $L_2$ e $L_3$.\n\nPara cada um dos pêndulos registrou-se a posição $(x)$, em metro, em função do tempo $(t)$, em segundo, e os gráficos desses registros são apresentados nas figuras 1, 2 e 3 abaixo.\n\n{{fig2}}\n\nConsiderando a inexistência de atritos e que a aceleração da gravidade seja $g = \\pi^2\\ \\mathrm{m/s^2}$, é correto afirmar que",
+  "alts": [
+   "$L_1 = \\dfrac{L_2}{3}$; $L_2 = \\dfrac{2}{3}L_3$ e $L_3 = 3L_1$",
+   "$L_1 = 2L_2$; $L_2 = \\dfrac{L_3}{2}$ e $L_3 = 4L_1$",
+   "$L_1 = \\dfrac{L_2}{4}$; $L_2 = \\dfrac{L_3}{4}$ e $L_3 = 16L_1$",
+   "$L_1 = 2L_2$; $L_2 = 3L_3$ e $L_3 = 6L_1$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa16-f57",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Ondas 2|Fenda Única"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f57-1.png",
+   "figuras/afa-2016/afa16-f57-2.png",
+   "figuras/afa-2016/afa16-f57-3.png"
+  ],
+  "st": "Uma figura de difração é obtida em um experimento de difração por fenda simples quando luz monocromática de comprimento de onda $\\lambda_1$ passa por uma fenda de largura $d_1$. O gráfico da intensidade luminosa $I$ em função da posição $x$ ao longo do anteparo onde essa figura de difração é projetada, está apresentado na figura 1 abaixo.\n\n{{fig}}\n\nAlterando-se neste experimento apenas o comprimento de onda da luz monocromática para um valor $\\lambda_2$, obtém-se o gráfico apresentado na figura 2. E alterando-se apenas o valor da largura da fenda para um valor $d_2$, obtém-se o gráfico da figura 3.\n\n{{fig2}}\n\n{{fig3}}\n\nNessas condições, é correto afirmar que",
+  "alts": [
+   "$\\lambda_2 > \\lambda_1$ e $d_2 > d_1$",
+   "$\\lambda_2 > \\lambda_1$ e $d_2 < d_1$",
+   "$\\lambda_2 < \\lambda_1$ e $d_2 > d_1$",
+   "$\\lambda_2 < \\lambda_1$ e $d_2 < d_1$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa16-f58",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f58-1.png",
+   "figuras/afa-2016/afa16-f58-2.png"
+  ],
+  "st": "Considere um objeto formado por uma combinação de um quadrado de aresta *a* cujos vértices são centros geométricos de círculos e quadrados menores, como mostra a figura abaixo.\n\n{{fig}}\n\nColocando-se um espelho plano, espelhado em ambos os lados, de dimensões infinitas e de espessura desprezível ao longo da reta *r*, os observadores colocados nas posições 1 e 2 veriam, respectivamente, objetos completos com as seguintes formas\n\n{{fig2}}",
+  "alts": [
+   "formas (a) da figura",
+   "formas (b) da figura",
+   "formas (c) da figura",
+   "formas (d) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa16-f59",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "MHS|MHS Genérico",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/afa-2016/afa16-f59.png",
+  "st": "A figura abaixo mostra uma pequena esfera vazada *E*, com carga elétrica $q = +2{,}0\\cdot 10^{-5}\\ \\mathrm{C}$ e massa $80\\ \\mathrm{g}$, perpassada por um eixo retilíneo situado num plano horizontal e distante $D = 3\\ \\mathrm{m}$ de uma carga puntiforme fixa $Q = -3{,}0\\cdot 10^{-6}\\ \\mathrm{C}$.\n\n{{fig}}\n\nSe a esfera for abandonada, em repouso, no ponto *A*, a uma distância *x*, muito próxima da posição de equilíbrio O, tal que, $\\dfrac{x}{D} \\ll 1$ a esfera passará a oscilar de MHS, em torno de O, cuja pulsação é, em rad/s, igual a",
+  "alts": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa16-f60",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f60-1.png",
+   "figuras/afa-2016/afa16-f60-2.png"
+  ],
+  "st": "Uma partícula de massa m e carga elétrica $-q$ é lançada com um ângulo $\\theta$ em relação ao eixo x, com velocidade igual a $\\vec{v}_0$, numa região onde atuam um campo elétrico $\\vec{E}$ e um campo gravitacional $\\vec{g}$, ambos uniformes e constantes, conforme indicado na figura abaixo.\n\n{{fig}}\n\nDesprezando interações de quaisquer outras naturezas com essa partícula, o gráfico que melhor representa a variação de sua energia potencial $(\\Delta E_p)$ em função da distância $(d)$ percorrida na direção do eixo x, é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa16-f61",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/afa-2016/afa16-f61.png",
+  "st": "Um cilindro adiabático vertical foi dividido em duas partes por um êmbolo de $6{,}0\\ \\mathrm{kg}$ de massa que pode deslizar sem atrito. Na parte superior, fez-se vácuo e na inferior foram colocados 2 mols de um gás ideal monoatômico. Um resistor de resistência elétrica ôhmica *R* igual a $1\\ \\Omega$ é colocado no interior do gás e ligado a um gerador elétrico que fornece uma corrente elétrica *i*, constante, de $400\\ \\mathrm{mA}$, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nFechando-se a chave *Ch* durante $12{,}5\\ \\mathrm{min}$, o êmbolo desloca-se $80\\ \\mathrm{cm}$ numa expansão isobárica de um estado de equilíbrio para outro. Nessas condições, a variação da temperatura do gás foi, em ${}^\\circ\\mathrm{C}$, de",
+  "alts": [
+   "1,0",
+   "2,0",
+   "3,0",
+   "5,0"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa16-f62",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletromagnetismo 2|Binário em Espiras",
+   "Eletromagnetismo 1|Força em condutor retilíneo"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f62-1.png",
+   "figuras/afa-2016/afa16-f62-2.png"
+  ],
+  "st": "O lado *EF* de uma espira condutora quadrada indeformável, de massa *m*, é preso a uma mola ideal e não condutora, de constante elástica *K*. Na posição de equilíbrio, o plano da espira fica paralelo ao campo magnético $\\vec{B}$ gerado por um ímã em forma de U, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nO lado *CD* é pivotado e pode girar livremente em torno do suporte *S*, que é posicionado paralelamente às linhas de indução do campo magnético.\n\nConsidere que a espira é percorrida por uma corrente elétrica *i*, cuja intensidade varia senoidalmente, em função do tempo *t*, conforme indicado no gráfico abaixo.\n\n{{fig2}}\n\nNessas condições, pode-se afirmar que a",
+  "alts": [
+   "espira oscilará em MHS, com frequência igual a $\\dfrac{1}{t_2}$",
+   "espira permanecerá na sua posição original de equilíbrio",
+   "mola apresentará uma deformação máxima dada por $\\dfrac{Bi\\ell}{mgK}$",
+   "mola apresentará uma deformação máxima dada por $\\dfrac{Bi\\ell + mg}{K}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa16-f63",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": [
+   "figuras/afa-2016/afa16-f63-1.png",
+   "figuras/afa-2016/afa16-f63-2.png"
+  ],
+  "st": "Numa região onde atua um campo magnético uniforme $\\vec{B}$ vertical, fixam-se dois trilhos retos e homogêneos, na horizontal, de tal forma que suas extremidades ficam unidas formando entre si um ângulo $\\theta$.\n\nUma barra condutora AB, de resistência elétrica desprezível, em contato com os trilhos, forma um triângulo isósceles com eles e se move para a direita com velocidade constante $\\vec{V}$, a partir do vértice *C* no instante $t_0 = 0$, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nSabendo-se que a resistividade do material dos trilhos não varia com a temperatura, o gráfico que melhor representa a intensidade da corrente elétrica *i* que se estabelece neste circuito, entre os instantes $t_1$ e $t_2$, é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa16-f64",
+  "prova": "AFA",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": "figuras/afa-2016/afa16-f64.png",
+  "st": "O diagrama abaixo ilustra os níveis de energia ocupados por elétrons de um elemento químico *A*.\n\n{{fig}}\n\nDentro das possibilidades apresentadas nas alternativas abaixo, a energia que poderia restar a um elétron com energia de $12{,}0\\ \\mathrm{eV}$, após colidir com um átomo de A, seria de, em eV,",
+  "alts": [
+   "0",
+   "1,0",
+   "5,0",
+   "5,4"
+  ],
+  "g": 2
+ }
+]

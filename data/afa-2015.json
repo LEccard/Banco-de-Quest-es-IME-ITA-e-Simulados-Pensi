@@ -1,0 +1,350 @@
+[
+ {
+  "id": "afa15-f49",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Acústica|Doppler"
+  ],
+  "fig": "figuras/afa-2015/afa15-f49.png",
+  "st": "Um caminhão de $20\\ \\mathrm{m}$ de comprimento se movimenta ao longo de uma estrada retilínea e o registro de sua posição $x$, em quilômetros, em função do tempo $t$, em segundos, é apresentado no gráfico abaixo.\n\n{{fig}}\n\nDo instante inicial do movimento, $t = 0$, até o tempo $t_1$, o caminhão, partindo do repouso, desloca-se em movimento retilíneo uniformemente variado. A partir desse tempo $t_1$, no entanto, o caminhão inicia a travessia de uma ponte retilínea de $380$ metros de extensão mantendo velocidade constante até que a atravesse completamente no tempo $t_2 = 120\\ \\mathrm{s}$.\n\nConsidere que, durante a travessia, o caminhão emita um sinal sonoro de frequência constante igual a $160\\ \\mathrm{Hz}$ e que esse sinal se propague com velocidade de $340\\ \\mathrm{m/s}$ pelo ar, o qual se encontra em repouso em relação à terra.\n\nNessas condições, um observador parado no final da ponte ouvirá o sinal sonoro emitido pelo caminhão que se aproxima com uma frequência, em hertz, dada por",
+  "alts": [
+   "170",
+   "180",
+   "190",
+   "200"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa15-f50",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": null,
+  "st": "Uma determinada caixa é transportada em um caminhão que percorre, com velocidade escalar constante, uma estrada plana e horizontal. Em um determinado instante, o caminhão entra em uma curva circular de raio igual a $51{,}2\\ \\mathrm{m}$, mantendo a mesma velocidade escalar. Sabendo-se que os coeficientes de atrito cinético e estático entre a caixa e o assoalho horizontal são, respectivamente, $0{,}4$ e $0{,}5$ e considerando que as dimensões do caminhão, em relação ao raio da curva, são desprezíveis e que a caixa esteja apoiada apenas no assoalho da carroceria, pode-se afirmar que a máxima velocidade, em m/s, que o caminhão poderá desenvolver, sem que a caixa escorregue é",
+  "alts": [
+   "14,3",
+   "16,0",
+   "18,0",
+   "21,5"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa15-f51",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Na cidade de Macapá, no Amapá, Fernando envia uma mensagem via satélite para Maria na mesma cidade.\n\nA mensagem é intermediada por um satélite geoestacionário, em órbita circular cujo centro coincide com o centro geométrico da Terra, e por uma operadora local de telecomunicação da seguinte forma: o sinal de informação parte do celular de Fernando direto para o satélite que instantaneamente retransmite para a operadora, que, da mesma forma, transmite para o satélite mais uma vez e, por fim, é retransmitido para o celular de Maria.\n\nConsidere que esse sinal percorra todo trajeto em linha reta e na velocidade da luz, $c$; que as dimensões da cidade sejam desprezíveis em relação à distância que separa o satélite da Terra, que este satélite esteja alinhado perpendicularmente à cidade que se encontra ao nível do mar e na linha do equador. Sendo, $M$, massa da Terra, $T$, período de rotação da Terra, $R_T$, raio da Terra e $G$, a constante de gravitação universal, o intervalo de tempo entre a emissão do sinal no celular de Fernando e a recepção no celular de Maria, em função de $c$, $M$, $T$, $G$ e $R_T$ é",
+  "alts": [
+   "$\\dfrac{4}{c}\\left(\\sqrt[3]{\\dfrac{T^2GM}{4\\pi^2}} - R_T\\right)$",
+   "$\\dfrac{2}{c}\\left(\\sqrt{\\dfrac{2TGM}{4\\pi}} + R_T\\right)$",
+   "$\\dfrac{4}{c}\\left(\\sqrt[3]{\\dfrac{TGM}{4\\pi^2}} - R_T\\right)$",
+   "$\\dfrac{1}{c}\\left(\\sqrt{\\dfrac{TGM}{2\\pi}} + R_T\\right)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa15-f52",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": [
+   "figuras/afa-2015/afa15-f52-1.png",
+   "figuras/afa-2015/afa15-f52-2.png"
+  ],
+  "st": "Considere duas rampas *A* e *B*, respectivamente de massas $1\\ \\mathrm{kg}$ e $2\\ \\mathrm{kg}$, em forma de quadrantes de circunferência de raios iguais a $10\\ \\mathrm{m}$, apoiadas em um plano horizontal e sem atrito. Duas esferas 1 e 2 se encontram, respectivamente, no topo das rampas *A* e *B* e são abandonadas, do repouso, em um dado instante, conforme figura abaixo.\n\n{{fig}}\n\nQuando as esferas perdem contato com as rampas, estas se movimentam conforme os gráficos de suas posições $x$, em metros, em função do tempo $t$, em segundos, abaixo representados.\n\n{{fig2}}\n\nDesprezando qualquer tipo de atrito, a razão $\\dfrac{m_1}{m_2}$ das massas $m_1$ e $m_2$ das esferas 1 e 2, respectivamente, é",
+  "alts": [
+   "$\\dfrac{1}{2}$",
+   "$1$",
+   "$2$",
+   "$\\dfrac{3}{2}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa15-f53",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Hidrostática|Pascal/Prensa Hidráulica"
+  ],
+  "fig": "figuras/afa-2015/afa15-f53.png",
+  "st": "A figura abaixo representa um macaco hidráulico constituído de dois pistões *A* e *B* de raios $R_A = 60\\ \\mathrm{cm}$ e $R_B = 240\\ \\mathrm{cm}$, respectivamente. Esse dispositivo será utilizado para elevar a uma altura de $2\\ \\mathrm{m}$, em relação à posição inicial, um veículo de massa igual a 1 tonelada devido à aplicação de uma força $\\vec{F}$. Despreze as massas dos pistões, todos os atritos e considere que o líquido seja incompressível.\n\n{{fig}}\n\nNessas condições, o fator de multiplicação de força deste macaco hidráulico e o trabalho, em joules, realizado pela força $\\vec{F}$, aplicada sobre o pistão de menor área, ao levantar o veículo bem lentamente e com velocidade constante, são, respectivamente,",
+  "alts": [
+   "4 e $2{,}0\\cdot 10^{4}$",
+   "4 e $5{,}0\\cdot 10^{3}$",
+   "16 e $2{,}0\\cdot 10^{4}$",
+   "16 e $1{,}25\\cdot 10^{3}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa15-f54",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Termometria e Dilatação|Dilatação Aparente"
+  ],
+  "fig": null,
+  "st": "Com relação à dilatação dos sólidos e líquidos isotrópicos, analise as proposições a seguir e dê como resposta a soma dos números associados às afirmações corretas.\n\n(01) Um recipiente com dilatação desprezível contém certa massa de água na temperatura de $1\\ {}^\\circ\\mathrm{C}$, quando é, então, aquecido lentamente, sofrendo uma variação de temperatura de $6\\ {}^\\circ\\mathrm{C}$. Nesse caso, o volume da água primeiro aumenta e depois diminui.\n\n(02) Quando se aquece uma placa metálica que apresenta um orifício, verifica-se que, com a dilatação da placa, a área do orifício aumenta.\n\n(03) Quando um frasco completamente cheio de líquido é aquecido, este transborda um pouco. O volume de líquido transbordado mede a dilatação absoluta do líquido.\n\n(04) O vidro pirex apresenta maior resistência ao choque térmico do que o vidro comum porque tem menor coeficiente de dilatação térmica do que o vidro comum.\n\n(05) Sob pressão normal, quando uma massa de água é aquecida de $0\\ {}^\\circ\\mathrm{C}$ até $100\\ {}^\\circ\\mathrm{C}$ sua densidade sempre aumenta.\n\n(06) Ao se elevar a temperatura de um sistema constituído por três barras retas e idênticas de ferro interligadas de modo a formarem um triângulo isósceles, os ângulos internos desse triângulo não se alteram.",
+  "alts": [
+   "07",
+   "10",
+   "11",
+   "12"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa15-f55",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Em um recipiente termicamente isolado de capacidade térmica $40{,}0\\ \\mathrm{cal/{}^\\circ C}$ e na temperatura de $25\\ {}^\\circ\\mathrm{C}$ são colocados $600\\ \\mathrm{g}$ de gelo a $-10\\ {}^\\circ\\mathrm{C}$ e uma garrafa parcialmente cheia, contendo $2{,}0\\ \\mathrm{L}$ de refrigerante também a $25\\ {}^\\circ\\mathrm{C}$, sob pressão normal.\n\nConsiderando a garrafa com capacidade térmica desprezível e o refrigerante com características semelhantes às da água, isto é, calor específico na fase líquida $1{,}0\\ \\mathrm{cal/g\\,{}^\\circ C}$ e na fase sólida $0{,}5\\ \\mathrm{cal/g\\,{}^\\circ C}$, calor latente de fusão de $80{,}0\\ \\mathrm{cal/g}$ bem como densidade absoluta na fase líquida igual a $1{,}0\\ \\mathrm{g/cm^3}$, a temperatura final de equilíbrio térmico do sistema, em ${}^\\circ\\mathrm{C}$, é",
+  "alts": [
+   "$-3{,}0$",
+   "$0{,}0$",
+   "$3{,}0$",
+   "$5{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa15-f56",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2015/afa15-f56.png",
+  "st": "Uma amostra de $n$ mols de gás ideal sofre as transformações *AB* (isovolumétrica), *BC* (isobárica) e *CD* (isotérmica) conforme representação no diagrama pressão ($p$) x volume ($V$), mostrado a seguir.\n\n{{fig}}\n\nSabendo-se que a temperatura do gás no estado *A* é $27\\ {}^\\circ\\mathrm{C}$, pode-se afirmar que a temperatura dele, em ${}^\\circ\\mathrm{C}$, no estado *D* é",
+  "alts": [
+   "108",
+   "327",
+   "628",
+   "927"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa15-f57",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Taylor",
+   "MHS|Massa Mola"
+  ],
+  "fig": [
+   "figuras/afa-2015/afa15-f57-1.png",
+   "figuras/afa-2015/afa15-f57-2.png"
+  ],
+  "st": "Uma onda estacionária é estabelecida em uma corda homogênea de comprimento $2\\pi\\ \\mathrm{m}$, presa pelas extremidades, *A* e *B*, conforme figura abaixo.\n\n{{fig}}\n\nConsidere que a corda esteja submetida a uma tensão de $10\\ \\mathrm{N}$ e que sua densidade linear de massa seja igual a $0{,}1\\ \\mathrm{kg/m}$.\n\nNessas condições, a opção que apresenta um sistema massa-mola ideal, de constante elástica $k$, em N/m e massa $m$, em kg, que oscila em movimento harmônico simples na vertical com a mesma frequência da onda estacionária considerada é\n\n{{fig2}}",
+  "alts": [
+   "sistema (a) da figura",
+   "sistema (b) da figura",
+   "sistema (c) da figura",
+   "sistema (d) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa15-f58",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/afa-2015/afa15-f58.png",
+  "st": "Um corpo luminoso de massa $1\\ \\mathrm{kg}$ é acoplado a uma mola ideal de constante elástica $100\\ \\mathrm{N/m}$ e colocado a meia distância entre o centro óptico de uma lente esférica delgada convergente *L* e um espelho esférico côncavo gaussiano *E*, de distâncias focais respectivamente iguais a $10\\ \\mathrm{cm}$ e $60\\ \\mathrm{cm}$, como mostra a figura abaixo.\n\n{{fig}}\n\nConsidere que o corpo luminoso seja puxado verticalmente para baixo $1\\ \\mathrm{cm}$ a partir da posição em que ele se encontra em equilíbrio sobre o eixo óptico do sistema e, então, abandonado, passa a oscilar em movimento harmônico simples exclusivamente na vertical. A distância entre o centro de curvatura do espelho e o centro óptico da lente é $40\\ \\mathrm{cm}$. Dessa forma, o corpo luminoso serve de objeto real para a lente e para o espelho que conjugam, cada um, apenas uma única imagem desse objeto luminoso oscilante.\n\nNessas condições, as funções horárias, no Sistema Internacional de Unidades (SI), que melhor descrevem os movimentos das imagens do corpo luminoso, respectivamente, conjugadas pela lente *L* e pelo espelho *E*, são",
+  "alts": [
+   "$2\\cos(10t + \\pi)$ e $1{,}5\\cos(10t + \\pi)$",
+   "$1\\cos(10t + \\pi)$ e $1\\cos(10t)$",
+   "$1\\cos(10t)$ e $1{,}5\\cos(10t + \\pi)$",
+   "$1{,}5\\cos(10t + \\pi)$ e $1{,}5\\cos(10t + \\pi)$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa15-f59",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2015/afa15-f59.png",
+  "st": "Uma pequenina esfera vazada, no ar, com carga elétrica igual a $1\\ \\mu\\mathrm{C}$ e massa $10\\ \\mathrm{g}$, é perpassada por um aro semicircular isolante, de extremidades *A* e *B*, situado num plano vertical.\n\nUma partícula carregada eletricamente com carga igual a $4\\ \\mu\\mathrm{C}$ é fixada por meio de um suporte isolante, no centro *C* do aro, que tem raio *R* igual a $60\\ \\mathrm{cm}$, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nDespreze quaisquer forças dissipativas e considere a aceleração da gravidade constante.\n\nAo abandonar a esfera, a partir do repouso, na extremidade *A*, pode-se afirmar que a intensidade da reação normal, em newtons, exercida pelo aro sobre ela no ponto mais baixo (ponto *D*) de sua trajetória é igual a",
+  "alts": [
+   "0,20",
+   "0,40",
+   "0,50",
+   "0,60"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa15-f60",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/afa-2015/afa15-f60.png",
+  "st": "Em um chuveiro elétrico, submetido a uma tensão elétrica constante de $110\\ \\mathrm{V}$, são dispostas quatro resistências ôhmicas, conforme figura abaixo.\n\n{{fig}}\n\nFaz-se passar pelas resistências um fluxo de água, a uma mesma temperatura, com uma vazão constante de $1{,}32$ litros por minuto.\n\nConsidere que a água tenha densidade de $1{,}0\\ \\mathrm{g/cm^3}$ e calor específico de $1{,}0\\ \\mathrm{cal/g\\,{}^\\circ C}$, que $1\\ \\mathrm{cal} = 4\\ \\mathrm{J}$ e que toda energia elétrica fornecida ao chuveiro seja convertida em calor para aquecer, homogeneamente, a água.\n\nNessas condições, a variação de temperatura da água, em ${}^\\circ\\mathrm{C}$, ao passar pelas resistências é",
+  "alts": [
+   "25",
+   "28",
+   "30",
+   "35"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa15-f61",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": [
+   "figuras/afa-2015/afa15-f61-1.png",
+   "figuras/afa-2015/afa15-f61-2.png"
+  ],
+  "st": "Duas grandes placas metálicas idênticas, $P_1$ e $P_2$, são fixadas na face dianteira de dois carrinhos, de mesma massa, *A* e *B*.\n\nEssas duas placas são carregadas eletricamente, constituindo, assim, um capacitor plano de placas paralelas.\n\nLançam-se, simultaneamente, em sentidos opostos, os carrinhos *A* e *B*, conforme indicado na figura abaixo.\n\n{{fig}}\n\nDesprezadas quaisquer resistências ao movimento do sistema e considerando que as placas estão eletricamente isoladas, o gráfico que melhor representa a ddp, $U$, no capacitor, em função do tempo $t$, contado a partir do lançamento é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa15-f62",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletromagnetismo 2|Solenoide",
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/afa-2015/afa15-f62.png",
+  "st": "Desejando-se determinar a intensidade do campo magnético no interior de um solenóide longo percorrido por uma corrente elétrica constante, um professor de física construiu um aparato experimental que consistia, além do solenóide, de uma balança de braços isolantes e iguais a $d_1$ e $d_2$, sendo que o prato em uma das extremidades foi substituído por uma espira quadrada de lado $\\ell$, conforme indicado na figura abaixo.\n\n{{fig}}\n\nQuando não circula corrente na espira, a balança se encontra em equilíbrio e o plano da espira está na horizontal. Ao fazer passar pela espira uma corrente elétrica constante $i$, o equilíbrio da balança é restabelecido ao colocar no prato uma massa $m$. Sendo $g$ o módulo do campo gravitacional local, o campo magnético no interior do solenóide é dado pela expressão",
+  "alts": [
+   "$\\dfrac{mgd_1 + i(\\ell + d_2)}{\\ell + d_2}$",
+   "$\\dfrac{mgd_1 i}{\\ell(d_2 + \\ell)}$",
+   "$\\dfrac{mg(d_1 + d_2)}{i\\ell^2 d_2}$",
+   "$\\dfrac{mgd_1}{i\\ell^2}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa15-f63",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Cinemática escalar|Transmissão de Movimento"
+  ],
+  "fig": "figuras/afa-2015/afa15-f63.png",
+  "st": "A figura a seguir representa um dispositivo usado para medir a velocidade angular $\\omega$ de uma roda, constituída de material eletricamente isolante.\n\n{{fig}}\n\nEste dispositivo é constituído por uma espira condutora de área $0{,}5\\ \\mathrm{m^2}$ e imersa dentro de um campo magnético uniforme de intensidade $1{,}0\\ \\mathrm{T}$. A espira gira devido ao contato da polia *P* com a roda em que se deseja medir a velocidade angular $\\omega$.\n\nA espira é ligada a um voltímetro ideal *V* que indica, em cada instante $t$, a voltagem nos terminais dela.\n\nConsiderando que não há deslizamento entre a roda e a polia *P* e sabendo-se que o voltímetro indica uma tensão eficaz igual a $10\\ \\mathrm{V}$ e que a razão entre o raio da roda ($R$) e o raio da polia ($r$) é $\\dfrac{R}{r} = \\sqrt{2}$, pode-se afirmar que $\\omega$, em rad/s, é igual a",
+  "alts": [
+   "5",
+   "15",
+   "20",
+   "25"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa15-f64",
+  "prova": "AFA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": "figuras/afa-2015/afa15-f64.png",
+  "st": "O diagrama a seguir mostra os níveis de energia permitidos para elétrons de um certo elemento químico.\n\n{{fig}}\n\nDurante a emissão de radiação por este elemento, são observados três comprimentos de onda: $\\lambda_A$, $\\lambda_B$ e $\\lambda_C$.\n\nSabendo-se que $\\lambda_A < \\lambda_B < \\lambda_C$, pode-se afirmar que $\\dfrac{\\lambda_A}{\\lambda_C}$ é igual a",
+  "alts": [
+   "$\\dfrac{E_3}{E_1}$",
+   "$\\dfrac{E_3 - E_2}{E_3}$",
+   "$\\dfrac{E_3 - E_2}{E_3 - E_1}$",
+   "$\\dfrac{E_2}{E_1}$"
+  ],
+  "g": 2
+ }
+]
