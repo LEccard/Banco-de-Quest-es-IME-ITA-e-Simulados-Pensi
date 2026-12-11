@@ -180,8 +180,14 @@ const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 let TAX=[],Q=[],KEYS=new Set();
 const srcName=q=>q.prova==='Pensi'?'Simulado Pensi '+q.ano+(q.ciclo?' · '+q.ciclo:''):q.prova+' '+q.ano;
 const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*/g,'$1<em>$2</em>');
-const figHtml=q=>q.fig?'<div class="fig"><img src="'+esc(q.fig)+'" alt="Figura da questão '+esc(q.n)+'" loading="lazy"></div>':'';
-const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';if(p==='{{fig}}')return q?figHtml(q):'';
+// "fig" pode ser um caminho ou uma lista de caminhos. No enunciado, {{fig}} é a 1ª figura, {{fig2}} a 2ª, e assim por diante.
+const figs=q=>q.fig?(Array.isArray(q.fig)?q.fig:[q.fig]):[];
+const FIGRE=/\{\{fig(\d*)\}\}/g;
+const figIdx=m=>(parseInt(m)||1)-1;
+const hasMk=q=>/\{\{fig\d*\}\}/.test(q.st);
+const fig1=(q,i)=>{const f=figs(q)[i];return f?'<div class="fig"><img src="'+esc(f)+'" alt="Figura '+(i+1)+' da questão '+esc(q.n)+'" loading="lazy"></div>':''};
+const figHtml=q=>figs(q).map((f,i)=>fig1(q,i)).join('');
+const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';const fm=p.match(/^\{\{fig(\d*)\}\}$/);if(fm)return q?fig1(q,figIdx(fm[1])):'';
  const h=p.match(/^###\s+(.*)$/);if(h)return '<h4>'+inl(h[1])+'</h4>';
  const ls=p.split('\n');if(ls.length>1&&ls.every(l=>/^\|/.test(l))){const cells=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());const body=ls.filter((l,i)=>i!==1);return '<div class="tw"><table>'+body.map((l,i)=>'<tr>'+cells(l).map(c=>i?'<td>'+inl(c)+'</td>':'<th>'+inl(c)+'</th>').join('')+'</tr>').join('')+'</table></div>'}
  if(ls.every(l=>/^- /.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
@@ -193,8 +199,9 @@ const has=(k,v)=>!S[k].length||S[k].includes(v);
 const save=()=>{try{localStorage.setItem('bq-v4',JSON.stringify(S))}catch(e){}};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2200)};
 const FIGW='{width=33%}';
-const absFig=q=>new URL(q.fig,location.href).href;
-const toMd=q=>{const FIGMD=q.fig?'![]('+absFig(q)+')'+FIGW:'';const m=q.st.includes('{{fig}}');let o=q.st.replace('{{fig}}',FIGMD).replace(/\n{3,}/g,'\n\n')+'\n\n';if(q.fig&&!m)o+=FIGMD+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';return o.trim()+'\n'};
+const absU=f=>new URL(f,location.href).href;
+const stMd=q=>{const fs=figs(q),md=i=>fs[i]?'![]('+absU(fs[i])+')'+FIGW:'';let o=q.st.replace(FIGRE,(x,m)=>md(figIdx(m)));if(fs.length&&!hasMk(q))o+='\n\n'+fs.map((f,i)=>md(i)).join('\n\n');return o.replace(/\n{3,}/g,'\n\n').trim()};
+const toMd=q=>{let o=stMd(q)+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';return o.trim()+'\n'};
 const resMd=q=>q.res.trim()+'\n';
 const OPEN=new Set();
 let LISTA=[];try{LISTA=JSON.parse(localStorage.getItem('bq-lista')||'[]')}catch(e){}
@@ -202,8 +209,7 @@ const saveL=()=>{try{localStorage.setItem('bq-lista',JSON.stringify(LISTA))}catc
 const fonteOf=q=>q.prova==='Pensi'?'':q.prova+' '+q.ano;
 const attr=s=>String(s==null?'':s).replace(/"/g,"'").replace(/\n+/g,' ');
 const listMd=()=>LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';const disc=tipoOf(q)==='Discursiva';
- const fm='![]('+absFig(q)+')'+FIGW;const m=q.st.includes('{{fig}}');
- let b=(q.fig?q.st.replace('{{fig}}',fm):q.st.replace('{{fig}}',''));if(q.fig&&!m)b+='\n\n'+fm;
+ let b=stMd(q);
  b=b.replace(/(^|\n)([a-h])\) /g,'$1**$2)** ').replace(/\n{3,}/g,'\n\n').trim();
  if(q.alts)b+='\n\n'+q.alts.map((a,j)=>'- ['+(j===q.g?'x':' ')+'] '+a).join('\n');
  return '# Questão '+(i+1)+' { fonte="'+attr(fonteOf(q))+'"'+(disc?' answer="'+attr(q.gab)+'"':'')+' }\n\n'+b+'\n'}).filter(Boolean).join('\n');
@@ -215,7 +221,7 @@ const match=q=>pre(q)&&(!S.tops.length||(S.modo==='e'?S.tops.every(t=>topsOf(q).
 const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const on=v==='Todas'?!S[key].length:S[key].includes(v);return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+on+'">'+esc((lb&&lb[v])||v)+'</button>'}).join('')};
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const addBtn=q=>{const k=LISTA.indexOf(q.id);return k<0?'<button class="btn" type="button" data-a="ladd" data-id="'+esc(q.id)+'">+ Adicionar à lista</button>':'<button class="btn inl" type="button" data-a="ldel" data-id="'+esc(q.id)+'" title="Tirar da lista">✓ Questão '+(k+1)+' da lista · Tirar</button>'};
-const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
+const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
  +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
 function render(){
@@ -237,7 +243,7 @@ function render(){
  save();
 }
 function renderL(){const n=LISTA.length;$('#lcount').textContent=n;$('#fcount').textContent=n;$('#fab').hidden=!n||!$('#lv').hidden;if($('#lv').hidden)return;
- const it=LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';return '<article class="q"><div class="num">'+(i+1)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+' · questão '+esc(q.n)+'</span></div><div class="st">'+md2html(q.st,q)+'</div>'+(q.fig&&!q.st.includes('{{fig}}')?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,j)=>'<li'+(j===q.g?' class="ok"':'')+'><b>'+L[j]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
+ const it=LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';return '<article class="q"><div class="num">'+(i+1)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+' · questão '+esc(q.n)+'</span></div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,j)=>'<li'+(j===q.g?' class="ok"':'')+'><b>'+L[j]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
   +'<div class="acts"><button class="btn" type="button" data-a="lup" data-id="'+esc(id)+'"'+(i?'':' disabled')+'>↑ Subir</button><button class="btn" type="button" data-a="ldown" data-id="'+esc(id)+'"'+(i<n-1?'':' disabled')+'>↓ Descer</button><button class="btn dng" type="button" data-a="lrm" data-id="'+esc(id)+'">Excluir questão</button></div></div></article>'}).join('');
  $('#lv').innerHTML='<div class="bar"><h2>Lista de questões</h2><div class="acts" style="margin:0"><button class="btn" type="button" data-a="voltar">← Voltar ao banco</button><button class="btn pri" type="button" data-a="lcopy"'+(n?'':' disabled')+'>Copiar lista</button></div></div><p class="note" style="margin:0 0 14px">'+n+(n===1?' questão':' questões')+'. "Copiar lista" copia tudo em ordem no formato do Dastra (Questão 1, 2, 3…, com fonte e, nas discursivas, answer).</p>'
   +(n?it:'<div class="empty">A lista está vazia. Volte ao banco e use "+ Adicionar à lista" nas questões.</div>')
@@ -256,8 +262,6 @@ function refreshAdd(){document.querySelectorAll('#list article.q').forEach(a=>{c
 function setL(a){LISTA=a;saveL();renderL();if(!$('#lv').hidden)return;refreshAdd()}
 function showDlg(t,p,html){$('#d-t').textContent=t;$('#d-p').textContent=p;$('#d-b').innerHTML=html;const d=$('#dlg');if(d.showModal)d.showModal();else d.setAttribute('open','');const ta=d.querySelector('textarea');if(ta)ta.select()}
 async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){showDlg('Copie o texto','A área de transferência foi bloqueada aqui. Selecione e copie (Ctrl+C).','<textarea readonly>'+esc(t)+'</textarea>')}}
-const pngBlob=src=>fetch(src).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>b.type==='image/png'?b:new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);c.toBlob(x=>x?ok(x):no(),'image/png')};i.onerror=no;i.src=URL.createObjectURL(b)}));
-async function copyImg(q){try{await navigator.clipboard.write([new ClipboardItem({'image/png':pngBlob(q.fig)})]);toast('Imagem copiada')}catch(e){showDlg('Figura da questão '+q.n,'Clique com o botão direito na imagem e escolha "Copiar imagem".','<img alt="Figura da questão" src="'+esc(q.fig)+'">')}}
 function reset(){Object.assign(S,{prova:[],tipo:[],ano:[],ciclo:[],tops:[],q:'',modo:'ou'});$('#q').value='';render()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!Q.length)return;
  if(b.dataset.k){const k=b.dataset.k,v=b.dataset.v;if(k==='modo')S.modo=v;else{S[k]=v==='Todas'?[]:S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];if(k==='prova'){if(!S.prova.includes('Pensi'))S.ciclo=[];S.ano=S.ano.filter(a=>Q.some(q=>has('prova',q.prova)&&q.ano===a))}}render();return}
@@ -278,7 +282,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(a==='lclr')showDlg('Limpar a lista?','Todas as '+LISTA.length+' questões saem da lista. As questões continuam no banco.','<div class="acts"><button class="btn dng" type="button" data-a="lclr2">Limpar lista</button></div>');
  else if(a==='lclr2'){setL([]);const d=$('#dlg');d.close?d.close():d.removeAttribute('open');toast('Lista limpa')}
  else if(a==='md')copyText(toMd(q),'Texto da questão copiado');
- else if(a==='img')copyImg(q);
  else if(a==='res'){OPEN.has(q.id)?OPEN.delete(q.id):OPEN.add(q.id);render()}
  else if(a==='rmd')copyText(resMd(q),'Resolução copiada');
  else if(a==='all')copyText(toMd(q)+'\n---\n\n'+resMd(q),'Questão e resolução copiadas');

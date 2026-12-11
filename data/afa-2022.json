@@ -1,0 +1,344 @@
+[
+ {
+  "id": "afa22-f17",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": [
+   "figuras/afa-2022/afa22-f17-1.png",
+   "figuras/afa-2022/afa22-f17-2.png"
+  ],
+  "st": "Na Figura 1, a seguir, tem-se uma vista de cima de um movimento circular uniforme descrito por duas partículas, A e B, que percorrem trajetórias semicirculares, de raios $R_A$ e $R_B$, respectivamente, sobre uma mesa, mantendo-se sempre alinhadas com centro C.\n\n{{fig}}\n\nAo chegarem à borda da mesa, conforme ilustra a Figura 2, as partículas são lançadas horizontalmente e descrevem trajetórias parabólicas, livres de quaisquer forças de resistência, até chegarem ao piso, que é plano e horizontal. Ao longo dessa queda, as partículas A e B percorrem distâncias horizontais, $X_A$ e $X_B$, respectivamente.\n\n{{fig2}}\n\nConsiderando $R_B = 4R_A$, a razão $\\dfrac{X_B}{X_A}$ será igual a",
+  "alts": [
+   "$\\dfrac{1}{4}$",
+   "$\\dfrac{1}{2}$",
+   "$2$",
+   "$4$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa22-f18",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/afa-2022/afa22-f18.png",
+  "st": "Foram apresentados a um aluno de física, os seguintes gráficos representativos de movimentos retilíneos.\n\n{{fig}}\n\nAo analisar os gráficos o aluno percebeu que podem representar um mesmo movimento, os gráficos",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa22-f19",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2022/afa22-f19.png",
+  "st": "Um candidato ao Curso de Formação de Oficiais Aviadores, após ser aprovado em todas as etapas anteriores, deverá realizar um Teste de Avaliação do Condicionamento Físico (TACF). Uma das provas do TACF consiste em correr $2.000\\ \\mathrm{m}$ dentro de um intervalo de tempo máximo. Para realizá-la, tal candidato dará 5 voltas completas, numa pista constituída de dois trechos retilíneos, de comprimento $L$, e de dois trechos semicirculares, de raio $R$, mantendo-se sempre sobre a linha pontilhada, conforme ilustra a figura a seguir.\n\n{{fig}}\n\nEm sua primeira volta, o candidato percorre os trechos semicirculares com velocidade constante $v$ e os trechos retilíneos com velocidade constante $\\dfrac{3}{2}v$. Além disso, sua velocidade escalar média, nessa primeira volta, foi igual a $\\dfrac{6}{5}v$.\n\nNessas condições, o trecho retilíneo $L$ dessa pista tem comprimento, em m, igual a",
+  "alts": [
+   "$50$",
+   "$100$",
+   "$250$",
+   "$400$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa22-f20",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/afa-2022/afa22-f20.png",
+  "st": "Dois blocos, A e B, de dimensões desprezíveis são abandonados, partindo do repouso, do topo de um plano inclinado de $30^\\circ$ em relação à horizontal; percorrendo, depois de um mesmo intervalo de tempo, as distâncias indicadas conforme ilustra a figura seguinte.\n\n{{fig}}\n\nSejam $\\mu_A$ e $\\mu_B$, os coeficientes de atrito cinético entre a superfície do plano inclinado e os blocos A e B, respectivamente. Considerando $\\mu_A = 2\\mu_B$, então $\\mu_B$ vale",
+  "alts": [
+   "$\\dfrac{\\sqrt{3}}{15}$",
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{\\sqrt{3}}{5}$",
+   "$\\dfrac{3}{4}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa22-f21",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/afa-2022/afa22-f21.png",
+  "st": "Uma viga homogênea com $3\\ \\mathrm{m}$ de comprimento se encontra em equilíbrio, presa à parede através dos pontos A e B, conforme ilustra a figura seguinte. No ponto A, existe uma articulação, sem atrito, que permite o giro livre da viga. No ponto B, uma mola ideal 1, cuja deformação é $x$, liga a viga à parede.\n\nUma carga P está pendurada, através de um fio ideal, na extremidade C da viga e se encontra a uma altura de $2\\ \\mathrm{m}$ em relação à extremidade livre de uma mola ideal 2, verticalmente fixada sobre o piso horizontal, como também pode ser observado na figura.\n\n{{fig}}\n\nEm dado instante, corta-se o fio e P cai, sem sofrer resistência do ar, sobre o aparador, de massa desprezível, fazendo com que a mola 2 sofra uma deformação de $40\\ \\mathrm{cm}$ até parar.\n\nSabendo que $\\mathrm{sen}\\,\\theta = 0{,}6$, $\\cos\\theta = 0{,}8$ e que as constantes elásticas da mola 1 e 2 são iguais, pode-se afirmar que a deformação $x$, da mola 1, em cm, antes do fio ser cortado, era igual a",
+  "alts": [
+   "$7{,}5$",
+   "$25$",
+   "$40$",
+   "$50$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa22-f22",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/afa-2022/afa22-f22.png",
+  "st": "Uma barra homogênea e impermeável de massa específica $\\rho$ é mantida presa, por um fio ideal, ao fundo de um tanque que contém dois líquidos não miscíveis, de densidades $\\rho_A$ e $\\rho_B$, conforme a figura abaixo:\n\n{{fig}}\n\nPara que seja nula a tração no fio, a razão entre o volume da barra que fica submersa apenas no líquido de densidades $\\rho_A$ e o seu volume total, pode ser expressa por:",
+  "alts": [
+   "$\\dfrac{\\rho - \\rho_A}{\\rho_B - \\rho_A}$",
+   "$\\dfrac{3(\\rho_A + \\rho_B)}{\\rho_A - \\rho_B}$",
+   "$\\dfrac{\\rho_A - \\rho}{\\rho_B + \\rho_A}$",
+   "$\\dfrac{\\rho - \\rho_B}{\\rho_A - \\rho_B}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa22-f23",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Calorimetria|Umidade"
+  ],
+  "fig": null,
+  "st": "A umidade relativa do ar fornece o grau de concentração de vapor de água em um ambiente. Quando essa concentração atinge 100% (que corresponde ao vapor saturado) ocorre uma condensação.\n\nA umidade relativa (UR) é obtida fazendo-se uma comparação entre a densidade do vapor d'água presente no ar e a densidade do vapor se este estivesse saturado, ou seja, $\\mathrm{UR} = \\dfrac{\\text{densidade do vapor d'água presente no ar}}{\\text{densidade do vapor d'água saturado}}$.\n\nA tabela a seguir fornece a concentração máxima de vapor d'água (em $\\mathrm{g/cm^3}$) medida nas temperaturas indicadas.\n\n| Temperatura (°C) | Concentração máxima (g/cm³) |\n|---|---|\n| 0 | 5,0 |\n| 5 | 7,0 |\n| 10 | 9,0 |\n| 12 | 12 |\n| 15 | 14 |\n| 18 | 18 |\n| 20 | 20 |\n| 24 | 24 |\n| 28 | 28 |\n| 30 | 31 |\n| 32 | 35 |\n| 34 | 36 |\n| 36 | 40 |\n\nEm um certo dia de temperatura $32\\ {}^\\circ\\mathrm{C}$ e umidade relativa de 40%, uma pessoa percebe que um copo com refrigerante gelado passa a condensar vapor d'água (fica “suado”).\n\nNessas condições, a temperatura, em °C, do copo com o refrigerante era, no máximo,",
+  "alts": [
+   "$5$",
+   "$10$",
+   "$15$",
+   "$20$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa22-f24",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": null,
+  "st": "Uma porta retangular de vidro, de $12\\ \\mathrm{mm}$ de espessura, $2{,}0\\ \\mathrm{m}$ de altura e $1{,}0\\ \\mathrm{m}$ de largura, separa um ambiente, onde a temperatura é mantida a $20\\ {}^\\circ\\mathrm{C}$, do meio externo, cuja temperatura é $-4\\ {}^\\circ\\mathrm{C}$.\n\nConsiderando que a perda de calor desse ambiente se dê apenas através da porta, a potência, em W, de um aquecedor capaz de manter constante esta temperatura deve ser igual a",
+  "alts": [
+   "$1200$",
+   "$2400$",
+   "$3200$",
+   "$4800$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa22-f25",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2022/afa22-f25.png",
+  "st": "Para encher o pneu de sua bicicleta, um ciclista, conforme figura a seguir, dispõe de uma bomba em formato cilíndrico, cuja área de seção transversal (A) é igual a $20\\ \\mathrm{cm^2}$. A mangueira de conexão (M) é indeformável e tem volume desprezível.\n\n{{fig}}\n\nO pneu dianteiro da bicicleta tem volume de $2{,}4\\ \\mathrm{L}$ e possui, inicialmente, uma pressão interna de $0{,}3\\ \\mathrm{atm}$. A pressão interna da bomba, quando o êmbolo (E) está todo puxado à altura (H) de $36\\ \\mathrm{cm}$, é igual a $1\\ \\mathrm{atm}$ (pressão atmosférica normal).\n\nConsidere que, durante a calibragem, o volume do pneu permanece constante e que o processo é isotérmico, com temperatura ambiente de $27\\ {}^\\circ\\mathrm{C}$.\n\nNessas condições, para elevar a pressão do pneu até $6{,}3\\ \\mathrm{atm}$, o número de repetições que o ciclista deverá fazer, movendo o êmbolo até o final do seu curso, é",
+  "alts": [
+   "$20$",
+   "$50$",
+   "$80$",
+   "$95$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa22-f26",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "MHS|Pêndulo"
+  ],
+  "fig": [
+   "figuras/afa-2022/afa22-f26-1.png",
+   "figuras/afa-2022/afa22-f26-2.png"
+  ],
+  "st": "Um projétil de massa $2m$ é disparado horizontalmente com velocidade de módulo $v$, conforme indica a Figura 1, e se movimenta com essa velocidade até que colide com um pêndulo simples, de comprimento $L$ e massa $m$, inicialmente em repouso, em uma colisão perfeitamente elástica.\n\n{{fig}}\n\nConsidere que o projétil tenha sido lançado de uma distância muito próxima do pêndulo e que, após a colisão, esse pêndulo passe a oscilar em movimento harmônico simples, como indica a Figura 2, com amplitude $A$.\n\n{{fig2}}\n\nDesprezando a ação de forças dissipativas, o período de oscilação desse pêndulo, logo após a colisão, é dado por",
+  "alts": [
+   "$\\dfrac{2\\pi}{3}\\dfrac{A^2}{v}$",
+   "$\\dfrac{3\\pi}{4}\\dfrac{v}{A}$",
+   "$\\dfrac{3\\pi}{2}\\dfrac{A}{v}$",
+   "$\\dfrac{2\\pi A}{v}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa22-f27",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2022/afa22-f27-1.png",
+   "figuras/afa-2022/afa22-f27-2.png"
+  ],
+  "st": "Um arranjo óptico, representado pela Figura 1, é constituído de um objeto luminoso bidimensional alinhado com o centro óptico e geométrico de um suporte S que pode ser ocupado individualmente por uma lente esférica convergente (L1), uma lente esférica divergente (L2), um espelho esférico gaussiano convexo (E1), um espelho esférico gaussiano côncavo (E2) ou por um espelho plano (E3).\n\n{{fig}}\n\nConsidere que todos os elementos gráficos, que podem ser instalados no suporte, sejam ideais e que o arranjo esteja imerso no ar.\n\nUtilizando-se, aleatória e separadamente, os elementos L1, L2, E1, E2 e E3, no suporte S, pode-se observar as imagens I1, I2, I3, I4 e I5 conjugadas por esses elementos, conforme Figura 2.\n\n{{fig2}}\n\nNessas condições, a única sequência que associa corretamente cada elemento gráfico utilizado à sua possível imagem conjugada, I1, I2, I3, I4 e I5, respectivamente, é",
+  "alts": [
+   "L1, L2, E1, E3 e E2",
+   "E2, L1, E1, E3 e L2",
+   "L2, L1, E2, E1 e E3",
+   "E3, E1, L1, L2 e E2"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa22-f28",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": null,
+  "st": "A equação de uma onda periódica harmônica se propagando em um meio unidimensional é dada, em unidades do SI, por $y(x,t) = \\pi^2\\cos(80\\pi t - 2\\pi x)$.\n\nNessas condições, são feitas as seguintes afirmativas sobre essa onda:\n\n**I)** O comprimento de onda é $2\\ \\mathrm{m}$.\n\n**II)** A velocidade de propagação é $40\\ \\mathrm{m/s}$.\n\n**III)** A frequência é $50\\ \\mathrm{Hz}$.\n\n**IV)** O período de oscilação é $2{,}5\\cdot10^{-2}\\ \\mathrm{s}$.\n\n**V)** A amplitude de onda é de $\\pi\\ \\mathrm{m}$ e a onda se propaga para a direita.\n\nSão corretas apenas as afirmativas",
+  "alts": [
+   "I e II",
+   "III e V",
+   "I e V",
+   "II e IV"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa22-f29",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/afa-2022/afa22-f29.png",
+  "st": "Considere duas fontes pontuais, $F_1$ e $F_2$, coerentes, separadas por uma certa distância, que emitem ondas periódicas harmônicas de frequência $f = 340\\ \\mathrm{Hz}$ em um meio bidimensional, homogêneo e isotrópico. Um sensor de interferência é colocado em um ponto P, que se encontra sobre a mesma mediatriz que o ponto O, pertencente ao segmento que une as fontes $F_1$ e $F_2$, como representa a figura seguinte.\n\n{{fig}}\n\nNo ponto P, o sensor registra uma interferência construtiva. Posteriormente, este sensor é movido para o ponto O ao longo do segmento $\\overline{OP}$ e deslocado para o ponto C, distante $4{,}25\\ \\mathrm{m}$ da fonte $F_1$. Nesse ponto C, o sensor se posiciona na segunda linha nodal da estrutura de interferência produzida pelas fontes.\n\nReposicionando o sensor para o ponto Q, distante $0{,}50\\ \\mathrm{m}$ do ponto C, obtém-se a primeira linha nodal. Nessas condições, a distância $x$, em metro, entre o ponto Q e o segundo máximo secundário, localizado no ponto R, é igual a",
+  "alts": [
+   "$1{,}00$",
+   "$1{,}25$",
+   "$1{,}50$",
+   "$1{,}75$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa22-f30",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/afa-2022/afa22-f30.png",
+  "st": "Uma fonte emite dois tipos de partículas eletricamente carregadas, $P_1$ e $P_2$, que são lançadas no interior de uma região onde atua somente um campo elétrico vertical e uniforme $\\vec{E}$. Essas partículas penetram perpendicularmente ao campo, a partir do ponto A, com velocidade $\\vec{V}_A$, indo colidir num anteparo vertical nos pontos S e R, conforme ilustrado na figura.\n\n{{fig}}\n\nObservando as medidas indicadas na figura acima e sabendo que a partícula $P_1$ possui carga elétrica $q_1$ e massa $m_1$ e que a partícula $P_2$ possui carga elétrica $q_2$ e massa $m_2$, pode-se afirmar que a razão $\\dfrac{|q_1|}{|q_2|}$ vale",
+  "alts": [
+   "$2\\dfrac{m_1}{m_2}$",
+   "$\\dfrac{1}{4}\\dfrac{m_2}{m_1}$",
+   "$\\dfrac{1}{2}\\dfrac{m_1}{m_2}$",
+   "$4\\dfrac{m_2}{m_1}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa22-f31",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": [
+   "figuras/afa-2022/afa22-f31-1.png",
+   "figuras/afa-2022/afa22-f31-2.png",
+   "figuras/afa-2022/afa22-f31-3.png"
+  ],
+  "st": "Para determinar o calor específico de um objeto de material desconhecido, de massa igual a $600\\ \\mathrm{g}$, um professor sugeriu aos seus alunos um experimento que foi realizado em duas etapas.\n\n**1ª etapa:** no interior de um recipiente adiabático, de capacidade térmica desprezível, colocou-se certa quantidade de água que foi aquecida por uma resistência elétrica R. Utilizando-se de um amperímetro A e de um voltímetro V, ambos ideais, manteve-se a corrente e a voltagem fornecidas por uma bateria em $2\\ \\mathrm{A}$ e $20\\ \\mathrm{V}$, conforme ilustrado na Figura 1.\n\n{{fig}}\n\nCom a temperatura $\\theta$ lida no termômetro T, obteve-se, em função do tempo de aquecimento $\\Delta t$, o gráfico representado na Figura 2.\n\n{{fig2}}\n\n**2ª etapa:** repete-se a experiência, desde o início, desta vez, colocando o objeto de material desconhecido imerso na água. Sem alterar a quantidade de água, a corrente e a tensão no circuito elétrico, obteve-se o gráfico representado na Figura 3.\n\n{{fig3}}\n\nConsiderando que, em ambas as etapas, toda energia elétrica foi dissipada por efeito Joule no resistor R, pode-se concluir que o calor específico do material de que é feito o objeto é, em $\\mathrm{cal/(g\\cdot{}^\\circ C)}$ igual a",
+  "alts": [
+   "$0{,}15$",
+   "$0{,}20$",
+   "$0{,}35$",
+   "$0{,}80$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa22-f32",
+  "prova": "AFA",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": "figuras/afa-2022/afa22-f32.png",
+  "st": "Em um dos métodos usados para gerar raios X, elétrons colidem com alvo metálico perdendo energia cinética e gerando fótons, cujos comprimentos de onda podem variar de $10^{-8}\\ \\mathrm{m}$ a $10^{-11}\\ \\mathrm{m}$, aproximadamente. A figura a seguir representa um equipamento para a produção de raios X, em que T é um tubo de vidro, G é um gerador que envia uma corrente elétrica a um filamento de tungstênio F e A é um alvo metálico.\n\n{{fig}}\n\nO filamento aquecido libera elétrons (efeito termiônico) que são acelerados pela fonte de alta tensão e, em seguida, bombardeiam o alvo A, ocorrendo aí a produção dos raios X.\n\nSe a ddp na fonte de alta tensão for de $25\\ \\mathrm{kV}$, o comprimento de onda mínimo, em Å, dos fótons de raios X será de, aproximadamente,",
+  "alts": [
+   "$4$",
+   "$2$",
+   "$1$",
+   "$0{,}5$"
+  ],
+  "g": 3
+ }
+]

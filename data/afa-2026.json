@@ -1,0 +1,352 @@
+[
+ {
+  "id": "afa26-f49",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2026/afa26-f49.png",
+  "st": "Uma partícula, em movimento circular uniformemente variado, descreve uma trajetória circular e mantém-se ligada ao ponto central 0, por um fio ideal, conforme figura a seguir.\n\n{{fig}}\n\nApós realizar $\\frac{1}{4}$ de volta, sua velocidade é o dobro da velocidade inicial. Já o tempo para completar 1 volta foi de 3 vezes o tempo necessário para atingir $\\frac{1}{4}$ de volta.\n\nDurante esse movimento, a tração no fio sobre a partícula foi a única força a atuar na direção radial, sendo no início seu valor $T_0$ e após 1 volta seu valor $T_f$.\n\nNessas condições, a razão, $\\dfrac{T_f}{T_0}$, entre as trações final e inicial, vale",
+  "alts": [
+   "$3$",
+   "$4$",
+   "$12$",
+   "$16$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa26-f50",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2026/afa26-f50.png",
+  "st": "Uma máquina térmica, cuja substância de trabalho é 1 mol de um gás ideal monoatômico, opera segundo o ciclo definido pelo diagrama pressão ($p$) por volume ($V$), conforme mostrado no diagrama abaixo.\n\n{{fig}}\n\nSendo os processos AB e CD reversíveis e adiabáticos, pode-se afirmar corretamente que o rendimento dessa máquina é igual a",
+  "alts": [
+   "$0{,}25$",
+   "$0{,}40$",
+   "$0{,}60$",
+   "$0{,}75$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa26-f51",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": [
+   "figuras/afa-2026/afa26-f51-1.png",
+   "figuras/afa-2026/afa26-f51-2.png"
+  ],
+  "st": "Uma barra cilíndrica e homogênea, de peso $P$, repousa parcialmente imersa em um tanque, com 75% de seu volume imerso, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nEm seguida, por meio de um fio ideal, prende-se uma das extremidades desta barra ao teto, estabelecendo-se uma nova posição de equilíbrio.\n\nDentre as alternativas abaixo, a figura que melhor representa essa nova posição de equilíbrio, bem como a intensidade da tensão no fio, é\n\n{{fig2}}",
+  "alts": [
+   "figura (a)",
+   "figura (b)",
+   "figura (c)",
+   "figura (d)"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa26-f52",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Termometria e Dilatação|Escalas de Temperatura"
+  ],
+  "fig": null,
+  "st": "Termômetros de resistência elétrica são amplamente utilizados em vários tipos de aeronaves e seu princípio de funcionamento baseia-se na variação da resistividade elétrica de um elemento resistor acoplado ao componente que se deseja medir a temperatura.\n\nUtilizando um material para o elemento resistor, de coeficiente de temperatura $5\\cdot10^{-3}\\ {}^\\circ\\mathrm{C}^{-1}$, quando a temperatura do componente varia de $20\\ {}^\\circ\\mathrm{C}$ a $\\theta$, sua resistência elétrica aumenta, linearmente, para 1,6 do valor inicial.\n\nDesprezando-se os efeitos de dilatação no elemento resistor, a temperatura $\\theta$, registrada pelo termômetro, indicada no painel da aeronave, em ${}^\\circ\\mathrm{F}$, vale",
+  "alts": [
+   "$20$",
+   "$68$",
+   "$140$",
+   "$284$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa26-f53",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Dinâmica Retilínea|Atrito",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": [
+   "figuras/afa-2026/afa26-f53-1.png",
+   "figuras/afa-2026/afa26-f53-2.png"
+  ],
+  "st": "Duas barras lineares, A e B, de coeficientes de dilatação $\\alpha_A$ e $\\alpha_B$, respectivamente, ambas de comprimento inicial igual a $L_0$, são dispostas vertical e paralelamente. Desse modo, ficam separadas por uma distância horizontal também igual a $L_0$, conforme a figura a seguir.\n\n{{fig}}\n\nEleva-se, então, a temperatura das duas barras em $\\Delta\\theta$. Nesse momento, é fixada sobre as barras, nos pontos 1 e 2, uma plataforma, formando um plano inclinado, sobre o qual um bloco de dimensões desprezíveis é abandonado, a partir do repouso, no ponto 1, como ilustra a figura seguinte.\n\n{{fig2}}\n\nEntre o bloco e a superfície da plataforma, os coeficientes de atrito, estático e cinético são iguais a $\\mu$. Considere que a temperatura das barras permaneça constante durante todo movimento do bloco e que no local a aceleração da gravidade seja igual a $g$.\n\nNessas condições, a velocidade do bloco ao passar pelo ponto 2, vale:",
+  "alts": [
+   "$\\left[\\dfrac{2gL_0\\mu}{\\Delta\\theta(\\alpha_A-\\alpha_B)}\\right]^{1/2}$",
+   "$\\left[\\dfrac{2gL_0\\Delta\\theta(\\alpha_A-\\alpha_B)}{\\mu}\\right]^{1/2}$",
+   "$\\{2gL_0[\\Delta\\theta(\\alpha_A-\\alpha_B)-\\mu]\\}^{1/2}$",
+   "$\\{2gL_0[\\Delta\\theta(\\alpha_A-\\alpha_B)+\\mu]\\}^{1/2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa26-f54",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": null,
+  "st": "Uma esfera metálica, carregada com carga $-30\\ \\mathrm{mC}$, é aproximada de outra esfera idêntica descarregada que está conectada a uma lâmpada ($50\\ \\mathrm{W} - 10\\ \\mathrm{V}$); e essa, por sua vez, à terra, por meio de fios ideais e capacitância desprezível.\n\nDurante o movimento ordenado de elétrons no processo de carga, para um intervalo de tempo de $0{,}04\\ \\mathrm{ms}$, a corrente é considerada constante e o brilho da lâmpada normal.\n\nNesse mesmo intervalo de tempo, tem-se que a carga, em mC, adquirida pela esfera neutra vale:",
+  "alts": [
+   "$0{,}4$",
+   "$0{,}3$",
+   "$0{,}2$",
+   "$0{,}1$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa26-f55",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/afa-2026/afa26-f55.png",
+  "st": "Um raio luminoso monocromático vermelho, que se propaga no ar em temperatura ambiente, incide sob um ângulo $\\theta$ na superfície plana de separação com glicerina. Dentre as figuras abaixo, a que melhor representa uma possível descrição do comportamento desse raio de luz, após a incidência no dióptro plano, é\n\n{{fig}}",
+  "alts": [
+   "figura (a)",
+   "figura (b)",
+   "figura (c)",
+   "figura (d)"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa26-f56",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "As usinas nucleares se utilizam da fissão do isótopo de urânio-235 (U-235) para a produção de energia elétrica.\n\nO processo de fissão nuclear começa no reator e a energia liberada é utilizada para aquecer a água, cujo vapor é então conduzido à turbina do gerador.\n\nConsidere uma determinada usina nuclear que, a partir da fissão do U-235, gera $1600\\ \\mathrm{MW}$ de energia elétrica, com rendimento de 32%.\n\nConsiderando que no processo de conversão de energia nuclear em energia térmica tem-se uma taxa de aproveitamento do U-235 igual a 0,08%, pode-se concluir que, em um dia de funcionamento, a quantidade de urânio, em kg, que sofre fissão é igual a",
+  "alts": [
+   "$0{,}50$",
+   "$6{,}0$",
+   "$40$",
+   "$200$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa26-f57",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "MHS|Massa Mola",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/afa-2026/afa26-f57.png",
+  "st": "Considere o bloco A de massa igual a $4\\ \\mathrm{kg}$, inicialmente em repouso, apoiado sobre uma superfície horizontal $x$, perfeitamente lisa, e preso a uma mola ideal de constante elástica $150\\ \\mathrm{N/m}$, conforme a figura a seguir.\n\n{{fig}}\n\nEsse bloco A é então afastado $0{,}50\\ \\mathrm{m}$ de sua posição inicial ($x = 0$) e abandonado, em $t = 0$, passando a oscilar em movimento harmônico simples (MHS) de período $T$.\n\nNo instante $t = T$ um outro bloco B, colide inelasticamente com o bloco A. Forma-se assim um sistema AB, de dois corpos, que passa a oscilar em MHS com período $T' = 2T$. Considere que, na colisão, os blocos A e B se comportem como um sistema isolado de forças externas e que imediatamente antes da colisão, a velocidade de B era de $2\\ \\mathrm{m/s}$.\n\nNessas condições, a amplitude de oscilação, em metro, do sistema AB será igual a",
+  "alts": [
+   "$0{,}40$",
+   "$0{,}50$",
+   "$0{,}60$",
+   "$0{,}70$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa26-f58",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/afa-2026/afa26-f58.png",
+  "st": "Um dispositivo composto de dois sistemas massa-mola idênticos, 1 e 2, apresentados na figura a seguir, executam movimentos harmônicos simples dados pelas equações\n\n$$x_1(t) = A\\cos[\\omega t] \\quad \\text{e} \\quad x_2(t) = A\\cos[\\omega t + \\pi]$$\n\nem que $A$ é a amplitude de oscilação e $\\omega$ a pulsação dos sistemas.\n\n{{fig}}\n\nIluminando-se o dispositivo com uma luz estroboscópica de frequência $f$, observa-se no ponto A apenas uma massa estacionária no tempo.\n\nConsidere que os pontos O e O' sejam os pontos de equilíbrio dos sistemas 1 e 2, respectivamente.\n\nNessas condições, o valor máximo da frequência estroboscópica $f$ é dado por",
+  "alts": [
+   "$\\dfrac{\\omega}{\\pi}$",
+   "$\\omega\\pi$",
+   "$\\dfrac{2\\omega}{\\pi}$",
+   "$2\\omega\\pi$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa26-f59",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2026/afa26-f59-1.png",
+   "figuras/afa-2026/afa26-f59-2.png"
+  ],
+  "st": "Uma lente cilíndrica pode ser obtida enchendo-se uma taça de vidro com água pura e límpida. O seu comportamento óptico no ar pode ser caracterizado observando-se a palavra FAB, impressa em uma folha, através da lente, por um observador O, como mostrado nas figuras 1, 2 e 3 a seguir.\n\n{{fig}}\n\nPode-se realizar um outro experimento óptico com essa lente, utilizando-se a palavra impressa ACADEMIA, como objeto, para ser visualizado pelo observador O, como mostra a figura 4, na mesma configuração utilizada na figura 2.\n\n{{fig2}}\n\nConsidere que a água permaneça em repouso em relação à taça durante as observações, que as distorções ópticas nas imagens devido à curvatura da superfície da lente sejam desconsideradas e que as palavras sejam observadas com as folhas, nas quais estão impressas, sempre paralelas ao eixo de simetria do cilindro que compõe a taça.\n\nNessas condições, são feitas as seguintes afirmativas.\n\n**I -** A lente se comporta opticamente como uma lente côncavo-convexa.\n\n**II -** A lente se comporta opticamente como uma lente plano-convexa.\n\n**III -** A imagem observada da palavra ACADEMIA é, como um todo, enantiomorfa.\n\n**IV -** As imagens observadas das letras C, D e E, na palavra ACADEMIA, são não enantiomorfas.\n\n**V -** As imagens observadas das letras A, M e I, na palavra ACADEMIA, são todas enantiomorfas.\n\nSão corretas apenas as afirmativas",
+  "alts": [
+   "I, II, III",
+   "I, III, V",
+   "II, III, IV",
+   "II, IV, V"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa26-f60",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "MHS|Velocidade/Aceleração Máxima",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": [
+   "figuras/afa-2026/afa26-f60-1.png",
+   "figuras/afa-2026/afa26-f60-2.png"
+  ],
+  "st": "Um bloco A está apoiado sobre uma balança B fixada em uma plataforma P, plana e horizontal, que oscila na vertical, em movimento harmônico simples (MHS), com uma amplitude igual a $20\\ \\mathrm{cm}$, conforme ilustrado na figura 1.\n\n{{fig}}\n\nA cada instante, um sensor envia para um computador a leitura da balança em função da posição $x$ da plataforma, obtendo-se o gráfico ilustrado na figura 2.\n\n{{fig2}}\n\nNessas condições, o período de oscilação da plataforma é, em segundo(s), igual a",
+  "alts": [
+   "$0{,}8$",
+   "$1{,}2$",
+   "$1{,}8$",
+   "$2{,}4$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa26-f61",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/afa-2026/afa26-f61.png",
+  "st": "Considere duas fontes coerentes, $F_1$ e $F_2$, que emitem ondas de frequência $f$ na superfície de um líquido em que a velocidade de propagação das perturbações é constante e igual a $v$.\n\nEssas ondas criam uma malha de interferência bidimensional representada, através de linhas ventrais, na figura seguinte.\n\n{{fig}}\n\nConsidere os pontos P e Q pertencentes a duas linhas ventrais distintas e não simétricas, cujas distâncias às fontes 1 e 2 sejam, respectivamente, $p_1$ e $p_2$ e $q_1$ e $q_2$, como mostra a figura acima.\n\nNessas condições, a razão entre as diferenças de caminhos, $\\dfrac{\\Delta p}{\\Delta q}$, onde $\\Delta p = |p_1 - p_2|$ e $\\Delta q = |q_1 - q_2|$, que separam esses pontos das fontes coerentes é dada por",
+  "alts": [
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{3}{4}$",
+   "$\\dfrac{4}{3}$",
+   "$\\dfrac{3}{2}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa26-f62",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2026/afa26-f62.png",
+  "st": "A figura a seguir representa duas partículas A e B, ambas com massas iguais a $40\\ \\mathrm{g}$, sob a ação exclusiva de um campo elétrico uniforme $\\vec{E}$ de intensidade $2{,}0\\cdot10^3\\ \\mathrm{V\\cdot m^{-1}}$.\n\nA partícula A está descarregada eletricamente e a B possui uma carga elétrica negativa de módulo igual a $8\\ \\mu\\mathrm{C}$. No instante $t_0 = 0$, elas estão $2000\\ \\mathrm{m}$ uma da outra e suas respectivas velocidades são $\\vec{v}_A$ e $\\vec{v}_B$, cujo módulo vale $32\\ \\mathrm{m/s}$.\n\n{{fig}}\n\nSabe-se que não há interação entre elas e, durante o movimento, ocorrem duas ultrapassagens, quando ambas se movem no mesmo sentido.\n\nNessas condições, o intervalo dos possíveis valores de $|\\vec{v}_A|$, em m/s, está corretamente representado na alternativa",
+  "alts": [
+   "$5 < |\\vec{v}_A| < 8$",
+   "$8 < |\\vec{v}_A| < 9$",
+   "$9 < |\\vec{v}_A| < 11$",
+   "$10 < |\\vec{v}_A| < 12$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa26-f63",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/afa-2026/afa26-f63.png",
+  "st": "Tem-se quatro cargas elétricas fixadas nos vértices de um quadrado de lado $\\ell$. As cargas nos vértices A e B são positivas e de mesmo módulo $Q$. Já as cargas fixadas em C e D, $q_1$ e $q_2$, respectivamente, são de mesma natureza e não se tem conhecimento de seus módulos. A partir dessa configuração, uma carga $q$, de módulo e natureza desconhecidos, é abandonada no centro geométrico desse quadrado e verifica-se a ação de uma força resultante $\\vec{F}$, conforme a figura.\n\n{{fig}}\n\nCom base no exposto acima assinale a alternativa **INCORRETA**:",
+  "alts": [
+   "Caso $q_1 < 0$ e $q_2 < 0$, tem-se $q_1 - q_2 = 0$.",
+   "Se $q < 0$, $q_1 > 0$ e $q_2 > 0$, tem-se $q_1 + q_2 = +Q$.",
+   "A relação $q_1 + q_2 = +Q$ é uma das situações possíveis, desde que $q$, $q_1$ e $q_2$ sejam positivas.",
+   "Se $q$, $q_1$ e $q_2$ forem negativas, a carga $q$, no centro do quadrado, não ficará sob a ação da força resultante descrita na figura."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa26-f64",
+  "prova": "AFA",
+  "ano": "2026",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Cinemática escalar|Transmissão de Movimento"
+  ],
+  "fig": [
+   "figuras/afa-2026/afa26-f64-1.png",
+   "figuras/afa-2026/afa26-f64-2.png",
+   "figuras/afa-2026/afa26-f64-3.png"
+  ],
+  "st": "Os dínamos são geradores de corrente elétrica utilizados em bicicletas para acender uma pequena lâmpada. Para isso é necessário que a parte móvel (rotor) esteja em contato com o pneu da bicicleta por meio de uma pequena polia, conforme ilustrado na figura 1.\n\n{{fig}}\n\nO movimento do pneu é transmitido à pequena polia de contato convertendo energia mecânica em elétrica. A cada volta do rotor os polos norte e sul do imã passam em frente a cada uma das duas bobinas, alterando o fluxo de indução magnética através delas, conforme esquematizado na figura 2.\n\n{{fig2}}\n\nPara determinada velocidade da bicicleta tem-se que o comportamento do fluxo de indução magnética ($\\Phi$), em função do tempo ($t$), pode ser descrito pelo gráfico seguinte.\n\n{{fig3}}\n\nA partir da análise das figuras 1 e 2 e do gráfico acima, examine as assertivas seguintes:\n\n**I -** Considerando o raio da polia de contato igual a $2\\ \\mathrm{cm}$ e não havendo deslizamento da roda e nem da polia, pode-se afirmar que a velocidade da bicicleta é de $36\\ \\mathrm{km/h}$.\n\n**II -** A força eletromotriz máxima disponível nos terminais da lâmpada é $12\\ \\mathrm{V}$.\n\n**III -** O módulo da carga elétrica transportada pela corrente elétrica, em cada ciclo, é igual a $0{,}15\\ \\mu\\mathrm{C}$, considerando-se a resistência elétrica da lâmpada igual a $2{,}4\\ \\Omega$.\n\nSão verdadeiras as assertivas",
+  "alts": [
+   "I e II, somente.",
+   "I e III, somente.",
+   "II e III, somente.",
+   "I, II e III."
+  ],
+  "g": 0
+ }
+]

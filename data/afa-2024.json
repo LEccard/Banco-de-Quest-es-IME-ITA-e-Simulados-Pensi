@@ -1,0 +1,342 @@
+[
+ {
+  "id": "afa24-f49",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/afa-2024/afa24-f49.png",
+  "st": "Um veículo se desloca ao longo de uma estrada reta e plana, em um movimento retrógrado e uniformemente acelerado. Nessas condições, assinale a alternativa que contém o diagrama horário que melhor representa esse movimento, sabendo que $S$ indica posição, $v$ velocidade e $a$ aceleração.\n\n{{fig}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa24-f50",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2024/afa24-f50.png",
+  "st": "Duas partículas, A e B, de massas $4m$ e $m$, respectivamente, movimentam-se sobre uma superfície plana e horizontal, ao longo de uma mesma trajetória. O coeficiente de atrito cinético entre essa superfície e cada partícula é o mesmo e igual a $\\mu_A = \\mu_B = 0{,}1$.\n\nA figura abaixo indica as posições das partículas no instante $t_0 = 0$, quando as velocidades de A e B valem, respectivamente, $40\\ \\mathrm{m/s}$ e $-10\\ \\mathrm{m/s}$.\n\n{{fig}}\n\nA partir desse instante as duas partículas estão sujeitas, na direção de seus movimentos, apenas à ação da força de atrito com a superfície. Em dado momento elas colidem, sofrendo um choque parcialmente elástico, de coeficiente de restituição $e = 0{,}25$. Durante essa rápida colisão, o sistema é considerado isolado e, logo após, as partículas novamente voltam a ter sobre elas, na direção do movimento, a ação exclusiva da força de atrito, permanecendo em movimento uniformemente variado até pararem.\n\nNessas condições, ao atingir o repouso, a partícula A estará na posição $S_A$, em metros, igual a",
+  "alts": [
+   "$87{,}50$",
+   "$200{,}0$",
+   "$312{,}5$",
+   "$400{,}0$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa24-f51",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/afa-2024/afa24-f51.png",
+  "st": "O sistema representado na figura seguinte é composto por um bloco de dimensões desprezíveis e de massa $m$ apoiado em um plano inclinado, que forma um ângulo $\\alpha$ com a direção horizontal. O sistema possui uma mola ideal de constante elástica $k$ e comprimento natural $x_0$.\n\n{{fig}}\n\nO bloco se encontra apenas encostado na mola e em equilíbrio, na posição A, a uma altura $y_A$. Nesse momento, a mola está travada e comprimida de um valor $x$. Quando a mola é destravada, o bloco, pela ação da força elástica, percorre a distância $d$, sem atrito, indicada na figura, até atingir o ponto B, a uma altura $y_B$, onde ocorre a inversão do sentido de seu deslocamento.\n\nConsiderando $g$ o módulo da aceleração da gravidade, a distância $d$ percorrida pelo bloco é dada na alternativa",
+  "alts": [
+   "$\\dfrac{kx_0^2}{mg\\,\\mathrm{sen}\\,\\alpha}$",
+   "$\\dfrac{kx^2}{2mg\\,\\mathrm{sen}\\,\\alpha}$",
+   "$\\dfrac{k(y_B-y_A)^2}{mg\\,\\mathrm{sen}\\,\\alpha}$",
+   "$\\dfrac{k(y_B-y_A)^2}{2mg\\,\\mathrm{sen}\\,\\alpha}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa24-f52",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": null,
+  "st": "Uma partícula de massa $2\\ \\mathrm{kg}$ desloca-se em uma trajetória horizontal, sem atrito, com velocidade escalar de $10\\ \\mathrm{m/s}$, quando uma força $\\vec{F}$, de intensidade constante na direção do deslocamento, passa a agir sobre ela durante um intervalo de tempo $\\Delta t$. Dado que o impulso dessa força é igual a $-28\\ \\mathrm{N\\cdot s}$, a velocidade escalar da partícula no instante em que cessa a ação da força $\\vec{F}$, em m/s, é",
+  "alts": [
+   "$3$",
+   "$0$",
+   "$-2$",
+   "$-4$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa24-f53",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": "figuras/afa-2024/afa24-f53.png",
+  "st": "Um Cadete acaba de ser selecionado para estagiar em um laboratório e tem a missão de caracterizar um novo material. Para iniciar essa caracterização, foi montado um aparato experimental, representado pelo esquema abaixo, com o objetivo de determinar sua condutibilidade térmica.\n\n{{fig}}\n\nO experimento consiste em um tubo feito desse novo material, de comprimento $L = 20\\ \\mathrm{cm}$, raio externo $r = 10\\ \\mathrm{cm}$, espessura $\\varepsilon = 3\\ \\mathrm{mm}$ e possui as duas extremidades fechadas com material isolante. No seu interior, onde foi feito vácuo, é colocado um resistor $R$ para aquecer o sistema internamente com uma quantidade de calor conhecida e constante igual a $1000\\ \\mathrm{cal}$. Após estabelecido regime permanente, o Cadete aferiu durante $5{,}0$ minutos as temperaturas interna e externa, obtendo respectivamente, $T_i = 50\\ {}^\\circ\\mathrm{C}$ e $T_e = 25\\ {}^\\circ\\mathrm{C}$. Nessas condições, a condutibilidade térmica, em $\\mathrm{W\\cdot m^{-1}\\cdot K^{-1}}$, medida pelo Cadete, vale",
+  "alts": [
+   "$1{,}2\\times10^{-2}$",
+   "$1{,}4\\times10^{-2}$",
+   "$1{,}6\\times10^{-2}$",
+   "$2{,}0\\times10^{-2}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa24-f54",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": "figuras/afa-2024/afa24-f54.png",
+  "st": "A figura a seguir representa trocas de calor e realização de trabalho em uma máquina térmica. Nela estão indicados os valores da temperatura $T_1$ e da quantidade de calor cedido $Q_1$, relativos à fonte quente, e do trabalho $\\tau$ realizado por essa máquina. Além disso, tem-se que $T_2$ e $Q_2$ correspondem, respectivamente, à temperatura e à quantidade de calor rejeitada para a fonte fria.\n\n{{fig}}\n\nSeu rendimento corresponde a 75% do rendimento da máquina de Carnot, em regime de funcionamento entre as temperaturas $T_1$ e $T_2$. Nessas condições, a temperatura $T_2$, da fonte fria, é, em kelvin,",
+  "alts": [
+   "$100$",
+   "$240$",
+   "$513$",
+   "$613$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa24-f55",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Lentes|Lente em um Dioptro"
+  ],
+  "fig": [
+   "figuras/afa-2024/afa24-f55-1.png",
+   "figuras/afa-2024/afa24-f55-2.png",
+   "figuras/afa-2024/afa24-f55-3.png"
+  ],
+  "st": "Considere um sistema óptico constituído de um tubo cilíndrico opaco no qual foi acoplado internamente uma lente esférica gaussiana plano-convexa, de índice de refração $n = 1{,}5$ e raio de curvatura $R = 0{,}5\\ \\mathrm{m}$ para a face convexa, conforme Figura 1 a seguir.\n\n{{fig}}\n\nNessa disposição, a lente divide o tubo em duas partes que são preenchidas com materiais homogêneos, transparentes e isotrópicos de índices de refração $n_1 = 2$ e $n_2 = 1$, tal que $n_1 > n > n_2$.\n\nA partir dessa configuração, faz-se incidir um feixe de luz paralelo ao eixo do cilindro e ao eixo óptico principal da lente, que, após refratar-se, converge para o ponto focal P (Figura 2).\n\n{{fig2}}\n\nPosteriormente, utilizando o mesmo sistema óptico, porém trocando-se o material de índice de refração $n_1$ por um outro, também homogêneo, transparente e isotrópico, de índice de refração $n_3 = 3$, e incidindo o mesmo feixe de luz paralelo ao eixo do cilindro sobre a lente, obtêm-se o ponto focal P' (Figura 3).\n\n{{fig3}}\n\nNessas condições, a razão $\\left(\\dfrac{P}{P'}\\right)$ entre as distâncias P e P' é dada por",
+  "alts": [
+   "$\\dfrac{1}{2}$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa24-f56",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "MHS|Massa Mola",
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2024/afa24-f56.png",
+  "st": "Considere que, sob a ação da gravidade $\\vec{g}$, dois blocos pontuais de massas $m_1$ e $m_2$ são colocados em movimento ao serem abandonados de altitudes $h_1$ e $h_2$, respectivamente, das rampas apresentadas nas figuras 1 e 2 seguintes.\n\n{{fig}}\n\nAs alturas $h_1$ e $h_2$ são tais que as massas $m_1$ e $m_2$ passam pelos pontos A e A' dos *loopings* de diâmetros $d$ e $2d$, na iminência de destacamento das rampas. Ao chegarem nos pontos B e B', nos quais existem duas molas ideais idênticas de constantes elásticas $k$ e sem deformação, os blocos $m_1$ e $m_2$ se acoplam elasticamente às molas e passam a oscilar em movimento harmônico simples de amplitudes $A_1$ e $A_2$, respectivamente.\n\nConsidere que as extremidades C e C' das molas estejam fixas e que não haja qualquer efeito dissipativo nas situações apresentadas.\n\nNessas condições, a razão, $\\left(\\dfrac{A_1}{A_2}\\right)$, entre as amplitudes de oscilação das massas $m_1$ e $m_2$ é dada por",
+  "alts": [
+   "$\\sqrt{\\dfrac{m_1}{2m_2}}$",
+   "$\\sqrt{\\dfrac{2h_1}{5h_2}}$",
+   "$\\sqrt{\\dfrac{5m_2}{2m_1}}$",
+   "$\\sqrt{\\dfrac{2h_2}{h_1}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa24-f57",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Ondas 1|Equação da Onda",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": [
+   "figuras/afa-2024/afa24-f57-1.png",
+   "figuras/afa-2024/afa24-f57-2.png"
+  ],
+  "st": "Duas ondas periódicas harmônicas dadas pelas equações de onda $y_1$ e $y_2$, em unidades do sistema internacional, apresentadas abaixo, propagam-se em uma corda homogênea de comprimento $L = 1\\ \\mathrm{m}$.\n\n$$y_1(x,t) = -(0{,}10)\\cos[2\\pi x + 1600\\pi t]$$\n\n$$y_2(x,t) = +(0{,}10)\\cos[2\\pi x - 1600\\pi t]$$\n\nA corda possui duas extremidades fixas em paredes rígidas nos pontos A e B de acordo com o diagrama abaixo.\n\n{{fig}}\n\nA superposição dessas ondas estabelece o fenômeno de interferência conhecido como ondas estacionárias.\n\nConsidere que a velocidade de propagação das ondas na corda seja constante e que não ocorra nenhum tipo de dissipação energética no sistema.\n\nNessas condições, a equação da onda estacionária resultante na corda, $y_R(x,t)$, e a representação do respectivo harmônico estabelecido são melhor apresentadas na opção\n\n{{fig2}}",
+  "alts": [
+   "$y_R(x,t) = (0{,}1)\\,\\mathrm{sen}[2\\pi x]\\cos[2\\pi x - 1600\\pi t]$ e o diagrama (a) da figura",
+   "$y_R(x,t) = (0{,}2)\\,\\mathrm{sen}[4\\pi x]\\,\\mathrm{sen}[1600\\pi t]$ e o diagrama (b) da figura",
+   "$y_R(x,t) = (0{,}1)\\,\\mathrm{sen}[1600\\pi t]\\,\\mathrm{sen}[4\\pi x]$ e o diagrama (c) da figura",
+   "$y_R(x,t) = (0{,}2)\\,\\mathrm{sen}[2\\pi x]\\,\\mathrm{sen}[1600\\pi t]$ e o diagrama (d) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa24-f58",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/afa-2024/afa24-f58.png",
+  "st": "Sobre um plano inclinado, perfeitamente liso e que não interage eletricamente com outros corpos, está fixada uma partícula A, eletrizada com carga $+Q_A$. Inicialmente, uma outra partícula B, eletrizada com carga $+Q_B$, é abandonada na posição indicada na figura a seguir.\n\n{{fig}}\n\nNessa condição inicial tem-se que o campo elétrico no ponto P, entre as partículas A e B, é nulo; a distância de B a P é 4 vezes a distância de A até P; a massa de B é $m_B$; $\\theta$ é o ângulo de inclinação do plano inclinado em relação à horizontal; $K$ é a constante eletrostática do meio; e $g$ é a aceleração da gravidade.\n\nApós esse instante inicial, observa-se que a partícula B se move lentamente ao longo do plano inclinado, atingindo uma posição de equilíbrio estático, de forma que a distância final entre as partículas A e B fique igual a",
+  "alts": [
+   "$\\dfrac{1}{2}Q_A\\sqrt{\\dfrac{K}{m_B\\,g\\,\\mathrm{sen}\\,\\theta}}$",
+   "$\\dfrac{1}{4}Q_A\\sqrt{\\dfrac{K}{m_B\\,g\\cos\\theta}}$",
+   "$\\dfrac{1}{4}Q_B\\sqrt{\\dfrac{K}{m_B\\,g\\,\\mathrm{sen}\\,\\theta}}$",
+   "$\\dfrac{1}{2}\\sqrt{\\dfrac{K\\,Q_A\\,Q_B}{m_B\\,g\\cos\\theta}}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa24-f59",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Geradores e Receptores|Rendimento"
+  ],
+  "fig": "figuras/afa-2024/afa24-f59.png",
+  "st": "Na Figura 1 a seguir, tem-se a representação esquemática de um circuito simples, constituído por um gerador de força eletromotriz $\\varepsilon$ e resistência interna $r$, que alimenta um reostato de resistência variável $R$. O gráfico da Figura 2 descreve o comportamento da potência útil, $P_U$, do gerador em função da corrente $i$, onde $i_1$ é a medida da corrente elétrica no circuito quando o gerador entrega a esse a máxima potência.\n\n{{fig}}\n\nCom base nas informações fornecidas, avalie as afirmações abaixo.\n\n**I.** Da simetria do gráfico, pode-se concluir que a corrente $i_1$ é a metade da corrente de curto-circuito do gerador.\n\n**II.** No regime de máxima transferência de potência, a diferença de potencial nos terminais do gerador é igual à força eletromotriz $\\varepsilon$.\n\n**III.** A área do gráfico fornece a diferença de potencial do circuito.\n\n**IV.** A resistência elétrica do reostato será $R = r$ quando o gerador transferir máxima potência ao circuito.\n\nEstão corretas apenas as afirmações",
+  "alts": [
+   "I e II.",
+   "II e III.",
+   "I e IV.",
+   "III e IV."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa24-f60",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletromagnetismo 1|Bússola"
+  ],
+  "fig": "figuras/afa-2024/afa24-f60.png",
+  "st": "Alguns materiais, quando submetidos a campos magnéticos, exibem uma espécie de efeito memória, que nada mais é do que uma imantação residual que persiste no material mesmo após a retirada do campo magnético externo que a gerou.\n\nÉ essa propriedade que permite a fabricação de ímãs permanentes, como os de neodímio.\n\nO gráfico abaixo representa genericamente um comportamento desse tipo, onde $B_{ext}$ é a intensidade do campo magnético aplicado e $M$ é a intensidade da magnetização no material.\n\n{{fig}}\n\nDe posse dessas informações, avalie as afirmações abaixo.\n\n**I.** Apenas materiais caracterizados como ferromagnéticos exibem esse comportamento.\n\n**II.** O fenômeno descrito é conhecido como histerese magnética.\n\n**III.** Quanto mais estreito o ciclo representado nesse gráfico, menor é o magnetismo residual adquirido pelo material.\n\n**IV.** A principal vantagem observada nesse processo é o fato de não haver dissipação de energia no sistema.\n\nEstão corretas apenas as afirmações",
+  "alts": [
+   "I, III e IV.",
+   "II, III e IV.",
+   "I, II e III.",
+   "I, II e IV."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa24-f61",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Eletromagnetismo 2|Efeito Hall",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/afa-2024/afa24-f61.png",
+  "st": "O circuito elétrico, mostrado na figura a seguir, é composto por uma placa metálica retangular ôhmica, de largura $L$, conectada por meio de fios ideais a um gerador de força eletromotriz $\\varepsilon$ e resistência interna $r$, e que está imersa numa região onde atua um campo magnético uniforme de intensidade $B$.\n\nAo ser estabelecida uma corrente elétrica no circuito, surge uma diferença de potencial $V_{MN}$ na placa metálica, entre os pontos M e N.\n\n{{fig}}\n\nNessas condições, sendo $U_G$ a diferença de potencial nos terminais do gerador, a velocidade dos portadores de carga e a intensidade da corrente elétrica são, respectivamente,",
+  "alts": [
+   "$\\dfrac{V_{MN}}{BL}$, $\\dfrac{\\varepsilon - U_G}{r}$",
+   "$\\dfrac{V_{MN}}{L}$, $\\dfrac{\\varepsilon}{r}$",
+   "$\\dfrac{V_{MN}}{L}$, $\\dfrac{\\varepsilon - U_G}{r}$",
+   "$\\dfrac{V_{MN}}{BL}$, $\\dfrac{\\varepsilon}{r}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa24-f62",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/afa-2024/afa24-f62.png",
+  "st": "O bloco maciço e homogêneo, representado na figura a seguir, de volume $V_c$ e densidade $d_c$, totalmente imerso em um líquido (em repouso e de densidade $d_L$), está em equilíbrio quando suspenso por um fio inextensível que o prende a uma barra homogênea ôhmica condutora, de resistência elétrica $R$ e comprimento $L$, percorrida por uma corrente elétrica $i$ fornecida pelo gerador ideal de força eletromotriz $\\varepsilon$.\n\n{{fig}}\n\nEssa barra condutora está em equilíbrio, na direção horizontal, em uma região em que atua o campo magnético uniforme, perpendicular ao plano da folha, de magnitude $B$.\n\nSendo $g$ o módulo da aceleração da gravidade e desconsiderando as massas das molas, da barra condutora e dos fios, a resistência elétrica da barra vale",
+  "alts": [
+   "$\\dfrac{B\\varepsilon L}{V_c\\,g\\,d_c}$",
+   "$\\dfrac{B\\varepsilon L}{V_c\\,g\\,(d_L-d_c)}$",
+   "$\\dfrac{B\\varepsilon L}{V_c\\,g\\,d_L}$",
+   "$\\dfrac{B\\varepsilon L}{V_c\\,g\\,(d_c-d_L)}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa24-f63",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "A consolidação definitiva da ideia do átomo veio ao final do século XIX, quando o avanço nos estudos da estrutura corpuscular da matéria trouxe evidências experimentais de resultados até então teóricos, surgindo à época alguns modelos que tentavam representar o átomo. Em relação a esses modelos atômicos clássicos são feitas as seguintes afirmações:\n\n**I.** No modelo atômico de Bohr, a frequência da radiação eletromagnética assume valores discretizados, a qual está relacionada com a diferença entre as energias correspondentes a dois estados.\n\n**II.** Considerando o modelo atômico de Rutherford, para o átomo de hidrogênio, podemos afirmar que a aceleração do elétron pode ser calculada por meio da expressão $a = K\\cdot q^2\\cdot m_e^{-1}$, em que $K$ é a constante eletrostática do meio, $q$ é a carga elementar, e $m_e$ é a massa do elétron.\n\n**III.** No modelo atômico de Bohr, quando se analisa os níveis de energia, o estado estacionário é menos energético que o estado fundamental e que os estados excitados.\n\n**IV.** A energia emitida pela radiação eletromagnética no modelo atômico de Rutherford é proporcional a $hf$, em que $h$ é a constante de Planck e $f$ é a frequência da radiação eletromagnética.\n\nEstá(ão) correta(s) apenas a(s) afirmação(ões)",
+  "alts": [
+   "I.",
+   "I e II.",
+   "II e III.",
+   "I, III e IV."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa24-f64",
+  "prova": "AFA",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo"
+  ],
+  "fig": null,
+  "st": "Em alguns filmes de ficção científica é comum a estória sobre expedições interplanetárias em busca de um planeta potencialmente habitável e no qual seja possível reconstruir a civilização humana. Considere uma nave com o objetivo de chegar em um ponto P, situado numa região do Universo onde parece existir um planeta com condições similares às da Terra. Quando essa nave partiu da Terra, Fabinho, filho do Comandante da tripulação, tinha 10 anos e 4 meses de idade. Para o Comandante, que viajou em sua nave a uma velocidade de 0,80 da velocidade da luz no vácuo, passou-se 12 meses até chegar ao ponto P. Nesse intervalo de tempo, Fabinho, que se encontra na Terra, terá uma idade, em anos, aproximadamente igual a",
+  "alts": [
+   "$11$",
+   "$12$",
+   "$13$",
+   "$14$"
+  ],
+  "g": 1
+ }
+]
