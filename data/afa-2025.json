@@ -1,0 +1,350 @@
+[
+ {
+  "id": "afa25-f49",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2025/afa25-f49.png",
+  "st": "Duas partículas A e B se deslocam ao longo de eixos retilíneos paralelos tendo suas posições, em função do tempo, dadas pelo gráfico a seguir.\n\n{{fig}}\n\nObserva-se que a partícula A se encontra em movimento uniforme desde $t = 0$ e que a partícula B só inicia seu movimento uniformemente variado a partir do repouso, em $t = 2{,}0\\ \\mathrm{s}$.\n\nNessas condições, a distância, em metros, que separa as duas partículas, A e B, no instante $t = 8{,}0\\ \\mathrm{s}$, vale",
+  "alts": [
+   "84",
+   "76",
+   "52",
+   "12"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa25-f50",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2025/afa25-f50.png",
+  "st": "Um plano, perfeitamente liso, é inclinado em relação à horizontal. Em $t = 0$, duas partículas, A e B, de massas iguais, são colocadas, respectivamente, na base e no topo desse plano, e passam a se movimentar de acordo com as funções horárias $S_A = -2 + 6t - 2{,}5t^2$ e $S_B = 4 - 2{,}5t^2$, escritas em relação à origem dos espaços (0), e em unidades do SI, conforme ilustra a figura a seguir.\n\n{{fig}}\n\nEm determinado instante A e B sofrem uma colisão perfeitamente elástica. Após essa colisão, B atinge uma altura vertical máxima, medida em metros e em relação à horizontal de referência, igual a",
+  "alts": [
+   "1,00",
+   "1,55",
+   "1,80",
+   "2,25"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa25-f51",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": null,
+  "st": "Dois vetores de mesma direção e sentidos opostos, $\\vec{A}$ e $\\vec{B}$, quando somados resultam em um vetor cujo módulo vale $1{,}0\\ \\mathrm{u}$. Ao se calcular a diferença entre $\\vec{A}$ e $\\vec{B}$, obtém-se um vetor cujo módulo vale $5{,}0\\ \\mathrm{u}$.\n\nConsidere um vetor $\\vec{C}$ com módulo igual ao do vetor $\\vec{A}$ e formando um ângulo de $120^\\circ$ em relação ao vetor $\\vec{B}$.\n\nNessas condições, a soma dos vetores $\\vec{A}$ e $\\vec{C}$ resultará em um vetor de módulo igual a",
+  "alts": [
+   "$2\\sqrt{2}\\ \\mathrm{u}$",
+   "$2\\sqrt{3}\\ \\mathrm{u}$",
+   "$3\\sqrt{2}\\ \\mathrm{u}$",
+   "$3\\sqrt{3}\\ \\mathrm{u}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa25-f52",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": [
+   "figuras/afa-2025/afa25-f52-1.png",
+   "figuras/afa-2025/afa25-f52-2.png",
+   "figuras/afa-2025/afa25-f52-3.png"
+  ],
+  "st": "Sobre um plano, inicialmente na direção horizontal, é apoiado um bloco de massa $1\\ \\mathrm{kg}$ e de dimensões desprezíveis, conforme figura 1.\n\n{{fig}}\n\nEm seguida, o plano é inclinado para $30^\\circ$, conforme figura 2; sendo que, nesse momento o bloco fica na iminência de descer ao longo do plano.\n\n{{fig2}}\n\nPosteriormente, uma mola ideal é presa ao topo do plano inclinado; deforma-se de $5\\ \\mathrm{cm}$ essa mola e prende-se a outra extremidade dela ao bloco, conforme figura 3.\n\n{{fig3}}\n\nObserva-se, então, que o bloco permanece em repouso, porém, agora na iminência de subir ao longo do plano inclinado.\n\nNessas condições, a constante elástica da mola, em N/m, vale",
+  "alts": [
+   "5",
+   "30",
+   "100",
+   "200"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa25-f53",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": [
+   "figuras/afa-2025/afa25-f53-1.png",
+   "figuras/afa-2025/afa25-f53-2.png"
+  ],
+  "st": "Duas esferas maciças, A e B, de mesmo volume, são colocadas, sucessivamente, dentro de um recipiente contendo certo líquido. Em condições de equilíbrio hidrostático observa-se que a esfera A fica com $2/3$ de seu volume submerso, enquanto a B, por sua vez, fica com $1/2$ de seu volume submerso, como representado nas figuras a seguir.\n\n{{fig}}\n\nEm outro momento, essas mesmas esferas, A e B, se comportam como partículas que se movimentam inicialmente em sentidos opostos, sobre um plano liso e horizontal, conforme figura a seguir, e sofrem uma colisão frontal parcialmente elástica, com coeficiente de restituição igual a $1/3$.\n\n{{fig2}}\n\nConsiderando que antes da colisão a razão entre os módulos das velocidades de B e A valia 2, $\\dfrac{V_B}{V_A} = 2$, tem-se que, após a colisão, a razão entre as velocidades de B e A, $\\dfrac{V'_B}{V'_A}$, será igual a",
+  "alts": [
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{7}{3}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa25-f54",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2025/afa25-f54.png",
+  "st": "Um êmbolo móvel, situado a uma altura de $15\\ \\mathrm{cm}$ da base de um cilindro de paredes adiabáticas e de raio $R = 10\\ \\mathrm{cm}$, confina uma porção de um gás ideal monoatômico, conforme indicado na figura a seguir.\n\n{{fig}}\n\nInicialmente, o gás está à temperatura ambiente e sob a pressão de $1\\cdot 10^5\\ \\mathrm{Pa}$. Mantendo-se a pressão constante, uma quantidade de calor Q é fornecida ao gás que expande de forma lenta e constante, enquanto sua temperatura é elevada. Imediatamente após retirar a fonte externa de calor, verifica-se que a temperatura do gás aumenta e o êmbolo fica posicionado a uma altura de $25\\ \\mathrm{cm}$. Sob essas condições, a quantidade de calor, em joules, fornecida ao gás foi igual a",
+  "alts": [
+   "150",
+   "750",
+   "3000",
+   "15000"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa25-f55",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": "figuras/afa-2025/afa25-f55.png",
+  "st": "Uma máquina térmica, operando entre as temperaturas $T_1$ e $T_2$ pode realizar quaisquer ciclos indicados no diagrama p x v abaixo.\n\n{{fig}}\n\nSabendo-se que o Ciclo de Carnot é representado por $A \\rightarrow E \\rightarrow B \\rightarrow C \\rightarrow D \\rightarrow A$, analise as assertivas a seguir.\n\nI - A quantidade de calor rejeitada para a fonte fria no ciclo $B \\rightarrow F \\rightarrow C \\rightarrow B$ é menor que a quantidade de calor rejeitada no ciclo $A \\rightarrow E \\rightarrow D \\rightarrow A$.\n\nII - O trabalho desenvolvido pela máquina no ciclo $A \\rightarrow E \\rightarrow B \\rightarrow C \\rightarrow D \\rightarrow A$ é maior que o trabalho no ciclo $A \\rightarrow E \\rightarrow B \\rightarrow C \\rightarrow D \\rightarrow G \\rightarrow A$.\n\nIII - O ciclo que apresenta o maior trabalho desenvolvido pela máquina é o Ciclo de Carnot.\n\nIV - A energia recebida pela máquina, sob a forma de trabalho, do meio externo nos ciclos $A \\rightarrow E \\rightarrow D \\rightarrow A$ e $B \\rightarrow F \\rightarrow C \\rightarrow B$ tem o mesmo módulo.\n\nPode-se afirmar que",
+  "alts": [
+   "as assertivas I e IV são corretas.",
+   "as assertivas II e III são corretas.",
+   "há apenas uma assertiva correta.",
+   "todas as assertivas estão incorretas."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa25-f56",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": null,
+  "st": "Uma onda periódica harmônica se propaga em uma corda homogênea, tensa e infinita de acordo com a função de onda, em unidades do SI, dada por\n\n$$Y_1(x,t) = 10\\,\\mathrm{sen}\\,[10x - 20\\pi t]$$\n\nUma segunda onda, $Y_2(x,t)$, também periódica harmônica, é sobreposta à onda inicial, de tal forma que a onda resultante na corda tem amplitude constante e igual ao dobro da amplitude da onda descrita por $Y_1(x,t)$.\n\nConsidere que a velocidade de propagação das ondas na corda é constante.\n\nNessas condições, das opções a seguir, a função de onda que melhor descreve a onda $Y_2(x,t)$ é dada por",
+  "alts": [
+   "$20\\,\\mathrm{sen}\\,[5x - 10\\pi t]$",
+   "$10\\,\\mathrm{sen}\\,[10x - 20\\pi t]$",
+   "$20\\,\\mathrm{sen}\\,[5x + 10\\pi t + \\pi]$",
+   "$10\\,\\mathrm{sen}\\,[10x - 20\\pi t + \\pi]$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa25-f57",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": "figuras/afa-2025/afa25-f57.png",
+  "st": "No alojamento de um Cadete, está presente uma janela de vidro, cuja condutibilidade térmica é $K_v = 0{,}8\\ \\mathrm{W\\cdot m^{-1}\\cdot K^{-1}}$.\n\nEm dias de inverno observa-se uma diferença pequena entre as temperaturas dos ambientes interno e externo a esse alojamento. Com o intuito de minimizar a perda de calor e aumentar essa diferença de temperatura entre os ambientes, através da janela de vidro, o Cadete aderiu uma placa de isopor completamente lisa sobre ela, conforme a ilustração a seguir.\n\n{{fig}}\n\nEssa placa de isopor tem uma condutibilidade térmica $K_{ISO} = 0{,}4\\ \\mathrm{W\\cdot m^{-1}\\cdot K^{-1}}$ e possui área e espessura idênticas às da janela de vidro. Após atingir o regime estacionário, o Cadete aferiu a temperatura da superfície do vidro em contato com o ambiente externo $T_{ext} = 5\\ {}^\\circ\\mathrm{C}$, e a temperatura interna, na superfície do isopor em contato com o ambiente interno, $T_{int} = 26\\ {}^\\circ\\mathrm{C}$. Considerando que o fluxo de calor ocorra apenas perpendicularmente à superfície do isopor e da janela de vidro, a temperatura T, em Kelvin, na interface entre o vidro e o isopor, vale",
+  "alts": [
+   "281",
+   "283",
+   "285",
+   "287"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa25-f58",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "Entre o final do século XIX e início do século XX várias questões da física estavam sem respostas. A física clássica não era suficiente para explicar todos os comportamentos observáveis da matéria. A teoria eletromagnética clássica, fundamentada nas equações de Maxwell, apesar de amplamente aplicável, não conseguia explicar alguns fenômenos.\n\nObserve a descrição suscinta de alguns fenômenos:\n\nI - Ondas eletromagnéticas são geradas por cargas aceleradas. Assim, quando um elétron, por exemplo, realiza um movimento de frequência f, a onda eletromagnética emitida também tem frequência f. Além disso, a velocidade de propagação dessa onda, no vácuo, vale aproximadamente $3{,}0\\cdot 10^8\\ \\mathrm{m/s}$.\n\nII - Um corpo bom absorvedor é um bom emissor de radiação térmica, assim como um mau absorvedor é um mau emissor. Um corpo negro é um corpo ideal, capaz de absorver toda a radiação térmica incidente nele e, portanto, emitir totalmente essa radiação. As moléculas na superfície de um corpo negro se comportam como osciladores harmônicos, que só admitem determinados valores de energia. Dessa forma, a emissão e absorção de energia em um corpo negro se dá em quantidades quantizadas.\n\nIII - Quando radiações eletromagnéticas incidem numa placa metálica, cargas elétricas podem absorver energia suficiente para escaparem. Essas cargas “arrancadas”, chamadas de fotoelétrons, possuem energias cinéticas que independem da intensidade da radiação incidente, mas que dependem da frequência dessa radiação.\n\nIV - Em um estado estacionário, o átomo não emite radiação eletromagnética. No entanto, quando o átomo passa de um estado estacionário para outro, ele acaba por emitir uma quantidade discreta de energia, igual à diferença entre as energias correspondentes aos dois estados.\n\nDos fenômenos citados acima, o único explicado satisfatoriamente pela teoria eletromagnética clássica é o descrito em",
+  "alts": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa25-f59",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Lentes|Visão"
+  ],
+  "fig": [
+   "figuras/afa-2025/afa25-f59-1.png",
+   "figuras/afa-2025/afa25-f59-2.png"
+  ],
+  "st": "Defeitos da visão, dependendo de sua gravidade, podem interromper o sonho de muitos jovens de se tornarem militares da Força Aérea Brasileira.\n\nConsidere que um desses jovens, ainda receoso com a possibilidade cirúrgica para correção de seu defeito visual, siga usando óculos de lentes corretivas. Observe, nos desenhos a seguir, a diferença no tamanho aparente dos olhos desse jovem, primeiro sem o uso dos óculos e depois com os óculos.\n\n{{fig}}\n\nA partir da análise desses desenhos conclui-se que a formação da imagem no olho desse jovem, quando se encontra sem os óculos de correção, está melhor indicada na figura, fora de escala, mostrada na alternativa\n\n{{fig2}}",
+  "alts": [
+   "figura (a)",
+   "figura (b)",
+   "figura (c)",
+   "figura (d)"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa25-f60",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/afa-2025/afa25-f60.png",
+  "st": "Duas placas A e B, idênticas e condutoras, dispostas horizontalmente e fixas, conforme figura a seguir, geram na região entre elas um campo elétrico uniforme.\n\n{{fig}}\n\nA densidade superficial de cargas da placa A é $+3\\ \\mu\\mathrm{C/cm^2}$, enquanto a placa B, a $6{,}0\\ \\mathrm{cm}$ da placa A, está aterrada.\n\nUma partícula, de massa m, eletrizada com carga $-12\\ \\mathrm{pC}$, foi abandonada entre as placas e permaneceu em repouso.\n\nA permissividade absoluta do meio entre as placas é igual a $9{,}0\\cdot 10^{-12}\\ \\mathrm{N^{-1}\\,m^{-2}\\,C^2}$.\n\nNessas condições, o potencial elétrico da placa A, em volts, e a massa m da partícula, em gramas, são, respectivamente",
+  "alts": [
+   "$1{,}8\\cdot 10^{9}$ e $4{,}0$",
+   "$1{,}8\\cdot 10^{9}$ e $3{,}6$",
+   "$2{,}0\\cdot 10^{8}$ e $4{,}0$",
+   "$2{,}0\\cdot 10^{8}$ e $3{,}6$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa25-f61",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Fração de MHS"
+  ],
+  "fig": [
+   "figuras/afa-2025/afa25-f61-1.png",
+   "figuras/afa-2025/afa25-f61-2.png"
+  ],
+  "st": "O circuito simples constituído por um pequeno resistor R, uma lâmpada L e uma bateria $\\varepsilon$, é ligado e desligado por uma chave composta de um oscilador, do tipo massa-mola horizontal, que se move em movimento harmônico simples, e toca suave e periodicamente os terminais A e B do circuito, conforme figuras 1 e 2 a seguir.\n\n{{fig}}\n\n{{fig2}}\n\nDessa forma, a lâmpada L emite pulsos luminosos na frequência de $10^{-1}\\ \\mathrm{Hz}$.\n\nConsidere que a mola ideal, de constante elástica $k = 0{,}4\\pi^2\\ \\mathrm{N/m}$, seja eletricamente isolante, bem como a plataforma horizontal sobre a qual o bloco condutor de massa M oscila; que o contato entre o bloco e os terminais A e B aconteça no ponto de máxima energia potencial do oscilador massa-mola.\n\nNessas condições, a massa M tem valor, em kg, igual a",
+  "alts": [
+   "1",
+   "10",
+   "50",
+   "100"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa25-f62",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Relatividade Restrita|Massa Relativística"
+  ],
+  "fig": "figuras/afa-2025/afa25-f62.png",
+  "st": "Uma das importantes consequências dos postulados de Einstein, a partir dos quais ele construiu a teoria da relatividade restrita, foi a modificação na medida da massa dos corpos, que ocorre todas as vezes que eles se movimentam com uma certa velocidade $\\vec{v}$ em relação ao solo, por exemplo. Para melhor visualização desse resultado, considere o gráfico a seguir, em que m é a massa relativística, $m_0$ é a massa de repouso, v é o módulo da velocidade com que algum corpo se move ou venha a se mover e c é o módulo da velocidade da luz no vácuo.\n\n{{fig}}\n\nA partir do seu conhecimento sobre o tema, bem como com as informações e gráfico fornecidos, avalie as afirmativas abaixo:\n\nI - É possível demonstrar que quando um corpo se move com certa velocidade $\\vec{v}$ em relação ao solo, a massa m desse corpo passa a ser descrita pela expressão: $m = m_0\\cdot\\gamma$.\n\nII - Quando um corpo se move com certa velocidade $\\vec{v}$ em relação ao solo, pela correção relativística na massa, é possível afirmar que a massa m desse corpo torna-se maior que sua massa de repouso $m_0$.\n\nIII - A mudança na medida da massa dos corpos, nesse contexto, significa na verdade um aumento da sua inércia.\n\nIV - Apenas partículas que possuem massa de repouso igual a zero podem viajar com uma velocidade de módulo $v = c$.\n\nEstão corretas as afirmativas",
+  "alts": [
+   "I, II, III e IV.",
+   "III e IV, somente.",
+   "II e III, somente.",
+   "I e II, somente."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa25-f63",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone"
+  ],
+  "fig": "figuras/afa-2025/afa25-f63.png",
+  "st": "O esquema abaixo representa um circuito elétrico composto por resistores ôhmicos, dois amperímetros ideais $A_1$ e $A_2$, chave S e gerador elétrico, de f.e.m. $\\varepsilon = 22\\ \\mathrm{V}$ e resistência interna $r = 1\\ \\Omega$, conectados por fios ideais de ligação.\n\n{{fig}}\n\nAo fechar o circuito, por meio da chave S, não há indicação de corrente elétrica atravessando o amperímetro $A_2$. Nessas condições, o valor da resistência elétrica R, em $\\Omega$, e a indicação no amperímetro $A_1$, em A, são, respectivamente,",
+  "alts": [
+   "6 e 6",
+   "6 e 3",
+   "3 e 6",
+   "3 e 3"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa25-f64",
+  "prova": "AFA",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Geradores e Receptores|Rendimento"
+  ],
+  "fig": "figuras/afa-2025/afa25-f64.png",
+  "st": "Uma barra condutora rígida, de comprimento $L = 1\\ \\mathrm{m}$ e resistência elétrica desconhecida, está apoiada num plano horizontal isolante, sem atrito, e totalmente imersa num campo magnético uniforme $\\vec{B}$ de módulo $1{,}0\\ \\mathrm{T}$, de direção vertical e para baixo, conforme figura a seguir.\n\n{{fig}}\n\nEssa barra é percorrida por uma corrente elétrica fornecida pelo gerador elétrico de f.e.m. $\\varepsilon = 24\\ \\mathrm{V}$ e resistência interna $r = 2\\ \\Omega$ e permanece em equilíbrio por meio de duas molas idênticas, ideais e isolantes. Cada mola está distendida de $2{,}0\\ \\mathrm{cm}$ e possui constante elástica $k = 50\\ \\mathrm{N/m}$.\n\nPara que a barra condutora permaneça na mesma posição de equilíbrio quando a intensidade do campo magnético uniforme for duplicada, deve-se associar, em paralelo ao gerador elétrico, um resistor de resistência elétrica, em $\\Omega$, igual a",
+  "alts": [
+   "$\\dfrac{3}{5}$",
+   "$\\dfrac{5}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{6}{5}$"
+  ],
+  "g": 1
+ }
+]
