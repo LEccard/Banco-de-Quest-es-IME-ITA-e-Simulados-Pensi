@@ -1,0 +1,488 @@
+[
+ {
+  "id": "en25-f01",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Energia Armazenada",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/en-2025/en25-f01.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura mostra um esquema de dois capacitores de placas paralelas, $C_1$ e $C_2$, ligados em paralelo a uma bateria ideal de ddp V. A área das placas dos capacitores é A e a distância entre as placas é d. Os dielétricos entre as placas dos capacitores $C_1$ e $C_2$ são, respectivamente, um material de constante dielétrica k ($k > 1$) e o ar. Considere que os capacitores estão completamente carregados e analise as afirmativas abaixo.\n\nI- A presença do dielétrico de constante dielétrica k entre as placas de $C_1$, faz com que a intensidade do campo elétrico, $E_1$, entre as placas de $C_1$ seja menor do que o campo elétrico, $E_2$, entre as placas de $C_2$ de acordo com a relação $E_1 = E_2/k$.\n\nII- Uma vez que a capacitância de $C_1$ é maior do que a capacitância de $C_2$, a densidade de cargas livres, $\\sigma_1$, na placa de maior potencial de $C_1$ deve ser maior do que a densidade de cargas livres, $\\sigma_2$, na placa de maior potencial de $C_2$, de acordo com $\\sigma_1 = k\\,\\sigma_2$.\n\nIII- Sendo $\\varepsilon_0$ a permissividade do vácuo, a energia potencial elétrica U armazenada pela associação de capacitores é dada por $U = \\dfrac{\\varepsilon_0 A}{2d}(1+k)V^2$.\n\nAssinale a opção correta.",
+  "alts": [
+   "somente a afirmativa I é verdadeira.",
+   "somente a afirmativa II é verdadeira.",
+   "somente as afirmativas I e II são verdadeiras.",
+   "somente as afirmativas I e III são verdadeiras.",
+   "somente as afirmativas II e III são verdadeiras."
+  ],
+  "g": 4
+ },
+ {
+  "id": "en25-f02",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/en-2025/en25-f02.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nUm observador A de massa m está em cima de uma balança, dentro de um elevador. Um observador B está no solo. No instante $t_0$, o elevador está parado em um certo andar de um edifício. Em $t_0$ o elevador sai da sua condição de repouso e em $t_4$ faz uma parada em um novo andar (não há paradas intermediárias entre $t_0$ e $t_4$). A figura acima representa o peso aparente do observador A, segundo a balança, entre $t_0$ e $t_4$. Admita que a aceleração é positiva quando o elevador se desloca para cima. Em relação ao observador B (que permaneceu parado no solo entre $t_0$ e $t_4$), é correto afirmar que:",
+  "alts": [
+   "entre $t_0$ e $t_4$ o elevador está descendo.",
+   "o elevador se movimenta com velocidade constante entre $t_0$ e $t_4$.",
+   "a aceleração do elevador é positiva entre $t_1$ e $t_2$.",
+   "o elevador tem aceleração negativa e constante entre $t_3$ e $t_4$.",
+   "o elevador tem aceleração não nula entre $t_2$ e $t_3$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "en25-f03",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": null,
+  "st": "Uma partícula realiza um movimento circular uniformemente variado, com raio r e aceleração angular $\\alpha$ constantes. Em um certo instante $t_0$, a partícula está em repouso e o ângulo formado entre o vetor posição r da partícula e o semieixo positivo de x é $\\theta_0$. Definindo $\\vec{a}_{med} = \\Delta\\vec{v}/\\Delta t$, onde $\\Delta\\vec{v}$ é a variação do vetor velocidade linear (instantânea) da partícula, em um certo intervalo $\\Delta t$, o módulo do vetor $\\vec{a}_{med}$ após a partícula completar n voltas será igual a:",
+  "alts": [
+   "$4\\cdot n\\cdot\\alpha\\cdot\\pi\\cdot r$",
+   "$\\alpha\\cdot r$",
+   "$(\\alpha\\cdot r)^2\\cdot\\left((4\\cdot n\\cdot\\pi)^2+1\\right)$",
+   "$0$",
+   "$\\alpha$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "en25-f04",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": [
+   "figuras/en-2025/en25-f04-1.png",
+   "figuras/en-2025/en25-f04-2.png"
+  ],
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima representa um elevador acelerado verticalmente para baixo com aceleração a menor do que a aceleração da gravidade g. Sobre o piso horizontal do elevador, encontra-se um recipiente cheio de água. Com base nessas informações, assinale a opção que apresenta o gráfico que representa, para uma dada profundidade h, como varia a pressão hidrostática no recipiente em função da aceleração a do elevador.\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en25-f05",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/en-2025/en25-f05.png",
+  "st": "Analise as figuras abaixo.\n\n{{fig}}\n\nA figura 1 apresenta um bloco de massa m apoiado sobre um plano inclinado. Os coeficientes de atrito estático e cinético entre o bloco e o plano são, respectivamente, $\\mu_e$ e $\\mu_c$, de modo que uma força de atrito $\\vec{F}_{at} = F_{at}\\,\\hat{i}$ atuará no bloco (podendo apontar para cima ou para baixo do plano). Uma força $\\vec{F} = F\\,\\hat{i}$, de intensidade variável, paralela ao plano e sentido para cima (conforme indicado na figura) atua sobre o bloco. A figura 2 apresenta o comportamento da componente escalar do vetor força de atrito ($F_{at}$) e a componente escalar da força F (F). Considerando que, para $F = 0$, o bloco está no limite de escorregar, para $F = F'$, a força de atrito sobre o bloco é nula e que, para $F = 3F'$, o bloco sobe o plano com aceleração igual a $1{,}2F'/m$, assinale a opção que corresponde à razão $\\mu_c/\\mu_e$.",
+  "alts": [
+   "$0{,}2$",
+   "$0{,}4$",
+   "$0{,}6$",
+   "$0{,}8$",
+   "$1{,}8$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en25-f06",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "MHS|Pêndulo",
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": null,
+  "st": "Em um planeta distante, um astronauta realizou o seguinte experimento utilizando um pêndulo simples de comprimento L e massa m. Quando o pêndulo é liberado a partir de um pequeno ângulo $\\Phi_0$ com a vertical, põe-se a oscilar em MHS, com frequência angular $\\omega$, em torno da posição de equilíbrio, satisfazendo a seguinte equação para o deslocamento angular $\\Phi$ em função do tempo t: $\\Phi(t) = \\Phi_0\\cos(\\omega t)$. Retornando à Terra, repetiu-se o experimento, observando-se que o comportamento para o deslocamento angular na Terra, $\\Phi_T$, em função do tempo t passa a ser dado por $\\Phi_T = \\Phi_0\\cos(2\\omega t)$. Sabendo-se que a massa desse planeta distante é 10% da massa da Terra, determine a razão entre o raio da Terra, $R_T$, e o raio desse planeta, R, ou seja, $R_T/R$.",
+  "alts": [
+   "$\\sqrt{\\dfrac{1}{2}}$",
+   "$\\sqrt{\\dfrac{3}{2}}$",
+   "$\\sqrt{2}$",
+   "$\\sqrt{\\dfrac{5}{2}}$",
+   "$\\sqrt{\\dfrac{7}{2}}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en25-f07",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/en-2025/en25-f07.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNa figura acima, as coordenadas A e B encontram-se a uma distância $d = 900\\ \\mathrm{m}$, uma da outra, sobre um eixo horizontal x. Da coordenada A, em direção à coordenada B, saiu a partícula 1, que durante todo o trajeto, em linha reta, moveu-se uniformemente. Simultaneamente, a partícula 2 passou pela coordenada B em direção à coordenada A, também em linha reta, com velocidade de módulo $v = 4{,}00\\ \\mathrm{m/s}$ e aceleração de módulo $a = 2{,}00\\cdot 10^{-2}\\ \\mathrm{m/s^2}$, conforme indica a figura. Sabendo que, no trajeto de A para B, a partícula 1 foi ultrapassada pela partícula 2, qual o menor valor para o módulo da velocidade da partícula 1, em m/s, para que ocorra a ultrapassagem?",
+  "alts": [
+   "$1{,}00$",
+   "$2{,}00$",
+   "$5{,}00$",
+   "$8{,}00$",
+   "$10{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "en25-f08",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": "figuras/en-2025/en25-f08.png",
+  "st": "Um gás ideal diatômico, inicialmente no estado i, a uma temperatura $T_i$, é aquecido adiabaticamente até o estado f, a uma temperatura $T_f$. Sejam $T_f$ e $T_i$ temperaturas na escala Celsius, e $T_f - T_i = 20T_i$. Se $T_i = 27\\ {}^\\circ\\mathrm{C}$ e o número de mols é constante durante o processo, o diagrama PV que melhor representa esse processo termodinâmico é:\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en25-f09",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/en-2025/en25-f09.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra dois triângulos equiláteros inscritos em um círculo de raio R de tal forma que os vértices A e B são diametralmente opostos. Sobre os triângulos, em posições indicadas na figura, foram colocadas partículas carregadas de cargas +q, −q, +2q e −2q. Sendo K a constante eletrostática, o módulo do vetor campo elétrico no centro do círculo é dado por:",
+  "alts": [
+   "$12\\dfrac{Kq}{R^2}$",
+   "$8\\dfrac{Kq}{R^2}$",
+   "$4\\dfrac{Kq}{R^2}$",
+   "$2\\dfrac{Kq}{R^2}$",
+   "$\\dfrac{Kq}{R^2}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en25-f10",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Ondas 1|Refração"
+  ],
+  "fig": "figuras/en-2025/en25-f10.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta a refração de um feixe de luz monocromático incidente em uma interface (linha tracejada) que separa dois meios cujos índices de refração são diferentes. As frentes de onda incidentes e refratadas estão representadas pelas linhas contínuas. O ângulo formado entre a interface e uma linha horizontal de referência é $\\alpha$. Conforme indicado na figura, as frentes de onda no meio 1 são paralelas a esta linha horizontal, enquanto as frentes de onda no meio 2 fazem um ângulo $\\beta$ com ela. No caso particular de $\\alpha = 30^\\circ$ e $\\beta = 15^\\circ$, assinale a opção que corresponde à razão $(d_1/d_2)^2$.",
+  "alts": [
+   "$1/3$",
+   "$1/2$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "en25-f11",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/en-2025/en25-f11.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nNa figura acima, uma pequena bola, de massa m, com uma velocidade escalar v e quantidade de movimento p, se choca, perpendicularmente, com uma parede em movimento em uma colisão elástica. Considere que o módulo da velocidade da parede é $v/2$, que a bola ricocheteia também perpendicular à parede, e que a massa da parede é muito maior do que a massa da bola. Nessas condições, a razão entre o módulo do impulso, I, sobre a bola devido à colisão, e a quantidade de movimento da bola antes da colisão, I/p, é dado por:",
+  "alts": [
+   "$1/2$",
+   "$1$",
+   "$3/2$",
+   "$2$",
+   "$3$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "en25-f12",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/en-2025/en25-f12.png",
+  "st": "Observe as figuras abaixo.\n\n{{fig}}\n\nA figura 1 mostra um sistema formado por uma bobina retangular, formada por N espiras de fio, com largura a e comprimento 2a, que está suspensa por uma mola ideal de constante elástica K. Uma parte da bobina está dentro de um campo magnético uniforme, B (região delimitada pelo retângulo pontilhado), perpendicular ao plano da bobina e dirigido para fora. Nessas condições, a bobina encontra-se em repouso com a mola distendida de $x_0$. A figura 2 apresenta o mesmo sistema da figura 1, sendo que uma corrente I foi estabelecida no fio. Sabendo-se que, nessas novas condições, a bobina também se encontra em repouso com a mola distendida de $x_0 + x$, qual a intensidade do campo magnético e o sentido, horário ou anti-horário, da corrente na bobina?",
+  "alts": [
+   "$\\dfrac{k(x+x_0)}{NIa}$, horário",
+   "$\\dfrac{k(x+x_0)}{2NIa}$, anti-horário",
+   "$\\dfrac{kx_0}{2NIa}$, horário",
+   "$\\dfrac{kx}{2NIa}$, horário",
+   "$\\dfrac{kx}{NIa}$, anti-horário"
+  ],
+  "g": 4
+ },
+ {
+  "id": "en25-f13",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Uma massa $m = 6{,}6\\ \\mathrm{kg}$ de um certo alimento a $47\\ {}^\\circ\\mathrm{C}$ foi colocada para resfriar dentro de um refrigerador que está a $2{,}0\\ {}^\\circ\\mathrm{C}$, cuja eficiência é 20% de um refrigerador ideal (Carnot). Considere que o calor é removido do interior do refrigerador exclusivamente pelo trabalho do motor refrigerador, cuja potência é de $6{,}0\\cdot 10^2\\ \\mathrm{Btu/h}$. Sabendo que o calor removido do refrigerador é rejeitado em um reservatório térmico a $27\\ {}^\\circ\\mathrm{C}$, em quantos minutos, aproximadamente, o alimento estará em equilíbrio térmico com o interior do refrigerador? Considere que, até entrar em equilíbrio térmico, o alimento não solidifica, apenas resfria, e seu calor específico é de $3{,}6\\cdot 10^3\\ \\mathrm{J/(kg\\cdot K)}$.\n\nDado: $1\\ \\mathrm{Btu/h} \\approx 0{,}3\\ \\mathrm{W}$.",
+  "alts": [
+   "$2{,}7$",
+   "$5{,}0$",
+   "$9{,}0$",
+   "$45$",
+   "$83$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en25-f14",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Ondas 1|Refração",
+   "Ondas 1|Taylor",
+   "Ondas 1|Velocidade da Onda"
+  ],
+  "fig": "figuras/en-2025/en25-f14.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura mostra um pulso de onda que se propaga com velocidade constante, em uma corda ideal, que é observado por dois observadores, S e S'. A corda possui uma junção em O, que une duas regiões de densidades lineares distintas ($\\mu_I = 0{,}25\\,\\mu_{II}$), e a tensão na corda é a mesma em toda sua extensão. O observador S está parado em relação ao solo, e S' se move com velocidade $\\vec{V}_{S'S} = -2{,}0\\ \\mathrm{m/s}\\ \\hat{i}$ em relação ao observador S. Em relação ao observador S', enquanto o pulso está no meio I, a amplitude do pulso é $A_I$ e a velocidade é $\\vec{V}_{I,OS'} = +10\\ \\mathrm{m/s}\\ \\hat{i}$, conforme indicado na figura. Assinale a opção que apresenta corretamente características do pulso da corda, visto pelo observador S, após o pulso passar pelo ponto O. Desconsidere perda de energia ao longo da propagação.",
+  "alts": [
+   "A velocidade da onda refletida é igual a $-10\\ \\mathrm{m/s}\\ \\hat{i}$.",
+   "A velocidade da onda transmitida é igual a $4\\ \\mathrm{m/s}\\ \\hat{i}$.",
+   "A velocidade da onda transmitida é igual a $6\\ \\mathrm{m/s}\\ \\hat{i}$.",
+   "A amplitude da onda refletida é igual à da onda incidente.",
+   "A amplitude da onda transmitida é $0{,}25\\,A_I$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "en25-f15",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Hidrodinâmica|Bernoulli",
+   "Hidrodinâmica|Continuidade"
+  ],
+  "fig": "figuras/en-2025/en25-f15.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra um tanque cilíndrico de grande diâmetro cheio de água até uma profundidade H. No fundo do tanque, existe um pequeno orifício de seção reta de área A por onde a água escoa em um jorro para fora do tanque. Devido à ação da gravidade, que aumenta a velocidade da água, o jorro fica progressivamente mais fino durante a queda. A que distância abaixo do fundo do tanque, em função de H, a área da seção reta do jorro é igual à metade da área da seção reta do orifício, ou seja, A/2?",
+  "alts": [
+   "$\\dfrac{1}{2}H$",
+   "$\\dfrac{3}{2}H$",
+   "$2H$",
+   "$\\dfrac{5}{2}H$",
+   "$3H$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "en25-f16",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": "figuras/en-2025/en25-f16.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima representa o diagrama TV de um gás ideal que passa, ciclicamente, por uma sequência de transformações e, consequentemente, por uma sequência de estados A, B e C. Seja $|W_{tot}| = |W_{AB} + W_{BC} + W_{CA}|$ o módulo do trabalho total realizado pelo gás (ou sobre ele) ao final de um ciclo, onde W é o trabalho realizado pelo gás (positivo) ou sobre o gás (negativo) em cada transformação. Assinale a opção que apresenta o valor que mais se aproxima de $|W_{tot}|$, em joule, ao final de um ciclo.\n\nDados: módulo do calor cedido na compressão isotérmica $\\approx 1{,}75\\times 10^3\\ \\mathrm{J}$; R = constante universal dos gases ideais $\\approx 8{,}31\\ \\mathrm{J/(mol\\cdot K)}$; $T_A = 300\\ \\mathrm{K}$; $T_B = 600\\ \\mathrm{K}$; $n_A = 1{,}00\\ \\mathrm{mol}$. Considere que o número de mols permanece constante em cada ciclo.",
+  "alts": [
+   "$7{,}43\\cdot 10^2$",
+   "$1{,}75\\cdot 10^3$",
+   "$3{,}24\\cdot 10^3$",
+   "$4{,}24\\cdot 10^3$",
+   "$6{,}74\\cdot 10^3$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en25-f17",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/en-2025/en25-f17.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima ilustra esquematicamente uma corrente fina metálica de constituição homogênea, comprimento L e massa M, inicialmente mantida em repouso sobre a superfície horizontal de uma mesa sem atrito. Parte da corrente encontra-se sobre a superfície da mesa e parte encontra-se pendente. Ao liberar a corrente, sabendo-se que a parte pendente tem comprimento $a = L/2$, qual será a sua velocidade quando a extremidade E alcançar o ponto P da mesa?",
+  "alts": [
+   "$\\sqrt{\\dfrac{3}{4}gL}$",
+   "$\\sqrt{\\dfrac{1}{2}gL}$",
+   "$\\sqrt{gL}$",
+   "$\\sqrt{\\dfrac{3}{2}gL}$",
+   "$\\sqrt{2gL}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en25-f18",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Calorimetria|Diagrama de Fases"
+  ],
+  "fig": "figuras/en-2025/en25-f18.png",
+  "st": "Analise a figura e a tabela abaixo.\n\n{{fig}}\n\n| Estado | Temperatura | Energia interna | Fase da matéria |\n|---|---|---|---|\n| 1 | T1 | U1 | 100% vapor |\n| 2 | T2=T1 | U2 | 100% líquido |\n| 3 | T3 | U3 | Líquido-vapor |\n| 4 | T4=T3 | U4 | Líquido-vapor |\n\nA figura acima apresenta o diagrama PV da substância de trabalho de um refrigerador, que passa ciclicamente por 4 estados. Durante as transformações termodinâmicas, a substância apresenta-se nas fases de líquido e/ou vapor. A tabela apresenta informações referentes à temperatura, à energia interna e à fase da matéria em cada um dos estados, 1, 2, 3 e 4, que estão indicados na figura. Dado que os processos 2→3 e 4→1 são adiabáticos, $U_1 > U_2$, $U_4 > U_3$ e $U_2 \neq U_3$, assinale V (verdadeiro) ou F (falso) nas sentenças abaixo e assinale a opção que apresenta a sequência correta.\n\n( ) A substância recebe calor no processo 1→2.\n\n( ) $U_3 < U_2$.\n\n( ) A substância recebe calor no processo 3→4.\n\n( ) $U_4 > U_1$",
+  "alts": [
+   "(V)(F)(F)(V)",
+   "(F)(F)(V)(V)",
+   "(F)(V)(V)(F)",
+   "(V)(V)(F)(F)",
+   "(V)(F)(F)(F)"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en25-f19",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Acústica|Doppler",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": "figuras/en-2025/en25-f19.png",
+  "st": "Analise as figuras abaixo.\n\n{{fig}}\n\nA figura 1 mostra um sistema composto por uma mola (ideal) presa a uma estrutura (rígida) na qual estão fixos uma fonte sonora F e um detector $D_1$, afastados um em relação ao outro por uma distância d. Quando a mola é comprimida por uma quantidade A, a fonte F e o detector $D_1$ oscilam juntos, horizontalmente, em relação a um detector $D_2$ que está fixo na origem. A figura 2 representa o gráfico da posição da fonte em função do tempo em relação ao detector $D_2$. Em um certo instante, a frequência do som detectado por $D_1$ é $120\\ \\mathrm{Hz}$. Com base nessas informações, assinale a opção que apresenta a diferença entre a frequência máxima e a frequência mínima detectada por $D_2$, em hertz.",
+  "alts": [
+   "$0$",
+   "$12$",
+   "$22$",
+   "$44$",
+   "$121$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en25-f20",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/en-2025/en25-f20.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta o esquema de um circuito condutor em que cada segmento de fio possui comprimento a e resistência R. O circuito está imerso em um campo magnético de indução B uniforme, perpendicular ao plano do circuito, cujo módulo varia no decorrer do tempo t de acordo com $B = kt$, onde k é uma constante positiva. Da esquerda para a direita, as intensidades das correntes nos três segmentos de fio verticais são, respectivamente:",
+  "alts": [
+   "$\\dfrac{ka^2}{2R},\\ \\dfrac{ka^2}{R},\\ \\dfrac{ka^2}{2R}$",
+   "$\\dfrac{ka^2}{2R},\\ 0,\\ \\dfrac{ka^2}{2R}$",
+   "$\\dfrac{ka^2}{2R},\\ \\dfrac{ka^2}{3R},\\ \\dfrac{ka^2}{2R}$",
+   "$\\dfrac{ka^2}{3R},\\ 0,\\ \\dfrac{ka^2}{3R}$",
+   "$\\dfrac{ka^2}{3R},\\ \\dfrac{ka^2}{2R},\\ \\dfrac{ka^2}{3R}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en25-f21",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/en-2025/en25-f21.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um sistema em equilíbrio translacional e rotacional, constituído de um bloco homogêneo de massa m, pendurado em uma barra de massa desprezível na posição horizontal, a qual está presa nas suas extremidades a duas molas ideais A e B. As molas A e B possuem constantes elásticas iguais a k, e comprimentos naturais $L_{0,A}$ e $L_{0,B}$, respectivamente ($L_{0,A} > L_{0,B}$). Nessa situação, as molas A e B sofrem distensões iguais a $\\Delta L_A$ e $\\Delta L_B$, respectivamente, e as distâncias horizontais das molas ao ponto de sustentação do bloco são $x_A$ e $x_B$, conforme indicado na figura. Se a diferença $L_{0A} - L_{0B} = \\Delta L_A$, a razão $x_A/x_B$ é igual a:",
+  "alts": [
+   "$1/3$",
+   "$1/2$",
+   "$2/3$",
+   "$1$",
+   "$2$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "en25-f22",
+  "prova": "EN",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/en-2025/en25-f22.png",
+  "st": "Observe a figura a seguir.\n\n{{fig}}\n\nA figura acima mostra esquematicamente dois condutores, A e B, esféricos. O condutor A é maciço, tem raio R e é concêntrico ao condutor B, que consiste em uma casca esférica de raio 2R. Ambos os condutores são neutros e estão interligados por um fio condutor de capacidade elétrica desprezível. O sistema é, então, carregado com uma carga total de 6C que se distribuirá entre os condutores A e B. Após o equilíbrio eletrostático ser alcançado, as cargas das superfícies interna e externa do condutor B serão, respectivamente:",
+  "alts": [
+   "−2C, 6C",
+   "2C, −4C",
+   "3C, 1C",
+   "3C, 4C",
+   "−3C, 6C"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ }
+]

@@ -1,0 +1,439 @@
+[
+ {
+  "id": "en20-f01",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/en-2020/en20-f01.png",
+  "st": "Considere inicialmente um capacitor no vácuo com placas paralelas, de área A, separadas por uma distância d. A seguir é inserido um material, com constante dielétrica k e espessura a, paralelamente entre suas placas, conforme figura abaixo.\n\n{{fig}}\n\nDetermine a capacitância desse segundo arranjo em função da capacitância inicial $C_0$ (com vácuo entre as placas) e os dados a, d e k e marque a opção correta.",
+  "alts": [
+   "$C_{equivalente} = \\dfrac{C_0}{1 - \\dfrac{a}{d}\\left(1 - \\dfrac{1}{k}\\right)}$",
+   "$C_{equivalente} = \\dfrac{C_0}{1 - \\dfrac{d}{a}\\left(k - \\dfrac{1}{k}\\right)}$",
+   "$C_{equivalente} = \\dfrac{kC_0}{1 - \\dfrac{a}{d}\\left(1 - \\dfrac{1}{k}\\right)}$",
+   "$C_{equivalente} = \\dfrac{kC_0}{\\dfrac{a}{d}\\left(1 - \\dfrac{d}{k}\\right) - 1}$",
+   "$C_{equivalente} = \\dfrac{C_0}{1 - \\dfrac{a}{d}\\left(1 + \\dfrac{k}{d}\\right)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en20-f02",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Acústica|Doppler"
+  ],
+  "fig": null,
+  "st": "Um atleta de triatlon treina pedalando em uma via com velocidade constante, quando uma viatura da polícia rodoviária, em perseguição a outro veículo, aproxima-se com a sirene ligada. Quando a viatura ultrapassa o ciclista afastando-se dele, este passa a ouvir a sirene com uma frequência de valor $\\dfrac{5}{6}$ da frequência que ele ouvia antes, com a viatura se aproximando. Sabendo que o atleta e a viatura estavam no mesmo sentido e a viatura estava a uma velocidade constante de $144\\ \\mathrm{km/h}$, qual era a velocidade aproximada do ciclista? (Dado: velocidade do som = $340\\ \\mathrm{m/s}$)",
+  "alts": [
+   "$3{,}2\\ \\mathrm{m/s}$",
+   "$6{,}4\\ \\mathrm{m/s}$",
+   "$8{,}4\\ \\mathrm{m/s}$",
+   "$9{,}2\\ \\mathrm{m/s}$",
+   "$10\\ \\mathrm{m/s}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f03",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Cinemática escalar|Transmissão de Movimento",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/en-2020/en20-f03.png",
+  "st": "Na figura abaixo é apresentada uma roda A, que transmite seu movimento para um conjunto de rodas B, C e D através de uma fita F, que permanece sempre esticada e não desliza. Se a roda A parte do repouso com aceleração constante e leva $40\\ \\mathrm{s}$ para atingir sua velocidade final efetuando 180 rotações, qual deve ser a velocidade angular final da roda D? (Dados: o raio da roda A é $R_A = 0{,}3\\ \\mathrm{m}$; o raio da roda B é $R_B = 0{,}2\\ \\mathrm{m}$; o raio da roda C é $R_C = 0{,}25\\ \\mathrm{m}$; e o raio da roda D é $R_D = R_A = 0{,}3\\ \\mathrm{m}$)\n\n{{fig}}",
+  "alts": [
+   "$11{,}3\\pi\\ \\mathrm{rad/s}$",
+   "$18{,}0\\pi\\ \\mathrm{rad/s}$",
+   "$22{,}5\\pi\\ \\mathrm{rad/s}$",
+   "$27{,}0\\pi\\ \\mathrm{rad/s}$",
+   "$45{,}0\\pi\\ \\mathrm{rad/s}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en20-f04",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Uma máquina térmica realiza a cada ciclo um trabalho de $8\\times 10^2\\ \\mathrm{J}$, com uma eficiência de 20%. Considerando que essa máquina opere segundo um ciclo de Carnot, com a fonte fria a uma temperatura de $300\\ \\mathrm{K}$, qual é a temperatura da fonte quente e quanto calor é cedido para a fonte fria, respectivamente?",
+  "alts": [
+   "$375\\ \\mathrm{K}$ e $3200\\ \\mathrm{J}$",
+   "$375\\ \\mathrm{K}$ e $4000\\ \\mathrm{J}$",
+   "$400\\ \\mathrm{K}$ e $3200\\ \\mathrm{J}$",
+   "$400\\ \\mathrm{K}$ e $4000\\ \\mathrm{J}$",
+   "$750\\ \\mathrm{K}$ e $4800\\ \\mathrm{J}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en20-f05",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Hidrostática|Pascal/Prensa Hidráulica",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/en-2020/en20-f05.png",
+  "st": "A figura abaixo mostra o esquema de uma prensa hidráulica.\n\n{{fig}}\n\nUma bomba manual é utilizada para gerar uma força de intensidade $F_1$, que é aplicada ao pistão menor, com diâmetro $2\\ \\mathrm{cm}$, quando aplicada uma força $F_a$ na extremidade da alavanca dessa bomba, cujas dimensões estão expressas na figura acima. Uma mola, com constante de mola $1{,}5\\times 10^4\\ \\mathrm{N/m}$, está presa a uma viga, fixa e rígida, e ao pistão maior, com diâmetro $20\\ \\mathrm{cm}$. Desprezando o peso dos pistões, qual deve ser o valor da força aplicada $F_a$ na alavanca para que a mola sofra uma compressão de $20\\ \\mathrm{cm}$?",
+  "alts": [
+   "$7{,}5\\ \\mathrm{N}$",
+   "$15\\ \\mathrm{N}$",
+   "$30\\ \\mathrm{N}$",
+   "$300\\ \\mathrm{N}$",
+   "$750\\ \\mathrm{N}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en20-f06",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": null,
+  "st": "Em uma pedreira, uma carga de dinamite é inserida em uma fissura de uma rocha de $950\\ \\mathrm{kg}$ e então detonada. Como resultado dessa explosão, a rocha se divide em três pedaços: um pedaço de $200\\ \\mathrm{kg}$ que parte com velocidade de $5\\ \\mathrm{m/s}$ paralelamente ao solo; e um segundo pedaço de $500\\ \\mathrm{kg}$, que sai perpendicularmente ao primeiro pedaço com velocidade de $1{,}5\\ \\mathrm{m/s}$. Sendo assim, é correto afirmar que a velocidade do terceiro pedaço é:",
+  "alts": [
+   "$2{,}0\\ \\mathrm{m/s}$",
+   "$3{,}0\\ \\mathrm{m/s}$",
+   "$4{,}0\\ \\mathrm{m/s}$",
+   "$5{,}0\\ \\mathrm{m/s}$",
+   "$6{,}0\\ \\mathrm{m/s}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f07",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/en-2020/en20-f07.png",
+  "st": "Uma esfera, sólida, maciça e homogênea, de raio $2\\ \\mathrm{cm}$ e massa $10\\ \\mathrm{g}$, está presa por um fio ideal ao fundo de um recipiente que contém água e óleo, como mostra a figura abaixo.\n\n{{fig}}\n\nSabendo que $\\dfrac{3}{8}$ do seu volume está imerso na água e o restante, imerso no óleo, qual a tensão no fio? (Dados: $g = 10\\ \\mathrm{m/s^2}$; $\\rho_{água} = 1\\ \\mathrm{g/cm^3}$; $\\rho_{óleo} = 0{,}9\\ \\mathrm{g/cm^3}$; $\\pi = 3$)",
+  "alts": [
+   "$0{,}1\\ \\mathrm{N}$",
+   "$0{,}2\\ \\mathrm{N}$",
+   "$0{,}3\\ \\mathrm{N}$",
+   "$0{,}4\\ \\mathrm{N}$",
+   "$0{,}5\\ \\mathrm{N}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "en20-f08",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": null,
+  "st": "Laura está brincando em um escorregador que faz um ângulo de inclinação de $30^\\circ$ com a horizontal. Partindo do repouso no topo do brinquedo, ela escorrega até a base desse escorregador. Sua amiga Ana Clara sugere que será bem mais divertido se elas descerem juntas sobre um tapete. Ao fazerem isso, elas chegam à base do escorregador, partindo do repouso no topo, com o dobro da velocidade com que Laura chegou quando desceu sozinha. Considerando que não existe atrito entre o tapete e a superfície do escorregador, determine o coeficiente de atrito entre Laura e a superfície do escorregador e marque a opção correta.",
+  "alts": [
+   "$\\dfrac{\\sqrt{3}}{6}$",
+   "$\\dfrac{\\sqrt{3}}{4}$",
+   "$0{,}5$",
+   "$\\dfrac{\\sqrt{3}}{2}$",
+   "$\\sqrt{3}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "en20-f09",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/en-2020/en20-f09.png",
+  "st": "Uma fonte luminosa puntiforme F é colocada no fundo de um aquário que contém uma substância desconhecida. Na superfície de separação entre o ar e essa substância, há um disco de material opaco posicionado de forma que seu centro C esteja alinhado verticalmente com a fonte F, conforme figura abaixo.\n\n{{fig}}\n\nO valor do raio do disco para que nenhum raio luminoso vindo da fonte F consiga emergir para o ar é R. Analisando essas condições, qual o valor do índice de refração dessa substância e a profundidade y, em metros, da fonte, respectivamente. (Dados: $n_{ar} = 1$; $v_{luz\\ no\\ vácuo} = 3\\times 10^8\\ \\mathrm{m/s}$; $v_{luz\\ na\\ substância} = 2{,}04\\times 10^5\\ \\mathrm{km/s}$)",
+  "alts": [
+   "$n_{substância} = 0{,}68$ e $y = \\dfrac{R}{\\mathrm{tg}\\left[\\mathrm{sen}^{-1}\\left(\\dfrac{1}{0{,}68}\\right)\\right]}$",
+   "$n_{substância} = 1{,}47$ e $y = \\dfrac{R}{\\mathrm{tg}\\left(\\dfrac{1}{1{,}47}\\right)}$",
+   "$n_{substância} = 0{,}68$ e $y = \\dfrac{R}{\\mathrm{tg}\\,(0{,}68)}$",
+   "$n_{substância} = 1{,}45$ e $y = \\dfrac{R}{\\mathrm{sen}^{-1}\\left(\\dfrac{1}{1{,}45}\\right)}$",
+   "$n_{substância} = 1{,}47$ e $y = \\dfrac{R}{\\mathrm{tg}\\left[\\mathrm{sen}^{-1}\\left(\\dfrac{1}{1{,}47}\\right)\\right]}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "en20-f10",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Curvilínea|Globo da Morte"
+  ],
+  "fig": "figuras/en-2020/en20-f10.png",
+  "st": "Um bloco 1 de massa m é liberado do repouso de uma altura H sobre um trilho que tem um trecho o qual descreve uma circunferência de raio R (conforme apresentado na figura abaixo).\n\n{{fig}}\n\nNa base do trilho existe um bloco 2, idêntico ao bloco 1 e em repouso. De que altura mínima o bloco 1 deve ser abandonado para que, após ocorrer uma colisão totalmente inelástica com o bloco 2, eles consigam percorrer toda extensão da circunferência sem se desprenderem dos trilhos? Considere que não há forças dissipativas atuando no sistema. Considere os blocos com dimensões desprezíveis.",
+  "alts": [
+   "$3R$",
+   "$6R$",
+   "$8R$",
+   "$10R$",
+   "$15R$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f11",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/en-2020/en20-f11.png",
+  "st": "Na figura abaixo é apresentada uma carga $q_1 = q$ e massa m pendurada por um fio, inextensível e de massa desprezível, e presa a uma mola de constante elástica $K_M$, ambos de material isolante.\n\n{{fig}}\n\nA uma distância d, existe uma carga $q_2 = q$ que está fixa. O sistema se encontra em equilíbrio com o fio formando um ângulo $\\theta$ com a vertical e a mola na direção horizontal. Nessas condições, quanto vale a elongação $\\Delta x$ da mola (considere a aceleração da gravidade como g e a constante de Coulomb como k)?",
+  "alts": [
+   "$\\dfrac{\\dfrac{kq^2}{d^2} - \\dfrac{Mg}{\\mathrm{tg}\\,\\theta}}{K_M}$",
+   "$\\dfrac{\\dfrac{kq^2}{d^2} - Mg\\,\\mathrm{tg}\\,\\theta}{K_M}$",
+   "$\\dfrac{\\dfrac{kq^2}{d^2} + Mg\\,\\mathrm{tg}\\,\\theta}{K_M}$",
+   "$\\dfrac{\\dfrac{kq^2}{d^2} + \\dfrac{Mg}{\\mathrm{tg}\\,\\theta}}{K_M}$",
+   "$\\dfrac{\\left(\\dfrac{kq^2}{d^2} - Mg\\right)\\mathrm{tg}\\,\\theta}{K_M}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en20-f12",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Um planeta tem dois satélites naturais, A e B, em diferentes órbitas circulares. Sabendo que A orbita a uma distância $r_A$ do centro do planeta com um período de translação T e que a distância média é $r_B$, qual é a velocidade orbital $v_B$ de B em torno do planeta?",
+  "alts": [
+   "$\\dfrac{2\\pi}{T}\\sqrt{\\dfrac{r_A^3}{r_B}}$",
+   "$\\dfrac{4\\pi}{T}r_A\\sqrt{\\dfrac{1}{r_B}}$",
+   "$\\dfrac{2\\pi}{T}r_A\\sqrt{\\dfrac{1}{r_B}}$",
+   "$\\dfrac{4\\pi}{T}\\sqrt{\\dfrac{r_A^3}{r_B}}$",
+   "$\\dfrac{4\\pi}{T\\cdot r_B}\\sqrt{r_A^3}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "en20-f13",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": "figuras/en-2020/en20-f13.png",
+  "st": "No esquema da figura abaixo, uma fonte coloca uma corda a vibrar, no modo fundamental, com uma frequência de $200\\ \\mathrm{Hz}$. Considere que a corda seja inextensível e a polia ideal. Considere ainda que a massa do bloco nessa situação seja $4\\ \\mathrm{kg}$ e a distância $\\ell$ igual a $50\\ \\mathrm{cm}$.\n\n{{fig}}\n\nQuadruplicando a massa do bloco, qual seria a nova frequência de oscilação se a corda fosse posta a vibrar novamente no modo fundamental? (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
+  "alts": [
+   "$100\\ \\mathrm{Hz}$",
+   "$200\\ \\mathrm{Hz}$",
+   "$300\\ \\mathrm{Hz}$",
+   "$400\\ \\mathrm{Hz}$",
+   "$500\\ \\mathrm{Hz}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f14",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 1|Força em condutor retilíneo"
+  ],
+  "fig": "figuras/en-2020/en20-f14.png",
+  "st": "Uma barra condutora AC, de comprimento $L = 60{,}0\\ \\mathrm{cm}$, resistência elétrica desprezível, apoiada em trilhos condutores retos, paralelos e de resistência desprezível, é interligada a um bloco de massa $m = 1{,}2\\ \\mathrm{kg}$ através de uma corda inextensível (de massa desprezível) e uma polia ideal. Considere que as extremidades do trilho estão ligadas a um gerador de força eletromotriz E e de resistência interna $R = 2{,}0\\ \\Omega$. Essa barra é puxada pelo bloco e se desloca com velocidade constante v de $25{,}0\\ \\mathrm{m/s}$. O campo de indução magnética é perpendicular ao plano do sistema e tem o valor de $B = 0{,}4\\ \\mathrm{T}$. Além disso, a aceleração da gravidade no local é $g = 10{,}0\\ \\mathrm{m/s^2}$ e o sistema é apresentado na figura abaixo.\n\n{{fig}}\n\nQual é o valor da força eletromotriz E do gerador?",
+  "alts": [
+   "$50\\ \\mathrm{V}$",
+   "$78\\ \\mathrm{V}$",
+   "$88\\ \\mathrm{V}$",
+   "$94\\ \\mathrm{V}$",
+   "$118\\ \\mathrm{V}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f15",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Pêndulo"
+  ],
+  "fig": "figuras/en-2020/en20-f15.png",
+  "st": "Um sistema massa-mola e um pêndulo simples executam um movimento harmônico simples. Conforme mostra a figura a seguir.\n\n{{fig}}\n\nSabendo que em $t = 0$ os dois sistemas estão na posição de amplitude máxima de seus movimentos, como na figura, determine o tempo em segundos que eles levarão para se encontrarem novamente nessa mesma posição, e marque a opção correta. (Dados: $k = 144\\ \\mathrm{N/m}$; $m = 4\\ \\mathrm{kg}$; $\\ell = 10\\ \\mathrm{cm}$; $A = 5\\ \\mathrm{cm}$; $\\pi = 3$; $g = 10\\ \\mathrm{m/s^2}$)",
+  "alts": [
+   "$0{,}6\\ \\mathrm{s}$",
+   "$1\\ \\mathrm{s}$",
+   "$3\\ \\mathrm{s}$",
+   "$6\\ \\mathrm{s}$",
+   "$10\\ \\mathrm{s}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "en20-f16",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": null,
+  "st": "Durante uma partida de vôlei, um atleta realiza um saque suspendendo uma bola (de massa $m = 0{,}2\\ \\mathrm{kg}$) a uma altura de $2\\ \\mathrm{m}$ do solo e a golpeando, de forma que a bola descreva uma trajetória oblíqua. Após o saque, a bola toca o solo a $30\\ \\mathrm{m}$ do local de lançamento. Sabendo que a bola leva $0{,}9\\ \\mathrm{s}$ para alcançar o ponto mais alto de sua trajetória e o tempo de contato da mão do atleta com a bola é de $0{,}01\\ \\mathrm{s}$, qual foi o módulo da força média aplicada sobre a bola? (considere a aceleração da gravidade $g = 10\\ \\mathrm{m/s^2}$ e despreze a força de resistência do ar)",
+  "alts": [
+   "$75\\ \\mathrm{N}$",
+   "$100\\ \\mathrm{N}$",
+   "$150\\ \\mathrm{N}$",
+   "$350\\ \\mathrm{N}$",
+   "$425\\ \\mathrm{N}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f17",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/en-2020/en20-f17.png",
+  "st": "Propõe-se a realização de um experimento no qual um resistor de $12{,}0\\ \\Omega$ está inserido dentro de um bloco de gelo a $0\\ {}^\\circ\\mathrm{C}$. O circuito montado está apresentado na figura abaixo.\n\n{{fig}}\n\nA bateria tem resistência interna desprezível, e o calor latente de fusão para o gelo é de $3{,}34\\times 10^5\\ \\mathrm{J/kg}$. Sendo assim, qual é o valor da taxa (em g/s) em que esse circuito derreterá o gelo?",
+  "alts": [
+   "$0{,}570\\times 10^{-5}$",
+   "$0{,}573\\times 10^{-4}$",
+   "$0{,}572\\times 10^{-3}$",
+   "$0{,}575\\times 10^{-2}$",
+   "$0{,}578\\times 10^{-1}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "en20-f18",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios"
+  ],
+  "fig": null,
+  "st": "Dois fios idênticos A e B de comprimento L estão em paralelo e são percorridos por uma corrente elétrica $I_A = I$ e $I_B = 2I$, respectivamente, ambas no mesmo sentido. Se esses fios distam de uma distância d e sendo d muito menor do que L. É correto afirmar que:",
+  "alts": [
+   "as forças que um fio exerce sobre o outro são nulas.",
+   "a força que um fio exerce sobre o outro é repulsiva e a força que o fio A exerce sobre o fio B é maior que a força que o fio B exerce sobre A.",
+   "a força que um fio exerce sobre o outro é repulsiva e a força que o fio A exerce sobre o fio B é igual à força que o fio B exerce sobre A.",
+   "a força que um fio exerce sobre o outro é atrativa e a força que o fio A exerce sobre o fio B é maior que a força que o fio B exerce sobre A.",
+   "a força que um fio exerce sobre o outro é atrativa e a força que o fio A exerce sobre o fio B é igual à força que o fio B exerce sobre A."
+  ],
+  "g": 4
+ },
+ {
+  "id": "en20-f19",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": null,
+  "st": "Luiz, um paisagista de jardins, quer utilizar placas quadradas, de lado L, de um material, cujo coeficiente de dilatação linear é $\\alpha$, para fazer um caminho para pedestres em um jardim. Sabendo que a temperatura das placas no momento da construção do caminho é $18\\ {}^\\circ\\mathrm{C}$ e que em dias mais quentes pode atingir a temperatura de $38\\ {}^\\circ\\mathrm{C}$, a distância entre as placas para que uma placa não toque na outra devido à dilatação térmica deve ser maior que:",
+  "alts": [
+   "$40L\\alpha$",
+   "$20L\\alpha$",
+   "$2L\\left(\\sqrt{1 + 40\\alpha} - 1\\right)$",
+   "$L\\left(\\sqrt{1 + 40\\alpha} - 1\\right)$",
+   "$L(1 + 40\\alpha)$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "en20-f20",
+  "prova": "EN",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/en-2020/en20-f20.png",
+  "st": "Uma barra homogênea de comprimento $1{,}0\\ \\mathrm{m}$, cuja massa é $1{,}0\\ \\mathrm{kg}$, está fixa por um pino. Essa barra sustenta uma placa homogênea e quadrada com $0{,}5\\ \\mathrm{m}$ de lado e massa $1{,}0\\ \\mathrm{kg}$. O sistema é mantido em equilíbrio com a barra na horizontal tendo um fio de sustentação, inextensível e de massa desprezível, exercendo uma tensão sobre a barra, conforme apresentado na figura abaixo.\n\n{{fig}}\n\nDetermine a força que o pino exerce sobre a barra e marque a opção correta. (Considere a aceleração da gravidade $g = 10\\ \\mathrm{m/s^2}$)",
+  "alts": [
+   "$(12{,}5\\,\\hat{i} + 20{,}0\\,\\hat{j})\\ \\mathrm{N}$",
+   "$25{,}0\\,\\hat{i}\\ \\mathrm{N}$",
+   "$10{,}0\\,\\hat{j}\\ \\mathrm{N}$",
+   "$(5\\sqrt{3}\\,\\hat{i} + 10{,}0\\,\\hat{j})\\ \\mathrm{N}$",
+   "$(12{,}5\\sqrt{3}\\,\\hat{i} + 7{,}5\\,\\hat{j})\\ \\mathrm{N}$"
+  ],
+  "g": 4
+ }
+]
