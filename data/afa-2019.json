@@ -1,0 +1,353 @@
+[
+ {
+  "id": "afa19-f49",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2019/afa19-f49.png",
+  "st": "Três partículas, A, B e C, movimentam-se, com velocidades constantes, ao longo de uma mesma direção. No instante inicial, $t_0 = 0$, a distância entre A e B vale $x$, e entre B e C vale $y$, conforme indica a figura a seguir.\n\n{{fig}}\n\nEm $t = 2\\ \\mathrm{s}$, a partícula A cruza com a partícula B. Em $t = 3\\ \\mathrm{s}$, a partícula A cruza com a partícula C. A partícula C alcançará a partícula B no instante dado pela relação",
+  "alts": [
+   "$\\dfrac{6y}{2y - x}$",
+   "$\\dfrac{6(y - x)}{2y - 3x}$",
+   "$\\dfrac{y - x}{3x}$",
+   "$\\dfrac{3y}{y - x}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa19-f50",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2019/afa19-f50.png",
+  "st": "Uma partícula, de massa $1\\ \\mathrm{kg}$, descreve um movimento circular uniformemente variado, de raio $2{,}25\\ \\mathrm{m}$, iniciando-o a partir do repouso no instante $t_0 = 0$.\n\nEm $t = 2\\ \\mathrm{s}$, o módulo de sua velocidade vetorial $(\\vec{v})$ é de $6\\ \\mathrm{m/s}$, conforme figura abaixo.\n\n{{fig}}\n\nA intensidade da força resultante sobre a partícula, no instante $t = 1\\ \\mathrm{s}$, em N, vale",
+  "alts": [
+   "1",
+   "5",
+   "9",
+   "12"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa19-f51",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/afa-2019/afa19-f51.png",
+  "st": "Considere dois sistemas térmicos A e B constituídos de corpos perfeitamente esféricos, em condições normais de temperatura e pressão, conforme figura abaixo.\n\n{{fig}}\n\nNo sistema A, as esferas 1, 2, 3 e 4 são pequenas gotas esféricas de água pura com massa respectivamente iguais a 1 g, 2 g, 4 g e 8 g. O sistema B é constituído das esferas maciças e homogêneas 5, 6, 7 e 8 de mesmo material, de calor específico constante igual a $0{,}2\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm{C}$ e massa específica igual a $2{,}5\\ \\mathrm{g/cm^3}$. Os volumes dessas esferas são conhecidos e valem, respectivamente, 4, 5, 7 e $16\\ \\mathrm{cm^3}$. Nessas condições, o número máximo de esferas do sistema A que podem ser permutadas simultaneamente com esferas do sistema B, de maneira que os sistemas A e B continuem com a mesma capacidade térmica inicial e com o mesmo número de esferas, é",
+  "alts": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa19-f52",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": [
+   "figuras/afa-2019/afa19-f52-1.png",
+   "figuras/afa-2019/afa19-f52-2.png"
+  ],
+  "st": "Uma esfera, de dimensões desprezíveis, sob ação de um campo gravitacional constante, está inicialmente equilibrada na vertical por uma mola. A mola é ideal e se encontra com uma deformação $x$, conforme ilustrado na figura 1.\n\n{{fig}}\n\nO sistema esfera-mola é posto, em seguida, a deslizar sobre uma superfície horizontal, com velocidade constante, conforme indicado na figura 2. Nessa situação, quando o ângulo de inclinação da mola é $\\theta$, em relação à horizontal, sua deformação é $y$.\n\n{{fig2}}\n\nNessas condições, o coeficiente de atrito cinético entre a esfera e a superfície horizontal vale",
+  "alts": [
+   "$\\dfrac{\\cos\\theta}{\\dfrac{x}{y} - \\mathrm{sen}\\,\\theta}$",
+   "$\\dfrac{x}{y}$",
+   "$\\dfrac{x\\,\\mathrm{sen}\\,\\theta}{x + y\\cos\\theta}$",
+   "$\\dfrac{y\\cos\\theta}{x\\,\\mathrm{sen}\\,\\theta}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa19-f53",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/afa-2019/afa19-f53.png",
+  "st": "A montagem da figura a seguir ilustra a descida de uma partícula 1 ao longo de um trilho curvilíneo. Partindo do repouso em A, a partícula chega ao ponto B, que está a uma distância vertical $H$ abaixo do ponto A, de onde, então, é lançada obliquamente, com um ângulo de $45^\\circ$ com a horizontal.\n\n{{fig}}\n\nA partícula, agora, descreve uma trajetória parabólica e, ao atingir seu ponto de altura máxima, nessa trajetória, ela se acopla a uma partícula 2, sofrendo, portanto, uma colisão inelástica.\n\nEssa segunda partícula possui o dobro de massa da primeira, está em repouso antes da colisão e está presa ao teto por um fio ideal, de comprimento maior que $H$, constituindo, assim, um pêndulo. Considerando que apenas na colisão atuaram forças dissipativas, e que o campo gravitacional local é constante. O sistema formado pelas partículas 1 e 2 atinge uma altura máxima $h$ igual a",
+  "alts": [
+   "$\\dfrac{H}{3}$",
+   "$\\dfrac{H}{9}$",
+   "$\\dfrac{H}{16}$",
+   "$\\dfrac{H}{18}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa19-f54",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/afa-2019/afa19-f54.png",
+  "st": "Um armário, cujas dimensões estão indicadas na figura abaixo, está em repouso sobre um assoalho plano e horizontal.\n\n{{fig}}\n\nUma pessoa aplica uma força $\\vec{F}$ constante e horizontal, cuja linha de ação e o centro de massa (CM) do armário estão num mesmo plano vertical. Sendo o coeficiente de atrito estático entre o assoalho e o piso do armário igual a $\\mu$ e estando o armário na iminência de escorregar, a altura máxima $H$ na qual a pessoa poderá aplicar a força para que a base do armário continue completamente em contato com o assoalho é",
+  "alts": [
+   "$\\dfrac{\\ell}{2\\mu}$",
+   "$\\dfrac{\\ell}{\\mu}$",
+   "$\\dfrac{h}{2\\mu}$",
+   "$\\dfrac{h}{\\mu}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa19-f55",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/afa-2019/afa19-f55.png",
+  "st": "Um feixe de luz monocromática incide em uma interface perfeitamente plana formada por dois meios com índices de refração absolutos $n_1$ e $n_2$, com $n_2 > n_1$, conforme figura abaixo.\n\n{{fig}}\n\nEsse feixe dá origem a dois outros feixes, o refletido $R_1$ e o refratado $R_1'$, com intensidades $I_1$ e $I_1'$, respectivamente.\n\nO ângulo de incidência $\\theta_1$, $\\theta_1 < \\dfrac{\\pi}{6}$, medido em relação à normal N, pode ser alterado para um valor $\\theta_2$ tal que $\\theta_1 < \\theta_2 < \\dfrac{\\pi}{3}$, originando dois novos feixes, o refletido $R_2$ e o refratado $R_2'$, de intensidades, respectivamente $I_2$ e $I_2'$.\n\nConsidere que os meios sejam perfeitamente homogêneos, transparentes e isótropos, que não haja dissipação da energia incidente, nem absorção de luz na interface.\n\nNessas condições, são feitas as seguintes afirmativas sobre as intensidades dos raios refletidos e refratados.\n\nI. $I_1 > I_1'$ e $I_2 < I_2'$\n\nII. $I_1 > I_2$ e $I_1' > I_2'$\n\nIII. $I_1 < I_1'$ e $I_2 > I_2'$\n\nIV. $I_1 < I_2$ e $I_1' > I_2'$\n\nV. $I_1 < I_1'$ e $I_2 < I_2'$\n\nAssim, são corretas as afirmativas",
+  "alts": [
+   "I e II",
+   "III e IV",
+   "IV e V",
+   "II e III"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa19-f56",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Lentes|Fabricante de Lentes"
+  ],
+  "fig": [
+   "figuras/afa-2019/afa19-f56-1.png",
+   "figuras/afa-2019/afa19-f56-2.png",
+   "figuras/afa-2019/afa19-f56-3.png"
+  ],
+  "st": "Duas lentes esféricas delgadas 1 e 2, com índices de refração $n_1$ e $n_2$, respectivamente, são usadas para observar a figura plana mostrada abaixo, quando o observador, objeto e lente estão imersos em um meio homogêneo, transparente e isótropo com índice de refração $n$ maior do que os índices $n_1$ e $n_2$.\n\n{{fig}}\n\nAs imagens observadas são apresentadas nas figuras 1 e 2 em comparação com o objeto observado.\n\n{{fig2}}\n\nSe a mesma observação for realizada, porém com o observador, objeto e lente imersos em um outro meio com índice de refração $n'$ menor do que $n_1$ e $n_2$, das opções abaixo a que apresenta as imagens que poderão ser observadas, respectivamente, pelas lentes 1 e 2 serão\n\n{{fig3}}",
+  "alts": [
+   "as imagens (a) da figura",
+   "as imagens (b) da figura",
+   "as imagens (c) da figura",
+   "as imagens (d) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa19-f57",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Capacitores|Energia Armazenada"
+  ],
+  "fig": "figuras/afa-2019/afa19-f57.png",
+  "st": "Num instante $t_0 = 0$ um capacitor de $2{,}5\\ \\mathrm{mF}$, totalmente descarregado, é ligado a uma fonte de $12\\ \\mathrm{V}$ por meio de uma chave Ch que é colocada na posição 1, conforme figura abaixo.\n\n{{fig}}\n\nEm um determinado instante $t_1$, o capacitor fica completamente carregado.\n\nNessas condições, são feitas as seguintes afirmativas.\n\nI. Ao colocar a chave do circuito na posição 2, o capacitor será descarregado através do resistor de $1\\ \\Omega$ e sua diferença de potencial decrescerá exponencialmente com o tempo, até completar o processo de descarga.\n\nII. Com a chave do circuito na posição 1, para qualquer instante de tempo $t$, tal que $t \\le t_1$, o capacitor sofre um processo de carga, em que a corrente no circuito vai diminuindo linearmente com o tempo e tem sua intensidade nula quando $t = t_1$.\n\nIII. A energia potencial armazenada no capacitor no instante de tempo $t_1$ vale $0{,}18\\ \\mathrm{J}$.\n\nSão verdadeiras as afirmativas",
+  "alts": [
+   "I, II e III.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa19-f58",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Fração de MHS",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": [
+   "figuras/afa-2019/afa19-f58-1.png",
+   "figuras/afa-2019/afa19-f58-2.png"
+  ],
+  "st": "Um corpo de massa $m = 1\\ \\mathrm{kg}$ movimenta-se no sentido horário, ao longo de uma trajetória circular de raio A, em movimento circular uniforme com velocidade angular igual a $2\\ \\mathrm{rad/s}$, conforme a figura abaixo.\n\n{{fig}}\n\nNessas condições, os sistemas massa-mola oscilando em movimento harmônico simples, a partir de $t = 0$, que podem representar o movimento dessa partícula, respectivamente, nos eixos x e y, são\n\n{{fig2}}",
+  "alts": [
+   "sistemas (a) da figura",
+   "sistemas (b) da figura",
+   "sistemas (c) da figura",
+   "sistemas (d) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa19-f59",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Tubos Aberto e Fechado"
+  ],
+  "fig": [
+   "figuras/afa-2019/afa19-f59-1.png",
+   "figuras/afa-2019/afa19-f59-2.png"
+  ],
+  "st": "A figura abaixo representa dois harmônicos A e B, de frequências, respectivamente, iguais a $f_A$ e $f_B$, que podem ser estabelecidos em uma mesma corda, fixa em suas extremidades, e tracionada por uma força de módulo F.\n\n{{fig}}\n\nNessas condições, a mesma razão, entre as frequências $\\dfrac{f_A}{f_B}$, pode ser obtida entre as frequências das ondas estacionárias representadas nos tubos sonoros abertos e idênticos A' e B', indicados na opção\n\n{{fig2}}",
+  "alts": [
+   "tubos (a) da figura",
+   "tubos (b) da figura",
+   "tubos (c) da figura",
+   "tubos (d) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa19-f60",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2019/afa19-f60.png",
+  "st": "Duas partículas eletrizadas A e B, localizadas num plano isolante e horizontal $\\alpha$, estão em repouso e interligadas por um fio ideal, também isolante, de comprimento $\\ell$ igual a $3\\ \\mathrm{cm}$, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nA partícula A está fixa e B pode mover-se, sem quaisquer resistências sobre o plano. Quando B, que tem massa igual a $20\\ \\mathrm{g}$, está em repouso, verifica-se que a força tensora no fio vale $9\\ \\mathrm{N}$. Imprime-se certa velocidade na partícula B, que passa a descrever um movimento circular uniforme em torno de A, de tal forma que a força tensora no fio altera-se para $15\\ \\mathrm{N}$. Desprezando as ações gravitacionais, enquanto a tensão no fio permanecer igual a $15\\ \\mathrm{N}$, pode-se afirmar que a energia do sistema, constituído das partículas A e B, será, em J, de",
+  "alts": [
+   "0,09",
+   "0,18",
+   "0,27",
+   "0,36"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa19-f61",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/afa-2019/afa19-f61.png",
+  "st": "Três condutores cilíndricos 1, 2 e 3, de mesmo material e mesmo comprimento, sendo os condutores 2 e 3 ocos, têm suas seções retas apresentadas na figura a seguir.\n\n{{fig}}\n\nA respeito das resistências elétricas $R_1$, $R_2$ e $R_3$, dos condutores 1, 2 e 3, respectivamente, pode-se afirmar que",
+  "alts": [
+   "$R_3 = R_2 = R_1$",
+   "$R_3 < R_2 < R_1$",
+   "$R_3 = R_2 < R_1$",
+   "$R_3 > R_2 > R_1$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa19-f62",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": [
+   "figuras/afa-2019/afa19-f62-1.png",
+   "figuras/afa-2019/afa19-f62-2.png"
+  ],
+  "st": "Duas estações $E_1$ e $E_2$ são interligadas por uma linha telefônica constituída por dois cabos iguais, cada um com comprimento $L = 30\\ \\mathrm{km}$, conforme ilustrado na figura 1.\n\n{{fig}}\n\nDurante uma tempestade, uma árvore caiu sobre um dos cabos fazendo um contato elétrico com a terra. Para localizar onde a árvore caiu e reparar o defeito, um técnico procedeu da seguinte forma: uniu os terminais C e D na estação $E_2$ e, na estação $E_1$, interligou os terminais A e B por reostatos $R_1$ e $R_2$ associados em paralelo com um gerador. As resistências de $R_1$ e $R_2$ foram ajustadas de tal forma que o amperímetro A não indicou a passagem de corrente elétrica, conforme esquematizado na figura 2.\n\n{{fig2}}\n\nConsidere que os contatos elétricos, as ligações com a terra e o amperímetro têm resistências elétricas desprezíveis e que $R_1$ e $R_2$ valem, respectivamente, $4{,}5\\ \\mathrm{k\\Omega}$ e $1{,}5\\ \\mathrm{k\\Omega}$.\n\nNessas condições, o ponto onde a árvore tocou o fio se localiza a uma distância $d$, em relação à estação $E_1$, em km, igual a",
+  "alts": [
+   "7,5",
+   "12",
+   "15",
+   "20"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa19-f63",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/afa-2019/afa19-f63.png",
+  "st": "Uma espira condutora E está em repouso próxima a um fio retilíneo longo AB de um circuito elétrico constituído de uma bateria e de um reostato R, onde flui uma corrente $i$, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nConsiderando exclusivamente os efeitos eletromagnéticos, pode-se afirmar que a espira será",
+  "alts": [
+   "repelida pelo fio AB se a resistência elétrica do reostato aumentar.",
+   "atraída pelo fio AB se a resistência elétrica do reostato aumentar.",
+   "sempre atraída pelo fio AB independentemente de a resistência elétrica do reostato aumentar ou diminuir.",
+   "deslocada paralelamente ao fio AB independentemente de a resistência elétrica do reostato aumentar ou diminuir."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa19-f64",
+  "prova": "AFA",
+  "ano": "2019",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/afa-2019/afa19-f64.png",
+  "st": "O eletroscópio de folhas é um aparelho utilizado para detectar cargas elétricas. Ele é constituído de uma placa metálica que é ligada, através de uma haste condutora elétrica, a duas lâminas metálicas finas e bem leves. Se as duas lâminas estiverem fechadas, indica que o eletroscópio está descarregado (Figura 1); se abertas, indica a presença de cargas elétricas (Figura 2).\n\n{{fig}}\n\nConsidere o eletroscópio inicialmente carregado positivamente e que a placa seja feita de zinco.\n\nFazendo-se incidir luz monocromática vermelha sobre a placa, observa-se que a abertura das lâminas",
+  "alts": [
+   "aumenta muito, pois a energia dos fótons da luz vermelha é suficiente para arrancar muitos elétrons da placa.",
+   "aumenta um pouco, pois a energia dos fótons da luz vermelha é capaz de arrancar apenas alguns elétrons da placa.",
+   "diminui um pouco, pois a energia dos fótons da luz vermelha é capaz de arrancar apenas alguns prótons da placa.",
+   "não se altera, pois a energia dos fótons da luz vermelha é insuficiente para arrancar elétrons da placa."
+  ],
+  "g": 3
+ }
+]

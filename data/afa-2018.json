@@ -1,0 +1,361 @@
+[
+ {
+  "id": "afa18-f49",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": [
+   "figuras/afa-2018/afa18-f49-1.png",
+   "figuras/afa-2018/afa18-f49-2.png"
+  ],
+  "st": "O gráfico seguinte representa a velocidade escalar $v$ de uma partícula em movimento retilíneo.\n\n{{fig}}\n\nConsiderando que, em $t = 0$, a partícula está na origem dos espaços $(S_0 = 0)$, o gráfico que melhor representa a posição (S) dessa partícula até o instante $t = 5\\ \\mathrm{s}$ é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa18-f50",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/afa-2018/afa18-f50.png",
+  "st": "Uma partícula é abandonada sobre um plano inclinado, a partir do repouso no ponto A, de altura $h$, como indicado pela figura (fora de escala). Após descer o plano inclinado, a partícula se move horizontalmente até atingir o ponto B. As forças de resistência ao movimento de A até B são desprezíveis. A partir do ponto B, a partícula então cai, livre da ação de resistência do ar, em um poço de profundidade igual a $3h$ e diâmetro $x$. Ela colide com o chão do fundo do poço e sobe, em uma nova trajetória parabólica até atingir o ponto C, o mais alto dessa nova trajetória.\n\nNa colisão com o fundo do poço a partícula perde 50% de sua energia mecânica. Finalmente, do ponto C ao ponto D, a partícula move-se horizontalmente experimentando atrito com a superfície. Após percorrer a distância entre C e D, igual a $3h$, a partícula atinge o repouso.\n\n{{fig}}\n\nConsiderando que os pontos B e C estão na borda do poço, que o coeficiente de atrito dinâmico entre a partícula e o trecho $\\overline{CD}$ é igual a 0,5 e que durante a colisão com o fundo do poço a partícula não desliza, a razão entre o diâmetro do poço e a altura de onde foi abandonada a partícula, $\\dfrac{x}{h}$, vale",
+  "alts": [
+   "$1$",
+   "$3$",
+   "$3\\sqrt{3}$",
+   "$4\\sqrt{3}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa18-f51",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/afa-2018/afa18-f51.png",
+  "st": "Em muitos problemas de física desprezam-se as forças de resistência ao movimento. Entretanto, sabe-se que, na prática, essas forças são significativas e muitas vezes desempenham um papel determinante.\n\nPor exemplo, “no automobilismo, os veículos comumente possuem dispositivos aerodinâmicos implementados, os quais têm a função de contribuir para o aumento da ‘Downforce’, uma força vertical, inversa à sustentação, que busca incrementar a aderência dos pneus ao asfalto através de um acréscimo na carga normal, permitindo que o veículo possa realizar as curvas com uma velocidade maior do que o faria sem estes dispositivos”.\n\n*(Trecho retirado da monografia intitulada “Sistema ativo de redução de arrasto aerodinâmico por atuador aplicado a um protótipo de fórmula SAE”, de autoria de Danilo Barbosa Porto, apresentada na Escola de Engenharia de São Carlos, da Universidade de São Paulo, em 2016).*\n\nPara avaliar o papel da “Downforce”, considere um carro de Fórmula 1, de massa M, realizando uma curva em determinada pista plana. Ao se desprezar completamente os efeitos produzidos pelo seu movimento em relação ao ar, mas considerando o atrito entre pneus e o asfalto, o carro consegue fazer a curva, sem derrapar, a uma velocidade máxima V. Porém, ao levar em conta, especificamente, a atuação da “Downforce” D (desconsiderando a força de arrasto) a velocidade máxima $V'$ do carro, nessa mesma curva, muda em função de D. Nessas condições, o gráfico que melhor representa a relação $\\dfrac{V'}{V}$ em função de D é\n\n{{fig}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa18-f52",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": [
+   "figuras/afa-2018/afa18-f52-1.png",
+   "figuras/afa-2018/afa18-f52-2.png"
+  ],
+  "st": "Um corpo M de dimensões desprezíveis e massa $10\\ \\mathrm{kg}$ movimentando-se em uma dimensão, inicialmente com velocidade $\\vec{V}$, vai sucessivamente colidindo inelasticamente com N partículas m, todas de mesma massa $1\\ \\mathrm{kg}$, e com velocidades de módulo $v = 20\\ \\mathrm{m/s}$, que também se movimentam em uma dimensão de acordo com a Figura 1, a seguir.\n\n{{fig}}\n\nO gráfico que representa a velocidade final do conjunto $v_f$ após cada colisão em função do número de partículas N é apresentado na Figura 2, a seguir.\n\n{{fig2}}\n\nDesconsiderando as forças de atrito e a resistência do ar sobre o corpo e as partículas, a colisão de ordem $N_0$ na qual a velocidade do corpo resultante (corpo M + $N_0$ partículas m) se anula, é,",
+  "alts": [
+   "25",
+   "50",
+   "100",
+   "200"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa18-f53",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": [
+   "figuras/afa-2018/afa18-f53-1.png",
+   "figuras/afa-2018/afa18-f53-2.png"
+  ],
+  "st": "Uma rampa, homogênea, de massa $m$ e comprimento $L$, é inicialmente colocada na horizontal. A extremidade A, dessa rampa, encontra-se acoplada a uma articulação sem atrito. Na extremidade B está sentado, em repouso, um garoto, também de massa $m$. Essa extremidade B está presa ao chão, por um fio ideal, e ao teto, por uma mola ideal, de constante elástica $k$, conforme ilustra a Figura 1.\n\n{{fig}}\n\nEm um determinado instante o garoto corta o fio. A mola, que está inicialmente deformada de um valor $\\Delta x$, passa a erguer lentamente a extremidade B da rampa, fazendo com que o garoto escorregue, sem atrito e sem perder o contato com a rampa, até a extremidade A, conforme Figura 2.\n\n{{fig2}}\n\nQuando o garoto, que neste caso deve ser tratado como partícula, atinge a extremidade A, a mola se encontra em seu comprimento natural (sem deformação) e a rampa estará em repouso e inclinada de um ângulo $\\theta$. Considerando $g$ o módulo da aceleração da gravidade local, nessas condições, a velocidade do garoto em A, vale",
+  "alts": [
+   "$\\Delta x\\,\\mathrm{sen}\\,\\theta\\sqrt{\\dfrac{k}{m} - g\\dfrac{L}{2}}$",
+   "$\\Delta x\\sqrt{\\dfrac{k}{m}} + \\sqrt{g\\dfrac{L}{2}\\cos\\theta}$",
+   "$\\sqrt{\\dfrac{k}{m}\\Delta x + gL\\cos\\theta}$",
+   "$\\sqrt{\\dfrac{k}{m}\\Delta x^2 - gL\\,\\mathrm{sen}\\,\\theta}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa18-f54",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": [
+   "figuras/afa-2018/afa18-f54-1.png",
+   "figuras/afa-2018/afa18-f54-2.png"
+  ],
+  "st": "Dois recipientes A e B, contendo o mesmo volume de água, são colocados separadamente sobre duas balanças I e II, respectivamente, conforme indicado na figura a seguir.\n\n{{fig}}\n\nA única diferença entre os recipientes A e B está no fato de que B possui um “ladrão” que permite que a água escoe para um outro recipiente C, localizado fora das balanças.\n\nEm seguida, mergulha-se, lentamente, sem girar e com velocidade constante, por meio de um fio ideal, em cada recipiente, um cilindro metálico, maciço, de material não homogêneo, de tal forma que o seu eixo sempre se mantém na vertical. Os cilindros vão imergindo na água, sem provocar variação de temperatura e sem encostar nas paredes e nos fundos dos recipientes, de tal forma que os líquidos, nos recipientes A e B, sempre estarão em equilíbrio hidrostático no momento da leitura nas balanças.\n\nO gráfico que melhor representa a leitura L das balanças I e II, respectivamente, $L_I$ e $L_{II}$, em função da altura $h$ submersa de cada cilindro é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa18-f55",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente"
+  ],
+  "fig": "figuras/afa-2018/afa18-f55.png",
+  "st": "Considere dois tubos cilíndricos (1 e 2), verticais, idênticos e feitos do mesmo material, contendo um mesmo líquido em equilíbrio até a altura de $50{,}0\\ \\mathrm{cm}$, conforme figura a seguir.\n\n{{fig}}\n\nAs temperaturas nos dois tubos são inicialmente iguais e de valor $35\\ {}^\\circ\\mathrm{C}$. O tubo 1 é resfriado até $0\\ {}^\\circ\\mathrm{C}$, enquanto o tubo 2 é aquecido até $70\\ {}^\\circ\\mathrm{C}$, e a altura do líquido em cada tubo passa a ser o valor indicado na figura. Sabendo-se que o coeficiente de dilatação térmica dos tubos é desprezível quando comparado com o do líquido, o coeficiente de dilatação volumétrica do líquido, considerado constante, é, em ${}^\\circ\\mathrm{C}^{-1}$,",
+  "alts": [
+   "$1{,}2\\cdot 10^{-3}$",
+   "$1{,}6\\cdot 10^{-3}$",
+   "$2{,}4\\cdot 10^{-3}$",
+   "$3{,}6\\cdot 10^{-3}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa18-f56",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2018/afa18-f56.png",
+  "st": "Um sistema gasoso constituído por $n$ mols de um gás perfeito passa do estado $x$ para o estado $y$ por meio dos processos distintos 1 e 2 mostrados no esquema a seguir.\n\n{{fig}}\n\nSe no processo 2 o sistema realiza um trabalho de $200\\ \\mathrm{J}$ e absorve uma quantidade de calor de $500\\ \\mathrm{J}$, é correto afirmar que",
+  "alts": [
+   "quando o sistema for trazido de volta ao estado inicial $x$ sua energia interna irá diminuir de $700\\ \\mathrm{J}$.",
+   "a variação da energia interna será a mesma tanto no processo 1 quanto no 2.",
+   "o trabalho realizado no processo 1 será igual ao trabalho realizado no processo 2.",
+   "se no processo 1 o trabalho realizado for de $400\\ \\mathrm{J}$ o calor recebido será de $1000\\ \\mathrm{J}$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa18-f57",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Lentes|Fabricante de Lentes"
+  ],
+  "fig": [
+   "figuras/afa-2018/afa18-f57-1.png",
+   "figuras/afa-2018/afa18-f57-2.png",
+   "figuras/afa-2018/afa18-f57-3.png"
+  ],
+  "st": "Um recipiente vazio, perfeitamente transparente, no formato de uma lente esférica delgada gaussiana, de raio $a$, é preenchido com água límpida e cristalina até a metade de sua capacidade (Figura 1).\n\n{{fig}}\n\nEssa lente é então fixada a uma determinada distância de uma fotografia quadrada de lado $3a$ (Figura 2), tendo seus centros geométricos alinhados (Figura 3).\n\n{{fig2}}\n\nConsiderando que o sistema lente-fotografia esteja imerso no ar, um observador na posição O (Figura 3), poderá observar, dentre as opções abaixo, a imagem da situação apresentada, como sendo\n\n{{fig3}}",
+  "alts": [
+   "imagem (a) da figura",
+   "imagem (b) da figura",
+   "imagem (c) da figura",
+   "imagem (d) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa18-f58",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Lentes|Visão",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/afa-2018/afa18-f58.png",
+  "st": "**COMO A HIPERMETROPIA ACONTECE NA INFÂNCIA:**\n\nÉ muito comum bebês e crianças apresentarem algum tipo de erro refrativo, e a hipermetropia é o caso mais constante. Isso porque este tipo de ametropia (erro de refração) pode se manifestar desde a fase de recém-nascido. A hipermetropia é um erro de refração caracterizado pelo modo em que o olho, menor do que o normal, foca a imagem atrás da retina. Consequentemente, isso faz com que a visão de longe seja melhor do que a de perto. (...)\n\nDe acordo com a Dra. Liana, existem alguns fatores que podem influenciar a incidência de hipermetropia em crianças, como o ambiente, a etnia e, principalmente, a genética. “As formas leves e moderadas, com até seis dioptrias, são passadas de geração para geração (autossômica dominante). Já a hipermetropia elevada é herdada dos pais (autossômica recessiva)”, explicou a especialista.\n\nA médica ainda relatou a importância em identificar, prematuramente, o comportamento hipermétrope da criança, caso contrário, esse problema pode afetar a rotina visual e funcional delas. “A falta de correção da hipermetropia pode dificultar o processo de aprendizado, e ainda pode reduzir, ou limitar, o desenvolvimento nas atividades da criança. Em alguns casos, pode ser responsável por repetência, evasão escolar e dificuldade na socialização, requerendo ações de identificação e tratamento”, concluiu a Dra. Liana.\n\nOs sintomas relacionados à hipermetropia, além da dificuldade de enxergar de perto, variam entre: dores de cabeça, fadiga ocular e dificuldade de concentração em leitura.(...)\n\nO tratamento utilizado para corrigir este tipo de anomalia é realizado através da cirurgia refrativa. O uso de óculos (com lentes esféricas) ou lentes de contato corretivas é considerado método convencional, que pode solucionar o problema visual do hipermétrope.\n\n*(Disponível em: www.cbo.net.br/novo/publicacao/revista_vejabem. Acesso em: 18 fev. 2017.)*\n\nDe acordo com o texto acima, a hipermetropia pode ser corrigida com o uso de lentes esféricas. Dessa maneira, uma lente corretiva, delgada e gaussiana, de vergência igual a +2 di, conforme figura a seguir, é utilizada para projetar, num anteparo colocado a uma distância $p'$ da lente, a imagem de um corpo luminoso que oscila em movimento harmônico simples (MHS). A equação que descreve o movimento oscilatório desse corpo é $y = (0{,}1)\\,\\mathrm{sen}\\left[4t + \\dfrac{\\pi}{2}\\right]$.\n\n{{fig}}\n\nConsidere que a equação que descreve a oscilação projetada no anteparo é dada por $y' = (0{,}5)\\,\\mathrm{sen}\\left[4t + \\dfrac{3\\pi}{2}\\right]$ (SI).\n\nNessas condições, a distância $p'$, em cm, é",
+  "alts": [
+   "100",
+   "200",
+   "300",
+   "400"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa18-f59",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Acústica|Doppler",
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": [
+   "figuras/afa-2018/afa18-f59-1.png",
+   "figuras/afa-2018/afa18-f59-2.png"
+  ],
+  "st": "Uma fonte sonora A, em repouso, emite um sinal sonoro de frequência constante $f_A = 100\\ \\mathrm{Hz}$. Um sensor S desloca-se com velocidade constante $V_S = 80\\ \\mathrm{m/s}$, em relação à Terra, sobre um plano perfeitamente retilíneo, em direção à fonte sonora, como mostra a Figura 1.\n\n{{fig}}\n\nO sensor registra a frequência aparente devido à sua movimentação em relação à fonte sonora e a reenvia para um laboratório onde um sistema de caixas sonoras, acopladas a três tubos sonoros, de comprimentos $L_1$, $L_2$ e $L_3$, reproduz essa frequência aparente fazendo com que as colunas de ar desses tubos vibrem produzindo os harmônicos apresentados na Figura 2.\n\n{{fig2}}\n\nConsidere que o sensor se movimenta em um local onde a velocidade do som é constante e igual a $320\\ \\mathrm{m/s}$, que os tubos sonoros possuam diâmetros muito menores do que seus respectivos comprimentos e que a velocidade do som no interior desses tubos seja também constante e igual a $320\\ \\mathrm{m/s}$. Considere também que a fonte A e o ar estejam em repouso em relação à Terra. Nessas condições, é correto afirmar que os comprimentos $L_1$, $L_2$ e $L_3$, respectivamente, em metros, são",
+  "alts": [
+   "$\\dfrac{16}{25};\\ \\dfrac{48}{25};\\ \\dfrac{16}{5}$",
+   "$\\dfrac{5}{31};\\ \\dfrac{15}{31};\\ \\dfrac{25}{8}$",
+   "$\\dfrac{16}{27};\\ \\dfrac{48}{27};\\ \\dfrac{16}{7}$",
+   "$\\dfrac{16}{27};\\ \\dfrac{48}{27};\\ \\dfrac{19}{9}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa18-f60",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/afa-2018/afa18-f60.png",
+  "st": "Três cargas elétricas pontuais, $q_1$, $q_2$ e $q_3$, estão fixas de tal forma que os segmentos de reta que unem cada par de carga formam um triângulo equilátero com o plano na vertical, conforme ilustra a figura a seguir.\n\n{{fig}}\n\nM é o ponto médio do segmento que une $q_2$ e $q_3$. A carga elétrica $q_2$ é positiva e igual a Q, enquanto que $q_1$ e $q_3$ são desconhecidas. Verifica-se que o vetor campo elétrico $\\vec{E}$ no ponto M, gerado por estas três cargas, forma com o lado que une $q_2$ e $q_3$ um ângulo $\\theta$ de $19^\\circ$ e está apontado para baixo. Sabendo-se, ainda, que a força elétrica de interação entre as cargas $q_1$ e $q_2$ é menor que a força elétrica entre $q_2$ e $q_3$, é correto afirmar que",
+  "alts": [
+   "o potencial elétrico gerado por estas três cargas no ponto M pode ser nulo.",
+   "o potencial elétrico gerado por estas três cargas no ponto M é positivo.",
+   "o trabalho realizado pela força aplicada por um agente externo para levar uma carga de prova positiva do ponto M até o infinito, com velocidade constante, é motor.",
+   "a soma algébrica entre as cargas $q_1$ e $q_2$ é menor do que Q."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa18-f61",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/afa-2018/afa18-f61.png",
+  "st": "Os carregadores de bateria sem fio de *smartphones*, também conhecidos como carregadores *wireless*, são dispositivos compostos de bobina e ligados à rede elétrica, que carregam as baterias dos aparelhos apenas pela proximidade, através do fenômeno de indução eletromagnética. Para isso, o *smartphone* deve ser apto à referida tecnologia, ou seja, também possuir uma bobina, para que nela surja uma força eletromotriz induzida que carregará a bateria.\n\nSe na bobina de um carregador (indutora), paralela e concêntrica com a bobina de um *smartphone* (induzida), passa uma corrente $i = 2\\,\\mathrm{sen}(4\\pi t)$, com $t$ em segundos, o gráfico que melhor representa a força eletromotriz induzida $(\\varepsilon)$ na bobina do *smartphone*, em função do tempo (t) é\n\n{{fig}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa18-f62",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": null,
+  "st": "**RAIOS CAUSAM 130 MORTES POR ANO NO BRASIL; SAIBA COMO PREVENIR**\n\nComeçou a temporada de raios e o Brasil é o lugar onde eles mais caem no mundo.\n\nOs raios são fenômenos da natureza impressionantes, mas causam mortes e prejuízos. Todos os anos morrem em média 130 pessoas no país atingidas por essas descargas elétricas. (...)\n\n(...) Segundo as pesquisas feitas pelo grupo de eletricidade atmosférica do INPE, o número de mortes por raios é maior do que por deslizamentos e enchentes. E é na primavera e no verão, época com mais tempestades, que a preocupação aumenta (...)\n\n*(Disponível em: ww1.g1.globo.com/bom-dia-brasil. Acesso em: 16 fev. 2017)*\n\nComo se pode verificar na notícia acima, os raios causam mortes e, além disso, constantemente há outros prejuízos ligados a eles: destruição de linhas de transmissão de energia e telefonia, incêndios florestais, dentre outros.\n\nAs nuvens se eletrizam devido às partículas de gelo que começam a descer muito rapidamente, criando correntes de ar bastante bruscas, o que provoca fricção entre gotas de água e de gelo, responsável pela formação e, consequentemente, a acumulação de eletricidade estática. Quando se acumula carga elétrica negativa demasiadamente na zona inferior da nuvem (este é o caso mais comum) ocorre uma descarga elétrica em direção ao solo (que por indução eletrostática adquiriu cargas positivas).\n\nConsidere que a base de uma nuvem de tempestade, eletricamente carregada com carga de módulo igual a $2{,}0\\cdot 10^2\\ \\mathrm{C}$, situa-se a $500\\ \\mathrm{m}$ acima do solo. O ar mantém-se isolante até que o campo elétrico entre a base da nuvem e o solo atinja o valor de $5{,}00\\cdot 10^6\\ \\mathrm{V/m}$.\n\nNesse instante a nuvem se descarrega por meio de um raio que dura $0{,}10\\ \\mathrm{s}$. Considerando que o campo elétrico na região onde ocorreu o raio seja uniforme, a energia liberada neste raio é, em joules, igual a",
+  "alts": [
+   "$5{,}00\\cdot 10^{8}$",
+   "$4{,}00\\cdot 10^{10}$",
+   "$2{,}50\\cdot 10^{11}$",
+   "$1{,}50\\cdot 10^{15}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa18-f63",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/afa-2018/afa18-f63.png",
+  "st": "**SECA VIRA TEMA DE EXCURSÃO E AULA DE CIÊNCIA EM ESCOLAS**\n\n*Thais Bilenky de São Paulo 26/10/2014 02h00*\n\n(...) Como no Vera Cruz, a crise da água tem motivado atividades em diversos colégios da cidade. Na rede municipal, 34 escolas ficaram sem água na semana passada.\n\nA Secretaria de Educação diz que incentiva debates sobre o tema e sua inclusão em projetos interdisciplinares.\n\nNas escolas particulares, problemas de abastecimento não são comuns. A falta de água é abordada para efeito pedagógico - como no colégio Rio Branco, que tem promovido bate-papos e estudos. (...)\n\n*(Disponível em: www1.folha.uol.com.br/cotidiano. Acesso em: 14 fev. 2017)*\n\nMotivado pelo trecho do artigo acima exposto, um professor de física lançou um desafio para os alunos do 3° ano em uma escola onde, frequentemente, falta água. Tal desafio consistia em determinar o volume d’água em um reservatório de difícil acesso.\n\nPara a determinação deste volume d’água os alunos deveriam utilizar somente um circuito elétrico constituído de um voltímetro ideal V, uma bateria de fem igual a $12\\ \\mathrm{V}$ e resistência interna igual a $1\\ \\Omega$, além de um resistor ôhmico R igual a $2\\ \\Omega$ e um reostato AB, feito de material de resistividade elétrica constante, cuja resistência elétrica pode variar de 0 a $4\\ \\Omega$, de acordo com a posição da bóia que é ajustada pela altura do nível d’água do reservatório. Depois de algum tempo, os alunos apresentaram o projeto ao professor, conforme esquematizado na figura a seguir.\n\n{{fig}}\n\nDe acordo com o projeto, o volume d’água no reservatório pode ser calculado por meio da ddp nos terminais da bateria, registrada pelo voltímetro. Sendo a capacidade máxima deste reservatório igual a $20\\ \\mathrm{m^3}$, desconsiderando as resistências elétricas dos fios de ligação que estão isolados e o atrito do suporte da boia com o reostato, quando o voltímetro indicar $9{,}0\\ \\mathrm{V}$, o volume d’água neste reservatório será, em $\\mathrm{m^3}$, igual a",
+  "alts": [
+   "15",
+   "12",
+   "6",
+   "5"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa18-f64",
+  "prova": "AFA",
+  "ano": "2018",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "A tecnologia dominante nos controles remotos de televisores (TV) é o infravermelho (IV). A premissa básica do funcionamento de um controle remoto IV é o uso da “luz” para levar sinais entre um controle remoto e o aparelho que ele controla. Assim, o controle da TV é apenas um gerador de IV, tendo cada botão uma frequência diferente, e então, de acordo com a frequência recebida pela TV, ela interpreta como sendo um comando (exemplo: trocar de canal).\n\nConsiderando que o comprimento de onda do IV utilizado nos controles remotos de TV varia de $750\\ \\mathrm{nm}$ a $1000\\ \\mu\\mathrm{m}$, a energia carregada por um fóton na informação enviada à TV estará no intervalo, em eV, cuja ordem de grandeza vale",
+  "alts": [
+   "$10^{1}$",
+   "$10^{2}$",
+   "$10^{3}$",
+   "$10^{4}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ }
+]
