@@ -1,0 +1,348 @@
+[
+ {
+  "id": "afa17-f49",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/afa-2017/afa17-f49.png",
+  "st": "Uma partícula de massa m, presa na extremidade de uma corda ideal, descreve um movimento circular acelerado, de raio R, contido em um plano vertical, conforme figura a seguir.\n\n{{fig}}\n\nQuando essa partícula atinge determinado valor de velocidade, a corda também atinge um valor máximo de tensão e se rompe. Nesse momento, a partícula é lançada horizontalmente, de uma altura $2R$, indo atingir uma distância horizontal igual a $4R$. Considerando a aceleração da gravidade no local igual a $g$, a tensão máxima experimentada pela corda foi de",
+  "alts": [
+   "$mg$",
+   "$2mg$",
+   "$3mg$",
+   "$4mg$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa17-f50",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/afa-2017/afa17-f50.png",
+  "st": "Dois pequenos corpos A e B são ligados a uma haste rígida através de fios ideais de comprimentos $\\ell_A$ e $\\ell_B$, respectivamente, conforme figura a seguir.\n\n{{fig}}\n\nA e B giram em sincronia com a haste, com velocidades escalares constantes $v_A$ e $v_B$, e fazem com a direção horizontal ângulos $\\theta_A$ e $\\theta_B$, respectivamente.\n\nConsiderando $\\ell_A = 4\\ell_B$, a razão $\\dfrac{v_A}{v_B}$, em função de $\\theta_A$ e $\\theta_B$, é igual a",
+  "alts": [
+   "$2\\cdot\\dfrac{\\cos\\theta_A}{\\cos\\theta_B}\\cdot\\sqrt{\\dfrac{\\mathrm{sen}\\,\\theta_B}{\\mathrm{sen}\\,\\theta_A}}$",
+   "$\\dfrac{\\cos\\theta_A}{\\cos\\theta_B}\\cdot\\dfrac{\\mathrm{sen}\\,\\theta_A}{\\mathrm{sen}\\,\\theta_B}$",
+   "$\\dfrac{\\mathrm{sen}\\,\\theta_A}{\\mathrm{sen}\\,\\theta_B}\\cdot\\sqrt{\\dfrac{\\cos\\theta_A}{\\cos\\theta_B}}$",
+   "$4\\cdot\\dfrac{\\cos\\theta_A}{\\mathrm{sen}\\,\\theta_A}\\cdot\\dfrac{\\cos\\theta_B}{\\mathrm{sen}\\,\\theta_B}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa17-f51",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/afa-2017/afa17-f51.png",
+  "st": "Na situação da figura a seguir, os blocos A e B têm massas $m_A = 3{,}0\\ \\mathrm{kg}$ e $m_B = 1{,}0\\ \\mathrm{kg}$. O atrito entre o bloco A e o plano horizontal de apoio é desprezível, e o coeficiente de atrito estático entre B e A vale $\\mu_e = 0{,}4$. O bloco A está preso numa mola ideal, inicialmente não deformada, de constante elástica $K = 160\\ \\mathrm{N/m}$ que, por sua vez, está presa ao suporte S.\n\n{{fig}}\n\nO conjunto formado pelos dois blocos pode ser movimentado produzindo uma deformação na mola e, quando solto, a mola produzirá uma certa aceleração nesse conjunto. Desconsiderando a resistência do ar, para que B não escorregue sobre A, a deformação máxima que a mola pode experimentar, em cm, vale",
+  "alts": [
+   "3,0",
+   "4,0",
+   "10",
+   "16"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa17-f52",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/afa-2017/afa17-f52.png",
+  "st": "Um bloco escorrega, livre de resistência do ar, sobre um plano inclinado de $30^\\circ$, conforme a figura (sem escala) a seguir.\n\n{{fig}}\n\nNo trecho AB não existe atrito e no trecho BC o coeficiente de atrito vale $\\mu = \\dfrac{\\sqrt{3}}{2}$.\n\nO bloco é abandonado, do repouso em relação ao plano inclinado, no ponto A e chega ao ponto C com velocidade nula. A altura do ponto A, em relação ao ponto B, é $h_1$, e a altura do ponto B, em relação ao ponto C, é $h_2$.\n\nA razão $\\dfrac{h_1}{h_2}$ vale",
+  "alts": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{\\sqrt{3}}{2}$",
+   "$\\sqrt{3}$",
+   "$2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa17-f53",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/afa-2017/afa17-f53.png",
+  "st": "Em feiras livres ainda é comum encontrar balanças mecânicas, cujo funcionamento é baseado no equilíbrio de corpos extensos. Na figura a seguir tem-se a representação de uma dessas balanças, constituída basicamente de uma régua metálica homogênea de massa desprezível, um ponto de apoio, um prato fixo em uma extremidade da régua e um cursor que pode se movimentar desde o ponto de apoio até a outra extremidade da régua. A distância do centro do prato ao ponto de apoio é de $10\\ \\mathrm{cm}$. O cursor tem massa igual a $0{,}5\\ \\mathrm{kg}$. Quando o prato está vazio, a régua fica em equilíbrio na horizontal com o cursor a $4\\ \\mathrm{cm}$ do apoio.\n\n{{fig}}\n\nColocando $1\\ \\mathrm{kg}$ sobre o prato, a régua ficará em equilíbrio na horizontal se o cursor estiver a uma distância do apoio, em cm, igual a",
+  "alts": [
+   "18",
+   "20",
+   "22",
+   "24"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa17-f54",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente"
+  ],
+  "fig": "figuras/afa-2017/afa17-f54.png",
+  "st": "Em um laboratório de física é proposta uma experiência onde os alunos deverão construir um termômetro, o qual deverá ser constituído de um bulbo, um tubo muito fino e uniforme, ambos de vidro, além de álcool colorido, conforme a figura abaixo.\n\nO bulbo tem capacidade de $2{,}0\\ \\mathrm{cm^3}$, o tubo tem área de secção transversal de $1{,}0\\cdot 10^{-2}\\ \\mathrm{cm^2}$ e comprimento de $25\\ \\mathrm{cm}$.\n\n{{fig}}\n\nNo momento da experiência, a temperatura no laboratório é $30\\ {}^\\circ\\mathrm{C}$, e o bulbo é totalmente preenchido com álcool até a base do tubo. Sabendo-se que o coeficiente de dilatação do álcool é $11\\cdot 10^{-4}\\ {}^\\circ\\mathrm{C}^{-1}$ e que o coeficiente de dilatação do vidro utilizado é desprezível comparado ao do álcool, a altura $h$, em cm, atingida pelo líquido no tubo, quando o termômetro for utilizado em um experimento a $80\\ {}^\\circ\\mathrm{C}$, é",
+  "alts": [
+   "5,50",
+   "11,0",
+   "16,5",
+   "22,0"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa17-f55",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": "figuras/afa-2017/afa17-f55.png",
+  "st": "Um sistema termodinâmico constituído de $n$ mols de um gás perfeito monoatômico desenvolve uma transformação cíclica *ABCDA* representada no diagrama a seguir.\n\n{{fig}}\n\nDe acordo com o apresentado pode-se afirmar que",
+  "alts": [
+   "o trabalho em cada ciclo é de $800\\ \\mathrm{J}$ e é realizado pelo sistema.",
+   "o sistema termodinâmico não pode representar o ciclo de uma máquina frigorífica uma vez que o mesmo está orientado no sentido anti-horário.",
+   "a energia interna do sistema é máxima no ponto D e mínima no ponto B.",
+   "em cada ciclo o sistema libera $800\\ \\mathrm{J}$ de calor para o meio ambiente."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa17-f56",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Pêndulo"
+  ],
+  "fig": [
+   "figuras/afa-2017/afa17-f56-1.png",
+   "figuras/afa-2017/afa17-f56-2.png"
+  ],
+  "st": "Uma partícula de massa m pode ser colocada a oscilar em quatro experimentos diferentes, como mostra a Figura 1 abaixo.\n\n{{fig}}\n\nPara apenas duas dessas situações, tem-se o registro do gráfico senoidal da posição da partícula em função do tempo, apresentado na Figura 2.\n\n{{fig2}}\n\nConsidere que não existam forças dissipativas nos quatro experimentos; que, nos experimentos II e IV, as molas sejam ideais e que as massas oscilem em trajetórias perfeitamente retilíneas; que no experimento III o fio conectado à massa seja ideal e inextensível; e que nos experimentos I e III a massa descreva uma trajetória que é um arco de circunferência.\n\nNessas condições, os experimentos em que a partícula oscila certamente em movimento harmônico simples são, apenas",
+  "alts": [
+   "I e III",
+   "II e III",
+   "III e IV",
+   "II e IV"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa17-f57",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Acústica|Doppler",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/afa-2017/afa17-f57.png",
+  "st": "Duas fontes sonoras 1 e 2, de massas desprezíveis, que emitem sons, respectivamente, de frequências $f_1 = 570\\ \\mathrm{Hz}$ e $f_2 = 390\\ \\mathrm{Hz}$ são colocadas em um sistema, em repouso, constituído por dois blocos, A e B, unidos por um fio ideal e inextensível, de tal forma que uma mola ideal se encontra comprimida entre eles, como mostra a figura abaixo.\n\n{{fig}}\n\nA fonte sonora 1 está acoplada ao bloco A, de massa $2m$, e a fonte sonora 2 ao bloco B, de massa $m$.\n\nUm observador O, estacionário em relação ao solo, dispara um mecanismo que rompe o fio. Os blocos passam, então, a se mover, separados da mola, com velocidades constantes em relação ao solo, sendo que a velocidade do bloco B é de $80\\ \\mathrm{m/s}$.\n\nConsidere que não existam forças dissipativas, que a velocidade do som no local é constante e igual a $340\\ \\mathrm{m/s}$, que o ar se encontra em repouso em relação ao solo.\n\nNessas condições, a razão entre as frequências sonoras percebidas pelo observador, devido ao movimento das fontes 2 e 1, respectivamente, é",
+  "alts": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa17-f58",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Lentes|Fabricante de Lentes"
+  ],
+  "fig": null,
+  "st": "Considere uma lente esférica delgada, S, de bordas finas, feita de material de índice de refração $n$ maior do que o índice de refração do ar. Com esta lente podem-se realizar dois experimentos. No primeiro, a lente é imersa em um meio ideal, de índice de refração $n_1$, e o seu comportamento óptico, quando um feixe de luz paralela passa por ela, é o mesmo de uma lente côncavo-convexa de índice de refração $n$ imersa no ar. No segundo, a lente S é imersa em um outro meio ideal, de índice de refração $n_2$, e o seu comportamento óptico é o mesmo de uma lente convexo-côncava de índice de refração $n$ imersa no ar.\n\nNessas condições, são feitas as seguintes afirmativas:\n\nI. $n_2 > n > n_1$.\n\nII. a lente S, quando imersa no ar, pode ser uma lente plano-côncava.\n\nIII. a razão entre as vergências da lente S nos dois experimentos não pode ser 1.\n\nIV. as distâncias focais da lente S, nos dois experimentos, são sempre as mesmas.\n\nSão corretas, apenas",
+  "alts": [
+   "I e II",
+   "II e III",
+   "I e III",
+   "II e IV"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa17-f59",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/afa-2017/afa17-f59.png",
+  "st": "Uma pequena esfera C, com carga elétrica de $+5\\cdot 10^{-4}\\ \\mathrm{C}$, é guiada por um aro isolante e semicircular de raio R igual a $2{,}5\\ \\mathrm{m}$, situado num plano horizontal, com extremidades A e B, como indica a figura abaixo.\n\n{{fig}}\n\nA esfera pode se deslocar sem atrito tendo o aro como guia. Nas extremidades A e B deste aro são fixadas duas cargas elétricas puntiformes de $+8\\cdot 10^{-6}\\ \\mathrm{C}$ e $+1\\cdot 10^{-6}\\ \\mathrm{C}$, respectivamente. Sendo a constante eletrostática do meio igual a $4\\sqrt{5}\\cdot 10^{9}\\ \\dfrac{\\mathrm{N\\cdot m^2}}{\\mathrm{C^2}}$, na posição de equilíbrio da esfera C, a reação normal do aro sobre a esfera, em N, tem módulo igual a",
+  "alts": [
+   "1",
+   "2",
+   "4",
+   "5"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa17-f60",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/afa-2017/afa17-f60.png",
+  "st": "Um sistema é composto por quatro cargas elétricas puntiformes fixadas nos vértices de um quadrado, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nAs cargas $q_1$ e $q_2$ são desconhecidas. No centro O do quadrado o vetor campo elétrico $\\vec{E}$, devido às quatro cargas, tem a direção e o sentido indicados na figura.\n\nA partir da análise deste campo elétrico, pode-se afirmar que o potencial elétrico em O",
+  "alts": [
+   "é positivo.",
+   "é negativo.",
+   "é nulo.",
+   "pode ser positivo."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa17-f61",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/afa-2017/afa17-f61.png",
+  "st": "A figura a seguir representa um circuito elétrico constituído por duas baterias de resistências internas desprezíveis e sete resistores ôhmicos.\n\n{{fig}}\n\nSendo que a máxima potência dissipada em cada resistor não poderá ultrapassar $10\\ \\mathrm{W}$, a fem $\\varepsilon$ máxima que as baterias poderão apresentar é, em V,",
+  "alts": [
+   "9",
+   "12",
+   "18",
+   "36"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa17-f62",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": [
+   "figuras/afa-2017/afa17-f62-1.png",
+   "figuras/afa-2017/afa17-f62-2.png"
+  ],
+  "st": "Dois longos fios paralelos estão dispostos a uma distância $\\ell$ um do outro e transportam correntes elétricas de mesma intensidade $i$ em sentidos opostos, como ilustra a figura abaixo.\n\n{{fig}}\n\nNessa figura o ponto P é equidistante dos fios. Assim, o gráfico que melhor representa a intensidade do campo magnético resultante B, no ponto P, em função da abscissa x, é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa17-f63",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Física Quântica|Modelo de Bohr",
+   "Refração, Dioptros e Prismas|Dispersão da Luz"
+  ],
+  "fig": [
+   "figuras/afa-2017/afa17-f63-1.png",
+   "figuras/afa-2017/afa17-f63-2.png"
+  ],
+  "st": "A Figura 1 abaixo representa um arranjo experimental para a obtenção do espectro de emissão da luz emitida por uma lâmpada de gás de hidrogênio.\n\n{{fig}}\n\nAo passar pelo prisma, a luz divide-se em quatro feixes de cores distintas: violeta, anil, azul e vermelho. Projetando-se esses feixes em um anteparo, eles ficam espalhados, como ilustrado na Figura 1.\n\nConsidere, agora, a Figura 2, que ilustra esquematicamente alguns níveis de energia do átomo de hidrogênio, onde as setas I, II, III e IV mostram transições possíveis para esse átomo.\n\n{{fig2}}\n\nRelacionando as informações contidas na Figura 2 com as cores da luz emitida pela lâmpada de gás de hidrogênio mostrada na Figura 1, é correto afirmar que a cor anil corresponde à transição",
+  "alts": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa17-f64",
+  "prova": "AFA",
+  "ano": "2017",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": [
+   "figuras/afa-2017/afa17-f64-1.png",
+   "figuras/afa-2017/afa17-f64-2.png",
+   "figuras/afa-2017/afa17-f64-3.png"
+  ],
+  "st": "A Figura 1 mostra uma espira quadrada, feita de material condutor, contida num plano zy, e um fio condutor retilíneo e muito longo, paralelo ao eixo z, sendo percorrido por uma corrente elétrica de intensidade $i$, dada pelo gráfico da Figura 2.\n\n{{fig}}\n\n{{fig2}}\n\nA partir da análise das Figuras 1 e 2, pode-se afirmar que o gráfico que melhor representa a fem induzida $\\varepsilon$ entre os pontos A e B é\n\n{{fig3}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 1
+ }
+]
