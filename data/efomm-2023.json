@@ -1,0 +1,437 @@
+[
+ {
+  "id": "efomm23-f21",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f21.png",
+  "st": "A superfície cilíndrica oca da figura abaixo possui $2\\ \\mathrm{m}$ de raio.\n\n{{fig}}\n\nUm pequeno objeto esférico, com massa de $0{,}5\\ \\mathrm{kg}$ e raio desprezível, é arremessado em seu interior. A velocidade inicial do objeto é horizontal e paralela à superfície cilíndrica. Verifica-se que o módulo da velocidade da esfera, 1 segundo após o início do movimento, é de $12\\ \\mathrm{m/s}$.\n\nSupondo que não há forças dissipativas, a intensidade da reação normal do cilindro sobre a esfera nesse instante vale:\n\n**Dado:** $g=10\\ \\mathrm{m/s^2}$",
+  "alts": [
+   "1 N",
+   "11 N",
+   "23 N",
+   "36 N",
+   "47 N"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm23-f22",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": null,
+  "st": "Um pequeno objeto com $100\\ \\mathrm{g}$ de massa é arremessado com velocidade inicial horizontal $\\vec v_0=10\\hat i\\ \\mathrm{m/s}$ em direção a uma parede a $5\\ \\mathrm{m}$ de distância. A colisão entre ele e a parede dura $1\\ \\mathrm{ms}$ e, durante esse tempo o objeto fica sujeito a uma força normal constante. Também durante esse intervalo, ocorre um ínfimo deslocamento vertical do objeto sobre a parede, sendo de $0{,}1$ o coeficiente de atrito cinético entre ambos. Imediatamente após a colisão, o objeto retorna com velocidade $\\vec v=(-8\\hat i+v_y\\hat j)\\ \\mathrm{m/s}$. O módulo de $v_y$ vale aproximadamente:\n\n**Dado:** $g=10\\ \\mathrm{m/s^2}$",
+  "alts": [
+   "2,3 m/s",
+   "2,7 m/s",
+   "3,2 m/s",
+   "4,1 m/s",
+   "4,9 m/s"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f23",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f23.png",
+  "st": "Considere as cargas puntiformes localizadas nos vértices de um quadrado de lado $d$. Sendo $k$ a constante elétrica, determine o potencial elétrico no ponto P, que encontra-se equidistante das cargas $2q$ e $q$.\n\n{{fig}}",
+  "alts": [
+   "$\\left(\\dfrac{5}{\\sqrt3}+6\\right)\\dfrac{kq}{d}$",
+   "$\\left(\\dfrac{3}{\\sqrt2}+8\\right)\\dfrac{kq}{d}$",
+   "$\\left(\\dfrac{3}{\\sqrt5}-3\\right)\\dfrac{kq}{d}$",
+   "$\\left(\\dfrac{2}{\\sqrt5}+3\\right)\\dfrac{kq}{d}$",
+   "$\\left(\\dfrac{8}{\\sqrt5}+6\\right)\\dfrac{kq}{d}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm23-f24",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f24.png",
+  "st": "Duas forças que possuem intensidades de $10\\ \\mathrm{N}$ e $6\\ \\mathrm{N}$ são aplicadas nos pontos $A(1,-3)\\ \\mathrm{m}$ e $B(4,5)\\ \\mathrm{m}$, respectivamente, atuando em direções paralelas aos eixos ordenados. Os vetores representam as duas forças mencionadas.\n\n{{fig}}\n\nPara que o objeto permaneça em repouso, uma terceira força deve ser aplicada sobre algum ponto da reta:",
+  "alts": [
+   "$4x-8y=-5$",
+   "$8x+3y=10$",
+   "$3x+4y=-2$",
+   "$3x-10y=8$",
+   "$5x-3y=-10$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm23-f25",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": null,
+  "st": "Um objeto pontual com $2\\ \\mathrm{kg}$ de massa é preso a um fio rígido, com $1{,}5\\ \\mathrm{m}$ de comprimento e massa desprezível, para formar um pêndulo. O pêndulo é elevado até formar um ângulo inicial de $60^\\circ$ com a direção vertical e, em seguida, é solto com velocidade inicial nula. Após muitas oscilações, o sistema, que está sujeito a forças de atrito, atinge novamente o repouso em sua posição de equilíbrio.\n\nCalcule o trabalho realizado pelas forças dissipativas durante o movimento.\n\n**Dado:** $g=10\\ \\mathrm{m/s^2}$; $\\mathrm{sen}\\,60^\\circ=\\dfrac{\\sqrt3}{2}$; $\\cos60^\\circ=\\dfrac12$",
+  "alts": [
+   "-2 J",
+   "-4 J",
+   "-12 J",
+   "-15 J",
+   "-24 J"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm23-f26",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f26.png",
+  "st": "Um cosmonauta armado se desloca com $\\vec v_0=1\\hat i\\ \\mathrm{m/s}$, em relação à estação espacial, localizada na origem do sistema de coordenadas. Ao passar pelo ponto $(-50,50)\\ \\mathrm{m}$, ele aponta sua arma para uma direção que faz um ângulo $\\theta$ com a vertical (conforme indica a figura) e a dispara.\n\n{{fig}}\n\nApós o disparo, que ocorre instantaneamente, o cosmonauta passa a seguir uma trajetória retilínea que vai desde o ponto $(-50,50)\\ \\mathrm{m}$ até a origem. Sabe-se que o disparo dessa arma libera $50.100\\ \\mathrm{J}$ de energia, os quais se convertem integralmente em energia cinética do projétil, com $100\\ \\mathrm{g}$ de massa, e do astronauta carregando a arma, com $50\\ \\mathrm{kg}$ de massa.\n\nQuanto vale o seno de $\\theta$?",
+  "alts": [
+   "$\\dfrac{1+\\sqrt5}{5}$",
+   "$\\dfrac{\\sqrt2}{2}$",
+   "$\\dfrac{-1+\\sqrt7}{4}$",
+   "$\\dfrac{2-\\sqrt3}{7}$",
+   "$\\dfrac{-3+\\sqrt{11}}{2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f27",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f27.png",
+  "st": "Um sistema é composto por três corpos celestes esféricos e homogêneos, todos com a mesma massa $M$, que realizam uma órbita circular única de raio $R$, estando sujeitos apenas às interações gravitacionais entre si.\n\n{{fig}}\n\nAs distâncias entre todos os corpos são iguais e se mantêm constantes ao longo do movimento. Considerando $G$ a constante gravitacional universal, quanto vale o módulo da velocidade de cada corpo?",
+  "alts": [
+   "$\\sqrt{\\dfrac{GM}{2R}}$",
+   "$\\sqrt{\\dfrac{\\sqrt2\\,GM}{2R}}$",
+   "$\\sqrt{\\dfrac{\\sqrt3\\,GM}{R}}$",
+   "$\\sqrt{\\dfrac{\\sqrt3\\,GM}{3R}}$",
+   "$\\sqrt{\\dfrac{\\sqrt3\\,GM}{4R}}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm23-f28",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": null,
+  "st": "Um bloco de $2{,}0\\ \\mathrm{kg}$ de massa é solto de uma altura de $10\\ \\mathrm{m}$ do solo. Na iminência de tocar o chão, sua velocidade era de $11\\ \\mathrm{m/s}$ e um termômetro sensível ligado ao corpo acusou uma variação de temperatura de $0{,}1\\ {}^\\circ\\mathrm{C}$ originada pela ação da resistência do ar sobre o bloco. Supondo que todo o calor produzido durante o processo tenha sido absorvido pelo bloco, determine o calor específico médio do corpo em $\\mathrm{J/kg\\cdot{}^\\circ C}$.\n\n**Dado:** $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "13",
+   "200",
+   "295",
+   "300",
+   "395"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm23-f29",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": null,
+  "st": "Um cubo é feito de um material com $1/3$ da densidade da água. Esse objeto flutua com um volume submerso igual a $V_S$ quando colocado em um balde com água apoiado no chão. O sistema balde + água + cubo é colocado dentro de um elevador que se move para cima com aceleração de módulo igual a $g/2$.\n\nNessa situação, quanto vale o volume submerso?",
+  "alts": [
+   "$V_S/3$",
+   "$2V_S/3$",
+   "$V_S$",
+   "$2V_S$",
+   "$3V_S/2$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f30",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": null,
+  "st": "Considere uma embarcação com massa total de $10.250\\ \\mathrm{kg}$, flutuando em água salgada, com densidade de $1.025\\ \\mathrm{kg/m^3}$, e que esteja com seu volume submerso máximo permitido. Se essa embarcação passar por um trecho de água doce com densidade de $1.000\\ \\mathrm{kg/m^3}$, sofrerá um aumento do volume submerso.\n\nQual quantidade de massa deve ser rejeitada do navio, para que o volume submerso da embarcação retorne ao valor inicial?",
+  "alts": [
+   "40 kg",
+   "100 kg",
+   "250 kg",
+   "750 kg",
+   "1000 kg"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f31",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente"
+  ],
+  "fig": null,
+  "st": "Considere um tubo cilíndrico feito com um material de coeficiente de dilatação linear $\\alpha$ com um líquido de coeficiente de dilatação volumétrica $\\beta$.\n\nQuanto vale a razão $\\alpha/\\beta$, para que, após um aquecimento do conjunto por $1\\ {}^\\circ\\mathrm{C}$, a altura do líquido dentro do cilindro seja mantida?",
+  "alts": [
+   "2",
+   "1",
+   "$1/2$",
+   "$1/3$",
+   "$1/4$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f32",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": null,
+  "st": "Um chuveiro de $4400\\ \\mathrm{W}-220\\ \\mathrm{V}$, para fornecer a mesma potência em uma instalação residencial de $110\\ \\mathrm{V}$ deve ter sua resistência interna associada a um resistor",
+  "alts": [
+   "em paralelo de aproximadamente $1{,}2\\ \\Omega$.",
+   "em paralelo de aproximadamente $3{,}7\\ \\Omega$.",
+   "em paralelo de aproximadamente $11{,}0\\ \\Omega$.",
+   "em série de aproximadamente $2{,}8\\ \\Omega$.",
+   "em série de aproximadamente $11{,}0\\ \\Omega$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm23-f33",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 33,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f33.png",
+  "st": "Considere um fio com uma extremidade presa à parede e outra que suspende um bloco por meio de uma polia ideal. Nessa configuração, uma onda transversal se propaga pela corda com velocidade $v$. Quando o bloco é mergulhado em água conforme mostra a figura e $3/8$ do seu volume fica submerso, a velocidade de propagação da onda na corda cai a metade do valor que tinha antes.\n\nObtenha a razão entre a densidade do bloco e a da água.\n\n{{fig}}",
+  "alts": [
+   "1",
+   "$1/2$",
+   "$3/8$",
+   "$1/4$",
+   "$1/8$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm23-f34",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 34,
+  "ass": [
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": null,
+  "st": "Ao tocar-se a corda de um violão, cujas extremidades estão fixas, verificou-se (com auxílio de um aplicativo de celular) que, no modo que vibrou com 3 ventres, foi emitido um som com $600\\ \\mathrm{Hz}$ de frequência. O violonista, então, prendeu a corda com um dedo, diminuindo a distância entre as extremidades fixas, e verificou que, no modo de vibração com apenas 1 ventre, foi emitido um som com $800\\ \\mathrm{Hz}$.\n\nQue fração do comprimento da corda vibrou quando o violonista a tocou pela segunda vez?",
+  "alts": [
+   "$1/2$",
+   "$1/3$",
+   "$1/4$",
+   "$1/8$",
+   "$1/10$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f35",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 35,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f35.png",
+  "st": "Considere duas barras homogêneas com a mesma área $A$ de seção transversal, comprimentos $l_1=1\\ \\mathrm{m}$ e $l_2=2\\ \\mathrm{m}$ e condutividades térmicas $k_1=300\\ \\mathrm{W/m\\cdot K}$ e $k_2=200\\ \\mathrm{W/m\\cdot K}$ respectivamente, conforme mostra a figura abaixo.\n\n{{fig}}\n\nConsiderando que o lado direito está em equilíbrio térmico, à temperatura $T_1=0\\ {}^\\circ\\mathrm{C}$, que o lado esquerdo está a $T_2=100\\ {}^\\circ\\mathrm{C}$, que o fluxo de calor se dá em regime estacionário e que não há trocas de calor ao longo da superfície lateral das barras, determine a temperatura $T_0$ na junção das barras.",
+  "alts": [
+   "$12\\ {}^\\circ\\mathrm{C}$",
+   "$20\\ {}^\\circ\\mathrm{C}$",
+   "$25\\ {}^\\circ\\mathrm{C}$",
+   "$30\\ {}^\\circ\\mathrm{C}$",
+   "$35\\ {}^\\circ\\mathrm{C}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f36",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 36,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": null,
+  "st": "Considere uma partícula carregada com carga $q$ e velocidade de módulo constante igual a $v$ e paralelo a um campo magnético uniforme de intensidade $B$.\n\nA partícula descreverá um movimento:",
+  "alts": [
+   "circular e uniforme.",
+   "circular e uniformemente variado.",
+   "retilíneo e uniforme.",
+   "retilíneo uniformemente variado.",
+   "espiral."
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm23-f37",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 37,
+  "ass": [
+   "Eletromagnetismo 1|Bússola"
+  ],
+  "fig": null,
+  "st": "Com relação ao campo magnético gerado por um ímã, analise os itens abaixo e marque a opção correta.\n\nI – Ao se quebrar um ímã, cada pedaço irá formar um ímã de dois polos cada um.\n\nII – Os polos de um ímã estão localizados exatamente nos seus extremos.\n\nIII – A força de atração entre dois ímãs é maior quanto maior a sua distância.\n\nIV – Enquanto fora do ímã o sentido das linhas de campo é do polo norte para o polo sul, dentro do ímã o sentido é do polo sul para o polo norte.\n\nDas afirmações feitas, pode-se dizer que",
+  "alts": [
+   "somente I e II são verdadeiras.",
+   "somente I e IV são verdadeiras.",
+   "somente II e IV são verdadeiras.",
+   "somente III e IV são verdadeiras.",
+   "somente I, II e IV são verdadeiras."
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm23-f38",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 38,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": null,
+  "st": "Um capacitor de placas paralelas de área $A$, separadas por uma distância $d$ e com o espaço entre elas preenchido por ar, ao ser submetido a uma diferença de potencial $V$, suporta uma carga máxima $Q$. Se for depositado no interior do capacitor, sobre uma das placas, um material de constante dielétrica $K$, área $A$ e espessura $0{,}5d$, a nova carga máxima acumulada pelo capacitor será",
+  "alts": [
+   "$\\left(\\dfrac{1+K}{2K}\\right)Q$",
+   "$\\left(\\dfrac{K}{K+1}\\right)Q$",
+   "$(1+K)Q$",
+   "$\\left(\\dfrac{2(1+K)}{K}\\right)Q$",
+   "$\\left(\\dfrac{2K}{1+K}\\right)Q$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm23-f39",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 39,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/efomm-2023/efomm23-f39.png",
+  "st": "Considere duas barras metálicas fixas separadas por uma distância $d=1{,}0\\ \\mathrm{m}$. Essas barras determinam um plano que forma um ângulo de $60^\\circ$ com a horizontal. Uma outra barra metálica de massa $320\\ \\mathrm{g}$ pode deslocar-se sobre as barras fixas, existindo entre esta barra e as barras fixas um coeficiente de atrito cinético $\\mu=0{,}5$. As barras fixas são ligadas por um condutor de resistência $R$ e a resistência de todas as barras é desprezível. O campo magnético $B$ com $1\\ \\mathrm{T}$ de intensidade é perpendicular ao plano das barras conforme mostra a figura.\n\nApós ser abandonada, depois de um tempo, a barra atinge uma velocidade limite de $2{,}0\\ \\mathrm{m/s}$.\n\nDetermine a resistência $R$.\n\n**Dados:** $g=10\\ \\mathrm{m/s^2}$; $\\mathrm{sen}\\,60^\\circ=\\dfrac{\\sqrt3}{2}$; $\\cos60^\\circ=\\dfrac12$\n\n{{fig}}",
+  "alts": [
+   "$2{,}5\\ \\Omega$",
+   "$5\\ \\Omega$",
+   "$10\\ \\Omega$",
+   "$20\\ \\Omega$",
+   "$40\\ \\Omega$"
+  ],
+  "g": null,
+  "gab": "Sem gabarito: nenhuma alternativa confere (gabarito extraoficial indica possível anulação)"
+ },
+ {
+  "id": "efomm23-f40",
+  "prova": "EFOMM",
+  "ano": "2023",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 40,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": [
+   "figuras/efomm-2023/efomm23-f40-1.png",
+   "figuras/efomm-2023/efomm23-f40-2.png"
+  ],
+  "st": "Considere duas máquinas térmicas ideais, 1 e 2, que operam, respectivamente, segundo os ciclos de Carnot e de Diesel, conforme mostram as figuras abaixo.\n\n{{fig}}\n\n{{fig2}}\n\nA máquina 1 opera entre as temperaturas $T_Q=500\\ \\mathrm{K}$ e $T_F=200\\ \\mathrm{K}$ e rejeita $100\\ \\mathrm{kJ}$ de calor. A máquina 2 (Diesel) realiza o mesmo trabalho total que a máquina 1; no entanto, 20% desse trabalho é realizado durante a expansão isobárica ($1\\to2$), em que o volume do cilindro do motor varia de $1{,}0\\times10^{-1}\\ \\mathrm{m^3}$ para $3{,}0\\times10^{-1}\\ \\mathrm{m^3}$.\n\nQual é a pressão da mistura no cilindro durante esse processo isobárico?",
+  "alts": [
+   "$1{,}5\\times10^5\\ \\mathrm{Pa}$",
+   "$2{,}5\\times10^5\\ \\mathrm{Pa}$",
+   "$3{,}5\\times10^5\\ \\mathrm{Pa}$",
+   "$5{,}0\\times10^5\\ \\mathrm{Pa}$",
+   "$7{,}5\\times10^5\\ \\mathrm{Pa}$"
+  ],
+  "g": 0
+ }
+]

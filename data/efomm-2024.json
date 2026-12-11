@@ -1,0 +1,441 @@
+[
+ {
+  "id": "efomm24-f21",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Calorimetria|Stefan-Boltzmann"
+  ],
+  "fig": null,
+  "st": "O corpo humano é capaz de absorver e emitir calor de diferentes maneiras, uma delas por irradiação. A diferença entre o fluxo de energia irradiada da pele para o ambiente e a energia absorvida pela pele, proveniente do ambiente, é chamada de potência líquida ($P_L$). Assim, a $P_L$ corresponde ao fluxo líquido (ganho ou perda) de energia do corpo humano por segundo, por irradiação. Considerando que a temperatura da pele humana é de aproximadamente $33{,}2\\ {}^\\circ\\mathrm{C}$ (que naturalmente é um pouco abaixo da temperatura interna) a uma temperatura ambiente de aproximadamente $20\\ {}^\\circ\\mathrm{C}$, assinale a alternativa que corresponde ao módulo do fluxo líquido de energia, por dia, por uma pessoa, em unidades de caloria alimentar (1 caloria alimentar $=4\\times10^3\\ \\mathrm{J}$).\n\n**Dados:**\n\n- Área da pele humana: aproximadamente $1{,}5\\ \\mathrm{m^2}$;\n- Poder emissivo do corpo negro a $33{,}2\\ {}^\\circ\\mathrm{C}$: aproximadamente $498\\ \\mathrm{W/m^2}$;\n- Poder emissivo do corpo negro a $20\\ {}^\\circ\\mathrm{C}$: aproximadamente $418\\ \\mathrm{W/m^2}$; e\n- Emissividade e absorvidade da pele humana: aproximadamente 0,98.\n\nDespreze variações da temperatura da pele humana e do ambiente ao longo do dia.",
+  "alts": [
+   "$2{,}5\\times10^3$",
+   "$2{,}5\\times10^4$",
+   "$2{,}5\\times10^5$",
+   "$2{,}5\\times10^6$",
+   "$2{,}5\\times10^7$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm24-f22",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Capacitores|Cálculo Capacitância"
+  ],
+  "fig": null,
+  "st": "Quando o potencial entre as placas de um capacitor ultrapassa um certo valor $V_{\\text{máx}}$, conhecido como potencial de ruptura, o material dielétrico desse capacitor sofre um processo chamado de ruptura e passa a permitir a passagem de corrente elétrica entre as placas. A todo material dielétrico pode ser atribuída uma rigidez dielétrica que é o máximo valor do campo elétrico que pode ocorrer entre as placas sem que ocorra a ruptura.\n\nSuponha que, inicialmente, um capacitor ligado a uma bateria possua ar entre as placas com rigidez dielétrica de $3{,}0\\ \\mathrm{kV/mm}$. O potencial entre as placas foi de $2V_{\\text{máx}}$ deste capacitor, produzindo, portanto, uma ruptura nele. Para resolver o problema, o técnico trocou o capacitor por outro com um dado material dielétrico. O potencial máximo $V'_{\\text{máx}}$ deste novo capacitor é tal que suas placas estão submetidas a uma ddp igual a $V'_{\\text{máx}}/2$ quando ligadas à mesma fonte. Qual é, então, a rigidez dielétrica do novo material?",
+  "alts": [
+   "3 kV/mm",
+   "6 kV/mm",
+   "9 kV/mm",
+   "12 kV/mm",
+   "15 kV/mm"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm24-f23",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Dinâmica Curvilínea|Centro Instantâneo de Rotação"
+  ],
+  "fig": null,
+  "st": "Uma roda circular de trator rola em linha reta sobre o chão horizontal sem escorregar. Uma partícula A da extremidade da roda descreve uma curva (chamada cicloide) cuja equação cartesiana é\n\n$$x=\\arccos(1-y)-\\sqrt{2y-y^2}$$\n\ncom $x$ e $y$ medidos em metros em um sistema de coordenadas cuja origem está sobre o solo, com eixo $x$ paralelo ao solo. Enquanto a partícula se desloca desde o contato com o solo até o ponto mais alto da roda, sua coordenada $y$ varia desde o mínimo até o máximo valor para os quais a expressão para $x$ é real. A razão entre o módulo da velocidade de A (em relação ao solo) e sua componente horizontal no instante em que A possui coordenada $y=1{,}62$ vale",
+  "alts": [
+   "$3/2$",
+   "$4/3$",
+   "$6/5$",
+   "$9/8$",
+   "$10/9$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm24-f24",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Calorimetria|Diagrama de Fases"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f24.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima é uma representação (fora de escala) do diagrama de fases da água. O ponto correspondente à pressão $P_C$ e temperatura $T_C$ é o ponto triplo. A partir da análise desse diagrama, é correto afirmar que:",
+  "alts": [
+   "a uma pressão igual a $P_B$, e temperatura igual ou inferior a $T_C$, o único estado possível é o estado sólido.",
+   "a uma pressão $P$, tal que $P_A\\le P\\le P_B$, e temperatura $T$, tal que $T_A\\le T\\le T_B$, os possíveis estados são: sólido, líquido, ou em uma mistura de fases sólido-líquido.",
+   "a linha que contém o estado representado pelos pares $(P_A,T_A)$ e $(P_B,T_B)$ é uma linha de coexistência de fases sólido-vapor.",
+   "para uma pressão igual a $P_C$ e temperatura acima de $T_C$ e abaixo $T_B$, o único estado possível é água no estado líquido.",
+   "a uma temperatura $T$ maior que $T_A$ e menor que $T_B$ e pressão igual a $P_A$, o único estado possível é o de vapor."
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm24-f25",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f25.png",
+  "st": "Considere uma gota de tinta de uma impressora eletrostática, com massa $m=2{,}0\\times10^{-10}\\ \\mathrm{kg}$ e carga negativa de módulo $q=3{,}0\\times10^{-13}\\ \\mathrm{C}$. A gota entra com velocidade horizontal $v_x=20\\ \\mathrm{m/s}$ em uma região que contém duas placas paralelas de comprimento $L=2{,}0\\ \\mathrm{cm}$, que estão carregadas com sinais opostos, e portanto, produzem um campo elétrico constante e uniforme dirigido para baixo, conforme mostra a figura abaixo. Nesse regime, a deflexão vertical $y$ esperada para a gota, ao deixar a região entre as placas, era de $0{,}50\\ \\mathrm{mm}$, mas, devido a uma dilatação das placas, a deflexão efetiva foi de $2{,}00\\ \\mathrm{mm}$. Qual o valor da dilatação $\\Delta L$ das placas?\n\n{{fig}}",
+  "alts": [
+   "1,0 cm",
+   "2,0 cm",
+   "3,0 cm",
+   "4,0 cm",
+   "4,5 cm"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm24-f26",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f26.png",
+  "st": "A figura abaixo apresenta três arcos de circunferência (1, 2 e 3), fixos, de raios $5\\ \\mathrm{cm}$, $10\\ \\mathrm{cm}$ e $15\\ \\mathrm{cm}$, respectivamente, centrados na origem. Os arcos 1 e 2 estão uniformemente carregados, respectivamente, com cargas $4{,}0\\ \\mu\\mathrm{C}$ e $-12{,}0\\ \\mu\\mathrm{C}$. O arco 3 possui uma distribuição de carga uniforme $Q$. Uma carga pontual positiva $q=2\\ \\mathrm{nC}$ localizada na origem tem energia potencial de $28{,}8\\times10^{-4}\\ \\mathrm{J}$. Qual é o valor da carga $Q$?\n\n**Dados:** Constante dielétrica $k=9{,}0\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$.\n\n{{fig}}",
+  "alts": [
+   "$5\\ \\mu\\mathrm{C}$",
+   "$10\\ \\mu\\mathrm{C}$",
+   "$15\\ \\mu\\mathrm{C}$",
+   "$20\\ \\mu\\mathrm{C}$",
+   "$30\\ \\mu\\mathrm{C}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm24-f27",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": [
+   "figuras/efomm-2024/efomm24-f27-1.png",
+   "figuras/efomm-2024/efomm24-f27-2.png"
+  ],
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUma partícula de massa $m$ desce, deslizando sem atrito sobre uma pista de massa $M$ desde o seu ponto mais alto. A pista tem formato de um quarto de círculo de raio $R$ e pode se mover horizontalmente (sem girar) sobre o solo sem atrito, como mostra a figura acima. No início do movimento, pista e partícula estão em repouso em relação ao solo. Dado que $g$ é a aceleração da gravidade local, o módulo de sua velocidade em relação ao solo, quando a partícula estiver a uma altura $h$ em relação ao solo, será\n\n{{fig2}}",
+  "alts": [
+   "expressão (A) da figura",
+   "expressão (B) da figura",
+   "expressão (C) da figura",
+   "expressão (D) da figura",
+   "expressão (E) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm24-f28",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": [
+   "figuras/efomm-2024/efomm24-f28-1.png",
+   "figuras/efomm-2024/efomm24-f28-2.png"
+  ],
+  "st": "As duas barras homogêneas com comprimentos $L_1$ e $L_2$ possuem massas $m_1$ e $m_2$, respectivamente, e podem girar sem atrito em torno das articulações no solo. O sistema é colocado em repouso, conforme a imagem, e o equilíbrio se mantém devido ao atrito no contato entre as duas barras, cujo coeficiente de atrito estático vale $\\mu$.\n\n{{fig}}\n\nA largura das barras é desprezível. A extremidade da barra menor possui formato de semicírculo (com raio desprezível). O centro de massa das barras se encontra abaixo do ponto de contato entre elas. Os ângulos são tais que $\\theta<\\dfrac{\\pi}{2}$; $\\varphi<\\dfrac{\\pi}{2}$; $\\theta+\\varphi>\\dfrac{\\pi}{2}$. Para que o sistema permaneça em equilíbrio ao ser solto nessa posição, é preciso que a razão $\\dfrac{m_2}{m_1}$ esteja contida no intervalo real $[a,b]$, com:\n\n{{fig2}}",
+  "alts": [
+   "par de expressões (A) da figura",
+   "par de expressões (B) da figura",
+   "par de expressões (C) da figura",
+   "par de expressões (D) da figura",
+   "par de expressões (E) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm24-f29",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f29.png",
+  "st": "A figura mostra um gerador homopolar, no qual o eixo metálico de um motor faz um disco metálico girar. As duas escovas mostradas na figura ligam esse sistema a um circuito elétrico. Considere um campo magnético de $40{,}0\\ \\mathrm{mT}$, uniforme e perpendicular ao plano do disco, que tem raio $R=0{,}20\\ \\mathrm{m}$ e gira com velocidade angular $\\omega$. Quando o disco está girando, os elétrons de condução que estão na reta que liga o eixo do disco a uma das escovas são forçados a se mover ao longo da trajetória tracejada, mostrada na figura. Com que frequência, em rad/s, o disco deve girar para produzir uma diferença de potencial de $12\\ \\mathrm{V}$ entre seus terminais?\n\n{{fig}}",
+  "alts": [
+   "15000",
+   "20000",
+   "25000",
+   "30000",
+   "40000"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm24-f30",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Dinâmica Retilínea|Vínculo Geométrico",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f30.png",
+  "st": "Na figura abaixo, a caixa grande de massa $M$ pode deslizar horizontalmente (sem girar) sobre o piso sem atrito, e a roldana acoplada a ela tem massa desprezível. No início da observação do movimento, o objeto de massa $m$ se encontra na posição indicada na figura.\n\n{{fig}}\n\nO fio é inextensível, e sua porção que se estende desde a roldana à parede (onde está preso) é horizontal. Determine o valor do cosseno de $\\theta$ para que esse ângulo se mantenha constante durante a queda do objeto de massa $m$.",
+  "alts": [
+   "$1+\\dfrac{M}{m}-\\sqrt{\\left(1+\\dfrac{M}{m}\\right)^2-1}$",
+   "$1+\\dfrac{2M}{m}+\\sqrt{\\left(1+\\dfrac{2M}{m}\\right)^2-1}$",
+   "$1+\\dfrac{M}{2m}-\\sqrt{\\left(1+\\dfrac{M}{2m}\\right)^2-1}$",
+   "$1+\\dfrac{2M}{m}-\\sqrt{\\left(1+\\dfrac{2M}{m}\\right)^2-1}$",
+   "$1+\\dfrac{M}{2m}+\\sqrt{\\left(1+\\dfrac{M}{2m}\\right)^2-1}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm24-f31",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Termometria e Dilatação|Escalas de Temperatura"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f31.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta parte da curva de aquecimento de uma massa $m$ de água, expressa em °Ø em função do tempo. No eixo do tempo, $t_f$ corresponde ao último instante em que toda a massa $m$ estava no estado sólido, a uma temperatura de 7,5 °Ø. Considerando que a massa $m$ recebe calor exclusivamente a partir de uma fonte térmica a uma taxa constante e igual a $7500\\ \\mathrm{cal/min}$, e desprezando perdas de calor da água para o ambiente e/ou para o recipiente que o contém, é correto afirmar que o instante $t_e$ é igual a:\n\n**Dados:** $t_f=10\\ \\mathrm{s}$; $c_{\\text{água}}=1\\ \\mathrm{cal/g\\cdot{}^\\circ C}$; e $L_{\\text{fusão,gelo}}=80\\ \\mathrm{cal/g}$.",
+  "alts": [
+   "6 minutos e 10 segundos.",
+   "6 minutos.",
+   "4 minutos e 50 segundos.",
+   "3 minutos e 20 segundos.",
+   "2 minutos."
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm24-f32",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f32.png",
+  "st": "Dois fios longos, fixos e retilíneos, 1 e 2, estão no vácuo e paralelos entre si, numa direção perpendicular ao plano desse papel, conforme mostra a figura. Inicialmente, somente o fio 1 é percorrido por uma corrente constante $i_1=3\\ \\mathrm{A}$, entrando no plano do papel. Nessa condição, o módulo do vetor indução magnética no ponto P vale $0{,}3\\ \\mu\\mathrm{T}$. Uma corrente $i_2=1\\ \\mathrm{A}$ começa a percorrer o fio 2 com o mesmo sentido de $i_1$, resultando num vetor indução magnética total no ponto P de módulo $\\dfrac{\\sqrt{10}}{10}\\ \\mu\\mathrm{T}$.\n\nQual é a distância $d$, em metros, entre os fios?\n\n**Dado:** $\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{T\\cdot m/A}$.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{\\sqrt2}{2}$",
+   "$\\sqrt3$",
+   "$2\\sqrt3$",
+   "$2\\sqrt2$",
+   "2"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm24-f33",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 33,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f33.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nEm um laboratório de física, um cordão de comprimento $L$ está com uma das extremidades presa a um motor oscilador, enquanto a outra está fixada a um gancho por meio do qual é possível medir a tensão no fio. Ajustando o motor para oscilar na sua frequência máxima permitida ($f_{\\text{máx}}$), e submetendo o fio a uma tensão $T_1$, observa-se a formação de uma onda estacionária, cujo padrão de oscilação (harmônico) está representado na figura acima. Para obter uma onda estacionária que exiba 9 nós, utilizando o mesmo cordão de comprimento $L$, de maneira que o 1º e o 9º nós estejam localizados nas extremidades do fio, e mantendo a oscilação do motor na mesma frequência $f_{\\text{máx}}$, a tensão do fio deverá ser ajustada para um novo valor $T_2$ igual a:",
+  "alts": [
+   "$(1/16)\\,T_1$",
+   "$(1/9)\\,T_1$",
+   "$(1/4)\\,T_1$",
+   "$4\\,T_1$",
+   "$16\\,T_1$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm24-f34",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 34,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f34.png",
+  "st": "Considere um resistor no interior de um cilindro contendo um gás ideal monoatômico. O resistor está ligado a uma fonte de tensão contínua. Inicialmente, quando a tensão fornecida era de $20\\ \\mathrm{V}$, o êmbolo de massa $m_e=1\\ \\mathrm{kg}$ se deslocou a uma velocidade constante devido à expansão isobárica. Depois, um bloco de massa $5\\ \\mathrm{kg}$ é posto sobre o êmbolo. Qual deve ser a nova tensão fornecida, para que o êmbolo se mova à mesma taxa da situação anterior?\n\n{{fig}}",
+  "alts": [
+   "30 V",
+   "60 V",
+   "120 V",
+   "240 V",
+   "300 V"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "efomm24-f35",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 35,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "MHS|MHS Genérico"
+  ],
+  "fig": null,
+  "st": "Analise as afirmativas abaixo e, em seguida, assinale a opção correta.\n\nI – Por ser sempre perpendicular à trajetória, a força magnética nunca realiza trabalho.\n\nII – É possível manter uma carga elétrica em equilíbrio estável, desde que ela esteja no centro geométrico de uma configuração de cargas elétricas estáticas.\n\nIII – Uma partícula sujeita a uma força restauradora sempre realizará um Movimento Harmônico Simples.\n\nIV – A força normal atuando num objeto só será igual a reação à força peso se esse objeto se encontrar sobre uma superfície plana horizontal.",
+  "alts": [
+   "Apenas a alternativa I é verdadeira.",
+   "As alternativas I e III são verdadeiras.",
+   "Apenas a alternativa IV é verdadeira.",
+   "As alternativas II e IV são verdadeiras.",
+   "As alternativas I, III e IV são verdadeiras."
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm24-f36",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 36,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Uma embarcação em formato de paralelepípedo possui base com área de $4\\ \\mathrm{m^2}$ e altura de $1\\ \\mathrm{m}$ e flutua em equilíbrio. Um pacote com massa de $100\\ \\mathrm{kg}$ é solto de uma altura de $20\\ \\mathrm{m}$ em relação à superfície da embarcação e cai sem sofrer resistência do ar, colidindo com essa de forma perfeitamente inelástica. Se a densidade da água é de $1000\\ \\mathrm{kg/m^3}$ e a densidade da embarcação é de $100\\ \\mathrm{kg/m^3}$, a profundidade máxima atingida pelo fundo da embarcação em relação à água após o impacto tem o valor, em metros, de",
+  "alts": [
+   "$\\dfrac{5+\\sqrt{293}}{40}$",
+   "$\\dfrac{5+\\sqrt{307}}{40}$",
+   "$\\dfrac{5+\\sqrt{309}}{40}$",
+   "$\\dfrac{5+\\sqrt{321}}{40}$",
+   "$\\dfrac{5+\\sqrt{345}}{40}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm24-f37",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 37,
+  "ass": [
+   "Acústica|Batimento",
+   "Acústica|Doppler"
+  ],
+  "fig": null,
+  "st": "Em um laboratório de física, um professor faz uma demonstração sobre o fenômeno dos batimentos, que é decorrente da interferência de ondas sonoras. Para isso, dois autofalantes A e B estão separados por uma certa distância, e emitirão ondas sonoras senoidais a $510\\ \\mathrm{Hz}$. Na mesma linha que une os autofalantes, há um trilho sobre o qual se move um carrinho, cuja velocidade pode ser ajustada, e sobre o qual sentarão os estudantes. Assim, quando o carrinho se move entre os autofalantes, as ondas sonoras percebidas possuem uma frequência diferente de $510\\ \\mathrm{Hz}$, cuja intensidade oscila com uma frequência $f_{bat}$, que é a frequência dos batimentos. Considerando que, em média, o ouvido humano é capaz de perceber batimentos de até $15\\ \\mathrm{Hz}$, qual é a velocidade limite em que o carrinho pode se movimentar entre os autofalantes, para que os batimentos possam ser percebidos pelos estudantes? Considere que a velocidade da propagação da onda sonora no ar é de $340\\ \\mathrm{m/s}$ e despreze ruídos e a existência de outras fontes sonoras durante a demonstração do professor.",
+  "alts": [
+   "5,0 km/h",
+   "10,0 km/h",
+   "3,0 m/s",
+   "5,0 m/s",
+   "10,0 m/s"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm24-f38",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 38,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Velocidade de Escape"
+  ],
+  "fig": null,
+  "st": "O planeta X, esférico e com densidade homogênea, possui a mesma massa da Terra, metade do raio terrestre e período de rotação de 2 horas. Deseja-se colocar um objeto em órbita circular ao redor de X. Para tal, escolhe-se como local de lançamento um ponto desse planeta onde se utilize a menor quantidade possível de energia nessa tarefa. O lançamento é feito em uma direção paralela à superfície, a partir de uma pequena elevação de terra cuja altitude em relação ao nível do mar é muito pequena em comparação ao raio do planeta. Dessa forma, podemos fazer a aproximação de que o raio da órbita é igual ao raio de X.\n\nEmpregando a mínima energia possível no lançamento, assinale a alternativa que corresponde ao intervalo que contém o módulo da velocidade em relação ao solo com que o objeto deve ser lançado.\n\n**Dados:**\n\n- velocidade de escape da Terra: $11{,}2\\ \\mathrm{km/s}$;\n- velocidade de um ponto no equador da Terra em relação ao seu centro: $460\\ \\mathrm{m/s}$.",
+  "alts": [
+   "7 km/s e 8 km/s",
+   "8 km/s e 9 km/s",
+   "9 km/s e 10 km/s",
+   "10 km/s e 11 km/s",
+   "11 km/s e 12 km/s"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm24-f39",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 39,
+  "ass": [
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/efomm-2024/efomm24-f39.png",
+  "st": "Observe as figuras abaixo:\n\n{{fig}}\n\nNa ausência de gravidade, não é possível medir a massa de um corpo por meio de balanças convencionais. Entretanto, se o corpo for acoplado a uma mola e colocado para oscilar em um movimento harmônico simples (MHS), as características do movimento permitem obter uma boa estimativa do valor da sua massa $m$ (minimizando possíveis formas de dissipação de energia durante a oscilação). Assim, para estimar o ganho ou perda de massa durante uma missão espacial, um astronauta pode medir a sua própria massa, sentando em um aparato formado por uma cadeira de massa desprezível ligada a uma mola de constante elástica $k$. O aparato possui um sensor de posição do sistema massa+cadeira, que exibe na tela de um computador a posição do astronauta (e cadeira) em função do tempo. Os gráficos acima correspondem aos gráficos da posição em função do tempo, que foram obtidos durante uma missão espacial, referentes às oscilações do astronauta (sentado na cadeira), no 1º dia sem gravidade, no 100º dia sem gravidade, e de uma massa padrão de $6{,}0\\ \\mathrm{kg}$ apoiada sobre a cadeira, também na condição de ausência da gravidade. Com base nesses gráficos, é correto afirmar que a variação da massa do astronauta foi, com precisão de uma casa decimal,",
+  "alts": [
+   "1,2 kg a menos.",
+   "3,5 kg a menos.",
+   "12,0 kg a menos.",
+   "3,5 kg a mais.",
+   "12,0 kg a mais."
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm24-f40",
+  "prova": "EFOMM",
+  "ano": "2024",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 40,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "O ciclo Brayton é um ciclo termodinâmico bastante empregado em refrigeração. Nele, a substância de trabalho passa por 4 processos, a saber: processos AB (expansão isobárica), BC (compressão adiabática), CD (compressão isobárica) e DA (expansão adiabática). Suponha que a substância de trabalho seja um gás ideal diatômico, cujo número de mols permanece constante em todas as etapas do ciclo. Analise as afirmativas abaixo, referentes a esse ciclo, e assinale, em seguida, a opção correta.\n\nI – O gás absorve calor durante o processo AB.\n\nII – A temperatura do gás no estado C é igual à do gás no estado B.\n\nIII – Durante o processo CD, a energia interna do gás aumenta.\n\nIV – O coeficiente de desempenho do refrigerador é igual a $(T_D+T_A-T_C-T_B)/(T_D-T_C)$.",
+  "alts": [
+   "Apenas a alternativa I é verdadeira.",
+   "As alternativas I e III são verdadeiras.",
+   "Apenas a alternativa IV é verdadeira.",
+   "As alternativas II e IV são verdadeiras.",
+   "As alternativas I, III e IV são verdadeiras."
+  ],
+  "g": 0
+ }
+]

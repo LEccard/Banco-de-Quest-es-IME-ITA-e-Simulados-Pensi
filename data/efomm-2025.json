@@ -1,0 +1,442 @@
+[
+ {
+  "id": "efomm25-f21",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Disjuntores e Fusíveis",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": null,
+  "st": "A tabela abaixo mostra as potências de trabalho de alguns dispositivos de passadiço. Dimensione o disjuntor ideal para proteger a instalação elétrica para este ramo do passadiço, supondo que a tensão eficaz na rede seja de 220 volts.\n\n| Dispositivo | Potência de trabalho (kW) |\n|---|---|\n| Bússola | 0,30 |\n| Anemômetro | 0,20 |\n| GPS | 0,20 |\n| Radar | 0,35 |\n| Sistema de telefone automático | 0,80 |\n| Sistema de difusão de mensagem | 0,50 |\n| Rádio – VHF | 0,20 |\n| Ecobatímetro | 0,25 |\n| Luzes de navegação | 1,00 |",
+  "alts": [
+   "15 A",
+   "20 A",
+   "25 A",
+   "30 A",
+   "35 A"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm25-f22",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f22.png",
+  "st": "Analise o gráfico a seguir.\n\n{{fig}}\n\nO gráfico representa a curva $P\\times T$ de uma sequência de processos termodinâmicos pelos quais um gás ideal diatômico é submetido. Nestes processos, o gás interage térmica e mecanicamente com o meio externo, mas não pode trocar partículas. A reta que contém o segmento CA passa pela origem do gráfico $P\\times T$. Assinale a alternativa que corresponde ao trabalho realizado pelo gás (em Joules) no processo AB, dado que $T_B=2T_A$ e que o módulo do calor cedido pelo gás para o meio externo no processo CA é de $200\\ \\mathrm{J}$.",
+  "alts": [
+   "$400/7$",
+   "$200/3$",
+   "80",
+   "$400/3$",
+   "200"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm25-f23",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Harmônicos",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f23.png",
+  "st": "Um tubo de comprimento $L$ que está em contato térmico com o meio externo contém $n$ mols de um certo gás ideal. Ambas as extremidades do tubo possuem membranas impermeáveis e flexíveis, de forma que elas podem oscilar devido à ação de uma fonte externa, que induz a propagação de ondas sonoras de frequência $f$ dentro do tubo. Num certo instante $t_1$, o gás está a uma temperatura $T_1$ e forma-se dentro do tubo uma onda estacionária de número harmônico $n_1$. À medida que o gás troca calor com o meio externo, essa onda estacionária se desfaz; porém, em um instante posterior $t_2$, uma outra onda estacionária de número harmônico $n_2$ é observada.\n\nO gráfico P-V do gás entre os instantes $t_1$ e $t_2$ está apresentado na figura abaixo, em que $P_1$ e $P_2$ são as pressões do gás nos instantes $t_1$ e $t_2$, respectivamente.\n\n{{fig}}\n\nAssinale a alternativa que corresponde à razão $n_2/n_1$.\n\n**Dados:** velocidade de propagação de uma onda sonora no gás: $v^2=\\gamma RT/M$, em que $M$ é a massa molar do gás, $R$ é a constante universal dos gases, $\\gamma$ é a razão $C_P/C_V$ e $T$ é a temperatura do gás, todos em unidades do SI. Permanecem constantes entre os instantes $t_1$ e $t_2$: o volume ocupado pelo gás (que é o próprio volume do tubo ($V$)); a frequência $f$ da fonte externa; e o número de mols do gás dentro do tubo.",
+  "alts": [
+   "1",
+   "$11/3$",
+   "$\\sqrt{11}/3$",
+   "$3\\sqrt{11}/11$",
+   "$9/11$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm25-f24",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Eletromagnetismo 2|Espira Circular"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f24.png",
+  "st": "Duas espiras concêntricas de raio $r$ e $4r$ são percorridas pelas correntes $i$ e $i'$, respectivamente. Supondo a corrente $i$ conhecida, qual o valor de $i'$ para que o campo magnético resultante no ponto O faça um ângulo de $30^\\circ$ com o eixo $x$?\n\n{{fig}}",
+  "alts": [
+   "$2i$",
+   "$2i\\dfrac{\\sqrt{3}}{3}$",
+   "$4i\\sqrt{3}$",
+   "$4i\\dfrac{\\sqrt{3}}{3}$",
+   "$4i$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm25-f25",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": null,
+  "st": "Duas ondas harmônicas transversais idênticas (mesma amplitude e mesma frequência) propagam-se num meio, em uma mesma direção e sentido. As perturbações $y(x,t)$ provocadas pelas ondas no meio onde se propagam são representadas por funções do tipo $y(x,t)=y_{max}\\cdot\\mathrm{sen}(kx-wt+\\phi)$, em que $y_{max}$ é a amplitude de deslocamento das partículas no meio, $k$ é o número de onda, $w$ é a velocidade angular e $\\phi$ é a constante de fase, todos em unidades do SI.\n\nSabe-se que no ponto $x=0$, no instante $t=0$, a perturbação devido à propagação da onda 1 (apenas) seria de $0{,}5\\cdot y_{max}$, com partículas se deslocando no sentido positivo de $y$ ($v_y(x=0,t=0)>0$). No mesmo ponto e instante ($x=0$ e $t=0$), a perturbação devido à onda 2 (apenas) seria de $(\\sqrt{2}/2)\\cdot y_{max}$, com partículas também se deslocando no sentido positivo de $y$ ($v_y(x=0,t=0)>0$). Assinale a alternativa que corresponde ao módulo da amplitude de deslocamento das partículas do meio devido à superposição das ondas 1 e 2.\n\n**Dado:** $\\mathrm{sen}(a)+\\mathrm{sen}(b)=2\\cdot\\mathrm{sen}\\left(\\dfrac{a+b}{2}\\right)\\cdot\\cos\\left(\\dfrac{a-b}{2}\\right)$",
+  "alts": [
+   "$2y_{max}\\cdot\\cos(14\\pi/48)$",
+   "$2y_{max}\\cdot\\cos(\\pi/24)$",
+   "$2y_{max}\\cdot\\cos(5\\pi/24)$",
+   "$2y_{max}\\cdot\\cos(13\\pi/12)$",
+   "$2y_{max}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm25-f26",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Acústica|Decibéis"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f26.png",
+  "st": "Duas fontes sonoras A e B emitem ondas esféricas de mesma potência. A fonte A está a uma distância $R_A$ de um ponto P, enquanto a fonte B está a uma distância $R_B$, como mostra a figura abaixo. O nível sonoro da onda gerada pela fonte A, no ponto P, é de $80\\ \\mathrm{dB}$. A fonte B pode ser posicionada em cinco diferentes posições em relação ao ponto P:\n\n{{fig}}\n\nI. $R_B=1{,}0\\cdot R_A$.\n\nII. $R_B=5{,}0\\cdot10^{-1}R_A$.\n\nIII. $R_B=2{,}5\\cdot10^{-1}R_A$.\n\nIV. $R_B=1{,}0\\cdot10^{-1}R_A$.\n\nV. $R_B=1{,}0\\cdot10^{-3}R_A$.\n\nConsiderando que, para ondas sonoras, a intensidade da onda resultante é a soma das intensidades de cada onda, assinale a alternativa do(s) valor(es) de $R_B$, listados acima, para o(s) qual(is) o nível sonoro da onda resultante no ponto P ultrapassa o limiar da dor ($120\\ \\mathrm{dB}$).\n\nConsidere o limiar de audibilidade $I_0=10^{-12}\\ \\mathrm{W/m^2}$.",
+  "alts": [
+   "I, II, III, IV e V",
+   "II, III, IV e V",
+   "III, IV e V",
+   "IV e V",
+   "V"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm25-f27",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f27.png",
+  "st": "Uma pequena esfera de raio desprezível é solta, a partir do repouso, de uma altura $h$, em relação ao ponto A do plano inclinado a $30^\\circ$ com a horizontal.\n\n{{fig}}\n\nA colisão é inelástica com coeficiente de restituição igual a $0{,}5$. Não há atrito entre a esfera e as superfícies, nem resistência do ar. O valor da altura $h$ para que a esfera caia diretamente no ponto P após receber o impulso da colisão no ponto A vale:",
+  "alts": [
+   "$72/(6\\sqrt{3}+1)\\ \\mathrm{m}$",
+   "$24/(2\\sqrt{3}+1)\\ \\mathrm{m}$",
+   "$12/(\\sqrt{3}+1)\\ \\mathrm{m}$",
+   "$12/\\sqrt{3}\\ \\mathrm{m}$",
+   "$8/\\sqrt{3}\\ \\mathrm{m}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm25-f28",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "MHS|Pêndulo",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f28.png",
+  "st": "Uma pequena esfera de massa $M$ igual a $0{,}1\\ \\mathrm{kg}$ e carga elétrica $q=1{,}0\\ \\mathrm{C}$ presa por um fio de $30\\ \\mathrm{cm}$ de comprimento está imersa numa região de campo elétrico uniforme, que aponta para baixo. Esse campo pode ser alterado externamente. Qual deve ser o valor do campo $E$ (em N/C) para que o período deste pêndulo seja metade do período $T_0$ que ele teria na ausência do campo?\n\nConsidere $g=10\\ \\mathrm{m/s^2}$ e $\\theta\\ll1\\ \\mathrm{rad}$.\n\n{{fig}}",
+  "alts": [
+   "2,0",
+   "3,0",
+   "4,0",
+   "5,0",
+   "6,0"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm25-f29",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f29.png",
+  "st": "Considere que uma partícula de massa $m$ carregada negativamente com carga de módulo $q$ entre com vetor velocidade $\\vec v$, fazendo $30^\\circ$ com a horizontal numa região de campo magnético uniforme, entrando no plano do papel. A partícula sai da região do campo com o vetor velocidade $\\vec v\\,'$ apontando na direção horizontal. Desprezando a ação do campo gravitacional sobre a partícula, qual a distância horizontal $D$ (em $\\mu\\mathrm{m}$) entre a entrada e a saída da partícula da região com campo magnético?\n\n{{fig}}\n\n**Dados:** $q/m=3{,}5\\times10^{11}\\ \\mathrm{C/kg}$, $B=0{,}2\\ \\mathrm{T}$ e $v=7{,}0\\times10^6\\ \\mathrm{m/s}$",
+  "alts": [
+   "2,0",
+   "10,0",
+   "25,0",
+   "50,0",
+   "100,0"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm25-f30",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Estática dos sólidos|Torque 3D"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f30.png",
+  "st": "A figura mostra uma barra sustentada pelo seu engaste perpendicular na parede e pelas duas correntes lineares, também fixadas à parede de maneira simétrica em relação à barra. A barra possui comprimento igual a $4\\ \\mathrm{m}$ e $500\\ \\mathrm{kg}$ de massa. As correntes possuem $6\\ \\mathrm{m}$ de comprimento, e seus pontos de fixação na parede estão distantes $6\\ \\mathrm{m}$ entre si. Despreze as demais dimensões desses corpos.\n\n{{fig}}\n\nTomando o ponto de conexão da barra na parede como origem do sistema de coordenadas, o módulo do torque realizado por cada corrente sobre a barra vale, em N.m:",
+  "alts": [
+   "$10000\\sqrt{5/11}$",
+   "$10000\\sqrt{5/6}$",
+   "$5000\\sqrt{11/6}$",
+   "$5000\\sqrt{11/5}$",
+   "$5000\\sqrt{\\dfrac{6}{5}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm25-f31",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Dinâmica Curvilínea|Centro Instantâneo de Rotação"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f31.png",
+  "st": "A figura representa um esquema simplificado do sistema pistão + biela + virabrequim de um motor de combustão interna. A haste AO, com comprimento $\\sqrt{2}/2\\ \\mathrm{m}$, gira no sentido horário em torno do ponto fixo O e está conectada à barra de $1\\ \\mathrm{m}$ de comprimento AB, articulada em seus dois pontos extremos. O ponto B está conectado ao pistão que se move apenas horizontalmente dentro da cavidade.\n\n{{fig}}\n\nA figura representa um instante do movimento em que o ângulo da haste AO com a horizontal vale $45^\\circ$. Um observador fixo no solo determina que P é o ponto da barra AB cuja velocidade possui o menor módulo. A distância AP vale, em metros,",
+  "alts": [
+   "$(\\sqrt{3}-1)/4$",
+   "$(2-\\sqrt{3})/3$",
+   "$(3-\\sqrt{3})/4$",
+   "$(4-\\sqrt{3})/3$",
+   "$(5-\\sqrt{3})/4$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm25-f32",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": [
+   "figuras/efomm-2025/efomm25-f32-1.png",
+   "figuras/efomm-2025/efomm25-f32-2.png"
+  ],
+  "st": "Em um laboratório de física foi realizado um experimento com uma massa $m$ de uma certa substância, que estava a uma temperatura $\\theta_F$ - sua temperatura de fusão. Em $t=0$, a substância passou a receber calor de uma fonte, a uma taxa constante $R$. O calor total recebido ($12\\ \\mathrm{kcal}$) foi suficiente para provocar a fusão completa e, posteriormente, o aquecimento do líquido até a temperatura $\\theta_1$. Os gráficos da variação da temperatura em função do tempo e da variação da temperatura em função do calor absorvidos pela substância estão representados, respectivamente, nas figuras A e B.\n\nFigura A\n\n{{fig}}\n\nFigura B\n\n{{fig2}}\n\nConsiderando que o fornecimento de calor à massa $m$ ocorreu a uma taxa constante, e que a tangente do ângulo beta da figura A é igual a 50, assinale a alternativa que corresponde ao calor específico $c$ da substância (em $\\mathrm{cal/g}\\cdot{}^\\circ\\mathrm{C}$), dado que $L=3{,}0\\ \\mathrm{cal/g}$.",
+  "alts": [
+   "$5{,}0\\cdot10^{1}$",
+   "$3{,}0\\cdot10^{1}$",
+   "$3{,}0\\cdot10^{-2}$",
+   "$1{,}5\\cdot10^{-2}$",
+   "$5{,}0\\cdot10^{-4}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm25-f33",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 33,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Conservação de Cargas"
+  ],
+  "fig": null,
+  "st": "Quatro esferas condutoras A, B, C e D, de raios $r$, $2r$, $4r$ e $8r$, respectivamente, possuem a mesma carga elétrica igual a $Q$. Tais esferas estão suficientemente afastadas umas das outras de forma que a distribuição de carga não seja afetada. Suponha que a esfera A seja colocada em contato elétrico com a esfera B por um fio condutor metálico e, após um certo tempo, o fio seja retirado. Após isso, a esfera A é posta em contato elétrico com a esfera C pelo mesmo mecanismo e, novamente, após certo tempo, o fio é retirado. Finalmente, a esfera A é posta em contato com a última esfera D, da mesma forma que as anteriores, e afastada. Considerando que as esferas trocaram cargas apenas entre si, ao final do processo, a carga elétrica de A será:",
+  "alts": [
+   "$Q/2$",
+   "$2Q/3$",
+   "$7Q/8$",
+   "$Q/3$",
+   "$4Q/27$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm25-f34",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 34,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f34.png",
+  "st": "A figura abaixo mostra a seção transversal uniforme do casco de uma embarcação que possui $100\\ \\mathrm{m}$ de comprimento. Supondo a embarcação em equilíbrio, qual o calado (distância vertical a partir do fundo do casco até a linha superficial da água), em metros, da embarcação se sua massa total é $16.000\\ \\mathrm{t}$, conforme a figura abaixo?\n\n{{fig}}",
+  "alts": [
+   "11",
+   "8",
+   "6",
+   "4",
+   "2"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm25-f35",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 35,
+  "ass": [
+   "Ondas 1|Velocidade da Onda",
+   "Ondas 1|Taylor",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "O vídeo “The Most Mind-Blowing Aspect of Circular Motion”, do canal do YouTube “All Things Physics”, mostra um efeito surpreendente da velocidade finita da propagação de ondas (ou de perturbações, em geral) em um meio. Um corte realizado em uma corda tensionada dá origem a uma “onda de afrouxamento”, que se propaga com velocidade aproximadamente constante desde o ponto do corte e leva o valor da tensão a zero nos pontos subsequentes. Dessa forma, a tração não se anula instantaneamente em todos os pontos da corda: se um fio esticado com tensão $T_0$ é cortado em um ponto P, podemos supor que a tensão em um ponto a uma distância $d$ de P é dada pela expressão $T(d)=\\begin{cases}0, & d\\le v_pt\\\\ T_0, & d>v_pt\\end{cases}$, em que $v_p$ é a velocidade de propagação de ondas no fio e $t$ é o intervalo de tempo transcorrido desde o corte.\n\nUm aluno da EFOMM, angustiado com a proximidade das provas finais, resolve reproduzir o experimento do vídeo. Ele apanha um objeto pontual, com $2{,}5\\ \\mathrm{kg}$ de massa, e o amarra na ponta de um fio inextensível, cuja densidade linear vale $1\\ \\mathrm{g/m}$. A outra ponta do fio é fixada na origem do sistema de coordenadas cartesianas da superfície plana, horizontal e sem atrito de uma mesa. O objeto é colocado para realizar um MCU no sentido anti-horário, com raio de $4\\ \\mathrm{m}$. Em algum instante do seu movimento, o fio é cortado em seu ponto médio e, $2\\cdot10^{-2}$ segundos após o corte, o objeto passa pelo ponto da mesa com coordenadas $(0,5)\\ \\mathrm{m}$. A massa do fio e quaisquer atritos são desprezíveis.\n\nO ângulo (em radianos) que o fio fazia com o eixo $y$ no instante em que foi cortado valia:",
+  "alts": [
+   "$\\mathrm{arctg}(3/4)+0{,}16$",
+   "$\\mathrm{arctg}(3/4)+0{,}08$",
+   "$\\mathrm{arctg}(3/4)+0{,}04$",
+   "$\\mathrm{arctg}(3/4)+0{,}02$",
+   "$\\mathrm{arctg}(3/4)+0{,}01$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm25-f36",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 36,
+  "ass": [
+   "MHS|MHS Genérico",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": [
+   "figuras/efomm-2025/efomm25-f36-1.png",
+   "figuras/efomm-2025/efomm25-f36-2.png"
+  ],
+  "st": "A figura A representa a velocidade em função do tempo de um bloco que realiza um movimento harmônico simples sobre uma superfície horizontal sem atrito. O módulo dos valores que aparecem no eixo vertical da referida figura corresponde à amplitude da velocidade durante o MHS. A oscilação ocorre em torno de um ponto de equilíbrio $x_{eq}=0{,}5\\ \\mathrm{m}$ entre os pontos $x_{eq}+A$ e $x_{eq}-A$ (onde $A$ é a amplitude do movimento, em metros), tal como representado na figura B (que representa a posição do bloco no instante $t=0\\ \\mathrm{s}$).\n\nFigura A\n\n{{fig}}\n\nFigura B\n\n{{fig2}}\n\nA única força que realiza trabalho sobre o bloco é a força restauradora da mola, cujo módulo é $k\\cdot\\Delta x$ ($k$ é a constante da mola e $\\Delta x$ é a deformação) e a função horária da posição do bloco pode ser descrita como uma função senoidal. Considerando que o bloco se comporta como uma partícula, assinale a alternativa que corresponde, respectivamente, à posição e ao sentido do movimento do centro de massa do bloco no instante $t=4{,}5\\ \\mathrm{s}$.",
+  "alts": [
+   "0,5 m; para esquerda.",
+   "0,5 m; para direita.",
+   "0,4 m; para esquerda.",
+   "0,4 m; para direita.",
+   "0,6 m; para esquerda."
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm25-f37",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 37,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "MHS|MHS Genérico"
+  ],
+  "fig": null,
+  "st": "Um sistema é formado por duas estrelas de mesma massa que descrevem uma órbita plana e circular de raio $R$. O movimento ocorre ao redor do centro de massa do sistema e é devido unicamente à atração gravitacional mútua entre as estrelas, que estão sempre em pontos diametralmente opostos. Simultaneamente, um cosmonauta, sujeito apenas à força gravitacional das estrelas, descreve um movimento oscilatório com amplitude $d$, muito menor do que $R$, sobre a reta perpendicular ao plano da órbita que passa pelo centro da circunferência. Como $d\\ll R$, considere que a distância entre o cosmonauta e qualquer das estrelas é sempre aproximadamente igual a $R$, durante a oscilação. A razão entre o período de oscilação do cosmonauta e o período de rotação do sistema estelar vale:",
+  "alts": [
+   "$\\sqrt{2}/4$",
+   "$4\\sqrt{2}$",
+   "$2\\sqrt{2}$",
+   "$\\sqrt{2}$",
+   "$\\sqrt{2}/2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm25-f38",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 38,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f38.png",
+  "st": "Uma corrente com $20\\ \\mathrm{m}$ de comprimento e densidade homogênea que está apoiada sobre a superfície sem atrito da figura é arremessada horizontalmente a $2\\ \\mathrm{m/s}$.\n\n{{fig}}\n\nA corrente nunca perde o contato com a superfície e sempre se mantém esticada. Quando uma porção de $10\\ \\mathrm{m}$ de comprimento da corrente está sobre a parte inclinada, cujo ângulo com a horizontal é de $30^\\circ$, sua velocidade possui módulo de",
+  "alts": [
+   "$\\sqrt{29}\\ \\mathrm{m/s}$",
+   "$\\sqrt{30}\\ \\mathrm{m/s}$",
+   "$\\sqrt{31}\\ \\mathrm{m/s}$",
+   "$\\sqrt{32}\\ \\mathrm{m/s}$",
+   "$\\sqrt{33}\\ \\mathrm{m/s}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm25-f39",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 39,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f39.png",
+  "st": "Em um laboratório de física, os experimentos de termodinâmica são realizados utilizando o gás oxigênio ($\\mathrm{O_2}$) ou o gás hélio (He) – que sob certas condições, comportam-se como gases ideais. O gráfico abaixo representa o módulo do trabalho, por mol, durante o aquecimento adiabático de um destes gases.\n\n{{fig}}\n\nO valor indicado no eixo vertical está em termos de $R$, a constante universal dos gases, em unidades do SI. Com base nos dados apresentados, analise as sentenças abaixo.\n\nI. Durante o experimento, foi utilizado o gás oxigênio.\n\nII. Durante o aquecimento adiabático, ocorre uma expansão do gás.\n\nIII. Em um processo isobárico que provocasse uma elevação de $100\\ {}^\\circ\\mathrm{C}$ na temperatura deste gás, o módulo do trabalho realizado seria de $100R$ J/mol.\n\nSão verdadeiras as sentenças:",
+  "alts": [
+   "I.",
+   "II.",
+   "III.",
+   "I e II.",
+   "I e III."
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm25-f40",
+  "prova": "EFOMM",
+  "ano": "2025",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 40,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/efomm-2025/efomm25-f40.png",
+  "st": "Um certo gás ideal atua como substância de trabalho em uma certa máquina térmica. Em um ciclo, o gás passa pelos processos termodinâmicos apresentados no diagrama $P\\times V$ abaixo, nesta ordem: uma expansão adiabática, seguida por uma compressão isobárica e terminando com um aquecimento isovolumétrico.\n\n{{fig}}\n\nCalcule o rendimento da máquina.",
+  "alts": [
+   "$106/155$",
+   "$134/155$",
+   "$28/155$",
+   "$24/31$",
+   "$31/42$"
+  ],
+  "g": 0
+ }
+]

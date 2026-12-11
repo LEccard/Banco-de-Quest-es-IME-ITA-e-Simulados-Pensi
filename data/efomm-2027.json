@@ -1,0 +1,438 @@
+[
+ {
+  "id": "efomm27-f21",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": null,
+  "st": "Uma partícula se move no plano $xy$ e, em um instante $t$ qualquer, suas coordenadas são $(x,y)=(2\\,\\mathrm{sen}(3\\pi t),2\\cos(3\\pi t))$, com todas as grandezas no sistema internacional de unidades. Marque a opção que corresponde ao módulo do vetor velocidade média, em m/s, da partícula no intervalo $[t_0,t_f]=\\left[\\dfrac19\\ \\mathrm{s},\\dfrac{11}{18}\\ \\mathrm{s}\\right]$.",
+  "alts": [
+   "$\\sqrt2/2$",
+   "$\\sqrt2$",
+   "$2\\sqrt2$",
+   "$3\\sqrt2$",
+   "$4\\sqrt2$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm27-f22",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um trem que se move segundo um movimento retilíneo uniformemente variado, e um carro que se move em um movimento retilíneo uniforme estão em rota de colisão. Utilizando um sistema de coordenadas cartesianas e os vetores unitários cartesianos $\\hat\\imath$ e $\\hat\\jmath$, verifica-se que, no instante inicial, o trem, que anda sobre o eixo $x$, localiza-se na origem e possui velocidade $\\vec v_{T_0}=1\\hat\\imath\\ \\mathrm{m/s}$. Neste mesmo instante, a velocidade relativa do carro em relação ao trem é $\\vec v_{rel}=\\sqrt3\\hat\\jmath\\ \\mathrm{m/s}$, e o carro está no ponto de coordenadas $(x_{C_0},y_{C_0})=(+1,-\\sqrt3)\\ \\mathrm{m}$. Determine o módulo da máxima aceleração que o trem pode ter de modo que o carro não colida com o trem, atravessando a linha antes deste.",
+  "alts": [
+   "$0{,}5\\ \\mathrm{m/s^2}$",
+   "$1{,}0\\ \\mathrm{m/s^2}$",
+   "$\\sqrt3\\ \\mathrm{m/s^2}$",
+   "$2\\ \\mathrm{m/s^2}$",
+   "$3\\ \\mathrm{m/s^2}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm27-f23",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f23.png",
+  "st": "Um objeto de massa $m$ preso por uma corda inextensível de comprimento $L$ pivotada no ponto $A$ é solto do repouso de uma determinada altura e, ao passar pelo ponto $P_1$, possui velocidade de módulo $v_1$. O objeto continua sua trajetória circular e, ao passar pelo ponto $P_2$, possui velocidade de módulo $v_2$, conforme mostrado abaixo.\n\n{{fig}}\n\nA força de tração que a corda exerce sobre o objeto tem módulo $T$. O ângulo $\\theta$ formado entre o fio e a vertical vale $\\theta_1=O\\hat AP_1=\\dfrac{\\pi}{3}\\ \\mathrm{rad}$ em um instante $t_1$ e $\\theta_2=O\\hat AP_2=\\dfrac{\\pi}{4}\\ \\mathrm{rad}$ em um instante $t_2$. A gravidade tem módulo $g$.\n\nAnalise as afirmativas e marque a opção correta.\n\nI. A tração possui valor $T=mg\\cos\\theta$, sendo constante durante toda a trajetória.\n\nII. Supondo que não haja forças dissipativas, então $v_2=\\sqrt{gL(\\sqrt2-1)+v_1^2}$.\n\nIII. O trabalho da força de tração durante o deslocamento da partícula desde posição $P_1$ até a posição $P_2$ é igual a variação da energia cinética, isto é, $\\dfrac m2(v_2^2-v_1^2)$.\n\nIV. A aceleração tangencial da partícula vale $a_t=g\\,\\mathrm{sen}\\,\\theta$.",
+  "alts": [
+   "Apenas a afirmativa IV é verdadeira.",
+   "Apenas as afirmativas II e III são verdadeiras.",
+   "Apenas as afirmativas I e III são verdadeiras.",
+   "Apenas as afirmativas II e IV são verdadeiras.",
+   "Apenas as afirmativas I, III e IV são verdadeiras."
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm27-f24",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Vapor de água considerado gás ideal contido no interior de um conjunto cilindro pistão é submetido a um processo de compressão isotérmica com $T=300\\ \\mathrm K$. Inicialmente, a pressão e o volume no interior do cilindro são $P_0=100\\ \\mathrm{kPa}$ e $V_0=1{,}3845\\ \\mathrm{m^3}$ e, ao final do processo, o volume do gás é reduzido pela metade. Considere $\\ln(2)=0{,}7$, e que todo o calor liberado no processo é utilizado para aquecer $0{,}9230\\ \\mathrm{kg}$ de água contida em um balde inicialmente à temperatura ambiente. Calcule a variação de temperatura da água do balde se o calor específico da água é $c=4{,}2\\ \\mathrm{kJ/(kg\\,K)}$.\n\nDado: O trabalho exercido pelo vapor de água (considerado gás ideal) em um processo isotérmico que parte de um estado à pressão $P_0$ e volume $V_0$ e atinge volume final $V_f$ é $W=P_0V_0\\ln\\left(\\dfrac{V_f}{V_0}\\right)$.",
+  "alts": [
+   "$6{,}25\\ {}^\\circ\\mathrm C$",
+   "$12{,}5\\ {}^\\circ\\mathrm C$",
+   "$25\\ {}^\\circ\\mathrm C$",
+   "$50\\ {}^\\circ\\mathrm C$",
+   "$100\\ {}^\\circ\\mathrm C$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm27-f25",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f25.png",
+  "st": "Após um carregamento inicial, uma embarcação apresenta massa total $M_0=3200\\ \\mathrm{ton}$. Seu centro de massa possui coordenadas $X_{G0}=55\\ \\mathrm m$ e $Z_{G0}=4{,}5\\ \\mathrm m$, de acordo com o sistema de coordenadas mostrado na figura abaixo.\n\n{{fig}}\n\nPara melhorar a estabilidade da embarcação, são adicionadas $800\\ \\mathrm{ton}$ de água em 3 compartimentos denominados $A$, $B$ e $C$. Considere que toda água adicionada preenche completamente cada compartimento, cujos vetores posição são $\\vec r_A=(30\\hat\\imath+1\\hat k)\\ \\mathrm m$, $\\vec r_B=(90\\hat\\imath+1\\hat k)\\ \\mathrm m$ e $\\vec r_C=(75\\hat\\imath+3\\hat k)\\ \\mathrm m$. Após a adição de água, o centro de massa da embarcação passa a se situar em $X_{Gf}=60\\ \\mathrm m$ e $Z_{Gf}=4\\ \\mathrm m$.\n\nMarque a opção que corresponde às massas aproximadas $m_A$, $m_B$ e $m_C$ adicionadas, respectivamente, nos compartimentos $A$, $B$ e $C$, considerando que todos os valores das respostas estão expressos em toneladas.",
+  "alts": [
+   "$m_A=33{,}3$, $m_B=366{,}7$ e $m_C=400$",
+   "$m_A=366{,}7$, $m_B=33{,}3$ e $m_C=400$",
+   "$m_A=33{,}3$, $m_B=366{,}7$ e $m_C=0$",
+   "$m_A=200$, $m_B=100$ e $m_C=400$",
+   "$m_A=100$, $m_B=200$ e $m_C=400$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm27-f26",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f26.png",
+  "st": "Um experimento foi realizado para se determinar a densidade $\\rho_L$ de um determinado líquido. Para atingir este objetivo, o líquido, à temperatura e pressão ambientes, foi despejado acima de um pistão de modo que todo o espaço na porção superior do cilindro ficou completamente preenchido, conforme mostra a figura.\n\n{{fig}}\n\nO pistão de área de seção transversal $A=0{,}004\\ \\mathrm{m^2}$, altura e massa desprezíveis separa o líquido de um gás ideal contido no interior do cilindro. Inicialmente, o conjunto está em equilíbrio. Ao ser lentamente aquecido, o gás se expande fazendo com que parte do líquido na parte superior seja despejada pela borda do cilindro.\n\nAssuma a gravidade com módulo $g=10\\ \\mathrm{m/s^2}$, e que, em um instante qualquer, a pressão atuando na parte superior do pistão é igual à soma da pressão atmosférica com a pressão hidrostática do líquido. Determine a densidade do líquido, em $\\mathrm{kg/m^3}$, sabendo que, após o experimento, verificou-se que o volume do gás aumentou em $0{,}01\\ \\mathrm{m^3}$, enquanto a pressão do gás diminuiu em $50\\ \\mathrm{kPa}$.",
+  "alts": [
+   "125",
+   "250",
+   "500",
+   "1000",
+   "2000"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm27-f27",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f27.png",
+  "st": "Um observador tirou duas fotos de uma onda senoidal com perfil dado por $y=y(x,t)$, com todas as variáveis medidas em unidades do sistema internacional de unidades, que se propaga em uma corda no sentido positivo do eixo $x$. A primeira foto corresponde ao instante $t=0$ (linha cheia), e a segunda, a $t=\\dfrac{\\pi}{2}$ (linha tracejada), as quais estão superpostas na figura abaixo.\n\n{{fig}}\n\nOs pontos mostrados possuem coordenadas $A=(0,-2)\\ \\mathrm m$, $B=(4,2)\\ \\mathrm m$ e $C=(6,0)\\ \\mathrm m$. Supondo que a configuração tracejada corresponde à primeira vez que a onda assume essa forma após o instante inicial e que o número de onda é $k=\\dfrac{\\pi}{8}\\ \\mathrm{rad/m}$, marque a opção que contém, respectivamente, a amplitude e a velocidade da onda.",
+  "alts": [
+   "$\\sqrt2\\ \\mathrm m$ e $\\pi\\ \\mathrm{m/s}$",
+   "$\\sqrt2\\ \\mathrm m$ e $\\dfrac{\\pi}{8}\\ \\mathrm{m/s}$",
+   "$2\\sqrt2\\ \\mathrm m$ e $\\dfrac{\\pi}{8}\\ \\mathrm{m/s}$",
+   "$2\\sqrt2\\ \\mathrm m$ e $\\dfrac{8}{\\pi}\\ \\mathrm{m/s}$",
+   "$4\\sqrt2\\ \\mathrm m$ e $\\dfrac{8}{\\pi}\\ \\mathrm{m/s}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm27-f28",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f28.png",
+  "st": "Uma barra uniforme de massa $1\\ \\mathrm{kg}$ está articulada em uma de suas extremidades, podendo girar livremente em um plano vertical. Uma pessoa dispara bolinhas de borracha de massa $0{,}04\\ \\mathrm{kg}$ verticalmente para cima, que colidem elasticamente com o centro de massa da barra à velocidade de $10\\ \\mathrm{m/s}$. Embora a barra realize pequenas oscilações devido aos impactos das bolinhas, a amplitude destas pode ser considerada desprezível. Por isso, assuma que a barra está em equilíbrio na posição exibida na figura.\n\n{{fig}}\n\nNessas condições, o número de bolinhas disparadas por segundo necessário para manter o equilíbrio da barra é:",
+  "alts": [
+   "3,5",
+   "5,5",
+   "7,5",
+   "10,5",
+   "12,5"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm27-f29",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "MHS|Massa Mola",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": null,
+  "st": "Um objeto de massa $m$ repousa em equilíbrio sobre uma mola ideal vertical de constante elástica $k$. O objeto não está fixado à mola. A partir da posição de equilíbrio, o bloco é comprimido verticalmente para baixo por uma distância $d$ e, em seguida, liberado. Assinale a opção que representa a distância total percorrida verticalmente pelo objeto desde quando é liberado até o instante em que ele perde o contato com a mola.",
+  "alts": [
+   "$d$",
+   "$\\dfrac{mg}{k}$",
+   "$d+\\dfrac{mg}{k}$",
+   "$d-\\dfrac{mg}{k}$",
+   "$2d+\\dfrac{mg}{k}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm27-f30",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um grupo de alunos deve avaliar características de dois ciclos termodinâmicos aos quais um mol de gás ideal foi submetido. O ciclo 1 é composto por duas transformações isotérmicas com temperaturas $T_Q$ e $T_F$, e por duas transformações isovolumétricas com volumes $V_{min}$ e $V_{max}$. O ciclo 2 é composto por duas isotermas com as mesmas temperaturas do ciclo anterior e por duas adiabáticas. Os volumes mínimo e máximo que o gás alcança durante o ciclo 2 coincidem com os volumes $V_{min}$ e $V_{max}$ do ciclo 1.\n\nDado que as quantidades totais de calor trocadas pelo gás nos ciclos 1 e 2 são $Q_1$ e $Q_2$, e que suas eficiências termodinâmicas correspondentes são $\\eta_1$ e $\\eta_2$, é correto afirmar que:",
+  "alts": [
+   "$Q_1>Q_2$ e $\\eta_1<\\eta_2$",
+   "$Q_1>Q_2$ e $\\eta_1>\\eta_2$",
+   "$Q_1=Q_2$ e $\\eta_1<\\eta_2$",
+   "$Q_1<Q_2$ e $\\eta_1<\\eta_2$",
+   "$Q_1<Q_2$ e $\\eta_1>\\eta_2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm27-f31",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f31.png",
+  "st": "Um pesquisador distribuiu 2027 partículas de carga $Q$ em posições fixas ao longo de uma espiral. Cada carga foi colocada em um ponto, e o n-ésimo ponto possui, no sistema internacional de unidades, coordenadas $P_n=(x_n,y_n)=2^{\\theta_n}(\\cos\\theta_n,\\mathrm{sen}\\,\\theta_n)$, com $\\theta_n=\\dfrac n2$ e $n\\in\\mathbb N$ variando de 1 a 2027. Em seguida, procedeu-se à medição do potencial $V_0$ gerado na origem do sistema de coordenadas. A figura abaixo ilustra algumas cargas, a origem e os eixos horizontal e vertical.\n\n{{fig}}\n\nSe $k$ é a constante de Coulomb, então a razão $\\dfrac{V_0}{kQ}$ em unidade $\\mathrm{m^{-1}}$, pertence ao intervalo de números reais:",
+  "alts": [
+   "$[2,3)$",
+   "$[3,4)$",
+   "$[4,5)$",
+   "$[5,6)$",
+   "$[6,7)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm27-f32",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f32.png",
+  "st": "A chave S no circuito abaixo, em que todos os elementos são ideais, é deixada aberta por um longo tempo.\n\n{{fig}}\n\nImediatamente após ser fechada, são medidas a carga $Q_0$ armazenada no capacitor e a potência $P_0$ dissipada no resistor de $3\\,\\Omega$. Muito tempo após a chave ser fechada, são medidas a carga armazenada, denominada $Q_\\infty$, e a potência dissipada $P_\\infty$ nos mesmos elementos. O valor da razão $\\dfrac{P_0Q_0}{P_\\infty Q_\\infty}$ é",
+  "alts": [
+   "0",
+   "1",
+   "3",
+   "12",
+   "27"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm27-f33",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 33,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f33.png",
+  "st": "Uma barra retilínea condutora com $1{,}6\\ \\mathrm m$ de comprimento é transladada sem rotacionar em uma região com um campo magnético uniforme de intensidade $0{,}5\\ \\mathrm{mT}$.\n\n{{fig}}\n\nA barra tem inclinação de $30^\\circ$ em relação ao vetor velocidade do seu centro de massa, cujo módulo é de $10\\ \\mathrm{m/s}$. O campo magnético é perpendicular ao plano que contém a barra e o vetor velocidade, apontando para dentro do plano, conforme mostrado na figura. A intensidade da força eletromotriz induzida entre as extremidades da barra vale:",
+  "alts": [
+   "2 mV",
+   "4 mV",
+   "8 mV",
+   "16 mV",
+   "40 mV"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm27-f34",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 34,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f34.png",
+  "st": "Um cilindro circular reto e um cone circular reto possuem raios da base iguais e alturas iguais. Ambos são homogêneos e feitos do mesmo material, cuja densidade vale 64% da densidade da água. Os dois objetos flutuam em equilíbrio estável na água, com o cilindro na vertical e o cone com o seu vértice voltado para baixo.\n\n{{fig}}\n\nApós um deslocamento vertical muito pequeno a partir da posição de equilíbrio, ambos são liberados. Desprezando perdas de energia, é correto afirmar que:",
+  "alts": [
+   "O cone realiza um MHS, e o cilindro realiza uma oscilação com período menor que o do cone.",
+   "O cone realiza um MHS, e o cilindro realiza uma oscilação com período maior que o do cone.",
+   "O cilindro realiza um MHS, e o cone realiza uma oscilação com período menor que o do cilindro.",
+   "O cilindro realiza um MHS, e o cone realiza uma oscilação com período maior que o do cilindro.",
+   "O período de ambos é igual."
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm27-f35",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 35,
+  "ass": [
+   "MHS|Pêndulo",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f35.png",
+  "st": "Um objeto é preso na extremidade de uma corda inextensível de comprimento $L$ e massa desprezível fixada ao teto, sendo abandonado do repouso a partir de um pequeno ângulo $\\theta_0$ com a vertical, conforme mostrado na figura.\n\n{{fig}}\n\nNo instante em que o objeto é solto, um carrinho de brinquedo, inicialmente a uma distância horizontal $d$ do ponto mais baixo da trajetória pendular, começa a se mover horizontalmente com velocidade constante em direção ao objeto. Assumindo o módulo da aceleração da gravidade $g$ e desprezando qualquer efeito dissipativo, determine o valor máximo do módulo da velocidade que o carrinho deve possuir para que este colida com o objeto exatamente no ponto mais baixo de sua trajetória.",
+  "alts": [
+   "$\\dfrac{d}{\\pi}\\sqrt{g/L}$",
+   "$\\dfrac{d}{2\\pi}\\sqrt{g/L}$",
+   "$\\dfrac{d}{4\\pi}\\sqrt{g/L}$",
+   "$\\dfrac{2d}{\\pi}\\sqrt{g/L}$",
+   "$\\dfrac{4d}{\\pi}\\sqrt{g/L}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm27-f36",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 36,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f36.png",
+  "st": "Duas partículas $P_1$ e $P_2$ idênticas possuindo carga elétrica positiva de intensidade $q$ e massa $m$ realizam movimento circular uniforme de raio $r$ no plano $xy$ no sentido anti-horário. Em um dado instante, ambas possuem velocidade de intensidade $v$ em sentidos opostos, conforme mostrado na figura.\n\n{{fig}}\n\nEste movimento das partículas é obtido pois, além de estarem sujeitas à força elétrica de natureza repulsiva, sofrem força magnética devido ao campo magnético $\\vec B=-B_0\\hat k$ (no sentido negativo do eixo $z$) em que estão imersas. Os pesos das partículas podem ser desconsiderados em relação às demais forças. Sabe-se que a intensidade do campo magnético é $B_0=\\sqrt{\\dfrac{mk}{r^3}}$ e que $k$ representa a constante de Coulomb. Marque a opção que corresponde a $v$, módulo da velocidade destas partículas.",
+  "alts": [
+   "$\\dfrac q2\\sqrt{\\dfrac{k}{mr}}$",
+   "$2q\\sqrt{\\dfrac{k}{mr}}$",
+   "$\\dfrac q2\\sqrt[3]{\\dfrac{k}{mr}}$",
+   "$2q\\sqrt[3]{\\dfrac{k}{mr}}$",
+   "$2q\\left(\\dfrac{k}{mr}\\right)^{\\frac23}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm27-f37",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 37,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": [
+   "figuras/efomm-2027/efomm27-f37-1.png",
+   "figuras/efomm-2027/efomm27-f37-2.png"
+  ],
+  "st": "Sobre um motor, repousa um tubo cilíndrico vertical de tamanho $L=7{,}5\\ \\mathrm m$ fechado no topo e na base. O tubo contém um gás monoatômico ideal A com massa molar $M=100\\ \\mathrm{g/mol}$ à temperatura de $300\\ \\mathrm K$. A vibração do motor é transmitida para o tubo, gerando uma onda sonora estacionária em seu terceiro harmônico no gás A.\n\n{{fig}}\n\nDentro do motor, $1\\ \\mathrm{mol}$ de outro gás monoatômico ideal B passa pelo ciclo termodinâmico ilustrado abaixo, composto por duas adiabáticas e duas isocóricas. O gás A no tubo oscila na mesma frequência com que o gás B executa o ciclo termodinâmico.\n\n{{fig2}}\n\nOs estados 1 e 3 possuem temperaturas $T_1=100\\ \\mathrm K$ e $T_3=800\\ \\mathrm K$, e seus volumes atendem à relação $\\dfrac{V_1}{V_3}=8$. Calcule a potência entregue pelo ciclo, considerando a constante universal dos gases ideais $R=8\\ \\mathrm{J/(mol\\cdot K)}$.",
+  "alts": [
+   "96 kW",
+   "144 kW",
+   "288 kW",
+   "312 kW",
+   "624 kW"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm27-f38",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 38,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/efomm-2027/efomm27-f38.png",
+  "st": "Um bloco de massa $2\\ \\mathrm{kg}$ preso em sua extremidade esquerda a uma mola de constante elástica $k$ é apoiado em um plano rugoso, conforme mostrado na figura.\n\n{{fig}}\n\nO coeficiente de atrito cinético entre o plano e o bloco é $\\mu_c=0{,}4$. Considere um sistema de coordenadas com origem $O$ situada no centro de massa do bloco quando a mola está em sua configuração relaxada (em seu comprimento natural) com o sentido positivo do eixo $x$ apontando para a direita. O bloco é levado para posição $x_0=0{,}32\\ \\mathrm m$ e, em seguida, liberado a partir do repouso. Durante seu movimento de volta (para a esquerda), a energia mecânica é reduzida em virtude do atrito.\n\nSabe-se que a energia mecânica do sistema é reduzida de $0{,}64\\ \\mathrm J$ desde o instante em que o bloco é solto até quando este atinge a velocidade máxima. Marque a opção que corresponde à constante $k$ da mola, em $\\mathrm{N/m}$.",
+  "alts": [
+   "25",
+   "50",
+   "100",
+   "150",
+   "200"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm27-f39",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 39,
+  "ass": [
+   "Ondas 1|Velocidade da Onda",
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": null,
+  "st": "Um casco de navio é projetado com uma saliência em sua extremidade, denominada bulbo, cuja função é produzir ondas que devem interferir destrutivamente com as ondas geradas pelo restante do casco do navio durante seu movimento. Com isso, a força de arrasto devido à formação de ondas é minimizada. Considere um modelo simplificado em que se assume que o bulbo e o casco são duas fontes de ondas planas unidimensionais, com distância $d$ entre si.\n\nSabe-se que as ondas geradas pelo navio possuem comprimento de onda dado por $\\lambda=\\dfrac{V^2}{g}$, onde $V$ é o módulo da velocidade da embarcação e $g=10\\ \\mathrm{m/s^2}$ é a aceleração da gravidade. Para uma embarcação em que $d=5\\ \\mathrm m$, determine a menor velocidade da embarcação, em $\\mathrm{m/s}$, para que o arrasto seja o menor possível.",
+  "alts": [
+   "5,0",
+   "7,1",
+   "10,0",
+   "14,1",
+   "20,0"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm27-f40",
+  "prova": "EFOMM",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 40,
+  "ass": [
+   "Capacitores|Cálculo Capacitância"
+  ],
+  "fig": null,
+  "st": "Um capacitor de placas paralelas e área $A_0$, inicialmente sem dielétrico entre suas placas, é reprojetado para operar com um material de constante dielétrica relativa $k$. Sabendo que a capacitância, distância entre as placas e geometria do novo capacitor permanecem inalteradas, marque a opção que corresponde à razão $\\dfrac{(A_f-A_0)}{A_0}$, em que $A_f$ é a área do capacitor redesenhado.",
+  "alts": [
+   "$\\dfrac1k$",
+   "$\\left(1-\\dfrac1k\\right)$",
+   "$(k-1)$",
+   "$\\left(1-\\dfrac{1}{k^2}\\right)$",
+   "$\\dfrac{k-1}{k+1}$"
+  ],
+  "g": 1
+ }
+]

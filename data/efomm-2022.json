@@ -1,0 +1,440 @@
+[
+ {
+  "id": "efomm22-f21",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": null,
+  "st": "Em um dia frio de inverno em uma cidade na região Sul do Brasil, a temperatura exterior a uma residência é de $8\\ {}^\\circ\\mathrm{C}$. Com base nessa informação, responda as questões 21 e 22.\n\nNa sala dessa residência há uma janela de vidro de área $100{,}0\\ \\mathrm{cm^2}$ e $1{,}0\\ \\mathrm{cm}$ de espessura. Então, para se manter constante a temperatura de $25\\ {}^\\circ\\mathrm{C}$ no interior da sala, deve ser produzida por uma fonte de calor, a cada segundo, a quantidade de calor de: (considere a condutividade térmica do vidro como $2{,}0\\times10^{-3}\\ \\mathrm{cal/s\\cdot cm\\cdot{}^\\circ C}$)",
+  "alts": [
+   "3,4 cal",
+   "3,9 cal",
+   "18,0 cal",
+   "34,0 cal",
+   "39,0 cal"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm22-f22",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": null,
+  "st": "Em um dia frio de inverno em uma cidade na região Sul do Brasil, a temperatura exterior a uma residência é de $8\\ {}^\\circ\\mathrm{C}$. Com base nessa informação, responda as questões 21 e 22.\n\nSe a potência do chuveiro dessa residência é de $14\\ \\mathrm{kW}$ e sua vazão é de $15\\ \\mathrm{l/min}$, qual é a máxima temperatura da água ao sair do chuveiro considerando-se que ela se encontra, inicialmente, em equilíbrio térmico com a temperatura exterior? (considere: densidade da água igual a $1000\\ \\mathrm{g/l}$; calor específico da água igual a $1\\ \\mathrm{cal/g\\cdot{}^\\circ C}$; 1 caloria é igual a $4\\ \\mathrm{J}$)",
+  "alts": [
+   "$14\\ {}^\\circ\\mathrm{C}$",
+   "$17\\ {}^\\circ\\mathrm{C}$",
+   "$19\\ {}^\\circ\\mathrm{C}$",
+   "$22\\ {}^\\circ\\mathrm{C}$",
+   "$25\\ {}^\\circ\\mathrm{C}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm22-f23",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Taylor"
+  ],
+  "fig": null,
+  "st": "A corda de um violão de $60{,}0\\ \\mathrm{cm}$ de comprimento e massa de $0{,}52\\ \\mathrm{g}$ é colocada junto a um alto-falante acoplado a um gerador de frequência variável. Ao variar continuamente o gerador, observa-se que a corda vibra com $1300\\ \\mathrm{Hz}$ e volta a vibrar novamente apenas quando o gerador produz ondas com frequência de $1500\\ \\mathrm{Hz}$. Nessas condições é possível afirmar que a tensão na corda é, em Newtons, de",
+  "alts": [
+   "30",
+   "40",
+   "50",
+   "60",
+   "70"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "efomm22-f24",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "MHS|Massa Mola"
+  ],
+  "fig": null,
+  "st": "Em um laboratório de Balística, a fim de serem testadas as características de um novo tipo de munição, parte de um dos testes consiste em disparar o projétil de massa $m$ contra um bloco de madeira de massa $M$, o qual está sobre uma superfície lisa e preso a uma mola com constante elástica $K$. Supondo que o projétil tenha uma velocidade $v$ ao colidir com o bloco em uma colisão totalmente inelástica, a amplitude do movimento de oscilação subsequente é de:",
+  "alts": [
+   "$\\dfrac{(M+m)v}{\\sqrt{K(M+m)}}$",
+   "$\\dfrac{Mv}{\\sqrt{2MK}}$",
+   "$\\dfrac{mv}{\\sqrt{K(M+m)}}$",
+   "$\\dfrac{Mv}{\\sqrt{Km}}$",
+   "$\\dfrac{Mv}{\\sqrt{K(M+m)}}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm22-f25",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Ondas 1|Refração",
+   "Ondas 2|Fenda Única"
+  ],
+  "fig": null,
+  "st": "Com relação às propriedades das ondas mecânicas, julgue os itens abaixo e marque a opção correta.\n\nI – O fenômeno de difração é observado quando o comprimento de onda é ligeiramente maior que as dimensões de um obstáculo com o qual a onda interage.\n\nII – A reflexão de um pulso de onda em uma extremidade fixa de um fio ou corda ocorre sem a inversão de fase desse pulso.\n\nIII – Durante o fenômeno de refração de uma onda, ao se passar de um meio material para outro, a frequência original da onda não se altera.\n\nDas afirmações feitas, pode-se dizer que:",
+  "alts": [
+   "Somente I e II são verdadeiras.",
+   "Somente I e III são verdadeiras.",
+   "Somente II e III são verdadeiras.",
+   "Somente I é verdadeira.",
+   "Somente II é verdadeira."
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm22-f26",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Uma máquina térmica opera em um ciclo termodinâmico, retirando $1000\\ \\mathrm{J}$ da fonte quente, que se encontra a $600\\ {}^\\circ\\mathrm{C}$, e produzindo $400\\ \\mathrm{J}$ de trabalho. Se o rendimento dessa máquina é 70% do rendimento de um ciclo de Carnot nas mesmas condições, a temperatura da fonte fria, em ${}^\\circ\\mathrm{C}$, é",
+  "alts": [
+   "101",
+   "141",
+   "180",
+   "219",
+   "258"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm22-f27",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Plano"
+  ],
+  "fig": null,
+  "st": "Durante a inspeção de rotina em uma planta industrial, acidentalmente um funcionário deixa cair sua lanterna acesa em um tanque de $5{,}0\\ \\mathrm{m}$ de profundidade cheio de um fluido transparente. No fundo do tanque, a sua lanterna emite um feixe luminoso formando um pequeno ângulo $\\theta$ com a vertical. O funcionário tem a impressão de que a profundidade em que se encontra a lanterna é de $3{,}4\\ \\mathrm{m}$. Considerando as informações do texto e a aproximação de pequenos ângulos (dada por $\\mathrm{sen}\\,\\theta=\\mathrm{tg}\\,\\theta=\\theta$), o índice de refração do fluido no tanque é de:",
+  "alts": [
+   "1,05",
+   "1,21",
+   "1,28",
+   "1,39",
+   "1,47"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm22-f28",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Cinemática escalar|Lançamento Vertical e Queda Livre",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": null,
+  "st": "Uma longa barra metálica, fina e retilínea está em repouso na vertical, paralela ao eixo Z, com sua extremidade inferior localizada no ponto de coordenadas $(1,1,5)\\ \\mathrm{m}$. No momento em que a barra é solta e começa a cair sem sofrer resistência do ar, uma hélice em formato de cruz, formada por 2 hastes retilíneas longas que repousam sobre os eixos horizontais X e Y e que se interceptam em $(0,0,0)$, começa a girar sobre o plano XY com aceleração angular constante de módulo $\\dfrac{2\\pi}{3}\\ \\mathrm{rad/s^2}$. A que distância de sua extremidade inferior, medida em metros, a barra é atingida pela hélice? Considere $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "1,25",
+   "3,75",
+   "4,15",
+   "5,45",
+   "6,25"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm22-f29",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Considere um aquecedor constituído por um circuito contendo um resistor de $1{,}0\\ \\Omega$ ligado a um gerador ideal de força eletromotriz (fem) ajustável. Deseja-se utilizar o efeito Joule para vaporizar, em 30 minutos, 2,0 dos 5,0 litros de água contidos em um recipiente isolado termicamente e à temperatura de $10\\ {}^\\circ\\mathrm{C}$. Supondo que não existam perdas para o meio, para o recipiente e para o próprio circuito, qual é, aproximadamente, a fem necessária para que o objetivo seja cumprido? (Considere: calor específico da água $4{,}0\\ \\mathrm{kJ/kg\\cdot{}^\\circ C}$; calor latente de vaporização da água $2230\\ \\mathrm{kJ/kg}$; densidade da água $1\\ \\mathrm{kg/l}$)",
+  "alts": [
+   "8 V",
+   "16 V",
+   "59 V",
+   "72 V",
+   "110 V"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm22-f30",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Considere que uma pequena esfera de massa $0{,}5\\ \\mathrm{kg}$ e carga elétrica desconhecida é solta de uma certa altura, a partir do repouso, em uma região de campo elétrico uniforme com intensidade de $3{,}75\\times10^5\\ \\mathrm{N/C}$ apontando para cima. Nessa situação, a esfera leva o dobro do tempo que levaria sem o campo elétrico para atingir o solo. Desconsiderando quaisquer efeitos devido à resistência do ar, qual é a carga elétrica da esfera? Considere $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "$37{,}5\\ \\mu\\mathrm{C}$",
+   "$10{,}0\\ \\mu\\mathrm{C}$",
+   "$-10{,}0\\ \\mu\\mathrm{C}$",
+   "$-20{,}0\\ \\mu\\mathrm{C}$",
+   "$-37{,}5\\ \\mu\\mathrm{C}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "efomm22-f31",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": null,
+  "st": "Quando pousam em um fio de alta tensão, os pássaros não morrem porque",
+  "alts": [
+   "instintivamente só pousam em fios onde não há corrente.",
+   "suportam altas diferenças de potencial sem sofrer qualquer dano.",
+   "só pousam agrupados, induzindo que a corrente seja dividida por todos eles.",
+   "ao pousarem com as patas num mesmo fio, a corrente não flui pelo seu corpo.",
+   "pousam no fio somente em dias ensolarados."
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm22-f32",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Eletromagnetismo 2|Biot Savart",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Considere que uma esfera de massa $1{,}0\\ \\mathrm{kg}$ e carga $2{,}0\\times10^3\\ \\mathrm{C}$ seja liberada, a partir do repouso, de uma altura de $20{,}0\\ \\mathrm{m}$ em uma região controlada na qual se fez vácuo. Qual é o módulo do campo magnético observado em um ponto P do solo situado a $1{,}0\\ \\mathrm{m}$ do ponto de impacto da esfera no instante imediatamente anterior ao da sua chegada ao solo? (Desconsidere emissões de radiação devido à aceleração da esfera.)\n\n**Dados:** permeabilidade magnética do vácuo: $4\\pi\\times10^{-7}\\ \\mathrm{T\\cdot m/A}$",
+  "alts": [
+   "$2{,}0\\times10^{-5}\\ \\mathrm{T}$",
+   "$4{,}0\\times10^{-5}\\ \\mathrm{T}$",
+   "$4{,}0\\times10^{-4}\\ \\mathrm{T}$",
+   "$2{,}0\\times10^{-3}\\ \\mathrm{T}$",
+   "$4{,}0\\times10^{-3}\\ \\mathrm{T}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "efomm22-f33",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 33,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": null,
+  "st": "Um barco com $1000\\ \\mathrm{kg}$ de massa se desloca na água com velocidade constante de $10\\ \\mathrm{m/s}$. Ao desligar os motores, esse barco fica sujeito apenas (na direção horizontal) à força de arrasto exercida pela água, proporcional à velocidade e dada por $\\vec F=-200\\vec v$, com $\\vec v$ em metros por segundo e $\\vec F$ em Newtons. Quanto vale, em Joules, o trabalho exercido pela força de arrasto desde o momento do desligamento do motor até que o módulo da velocidade do barco seja de $2\\ \\mathrm{m/s}$?",
+  "alts": [
+   "-48.000",
+   "-50.000",
+   "-52.000",
+   "-54.000",
+   "-56.000"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm22-f34",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 34,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/efomm-2022/efomm22-f34.png",
+  "st": "Considere uma região do espaço em que a intensidade do campo magnético, apontando para cima, esteja variando em função do tempo como mostrado no gráfico abaixo. Uma espira quadrada condutora de lado $20{,}0\\ \\mathrm{cm}$ e resistência $R=10{,}0\\ \\mathrm{m\\Omega}$ é mergulhada nessa região de tal forma que as linhas de campo sejam perpendiculares ao seu plano. Quando a espira é vista por cima, o módulo e o sentido da corrente nela induzida são\n\n{{fig}}",
+  "alts": [
+   "12,0 A, no sentido horário.",
+   "12,0 A, no sentido anti-horário.",
+   "12,0 mA, no sentido horário.",
+   "12,0 mA, no sentido anti-horário.",
+   "3,0 mA, no sentido anti-horário."
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm22-f35",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 35,
+  "ass": [
+   "Capacitores|Carga Armazenada",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/efomm-2022/efomm22-f35.png",
+  "st": "No circuito mostrado na figura abaixo, a força eletromotriz vale $\\varepsilon=10\\ \\mathrm{V}$, a resistência interna vale $r=1{,}0\\ \\Omega$ e o capacitor tem capacitância $C=2{,}0\\ \\mu\\mathrm{F}$. Sabendo-se que o capacitor encontra-se totalmente carregado, possuindo $16\\ \\mu\\mathrm{C}$ de carga, qual é o valor da resistência $R$, em ohms?\n\n{{fig}}",
+  "alts": [
+   "4",
+   "2",
+   "1",
+   "0,5",
+   "0,1"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm22-f36",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 36,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/efomm-2022/efomm22-f36.png",
+  "st": "A figura abaixo mostra um pêndulo em equilíbrio com outra pequena esfera carregada B. Suponha que a esfera B tenha, em módulo, o dobro de carga que a esfera A, e que a esfera A possua massa $180\\sqrt{3}\\times10^{-3}\\ \\mathrm{kg}$. Qual é a carga da esfera A?\n\n**Dados:** $k=9\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$; $g=10\\ \\mathrm{m/s^2}$; $\\mathrm{sen}\\,30^\\circ=\\dfrac12$; $\\cos30^\\circ=\\dfrac{\\sqrt3}{2}$; $\\mathrm{tg}\\,30^\\circ=\\dfrac{\\sqrt3}{3}$\n\n{{fig}}",
+  "alts": [
+   "$1\\ \\mu\\mathrm{C}$",
+   "$2\\ \\mu\\mathrm{C}$",
+   "$4\\ \\mu\\mathrm{C}$",
+   "$6\\ \\mu\\mathrm{C}$",
+   "$8\\ \\mu\\mathrm{C}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm22-f37",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 37,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": [
+   "figuras/efomm-2022/efomm22-f37-1.png",
+   "figuras/efomm-2022/efomm22-f37-2.png"
+  ],
+  "st": "Um objeto em forma de semicírculo de raio $R$ e com distribuição homogênea de massa está em repouso sobre uma superfície com atrito. É sabido que o centro de massa de tal semicírculo fica localizado a uma distância $h=\\dfrac{4R}{3\\pi}$ da sua borda reta, conforme mostra a figura 1.\n\n{{fig}}\n\nUma corda amarrada a uma das extremidades do semicírculo pode exercer, sobre ele, uma força horizontal, representada pelo vetor na figura 2, deixando-o inclinado de um ângulo $\\theta$ em relação à sua posição original.\n\n{{fig2}}\n\nSe o coeficiente de atrito estático entre o objeto e a superfície vale $\\mu=1/\\pi$, o seno do máximo ângulo com o qual o semicírculo pode permanecer inclinado em repouso, sem escorregar sobre a superfície, vale:",
+  "alts": [
+   "$1/2$",
+   "$1/3$",
+   "$2/5$",
+   "$3/7$",
+   "$5/11$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "efomm22-f38",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 38,
+  "ass": [
+   "Hidrostática|Tubo em U"
+  ],
+  "fig": "figuras/efomm-2022/efomm22-f38.png",
+  "st": "Um líquido $L_1$ com densidade $d_1$ é colocado em um recipiente com dois ramos comunicantes e de iguais dimensões. Dois outros líquidos, $L_2$ e $L_3$, com densidades $d_2=4\\ \\mathrm{g/cm^3}$ e $d_3=2\\ \\mathrm{g/cm^3}$ são, respectivamente, colocados nos ramos direito e esquerdo em quantidades tais que os façam atingir o mesmo nível no recipiente.\n\n{{fig}}\n\nNota-se que a consequente elevação do nível de $L_1$ no lado esquerdo é igual a $1/3$ da altura da coluna de $L_3$. Podemos concluir que a densidade $d_1$ vale, em $\\mathrm{g/cm^3}$:",
+  "alts": [
+   "5,0",
+   "6,0",
+   "7,0",
+   "8,0",
+   "9,0"
+  ],
+  "g": 2
+ },
+ {
+  "id": "efomm22-f39",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 39,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/efomm-2022/efomm22-f39.png",
+  "st": "Uma esfera com massa $m=2\\ \\mathrm{kg}$ e raio muito pequeno é colocada no ponto mais alto de uma pista com superfície curva e massa $M=10\\ \\mathrm{kg}$. Inicialmente, esfera e pista estão em repouso em relação ao solo. Não há atrito entre o objeto e a pista, bem como entre a pista e o chão.\n\n{{fig}}\n\nApós deslizar sobre a superfície, a esfera chega ao chão possuindo velocidade relativa à pista de módulo $3\\ \\mathrm{m/s}$. Quanto mede a altura da pista em metros?",
+  "alts": [
+   "$3/8$",
+   "$5/16$",
+   "$7/8$",
+   "$7/20$",
+   "$27/32$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "efomm22-f40",
+  "prova": "EFOMM",
+  "ano": "2022",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 40,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/efomm-2022/efomm22-f40.png",
+  "st": "Uma tira elástica possui comprimento natural de $10\\ \\mathrm{cm}$ e constante elástica de $200\\ \\mathrm{N/m}$. Essa tira é esticada e presa pelas extremidades aos pontos fixos A e B, distantes $20\\ \\mathrm{cm}$ entre si. Uma pequena esfera com $10\\ \\mathrm{g}$ de massa e dimensões desprezíveis é colocada no ponto médio da tira, que é puxada por $5\\ \\mathrm{cm}$ na direção transversal à do segmento $\\overline{AB}$. A figura abaixo ilustra cada etapa da situação descrita.\n\n{{fig}}\n\nAo ser solta, a esfera é arremessada exatamente na vertical pela tira, e o contato entre ambas é perdido assim que a última atinge novamente seu formato horizontal. Que distância vertical, medida em metros, a esfera percorre desde o ponto mais baixo até o ponto mais alto? Despreze o atrito com o ar e considere $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "2,5",
+   "$50-20\\sqrt{5}$",
+   "$60-20\\sqrt{5}$",
+   "$60-40\\sqrt{5}$",
+   "$90-40\\sqrt{5}$"
+  ],
+  "g": 1
+ }
+]
