@@ -1,0 +1,419 @@
+[
+ {
+  "id": "ita27-f13",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "As interações fundamentais da natureza podem ser interpretadas como sendo mediadas pela troca de partículas. A interação eletromagnética, por exemplo, é mediada pelo fóton, a interação fraca pelos bósons $W^\\pm$ e $Z^0$ e a interação forte por glúons. Dentro do núcleo, prótons e nêutrons interagem via interação forte que, de forma efetiva para esse tipo de sistema, é modelada pela troca de mésons. O píon (ou méson $\\pi$) é uma partícula que foi experimentalmente identificada em 1947 por um grupo de pesquisadores do qual fazia parte o brasileiro César Lattes. Seja $m$ a massa de um certo méson cujo alcance característico da interação é $r$. Se essa massa está relacionada apenas com a constante de Planck reduzida $\\hbar=h/(2\\pi)$, com a velocidade da luz $c$ e com $r$, determine a expressão para $m$ dimensionalmente compatível com essas grandezas.",
+  "alts": [
+   "$\\dfrac{\\hbar}{cr}$",
+   "$\\dfrac{\\hbar c}{r}$",
+   "$\\dfrac{\\hbar}{cr^2}$",
+   "$\\dfrac{\\hbar c}{r^2}$",
+   "$\\dfrac{\\hbar}{c^2r}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita27-f14",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ita-2027/ita27-f14.png",
+  "st": "Duas esferas homogêneas, em contato entre si, repousam sobre um piso, e a maior também está em contato com um degrau, conforme ilustra a figura ao lado. A esfera menor tem massa $m$ e raio $R$, enquanto a maior tem raio $2R$ e está fixa. O coeficiente de atrito estático entre as esferas e entre a esfera menor e o piso é $\\mu=\\sqrt{2}/8$. Uma força $\\vec F$, de intensidade aumentada gradativamente, é aplicada horizontalmente na esfera menor a uma altura $3R/2$. Assinale a alternativa que corresponde à máxima intensidade da força $\\vec F$ em que a esfera menor ainda permaneça em repouso.\n\n{{fig}}",
+  "alts": [
+   "$2\\dfrac{\\sqrt{2}}{5}mg$",
+   "$4\\sqrt{2}\\,mg$",
+   "$\\dfrac{\\sqrt{18}}{19}mg$",
+   "$10\\dfrac{\\sqrt{2}}{19}mg$",
+   "$5\\dfrac{\\sqrt{2}}{9}mg$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita27-f15",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ita-2027/ita27-f15.png",
+  "st": "Em um treino de beisebol, uma bola é lançada por um arremessador com uma velocidade horizontal de $36\\ \\mathrm{km/h}$, a uma altura de $175\\ \\mathrm{cm}$ do solo. Após percorrer uma distância horizontal de $5\\ \\mathrm{m}$, ela é atingida pelo rebatedor e passa a ter, instantaneamente, uma velocidade de $45\\ \\mathrm{km/h}$, formando um ângulo de $30^\\circ$ com a horizontal. Ela realiza sua trajetória até ser pega em movimento descendente por um defensor a uma altura de $175\\ \\mathrm{cm}$ acima do solo.\n\nAssinale a alternativa que apresenta os gráficos cinemáticos de posição ($y$) e velocidade vertical ($v_y$) da bola, conforme a descrição acima.\n\n{{fig}}",
+  "alts": [
+   "gráficos (A) da figura",
+   "gráficos (B) da figura",
+   "gráficos (C) da figura",
+   "gráficos (D) da figura",
+   "gráficos (E) da figura"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita27-f16",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ita-2027/ita27-f16.png",
+  "st": "{{fig}}\n\nEm um parque de diversões, uma plataforma horizontal gira em torno de um eixo vertical fixo com velocidade angular constante $\\omega$. Sobre a plataforma, a uma distância $R=2{,}0\\ \\mathrm{m}$ do eixo, encontra-se um pequeno bloco de massa $m$ em repouso em relação à plataforma. O coeficiente de atrito estático entre o bloco e a plataforma é $\\mu_e=0{,}40$. Um pêndulo simples, de comprimento $\\ell=1{,}0\\ \\mathrm{m}$, está pendurado em um suporte fixo à plataforma, também a uma distância $R$ do eixo e permanece em equilíbrio em relação à plataforma.\n\nConsiderando $g=10\\ \\mathrm{m/s^2}$ e que $\\omega$ é aumentada lentamente a partir do repouso, analise as seguintes afirmativas:\n\nI. O bloco começa a deslizar quando $\\omega=\\sqrt{2}\\ \\mathrm{rad/s}$.\n\nII. No referencial da plataforma, o pêndulo está em equilíbrio sob a ação do peso, da tração e da força centrífuga, fazendo um ângulo $\\alpha$ com a vertical tal que $\\mathrm{tg}\\,\\alpha=\\omega^2R/g$.\n\nIII. No referencial do solo, a resultante entre a tração e o peso é não nula, dirigida horizontalmente para o eixo de rotação, fornecendo a força centrípeta da massa pendular.\n\nIV. Quando $\\omega=1{,}0\\ \\mathrm{rad/s}$, o bloco ainda está em repouso em relação à plataforma, e o ângulo do pêndulo com a vertical é tal que $\\mathrm{tg}\\,\\alpha=0{,}2$.\n\nEstão corretas apenas as afirmativas",
+  "alts": [
+   "I e II.",
+   "I e III.",
+   "II e III.",
+   "I, II e III.",
+   "I, II, III e IV."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita27-f17",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Energia Potencial"
+  ],
+  "fig": null,
+  "st": "Na missão Artemis II, a espaçonave Orion realiza uma trajetória de ida à Lua. Em um modelo simplificado, após uma manobra de injeção translunar, a nave parte de uma órbita baixa em torno da Terra com velocidade $v_0$, dirigida exatamente ao longo da reta Terra–Lua. A distância entre os centros da Terra e da Lua é igual a $D$, e a massa da Lua é aproximadamente 81 vezes menor que a massa $M$ da Terra. Assuma o raio da Terra dado por $R$ e despreze tanto efeitos devido ao movimento da Terra e da Lua, bem como a altura orbital da nave antes da injeção translunar. Assinale a alternativa que corresponde ao valor de velocidade $v_0$ acima da qual a nave consegue chegar à Lua.",
+  "alts": [
+   "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}-\\dfrac{10}{9D}\\right)+\\dfrac{1}{81}\\left(\\dfrac{1}{D+R}+\\dfrac{10}{D}\\right)\\right]}$",
+   "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}+\\dfrac{10}{9D}\\right)+\\dfrac{1}{81}\\left(\\dfrac{1}{D-R}-\\dfrac{10}{D}\\right)\\right]}$",
+   "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}-\\dfrac{10}{9D}\\right)+\\dfrac{1}{81}\\left(\\dfrac{1}{D-R}-\\dfrac{10}{D}\\right)\\right]}$",
+   "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}-\\dfrac{10}{9D}\\right)-\\dfrac{1}{81}\\left(\\dfrac{1}{D-R}-\\dfrac{10}{D}\\right)\\right]}$",
+   "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}+\\dfrac{10}{9D}\\right)-\\dfrac{1}{81}\\left(\\dfrac{1}{D+R}-\\dfrac{10}{D}\\right)\\right]}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita27-f18",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": "figuras/ita-2027/ita27-f18.png",
+  "st": "Um aro circular fino, de raio $R$ e massa desprezível, gira em torno de seu eixo vertical com uma velocidade angular constante $\\Omega$. Uma pequena miçanga, de massa $m$ e dimensões desprezíveis, está inserida no aro, podendo deslizar sem atrito ao longo de sua circunferência, como pode ser visto na figura abaixo. A aceleração da gravidade local é constante e vale $g$. Assinale a alternativa que apresenta o maior intervalo de velocidade angular $\\Omega$ em que há sempre equilíbrio estável da miçanga em um ângulo $\\theta_0>0^\\circ$, quando considerado um observador que gira junto com o aro.\n\n{{fig}}",
+  "alts": [
+   "$\\Omega\\in\\left]\\sqrt{g/R},+\\infty\\right[$",
+   "$\\Omega\\in\\left]\\sqrt{2g/R},+\\infty\\right[$",
+   "$\\Omega\\in\\left]0,\\sqrt{g/R}\\right[$",
+   "$\\Omega\\in\\left]0,\\sqrt{2g/R}\\right[$",
+   "$\\Omega\\in\\left]0,+\\infty\\right[$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita27-f19",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Calorimetria|Stefan-Boltzmann",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Em 1775, o oficial de artilharia britânico Sir Robert Barker relatou um engenhoso processo de fabricação de gelo utilizado pelos sábios indianos. De acordo com seu relato, esse processo consistia em deixar ao relento, em noites frias, limpas e sem vento, finas camadas de água contidas em vasos abertos, porosos, de barro, colocados sobre palha seca. Ao fim da noite, o conteúdo dos vasos estava completamente congelado. Supondo que a camada de água tinha por volta de $1\\ \\mathrm{cm}$ e que não ocorreu sublimação, assinale a alternativa que corresponde à melhor estimativa do tempo de congelamento em horas a partir do instante em que a água atinge $0\\ {}^\\circ\\mathrm{C}$.",
+  "alts": [
+   "1 hora.",
+   "2 horas.",
+   "3 horas.",
+   "4 horas.",
+   "5 horas."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita27-f20",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": "figuras/ita-2027/ita27-f20.png",
+  "st": "Uma explosão controlada ocorre no solo a $30\\ \\mathrm{m}$ de um prédio de altura $H=40\\ \\mathrm{m}$ sobre o qual se encontra um engenheiro que mede o intervalo de tempo $\\Delta t$ desde a detecção da luz da explosão até a detecção sonora, usando um aparato especial que ele mesmo desenvolveu. Considere $c_0$ a velocidade do som a $T_0=273{,}15\\ \\mathrm{K}$, $T_1$ a temperatura do ar desde o solo até a altura $h$ e $T_2$ a temperatura do ar desde essa mesma altura até o topo do prédio. Ambas temperaturas são expressas em Kelvin e $T_2>T_1>T_0$. Assinale a alternativa que corresponde à fórmula que fornece a altura de inversão térmica $h$. Use a aproximação $\\mathrm{sen}(\\theta+\\Delta\\theta)\\approx\\mathrm{sen}(\\theta)$ para $\\Delta\\theta\\ll\\theta$.\n\n{{fig}}",
+  "alts": [
+   "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(1{,}25\\,c_0\\Delta t-H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}-\\sqrt{T_1}}\\right)$",
+   "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(1{,}25\\,c_0\\Delta t-H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}+\\sqrt{T_1}}\\right)$",
+   "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(0{,}8\\,c_0\\Delta t-H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}+\\sqrt{T_1}}\\right)$",
+   "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(0{,}8\\,c_0\\Delta t-H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}-\\sqrt{T_1}}\\right)$",
+   "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(1{,}25\\,c_0\\Delta t+H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}-\\sqrt{T_1}}\\right)$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita27-f21",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Refração, Dioptros e Prismas|Lâminas de Faces Paralelas"
+  ],
+  "fig": "figuras/ita-2027/ita27-f21.png",
+  "st": "Considere uma placa plana e paralela, imersa no ar, de espessura $d$, constituída por um material incomum, denominado de metamaterial ideal, cuja permissividade e permeabilidade relativas valem $\\varepsilon_r=\\mu_r=-1$. Um ponto luminoso $S$ está situado sobre o eixo principal, a uma distância $3d/4$ da face esquerda da placa. Sabe-se que, nas condições do problema, não ocorre reflexão nas interfaces ar–material.\n\nAssinale a alternativa que representa corretamente os trajetos de três raios emitidos por $S$: um raio axial e dois raios oblíquos simétricos.\n\n{{fig}}",
+  "alts": [
+   "trajetos (A) da figura",
+   "trajetos (B) da figura",
+   "trajetos (C) da figura",
+   "trajetos (D) da figura",
+   "trajetos (E) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita27-f22",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Ondas 2|Interferência Película Transmitida"
+  ],
+  "fig": [
+   "figuras/ita-2027/ita27-f22-1.png",
+   "figuras/ita-2027/ita27-f22-2.png"
+  ],
+  "st": "Um interferômetro de Fabry–Perot é constituído por dois espelhos paralelos semitransparentes, com refletividade constante $R$, separados por uma distância variável $d$, entre os quais a luz sofre múltiplas reflexões. A luz transmitida pelo sistema resulta da superposição de várias contribuições sucessivas. O comportamento do interferômetro em incidência normal foi analisado em dois experimentos (I) e (II). No experimento (I), considerado como referência, a cavidade está preenchida por ar e é iluminada por luz monocromática de comprimento de onda no vácuo $\\lambda$. O gráfico mostra a transmissão em função de $d/\\lambda$.\n\n{{fig}}\n\nNo experimento (II), os espelhos permanecem os mesmos, mas a cavidade é totalmente preenchida por um líquido de índice de refração $n=\\dfrac{3}{2}$, e a luz incidente passa a ter comprimento de onda no vácuo $\\lambda'=\\dfrac{3}{4}\\lambda$. Despreze a absorção e a dispersão e assuma que a refletividade dos espelhos não se altera.\n\nAssinale a alternativa que melhor representa a nova curva de transmissão do experimento (II) no mesmo intervalo do eixo horizontal.\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita27-f23",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2027/ita27-f23.png",
+  "st": "Duas pequenas esferas metálicas puntiformes idênticas, cada uma de massa $m$ e carga elétrica positiva $Q$, estão presas às extremidades de duas barras isolantes finas de mesmo comprimento $\\ell$ e massas desprezíveis, fixadas em um mesmo ponto. As esferas podem mover-se em um mesmo plano vertical fixo. O sistema é colocado em uma região onde atua um campo elétrico uniforme vertical $\\vec E=-E\\hat y$, como mostra a figura.\n\n{{fig}}\n\nInicialmente, as esferas são mantidas em repouso em uma configuração simétrica tal que o ângulo entre os fios é $\\beta$. Em seguida, elas são liberadas. Despreze a resistência do ar e assinale a alternativa que corresponde à expressão do campo elétrico $E$ para que, durante o movimento, o ângulo entre os fios atinja um valor mínimo igual a $2\\alpha$.",
+  "alts": [
+   "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}-\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos\\alpha-\\cos(\\beta/2)}-\\dfrac{mg}{Q}$",
+   "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}-\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos\\alpha-\\cos(\\beta/2)}+\\dfrac{mg}{Q}$",
+   "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}-\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos(\\beta/2)-\\cos\\alpha}-\\dfrac{mg}{Q}$",
+   "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}-\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos(\\beta/2)-\\cos\\alpha}+\\dfrac{mg}{Q}$",
+   "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}+\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos(\\beta/2)-\\cos\\alpha}+\\dfrac{mg}{Q}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita27-f24",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": "figuras/ita-2027/ita27-f24.png",
+  "st": "Ao contrário do que se poderia imaginar, a massa de um nuclídeo não é simplesmente a soma das massas dos núcleons (prótons de massa $m_p$ ou nêutrons de massa $m_n$) que o constituem. Na realidade, a massa de um dado nuclídeo, $M_{nuc}$, é menor do que $M=Zm_p+Nm_n$ por uma quantidade $\\Delta M=M-M_{nuc}$, em que $Z$ é o número de prótons, $N=A-Z$ é o número de nêutrons e $A$ é o número total de núcleons do sistema. Essa diferença é diretamente responsável por manter os núcleons ligados no núcleo, já que está relacionada com a energia de ligação, denotada por $B(A,Z)$. A energia de ligação por núcleon cresce rapidamente com o número de massa, atingindo os valores mais altos para o ${}^{56}\\mathrm{Fe}$ e o ${}^{62}\\mathrm{Ni}$ e, em seguida, diminui lentamente para os nuclídeos mais massivos, conforme ilustra, aproximadamente, a figura a seguir.\n\n{{fig}}\n\nConsidere a fissão de um núcleo, de número de massa $A_0=180$, em dois outros, cujos números de massa são $A_1=A_0/2$ e $A_2=A_1$. Assinale a alternativa que corresponde ao valor mais próximo da energia associada à diminuição da massa do sistema durante a reação.",
+  "alts": [
+   "2 MeV",
+   "50 MeV",
+   "110 MeV",
+   "220 MeV",
+   "1540 MeV"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita27-d01",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Estática dos sólidos|Tipos de Equilíbrio",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2027/ita27-d01.png",
+  "st": "Em um laboratório de engenharia de materiais, um aparato similar a um pêndulo invertido é utilizado para ensaiar a rigidez torcional de corpos de prova poliméricos cilíndricos. O sistema consiste em uma haste rígida e homogênea de massa $M$ e comprimento $L$, firmemente acoplada em sua extremidade inferior ao centro do corpo de prova polimérico, o qual permanece fixo em seus mancais e atua como uma mola torcional. Quando a haste sofre uma deflexão angular $\\theta$ em relação à vertical, o material polimérico torce e exerce um torque restaurador de natureza elástica $\\tau_e=-k\\theta$, em que $k$ é a constante de rigidez torcional efetiva do corpo de prova. Durante o ensaio contínuo, a haste é inicialmente posicionada na vertical ($\\theta=0$), e uma câmara térmica no entorno do polímero eleva lentamente sua temperatura. Sabe-se que, ao se aproximar da transição vítrea, a rigidez $k$ do polímero diminui gradativamente. Sabendo que a aceleração da gravidade local é $g$, responda aos itens a seguir.\n\n{{fig}}\n\na) Determine a rigidez torcional crítica $k_c$ do polímero em função de $M$, $g$ e $L$, sabendo que a posição $\\theta=0$ deixa de ser um ponto de equilíbrio estável para $k<k_c$.\n\nb) Identifique a quantidade e natureza dos pontos de equilíbrio do sistema (estável e/ou instável) de acordo com os possíveis valores de $k/k_c>0$ no intervalo $-\\pi/2<\\theta<\\pi/2$.\n\nc) Tomando o mancal inferior como referência zero de altura para a energia gravitacional, esboce os possíveis gráficos representativos da energia potencial total do sistema ($U_{total}$) em função do ângulo $\\theta$, no intervalo $-\\pi/2<\\theta<\\pi/2$, de acordo com as situações identificadas no item b.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d02",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Considere um lançamento oblíquo de uma massa $m$, partindo da origem do plano $xy$, em que a velocidade inicial $V$ faz um ângulo de $30^\\circ$ com a horizontal perfeitamente lisa. Sabendo que o coeficiente de restituição entre a massa $m$ e o solo é $0{,}7$, determine\n\na) a altura máxima após $n$ choques;\n\nb) o intervalo de tempo para que a massa $m$ atinja o mínimo da sua energia.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d03",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/ita-2027/ita27-d03.png",
+  "st": "Um objeto de massa $m$ encontra-se inicialmente em repouso (em $x=0$), na extremidade de um carrossel de raio $R$ e altura $z=h$ com relação ao solo. O coeficiente de atrito estático entre a massa e o carrossel é $\\mu_e$, e o coeficiente de atrito cinético entre a massa e o solo é $\\mu_c$. O carrossel começa a girar com uma aceleração angular constante $\\alpha$ em um instante $t=0$. Determine\n\n{{fig}}\n\na) a distância entre ponto de contato da massa $m$ com o solo e a origem do sistema de coordenadas;\n\nb) o instante no qual a massa para, considerando que ela não quica ao chegar ao solo, mas realiza um deslizamento.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d04",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um cilindro vertical, de seção transversal de área $A$ e com paredes isolantes (adiabáticas), contém $n$ mols de um gás ideal monoatômico. O cilindro é fechado na parte superior por um pistão de espessura desprezível de massa $m$, também isolante térmico, que pode deslizar verticalmente sem atrito. Inicialmente, há um recipiente de massa desprezível contendo uma quantidade de grãos de areia, que totaliza uma massa $M$ em repouso sobre o pistão. O sistema está em equilíbrio térmico e mecânico, com o pistão a uma altura $h_i$ em relação à base do cilindro. Considerando que a aceleração da gravidade local é $g$, que a constante universal dos gases é igual a $R$ e que há vácuo acima do pistão, faça o que se pede.\n\na) Em um dado instante, os grãos de areia são retirados lentamente em um processo quase estático. Determine a altura $h_f$ do pistão no estado final, quando não há mais areia, em função de $m$, $M$ e $h_i$.\n\nb) Considere uma nova situação em que toda a quantidade de areia é completamente retirada instantaneamente. Determine a equação que relaciona a altura máxima $h_{max}$ atingida pelo pistão e $m$, $M$ e $h_i$.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d05",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Esférico",
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ita-2027/ita27-d05.png",
+  "st": "Duas fontes de luz pontuais, coerentes e de comprimento de onda $\\lambda$, são colocadas a uma distância horizontal $p$ do vértice de uma interface transparente côncava, de raio $R$. Essa interface separa o meio de índice de refração $n_1$, onde estão as fontes, do meio de índice de refração $n_2$, onde se encontra uma tela a uma distância $D$ da interface. Considere que $\\lambda\\ll p\\ll D$ e $n_2>n_1$, conforme mostra a figura. As fontes de luz estão localizadas a uma distância $h$ do eixo de simetria da interface, em semiplanos diametralmente opostos.\n\nConsiderando a aproximação paraxial para esse sistema óptico, responda aos itens a seguir, utilizando apenas os parâmetros mencionados no enunciado.\n\n{{fig}}\n\na) Determine a expressão da posição horizontal $p'$ da imagem das fontes pontuais com relação à interface e determine as posições verticais da imagem das fontes pontuais em função de $n_1$, $n_2$, $R$ e $p$.\n\nb) Determine a distância entre o ponto luminoso central e a primeira franja luminosa do padrão de interferência projetado na tela quando $R\\to\\infty$.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d06",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Capacitores|Carga Armazenada",
+   "Capacitores|Cálculo Capacitância",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2027/ita27-d06.png",
+  "st": "Considere o circuito da figura abaixo, o qual está ligado por dois fios idênticos e condutores, suspensos numa placa não condutora rígida e fixa no espaço, a duas placas planas paralelas metálicas, neutras, de área $A$ ($A=a^2$) e capacitância $C$ igual à do capacitor do circuito. As placas paralelas estão a uma distância $d$ ($d\\ll a$) uma da outra na situação inicial de equilíbrio e estão ligadas entre si por uma mola ideal não condutora que está no seu comprimento natural. Inicialmente, as chaves $S_1$ e $S_2$ estão abertas. No instante $t_1$, a chave $S_1$ é fechada, e o capacitor carrega alimentado por uma fonte com diferença de potencial $\\varepsilon$. Depois de o capacitor estar completamente carregado, no instante $t_2$, a chave $S_1$ é aberta, e a chave $S_2$ é fechada. Em um instante $t_3>t_2$, o sistema se encontra no ponto de equilíbrio, e a tensão medida pelo voltímetro é um quarto daquela em $t_2$. Considere que as placas condutoras permanecem paralelas em todas as situações. Para o instante $t_3$, obtenha\n\n{{fig}}\n\na) a carga livre que fluiu do capacitor para as placas condutoras;\n\nb) a deformação da mola;\n\nc) a constante elástica da mola.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d07",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2027/ita27-d07.png",
+  "st": "Um estudante de engenharia deseja montar um sistema para monitorar, com a máxima precisão, a deformação mecânica de uma viga metálica, minimizando o efeito térmico, por meio de dispositivos resistivos $R_i$ (com $i=1,\\ldots,4$) fixados na viga e ligados em uma ponte de Wheatstone não equilibrada e alimentada por uma fonte ideal de tensão constante $V_s$. Cada dispositivo utilizado pode ser um resistor de resistência $R_0$ constante ou um extensômetro de resistência nominal $R_0$, fator $G$ de calibração e coeficiente térmico linear $\\alpha$. Para pequenas variações, a resistência de um extensômetro varia segundo $\\dfrac{\\Delta R}{R_0}=G\\varepsilon+\\alpha\\,\\Delta T$, em que $\\varepsilon$ é a deformação mecânica, com $\\varepsilon>0$ para tração e $\\varepsilon<0$ para compressão, e $\\Delta T$ é a variação de temperatura. A saída da ponte é definida por $V_o=V_D-V_B$, medida por um voltímetro ideal, conforme ilustra a figura. Considere sempre o regime linear de pequenas variações, de modo que termos quadráticos e produtos entre pequenas correções possam ser desprezados, tais como $(\\alpha\\Delta T)^2$, $\\varepsilon^2$ e $\\varepsilon\\alpha\\Delta T$ e que, se $|x|\\ll1$, podemos aproximar $(1+x)^{-1}\\approx1-x$. Responda aos itens abaixo.\n\n{{fig}}\n\na) Considerando que o estudante utilizou apenas um extensômetro, enquanto os outros três braços da ponte são resistores de resistência $R_0$ constante, obtenha o módulo da tensão de saída $V_o$ da ponte, em função de $\\varepsilon$ e $\\Delta T$.\n\nb) Suponha agora que o estudante deseja medir $\\varepsilon$ com máxima precisão. Considerando que todo o sistema está na mesma temperatura e que, na viga metálica, há pontos de compressão e tração de mesma intensidade, indique em que tipo de ponto (tração ou compressão) cada dispositivo deve ser afixado, apontando se ele deve ser extensômetro ou resistor de resistência constante $R_0$.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d08",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ita-2027/ita27-d08.png",
+  "st": "Em um determinado experimento inspirado no funcionamento de um espectrômetro de massa, partículas carregadas são inicialmente aceleradas, a partir do repouso, por uma diferença de potencial $V>0$. Em seguida, elas penetram, no vácuo, em uma região onde somente um campo magnético uniforme $\\vec B$ atua. Uma partícula de massa $m$ e carga $q>0$ entra nessa região pelo ponto 1, com velocidade $\\vec\\upsilon$, formando um ângulo $\\theta$ com a direção do campo magnético, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nObserva-se que, durante a trajetória, a partícula volta a passar pela mesma linha de campo na qual o movimento teve início. Em um desses retornos, ela passa pelo ponto 2, situado a uma distância $L$ do ponto 1. Desprezando efeitos relativísticos, determine\n\na) o módulo da velocidade da partícula ao penetrar na região de campo magnético;\n\nb) o tipo de movimento realizado pela partícula no interior da região de campo magnético, justificando sua resposta;\n\nc) a condição que $\\cos\\theta$ deve satisfazer para que a partícula passe pelo ponto 2. Expresse sua resposta em função dos dados do problema.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d09",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Ondas 1|Equação da Onda",
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": null,
+  "st": "Considere duas ondas eletromagnéticas coerentes entre si que se propagam no vácuo ao longo do eixo $x$. A superposição dos campos elétricos dessas ondas, ambos paralelos ao eixo $z$, é dada pelo seguinte campo elétrico resultante:\n\n$$\\vec E=E_0\\left[\\cos\\big(k(x+d)-\\omega t\\big)+\\cos(kx-\\omega t)\\right]\\hat z,$$\n\nem que $k$ é o número de onda, e $\\omega$ é a frequência angular. $E_0$ e $d$ são constantes positivas. Assuma distâncias $d$ que satisfazem a relação $kd=n\\pi$ para $n=0,1,2,\\cdots$. Responda aos itens a seguir.\n\na) Mostre que $\\vec E$ pode ser reescrito como uma onda que se propaga no sentido $x>0$, com amplitude expressa apenas em função de $E_0$ e $n$.\n\nb) Indique a relação entre $n$ e o tipo de interferência gerada por essa superposição.\n\nc) Determine o campo magnético $\\vec B$ resultante dessa superposição, indicando sua orientação, considerando que possui amplitude de módulo $B_0$.",
+  "gab": null
+ },
+ {
+  "id": "ita27-d10",
+  "prova": "ITA",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Efeito Compton",
+   "Relatividade Restrita|Doppler Relativístico"
+  ],
+  "fig": null,
+  "st": "Em um determinado referencial inercial, um elétron em repouso interage com um fóton de frequência $\\nu$. Sabendo que essa colisão é elástica e que o fóton é desviado de um ângulo $\\theta$ em relação à sua trajetória original, faça o que se pede.\n\na) Deduza a expressão para a frequência $\\nu'$ do fóton espalhado em função de $\\nu$, de $\\theta$, da massa do elétron ($m_e$), da constante de Planck ($h$) e da velocidade da luz ($c$).\n\nb) Considere agora um observador O que se move com velocidade constante na mesma direção do fóton espalhado. Obtenha a velocidade $V$ que o observador O deva ter para que a frequência do fóton espalhado nesse referencial seja a mesma frequência original $\\nu$.",
+  "gab": null
+ }
+]

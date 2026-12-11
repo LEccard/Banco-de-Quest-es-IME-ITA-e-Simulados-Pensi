@@ -1,0 +1,481 @@
+[
+ {
+  "id": "ime27-f16",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "MHS|MHS Genérico"
+  ],
+  "fig": null,
+  "st": "A posição $(x,y)$ e a velocidade $(v_x,v_y)$ do movimento de uma partícula no plano respeita as equações a seguir, onde $t$ representa o instante de tempo:\n\n$$x(t)=9\\,v_y(t)$$\n$$y(t)=-4\\,v_x(t)$$\n\nAdmitindo todos os dados em unidades SI, pode-se concluir que a trajetória da partícula é uma curva fechada e que o tempo para percorrê-la uma vez é:",
+  "alts": [
+   "$\\dfrac{1}{6}\\pi$",
+   "$\\dfrac{1}{3}\\pi$",
+   "$3\\pi$",
+   "$6\\pi$",
+   "$12\\pi$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime27-f17",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Gravitação Universal|Energia Potencial",
+   "Gravitação Universal|Primeira Lei de Kepler"
+  ],
+  "fig": "figuras/ime-2027/ime27-f17.png",
+  "st": "Cientistas estudaram a órbita de um planeta distante $P$ em torno de uma estrela $S$ e concluíram que a razão entre as distâncias de $S$ ao apoastro e de $S$ ao periastro de $P$ é de $9/4$.\n\nPortanto, o valor que mais se aproxima da razão entre as energias potenciais gravitacionais de $P$ no apoastro e no ponto $B$ da órbita, mostrado na figura, é:\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{5}{7}$",
+   "$\\dfrac{5}{18}$",
+   "$\\dfrac{13}{18}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{4}{7}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime27-f18",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Cinemática escalar|Transmissão de Movimento"
+  ],
+  "fig": "figuras/ime-2027/ime27-f18.png",
+  "st": "{{fig}}\n\nConforme mostra a figura, duas roldanas em forma de anel, inicialmente em repouso, estão engrenadas e, ao iniciarem seus movimentos, cada fio é enrolado ou desenrolado à mesma velocidade escalar dos pontos do perímetro de sua respectiva roldana. Nas extremidades dos fios, existem partículas carregadas penduradas na vertical, ambas sujeitas a um campo elétrico gerado por um plano horizontal infinito uniformemente carregado, com um pequeno furo o suficiente para um dos fios passar.\n\n**Dados:**\n\n- massas das roldanas: $m$ e $2m$;\n- o raio de uma roldana é o dobro do raio da outra;\n- módulo do campo elétrico vertical: $E$;\n- cargas das partículas eletrizadas: $-Q$ e $+3Q$.\n\n**Observações:**\n\n- as massas das partículas são desprezíveis;\n- as massas das roldanas estão uniformemente distribuídas;\n- as roldanas estão sustentadas por hastes presas ao teto nos respectivos centros;\n- as roldanas giram sempre em torno de seus centros e sem atrito;\n- o segmento que liga os dois centros das roldanas é paralelo ao plano carregado.\n\nAo ser iniciado o movimento das roldanas, pelo princípio da conservação da energia, a aceleração do fio que sustenta a carga positiva é:",
+  "alts": [
+   "$\\dfrac{2EQ}{7m}$",
+   "$\\dfrac{4EQ}{3m}$",
+   "$\\dfrac{8EQ}{7m}$",
+   "$\\dfrac{8EQ}{3m}$",
+   "$\\dfrac{2EQ}{3m}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime27-f19",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Relatividade Restrita|Doppler Relativístico",
+   "Relatividade Restrita|Composição de Velocidades"
+  ],
+  "fig": "figuras/ime-2027/ime27-f19.png",
+  "st": "{{fig}}\n\nA figura mostra a transformação de Lorentz para diversas velocidades ($0{,}3\\,c$ a $0{,}9\\,c$) de um referencial em movimento em relação a um referencial inercial. Essa transformação é usada para calcular a velocidade relativa (eixo vertical) de um outro objeto se movimentando no mesmo sentido do referencial que está em alta velocidade ($0{,}3\\,c$ a $0{,}9\\,c$). O eixo horizontal exibe uma escala de velocidade em relação ao referencial inercial e o eixo vertical informa a velocidade relativa entre objeto e o referencial em movimento.\n\nUma nave X e uma nave Y viajam, nos mesmos sentido e direção. A nave X se aproxima de uma fonte de luz parada em relação a um referencial inercial, enquanto que a nave Y se afasta da fonte. Ambas as naves portanto percebem comprimentos de onda diferentes daquele emitido pela fonte.\n\n**Dados:**\n\n- comprimento de onda emitido pela fonte parada no referencial inercial: $\\lambda$;\n- comprimento de onda percebido pela nave X: $\\lambda/2$;\n- comprimento de onda percebido pela nave Y: $3\\lambda$;\n- velocidade da luz: $c$.\n\n**Observação:**\n\n- a fonte e as naves estão sempre colineares.\n\nCom as informações descritas, conclui-se que o módulo da velocidade relativa entre as naves é de aproximadamente:",
+  "alts": [
+   "$0{,}20\\,c$",
+   "$0{,}15\\,c$",
+   "$0{,}75\\,c$",
+   "$0{,}92\\,c$",
+   "$0{,}39\\,c$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime27-f20",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/ime-2027/ime27-f20.png",
+  "st": "{{fig}}\n\nSeja o arranjo tridimensional de cascas esféricas da figura acima, totalmente em repouso e geometricamente simétrico, composto da seguinte forma:\n\n**Dados:**\n\n- na origem, dentro de uma cavidade de vácuo, encontra-se uma partícula de carga $-Q$;\n- na região $a\\le r<2a$, há uma camada metálica condutora inicialmente descarregada;\n- em $r=2a$, há uma casca muito fina de material não condutor uniformemente carregada com carga $+q$;\n- na região $2a<r<3a$, há outra cavidade de vácuo;\n- na região $3a\\le r<4a$, há outra camada metálica condutora inicialmente descarregada;\n- em $r=4a$, há outra casca muito fina de material não condutor uniformemente carregada com carga $+q$.\n\nApós o estabelecimento do equilíbrio eletrostático nas camadas condutoras, a carga superficial total induzida em $r=3a$ é:",
+  "alts": [
+   "$-Q+2q$",
+   "$-q$",
+   "$+Q-2q$",
+   "$+Q$",
+   "$+Q-q$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime27-f21",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ime-2027/ime27-f21.png",
+  "st": "{{fig}}\n\nA figura mostra duas polias acopladas por meio de uma plataforma. As juntas estão localizadas em pontos equivalentes das polias, de forma que a plataforma esteja sempre na horizontal. Um bloco de massa $m$ é colocado sobre a plataforma.\n\n**Dados:**\n\n- distância entre o centro de uma polia e sua junta de acoplamento: $R=\\dfrac{3}{4}\\sqrt{0{,}44}\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- coeficiente de atrito estático entre o bloco e a plataforma: $\\sqrt{0{,}44}$;\n- o máximo de $a\\cdot\\cos(\\theta)+b\\cdot\\mathrm{sen}(\\theta)$ é $\\sqrt{a^2+b^2}$.\n\nO valor máximo da rotação $\\omega$ das polias para que o bloco não deslize na direção horizontal sobre a plataforma, em rad/s, é:",
+  "alts": [
+   "$\\dfrac{15}{4}$",
+   "$\\dfrac{10}{3}$",
+   "$2\\sqrt{3}$",
+   "$3\\sqrt{5}$",
+   "$2\\sqrt{5}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime27-f22",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2027/ime27-f22.png",
+  "st": "{{fig}}\n\nNa ilustração acima, três forças são aplicadas a uma viga horizontal estável de peso desprezível. Supondo $F_B$ e $F_A$ como sendo as reações nos apoios B e A, respectivamente, o equilíbrio da viga resulta que a razão entre os módulos de $F_B$ e $F_A$ é aproximadamente:",
+  "alts": [
+   "3,50",
+   "0,29",
+   "2,10",
+   "1,83",
+   "2,50"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime27-f23",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/ime-2027/ime27-f23.png",
+  "st": "{{fig}}\n\nDuas máquinas térmicas, ambas operando em ciclos de Carnot, são acopladas em série. A primeira máquina recebe calor de um reservatório térmico que se encontra a uma temperatura $T_1$, produz certa quantidade de trabalho e rejeita calor para um reservatório térmico intermediário de temperatura $T_2$ desconhecida. Por sua vez, este reservatório cede calor para a segunda máquina que também produz trabalho e cede energia para um terceiro reservatório térmico cuja temperatura é $T_3$.\n\nO trabalho disponibilizado pela segunda máquina é 40% daquele associado ao primeiro ciclo. Já o calor que alimenta a segunda máquina é igual a 80% da energia rejeitada pelo primeiro ciclo para a fonte intermediária.\n\n**Dados:**\n\n- Temperatura $T_1$: $900\\ \\mathrm{K}$;\n- Temperatura $T_3$: $300\\ \\mathrm{K}$.\n\nA partir do contexto acima, a soma numérica dos rendimentos das duas máquinas é igual a:",
+  "alts": [
+   "$\\dfrac{12}{45}$",
+   "$\\dfrac{15}{45}$",
+   "$\\dfrac{38}{45}$",
+   "$\\dfrac{40}{45}$",
+   "$\\dfrac{43}{45}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime27-f24",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2027/ime27-f24.png",
+  "st": "{{fig}}\n\nUm soldado lança uma granada a uma velocidade inicial de $10\\sqrt{2}\\ \\mathrm{m/s}$, por uma direção que perfaz um ângulo de $45^\\circ$ com o solo. Antes de atingir o solo, a granada explode, dividindo-se em dois fragmentos de $2/3$ e $1/3$ de sua massa inicial. Após a explosão, o fragmento mais leve se projeta à direita e o mais pesado à esquerda, conforme a figura. Exatamente após $1{,}9\\ \\mathrm{s}$ do lançamento da granada, o fragmento mais pesado atinge um pequeno buraco de $5\\ \\mathrm{cm}$ de profundidade no solo.\n\n**Dado:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\nNo instante em que o fragmento mais pesado atinge o solo, a distância vertical, em cm, do fragmento mais leve até o solo é:",
+  "alts": [
+   "5",
+   "95",
+   "295",
+   "145",
+   "195"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime27-f25",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Simetria"
+  ],
+  "fig": "figuras/ime-2027/ime27-f25.png",
+  "st": "Duas malhas resistivas são construídas conforme a figura.\n\n{{fig}}\n\n**Dica:**\n\n- $R=R/2+R/2$.\n\nA razão entre as correntes $I_1$ e $I_2$ é um número real pertencente ao intervalo:",
+  "alts": [
+   "$(0\\,,\\,1/2)$",
+   "$(1/2\\,,\\,1)$",
+   "$(1\\,,\\,3/2)$",
+   "$(3/2\\,,\\,2)$",
+   "$(2\\,,\\,5/2)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime27-f26",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/ime-2027/ime27-f26.png",
+  "st": "{{fig}}\n\nUma corda perfeitamente flexível e inextensível está com suas extremidades presas a dois pontos, separados pela distância $2L$, no teto horizontal de uma sala. A curva feita pela corda é conhecida na estática como catenária, sendo dada por:\n\n$$y(x)=\\left(e^{x/b}+e^{-x/b}\\right)\\cdot\\frac{b}{2}$$\n\nonde $b$ é uma constante que depende de dimensões do aparato montado.\n\n**Dados:**\n\n- $-L\\le x\\le +L$;\n- $\\mathrm{tg}\\,\\theta(x)=\\left(e^{x/b}-e^{-x/b}\\right)/2$;\n- densidade linear da corda: constante;\n- comprimento total da corda: $S$;\n- aceleração da gravidade: $g$.\n\n**Dica:**\n\n- obtenha equações de equilíbrio estático na corda como um todo e depois em metade da corda.\n\nO valor local mínimo da velocidade de um pulso ondulatório transversal é:",
+  "alts": [
+   "$\\sqrt{\\dfrac{1}{2}Sg(e^{L/b}-e^{-L/b})}$",
+   "$\\sqrt{Sg(e^{L/b}-e^{-L/b})}$",
+   "$\\dfrac{1}{2}\\sqrt{Sg(e^{L/b}-e^{-L/b})^{-1}}$",
+   "$\\sqrt{Sg(e^{L/b}-e^{-L/b})^{-1}}$",
+   "$\\dfrac{1}{2}\\sqrt{Sg(e^{L/b}-e^{-L/b})}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime27-f27",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletromagnetismo 2|Solenoide",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ime-2027/ime27-f27.png",
+  "st": "{{fig}}\n\nConsidere o projétil mostrado na Figura 1 que consiste de uma pilha e um ímã em cada uma das extremidades, cada um deles fazendo contato com o solenoide. O atirador coloca o projétil completamente no interior do solenoide, começando da extremidade direita e, a partir desse momento, o projétil sai do repouso e acelera para a outra extremidade, conforme mostrado na Figura 2.\n\n**Dados:**\n\n- resistência por espira do solenoide: $0{,}04\\ \\Omega$;\n- os pontos de contato dos ímãs com o solenoide sempre distam 10 espiras;\n- campo magnético produzido pelos ímãs: $1{,}5\\ \\mathrm{T}$;\n- ddp da pilha: $6\\ \\mathrm{V}$;\n- massa do projétil: $10\\ \\mathrm{g}$;\n- comprimento do projétil: $50\\ \\mathrm{mm}$;\n- comprimento do solenoide: $300\\ \\mathrm{mm}$;\n- permeabilidade magnética do meio: $2\\cdot10^{-6}\\ \\mathrm{T\\cdot m/A}$.\n\n**Observação:**\n\n- experimentalmente estima-se que a força à qual o projétil é submetido, em Newtons, é numericamente igual a 45 vezes o produto entre o campo magnético produzido pela circulação da corrente no interior do solenoide e o campo magnético produzido pelo ímã (ambos em Tesla).\n\nDado o contexto, o projétil começa a deixar o solenoide à velocidade, em m/s, de:",
+  "alts": [
+   "4,5",
+   "5,0",
+   "3,0",
+   "3,5",
+   "4,0"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime27-f28",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2027/ime27-f28.png",
+  "st": "{{fig}}\n\nUm certo número de pequenas esferas de uma liga metálica é colocado no interior de três tubos verticais de PVC, conectados em série, inicialmente conforme o desenho da figura. As passagens de A para B e de B para C estão fechadas por membranas resistentes.\n\nNum experimento, o conjunto sofre inversões, onde uma inversão é um giro de $180^\\circ$. Nas primeiras 8 inversões, as esferas percorrem apenas o tubo A. Em seguida, retira-se a membrana entre A e B, e as esferas percorrem os tubos A + B por mais 10 inversões. Por fim, retira-se a membrana entre B e C, e as esferas percorrem os tubos A + B + C por mais 12 inversões.\n\n**Dados:**\n\n- calor específico da liga metálica: $c=150\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Observações:**\n\n- durante uma inversão, considere que as bolinhas permaneçam na mesma posição relativa dentro do tubo e apenas caiam após o fim da inversão;\n- despreze o volume das esferas e a espessura das membranas;\n- para a transformação em calor, considere apenas a totalidade da energia proveniente das quedas das bolinhas.\n\nAo final das 30 inversões, o aumento de temperatura das esferas, em ${}^\\circ\\mathrm{C}$, é:",
+  "alts": [
+   "2,5",
+   "2,0",
+   "1,5",
+   "1,0",
+   "0,5"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime27-f29",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2027/ime27-f29.png",
+  "st": "{{fig}}\n\nA latitude e a longitude são coordenadas geográficas que oferecem a posição de ponto qualquer na Terra. A latitude é referenciada em relação à Linha do Equador ($0^\\circ$ a $90^\\circ$, Norte ou Sul). Já a longitude é referenciada em relação ao Meridiano de Greenwich ($0^\\circ$ a $180^\\circ$, Leste ou Oeste).\n\nSobre a superfície da Terra, uma fibra ótica deve ligar dois pontos A e B.\n\n**Dados:**\n\n- coordenadas do ponto A: latitude $45^\\circ$ Norte e longitude $0^\\circ$;\n- coordenadas do ponto B: latitude $45^\\circ$ Norte e longitude $90^\\circ$ Leste;\n- raio da Terra: $R$;\n- índice de refração da fibra ótica: $n$;\n- velocidade da luz no vácuo: $c$.\n\nO menor tempo de viagem possível de um sinal ótico pela fibra, a ser posicionada sobre a superfície da Terra, entre os pontos A e B é:",
+  "alts": [
+   "$\\dfrac{\\pi Rn}{6c}$",
+   "$\\dfrac{\\sqrt{3}\\,\\pi Rn}{4c}$",
+   "$\\dfrac{\\sqrt{2}\\,\\pi Rn}{4c}$",
+   "$\\dfrac{\\pi Rn}{3c}$",
+   "$\\dfrac{\\sqrt{3}\\,\\pi Rn}{2c}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime27-f30",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2027/ime27-f30.png",
+  "st": "{{fig}}\n\nAs situações acima mostram um balde contendo um líquido de densidade conhecida. O balde é colocado em uma balança que atinge o equilíbrio em duas situações. Na Situação 1, o equilíbrio ocorre quando, no lado da balança oposto ao balde, é colocado um objeto de massa $M_1$, que é igual também à massa do líquido. Já, na Situação 2, a balança entra em equilíbrio quando, no lado da balança oposto ao balde, é colocado um objeto de massa $M_2$. Ainda na Situação 2, uma esfera é totalmente imersa no líquido por um pesquisador, com a superfície da esfera tangenciando a face do líquido. O pesquisador mantém sua mão imóvel e em contato com a esfera, de forma que nenhuma parte de sua mão fique submersa.\n\n**Dados:**\n\n- massa específica do líquido: $\\rho$;\n- raio da esfera: $R$;\n- massa da esfera: $m_e$.\n\n**Observações:**\n\n- despreze as massas do balde e dos demais componentes da balança;\n\nPara garantir a consistência das informações, a massa $M_2$ é:",
+  "alts": [
+   "$M_1+\\dfrac{4}{3}\\rho\\pi R^3+m_e$",
+   "$M_1+m_e$",
+   "$M_1-\\dfrac{4}{3}\\rho\\pi R^3+m_e$",
+   "$M_1+\\dfrac{4}{3}\\rho\\pi R^3$",
+   "$M_1+\\dfrac{4}{3}\\rho\\pi R^3-m_e$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime27-d01",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "Um foguete é lançado para atingir um alvo localizado no topo de uma montanha. O centro do alvo encontra-se a uma distância horizontal de $2{,}0\\ \\mathrm{km}$ e vertical de $1{,}0\\ \\mathrm{km}$ da plataforma de lançamento. O projeto prevê que o foguete deixe o lançador à velocidade de $200\\ \\mathrm{m/s}$, formando um ângulo de $45^\\circ$ com a horizontal. Nessas condições, o ponto mais alto da trajetória coincide com o centro do alvo. A temperatura de projeto da câmara de combustão do foguete é $2560\\ \\mathrm{K}$.\n\nEntretanto, uma falha na combustão elevou a temperatura dos gases, sem alterar o ângulo de lançamento. Em consequência, ao passar pela vertical do alvo, o foguete encontrava-se $360\\ \\mathrm{m}$ acima do alvo e ainda em movimento ascendente. Para avaliar os efeitos energéticos da falha, considere que $2{,}0\\ \\mathrm{kg}$ de gases ideais foram aquecidos, a pressão constante, desde a temperatura de projeto até a temperatura atingida.\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- calor específico dos gases, a pressão constante: $1{,}0\\ \\mathrm{kJ/(kg\\cdot K)}$;\n- aumento da energia interna dos gases durante a falha: $2016\\ \\mathrm{kJ}$.\n\n**Observações:**\n\n- admita que a temperatura absoluta da câmara de combustão seja diretamente proporcional ao quadrado da velocidade de lançamento do foguete;\n- despreze a resistência do ar.\n\nMediante as informações acima, na condição de falha, determine:\n\na) a velocidade de lançamento do foguete;\n\nb) a temperatura atingida na câmara de combustão;\n\nc) o trabalho realizado durante o aquecimento.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d02",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Treliças|Treliça",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2027/ime27-d02.png",
+  "st": "{{fig}}\n\nA figura representa esquematicamente um guindaste em equilíbrio quando está sendo aplicada uma força $P$ na junção C.\n\n**Dado:**\n\n- força vertical para baixo aplicada em C: $P=100\\ \\mathrm{kN}$.\n\n**Observação:**\n\n- despreze os pesos das barras do guindaste.\n\nPara esse guindaste:\n\na) determine as reações (módulo, direção e sentido) em A e B;\n\nb) determine os esforços normais nas barras da estrutura (CD, CF, DF, AD, AE, DE, BE e EF), discriminando também se são de tração ou de compressão;\n\nc) explique a função da barra AE.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d03",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Termometria e Dilatação|Dilatação",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2027/ime27-d03.png",
+  "st": "{{fig}}\n\nNum determinado planeta, um objeto metálico escuro em forma de paralelepípedo encontra-se apoiado à esquerda e pendurado por uma haste inextensível com uma argola retangular de apoio à direita. Ao nascer de seu Sol (25% do dia), a extremidade direita do objeto está rigorosamente abaixo da haste, como mostra a Figura 1. Neste momento, a haste está quase se rompendo e só conseguirá suportar 0,1% a mais de tração. Ao amanhecer, a irradiância do Sol, cujo gráfico se encontra na Figura 2, incide sobre o objeto, sendo totalmente absorvida em sua área superior paralela ao plano horizontal.\n\n**Dados:**\n\n- densidade homogênea do objeto ao amanhecer: $2000\\ \\mathrm{kg/m^3}$;\n- dimensões do objeto: $2\\ \\mathrm{m}\\times 25\\ \\mathrm{cm}\\times 5\\ \\mathrm{cm}$;\n- comprimento do objeto: $L=2\\ \\mathrm{m}$;\n- coeficiente de dilatação linear e calor específico do objeto metálico: $10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$ e $1{,}0\\ \\mathrm{J/(g}\\cdot{}^\\circ\\mathrm{C)}$;\n- constante universal da gravitação: $G$;\n- massa e raio do planeta: $M$ e $R$;\n- $G\\cdot M/R^2=12\\ \\mathrm{m/s^2}$;\n- duração de um dia no planeta: $8\\cdot10^4\\ \\mathrm{s}$.\n\n**Observações:**\n\n- o esquema da Figura 1 foi montado sobre a superfície do planeta;\n- para efeito de cálculo, não considere as áreas laterais e nem a área de baixo para a absorção da irradiância;\n- durante o processo de dilatação, o objeto desliza apenas à direita e sem atrito pela argola mantendo o ponto de sustentação fixo, sendo que a haste se mantém na vertical;\n- o objeto permanece com a massa homogeneamente distribuída durante todo o aquecimento.\n\nDiante do exposto, determine:\n\na) a reação no apoio à esquerda ao amanhecer;\n\nb) a variação da temperatura do objeto desde o amanhecer até o momento do rompimento da haste;\n\nc) o horário, em % do dia, no qual ocorre o rompimento da haste.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d04",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Disjuntores e Fusíveis"
+  ],
+  "fig": "figuras/ime-2027/ime27-d04.png",
+  "st": "{{fig}}\n\nA Figura 1 apresenta um gerador com força eletromotriz de $1000\\ \\mathrm{V}$ e resistência interna de $2\\ \\Omega$ que alimenta dois receptores, denominados $\\mathrm{Rec}_1$ e $\\mathrm{Rec}_2$, representados por uma força contra eletromotriz ($f_{cem}$) e uma resistência interna ($R_{int}$), dadas por:\n\n| Receptor | $f_{cem}$ | $R_{int}$ |\n|---|---|---|\n| $\\mathrm{Rec}_1$ | $850\\ \\mathrm{V}$ | $1\\ \\Omega$ |\n| $\\mathrm{Rec}_2$ | $900\\ \\mathrm{V}$ | $2\\ \\Omega$ |\n\nO gerador é protegido por um fusível F, cuja característica de tempo de rompimento (ruptura) versus razão $I/I_{FUSÍVEL}$ é dada pela curva, em escala linear, apresentada na Figura 2. Nela, $I$ representa a corrente que passa pelo fusível e $I_{FUSÍVEL}$ a corrente máxima admitida pelo fusível.\n\n**Dados:**\n\n- corrente de projeto do fusível: $I_{FUSÍVEL}=20\\ \\mathrm{A}$;\n- máximo tempo durante o qual o gerador pode operar em curto-circuito sem ser danificado: $50\\ \\mathrm{ms}$.\n\nNo instante $t=0$, a chave S é fechada. Assim:\n\na) determine as correntes em cada receptor imediatamente após o fechamento de S;\n\nb) verifique, com a devida justificativa, se e quando ocorrerá o rompimento do fusível nessa condição de operação;\n\nc) supondo agora que o sistema seja reiniciado depois da condição de operação do item (a), havendo se necessário a reposição de fusível, e que haja um curto-circuito entre os pontos A e B, indicados do circuito, no momento em que a chave S é fechada, verifique se o fusível conseguirá proteger a fonte de tensão.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d05",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Segunda Lei",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/ime-2027/ime27-d05.png",
+  "st": "{{fig}}\n\nTendo em vista a expectativa de um aumento populacional associado à instalação de algumas unidades fabris em futuro próximo, a autoridade local de certo município conduz uma série de audiências públicas visando à aquisição de uma nova turbina, operando em um ciclo termodinâmico, para a geração de energia elétrica residencial.\n\nA empresa A sugere um equipamento de $80\\ \\mathrm{HP}$ de potência útil, no qual calor é extraído de uma fonte quente a $900\\ \\mathrm{K}$ para o ciclo térmico, a uma taxa de $150\\ \\mathrm{kW}$. Além disto, calor é rejeitado para uma fonte fria de temperatura não mencionada.\n\nUma segunda proposta, apresentada pela empresa B, recomenda a aquisição de um produto que opere em um ciclo termodinâmico “multifonte”. Nessa opção, calor é rejeitado a taxas distintas, para duas fontes frias: uma delas possui a mesma temperatura da concorrente recebendo, no entanto, metade do calor associado ao correspondente da empresa A. Já a segunda fonte encontra-se à temperatura de $300\\ \\mathrm{K}$, recebendo certa quantidade de calor inicialmente não especificado. Ainda de acordo com o representante da empresa B, a temperatura de fonte quente e o calor recebido por seu ciclo termodinâmico são os mesmos do concorrente. O representante da empresa B argumenta que seu produto é capaz de suprir as necessidades de energia elétrica residencial de 350 unidades ao mesmo tempo, sendo ainda possível aquecer água para um posto de atendimento médico próximo, a uma taxa de 50 L por minuto, como subproduto da rejeição de calor para a fonte de $300\\ \\mathrm{K}$.\n\n**Dados:**\n\n- $1\\ \\mathrm{HP}=3/4\\ \\mathrm{kW}$;\n- eficiência do ciclo termodinâmico da máquina da empresa A: 80 % do máximo admissível;\n- consumo mensal no município por residência: $240\\ \\mathrm{kW\\cdot h}$ por unidade;\n- calor específico da água: $4000\\ \\mathrm{J/(kg\\cdot K)}$;\n- variação de temperatura da água a ser aquecida: $+10\\ \\mathrm{K}$;\n- número de horas em um mês: $720\\ \\mathrm{h}$;\n- massa específica da água: $1\\ \\mathrm{kg/L}$.\n\nConsiderando o ativo adicional apresentado pela proposta da empresa B, conduza uma análise termodinâmica da situação descrita e:\n\na) determine a temperatura da fonte fria do ciclo termodinâmico referente à empresa A;\n\nb) avalie a taxa de calor rejeitada para a fonte fria no projeto da empresa A;\n\nc) argumente conclusivamente se os aspectos mencionados pelo representante da empresa B são realísticos.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d06",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Acústica|Doppler",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2027/ime27-d06.png",
+  "st": "{{fig}}\n\nAs figuras mostram uma fonte sonora de frequência $f_0$ acoplada a um objeto motorizado em forma de casca esférica preso por um fio de comprimento $L$ ao fundo de uma piscina. Tomando como referência a vista superior, o objeto executa um movimento circular uniforme no sentido anti-horário. Um observador localizado em O, na superfície da piscina, percebe as frequências $5f_0/4$ e $10f_0/11$ quando o objeto emite ao passar pelos pontos A e B, respectivamente.\n\n**Dados:**\n\n- massa do objeto: $m=\\sqrt{3}\\ \\mathrm{kg}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- comprimento do fio: $L=10\\ \\mathrm{m}$;\n- distância AO: $d=10\\ \\mathrm{m}$;\n- massa específica da água: $\\rho=1000\\ \\mathrm{kg/m^3}$;\n- velocidade do som no ar: $v_{som}=340\\ \\mathrm{m/s}$;\n- $\\sqrt{3}=1{,}732$;\n- $\\dfrac{34^2}{\\sqrt{3}}=667{,}4$.\n\n**Observações:**\n\n- o observador está no mesmo plano que o movimento circular da fonte sonora;\n- considere que o volume submerso do objeto não se altera durante o movimento;\n- para efeito de cálculos desconsidere a resistência da água e as dimensões do objeto, que só devem ser consideradas no cálculo do empuxo.\n\nDiante do exposto, determine:\n\na) a velocidade escalar do objeto;\n\nb) o raio da trajetória;\n\nc) a tração no fio;\n\nd) o volume do objeto que permanece submerso durante o movimento.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d07",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/ime-2027/ime27-d07.png",
+  "st": "{{fig}}\n\nNas Figuras 1 e 2, a partícula $P_1$, positivamente carregada, é abandonada a partir do repouso no vértice B de um dodecágono regular e pode deslizar sobre o segmento BC. No vértice C, encontra-se fixado um anteparo que prende uma das extremidades de uma mola, inicialmente relaxada. Na outra extremidade da mola, foi fixada a partícula $P_2$, também positivamente carregada e que também pode deslizar sobre BC.\n\nConsidere que, assim que as partículas alcancem a aproximação máxima entre elas, todo o sistema será instantaneamente girado no sentido anti-horário, de $30^\\circ$, sem adicionar energia cinética às partículas. A partir dessa nova configuração, a mola é desacoplada do sistema e totalmente retirada do vértice C e da partícula $P_2$, sendo que as duas partículas passam a interagir entre si livremente. Essa situação está representada na Figura 3.\n\n**Dados:**\n\n- massas das partículas $P_1$ e $P_2$: $m=0{,}4\\ \\mathrm{kg}$;\n- distância inicial entre as partículas: $d_0=1{,}0\\ \\mathrm{m}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- comprimento da mola relaxada: $L_0=0{,}15\\ \\mathrm{m}$;\n- carga de $P_1$ e carga de $P_2$: $q_1=+20\\ \\mu\\mathrm{C}$ e $q_2=+5\\ \\mu\\mathrm{C}$;\n- constante elástica da mola: muito alta;\n- constante eletrostática do vácuo: $K_e=9\\cdot10^9\\ \\mathrm{N\\cdot m^2/C^2}$.\n\n**Observações:**\n\n- todo o sistema encontra-se no vácuo;\n- despreze as dimensões das partículas e do anteparo;\n- como a constante elástica da mola é muito alta, despreze a variação da posição da partícula $P_2$ para efeitos de cálculo no movimento da partícula $P_1$;\n- as partículas deslizam sem atrito sobre o segmento BC;\n- durante o giro, as posições relativas das partículas não se alteram.\n\nDiante do exposto:\n\na) na condição de aproximação máxima entre as partículas, determine a distância entre $P_1$ e $P_2$;\n\nb) na condição de aproximação máxima entre as partículas, estime a razão aproximada entre a energia potencial elástica da mola e a variação da energia potencial gravitacional de $P_2$;\n\nc) após a condição da Figura 2, determine a velocidade de $P_2$ ao atingir um vértice do dodecágono.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d08",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Ondas 2|N Fendas"
+  ],
+  "fig": "figuras/ime-2027/ime27-d08.png",
+  "st": "{{fig}}\n\nUm feixe de luz monocromática incide ortogonalmente em uma rede de difração. As franjas resultantes são estreitas e projetadas em um anteparo plano centralizado, sendo este paralelo ao plano da rede, conforme apresentado na figura. Sabe-se que o anteparo está em movimento retilíneo uniforme na direção de propagação do feixe de luz. Num instante $t_1$, o número de franjas (máximos de interferência) observados no anteparo passa de 7 para 5. Já no instante $t_1+2\\ \\mathrm{s}$, esse número se reduz a 3.\n\n**Dados:**\n\n- comprimento de onda do feixe de luz: $\\lambda=625\\ \\mathrm{nm}$;\n- resolução vertical da rede de difração: 400 linhas por mm;\n- comprimento do anteparo: $L=1{,}2\\ \\mathrm{m}$;\n- tabela de raízes quadradas:\n\n| $x$ | $\\sqrt{x}$ | $x$ | $\\sqrt{x}$ | $x$ | $\\sqrt{x}$ |\n|---|---|---|---|---|---|\n| 2 | 1,41 | 6 | 2,45 | 13 | 3,61 |\n| 3 | 1,73 | 7 | 2,65 | 14 | 3,74 |\n| 5 | 2,24 | 8 | 2,83 | 15 | 3,87 |\n\nCom base nas informações apresentadas, determine (justificando):\n\na) se o anteparo está afastando-se ou aproximando-se da rede;\n\nb) a distância do anteparo à rede no instante $t_1$;\n\nc) o módulo da velocidade do anteparo;\n\nd) a distância percorrida desde o instante $t_1$ para que, a partir desse momento, só fique possível observar 1 máximo no anteparo.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d09",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2027/ime27-d09.png",
+  "st": "{{fig}}\n\nUma esfera, cuja superfície externa é perfeitamente refletora, tem seu centro fixo no ponto de coordenadas $(L,h)$. Seu raio $R$ aumenta linearmente com o tempo segundo a equação:\n\n$$R(t)=ut.$$\n\nNo instante $t=0$, um fóton parte da origem propagando-se à velocidade da luz na direção da reta $x=\\sqrt{3}\\,y$, nos sentidos positivos de ambos os eixos.\n\nEm determinado instante, o fóton atinge a superfície da esfera e passa a propagar-se paralelamente ao eixo $y$, em seu sentido negativo.\n\n**Dado:**\n\n- velocidade da luz: $c$.\n\n**Observações:**\n\n- $t\\ge0$;\n- $h>0$;\n- $L>0$;\n- $u<c$;\n- para determinar a direção do fóton refletido, despreze os efeitos do movimento da superfície da esfera e os efeitos relativísticos.\n\nDetermine:\n\na) a velocidade $u$ de expansão do raio da esfera em função de $h$, $L$ e $c$;\n\nb) a condição à qual as coordenadas $h$ e $L$ devem satisfazer para que a imposição física do problema seja possível.",
+  "gab": null
+ },
+ {
+  "id": "ime27-d10",
+  "prova": "IME",
+  "ano": "2027",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletromagnetismo 1|Força Magnética",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ime-2027/ime27-d10.png",
+  "st": "{{fig}}\n\nNuma situação a ser escolhida, uma partícula carregada positivamente se desloca à velocidade $v$ vertical de forma equidistante a dois fios infinitos e no mesmo plano deles, sendo que, supondo haver um pequeno desvio horizontal de trajetória, haverá uma força restauradora sobre a partícula, mantendo-a no movimento quase vertical.\n\n**Dados:**\n\n- distância entre os dois fios: $d$;\n- massa da partícula: $m$;\n- carga positiva da partícula: $q$;\n- correntes elétricas rigorosamente iguais em cada fio: $i$;\n- velocidade escalar da partícula: $v$;\n- permeabilidade magnética do meio: $\\mu_0$;\n- $1/(1+x)\\approx 1-x$ para $|x|\\ll1$.\n\n**Observação:**\n\n- assume-se que o movimento continua confinado ao plano dos fios mesmo após eventuais desvios.\n\nConsiderando as 4 situações ilustradas, determine:\n\na) a(s) que poderá(ão) ser escolhida(s) para satisfazer à condição de restauração horizontal supracitada, justificando a escolha ou não para cada uma das situações;\n\nb) o valor aproximado do passo $p$, indicado na figura mais à direita, para oscilações de pequenas amplitudes, que caracteriza a distância entre dois cruzamentos pelo eixo $y$ na(s) situação(ões) escolhida(s) no item anterior.",
+  "gab": null
+ }
+]
