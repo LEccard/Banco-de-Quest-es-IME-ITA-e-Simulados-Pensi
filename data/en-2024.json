@@ -7,19 +7,19 @@
   "disc": "Física",
   "n": 1,
   "ass": [
-   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
-   "Hidrostática|Empuxo"
+   "Dinâmica Retilínea|Atrito",
+   "Cinemática escalar|MRU e MUV"
   ],
   "fig": "figuras/en-2024/en24-f01.png",
-  "st": "Examine as figuras abaixo.\n\n{{fig}}\n\nNas figuras acima, um sistema formado por duas esferas de mesma massa, mesmo raio e mesma carga estão penduradas em fios não condutores, de mesmo comprimento L, na situação de equilíbrio. Na figura 1, o sistema encontra-se imerso, com os fios tracionados, em um meio dielétrico líquido de constante dielétrica $\\kappa$ e densidade $\\rho_0$. Na figura 2, o sistema encontra-se imerso no meio ar. É conhecida a relação entre a intensidade da força elétrica no meio líquido ($F_L$) e a intensidade da força elétrica no meio ar ($F_{AR}$): $F_L = F_{AR}/\\kappa$. Para que os ângulos $\\theta_1$ e $\\theta_2$ entre os fios sejam iguais nos dois meios, a densidade do material de que são feitas as esferas deve ser dada por:",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura mostra uma caixa de comprimento L, sendo arrastada em um espaço confinado de largura D por meio de um cabo, na horizontal, cuja tensão tem módulo igual a T. A caixa possui massa m e o coeficiente de atrito cinético entre a caixa e o solo é igual a $\\mu_c$. Assinale a alternativa que corresponde ao intervalo de tempo $\\Delta t$ que o cabo deve atuar (contado a partir do instante em que, partindo do repouso, adquire velocidade $v > 0$) para que ela percorra a distância $\\Delta S = D - L$ sem colidir com os limites do espaço confinado, de modo que a caixa encerre o deslocamento $\\Delta S$ com velocidade nula, evitando danos ao conteúdo do seu interior. Desconsidere a resistência do ar.",
   "alts": [
-   "$\\left(1-\\dfrac{1}{\\kappa}\\right)\\rho_0$",
-   "$\\left(\\dfrac{\\kappa}{\\kappa-1}\\right)\\rho_0$",
-   "$\\kappa\\rho_0$",
-   "$\\left(\\dfrac{1}{\\kappa-1}\\right)\\rho_0$",
-   "$(\\kappa-1)\\rho_0$"
+   "$\\dfrac{2(D-L)m}{T-mg\\mu_c}$",
+   "$\\left(\\dfrac{2(D-L)m}{T-mg\\mu_c}\\right)^{1/2}$",
+   "$\\dfrac{2(D-L)m^2g\\mu_c}{T(T-mg\\mu_c)}$",
+   "$m^2\\left(\\dfrac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^2$",
+   "$m\\left(\\dfrac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^{1/2}$"
   ],
-  "g": 1
+  "g": 4
  },
  {
   "id": "en24-f02",
@@ -29,17 +29,16 @@
   "disc": "Física",
   "n": 2,
   "ass": [
-   "Hidrostática|Empuxo",
-   "Trabalho Energia e Potência|Conservação de Energia"
+   "Estática dos sólidos|Equilíbrio de Torque"
   ],
   "fig": "figuras/en-2024/en24-f02.png",
-  "st": "Examine as figuras abaixo.\n\n{{fig}}\n\nA figura 1 mostra uma pequena bola de densidade $\\rho_b$, mantida submersa, em um tanque, por um fio preso ao fundo. O tanque contém água, cuja densidade é $\\rho_a$, e a bolinha tem o seu centro a uma profundidade d da superfície da água. Cortando o fio, observa-se que a bolinha sobe, salta para fora da água e seu centro alcança uma altura máxima, $h_{max}$, acima da superfície da água. A figura 2 mostra um gráfico de $h_{max}$ em função da profundidade d. Sabendo que não há perda de energia mecânica e que a força de arrasto que a água exerce sobre a bolinha é desprezível, calcule a razão $\\rho_a/\\rho_b$ e assinale a opção correta.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nUm pedreiro de peso $P = 1{,}0\\times 10^3\\ \\mathrm{N}$ está fazendo reparos em um muro. Ele utiliza como andaime uma tábua de massa $m_T$ e comprimento L (massa uniformemente distribuída) apoiada simetricamente sobre dois cavaletes idênticos. Para que ele tenha mais espaço para se deslocar sobre a tábua, decide colocar um balde contendo água (de massa total $m_1$) em uma das extremidades da tábua e um outro balde contendo argamassa (de massa total $m_2$) na outra extremidade, conforme indicado na figura acima. Sendo as seções retas dos baldes (vistos de cima) quadradas, de lado a, considere que as massas de água e de argamassa estão uniformemente distribuídas nos baldes e que o centro de gravidade do homem está sobre a sua mediana vertical, e assinale a opção que apresenta a distância mínima d, em metros, que o pedreiro deve manter do balde contendo argamassa para que a tábua esteja em equilíbrio.\n\nDados: $g = 10\\ \\mathrm{m/s^2}$; $L = 4{,}5\\ \\mathrm{m}$; $a = 0{,}5\\ \\mathrm{m}$; $m_1 = 3{,}0\\ \\mathrm{kg}$; $m_2 = 49\\ \\mathrm{kg}$ e $m_T = 6{,}0\\ \\mathrm{kg}$.",
   "alts": [
-   "$\\dfrac{1}{2}$",
-   "$\\dfrac{3}{2}$",
-   "$2$",
-   "$\\dfrac{5}{2}$",
-   "$3$"
+   "$3{,}0\\times 10^{-2}$",
+   "$5{,}0\\times 10^{-2}$",
+   "$3{,}0\\times 10^{-1}$",
+   "$1{,}4\\times 10^{-1}$",
+   "$1{,}9\\times 10^{-1}$"
   ],
   "g": 2
  },
@@ -51,19 +50,18 @@
   "disc": "Física",
   "n": 3,
   "ass": [
-   "Gravitação Universal|Terceira Lei de Kepler",
-   "Cinemática escalar|MCU e MCUV"
+   "Dinâmica Curvilínea|Força Centrípeta"
   ],
   "fig": "figuras/en-2024/en24-f03.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra as órbitas, $O_1$ e $O_2$, de dois satélites, respectivamente, $S_1$ e $S_2$. Considere que os satélites estão orbitando um planeta de massa M, no mesmo sentido, em círculos coplanares. Seus períodos de revolução são, respectivamente, $T_1 = T$ e $T_2 = 8T$. Sabendo que o raio da órbita $O_1$ é R, calcule o módulo da velocidade de $S_1$ em relação a $S_2$ em um instante de menor separação entre os satélites e assinale a opção correta.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um bloco de massa M, pendendo verticalmente de uma corda ideal que, por sua vez, passa por um pequeno tubo fixo e está presa na outra extremidade a uma pequena esfera de massa m se movendo em uma trajetória circular horizontal com velocidade constante. Sendo g a aceleração da gravidade e L o comprimento da corda entre a esfera e a extremidade superior do tubo, que expressão permite calcular o período do movimento circular da esfera para que o bloco permaneça em repouso em relação ao tubo fixo?",
   "alts": [
-   "$\\dfrac{1}{4}\\dfrac{\\pi R}{T}$",
-   "$\\dfrac{1}{2}\\dfrac{\\pi R}{T}$",
-   "$\\dfrac{\\pi R}{T}$",
-   "$\\dfrac{3}{2}\\dfrac{\\pi R}{T}$",
-   "$2\\dfrac{\\pi R}{T}$"
+   "$2\\pi\\sqrt{\\dfrac{mg}{ML}}$",
+   "$2\\pi\\sqrt{\\dfrac{2mL}{Mg}}$",
+   "$2\\pi\\sqrt{\\dfrac{2Mg}{mL}}$",
+   "$2\\pi\\sqrt{\\dfrac{mL}{Mg}}$",
+   "$2\\pi\\sqrt{\\dfrac{ML}{mg}}$"
   ],
-  "g": 2
+  "g": 3
  },
  {
   "id": "en24-f04",
@@ -73,19 +71,18 @@
   "disc": "Física",
   "n": 4,
   "ass": [
-   "Dinâmica Retilínea|Plano Inclinado",
-   "Estática dos sólidos|Centro de Massa"
+   "Ondas 1|Velocidade da Onda"
   ],
-  "fig": "figuras/en-2024/en24-f04.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra uma cunha de massa M e ângulo de base $\\theta = 30^\\circ$ apoiada em repouso sobre uma superfície horizontal. Considere que, sobre a superfície inclinada da cunha, considerada sem atrito, um pequeno bloco de massa $m = M/9$ desliza para baixo enquanto a cunha permanece em repouso. Sendo g a aceleração da gravidade, calcule o módulo da componente vertical da aceleração do centro de massa do sistema bloco cunha e assinale a opção correta.",
+  "fig": null,
+  "st": "Ondas de gravidade são ondas oceânicas que são formadas devido à gravidade. A velocidade de propagação dessas ondas depende da profundidade h, obedecendo a relação $v = \\sqrt{gh}$, em que g é a aceleração da gravidade, igual a $10\\ \\mathrm{m/s^2}$. Em particular, tais ondas são classificadas como ondas rasas se a medida de meio comprimento de onda é maior que a profundidade local. Suponha que um navio esteja atracado num porto (parado em relação ao solo) numa região em que a profundidade é de $20\\ \\mathrm{m}$. É correto afirmar que ele é atingido por ondas rasas quando o intervalo de tempo decorrido entre a chegada de duas cristas consecutivas no casco desse navio é:",
   "alts": [
-   "$\\dfrac{1}{40}g$",
-   "$\\dfrac{1}{20}g$",
-   "$\\dfrac{1}{18}g$",
-   "$\\dfrac{9}{4}g$",
-   "$\\dfrac{5}{2}g$"
+   "menor que $0{,}2\\sqrt{2}$ segundos.",
+   "menor que $\\sqrt{2}$ segundos.",
+   "menor que $2\\sqrt{2}$ segundos.",
+   "maior que $2\\sqrt{2}$ segundos.",
+   "maior que $0{,}2\\sqrt{2}$ segundos."
   ],
-  "g": 0
+  "g": 3
  },
  {
   "id": "en24-f05",
@@ -95,19 +92,18 @@
   "disc": "Física",
   "n": 5,
   "ass": [
-   "Eletromagnetismo 2|Solenoide",
-   "Eletromagnetismo 2|Fem Induzida"
+   "Termometria e Dilatação|Escalas de Temperatura"
   ],
-  "fig": "figuras/en-2024/en24-f05.png",
-  "st": "Examine as figuras abaixo.\n\n{{fig}}\n\nA figura 1 ilustra um solenoide ideal S, longo, e uma bobina C, ambos em corte. O solenoide possui $1{,}00\\times 10^4$ espiras por metro, diâmetro $D = 4{,}00\\ \\mathrm{cm}$ e conduz uma corrente elétrica I que varia com o tempo da forma indicada na figura 2. A bobina C é coaxial com o solenoide, possui $1{,}00\\times 10^2$ espiras e diâmetro $d = 6{,}00\\ \\mathrm{cm}$. Calcule o valor absoluto da força eletromotriz induzida na bobina, em volts, enquanto a corrente no solenoide estiver variando e assinale a opção correta.\n\nDados: Permeabilidade magnética do meio no interior do solenoide: $4\\pi\\times 10^{-7}\\ \\mathrm{T\\cdot m/A}$; e considere $\\pi = 3$.",
+  "fig": null,
+  "st": "Um termistor é um dispositivo eletrônico, em estado sólido, cuja principal característica é a rápida variação da resistência elétrica com a temperatura. A resistência R pode ser descrita na forma $R = R_0 e^{B/T}$, sendo $R_0$ e B constantes características do termistor em questão, em Ohms e Kelvin, respectivamente, e T a temperatura do dispositivo. Suponha que um laboratório de física possui apenas termômetros na escala Réaumur, expressa em °R. A uma temperatura de 48 °R, a resistência do termistor é $R_1\\ \\Omega$, e, a uma temperatura de 80 °R, a resistência do termistor é $R_2\\ \\Omega$. Assim, assinale a opção que apresenta a variação $\\Delta R = R_2 - R_1$ para essa variação de temperatura, expressa em termos de $R_0$ e B.\n\nDados: temperatura de fusão do gelo = 0 °R; e temperatura de ebulição da água = 80 °R.",
   "alts": [
-   "$16{,}2\\times 10^{-4}$",
-   "$14{,}4\\times 10^{-4}$",
-   "$10{,}8\\times 10^{-4}$",
-   "$7{,}20\\times 10^{-4}$",
-   "$3{,}60\\times 10^{-4}$"
+   "$R_0\\left(e^{B/373} - e^{B/333}\\right)$",
+   "$R_0\\left(e^{B/353} - e^{B/321}\\right)$",
+   "$R_0\\left(e^{B/80} - e^{B/48}\\right)$",
+   "$R_0 e^{B/32}$",
+   "$R_0 e^{B/40}$"
   ],
-  "g": 3
+  "g": 0
  },
  {
   "id": "en24-f06",
@@ -117,16 +113,16 @@
   "disc": "Física",
   "n": 6,
   "ass": [
-   "Cinemática escalar|Derivada"
+   "Calorimetria|Fourier"
   ],
   "fig": null,
-  "st": "Considere uma partícula se movimentando em um plano xy. Sabendo que as coordenadas cartesianas da partícula são $x = t^2$ e $y = (t-1)^2$, com x e y medidos em metros e t em segundos, em que instante, em segundos, a velocidade da partícula é mínima?",
+  "st": "O custo com a refrigeração de um ambiente é aproximadamente proporcional à taxa com que o calor é absorvido pelo ambiente dividida pelo coeficiente de desempenho (CD) do ar-condicionado. Uma sala de aula possui ar-condicionado e apenas uma das quatro paredes da sala, que possui área A, espessura L e condutividade térmica k, recebe sol diretamente. Em um dia típico de calor, a temperatura do lado externo dessa parede é de $38\\ {}^\\circ\\mathrm{C}$. Em um instante inicial ($t_1$), a temperatura do ar dentro da sala de aula está em $18\\ {}^\\circ\\mathrm{C}$. Em seguida, 25 alunos entram na sala emitindo calor, cada um, a uma taxa de $100\\ \\mathrm{W}$. Após um certo tempo, no instante $t_2$, o ar do ambiente atinge novamente o equilíbrio térmico a $18\\ {}^\\circ\\mathrm{C}$. Desprezando as trocas de calor do ambiente interno da sala com o piso, com o teto e com as outras três paredes e considerando que entre os instantes $t_1$ e $t_2$ a temperatura externa se manteve constante e que nenhum aluno entrou ou saiu da sala, é correto afirmar que o custo com a refrigeração no instante $t_2$ será:\n\nDados: CD = 3,0; $k = 0{,}1\\ \\mathrm{W/m\\cdot K}$; $A = 50\\ \\mathrm{m^2}$; e $L = 20\\ \\mathrm{cm}$.",
   "alts": [
-   "$0$",
-   "$0{,}5$",
-   "$1{,}0$",
-   "$1{,}5$",
-   "$2{,}0$"
+   "5 vezes maior do que no instante $t_1$.",
+   "6 vezes maior do que no instante $t_1$.",
+   "25 vezes maior do que no instante $t_1$.",
+   "100 vezes maior do que no instante $t_1$.",
+   "igual ao do instante $t_1$."
   ],
   "g": 1
  },
@@ -138,20 +134,19 @@
   "disc": "Física",
   "n": 7,
   "ass": [
-   "MHS|Massa Mola",
-   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
-   "MHS|Energia MHS"
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
   ],
   "fig": "figuras/en-2024/en24-f07.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nDois blocos 1 e 2 estão inicialmente em repouso sobre uma superfície horizontal sem atrito. O bloco 1, de massa $m_1$, está preso a uma mola ideal (de massa desprezível e constante elástica k), e é mantido na posição em que a mola encontra-se deformada em $\\Delta x_1 = A$. Na figura, essa deformação está indicada tomando como referência a posição do centro de massa do bloco 1 em relação ao ponto de equilíbrio do sistema massa-mola ($x_0 = 0$). O bloco 2, de massa $m_2$, está à esquerda do bloco 1. Ao ser liberado, o bloco 1 colide com o bloco 2 (colisão frontal), em um instante tal que a deformação da mola é $\\Delta x_2 = A/2$, que na figura está novamente indicada tomando como referência a posição do centro de massa do bloco 1. Imediatamente após o choque, ambos os blocos possuem a mesma velocidade para a esquerda, porém não ficam grudados um no outro: o bloco 1, por estar preso à mola, realizará um MHS de amplitude A'. Assinale a opção que apresenta a razão A'/A.\n\nDados: $m_1 = 1{,}0\\ \\mathrm{kg}$; e $m_2 = 2{,}0\\ \\mathrm{kg}$.",
+  "st": "Examine as figuras abaixo.\n\n{{fig}}\n\nA Figura 1 apresenta um elétron, num certo instante $t_1$, se movendo no sentido positivo do eixo y, penetrando com velocidade v em uma região onde existem um vetor campo elétrico $\\vec{E}$, paralelo ao eixo x, e um vetor campo magnético $\\vec{B}$, perpendicular ao plano xy, não representado na Figura. A Figura 2 apresenta a componente x do vetor força resultante, $\\vec{F}$, sobre o elétron em função da velocidade v do elétron no instante $t_1$. Sabendo que ambos os campos são uniformes e constantes, usando o sistema de eixos coordenados da Figura 1, calcule o módulo e o sentido do vetor $\\vec{B}$, ao longo do eixo z, e assinale a opção correta.\n\nDado: carga do elétron $= -1{,}6\\cdot 10^{-19}\\ \\mathrm{C}$",
   "alts": [
-   "$\\sqrt{3}/3$",
-   "$\\sqrt{6}$",
-   "$\\sqrt{6}/6$",
-   "$\\sqrt{2}/6$",
-   "$1$"
+   "$0{,}50\\ \\mathrm{mT}$; sentido positivo",
+   "$0{,}50\\ \\mathrm{mT}$; sentido negativo",
+   "$5{,}0\\ \\mathrm{mT}$; sentido positivo",
+   "$5{,}0\\ \\mathrm{mT}$; sentido negativo",
+   "$50\\ \\mathrm{mT}$; sentido negativo"
   ],
-  "g": 0
+  "g": 4
  },
  {
   "id": "en24-f08",
@@ -161,19 +156,20 @@
   "disc": "Física",
   "n": 8,
   "ass": [
-   "Dinâmica Curvilínea|Força Centrípeta",
-   "Dinâmica Retilínea|Atrito"
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV",
+   "Máquinas Térmicas|Motor"
   ],
-  "fig": "figuras/en-2024/en24-f08.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima ilustra a parte traseira de um carro ao fazer uma curva inclinada de um ângulo $\\theta$. As curvas em rodovias costumam ser compensadas (inclinadas) para evitar que os carros derrapem. Quando a estrada está seca, a força de atrito entre os pneus e o piso é suficiente para evitar derrapagens, mesmo sem compensação. Quando a pista está molhada, porém, a força de atrito diminui muito e a compensação se torna essencial. Um engenheiro civil é solicitado a projetar a seção curva de uma rodovia, com um ângulo de inclinação $\\theta$, que ficará sujeita às seguintes condições de uso: estando a pista molhada, a força de atrito estático entre a pista e os pneus deve ser tal que um carro, em repouso, estará na iminência de deslizar para dentro da curva e um carro se movendo com uma certa velocidade v estará na iminência de derrapar para fora da curva. Nessas condições, sendo g a aceleração da gravidade, assinale a opção que apresenta o raio de curvatura da curva.",
+  "fig": null,
+  "st": "Um gás ideal diatômico, funcionando como substância de trabalho de uma máquina térmica, passa ciclicamente por três processos termodinâmicos. São eles:\n\n1) processo AB: compressão isobárica, sendo realizado um trabalho de $100\\ \\mathrm{J}$ sobre o gás para reduzir o seu volume;\n\n2) processo BC: absorção de calor a volume constante; e\n\n3) processo CA: expansão isotérmica, sendo realizado um trabalho de $300\\ \\mathrm{J}$ pelo gás.\n\nConsidere que o número de mols do gás permanece constante e igual a n em todos os processos termodinâmicos, que R é a constante universal dos gases ideais e que $C_V$ e $C_P$ são os calores específicos molares a volume e pressão constantes, respectivamente. Coloque V (verdadeiro) ou F (falso) nas afirmativas abaixo e assinale a opção que apresenta a sequência correta.\n\n( ) O calor total absorvido pelo gás, ao final de um ciclo, é de $400\\ \\mathrm{J}$.\n\n( ) A troca de calor entre o gás e o meio externo no processo CA é diferente de zero.\n\n( ) O calor absorvido no processo AB é igual a $\\left(\\dfrac{7}{2}\\right)nC_P(T_B - T_A)$, em que $T_B$ e $T_A$ são as temperaturas nos estados B e A, respectivamente.\n\n( ) O calor absorvido no processo BC é igual a $\\left(\\dfrac{3}{2}\\right)nR(T_C - T_B)$, em que $T_C$ e $T_B$ são as temperaturas nos estados C e B, respectivamente.",
   "alts": [
-   "$\\dfrac{v^2}{g}\\mathrm{cotg}\\,\\theta$",
-   "$\\dfrac{v^2}{2g}\\mathrm{cotg}\\,\\theta$",
-   "$\\dfrac{v^2}{g}\\mathrm{tg}\\,\\theta$",
-   "$\\dfrac{v^2}{g}\\mathrm{cotg}\\,2\\theta$",
-   "$\\dfrac{v^2}{2g}\\mathrm{cotg}\\,2\\theta$"
+   "(V) (V) (V) (F)",
+   "(F) (F) (F) (F)",
+   "(F) (V) (F) (F)",
+   "(F) (V) (F) (V)",
+   "(V) (F) (F) (V)"
   ],
-  "g": 3
+  "g": 2
  },
  {
   "id": "en24-f09",
@@ -183,21 +179,19 @@
   "disc": "Física",
   "n": 9,
   "ass": [
-   "Potencial elétrico|Potencial e Equipotenciais"
+   "MHS|Velocidade/Aceleração Máxima",
+   "Dinâmica Retilínea|Associação de Molas"
   ],
-  "fig": [
-   "figuras/en-2024/en24-f09-1.png",
-   "figuras/en-2024/en24-f09-2.png"
-  ],
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nNa figura acima, A e B representam dois planos equipotenciais de um campo elétrico E, uniforme, de intensidade $4{,}0\\ \\mathrm{V/m}$ e paralelo ao eixo x. Em B, o potencial elétrico vale $60\\ \\mathrm{V}$. Adotando o eixo x da figura, o gráfico para a energia potencial, $E_P$, em função de x, para uma carga $q = -3{,}0\\cdot 10^{-6}\\ \\mathrm{C}$ colocada na região desse campo, é representado por:\n\n{{fig2}}",
+  "fig": null,
+  "st": "Um oscilador harmônico simples formado por sistema massa-mola, apoiado sobre uma superfície horizontal sem atrito, tem sua amplitude de oscilação limitada a A, devido à máxima compressão possível em uma mola (situação em que a mola fica com comprimento $L_{min}$, ou seja, sem espaço entre os seus enrolamentos). Dada esta limitação, a aceleração de um bloco de massa m acoplado a uma mola de constante elástica $k_1$ possui valor máximo igual a $a_{máx}$. Entretanto, deseja-se aumentar esse valor da aceleração máxima do mesmo bloco. Uma das possibilidades é acoplar, em paralelo com a primeira, uma outra mola de constante elástica igual a $k_2$ e que mantenha a mesma amplitude de oscilação A. Numa situação hipotética que se deseja, no mínimo, quintuplicar o valor de $a_{máx}$, a razão $k_2/k_1$ deverá ser, no mínimo igual a:",
   "alts": [
-   "gráfico (A) da figura",
-   "gráfico (B) da figura",
-   "gráfico (C) da figura",
-   "gráfico (D) da figura",
-   "gráfico (E) da figura"
+   "$3$",
+   "$4$",
+   "$5$",
+   "$24$",
+   "$25$"
   ],
-  "g": 4
+  "g": 1
  },
  {
   "id": "en24-f10",
@@ -207,17 +201,17 @@
   "disc": "Física",
   "n": 10,
   "ass": [
-   "Hidrodinâmica|Bernoulli",
-   "Hidrodinâmica|Continuidade"
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletromagnetismo 2|Espira Circular"
   ],
   "fig": "figuras/en-2024/en24-f10.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra uma esquematização de uma tubulação hidráulica horizontal por onde escoa água doce, em regime permanente, do segmento à esquerda, com uma seção reta $A_1$ para o segmento à direita, com uma seção reta $A_2$. Sabendo que a diferença de pressão $\\Delta p = p_2 - p_1$, entre os pontos 1 e 2, em função de $A_1$, é dada pela expressão $\\Delta p = 18\\times 10^3\\,A_1^{-2} - 30\\times 10^4$ onde $\\Delta p$ é medida em $\\mathrm{N/m^2}$ e $A_1$ é medido em $\\mathrm{m^2}$, calcule a vazão, em $\\mathrm{m^3/s}$, e assinale a opção correta.\n\nDado: massa específica da água $= 1{,}0\\times 10^3\\ \\mathrm{kg/m^3}$.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nNa figura acima, estão representados um fio retilíneo muito longo, perpendicular ao plano do papel, percorrido por uma corrente $I_1$ e uma espira circular de raio R no plano do papel percorrida pela corrente $I_2$. Os sentidos das correntes estão indicados na figura acima, ou seja, $I_1$ é dirigida para dentro do papel e $I_2$ está no sentido anti-horário. As duas correntes criam um vetor campo magnético resultante $B_R$ no centro C da espira. Calcule o valor da razão $I_1/I_2$ para que o módulo de $B_R$ em C seja o dobro do módulo do vetor campo magnético criado pela corrente $I_2$ em C, e assinale a opção correta.",
   "alts": [
-   "$6{,}0$",
-   "$7{,}5$",
-   "$9{,}5$",
-   "$12$",
-   "$25$"
+   "$\\sqrt{3}\\pi$",
+   "$\\pi$",
+   "$\\dfrac{\\pi}{2}$",
+   "$\\dfrac{1}{\\pi}$",
+   "$\\dfrac{1}{2\\pi}$"
   ],
   "g": 0
  },
@@ -229,18 +223,19 @@
   "disc": "Física",
   "n": 11,
   "ass": [
-   "Ondas 1|Equação da Onda"
+   "Capacitores|Carga Armazenada",
+   "Geradores e Receptores|Leis de Kirchoff"
   ],
   "fig": "figuras/en-2024/en24-f11.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima representa a fotografia de uma onda que se propaga em uma corda em dois instantes distintos: $t_0 = 0{,}0\\ \\mathrm{s}$ (linha contínua) e $t_1 = 5{,}0\\ \\mathrm{s}$ (linha pontilhada). Sabendo que $t_1 - t_0$ é menor que o período das oscilações, assinale a opção que apresenta a função de onda senoidal (em unidades do SI) que melhor descreve a propagação dessa onda.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um circuito com um capacitor C, duas fontes ideais $\\varepsilon_1$ e $\\varepsilon_2$, dois resistores $R_1$ e $R_2$ e uma chave S. Considere que, inicialmente, a chave S permaneceu aberta por um longo tempo de forma que o capacitor adquiriu uma carga $q_0$. Se a chave S for fechada e assim permanecer também por um longo tempo, a variação percentual da carga no capacitor em relação à carga inicial $q_0$ é de:\n\nDados: $C = 20\\ \\mu\\mathrm{F}$; $\\varepsilon_1 = 4{,}0\\ \\mathrm{V}$; $\\varepsilon_2 = 5{,}0\\ \\mathrm{V}$; $R_1 = 0{,}30\\ \\Omega$ e $R_2 = 0{,}20\\ \\Omega$",
   "alts": [
-   "$y(x,t) = 0{,}2\\,\\mathrm{sen}\\,(\\pi x + 0{,}1\\pi t)$",
-   "$y(x,t) = 0{,}2\\,\\mathrm{sen}\\,(\\pi x - 0{,}1\\pi t)$",
-   "$y(x,t) = 0{,}4\\,\\mathrm{sen}\\,(\\pi x + 0{,}1\\pi t)$",
-   "$y(x,t) = 0{,}4\\,\\mathrm{sen}\\,(2\\pi x + 0{,}2\\pi t)$",
-   "$y(x,t) = 0{,}2\\,\\mathrm{sen}\\,(\\pi x + 0{,}1\\pi t + 0{,}5\\pi)$"
+   "10%",
+   "8%",
+   "−8%",
+   "−10%",
+   "−12%"
   ],
-  "g": 0
+  "g": 2
  },
  {
   "id": "en24-f12",
@@ -250,16 +245,17 @@
   "disc": "Física",
   "n": 12,
   "ass": [
-   "Termometria e Dilatação|Dilatação"
+   "Cinemática escalar|Lançamento Vertical e Queda Livre",
+   "Cinemática escalar|Gráficos"
   ],
-  "fig": null,
-  "st": "Uma barra fina de alumínio, de massa $m = 0{,}10\\ \\mathrm{kg}$, foi apoiada na posição horizontal entre duas paredes verticais. Em um dia de inverno, na condição de equilíbrio térmico com a temperatura ambiente (aproximadamente $15\\ {}^\\circ\\mathrm{C}$), a barra possui comprimento L e fica no limite de deslizar verticalmente pelas paredes. Em um dia típico de verão, na condição de equilíbrio térmico (aproximadamente $35\\ {}^\\circ\\mathrm{C}$), é possível notar que a barra está mais rígida, devido ao aumento da força F exercida pelas paredes nas extremidades da barra, cuja área da seção reta é igual a A. Em engenharia, a razão F/A é denominada “tensão”, e é calculada por meio da expressão $F/A = Y(\\Delta L/L)$, onde Y é o módulo de Young do material (em unidades de Pa). Assinale a opção que apresenta ao valor mais próximo da razão F/A, em pascal, exercida pelas paredes sobre as extremidades da barra de alumínio que é responsável, exclusivamente, pelo impedimento da dilatação da barra.\n\nDados: $Y_{Al} = 7{,}0\\times 10^{10}\\ \\mathrm{Pa}$; $\\alpha_{Al}$ = coeficiente de dilatação linear do Alumínio $= 2{,}4\\times 10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$; e considere desprezível a variação da área da seção reta da barra para essa variação de temperatura.",
+  "fig": "figuras/en-2024/en24-f12.png",
+  "st": "Considere uma pequena bola sendo lançada verticalmente para cima ao longo de um eixo y. Assinale a opção que apresenta o gráfico que pode representar a velocidade v da bola em função da altura y desde o instante do lançamento até o instante da máxima altura alcançada pela bola.\n\n{{fig}}",
   "alts": [
-   "$3{,}4\\times 10^4$",
-   "$5{,}9\\times 10^5$",
-   "$3{,}4\\times 10^6$",
-   "$3{,}4\\times 10^7$",
-   "$5{,}9\\times 10^7$"
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
   ],
   "g": 3
  },
@@ -271,19 +267,20 @@
   "disc": "Física",
   "n": 13,
   "ass": [
-   "Cinemática vetorial|Lançamento Oblíquo",
-   "Trabalho Energia e Potência|Conservação de Energia"
+   "Hidrodinâmica|Bernoulli",
+   "Hidrodinâmica|Continuidade",
+   "Hidrostática|Tubo em U"
   ],
   "fig": "figuras/en-2024/en24-f13.png",
-  "st": "Em um instante $t_0 = 0\\ \\mathrm{s}$, Joaquim lança, da janela do seu apartamento, uma maçã (de massa m) com velocidade inicial $\\vec{v}_{0,MJ} = 0{,}300\\ \\mathrm{m/s}\\ \\hat{i} + 0{,}500\\ \\mathrm{m/s}\\ \\hat{j}$, no referencial de Joaquim, que está em repouso em relação ao solo. Neste mesmo instante, Beatriz passa de carro, com uma velocidade constante $\\vec{v}_{BJ} = 3{,}30\\ \\mathrm{m/s}\\ \\hat{i}$, em relação ao referencial de Joaquim, e observa o movimento da maçã enquanto se desloca. Assinale a opção que melhor descreve o esboço do gráfico da energia cinética da maçã, no referencial da Beatriz.\n\nDados: $g = 10{,}0\\ \\mathrm{m/s^2}$; e $m = 40{,}0\\ \\mathrm{g}$.\n\n{{fig}}",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta uma esquematização de uma tubulação hidráulica horizontal pela qual escoa um líquido ideal em regime permanente. Os pontos 1 e 2 indicados, pertencentes a uma mesma reta horizontal, estão situados sobre os ramos de um tubo em forma de U contendo mercúrio, de massa específica $\\mu_{Hg}$, em que se observa, no mercúrio, um desnível h. As áreas das seções retas $S_1$ e $S_2$ são, respectivamente, $A_1$ e $A_2$, tal que $A_1 = 3A_2$. Sendo g a aceleração da gravidade e sabendo que a massa específica do líquido é $\\mu_{Hg}/10$, qual é o módulo da velocidade do líquido no ponto 2?",
   "alts": [
-   "gráfico (A) da figura",
-   "gráfico (B) da figura",
-   "gráfico (C) da figura",
-   "gráfico (D) da figura",
-   "gráfico (E) da figura"
+   "$\\dfrac{1}{3}\\sqrt{gh}$",
+   "$\\dfrac{2}{3}\\sqrt{gh}$",
+   "$\\sqrt{\\dfrac{2gh}{3}}$",
+   "$3\\sqrt{\\dfrac{gh}{10}}$",
+   "$\\dfrac{9}{2}\\sqrt{gh}$"
   ],
-  "g": 2
+  "g": 4
  },
  {
   "id": "en24-f14",
@@ -293,19 +290,19 @@
   "disc": "Física",
   "n": 14,
   "ass": [
-   "Eletromagnetismo 1|Raio e Período",
-   "Eletromagnetismo 1|Força Magnética"
+   "Gravitação Universal|Velocidade de Escape",
+   "Gravitação Universal|Energia Potencial"
   ],
   "fig": "figuras/en-2024/en24-f14.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima ilustra o princípio de funcionamento de um espectrômetro de massa, um instrumento utilizado para medir a massa dos íons ou para separar íons de massas diferentes. No esquema da figura, os íons são acelerados pela diferença de potencial V entre os pontos S e A e, em seguida, entram em uma região com um campo magnético uniforme B, perpendicular ao plano da folha, que cobre um setor de $60^\\circ$, com centro em O, e, na sequência, são defletidos em direção a um detector em C. Sabendo que D é a distância entre os pontos A e C, que tem O como ponto médio, calcule a razão entre a carga q e a massa m (q/m) dos íons e assinale a opção correta.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nConsidere um sistema formado por quatro estrelas iguais, cada qual de massa M. Os centros dessas estrelas encontram-se nos vértices de um quadrado de lado L, conforme a figura acima, de tal forma que o sistema assim formado gira em torno do centro do quadrado com velocidade angular constante. Sendo G a constante gravitacional, se um meteorito de massa m passar pelo centro de massa do sistema, perpendicularmente ao plano da órbita, qual é a menor velocidade que o meteorito deve ter no centro de massa do sistema para poder escapar da atração gravitacional das estrelas?",
   "alts": [
-   "$\\dfrac{8V}{B^2D^2}$",
-   "$\\dfrac{12V}{B^2D^2}$",
-   "$\\dfrac{16V}{B^2D^2}$",
-   "$\\dfrac{24V}{B^2D^2}$",
-   "$\\dfrac{32V}{B^2D^2}$"
+   "$2^{2/7}\\sqrt{\\dfrac{Gm}{L}}$",
+   "$2^{7/4}\\sqrt{\\dfrac{GM}{L}}$",
+   "$2\\sqrt{\\dfrac{2GM}{L}}$",
+   "$\\sqrt{\\dfrac{7GM}{2L}}$",
+   "$2\\sqrt{\\dfrac{Gm}{4L}}$"
   ],
-  "g": 4
+  "g": 1
  },
  {
   "id": "en24-f15",
@@ -315,18 +312,16 @@
   "disc": "Física",
   "n": 15,
   "ass": [
-   "MHS|Energia MHS",
-   "MHS|Massa Mola",
-   "Dinâmica Retilínea|Plano Inclinado"
+   "Ondas 2|Fenda Dupla"
   ],
   "fig": "figuras/en-2024/en24-f15.png",
-  "st": "Analise as figuras abaixo.\n\n{{fig}}\n\nAs figuras acima representam um bloco de massa m que está preso a uma mola ideal de comprimento natural L e constante elástica k. Em equilíbrio, a lateral direita do bloco está a uma distância $x_1$ da parede. Sob a ação de uma força externa F, o bloco é deslocado, ao longo do plano, para uma nova posição, tal que a sua lateral direita está a uma distância $x_2$ da parede. Ao ser liberado dessa posição, o bloco executa um movimento harmônico simples (MHS). Assinale a opção que apresenta a energia cinética do bloco, em joules, na posição em que a lateral direita do bloco está a uma distância $x_3$ da parede.\n\nDados: $\\theta = 30^\\circ$; $m = 2{,}00\\ \\mathrm{kg}$; $k = 5{,}00\\times 10^2\\ \\mathrm{N/m}$; $x_2 - x_1 = 5{,}00\\ \\mathrm{cm}$; $x_3 = L$; e $g = 10{,}0\\ \\mathrm{m/s^2}$.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta o experimento de Young, montado em um laboratório didático de física. As distâncias $d_1$, $d_2$, $d_3$ e $d_4$ são ajustáveis conforme o espaço disponível no laboratório, as fendas A, B e C são estreitas e o feixe de luz é monocromático, podendo emitir luz em diferentes frequências. Para facilitar a identificação das franjas claras pelos alunos durante as aulas, o professor marcou no anteparo as linhas correspondentes ao centro dessas franjas, que são obtidas quando a fonte emite luz de comprimento de onda $\\lambda$ e na condição em que $d_2$ (distância entre os centros das fendas B e C) é muito menor que $d_4$. Dessa forma, $d_5$ é a distância $\\overline{OP}$, entre o centro da franja clara central e a primeira franja clara adjacente a ela. O professor decide que o experimento será remontado em outro laboratório maior e, para isso, lista algumas possibilidades de alteração na montagem experimental. São elas:\n\nI- Duplicar $d_1$ e $d_3$, mantendo inalteradas $d_2$, $d_4$ e $\\lambda$.\n\nII- Duplicar $d_2$ e $d_4$, mantendo inalteradas $d_1$, $d_3$ e $\\lambda$.\n\nIII- Duplicar $d_1$ e reduzir $d_4$ pela metade, mantendo inalteradas $d_2$, $d_3$ e $\\lambda$.\n\nIV- Duplicar $d_2$ e reduzir $\\lambda$ pela metade, mantendo inalteradas $d_1$, $d_3$ e $d_4$.\n\nDentre as possíveis alterações listadas acima, assinale a opção que apresenta aquelas que manterão a distância $d_5$ inalterada, permitindo aproveitar as marcas anteriores no anteparo.",
   "alts": [
-   "$52{,}5\\times 10^{-2}$",
-   "$62{,}5\\times 10^{-2}$",
-   "$72{,}5\\times 10^{-2}$",
-   "$1{,}13$",
-   "$1{,}20$"
+   "I e II.",
+   "I e III.",
+   "I e IV.",
+   "II e III.",
+   "II e IV."
   ],
   "g": 0
  },
@@ -338,19 +333,19 @@
   "disc": "Física",
   "n": 16,
   "ass": [
-   "Máquinas Térmicas|Motor",
-   "Termodinâmica|Transformações no PxV"
+   "Eletromagnetismo 2|Fem Induzida",
+   "Geradores e Receptores|Leis de Kirchoff"
   ],
   "fig": "figuras/en-2024/en24-f16.png",
-  "st": "Analise o diagrama PV abaixo.\n\n{{fig}}\n\nO diagrama acima representa as transformações termodinâmicas sofridas pela mistura gasolina-ar em um motor de combustão interna (usado em automóveis), que são detalhadas a seguir:\n\n1) processo AB: compressão adiabática;\n\n2) processo BC: aquecimento isovolumétrico;\n\n3) processo CD: expansão adiabática; e\n\n4) processo DA: resfriamento isovolumétrico.\n\nCom base nessas informações e considerando que $Q_{BC}$ e $Q_{DA}$ são, respectivamente, os módulos dos calores trocados entre o gás e o meio externo nos processos BC e DA, assinale a opção que apresenta a expressão correta para o cálculo do rendimento do ciclo.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta uma espira condutora retangular, de lados $a = 2{,}0\\ \\mathrm{m}$ e $b = 3{,}0\\ \\mathrm{m}$ e resistência $R = 1{,}0\\ \\Omega$, conectada a uma fonte ideal com uma força eletromotriz dada por $\\varepsilon_{fonte} = 2{,}0\\ \\mathrm{V}$. Metade da espira encontra-se em uma região onde existe um campo magnético uniforme $\\vec{B}$, perpendicular ao plano da espira, e dirigido para dentro do papel. O módulo do campo magnético é dado por $B(t) = 0{,}40 + 1{,}2\\,t$, com B em teslas e t em segundos. Em $t = 10\\ \\mathrm{s}$, qual é o valor da intensidade, em ampères, e o sentido da corrente elétrica na espira, respectivamente?",
   "alts": [
-   "$Q_{BC}/(Q_{BC}+Q_{DA})$",
-   "$Q_{DA}/(Q_{BC}-Q_{DA})$",
-   "$(Q_{BC}-Q_{DA})/Q_{DA}$",
-   "$(Q_{BC}-Q_{DA})/Q_{BC}$",
-   "$(Q_{BC}+Q_{DA})/Q_{BC}$"
+   "1,6 ; horário",
+   "1,6 ; anti-horário",
+   "2,0 ; horário",
+   "3,6 ; horário",
+   "3,6 ; anti-horário"
   ],
-  "g": 3
+  "g": 1
  },
  {
   "id": "en24-f17",
@@ -360,17 +355,17 @@
   "disc": "Física",
   "n": 17,
   "ass": [
-   "Calorimetria|Fourier",
-   "Termometria e Dilatação|Escalas de Temperatura"
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Polias"
   ],
-  "fig": "figuras/en-2024/en24-f17.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA Lei de Fourier é uma lei da condução de calor através de um material de comprimento L cujas extremidades (de mesma área A) estão entre duas temperaturas distintas ($T_1 < T_2$). De acordo com a Lei de Fourier, o fluxo de calor por unidade de tempo ($\\phi$) é calculado por $\\phi = \\Delta T\\,(k\\cdot A)/L$, onde $\\Delta T$ é a diferença de temperatura ($T_2 - T_1$), L é o comprimento do material e k é a sua condutibilidade térmica. O termo $L/(k\\cdot A)$ representa, portanto, uma resistência térmica à passagem de calor. A Lei de Fourier é análoga à Lei de Ohm (em eletricidade), sendo $\\Delta T$ correspondente à $\\Delta V$ (diferença de potencial elétrico), $\\phi$ correspondente a i (corrente elétrica) e $L/(k\\cdot A)$ correspondente à R (resistência do resistor). Assim, se materiais de condutibilidades elétricas diferentes forem colocados em série, a resistência térmica equivalente pode ser calculada tal como a resistência elétrica equivalente para resistores associados em série. Na figura acima, dois condutores de condutibilidades térmicas diferentes ($k_1$ e $k_2$), de comprimentos diferentes ($L_1$ e $L_2$) estão lado a lado, cada um deles em contato com dois reservatórios térmicos diferentes. A área em contato com os reservatórios é a mesma nos dois condutores, de maneira que o fluxo de calor nos dois condutores ocorre através da mesma área A. Assinale a opção que apresenta o fluxo de calor por unidade de tempo, em watts, para a situação apresentada.\n\nDados: $k_1 = 0{,}10\\ \\mathrm{W/(m\\cdot{}^\\circ C)}$; $k_2 = 0{,}20\\ \\mathrm{W/(m\\cdot{}^\\circ C)}$; $L_1 = 0{,}10\\ \\mathrm{m}$; $L_2 = 0{,}040\\ \\mathrm{m}$; $A_1 = A_2 = 3{,}0\\ \\mathrm{m^2}$; $T_1 = 4{,}0\\ {}^\\circ\\mathrm{F}$; e $T_2 = 40\\ {}^\\circ\\mathrm{F}$.",
+  "fig": null,
+  "st": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa $m^*$ (tal que $m + m^* > M$) que poderá ser erguida pelo elevador a uma velocidade constante igual a v.",
   "alts": [
-   "$1{,}3\\times 10^3$",
-   "$7{,}0\\times 10^2$",
-   "$9{,}0\\times 10^1$",
-   "$6{,}7\\times 10^1$",
-   "$5{,}0\\times 10^1$"
+   "$M + \\dfrac{P}{gv}$",
+   "$M - \\dfrac{P}{gv}$",
+   "$\\dfrac{P}{gv} - m$",
+   "$\\dfrac{P}{gv} - (M - m)$",
+   "$\\dfrac{P}{gv} + (M - m)$"
   ],
   "g": 4
  },
@@ -382,16 +377,16 @@
   "disc": "Física",
   "n": 18,
   "ass": [
-   "Estática dos sólidos|Equilíbrio de Torque"
+   "Hidrostática|Empuxo"
   ],
   "fig": "figuras/en-2024/en24-f18.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima representa esquematicamente as forças que são aplicadas por dois homens ao transportar uma barra homogênea (de massa m e comprimento L) ao longo de uma escada inclinada (paralela a ela), fazendo um ângulo $\\theta$ com a horizontal. Sendo $F_1$ e $F_2$ as forças exercidas pelos homens que estão, respectivamente, na parte mais alta e mais baixa da escada, e $\\alpha$ e $\\beta$ os ângulos formados por essas forças, respectivamente, com a vertical, coloque V (verdadeiro) ou F (falso) nas sentenças abaixo, referentes às condições de equilíbrio durante o transporte, e assinale a opção correta.\n\n( ) Se $\\alpha = \\beta$ e $F_1 = F_2$, a barra estará em equilíbrio rotacional em relação ao centro de massa da barra, qualquer que seja o valor de $\\alpha$ e $F_1$.\n\n( ) Se $F_1 = F_2$, a barra estará em equilíbrio translacional em relação ao solo mesmo se os ângulos $\\alpha$ e $\\beta$ forem diferentes, quaisquer que sejam os valores de $\\alpha$ e $\\beta$.\n\n( ) Se $\\alpha = \\beta = 0$ e $F_1 = F_2 = mg/2$, a barra estará em equilíbrio rotacional em relação ao centro de massa da barra e estará em equilíbrio translacional em relação ao solo.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um cilindro sólido de raio R e altura H, flutuando em um recipiente contendo água, com metade do seu volume submerso. Considere que no interior do cilindro existe, concêntrica a ele, uma cavidade cilíndrica de raio r e altura h. Sabendo que a densidade do material de que é feito o cilindro é igual à densidade da água e que $H = 1{,}5h$, calcule a razão $r/R$ e assinale a opção correta.",
   "alts": [
-   "(V) (F) (F)",
-   "(V) (V) (F)",
-   "(F) (V) (V)",
-   "(V) (V) (V)",
-   "(F) (F) (V)"
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{\\sqrt{2}}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{\\sqrt{5}}{3}$",
+   "$\\dfrac{\\sqrt{3}}{2}$"
   ],
   "g": 4
  },
@@ -403,19 +398,18 @@
   "disc": "Física",
   "n": 19,
   "ass": [
-   "Capacitores|Cálculo Capacitância",
-   "Capacitores|Carga Armazenada"
+   "Potencial elétrico|Potencial e Equipotenciais"
   ],
   "fig": "figuras/en-2024/en24-f19.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra dois capacitores de placas paralelas iguais, $C_1$ e $C_2$, com uma carga total Q distribuída entre eles e a mesma distância d entre as placas. Considere que, no instante $t = 0$, a distância entre as placas do capacitor $C_1$ começa a aumentar uniformemente com velocidade v enquanto que, para o capacitor $C_2$, a distância começa a diminuir uniformemente com a mesma velocidade v. Desprezando a resistência dos fios, qual é a intensidade da corrente elétrica que se estabelece no circuito devido ao movimento das placas?",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta três cargas pontuais ($q_1$, $q_2$ e $q_3$), no vácuo, mantidas fixas nos vértices de um triângulo retângulo de lados $L_1 = 30\\ \\mathrm{cm}$ e $L_2 = 40\\ \\mathrm{cm}$. Sabendo-se que $q_1 = +20\\ \\mu\\mathrm{C}$, $q_2 = -40\\ \\mu\\mathrm{C}$ e $q_3 = +60\\ \\mu\\mathrm{C}$, calcule o trabalho, em joules, que um agente externo deve executar para trocar as posições de $q_2$ e $q_3$ e assinale a opção correta.\n\nDado: Constante eletrostática $k = 9{,}0\\cdot 10^9\\ \\mathrm{N\\cdot m^2/C^2}$",
   "alts": [
-   "$\\dfrac{Qv}{4d}$",
-   "$\\dfrac{Qv}{2d}$",
-   "$\\dfrac{Qv}{d}$",
-   "$\\dfrac{2Qv}{d}$",
-   "$\\dfrac{4Qv}{d}$"
+   "$24$",
+   "$4{,}8$",
+   "$2{,}4$",
+   "$-4{,}8$",
+   "$-24$"
   ],
-  "g": 1
+  "g": 0
  },
  {
   "id": "en24-f20",
@@ -425,19 +419,18 @@
   "disc": "Física",
   "n": 20,
   "ass": [
-   "Acústica|Doppler",
-   "Acústica|Batimento"
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
   ],
   "fig": "figuras/en-2024/en24-f20.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nUm receptor localizado em O capta ondas sonoras provenientes de duas ambulâncias A e B, que emitem um sinal sonoro de mesma frequência $1{,}0\\times 10^2\\ \\mathrm{Hz}$. As duas ambulâncias se deslocam em sentidos opostos, a uma velocidade $v_s/10$, onde $v_s$ é a velocidade do som no ar. Devido à superposição das ondas sonoras que chegam no receptor, a onda resultante possui batimentos com frequência $f_{bat}$. Assinale a opção que apresenta o valor mais próximo da frequência $f_{bat}$, em hertz.",
+  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um esquema formado por um caramujo de massa m e uma cunha, de massa $M = 7m$ e ângulo de base $\\theta$, sobre uma superfície horizontal sem atrito. Considere que, inicialmente, tanto a cunha quanto o caramujo estão em repouso em relação à superfície horizontal. Quando o caramujo começa a subir com velocidade u em relação ao plano inclinado da cunha, a cunha passa a se mover com velocidade v em relação à superfície horizontal. Sabendo que $u = 10v$, qual é o ângulo $\\theta$?",
   "alts": [
-   "$2{,}0\\times 10^0$",
-   "$2{,}0\\times 10^1$",
-   "$9{,}0\\times 10^1$",
-   "$1{,}1\\times 10^2$",
-   "$2{,}0\\times 10^2$"
+   "$\\mathrm{arcsen}\\left(\\dfrac{2}{5}\\right)$",
+   "$\\mathrm{arcsen}\\left(\\dfrac{1}{2}\\right)$",
+   "$\\arccos\\left(\\dfrac{4}{5}\\right)$",
+   "$\\arccos\\left(\\dfrac{7}{10}\\right)$",
+   "$\\arccos\\left(\\dfrac{1}{2}\\right)$"
   ],
-  "g": 1
+  "g": 2
  },
  {
   "id": "en24-f21",
@@ -447,19 +440,18 @@
   "disc": "Física",
   "n": 21,
   "ass": [
-   "Termodinâmica|Primeira Lei",
    "Termodinâmica|Transformações no PxV"
   ],
   "fig": null,
-  "st": "Considere que um recipiente contendo n mols de um gás ideal diatômico, inicialmente a uma temperatura $T_i$, está na vertical e imerso em um reservatório térmico de temperatura T ($T > T_i$) e pressão P (constante) com o qual troca calor. Na parte superior do recipiente, há um êmbolo móvel (de diâmetro d e massa desprezível) que pode deslizar sem atrito. Após atingir o equilíbrio térmico, um sensor detectou que o êmbolo subiu uma distância $\\Delta y$ (com velocidade constante) em relação à sua posição inicial (quando o gás estava à temperatura $T_i$). Assinale a opção que apresenta o valor mais próximo da variação da energia interna do gás, em joules, durante o processo.\n\nDados: $\\Delta y = (5{,}0/\\pi)\\ \\mathrm{cm}$; $d = 10\\ \\mathrm{cm}$; e $P = 1{,}0\\times 10^5\\ \\mathrm{Pa}$.",
+  "st": "A pressão manométrica de um pneu de automóvel é de $205\\ \\mathrm{kPa}$ antes de iniciar uma viagem em um local onde a pressão atmosférica é de $95\\ \\mathrm{kPa}$ e a temperatura é de $25\\ {}^\\circ\\mathrm{C}$ (considere que o ar no interior do pneu está em equilíbrio térmico com o meio externo). Ao término da viagem, a pressão manométrica verificada no mesmo pneu foi de $225\\ \\mathrm{kPa}$, em uma cidade onde a pressão atmosférica é de $105\\ \\mathrm{kPa}$. Admitindo que o comportamento do ar seja igual ao comportamento de um gás ideal e sabendo que o volume do pneu aumentou em 5%, assinale a opção que apresenta a melhor aproximação para a temperatura do ar do pneu medida após o término da viagem.",
   "alts": [
-   "$1{,}9\\times 10^1$",
-   "$3{,}1\\times 10^1$",
-   "$4{,}4\\times 10^1$",
-   "$7{,}5\\times 10^1$",
-   "$1{,}3\\times 10^2$"
+   "$29\\ {}^\\circ\\mathrm{C}$",
+   "$35\\ {}^\\circ\\mathrm{C}$",
+   "$44\\ {}^\\circ\\mathrm{C}$",
+   "$71\\ {}^\\circ\\mathrm{C}$",
+   "$85\\ {}^\\circ\\mathrm{C}$"
   ],
-  "g": 1
+  "g": 3
  },
  {
   "id": "en24-f22",
@@ -469,18 +461,17 @@
   "disc": "Física",
   "n": 22,
   "ass": [
-   "Refração, Dioptros e Prismas|Lei de Snell",
-   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+   "Acústica|Decibéis"
   ],
-  "fig": "figuras/en-2024/en24-f22.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima representa a refração (vista de cima) das frentes de ondas eletromagnéticas planas (linhas contínuas) ao se propagarem do meio 1 para o meio 2 (a interface entre os meios está representada pela linha tracejada). As direções de propagação das frentes de ondas incidentes e refratadas estão indicadas pelos seus vetores velocidade $v_1$ e $v_2$, respectivamente. Os comprimentos da onda eletromagnética antes e depois da refração são, respectivamente, $\\lambda_1$ e $\\lambda_2$, conforme indicado na figura, cuja razão $\\lambda_1/\\lambda_2 = \\sqrt{2}/2$. Considerando que a frequência não é alterada pela refração, coloque V (verdadeiro) ou F (falso) nas sentenças abaixo e assinale a opção correta.\n\n( ) O meio 2 é mais refringente que o meio 1, e haverá refração para qualquer que seja o valor de $\\alpha$.\n\n( ) O meio 1 é mais refringente que o meio 2, e só haverá refração se $\\alpha \\geq 45^\\circ$.\n\n( ) O meio 2 é mais refringente que o meio 1, e só haverá refração se $\\alpha \\geq 45^\\circ$.\n\n( ) O meio 1 é mais refringente que o meio 2, e se $\\beta = 60^\\circ$, então $\\alpha = \\mathrm{arcsen}(\\sqrt{6}/4)$.",
+  "fig": null,
+  "st": "Os protetores auriculares são equipamentos de proteção individual (EPI) extremamente importantes em ambientes ou situações em que haverá exposição a elevados níveis sonoros, evitando assim desconforto (dor) ou perda de audição a longo prazo. Suponha que o som emitido durante um exercício de tiro em um navio se propague como uma onda esférica, e que o oficial de segurança está a uma distância $r_1$ (em linha reta) do canhão (fonte sonora). Desse modo, desconsiderando-se as perdas de energia durante a propagação da onda sonora, o uso de um protetor auricular capaz de reduzir em $36\\ \\mathrm{dB}$ o nível sonoro terá efeito similar a se afastar quantas vezes do canhão, em termos de $r_1$?",
   "alts": [
-   "(F)(F)(F)(F)",
-   "(V)(F)(F)(F)",
-   "(F)(V)(F)(F)",
-   "(F)(V)(F)(V)",
-   "(F)(F)(V)(F)"
+   "$6{,}0\\,r_1$",
+   "$10^{1{,}8}\\,r_1$",
+   "$10^{3{,}6}\\,r_1$",
+   "$10^{18}\\,r_1$",
+   "$10^{36}\\,r_1$"
   ],
-  "g": 2
+  "g": 1
  }
 ]

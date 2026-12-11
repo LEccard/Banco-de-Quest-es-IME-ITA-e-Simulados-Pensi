@@ -7,19 +7,19 @@
   "disc": "Física",
   "n": 1,
   "ass": [
-   "Dinâmica Retilínea|Atrito",
-   "Cinemática escalar|MRU e MUV"
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
   ],
   "fig": "figuras/en-2023/en23-f01.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura mostra uma caixa de comprimento L, sendo arrastada em um espaço confinado de largura D por meio de um cabo, na horizontal, cuja tensão tem módulo igual a T. A caixa possui massa m e o coeficiente de atrito cinético entre a caixa e o solo é igual a $\\mu_c$. Assinale a alternativa que corresponde ao intervalo de tempo $\\Delta t$ que o cabo deve atuar (contado a partir do instante em que, partindo do repouso, adquire velocidade $v > 0$) para que ela percorra a distância $\\Delta S = D - L$ sem colidir com os limites do espaço confinado, de modo que a caixa encerre o deslocamento $\\Delta S$ com velocidade nula, evitando danos ao conteúdo do seu interior. Desconsidere a resistência do ar.",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA Figura mostra uma pequena bola de massa m imediatamente antes e imediatamente depois de colidir elasticamente com uma cunha de massa $M = (4/3)m$ e ângulo $\\theta = 45^\\circ$, que por sua vez encontra-se inicialmente em repouso sobre uma superfície horizontal sem atrito. Imediatamente antes da colisão a bola tem uma velocidade horizontal de módulo $v_0$. Sabendo-se que, imediatamente depois da colisão, a bola se move para cima na vertical com velocidade de módulo $v_1$ enquanto que a cunha adquire uma velocidade horizontal, qual a razão $v_1/v_0$?",
   "alts": [
-   "$\\dfrac{2(D-L)m}{T-mg\\mu_c}$",
-   "$\\left(\\dfrac{2(D-L)m}{T-mg\\mu_c}\\right)^{1/2}$",
-   "$\\dfrac{2(D-L)m^2g\\mu_c}{T(T-mg\\mu_c)}$",
-   "$m^2\\left(\\dfrac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^2$",
-   "$m\\left(\\dfrac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^{1/2}$"
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{1}{2}$",
+   "$\\sqrt{\\dfrac{1}{3}}$",
+   "$\\sqrt{\\dfrac{1}{2}}$",
+   "$\\sqrt{\\dfrac{2}{3}}$"
   ],
-  "g": 4
+  "g": 1
  },
  {
   "id": "en23-f02",
@@ -29,16 +29,16 @@
   "disc": "Física",
   "n": 2,
   "ass": [
-   "Estática dos sólidos|Equilíbrio de Torque"
+   "Ondas 2|Fenda Dupla"
   ],
   "fig": "figuras/en-2023/en23-f02.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nUm pedreiro de peso $P = 1{,}0\\times 10^3\\ \\mathrm{N}$ está fazendo reparos em um muro. Ele utiliza como andaime uma tábua de massa $m_T$ e comprimento L (massa uniformemente distribuída) apoiada simetricamente sobre dois cavaletes idênticos. Para que ele tenha mais espaço para se deslocar sobre a tábua, decide colocar um balde contendo água (de massa total $m_1$) em uma das extremidades da tábua e um outro balde contendo argamassa (de massa total $m_2$) na outra extremidade, conforme indicado na figura acima. Sendo as seções retas dos baldes (vistos de cima) quadradas, de lado a, considere que as massas de água e de argamassa estão uniformemente distribuídas nos baldes e que o centro de gravidade do homem está sobre a sua mediana vertical, e assinale a opção que apresenta a distância mínima d, em metros, que o pedreiro deve manter do balde contendo argamassa para que a tábua esteja em equilíbrio.\n\nDados: $g = 10\\ \\mathrm{m/s^2}$; $L = 4{,}5\\ \\mathrm{m}$; $a = 0{,}5\\ \\mathrm{m}$; $m_1 = 3{,}0\\ \\mathrm{kg}$; $m_2 = 49\\ \\mathrm{kg}$ e $m_T = 6{,}0\\ \\mathrm{kg}$.",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nNuma experiência de interferência de Young as fendas, estreitas e paralelas, $F_1$ e $F_2$, são iluminadas com luz monocromática de frequência f em um meio em que a velocidade da luz é c. Obtém-se no anteparo distante um sistema de franjas, em que o máximo central, localizado em o, está separado do segundo mínimo seguinte, da distância y. Sendo d a distância entre as fendas e L a distância entre as fendas e o anteparo (com $d/L \\cong 0$), a razão $y/L$ é dada por:",
   "alts": [
-   "$3{,}0\\times 10^{-2}$",
-   "$5{,}0\\times 10^{-2}$",
-   "$3{,}0\\times 10^{-1}$",
-   "$1{,}4\\times 10^{-1}$",
-   "$1{,}9\\times 10^{-1}$"
+   "$\\dfrac{c}{2fd}$",
+   "$\\dfrac{c}{3fd}$",
+   "$\\dfrac{3c}{2fd}$",
+   "$\\dfrac{3fd}{2c}$",
+   "$\\dfrac{fd}{2c}$"
   ],
   "g": 2
  },
@@ -50,18 +50,19 @@
   "disc": "Física",
   "n": 3,
   "ass": [
-   "Dinâmica Curvilínea|Força Centrípeta"
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Dinâmica Retilínea|D'Alambert"
   ],
-  "fig": "figuras/en-2023/en23-f03.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um bloco de massa M, pendendo verticalmente de uma corda ideal que, por sua vez, passa por um pequeno tubo fixo e está presa na outra extremidade a uma pequena esfera de massa m se movendo em uma trajetória circular horizontal com velocidade constante. Sendo g a aceleração da gravidade e L o comprimento da corda entre a esfera e a extremidade superior do tubo, que expressão permite calcular o período do movimento circular da esfera para que o bloco permaneça em repouso em relação ao tubo fixo?",
+  "fig": null,
+  "st": "Um projétil de peso P é lançado a partir de uma superfície horizontal plana. Considere que durante todo o voo do projétil sopra um vento contrário, na horizontal, aplicando ao projétil uma força horizontal constante de módulo $P/4$. Sabendo-se que não há interferência do vento na direção vertical, de que ângulo com a superfície horizontal o projétil deve ser lançado de modo que a altura máxima alcançada pelo projétil seja igual ao seu alcance ao retornar ao solo?",
   "alts": [
-   "$2\\pi\\sqrt{\\dfrac{mg}{ML}}$",
-   "$2\\pi\\sqrt{\\dfrac{2mL}{Mg}}$",
-   "$2\\pi\\sqrt{\\dfrac{2Mg}{mL}}$",
-   "$2\\pi\\sqrt{\\dfrac{mL}{Mg}}$",
-   "$2\\pi\\sqrt{\\dfrac{ML}{mg}}$"
+   "$\\mathrm{arctg}(2)$",
+   "$\\mathrm{arctg}(1)$",
+   "$\\mathrm{arctg}\\left(\\dfrac{4}{5}\\right)$",
+   "$\\mathrm{arctg}\\left(\\dfrac{2}{3}\\right)$",
+   "$\\mathrm{arctg}\\left(\\dfrac{1}{2}\\right)$"
   ],
-  "g": 3
+  "g": 0
  },
  {
   "id": "en23-f04",
@@ -71,16 +72,17 @@
   "disc": "Física",
   "n": 4,
   "ass": [
-   "Ondas 1|Velocidade da Onda"
+   "Calorimetria|Fourier",
+   "Calorimetria|Calor Sensível e Latente"
   ],
-  "fig": null,
-  "st": "Ondas de gravidade são ondas oceânicas que são formadas devido à gravidade. A velocidade de propagação dessas ondas depende da profundidade h, obedecendo a relação $v = \\sqrt{gh}$, em que g é a aceleração da gravidade, igual a $10\\ \\mathrm{m/s^2}$. Em particular, tais ondas são classificadas como ondas rasas se a medida de meio comprimento de onda é maior que a profundidade local. Suponha que um navio esteja atracado num porto (parado em relação ao solo) numa região em que a profundidade é de $20\\ \\mathrm{m}$. É correto afirmar que ele é atingido por ondas rasas quando o intervalo de tempo decorrido entre a chegada de duas cristas consecutivas no casco desse navio é:",
+  "fig": "figuras/en-2023/en23-f04.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUma barra cilíndrica de $1{,}0\\ \\mathrm{m}$ de comprimento e base de área $5{,}0\\ \\mathrm{cm^2}$ está envolta por um isolante térmico e possui uma de suas extremidades mantida em contato térmico com uma câmara de vapor de água em ebulição. A outra extremidade da barra está imersa em uma cuba que contém uma mistura bifásica de água e gelo em equilíbrio térmico. Sabe-se que o coeficiente de condutividade térmica do cilindro é $0{,}50\\ \\mathrm{cal/s\\cdot cm}\\cdot{}^\\circ\\mathrm{C}$ e o calor latente de fusão do gelo é $80\\ \\mathrm{cal/g}$. Determine a massa de gelo que se funde em 144 segundos e a temperatura da barra cilíndrica a uma distância situada a $80\\ \\mathrm{cm}$ da extremidade mais fria e assinale a opção correta. (Dado: A pressão atmosférica é a do nível do mar.)",
   "alts": [
-   "menor que $0{,}2\\sqrt{2}$ segundos.",
-   "menor que $\\sqrt{2}$ segundos.",
-   "menor que $2\\sqrt{2}$ segundos.",
-   "maior que $2\\sqrt{2}$ segundos.",
-   "maior que $0{,}2\\sqrt{2}$ segundos."
+   "$2{,}5\\ \\mathrm{g}$ e $20\\ {}^\\circ\\mathrm{C}$",
+   "$3{,}0\\ \\mathrm{g}$ e $20\\ {}^\\circ\\mathrm{C}$",
+   "$3{,}7\\ \\mathrm{g}$ e $60\\ {}^\\circ\\mathrm{C}$",
+   "$4{,}5\\ \\mathrm{g}$ e $80\\ {}^\\circ\\mathrm{C}$",
+   "$6{,}2\\ \\mathrm{g}$ e $80\\ {}^\\circ\\mathrm{C}$"
   ],
   "g": 3
  },
@@ -92,16 +94,17 @@
   "disc": "Física",
   "n": 5,
   "ass": [
-   "Termometria e Dilatação|Escalas de Temperatura"
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
   ],
   "fig": null,
-  "st": "Um termistor é um dispositivo eletrônico, em estado sólido, cuja principal característica é a rápida variação da resistência elétrica com a temperatura. A resistência R pode ser descrita na forma $R = R_0 e^{B/T}$, sendo $R_0$ e B constantes características do termistor em questão, em Ohms e Kelvin, respectivamente, e T a temperatura do dispositivo. Suponha que um laboratório de física possui apenas termômetros na escala Réaumur, expressa em °R. A uma temperatura de 48 °R, a resistência do termistor é $R_1\\ \\Omega$, e, a uma temperatura de 80 °R, a resistência do termistor é $R_2\\ \\Omega$. Assim, assinale a opção que apresenta a variação $\\Delta R = R_2 - R_1$ para essa variação de temperatura, expressa em termos de $R_0$ e B.\n\nDados: temperatura de fusão do gelo = 0 °R; e temperatura de ebulição da água = 80 °R.",
+  "st": "Uma máquina térmica recebe calor de uma fonte quente com temperatura de $927\\ {}^\\circ\\mathrm{C}$ e dissipa o calor para uma fonte fria a $27\\ {}^\\circ\\mathrm{C}$. Sabendo que a taxa de calor recebido é de $100\\ \\mathrm{kJ/s}$ e que o seu máximo rendimento é 2,5 vezes maior que o rendimento real, a potência útil, em kW, que essa máquina poderá produzir será de:",
   "alts": [
-   "$R_0\\left(e^{B/373} - e^{B/333}\\right)$",
-   "$R_0\\left(e^{B/353} - e^{B/321}\\right)$",
-   "$R_0\\left(e^{B/80} - e^{B/48}\\right)$",
-   "$R_0 e^{B/32}$",
-   "$R_0 e^{B/40}$"
+   "$30{,}0$",
+   "$45{,}0$",
+   "$75{,}0$",
+   "$84{,}0$",
+   "$90{,}0$"
   ],
   "g": 0
  },
@@ -113,16 +116,17 @@
   "disc": "Física",
   "n": 6,
   "ass": [
-   "Calorimetria|Fourier"
+   "Hidrodinâmica|Bernoulli",
+   "Hidrodinâmica|Continuidade"
   ],
   "fig": null,
-  "st": "O custo com a refrigeração de um ambiente é aproximadamente proporcional à taxa com que o calor é absorvido pelo ambiente dividida pelo coeficiente de desempenho (CD) do ar-condicionado. Uma sala de aula possui ar-condicionado e apenas uma das quatro paredes da sala, que possui área A, espessura L e condutividade térmica k, recebe sol diretamente. Em um dia típico de calor, a temperatura do lado externo dessa parede é de $38\\ {}^\\circ\\mathrm{C}$. Em um instante inicial ($t_1$), a temperatura do ar dentro da sala de aula está em $18\\ {}^\\circ\\mathrm{C}$. Em seguida, 25 alunos entram na sala emitindo calor, cada um, a uma taxa de $100\\ \\mathrm{W}$. Após um certo tempo, no instante $t_2$, o ar do ambiente atinge novamente o equilíbrio térmico a $18\\ {}^\\circ\\mathrm{C}$. Desprezando as trocas de calor do ambiente interno da sala com o piso, com o teto e com as outras três paredes e considerando que entre os instantes $t_1$ e $t_2$ a temperatura externa se manteve constante e que nenhum aluno entrou ou saiu da sala, é correto afirmar que o custo com a refrigeração no instante $t_2$ será:\n\nDados: CD = 3,0; $k = 0{,}1\\ \\mathrm{W/m\\cdot K}$; $A = 50\\ \\mathrm{m^2}$; e $L = 20\\ \\mathrm{cm}$.",
+  "st": "A companhia de água e esgoto de uma cidade instalou $70\\ \\mathrm{km}$ de tubulação para abastecimento de um novo bairro com capacidade de conduzir $1{,}20\\ \\mathrm{m^3/s}$ de água por dia. Admita que no ponto de captação de água a área da seção transversal da tubulação seja de $0{,}600\\ \\mathrm{m^2}$ e possua uma pressão igual a $400\\ \\mathrm{kPa}$. A diferença entre o nível do ponto de captação e o ponto de abastecimento de água é de $40{,}0\\ \\mathrm{m}$ de altura. Sabendo que a área da seção transversal da tubulação no ponto de abastecimento é de $0{,}150\\ \\mathrm{m^2}$, determine a pressão da água na tubulação no ponto de abastecimento e assinale a opção correta.\n\nDados: $g = 10\\ \\mathrm{m/s^2}$; $\\rho_{água} = 1000\\ \\mathrm{kg/m^3}$. O escoamento é laminar, em regime estacionário e pode-se desprezar a viscosidade da água.",
   "alts": [
-   "5 vezes maior do que no instante $t_1$.",
-   "6 vezes maior do que no instante $t_1$.",
-   "25 vezes maior do que no instante $t_1$.",
-   "100 vezes maior do que no instante $t_1$.",
-   "igual ao do instante $t_1$."
+   "$370\\ \\mathrm{kPa}$",
+   "$770\\ \\mathrm{kPa}$",
+   "$800\\ \\mathrm{kPa}$",
+   "$830\\ \\mathrm{kPa}$",
+   "$834\\ \\mathrm{kPa}$"
   ],
   "g": 1
  },
@@ -134,19 +138,18 @@
   "disc": "Física",
   "n": 7,
   "ass": [
-   "Eletromagnetismo 1|Força Magnética",
-   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+   "Hidrostática|Pascal/Prensa Hidráulica"
   ],
   "fig": "figuras/en-2023/en23-f07.png",
-  "st": "Examine as figuras abaixo.\n\n{{fig}}\n\nA Figura 1 apresenta um elétron, num certo instante $t_1$, se movendo no sentido positivo do eixo y, penetrando com velocidade v em uma região onde existem um vetor campo elétrico $\\vec{E}$, paralelo ao eixo x, e um vetor campo magnético $\\vec{B}$, perpendicular ao plano xy, não representado na Figura. A Figura 2 apresenta a componente x do vetor força resultante, $\\vec{F}$, sobre o elétron em função da velocidade v do elétron no instante $t_1$. Sabendo que ambos os campos são uniformes e constantes, usando o sistema de eixos coordenados da Figura 1, calcule o módulo e o sentido do vetor $\\vec{B}$, ao longo do eixo z, e assinale a opção correta.\n\nDado: carga do elétron $= -1{,}6\\cdot 10^{-19}\\ \\mathrm{C}$",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima representa um conjunto de dois pistões de diâmetros $D_1$ e $D_2$ em equilíbrio no interior de dois cilindros fechados. Considerando que a pressão na câmara 2 é $P_2$ e é duas vezes maior que a pressão $P_3$ na câmara 3, qual a pressão na câmara 1?",
   "alts": [
-   "$0{,}50\\ \\mathrm{mT}$; sentido positivo",
-   "$0{,}50\\ \\mathrm{mT}$; sentido negativo",
-   "$5{,}0\\ \\mathrm{mT}$; sentido positivo",
-   "$5{,}0\\ \\mathrm{mT}$; sentido negativo",
-   "$50\\ \\mathrm{mT}$; sentido negativo"
+   "$P_2\\,\\dfrac{D_1^2+2D_2^2}{D_1^2}$",
+   "$P_2\\,\\dfrac{D_1^2+D_2^2}{D_1^2}$",
+   "$P_3\\,\\dfrac{D_1^2+D_2^2}{D_1^2}$",
+   "$P_3\\,\\dfrac{3D_2^2-D_1^2}{D_1^2}$",
+   "$P_2\\,\\dfrac{D_1^2-D_2^2}{D_1^2}$"
   ],
-  "g": 4
+  "g": 2
  },
  {
   "id": "en23-f08",
@@ -156,18 +159,17 @@
   "disc": "Física",
   "n": 8,
   "ass": [
-   "Termodinâmica|Primeira Lei",
-   "Termodinâmica|Transformações no PxV",
-   "Máquinas Térmicas|Motor"
+   "Cinemática escalar|MRU e MUV",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
   ],
-  "fig": null,
-  "st": "Um gás ideal diatômico, funcionando como substância de trabalho de uma máquina térmica, passa ciclicamente por três processos termodinâmicos. São eles:\n\n1) processo AB: compressão isobárica, sendo realizado um trabalho de $100\\ \\mathrm{J}$ sobre o gás para reduzir o seu volume;\n\n2) processo BC: absorção de calor a volume constante; e\n\n3) processo CA: expansão isotérmica, sendo realizado um trabalho de $300\\ \\mathrm{J}$ pelo gás.\n\nConsidere que o número de mols do gás permanece constante e igual a n em todos os processos termodinâmicos, que R é a constante universal dos gases ideais e que $C_V$ e $C_P$ são os calores específicos molares a volume e pressão constantes, respectivamente. Coloque V (verdadeiro) ou F (falso) nas afirmativas abaixo e assinale a opção que apresenta a sequência correta.\n\n( ) O calor total absorvido pelo gás, ao final de um ciclo, é de $400\\ \\mathrm{J}$.\n\n( ) A troca de calor entre o gás e o meio externo no processo CA é diferente de zero.\n\n( ) O calor absorvido no processo AB é igual a $\\left(\\dfrac{7}{2}\\right)nC_P(T_B - T_A)$, em que $T_B$ e $T_A$ são as temperaturas nos estados B e A, respectivamente.\n\n( ) O calor absorvido no processo BC é igual a $\\left(\\dfrac{3}{2}\\right)nR(T_C - T_B)$, em que $T_C$ e $T_B$ são as temperaturas nos estados C e B, respectivamente.",
+  "fig": "figuras/en-2023/en23-f08.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUma pequena pedra é lançada verticalmente para baixo, de cima de uma passarela de altura $H = 8{,}75\\ \\mathrm{m}$, a uma velocidade de $15{,}0\\ \\mathrm{m/s}$, para atingir um automóvel de comprimento $L = 3{,}5\\ \\mathrm{m}$, que trafega em uma rodovia plana se aproximando da passarela. No instante em que a pedra é lançada, o automóvel está com uma velocidade de $12{,}0\\ \\mathrm{m/s}$ e aceleração constante de $4{,}0\\ \\mathrm{m/s^2}$. Sabendo que a pedra atingiu a rodovia imediatamente após a traseira do automóvel ter passado pelo ponto de colisão entre a pedra e a rodovia, qual a distância D em que o automóvel se encontra da passarela no instante do lançamento? (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
   "alts": [
-   "(V) (V) (V) (F)",
-   "(F) (F) (F) (F)",
-   "(F) (V) (F) (F)",
-   "(F) (V) (F) (V)",
-   "(V) (F) (F) (V)"
+   "$2{,}0\\ \\mathrm{m}$",
+   "$2{,}5\\ \\mathrm{m}$",
+   "$3{,}0\\ \\mathrm{m}$",
+   "$4{,}5\\ \\mathrm{m}$",
+   "$6{,}5\\ \\mathrm{m}$"
   ],
   "g": 2
  },
@@ -179,17 +181,17 @@
   "disc": "Física",
   "n": 9,
   "ass": [
-   "MHS|Velocidade/Aceleração Máxima",
-   "Dinâmica Retilínea|Associação de Molas"
+   "MHS|Energia MHS",
+   "Trabalho Energia e Potência|Conservação de Energia"
   ],
-  "fig": null,
-  "st": "Um oscilador harmônico simples formado por sistema massa-mola, apoiado sobre uma superfície horizontal sem atrito, tem sua amplitude de oscilação limitada a A, devido à máxima compressão possível em uma mola (situação em que a mola fica com comprimento $L_{min}$, ou seja, sem espaço entre os seus enrolamentos). Dada esta limitação, a aceleração de um bloco de massa m acoplado a uma mola de constante elástica $k_1$ possui valor máximo igual a $a_{máx}$. Entretanto, deseja-se aumentar esse valor da aceleração máxima do mesmo bloco. Uma das possibilidades é acoplar, em paralelo com a primeira, uma outra mola de constante elástica igual a $k_2$ e que mantenha a mesma amplitude de oscilação A. Numa situação hipotética que se deseja, no mínimo, quintuplicar o valor de $a_{máx}$, a razão $k_2/k_1$ deverá ser, no mínimo igual a:",
+  "fig": "figuras/en-2023/en23-f09.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUm objeto de massa M de dimensões desprezíveis é preso ao topo de uma mola ideal vertical que está fixada ao chão. O comprimento inicial da mola sem o objeto é $L_M$. Quando o objeto estiver em equilíbrio, o comprimento da mola é $L_E$. Em um determinado instante, quando o objeto está repousando em sua posição de equilíbrio, ele recebe um golpe forte para baixo com um martelo de forma que sua velocidade inicial seja v. Sendo g a aceleração da gravidade, determine a altura máxima acima do chão que o objeto poderá alcançar e assinale a opção correta.",
   "alts": [
-   "$3$",
-   "$4$",
-   "$5$",
-   "$24$",
-   "$25$"
+   "$v\\cdot\\sqrt{\\dfrac{L_M+L_E}{g}}$",
+   "$v\\cdot\\sqrt{\\dfrac{L_M-L_E}{g}}+L_E$",
+   "$v\\cdot\\sqrt{\\dfrac{v\\cdot(L_M-L_E)}{g}}+L_E$",
+   "$v\\cdot\\sqrt{\\dfrac{M^2g}{L_M-L_E}}+L_M$",
+   "$v\\cdot\\sqrt{\\dfrac{L_M-L_E}{g}}+L_M$"
   ],
   "g": 1
  },
@@ -201,19 +203,19 @@
   "disc": "Física",
   "n": 10,
   "ass": [
-   "Eletromagnetismo 2|Fio Infinito",
-   "Eletromagnetismo 2|Espira Circular"
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Estática dos sólidos|Equilíbrio de Torque"
   ],
   "fig": "figuras/en-2023/en23-f10.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nNa figura acima, estão representados um fio retilíneo muito longo, perpendicular ao plano do papel, percorrido por uma corrente $I_1$ e uma espira circular de raio R no plano do papel percorrida pela corrente $I_2$. Os sentidos das correntes estão indicados na figura acima, ou seja, $I_1$ é dirigida para dentro do papel e $I_2$ está no sentido anti-horário. As duas correntes criam um vetor campo magnético resultante $B_R$ no centro C da espira. Calcule o valor da razão $I_1/I_2$ para que o módulo de $B_R$ em C seja o dobro do módulo do vetor campo magnético criado pela corrente $I_2$ em C, e assinale a opção correta.",
+  "st": "Observe as figuras abaixo.\n\n{{fig}}\n\nA Figura 1 mostra um fio condutor de densidade volumétrica $\\rho$ e seção reta A, dobrado na forma de U com os três lados iguais, inicialmente dispostos no plano yz. O fio pode girar em torno de um eixo horizontal fixo e está imerso em um campo magnético uniforme vertical B dirigido para cima. Quando pelo condutor passa uma corrente elétrica, o condutor se desloca e, após estabelecido o equilíbrio, passa a fazer um ângulo $\\theta$ com a vertical, conforme ilustrado na Figura 2. Sendo g a aceleração da gravidade, a intensidade da corrente elétrica é dada por:",
   "alts": [
-   "$\\sqrt{3}\\pi$",
-   "$\\pi$",
-   "$\\dfrac{\\pi}{2}$",
-   "$\\dfrac{1}{\\pi}$",
-   "$\\dfrac{1}{2\\pi}$"
+   "$\\dfrac{2g\\rho}{AB}\\,\\mathrm{tg}\\,\\theta$",
+   "$\\dfrac{gA\\rho}{B}\\,\\mathrm{sen}\\,\\theta$",
+   "$\\dfrac{BA\\rho}{g}\\,\\mathrm{sen}\\,\\theta$",
+   "$\\dfrac{gA\\rho}{2B}\\,\\mathrm{tg}\\,\\theta$",
+   "$\\dfrac{2gA\\rho}{B}\\,\\mathrm{tg}\\,\\theta$"
   ],
-  "g": 0
+  "g": 4
  },
  {
   "id": "en23-f11",
@@ -223,19 +225,19 @@
   "disc": "Física",
   "n": 11,
   "ass": [
-   "Capacitores|Carga Armazenada",
-   "Geradores e Receptores|Leis de Kirchoff"
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
   ],
   "fig": "figuras/en-2023/en23-f11.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um circuito com um capacitor C, duas fontes ideais $\\varepsilon_1$ e $\\varepsilon_2$, dois resistores $R_1$ e $R_2$ e uma chave S. Considere que, inicialmente, a chave S permaneceu aberta por um longo tempo de forma que o capacitor adquiriu uma carga $q_0$. Se a chave S for fechada e assim permanecer também por um longo tempo, a variação percentual da carga no capacitor em relação à carga inicial $q_0$ é de:\n\nDados: $C = 20\\ \\mu\\mathrm{F}$; $\\varepsilon_1 = 4{,}0\\ \\mathrm{V}$; $\\varepsilon_2 = 5{,}0\\ \\mathrm{V}$; $R_1 = 0{,}30\\ \\Omega$ e $R_2 = 0{,}20\\ \\Omega$",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra um pêndulo cônico na região entre duas placas planas e paralelas, uniformemente carregadas. O pêndulo consiste em um pequeno objeto de massa $m = 1\\cdot 10^{-4}\\ \\mathrm{kg}$ carregado eletricamente, com uma carga $q = +4\\cdot 10^{-6}\\ \\mathrm{C}$, preso à extremidade inferior de um fio fino isolante, de comprimento $L = 2\\cdot 10^{-1}\\ \\mathrm{m}$, movendo-se em uma circunferência horizontal com velocidade constante. Sendo $\\theta = 30^\\circ$ o ângulo de inclinação do fio com a direção vertical e $5\\cdot 10^2\\ \\mathrm{N/C}$ o campo elétrico uniforme estabelecido entre as placas, qual a energia cinética do pêndulo, em joules? (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
   "alts": [
-   "10%",
-   "8%",
-   "−8%",
-   "−10%",
-   "−12%"
+   "$5\\sqrt{3}\\cdot 10^{-4}$",
+   "$2\\sqrt{3}\\cdot 10^{-4}$",
+   "$\\dfrac{5\\sqrt{3}\\cdot 10^{-4}}{3}$",
+   "$\\dfrac{2\\sqrt{3}\\cdot 10^{-5}}{3}$",
+   "$5\\sqrt{3}\\cdot 10^{-5}$"
   ],
-  "g": 2
+  "g": 4
  },
  {
   "id": "en23-f12",
@@ -245,19 +247,19 @@
   "disc": "Física",
   "n": 12,
   "ass": [
-   "Cinemática escalar|Lançamento Vertical e Queda Livre",
-   "Cinemática escalar|Gráficos"
+   "Gravitação Universal|Energia Potencial",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
   ],
-  "fig": "figuras/en-2023/en23-f12.png",
-  "st": "Considere uma pequena bola sendo lançada verticalmente para cima ao longo de um eixo y. Assinale a opção que apresenta o gráfico que pode representar a velocidade v da bola em função da altura y desde o instante do lançamento até o instante da máxima altura alcançada pela bola.\n\n{{fig}}",
+  "fig": null,
+  "st": "Duas partículas A e B de massas m e 2m, respectivamente, são liberadas a partir do repouso a uma distância d uma da outra. Em seguida as partículas se moverão exclusivamente sob o efeito da atração gravitacional mútua. Sendo G a constante gravitacional, quando a distância entre as partículas se reduzir a $d/2$, o módulo da velocidade de A será dado por:",
   "alts": [
-   "gráfico (A) da figura",
-   "gráfico (B) da figura",
-   "gráfico (C) da figura",
-   "gráfico (D) da figura",
-   "gráfico (E) da figura"
+   "$\\sqrt{\\dfrac{Gm}{2d}}$",
+   "$\\sqrt{\\dfrac{Gm}{3d}}$",
+   "$2\\cdot\\sqrt{\\dfrac{2Gm}{3d}}$",
+   "$3\\cdot\\sqrt{\\dfrac{Gm}{2d}}$",
+   "$3\\cdot\\sqrt{\\dfrac{3Gm}{2d}}$"
   ],
-  "g": 3
+  "g": 2
  },
  {
   "id": "en23-f13",
@@ -267,20 +269,19 @@
   "disc": "Física",
   "n": 13,
   "ass": [
-   "Hidrodinâmica|Bernoulli",
-   "Hidrodinâmica|Continuidade",
-   "Hidrostática|Tubo em U"
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone"
   ],
   "fig": "figuras/en-2023/en23-f13.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta uma esquematização de uma tubulação hidráulica horizontal pela qual escoa um líquido ideal em regime permanente. Os pontos 1 e 2 indicados, pertencentes a uma mesma reta horizontal, estão situados sobre os ramos de um tubo em forma de U contendo mercúrio, de massa específica $\\mu_{Hg}$, em que se observa, no mercúrio, um desnível h. As áreas das seções retas $S_1$ e $S_2$ são, respectivamente, $A_1$ e $A_2$, tal que $A_1 = 3A_2$. Sendo g a aceleração da gravidade e sabendo que a massa específica do líquido é $\\mu_{Hg}/10$, qual é o módulo da velocidade do líquido no ponto 2?",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNo circuito elétrico ilustrado na figura acima estão representados um gerador de força eletromotriz $\\varepsilon = 4{,}0\\ \\mathrm{V}$ e resistência interna $r = 1{,}0\\ \\Omega$, cinco resistores de resistência $R = 2{,}0\\ \\Omega$ e um amperímetro ideal A. Sabendo-se que os fios de ligação têm resistências desprezíveis, qual o valor da intensidade da corrente elétrica, em ampères, medida pelo amperímetro?",
   "alts": [
-   "$\\dfrac{1}{3}\\sqrt{gh}$",
-   "$\\dfrac{2}{3}\\sqrt{gh}$",
-   "$\\sqrt{\\dfrac{2gh}{3}}$",
-   "$3\\sqrt{\\dfrac{gh}{10}}$",
-   "$\\dfrac{9}{2}\\sqrt{gh}$"
+   "$0{,}50$",
+   "$1{,}0$",
+   "$1{,}5$",
+   "$2{,}0$",
+   "$2{,}5$"
   ],
-  "g": 4
+  "g": 1
  },
  {
   "id": "en23-f14",
@@ -290,19 +291,19 @@
   "disc": "Física",
   "n": 14,
   "ass": [
-   "Gravitação Universal|Velocidade de Escape",
-   "Gravitação Universal|Energia Potencial"
+   "Termometria e Dilatação|Dilatação",
+   "Cinemática escalar|Transmissão de Movimento"
   ],
   "fig": "figuras/en-2023/en23-f14.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nConsidere um sistema formado por quatro estrelas iguais, cada qual de massa M. Os centros dessas estrelas encontram-se nos vértices de um quadrado de lado L, conforme a figura acima, de tal forma que o sistema assim formado gira em torno do centro do quadrado com velocidade angular constante. Sendo G a constante gravitacional, se um meteorito de massa m passar pelo centro de massa do sistema, perpendicularmente ao plano da órbita, qual é a menor velocidade que o meteorito deve ter no centro de massa do sistema para poder escapar da atração gravitacional das estrelas?",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra uma barra composta por dois materiais metálicos distintos 1 e 2, cujos comprimentos, a uma temperatura $T_0$, são $L_1$ e $L_2$, com $L_1 = 1{,}5\\,L_2$. A barra encontra-se apoiada sobre dois cilindros presos a uma haste vertical, que podem girar, sem atrito, em torno de seus respectivos eixos. A barra toca os cilindros em suas extremidades nos pontos P e Q e é aquecida a uma determinada temperatura $T_F$. À medida que ocorre a dilatação térmica linear da barra, os cilindros A, de raio $R_A$, e B, de raio $R_B$, com $R_A = 1{,}2\\,R_B$, giram em torno de seus respectivos eixos $45^\\circ$ e $60^\\circ$, respectivamente, a partir de seus pontos de contato com a barra. Sabendo que a barra não desliza sobre os cilindros e que $\\alpha_1$ e $\\alpha_2$ são os coeficientes de dilatação térmica lineares, respectivamente, dos materiais 1 e 2, qual a razão $\\alpha_1/\\alpha_2$?",
   "alts": [
-   "$2^{2/7}\\sqrt{\\dfrac{Gm}{L}}$",
-   "$2^{7/4}\\sqrt{\\dfrac{GM}{L}}$",
-   "$2\\sqrt{\\dfrac{2GM}{L}}$",
-   "$\\sqrt{\\dfrac{7GM}{2L}}$",
-   "$2\\sqrt{\\dfrac{Gm}{4L}}$"
+   "$3/5$",
+   "$3/4$",
+   "$9/10$",
+   "$1$",
+   "$8/5$"
   ],
-  "g": 1
+  "g": 0
  },
  {
   "id": "en23-f15",
@@ -312,16 +313,16 @@
   "disc": "Física",
   "n": 15,
   "ass": [
-   "Ondas 2|Fenda Dupla"
+   "Estática dos sólidos|Equilíbrio de Torque"
   ],
   "fig": "figuras/en-2023/en23-f15.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta o experimento de Young, montado em um laboratório didático de física. As distâncias $d_1$, $d_2$, $d_3$ e $d_4$ são ajustáveis conforme o espaço disponível no laboratório, as fendas A, B e C são estreitas e o feixe de luz é monocromático, podendo emitir luz em diferentes frequências. Para facilitar a identificação das franjas claras pelos alunos durante as aulas, o professor marcou no anteparo as linhas correspondentes ao centro dessas franjas, que são obtidas quando a fonte emite luz de comprimento de onda $\\lambda$ e na condição em que $d_2$ (distância entre os centros das fendas B e C) é muito menor que $d_4$. Dessa forma, $d_5$ é a distância $\\overline{OP}$, entre o centro da franja clara central e a primeira franja clara adjacente a ela. O professor decide que o experimento será remontado em outro laboratório maior e, para isso, lista algumas possibilidades de alteração na montagem experimental. São elas:\n\nI- Duplicar $d_1$ e $d_3$, mantendo inalteradas $d_2$, $d_4$ e $\\lambda$.\n\nII- Duplicar $d_2$ e $d_4$, mantendo inalteradas $d_1$, $d_3$ e $\\lambda$.\n\nIII- Duplicar $d_1$ e reduzir $d_4$ pela metade, mantendo inalteradas $d_2$, $d_3$ e $\\lambda$.\n\nIV- Duplicar $d_2$ e reduzir $\\lambda$ pela metade, mantendo inalteradas $d_1$, $d_3$ e $d_4$.\n\nDentre as possíveis alterações listadas acima, assinale a opção que apresenta aquelas que manterão a distância $d_5$ inalterada, permitindo aproveitar as marcas anteriores no anteparo.",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nNa figura acima, os corpos 1 e 2 encontram-se em equilíbrio e estão suspensos por um conjunto de cinco fios ideais A, B, C, D e E. Se a massa do corpo 1 é $20\\ \\mathrm{kg}$, a massa do corpo 2, em kg, deve ser igual a:",
   "alts": [
-   "I e II.",
-   "I e III.",
-   "I e IV.",
-   "II e III.",
-   "II e IV."
+   "$10(\\sqrt{3}+1)$",
+   "$20\\sqrt{3}$",
+   "$20(\\sqrt{3}+1)$",
+   "$40\\sqrt{3}$",
+   "$100\\sqrt{3}$"
   ],
   "g": 0
  },
@@ -333,19 +334,18 @@
   "disc": "Física",
   "n": 16,
   "ass": [
-   "Eletromagnetismo 2|Fem Induzida",
-   "Geradores e Receptores|Leis de Kirchoff"
+   "Acústica|Decibéis"
   ],
-  "fig": "figuras/en-2023/en23-f16.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta uma espira condutora retangular, de lados $a = 2{,}0\\ \\mathrm{m}$ e $b = 3{,}0\\ \\mathrm{m}$ e resistência $R = 1{,}0\\ \\Omega$, conectada a uma fonte ideal com uma força eletromotriz dada por $\\varepsilon_{fonte} = 2{,}0\\ \\mathrm{V}$. Metade da espira encontra-se em uma região onde existe um campo magnético uniforme $\\vec{B}$, perpendicular ao plano da espira, e dirigido para dentro do papel. O módulo do campo magnético é dado por $B(t) = 0{,}40 + 1{,}2\\,t$, com B em teslas e t em segundos. Em $t = 10\\ \\mathrm{s}$, qual é o valor da intensidade, em ampères, e o sentido da corrente elétrica na espira, respectivamente?",
+  "fig": null,
+  "st": "Com intuito de melhorar o conforto acústico dos militares embarcados nos navios da Marinha, instalou-se um decibelímetro na Praça de Máquinas de um navio patrulha fluvial que opera na região amazônica e verificou-se que o nível de intensidade sonora registrado foi de $80\\ \\mathrm{dB}$ (som 1). O comandante do navio instalou um dispositivo acústico que reduziu esse nível para $60\\ \\mathrm{dB}$ (som 2). Sendo $I_1$ e $I_2$ as intensidades sonoras, respectivamente, dos sons 1 e 2, determine a razão $I_1/I_2$ e assinale a opção correta.",
   "alts": [
-   "1,6 ; horário",
-   "1,6 ; anti-horário",
-   "2,0 ; horário",
-   "3,6 ; horário",
-   "3,6 ; anti-horário"
+   "$2$",
+   "$10$",
+   "$14$",
+   "$20$",
+   "$100$"
   ],
-  "g": 1
+  "g": 4
  },
  {
   "id": "en23-f17",
@@ -355,17 +355,17 @@
   "disc": "Física",
   "n": 17,
   "ass": [
-   "Trabalho Energia e Potência|Trabalho Externo",
-   "Dinâmica Retilínea|Polias"
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
   ],
-  "fig": null,
-  "st": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa $m^*$ (tal que $m + m^* > M$) que poderá ser erguida pelo elevador a uma velocidade constante igual a v.",
+  "fig": "figuras/en-2023/en23-f17.png",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nO diagrama P x V da figura acima representa as quatro transformações termodinâmicas, AB, BC, CD e DA, de um sistema de uma determinada massa de gás ideal. Considere as afirmativas abaixo referentes ao comportamento termodinâmico para esse sistema.\n\nI- No processo de transformação AB, o calor que o sistema absorveu foi menor do que o trabalho que ele realizou.\n\nII- A energia interna do sistema no estado C é menor do que no estado A.\n\nIII- O sistema absorve calor do meio ambiente na transformação AB.\n\nIV- Na transformação BC não há variação da energia interna do sistema.\n\nV- Na transformação CD a energia interna do sistema diminui e não há realização de trabalho.\n\nAssinale a opção que apresenta as afirmativas corretas.",
   "alts": [
-   "$M + \\dfrac{P}{gv}$",
-   "$M - \\dfrac{P}{gv}$",
-   "$\\dfrac{P}{gv} - m$",
-   "$\\dfrac{P}{gv} - (M - m)$",
-   "$\\dfrac{P}{gv} + (M - m)$"
+   "I e II",
+   "I e III",
+   "I, III e IV",
+   "II, III e V",
+   "III, IV e V"
   ],
   "g": 4
  },
@@ -377,18 +377,19 @@
   "disc": "Física",
   "n": 18,
   "ass": [
-   "Hidrostática|Empuxo"
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 1|Força em condutor retilíneo"
   ],
   "fig": "figuras/en-2023/en23-f18.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um cilindro sólido de raio R e altura H, flutuando em um recipiente contendo água, com metade do seu volume submerso. Considere que no interior do cilindro existe, concêntrica a ele, uma cavidade cilíndrica de raio r e altura h. Sabendo que a densidade do material de que é feito o cilindro é igual à densidade da água e que $H = 1{,}5h$, calcule a razão $r/R$ e assinale a opção correta.",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta a montagem de um sistema formado por dois trilhos fixos condutores, paralelos entre si, ligados a uma fonte de fem com resistência interna $r = 1{,}0\\ \\Omega$. Sobre os trilhos encontra-se apoiada uma haste metálica AB, de comprimento $d = 1{,}0\\ \\mathrm{m}$, que pode se deslocar horizontalmente. Não há atrito entre os trilhos e a haste. O sistema encontra-se dentro de um campo de indução magnética $B = 0{,}50\\ \\mathrm{T}$, uniforme, dirigido para baixo, perpendicularmente ao plano do sistema. A haste e os trilhos possuem resistências desprezíveis e a haste é ligada a um bloco de peso $P = 30\\ \\mathrm{N}$ por meio de um fio ideal, preso ao centro da haste e passando por uma polia ideal fixa. Para que o bloco seja erguido com uma velocidade constante $v = 10\\ \\mathrm{m/s}$, qual deve ser o módulo da fem da fonte, em volts?",
   "alts": [
-   "$\\dfrac{1}{3}$",
-   "$\\dfrac{\\sqrt{2}}{3}$",
-   "$\\dfrac{1}{2}$",
-   "$\\dfrac{\\sqrt{5}}{3}$",
-   "$\\dfrac{\\sqrt{3}}{2}$"
+   "$50$",
+   "$55$",
+   "$60$",
+   "$65$",
+   "$70$"
   ],
-  "g": 4
+  "g": 3
  },
  {
   "id": "en23-f19",
@@ -398,16 +399,18 @@
   "disc": "Física",
   "n": 19,
   "ass": [
-   "Potencial elétrico|Potencial e Equipotenciais"
+   "Dinâmica Retilínea|Polias",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Vínculo Geométrico"
   ],
   "fig": "figuras/en-2023/en23-f19.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta três cargas pontuais ($q_1$, $q_2$ e $q_3$), no vácuo, mantidas fixas nos vértices de um triângulo retângulo de lados $L_1 = 30\\ \\mathrm{cm}$ e $L_2 = 40\\ \\mathrm{cm}$. Sabendo-se que $q_1 = +20\\ \\mu\\mathrm{C}$, $q_2 = -40\\ \\mu\\mathrm{C}$ e $q_3 = +60\\ \\mu\\mathrm{C}$, calcule o trabalho, em joules, que um agente externo deve executar para trocar as posições de $q_2$ e $q_3$ e assinale a opção correta.\n\nDado: Constante eletrostática $k = 9{,}0\\cdot 10^9\\ \\mathrm{N\\cdot m^2/C^2}$",
+  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nO bloco 1 de massa $20\\ \\mathrm{kg}$ desliza ao longo de um plano horizontal que possui coeficiente de atrito cinético $\\mu = 0{,}40$. Esse bloco está conectado, por um fio ideal ao bloco 2 de massa $5{,}0\\ \\mathrm{kg}$, como mostrado na figura acima. Em um mesmo intervalo de tempo, o bloco 2 percorre uma distância duas vezes maior que a distância percorrida pelo bloco 1. Sabendo que as polias são ideais, determine as acelerações do bloco 1 e do bloco 2, respectivamente, em $\\mathrm{m/s^2}$, e assinale a opção correta. (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
   "alts": [
-   "$24$",
-   "$4{,}8$",
-   "$2{,}4$",
-   "$-4{,}8$",
-   "$-24$"
+   "$0{,}50$ e $1{,}0$",
+   "$0{,}50$ e $2{,}0$",
+   "$2{,}0$ e $4{,}0$",
+   "$2{,}5$ e $5{,}0$",
+   "$5{,}0$ e $2{,}5$"
   ],
   "g": 0
  },
@@ -419,18 +422,20 @@
   "disc": "Física",
   "n": 20,
   "ass": [
-   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+   "Capacitores|Carga Armazenada",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Geradores e Receptores|Leis de Kirchoff"
   ],
   "fig": "figuras/en-2023/en23-f20.png",
-  "st": "Examine a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta um esquema formado por um caramujo de massa m e uma cunha, de massa $M = 7m$ e ângulo de base $\\theta$, sobre uma superfície horizontal sem atrito. Considere que, inicialmente, tanto a cunha quanto o caramujo estão em repouso em relação à superfície horizontal. Quando o caramujo começa a subir com velocidade u em relação ao plano inclinado da cunha, a cunha passa a se mover com velocidade v em relação à superfície horizontal. Sabendo que $u = 10v$, qual é o ângulo $\\theta$?",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNo circuito elétrico mostrado no esquema da figura acima, um gerador de fem $\\varepsilon$ e resistência interna r é ligado a um resistor e a dois capacitores planos idênticos e perpendiculares entre si, $C_1$ e $C_2$, operando em regime permanente. A distância entre as placas dos capacitores é d e o comprimento das placas, L. Um elétron de massa m e carga e penetra horizontalmente na região entre as placas do capacitor $C_1$, próximo à placa superior, com velocidade $v_0$ constante paralela às placas. Sabendo que o elétron atravessa as regiões entre as placas dos capacitores e sai de $C_2$, próximo à placa da esquerda, com uma velocidade vertical paralela às placas de $C_2$, qual expressão permite calcular a resistência do resistor? Despreze os efeitos gravitacionais, bem como as variações do campo elétrico nas bordas dos capacitores.",
   "alts": [
-   "$\\mathrm{arcsen}\\left(\\dfrac{2}{5}\\right)$",
-   "$\\mathrm{arcsen}\\left(\\dfrac{1}{2}\\right)$",
-   "$\\arccos\\left(\\dfrac{4}{5}\\right)$",
-   "$\\arccos\\left(\\dfrac{7}{10}\\right)$",
-   "$\\arccos\\left(\\dfrac{1}{2}\\right)$"
+   "$rdmv_0^2/(\\varepsilon L|e|+dmv_0^2)$",
+   "$rdmv_0^2/(\\varepsilon d|e|-Lmv_0^2)$",
+   "$r|e|mv_0^2/(\\varepsilon L|e|+dmv_0^2)$",
+   "$r|e|mv_0^2/(\\varepsilon L|e|-dmv_0^2)$",
+   "$rdmv_0^2/(\\varepsilon L|e|-dmv_0^2)$"
   ],
-  "g": 2
+  "g": 4
  },
  {
   "id": "en23-f21",
@@ -440,18 +445,19 @@
   "disc": "Física",
   "n": 21,
   "ass": [
-   "Termodinâmica|Transformações no PxV"
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos"
   ],
   "fig": null,
-  "st": "A pressão manométrica de um pneu de automóvel é de $205\\ \\mathrm{kPa}$ antes de iniciar uma viagem em um local onde a pressão atmosférica é de $95\\ \\mathrm{kPa}$ e a temperatura é de $25\\ {}^\\circ\\mathrm{C}$ (considere que o ar no interior do pneu está em equilíbrio térmico com o meio externo). Ao término da viagem, a pressão manométrica verificada no mesmo pneu foi de $225\\ \\mathrm{kPa}$, em uma cidade onde a pressão atmosférica é de $105\\ \\mathrm{kPa}$. Admitindo que o comportamento do ar seja igual ao comportamento de um gás ideal e sabendo que o volume do pneu aumentou em 5%, assinale a opção que apresenta a melhor aproximação para a temperatura do ar do pneu medida após o término da viagem.",
+  "st": "Uma corda de violão de comprimento L e densidade linear $\\mu$ é colocada próxima a um alto-falante alimentado por um oscilador de frequência variável. Observa-se que, quando a frequência do oscilador varia continuamente em uma certa faixa de frequências, a corda do violão só oscila apreciavelmente em duas determinadas frequências, $f_1$ e $f_2$. Sabendo-se que $f_2$ é maior do que $f_1$, a tração a que a corda está submetida é dada pela expressão:",
   "alts": [
-   "$29\\ {}^\\circ\\mathrm{C}$",
-   "$35\\ {}^\\circ\\mathrm{C}$",
-   "$44\\ {}^\\circ\\mathrm{C}$",
-   "$71\\ {}^\\circ\\mathrm{C}$",
-   "$85\\ {}^\\circ\\mathrm{C}$"
+   "$4L^2(f_2-f_1)^2\\mu$",
+   "$2L(f_2+f_1)\\sqrt{\\mu}$",
+   "$\\dfrac{4L^2(f_2+f_1)^2}{\\mu}$",
+   "$\\dfrac{2L(f_2-f_1)}{\\sqrt{\\mu}}$",
+   "$2L^2(f_2-f_1)^2\\mu^2$"
   ],
-  "g": 3
+  "g": 0
  },
  {
   "id": "en23-f22",
@@ -461,17 +467,17 @@
   "disc": "Física",
   "n": 22,
   "ass": [
-   "Acústica|Decibéis"
+   "Dinâmica Retilínea|Atrito"
   ],
-  "fig": null,
-  "st": "Os protetores auriculares são equipamentos de proteção individual (EPI) extremamente importantes em ambientes ou situações em que haverá exposição a elevados níveis sonoros, evitando assim desconforto (dor) ou perda de audição a longo prazo. Suponha que o som emitido durante um exercício de tiro em um navio se propague como uma onda esférica, e que o oficial de segurança está a uma distância $r_1$ (em linha reta) do canhão (fonte sonora). Desse modo, desconsiderando-se as perdas de energia durante a propagação da onda sonora, o uso de um protetor auricular capaz de reduzir em $36\\ \\mathrm{dB}$ o nível sonoro terá efeito similar a se afastar quantas vezes do canhão, em termos de $r_1$?",
+  "fig": "figuras/en-2023/en23-f22.png",
+  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNa figura acima, o bloco A, de massa m, repousa sobre um piso horizontal sem atrito, enquanto que o bloco B, de massa $m/4$, repousa sobre o bloco A. O coeficiente de atrito estático entre os blocos é $\\mu$. Sendo g a aceleração da gravidade, qual o módulo da maior força horizontal F que deve ser aplicada ao bloco B sem que os blocos deixem de se mover juntos?",
   "alts": [
-   "$6{,}0\\,r_1$",
-   "$10^{1{,}8}\\,r_1$",
-   "$10^{3{,}6}\\,r_1$",
-   "$10^{18}\\,r_1$",
-   "$10^{36}\\,r_1$"
+   "$\\dfrac{5}{16}\\mu mg$",
+   "$\\dfrac{4}{5}\\mu mg$",
+   "$\\dfrac{5}{4}\\mu mg$",
+   "$\\dfrac{5}{3}\\mu mg$",
+   "$\\dfrac{3}{2}\\mu mg$"
   ],
-  "g": 1
+  "g": 0
  }
 ]

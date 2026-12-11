@@ -7,17 +7,18 @@
   "disc": "Física",
   "n": 1,
   "ass": [
-   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
-   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Potencial elétrico|Capacitância"
   ],
-  "fig": "figuras/en-2022/en22-f01.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA Figura mostra uma pequena bola de massa m imediatamente antes e imediatamente depois de colidir elasticamente com uma cunha de massa $M = (4/3)m$ e ângulo $\\theta = 45^\\circ$, que por sua vez encontra-se inicialmente em repouso sobre uma superfície horizontal sem atrito. Imediatamente antes da colisão a bola tem uma velocidade horizontal de módulo $v_0$. Sabendo-se que, imediatamente depois da colisão, a bola se move para cima na vertical com velocidade de módulo $v_1$ enquanto que a cunha adquire uma velocidade horizontal, qual a razão $v_1/v_0$?",
+  "fig": null,
+  "st": "Em relação ao Eletromagnetismo, assinale a opção INCORRETA.",
   "alts": [
-   "$\\dfrac{1}{3}$",
-   "$\\dfrac{1}{2}$",
-   "$\\sqrt{\\dfrac{1}{3}}$",
-   "$\\sqrt{\\dfrac{1}{2}}$",
-   "$\\sqrt{\\dfrac{2}{3}}$"
+   "O campo elétrico resultante nos pontos internos de um condutor, em equilíbrio eletrostático, é nulo.",
+   "Cargas elétricas abandonadas em repouso num campo elétrico e sujeitas apenas à força elétrica deslocam-se, espontaneamente, para pontos de maior potencial elétrico.",
+   "A capacitância eletroestática de um condutor esférico é diretamente proporcional ao seu raio.",
+   "Em todo movimento espontâneo de cargas elétricas num campo elétrico, a energia potencial elétrica diminui.",
+   "O potencial elétrico é constante em todos os pontos da superfície externa de um condutor em equilíbrio eletroestático."
   ],
   "g": 1
  },
@@ -29,16 +30,18 @@
   "disc": "Física",
   "n": 2,
   "ass": [
-   "Ondas 2|Fenda Dupla"
+   "Hidrostática|Pascal/Prensa Hidráulica",
+   "Dinâmica Retilínea|Polias",
+   "Estática dos sólidos|Equilíbrio de Torque"
   ],
   "fig": "figuras/en-2022/en22-f02.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nNuma experiência de interferência de Young as fendas, estreitas e paralelas, $F_1$ e $F_2$, são iluminadas com luz monocromática de frequência f em um meio em que a velocidade da luz é c. Obtém-se no anteparo distante um sistema de franjas, em que o máximo central, localizado em o, está separado do segundo mínimo seguinte, da distância y. Sendo d a distância entre as fendas e L a distância entre as fendas e o anteparo (com $d/L \\cong 0$), a razão $y/L$ é dada por:",
+  "st": "Observe a figura abaixo:\n\n{{fig}}\n\nDois tubos cilíndricos interligados estão cheios de um fluido incompressível de densidade $\\rho = 800\\ \\mathrm{kg/m^3}$. As áreas das faces dos êmbolos são $A_1 = 100\\ \\mathrm{cm^2}$ e $A_2 = 200\\ \\mathrm{cm^2}$. Uma haste articulada, de comprimento 2b, está ligada a um suporte vertical, ambos de massas desprezíveis. O suporte é capaz de se movimentar verticalmente pressionando o êmbolo de área $A_1$, conforme a figura acima. À esquerda na figura, temos um sistema de roldanas, consideradas ideais com fios ideais. Calcule o módulo da força F, em Newtons, para a situação de equilíbrio da figura acima, considerando a diferença de altura $h = 50{,}0\\ \\mathrm{cm}$, $g = 10{,}0\\ \\mathrm{m/s^2}$ e $m = 240\\ \\mathrm{kg}$ e assinale a opção correta.",
   "alts": [
-   "$\\dfrac{c}{2fd}$",
-   "$\\dfrac{c}{3fd}$",
-   "$\\dfrac{3c}{2fd}$",
-   "$\\dfrac{3fd}{2c}$",
-   "$\\dfrac{fd}{2c}$"
+   "$125\\ \\mathrm{N}$",
+   "$145\\ \\mathrm{N}$",
+   "$155\\ \\mathrm{N}$",
+   "$165\\ \\mathrm{N}$",
+   "$175\\ \\mathrm{N}$"
   ],
   "g": 2
  },
@@ -50,19 +53,18 @@
   "disc": "Física",
   "n": 3,
   "ass": [
-   "Cinemática vetorial|Lançamento Oblíquo",
-   "Dinâmica Retilínea|D'Alambert"
+   "Geradores e Receptores|Leis de Kirchoff"
   ],
-  "fig": null,
-  "st": "Um projétil de peso P é lançado a partir de uma superfície horizontal plana. Considere que durante todo o voo do projétil sopra um vento contrário, na horizontal, aplicando ao projétil uma força horizontal constante de módulo $P/4$. Sabendo-se que não há interferência do vento na direção vertical, de que ângulo com a superfície horizontal o projétil deve ser lançado de modo que a altura máxima alcançada pelo projétil seja igual ao seu alcance ao retornar ao solo?",
+  "fig": "figuras/en-2022/en22-f03.png",
+  "st": "Considere o circuito elétrico esquematizado na figura abaixo. Sabendo que os pontos F e C são mantidos em aberto, calcule a diferença de potencial entre os pontos G e C ($V_G - V_C$) e assinale a opção correta.\n\n{{fig}}",
   "alts": [
-   "$\\mathrm{arctg}(2)$",
-   "$\\mathrm{arctg}(1)$",
-   "$\\mathrm{arctg}\\left(\\dfrac{4}{5}\\right)$",
-   "$\\mathrm{arctg}\\left(\\dfrac{2}{3}\\right)$",
-   "$\\mathrm{arctg}\\left(\\dfrac{1}{2}\\right)$"
+   "$-14\\ \\mathrm{V}$",
+   "$-16\\ \\mathrm{V}$",
+   "$-20\\ \\mathrm{V}$",
+   "$-24\\ \\mathrm{V}$",
+   "$-26\\ \\mathrm{V}$"
   ],
-  "g": 0
+  "g": 2
  },
  {
   "id": "en22-f04",
@@ -72,19 +74,18 @@
   "disc": "Física",
   "n": 4,
   "ass": [
-   "Calorimetria|Fourier",
-   "Calorimetria|Calor Sensível e Latente"
+   "Hidrostática|Empuxo"
   ],
-  "fig": "figuras/en-2022/en22-f04.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUma barra cilíndrica de $1{,}0\\ \\mathrm{m}$ de comprimento e base de área $5{,}0\\ \\mathrm{cm^2}$ está envolta por um isolante térmico e possui uma de suas extremidades mantida em contato térmico com uma câmara de vapor de água em ebulição. A outra extremidade da barra está imersa em uma cuba que contém uma mistura bifásica de água e gelo em equilíbrio térmico. Sabe-se que o coeficiente de condutividade térmica do cilindro é $0{,}50\\ \\mathrm{cal/s\\cdot cm}\\cdot{}^\\circ\\mathrm{C}$ e o calor latente de fusão do gelo é $80\\ \\mathrm{cal/g}$. Determine a massa de gelo que se funde em 144 segundos e a temperatura da barra cilíndrica a uma distância situada a $80\\ \\mathrm{cm}$ da extremidade mais fria e assinale a opção correta. (Dado: A pressão atmosférica é a do nível do mar.)",
+  "fig": null,
+  "st": "Uma prancha de surf, de $1\\ \\mathrm{m^2}$ de área e $10\\ \\mathrm{cm}$ de altura, flutua na água com uma parte submersa de altura igual a $2\\ \\mathrm{cm}$. Considerando a prancha como um paralelepípedo retangular, calcule a altura da parte submersa da prancha, em cm, quando um surfista de $70\\ \\mathrm{kg}$ está sobre ela, e assinale a opção correta, sabendo que a situação descrita ocorre em águas paradas e a prancha permanece sempre na horizontal. (Dados: densidade da água $= 10^3\\ \\mathrm{kg/m^3}$; $g = 10\\ \\mathrm{m/s^2}$)",
   "alts": [
-   "$2{,}5\\ \\mathrm{g}$ e $20\\ {}^\\circ\\mathrm{C}$",
-   "$3{,}0\\ \\mathrm{g}$ e $20\\ {}^\\circ\\mathrm{C}$",
-   "$3{,}7\\ \\mathrm{g}$ e $60\\ {}^\\circ\\mathrm{C}$",
-   "$4{,}5\\ \\mathrm{g}$ e $80\\ {}^\\circ\\mathrm{C}$",
-   "$6{,}2\\ \\mathrm{g}$ e $80\\ {}^\\circ\\mathrm{C}$"
+   "$5$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$9$"
   ],
-  "g": 3
+  "g": 4
  },
  {
   "id": "en22-f05",
@@ -94,19 +95,20 @@
   "disc": "Física",
   "n": 5,
   "ass": [
-   "Máquinas Térmicas|Ciclo de Carnot",
-   "Máquinas Térmicas|Motor"
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Atrito"
   ],
-  "fig": null,
-  "st": "Uma máquina térmica recebe calor de uma fonte quente com temperatura de $927\\ {}^\\circ\\mathrm{C}$ e dissipa o calor para uma fonte fria a $27\\ {}^\\circ\\mathrm{C}$. Sabendo que a taxa de calor recebido é de $100\\ \\mathrm{kJ/s}$ e que o seu máximo rendimento é 2,5 vezes maior que o rendimento real, a potência útil, em kW, que essa máquina poderá produzir será de:",
+  "fig": "figuras/en-2022/en22-f05.png",
+  "st": "Conforme a figura abaixo, um canhão, inicialmente parado sobre uma superfície sem atrito, aponta numa direção que forma um ângulo de $60^\\circ$ com a horizontal e atira uma bala de $60\\ \\mathrm{kg}$, cuja velocidade na boca do canhão é de $400\\ \\mathrm{m/s}$. A massa do canhão é de $1000\\ \\mathrm{kg}$. Após o tiro, o canhão desliza sobre a superfície sem atrito e depois entra em uma região com coeficiente de atrito cinético $\\mu_c = 0{,}60$. De acordo com os dados, calcule a distância, em metros, percorrida pelo canhão, na região com atrito, até chegar ao repouso. (Dado: $g = 10\\ \\mathrm{m/s^2}$)\n\n{{fig}}",
   "alts": [
-   "$30{,}0$",
-   "$45{,}0$",
-   "$75{,}0$",
-   "$84{,}0$",
-   "$90{,}0$"
+   "$8{,}0\\ \\mathrm{m}$",
+   "$10\\ \\mathrm{m}$",
+   "$12\\ \\mathrm{m}$",
+   "$14\\ \\mathrm{m}$",
+   "$16\\ \\mathrm{m}$"
   ],
-  "g": 0
+  "g": 2
  },
  {
   "id": "en22-f06",
@@ -116,17 +118,17 @@
   "disc": "Física",
   "n": 6,
   "ass": [
-   "Hidrodinâmica|Bernoulli",
-   "Hidrodinâmica|Continuidade"
+   "Máquinas Térmicas|Refrigerador",
+   "Calorimetria|Calor Sensível e Latente"
   ],
   "fig": null,
-  "st": "A companhia de água e esgoto de uma cidade instalou $70\\ \\mathrm{km}$ de tubulação para abastecimento de um novo bairro com capacidade de conduzir $1{,}20\\ \\mathrm{m^3/s}$ de água por dia. Admita que no ponto de captação de água a área da seção transversal da tubulação seja de $0{,}600\\ \\mathrm{m^2}$ e possua uma pressão igual a $400\\ \\mathrm{kPa}$. A diferença entre o nível do ponto de captação e o ponto de abastecimento de água é de $40{,}0\\ \\mathrm{m}$ de altura. Sabendo que a área da seção transversal da tubulação no ponto de abastecimento é de $0{,}150\\ \\mathrm{m^2}$, determine a pressão da água na tubulação no ponto de abastecimento e assinale a opção correta.\n\nDados: $g = 10\\ \\mathrm{m/s^2}$; $\\rho_{água} = 1000\\ \\mathrm{kg/m^3}$. O escoamento é laminar, em regime estacionário e pode-se desprezar a viscosidade da água.",
+  "st": "Um refrigerador, com eficiência de 40,0%, fornece $1400\\ \\mathrm{J}$ de calor para a fonte quente por ciclo de operação. Sabendo que ele opera fazendo 5,00 ciclos por segundo, calcule em quanto tempo este refrigerador congela $4{,}00\\ \\mathrm{kg}$ de água a $25{,}0\\ {}^\\circ\\mathrm{C}$ e assinale a opção correta. (Dados: calor latente de fusão da água $= 300\\ \\mathrm{kJ/kg}$; calor específico da água $= 4200\\ \\mathrm{J/kg}$)",
   "alts": [
-   "$370\\ \\mathrm{kPa}$",
-   "$770\\ \\mathrm{kPa}$",
-   "$800\\ \\mathrm{kPa}$",
-   "$830\\ \\mathrm{kPa}$",
-   "$834\\ \\mathrm{kPa}$"
+   "$750\\ \\mathrm{s}$",
+   "$810\\ \\mathrm{s}$",
+   "$920\\ \\mathrm{s}$",
+   "$1040\\ \\mathrm{s}$",
+   "$1100\\ \\mathrm{s}$"
   ],
   "g": 1
  },
@@ -138,16 +140,17 @@
   "disc": "Física",
   "n": 7,
   "ass": [
-   "Hidrostática|Pascal/Prensa Hidráulica"
+   "Cinemática escalar|Transmissão de Movimento",
+   "Cinemática escalar|MCU e MCUV"
   ],
   "fig": "figuras/en-2022/en22-f07.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima representa um conjunto de dois pistões de diâmetros $D_1$ e $D_2$ em equilíbrio no interior de dois cilindros fechados. Considerando que a pressão na câmara 2 é $P_2$ e é duas vezes maior que a pressão $P_3$ na câmara 3, qual a pressão na câmara 1?",
+  "st": "Um sistema de polias está conectado por uma correia como na figura abaixo. A polia A, com raio de $18{,}0\\ \\mathrm{cm}$, é concêntrica e solidária à polia B, dentada, com raio de $10{,}0\\ \\mathrm{cm}$. A polia matriz M tem um raio de $25{,}0\\ \\mathrm{cm}$. Sabendo-se que a polia C, também dentada e em contato com a polia B, tem uma aceleração tangencial na borda de módulo constante igual a $2{,}00\\ \\mathrm{m/s^2}$ e que a correia não desliza nas polias, calcule a velocidade angular aproximada da polia matriz M, em rpm, após $10{,}0$ segundos, considerando que o sistema partiu do repouso e que os raios das polias dentadas B e C foram medidos até a altura média dos dentes, e assinale a opção correta. (Dado: $\\pi = 3{,}14$)\n\n{{fig}}",
   "alts": [
-   "$P_2\\,\\dfrac{D_1^2+2D_2^2}{D_1^2}$",
-   "$P_2\\,\\dfrac{D_1^2+D_2^2}{D_1^2}$",
-   "$P_3\\,\\dfrac{D_1^2+D_2^2}{D_1^2}$",
-   "$P_3\\,\\dfrac{3D_2^2-D_1^2}{D_1^2}$",
-   "$P_2\\,\\dfrac{D_1^2-D_2^2}{D_1^2}$"
+   "$9{,}15\\times 10^2$",
+   "$1{,}22\\times 10^3$",
+   "$1{,}38\\times 10^3$",
+   "$1{,}46\\times 10^3$",
+   "$1{,}51\\times 10^3$"
   ],
   "g": 2
  },
@@ -159,17 +162,16 @@
   "disc": "Física",
   "n": 8,
   "ass": [
-   "Cinemática escalar|MRU e MUV",
-   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+   "Estática dos sólidos|Equilíbrio de Torque"
   ],
   "fig": "figuras/en-2022/en22-f08.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUma pequena pedra é lançada verticalmente para baixo, de cima de uma passarela de altura $H = 8{,}75\\ \\mathrm{m}$, a uma velocidade de $15{,}0\\ \\mathrm{m/s}$, para atingir um automóvel de comprimento $L = 3{,}5\\ \\mathrm{m}$, que trafega em uma rodovia plana se aproximando da passarela. No instante em que a pedra é lançada, o automóvel está com uma velocidade de $12{,}0\\ \\mathrm{m/s}$ e aceleração constante de $4{,}0\\ \\mathrm{m/s^2}$. Sabendo que a pedra atingiu a rodovia imediatamente após a traseira do automóvel ter passado pelo ponto de colisão entre a pedra e a rodovia, qual a distância D em que o automóvel se encontra da passarela no instante do lançamento? (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
+  "st": "Um carpinteiro instala uma prateleira na parede presa com um fio inextensível e massa desprezível, conforme a figura abaixo. A massa da prateleira com distribuição uniforme é de $5{,}0\\ \\mathrm{kg}$ e a tração máxima suportada pelo fio é de $1{,}0\\times 10^3\\ \\mathrm{N}$. Usando as dimensões indicadas na figura, calcule a massa máxima, em kg, de uma partícula pontual colocada no ponto A para que o fio não arrebente e assinale a opção correta. (Dado: $g = 10\\ \\mathrm{m/s^2}$)\n\n{{fig}}",
   "alts": [
-   "$2{,}0\\ \\mathrm{m}$",
-   "$2{,}5\\ \\mathrm{m}$",
-   "$3{,}0\\ \\mathrm{m}$",
-   "$4{,}5\\ \\mathrm{m}$",
-   "$6{,}5\\ \\mathrm{m}$"
+   "$35\\ \\mathrm{kg}$",
+   "$40\\ \\mathrm{kg}$",
+   "$45\\ \\mathrm{kg}$",
+   "$50\\ \\mathrm{kg}$",
+   "$55\\ \\mathrm{kg}$"
   ],
   "g": 2
  },
@@ -181,19 +183,19 @@
   "disc": "Física",
   "n": 9,
   "ass": [
-   "MHS|Energia MHS",
-   "Trabalho Energia e Potência|Conservação de Energia"
+   "Termodinâmica|Primeira Lei",
+   "Máquinas Térmicas|Segunda Lei"
   ],
-  "fig": "figuras/en-2022/en22-f09.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nUm objeto de massa M de dimensões desprezíveis é preso ao topo de uma mola ideal vertical que está fixada ao chão. O comprimento inicial da mola sem o objeto é $L_M$. Quando o objeto estiver em equilíbrio, o comprimento da mola é $L_E$. Em um determinado instante, quando o objeto está repousando em sua posição de equilíbrio, ele recebe um golpe forte para baixo com um martelo de forma que sua velocidade inicial seja v. Sendo g a aceleração da gravidade, determine a altura máxima acima do chão que o objeto poderá alcançar e assinale a opção correta.",
+  "fig": null,
+  "st": "Em relação à Termodinâmica, assinale a opção INCORRETA.",
   "alts": [
-   "$v\\cdot\\sqrt{\\dfrac{L_M+L_E}{g}}$",
-   "$v\\cdot\\sqrt{\\dfrac{L_M-L_E}{g}}+L_E$",
-   "$v\\cdot\\sqrt{\\dfrac{v\\cdot(L_M-L_E)}{g}}+L_E$",
-   "$v\\cdot\\sqrt{\\dfrac{M^2g}{L_M-L_E}}+L_M$",
-   "$v\\cdot\\sqrt{\\dfrac{L_M-L_E}{g}}+L_M$"
+   "O trabalho realizado num processo termodinâmico não depende do caminho entre os estados inicial e final de certa massa de um gás perfeito.",
+   "A energia interna de uma dada quantidade de um gás perfeito é função exclusiva de sua temperatura.",
+   "Numa expansão isobárica, de uma certa massa de gás perfeito, a quantidade de calor recebida é maior que o trabalho realizado.",
+   "Em uma transformação cíclica de uma dada massa de um gás perfeito, o calor total trocado é igual ao trabalho realizado.",
+   "É impossível construir uma máquina, operando em ciclos, cujo único efeito seja retirar calor de uma fonte e convertê-lo integralmente em trabalho."
   ],
-  "g": 1
+  "g": 0
  },
  {
   "id": "en22-f10",
@@ -203,19 +205,20 @@
   "disc": "Física",
   "n": 10,
   "ass": [
-   "Eletromagnetismo 1|Força em condutor retilíneo",
-   "Estática dos sólidos|Equilíbrio de Torque"
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Força Elástica"
   ],
   "fig": "figuras/en-2022/en22-f10.png",
-  "st": "Observe as figuras abaixo.\n\n{{fig}}\n\nA Figura 1 mostra um fio condutor de densidade volumétrica $\\rho$ e seção reta A, dobrado na forma de U com os três lados iguais, inicialmente dispostos no plano yz. O fio pode girar em torno de um eixo horizontal fixo e está imerso em um campo magnético uniforme vertical B dirigido para cima. Quando pelo condutor passa uma corrente elétrica, o condutor se desloca e, após estabelecido o equilíbrio, passa a fazer um ângulo $\\theta$ com a vertical, conforme ilustrado na Figura 2. Sendo g a aceleração da gravidade, a intensidade da corrente elétrica é dada por:",
+  "st": "Um sistema massa-mola encontra-se no alto de uma rampa. Na situação ilustrada na figura abaixo, um pequeno bloco de massa $1\\ \\mathrm{kg}$ está em repouso e comprime a mola, de constante elástica $20\\ \\mathrm{N/m}$, gerando um deslocamento de $1\\ \\mathrm{m}$ com relação à posição de equilíbrio da mola. Quando o sistema é liberado, o bloco desce a rampa e atinge uma superfície horizontal (sem perder energia ao passar da rampa para a superfície horizontal). Na superfície horizontal o bloco passa por uma região com coeficiente de atrito cinético $\\mu = 0{,}2$ (não há atrito nas outras regiões) para, em seguida, atingir o ponto A indicado na figura. Considerando as dimensões indicadas na figura e que a rampa tem uma inclinação de $30^\\circ$ com relação à superfície horizontal, determine o módulo da velocidade do bloco, em m/s, quando ele atinge o ponto A, e assinale a opção correta.\n\n{{fig}}\n\nDado: $g = 10\\ \\mathrm{m/s^2}$",
   "alts": [
-   "$\\dfrac{2g\\rho}{AB}\\,\\mathrm{tg}\\,\\theta$",
-   "$\\dfrac{gA\\rho}{B}\\,\\mathrm{sen}\\,\\theta$",
-   "$\\dfrac{BA\\rho}{g}\\,\\mathrm{sen}\\,\\theta$",
-   "$\\dfrac{gA\\rho}{2B}\\,\\mathrm{tg}\\,\\theta$",
-   "$\\dfrac{2gA\\rho}{B}\\,\\mathrm{tg}\\,\\theta$"
+   "$3$",
+   "$4$",
+   "$5$",
+   "$6$",
+   "$7$"
   ],
-  "g": 4
+  "g": 3
  },
  {
   "id": "en22-f11",
@@ -225,17 +228,17 @@
   "disc": "Física",
   "n": 11,
   "ass": [
-   "Dinâmica Curvilínea|Força Centrípeta",
-   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Energia Mecânica"
   ],
-  "fig": "figuras/en-2022/en22-f11.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra um pêndulo cônico na região entre duas placas planas e paralelas, uniformemente carregadas. O pêndulo consiste em um pequeno objeto de massa $m = 1\\cdot 10^{-4}\\ \\mathrm{kg}$ carregado eletricamente, com uma carga $q = +4\\cdot 10^{-6}\\ \\mathrm{C}$, preso à extremidade inferior de um fio fino isolante, de comprimento $L = 2\\cdot 10^{-1}\\ \\mathrm{m}$, movendo-se em uma circunferência horizontal com velocidade constante. Sendo $\\theta = 30^\\circ$ o ângulo de inclinação do fio com a direção vertical e $5\\cdot 10^2\\ \\mathrm{N/C}$ o campo elétrico uniforme estabelecido entre as placas, qual a energia cinética do pêndulo, em joules? (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
+  "fig": null,
+  "st": "Dois satélites artificiais 1 e 2, cuja relação das massas $m_1/m_2 = 2$, estão em órbitas circulares ao redor de um planeta e têm seus períodos de translação relacionados por $T_2/T_1 = 2\\sqrt{2}$. Calcule a relação entre as energias cinéticas $E_{C1}/E_{C2}$ e assinale a opção correta.",
   "alts": [
-   "$5\\sqrt{3}\\cdot 10^{-4}$",
-   "$2\\sqrt{3}\\cdot 10^{-4}$",
-   "$\\dfrac{5\\sqrt{3}\\cdot 10^{-4}}{3}$",
-   "$\\dfrac{2\\sqrt{3}\\cdot 10^{-5}}{3}$",
-   "$5\\sqrt{3}\\cdot 10^{-5}$"
+   "$\\sqrt{2}$",
+   "$2\\sqrt[3]{2}$",
+   "$\\dfrac{\\sqrt{2}}{2}$",
+   "$\\dfrac{\\sqrt[3]{2}}{2}$",
+   "$4$"
   ],
   "g": 4
  },
@@ -247,19 +250,19 @@
   "disc": "Física",
   "n": 12,
   "ass": [
-   "Gravitação Universal|Energia Potencial",
-   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 1|Raio e Período"
   ],
-  "fig": null,
-  "st": "Duas partículas A e B de massas m e 2m, respectivamente, são liberadas a partir do repouso a uma distância d uma da outra. Em seguida as partículas se moverão exclusivamente sob o efeito da atração gravitacional mútua. Sendo G a constante gravitacional, quando a distância entre as partículas se reduzir a $d/2$, o módulo da velocidade de A será dado por:",
+  "fig": "figuras/en-2022/en22-f12.png",
+  "st": "Observe a figura abaixo:\n\n{{fig}}\n\nUm feixe de partículas, carregadas negativamente e com diferentes velocidades penetra em uma região com dois campos perpendiculares entre si, um campo elétrico de módulo $E = 10\\ \\mathrm{V/m}$ e um campo magnético de módulo $B = 5\\times 10^{-2}\\ \\mathrm{T}$, uniformes e constantes, e com direções e sentidos indicados na figura. Na outra extremidade dessa região existe um anteparo com um orifício que permite que somente partículas que não tenham tido sua trajetória desviada o ultrapassem, como ilustrado na figura. Ao ultrapassar o anteparo, as partículas penetram uma outra região de campo magnético constante e uniforme (área cinza na figura), descrevendo uma trajetória circular de raio $R = 1\\ \\mathrm{cm}$. Usando o eixo de coordenadas da figura, calcule o módulo e o sentido do vetor do campo magnético, ao longo do eixo z, na região de área cinza, considerando o módulo da carga de cada partícula $q = 1{,}6\\times 10^{-19}\\ \\mathrm{C}$, e massa de cada partícula $m = 1{,}6\\times 10^{-31}\\ \\mathrm{kg}$ e assinale a opção correta.",
   "alts": [
-   "$\\sqrt{\\dfrac{Gm}{2d}}$",
-   "$\\sqrt{\\dfrac{Gm}{3d}}$",
-   "$2\\cdot\\sqrt{\\dfrac{2Gm}{3d}}$",
-   "$3\\cdot\\sqrt{\\dfrac{Gm}{2d}}$",
-   "$3\\cdot\\sqrt{\\dfrac{3Gm}{2d}}$"
+   "$4\\times 10^{-8}\\ \\mathrm{T}$; sentido positivo",
+   "$2\\times 10^{-8}\\ \\mathrm{T}$; sentido negativo",
+   "$2\\times 10^{-7}\\ \\mathrm{T}$; sentido positivo",
+   "$2\\times 10^{-7}\\ \\mathrm{T}$; sentido negativo",
+   "$2\\times 10^{-8}\\ \\mathrm{T}$; sentido positivo"
   ],
-  "g": 2
+  "g": 1
  },
  {
   "id": "en22-f13",
@@ -269,19 +272,18 @@
   "disc": "Física",
   "n": 13,
   "ass": [
-   "Eletrodinâmica e associação de resistores|Associação de Resistores",
-   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone"
+   "Cinemática vetorial|Lançamento Oblíquo"
   ],
-  "fig": "figuras/en-2022/en22-f13.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNo circuito elétrico ilustrado na figura acima estão representados um gerador de força eletromotriz $\\varepsilon = 4{,}0\\ \\mathrm{V}$ e resistência interna $r = 1{,}0\\ \\Omega$, cinco resistores de resistência $R = 2{,}0\\ \\Omega$ e um amperímetro ideal A. Sabendo-se que os fios de ligação têm resistências desprezíveis, qual o valor da intensidade da corrente elétrica, em ampères, medida pelo amperímetro?",
+  "fig": null,
+  "st": "Considere um projétil arremessado de uma posição a $1{,}0$ metro de altura do solo, com um ângulo de $37^\\circ$ em relação à horizontal. Existe um alvo a $8{,}0\\ \\mathrm{m}$ de distância, na horizontal, da posição de lançamento do projétil, e a $2{,}0$ metros de altura do solo. Calcule o módulo da velocidade inicial do projétil para que ele acerte o alvo e assinale a opção correta. (Dados: $\\mathrm{sen}\\,37^\\circ = 0{,}60$; $\\cos 37^\\circ = 0{,}80$; $g = 10\\ \\mathrm{m/s^2}$)",
   "alts": [
-   "$0{,}50$",
-   "$1{,}0$",
-   "$1{,}5$",
-   "$2{,}0$",
-   "$2{,}5$"
+   "$2{,}0\\ \\mathrm{m/s}$",
+   "$4{,}0\\ \\mathrm{m/s}$",
+   "$6{,}0\\ \\mathrm{m/s}$",
+   "$8{,}0\\ \\mathrm{m/s}$",
+   "$10\\ \\mathrm{m/s}$"
   ],
-  "g": 1
+  "g": 4
  },
  {
   "id": "en22-f14",
@@ -291,17 +293,17 @@
   "disc": "Física",
   "n": 14,
   "ass": [
-   "Termometria e Dilatação|Dilatação",
-   "Cinemática escalar|Transmissão de Movimento"
+   "Hidrostática|Stevin",
+   "Hidrostática|Tubo em U"
   ],
   "fig": "figuras/en-2022/en22-f14.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima mostra uma barra composta por dois materiais metálicos distintos 1 e 2, cujos comprimentos, a uma temperatura $T_0$, são $L_1$ e $L_2$, com $L_1 = 1{,}5\\,L_2$. A barra encontra-se apoiada sobre dois cilindros presos a uma haste vertical, que podem girar, sem atrito, em torno de seus respectivos eixos. A barra toca os cilindros em suas extremidades nos pontos P e Q e é aquecida a uma determinada temperatura $T_F$. À medida que ocorre a dilatação térmica linear da barra, os cilindros A, de raio $R_A$, e B, de raio $R_B$, com $R_A = 1{,}2\\,R_B$, giram em torno de seus respectivos eixos $45^\\circ$ e $60^\\circ$, respectivamente, a partir de seus pontos de contato com a barra. Sabendo que a barra não desliza sobre os cilindros e que $\\alpha_1$ e $\\alpha_2$ são os coeficientes de dilatação térmica lineares, respectivamente, dos materiais 1 e 2, qual a razão $\\alpha_1/\\alpha_2$?",
+  "st": "Observe a figura abaixo:\n\n{{fig}}\n\nNa figura acima, fora de escala, a água e o óleo estão em repouso e a pressão do gás é de $103{,}00\\times 10^3\\ \\mathrm{N/m^2}$. Ao abrir a válvula e liberar o gás para a atmosfera, o nível da água muda. Calcule o quanto o nível da água desce e assinale a opção correta. (Dados: $A_1 = A_2 = 2A_3$; $h_0 = 0{,}250\\ \\mathrm{m}$; $g = 10{,}0\\ \\mathrm{m/s^2}$; $\\rho_{água} = 1000\\ \\mathrm{kg/m^3}$; $\\rho_{óleo} = 800\\ \\mathrm{kg/m^3}$; $P_{atm} = 100{,}00\\times 10^3\\ \\mathrm{N/m^2}$)",
   "alts": [
-   "$3/5$",
-   "$3/4$",
-   "$9/10$",
-   "$1$",
-   "$8/5$"
+   "$0{,}11\\ \\mathrm{m}$",
+   "$0{,}15\\ \\mathrm{m}$",
+   "$0{,}18\\ \\mathrm{m}$",
+   "$0{,}25\\ \\mathrm{m}$",
+   "$0{,}40\\ \\mathrm{m}$"
   ],
   "g": 0
  },
@@ -313,16 +315,16 @@
   "disc": "Física",
   "n": 15,
   "ass": [
-   "Estática dos sólidos|Equilíbrio de Torque"
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
   ],
   "fig": "figuras/en-2022/en22-f15.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nNa figura acima, os corpos 1 e 2 encontram-se em equilíbrio e estão suspensos por um conjunto de cinco fios ideais A, B, C, D e E. Se a massa do corpo 1 é $20\\ \\mathrm{kg}$, a massa do corpo 2, em kg, deve ser igual a:",
+  "st": "Considere 3 pequenas esferas, de mesma massa m e mesma carga q, penduradas por fios idênticos, não condutores e de comprimento L, como ilustrado na figura abaixo. Qual expressão representa o módulo da força elétrica sentida por uma das esferas?\n\n{{fig}}",
   "alts": [
-   "$10(\\sqrt{3}+1)$",
-   "$20\\sqrt{3}$",
-   "$20(\\sqrt{3}+1)$",
-   "$40\\sqrt{3}$",
-   "$100\\sqrt{3}$"
+   "$\\dfrac{4\\sqrt{3}kq^2}{3L^2}$",
+   "$\\dfrac{\\sqrt{3}kq^2}{3L^2}$",
+   "$\\dfrac{12kq^2}{\\sqrt{3}L^2}$",
+   "$\\dfrac{12kq^2}{L^2}$",
+   "$\\dfrac{4kq^2}{3L^2}$"
   ],
   "g": 0
  },
@@ -334,18 +336,19 @@
   "disc": "Física",
   "n": 16,
   "ass": [
-   "Acústica|Decibéis"
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos"
   ],
   "fig": null,
-  "st": "Com intuito de melhorar o conforto acústico dos militares embarcados nos navios da Marinha, instalou-se um decibelímetro na Praça de Máquinas de um navio patrulha fluvial que opera na região amazônica e verificou-se que o nível de intensidade sonora registrado foi de $80\\ \\mathrm{dB}$ (som 1). O comandante do navio instalou um dispositivo acústico que reduziu esse nível para $60\\ \\mathrm{dB}$ (som 2). Sendo $I_1$ e $I_2$ as intensidades sonoras, respectivamente, dos sons 1 e 2, determine a razão $I_1/I_2$ e assinale a opção correta.",
+  "st": "Artur, um musicista, possui em seu baixo uma corda, com densidade linear de $4{,}0\\times 10^{-5}\\ \\mathrm{kg/m}$, afinada em SOL ($f_{SOL} = 392\\ \\mathrm{Hz}$), ou seja, foi tracionada de maneira que a frequência fundamental de vibração da corda, ou primeiro harmônico, seja $392\\ \\mathrm{Hz}$. Artur sabe que ao pressionar a corda no braço do baixo a $10\\ \\mathrm{cm}$ da sua extremidade, esta passa a emitir um som de LÁ ($f_{LÁ} = 440\\ \\mathrm{Hz}$), ou seja, passa a vibrar com uma frequência fundamental de $440\\ \\mathrm{Hz}$. Artur vai colocar uma nova corda no baixo, idêntica à anterior. De acordo com os dados, calcule, aproximadamente, que tração ele deve aplicar à nova corda para que esta fique afinada em LÁ e assinale a opção correta.",
   "alts": [
-   "$2$",
-   "$10$",
-   "$14$",
-   "$20$",
-   "$100$"
+   "$12\\ \\mathrm{N}$",
+   "$19\\ \\mathrm{N}$",
+   "$22\\ \\mathrm{N}$",
+   "$26\\ \\mathrm{N}$",
+   "$32\\ \\mathrm{N}$"
   ],
-  "g": 4
+  "g": 3
  },
  {
   "id": "en22-f17",
@@ -355,19 +358,18 @@
   "disc": "Física",
   "n": 17,
   "ass": [
-   "Termodinâmica|Primeira Lei",
-   "Termodinâmica|Transformações no PxV"
+   "Acústica|Doppler"
   ],
-  "fig": "figuras/en-2022/en22-f17.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nO diagrama P x V da figura acima representa as quatro transformações termodinâmicas, AB, BC, CD e DA, de um sistema de uma determinada massa de gás ideal. Considere as afirmativas abaixo referentes ao comportamento termodinâmico para esse sistema.\n\nI- No processo de transformação AB, o calor que o sistema absorveu foi menor do que o trabalho que ele realizou.\n\nII- A energia interna do sistema no estado C é menor do que no estado A.\n\nIII- O sistema absorve calor do meio ambiente na transformação AB.\n\nIV- Na transformação BC não há variação da energia interna do sistema.\n\nV- Na transformação CD a energia interna do sistema diminui e não há realização de trabalho.\n\nAssinale a opção que apresenta as afirmativas corretas.",
+  "fig": null,
+  "st": "Um submarino lança um torpedo em águas paradas. Ambos se movem na mesma direção e sentido. O submarino com velocidade constante $u_s$ emite um sinal de sonar de frequência $f_0$, cuja onda sonora na água se propaga com velocidade v e recebe o sinal refletido com frequência $f_r$. De acordo com os dados, qual a expressão que representa o módulo da velocidade do torpedo?",
   "alts": [
-   "I e II",
-   "I e III",
-   "I, III e IV",
-   "II, III e V",
-   "III, IV e V"
+   "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v+u_s}{v-u_s}\\right)-1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v+u_s}{v-u_s}\\right)+1\\right]^{-1}$",
+   "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v+u_s}{v-u_s}\\right)+1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v+u_s}{v-u_s}\\right)-1\\right]^{-1}$",
+   "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v-u_s}\\right)-1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v+u_s}{v+u_s}\\right)+1\\right]^{-1}$",
+   "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)+1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)-1\\right]^{-1}$",
+   "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)-1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)+1\\right]^{-1}$"
   ],
-  "g": 4
+  "g": 0
  },
  {
   "id": "en22-f18",
@@ -377,17 +379,17 @@
   "disc": "Física",
   "n": 18,
   "ass": [
-   "Eletromagnetismo 2|Fem Induzida",
-   "Eletromagnetismo 1|Força em condutor retilíneo"
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Ressonância"
   ],
-  "fig": "figuras/en-2022/en22-f18.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nA figura acima apresenta a montagem de um sistema formado por dois trilhos fixos condutores, paralelos entre si, ligados a uma fonte de fem com resistência interna $r = 1{,}0\\ \\Omega$. Sobre os trilhos encontra-se apoiada uma haste metálica AB, de comprimento $d = 1{,}0\\ \\mathrm{m}$, que pode se deslocar horizontalmente. Não há atrito entre os trilhos e a haste. O sistema encontra-se dentro de um campo de indução magnética $B = 0{,}50\\ \\mathrm{T}$, uniforme, dirigido para baixo, perpendicularmente ao plano do sistema. A haste e os trilhos possuem resistências desprezíveis e a haste é ligada a um bloco de peso $P = 30\\ \\mathrm{N}$ por meio de um fio ideal, preso ao centro da haste e passando por uma polia ideal fixa. Para que o bloco seja erguido com uma velocidade constante $v = 10\\ \\mathrm{m/s}$, qual deve ser o módulo da fem da fonte, em volts?",
+  "fig": null,
+  "st": "Um tubo cilíndrico, com ar no seu interior e uma extremidade fechada e outra aberta, possui um comprimento de $0{,}500\\ \\mathrm{m}$ e um diâmetro de $8{,}00\\ \\mathrm{cm}$. Um alto falante, que emite sons na faixa de frequências de $600\\ \\mathrm{Hz}$ a $1000\\ \\mathrm{Hz}$, é posicionado próximo à extremidade aberta do tubo. Calcule em qual frequência emitida pelo alto falante o som entra em ressonância dentro do tubo e assinale a opção correta. (Dado: $v_{som} = 340\\ \\mathrm{m/s}$)",
   "alts": [
-   "$50$",
-   "$55$",
-   "$60$",
-   "$65$",
-   "$70$"
+   "$680\\ \\mathrm{Hz}$",
+   "$720\\ \\mathrm{Hz}$",
+   "$780\\ \\mathrm{Hz}$",
+   "$850\\ \\mathrm{Hz}$",
+   "$910\\ \\mathrm{Hz}$"
   ],
   "g": 3
  },
@@ -399,20 +401,20 @@
   "disc": "Física",
   "n": 19,
   "ass": [
-   "Dinâmica Retilínea|Polias",
-   "Dinâmica Retilínea|Atrito",
-   "Dinâmica Retilínea|Vínculo Geométrico"
+   "Hidrodinâmica|Continuidade",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
   ],
   "fig": "figuras/en-2022/en22-f19.png",
-  "st": "Observe a figura abaixo.\n\n{{fig}}\n\nO bloco 1 de massa $20\\ \\mathrm{kg}$ desliza ao longo de um plano horizontal que possui coeficiente de atrito cinético $\\mu = 0{,}40$. Esse bloco está conectado, por um fio ideal ao bloco 2 de massa $5{,}0\\ \\mathrm{kg}$, como mostrado na figura acima. Em um mesmo intervalo de tempo, o bloco 2 percorre uma distância duas vezes maior que a distância percorrida pelo bloco 1. Sabendo que as polias são ideais, determine as acelerações do bloco 1 e do bloco 2, respectivamente, em $\\mathrm{m/s^2}$, e assinale a opção correta. (Dado: $g = 10\\ \\mathrm{m/s^2}$)",
+  "st": "Um grande reservatório de água está representado na figura abaixo. A água escoa para a atmosfera no ponto indicado na figura por uma seta e observa-se que o diâmetro do filete de água diminui enquanto cai. Calcule a distância a que a água deve cair para que o raio do filete diminua de $1{,}0\\ \\mathrm{cm}$ (diâmetro do filete de água no ponto indicado pela seta) para $0{,}50\\ \\mathrm{cm}$ e assinale a opção correta. (Dados: $g = 10\\ \\mathrm{m/s^2}$; $\\rho_{água} = 1000\\ \\mathrm{kg/m^3}$)\n\n{{fig}}",
   "alts": [
-   "$0{,}50$ e $1{,}0$",
-   "$0{,}50$ e $2{,}0$",
-   "$2{,}0$ e $4{,}0$",
-   "$2{,}5$ e $5{,}0$",
-   "$5{,}0$ e $2{,}5$"
+   "$10\\ \\mathrm{m}$",
+   "$15\\ \\mathrm{m}$",
+   "$35\\ \\mathrm{m}$",
+   "$55\\ \\mathrm{m}$",
+   "$75\\ \\mathrm{m}$"
   ],
-  "g": 0
+  "g": null,
+  "gab": "Questão anulada"
  },
  {
   "id": "en22-f20",
@@ -422,20 +424,18 @@
   "disc": "Física",
   "n": 20,
   "ass": [
-   "Capacitores|Carga Armazenada",
-   "Eletrização, Força e Campo elétrico|Campo Elétrico",
-   "Geradores e Receptores|Leis de Kirchoff"
+   "Refração, Dioptros e Prismas|Prismas"
   ],
   "fig": "figuras/en-2022/en22-f20.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNo circuito elétrico mostrado no esquema da figura acima, um gerador de fem $\\varepsilon$ e resistência interna r é ligado a um resistor e a dois capacitores planos idênticos e perpendiculares entre si, $C_1$ e $C_2$, operando em regime permanente. A distância entre as placas dos capacitores é d e o comprimento das placas, L. Um elétron de massa m e carga e penetra horizontalmente na região entre as placas do capacitor $C_1$, próximo à placa superior, com velocidade $v_0$ constante paralela às placas. Sabendo que o elétron atravessa as regiões entre as placas dos capacitores e sai de $C_2$, próximo à placa da esquerda, com uma velocidade vertical paralela às placas de $C_2$, qual expressão permite calcular a resistência do resistor? Despreze os efeitos gravitacionais, bem como as variações do campo elétrico nas bordas dos capacitores.",
+  "st": "Sabendo que uma onda luminosa de feixe estreito, com comprimento de onda de $550\\ \\mathrm{nm}$, se propagando no ar, incide em uma das faces de um prisma com um ângulo de incidência $i_1 = 60^\\circ$, conforme a figura abaixo, e emerge na outra face com um ângulo de desvio $\\theta = 30^\\circ$, calcule o índice de refração do prisma e assinale a opção correta. (Dado: $n_{ar} = 1{,}0$)\n\n{{fig}}",
   "alts": [
-   "$rdmv_0^2/(\\varepsilon L|e|+dmv_0^2)$",
-   "$rdmv_0^2/(\\varepsilon d|e|-Lmv_0^2)$",
-   "$r|e|mv_0^2/(\\varepsilon L|e|+dmv_0^2)$",
-   "$r|e|mv_0^2/(\\varepsilon L|e|-dmv_0^2)$",
-   "$rdmv_0^2/(\\varepsilon L|e|-dmv_0^2)$"
+   "$\\sqrt{\\dfrac{3}{2}}$",
+   "$\\sqrt{2}$",
+   "$\\sqrt{3}$",
+   "$\\sqrt{\\dfrac{4}{3}}$",
+   "$\\dfrac{3}{2}$"
   ],
-  "g": 4
+  "g": 0
  },
  {
   "id": "en22-f21",
@@ -445,19 +445,19 @@
   "disc": "Física",
   "n": 21,
   "ass": [
-   "Ondas 1|Taylor",
-   "Ondas 1|Harmônicos"
+   "Dinâmica Retilínea|Polias",
+   "Dinâmica Retilínea|D'Alambert"
   ],
-  "fig": null,
-  "st": "Uma corda de violão de comprimento L e densidade linear $\\mu$ é colocada próxima a um alto-falante alimentado por um oscilador de frequência variável. Observa-se que, quando a frequência do oscilador varia continuamente em uma certa faixa de frequências, a corda do violão só oscila apreciavelmente em duas determinadas frequências, $f_1$ e $f_2$. Sabendo-se que $f_2$ é maior do que $f_1$, a tração a que a corda está submetida é dada pela expressão:",
+  "fig": "figuras/en-2022/en22-f21.png",
+  "st": "Um observador na Terra é desafiado a analisar um experimento no qual um elevador sobe com aceleração constante de módulo igual a $1{,}0\\ \\mathrm{m/s^2}$. Presa no teto do elevador foi colocada uma roldana fixa ideal, pela qual passa um fio, inextensível e de massa desprezível, ligando duas massas A e B, conforme ilustrado na figura. O observador foi informado que a maior massa A é de $5{,}0\\ \\mathrm{kg}$ e o módulo da aceleração da gravidade é igual a $10\\ \\mathrm{m/s^2}$. Calcule o valor da massa B, sabendo-se que a tração no fio foi de $20\\ \\mathrm{N}$ enquanto as duas massas se moviam em relação à roldana, e assinale a opção correta.\n\n{{fig}}",
   "alts": [
-   "$4L^2(f_2-f_1)^2\\mu$",
-   "$2L(f_2+f_1)\\sqrt{\\mu}$",
-   "$\\dfrac{4L^2(f_2+f_1)^2}{\\mu}$",
-   "$\\dfrac{2L(f_2-f_1)}{\\sqrt{\\mu}}$",
-   "$2L^2(f_2-f_1)^2\\mu^2$"
+   "$0{,}7\\ \\mathrm{kg}$",
+   "$0{,}9\\ \\mathrm{kg}$",
+   "$1{,}1\\ \\mathrm{kg}$",
+   "$1{,}3\\ \\mathrm{kg}$",
+   "$1{,}5\\ \\mathrm{kg}$"
   ],
-  "g": 0
+  "g": 2
  },
  {
   "id": "en22-f22",
@@ -467,17 +467,18 @@
   "disc": "Física",
   "n": 22,
   "ass": [
-   "Dinâmica Retilínea|Atrito"
+   "Ondas 2|Percurso óptico diferente",
+   "Acústica|Velocidade do Som"
   ],
   "fig": "figuras/en-2022/en22-f22.png",
-  "st": "Analise a figura abaixo.\n\n{{fig}}\n\nNa figura acima, o bloco A, de massa m, repousa sobre um piso horizontal sem atrito, enquanto que o bloco B, de massa $m/4$, repousa sobre o bloco A. O coeficiente de atrito estático entre os blocos é $\\mu$. Sendo g a aceleração da gravidade, qual o módulo da maior força horizontal F que deve ser aplicada ao bloco B sem que os blocos deixem de se mover juntos?",
+  "st": "Dois alto falantes emitindo ondas sonoras idênticas, em fase uma com a outra, estão posicionados conforme a figura abaixo. Sabendo que a frequência e, portanto, o comprimento de onda das ondas emitidas podem variar, calcule a menor frequência emitida para a qual as ondas sonoras irão interferir destrutivamente no ponto A indicado na figura e assinale a opção correta. (Dado: $v_{som} = 340\\ \\mathrm{m/s}$)\n\n{{fig}}",
   "alts": [
-   "$\\dfrac{5}{16}\\mu mg$",
-   "$\\dfrac{4}{5}\\mu mg$",
-   "$\\dfrac{5}{4}\\mu mg$",
-   "$\\dfrac{5}{3}\\mu mg$",
-   "$\\dfrac{3}{2}\\mu mg$"
+   "$85{,}0\\ \\mathrm{Hz}$",
+   "$170\\ \\mathrm{Hz}$",
+   "$340\\ \\mathrm{Hz}$",
+   "$425\\ \\mathrm{Hz}$",
+   "$510\\ \\mathrm{Hz}$"
   ],
-  "g": 0
+  "g": 1
  }
 ]
