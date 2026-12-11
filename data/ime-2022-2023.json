@@ -159,7 +159,8 @@
   "n": 23,
   "ass": [
    "Impulso e Quantidade de Movimento|Colisão Bidimensional",
-   "Cinemática escalar|Derivada"
+   "Cinemática escalar|Derivada",
+   "Vetores|Operações com Vetores"
   ],
   "fig": null,
   "st": "Duas partículas A e B de massas iguais se deslocam no plano XY. As coordenadas de suas posições, em função do instante de tempo $t$, em que $0\\le t\\le t_{choque}$, são, respectivamente, $S_A=(t^2-9t+13,\\ t-2)$ e $S_B=(-2t+3,\\ t^2-7t+13)$. No instante $t=t_{choque}$, as partículas chocam-se elasticamente. Imediatamente após o choque, o módulo da soma de seus vetores de velocidade é:",

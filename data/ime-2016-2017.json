@@ -468,7 +468,8 @@
   "ass": [
    "Eletromagnetismo 1|Força Magnética",
    "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
-   "Cinemática escalar|Derivada"
+   "Cinemática escalar|Derivada",
+   "Vetores|Operações com Vetores"
   ],
   "fig": "figuras/ime-2017/ime17-d09.png",
   "st": "{{fig}}\n\nUma partícula de carga $+Q$ está presa a um espelho plano que se movimenta ortogonalmente ao plano $xy$. Em um instante $t$, onde $0<t<\\frac{1}{2}\\pi$, a interseção do espelho com o plano $xy$ encontra-se na reta de equação $y=\\mathrm{sen}(t)\\,x+\\cos^2(t)$. Sabe-se que a coordenada $y$ da partícula vale sempre $1$ e que toda a região está sujeita a um campo magnético de coordenadas $(0,0,B)$. Determine:\n\na) as coordenadas do vetor da força magnética sofrida pela partícula;\n\nb) o cosseno do ângulo entre o vetor da força magnética e o plano do espelho;\n\nc) as coordenadas do vetor da força magnética refletido no espelho.",

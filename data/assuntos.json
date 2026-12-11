@@ -186,6 +186,12 @@
   "frente": "Física 3",
   "topicos": [
    {
+    "nome": "Vetores",
+    "subtopicos": [
+     "Operações com Vetores"
+    ]
+   },
+   {
     "nome": "Eletrização, Força e Campo elétrico",
     "subtopicos": [
      "Conservação de Cargas",

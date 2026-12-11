@@ -50,7 +50,7 @@
   "disc": "Física",
   "n": 51,
   "ass": [
-   "Cinemática vetorial|Lançamento Horizontal"
+   "Vetores|Operações com Vetores"
   ],
   "fig": null,
   "st": "Dois vetores de mesma direção e sentidos opostos, $\\vec{A}$ e $\\vec{B}$, quando somados resultam em um vetor cujo módulo vale $1{,}0\\ \\mathrm{u}$. Ao se calcular a diferença entre $\\vec{A}$ e $\\vec{B}$, obtém-se um vetor cujo módulo vale $5{,}0\\ \\mathrm{u}$.\n\nConsidere um vetor $\\vec{C}$ com módulo igual ao do vetor $\\vec{A}$ e formando um ângulo de $120^\\circ$ em relação ao vetor $\\vec{B}$.\n\nNessas condições, a soma dos vetores $\\vec{A}$ e $\\vec{C}$ resultará em um vetor de módulo igual a",
