@@ -1,0 +1,341 @@
+[
+ {
+  "id": "afa21-f17",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "A partir do instante $t_0 = 0$, uma partícula com velocidade inicial $v_0$ é uniformemente acelerada.\n\nNo instante $t$, a aceleração cessa e a partícula passa a se movimentar com velocidade constante $v$. Do instante $2t$ ao instante $4t$, uma nova aceleração constante atua sobre a partícula, de tal forma que, ao final desse intervalo, sua velocidade vale $-v$.\n\nNessas condições, a velocidade média da partícula, no intervalo de 0 a $4t$, é igual a",
+  "alts": [
+   "$5v + v_0$",
+   "$\\dfrac{3v + v_0}{8}$",
+   "$\\dfrac{2v + 4v_0}{3}$",
+   "$v + 2v_0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa21-f18",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/afa-2021/afa21-f18.png",
+  "st": "Numa partida de vôlei, certo atleta dá um mergulho na quadra, a uma distância $x = 2{,}5\\ \\mathrm{m}$ da rede, defendendo um ataque adversário, conforme figura a seguir.\n\n{{fig}}\n\nApós essa defesa, considere que a bola é lançada de uma altura desprezível em relação ao chão, de forma que sua velocidade faz um ângulo de $45^\\circ$ com a direção horizontal. Ao longo de sua trajetória, essa bola toca a fita da rede caindo, posteriormente, do outro lado da quadra. Imediatamente antes e imediatamente após tocar a fita, a velocidade da bola tem direção horizontal. A distância $x'$, onde a bola cai na quadra, é igual à metade da altura $h$ da fita.\n\nDespreze a resistência do ar e considere a bola uma partícula de massa $200\\ \\mathrm{g}$, cujo movimento se dá no plano da figura. O módulo do impulso, aplicado pela fita sobre a bola, em $\\mathrm{N\\cdot s}$, vale",
+  "alts": [
+   "$0{,}50$",
+   "$0{,}75$",
+   "$1{,}00$",
+   "$1{,}25$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa21-f19",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2021/afa21-f19.png",
+  "st": "Uma partícula de massa $M$ é lançada obliquamente com sua velocidade inicial $\\vec{v}_0$ fazendo um ângulo de $30^\\circ$ com a direção horizontal, conforme indica figura a seguir.\n\n{{fig}}\n\nAo atingir a altura máxima de sua trajetória parabólica, essa partícula colide inelasticamente com um bloco de massa $5M$. Esse bloco, de dimensões desprezíveis, está preso ao teto por um fio ideal, de comprimento $1{,}2\\ \\mathrm{m}$, formando um pêndulo balístico. Inicialmente o fio do pêndulo está na vertical. Após a colisão, o pêndulo atinge uma altura máxima, na qual o fio tem uma inclinação de $30^\\circ$ em relação à direção horizontal.\n\nDesprezando a resistência do ar, o módulo da velocidade inicial da partícula, $v_0$, em m/s, é igual a",
+  "alts": [
+   "$5{,}0$",
+   "$10$",
+   "$15$",
+   "$24$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa21-f20",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/afa-2021/afa21-f20.png",
+  "st": "O sistema ilustrado na figura abaixo é composto de três blocos, A, B e C, de dimensões desprezíveis e de mesma massa, duas roldanas e dois fios, todos ideais.\n\n{{fig}}\n\nQuando o sistema é abandonado, a partir da configuração indicada na figura, o bloco A passa, então, a deslizar sobre o plano horizontal da mesa, enquanto os blocos B e C descem na vertical e a tração estabelecida no fio que liga os blocos A e B vale $T_B$.\n\nEm determinado instante, o bloco C se apoia sobre uma cadeira, enquanto B continua descendo e puxando A, agora através de uma tração $T'_B$.\n\nDesprezando quaisquer resistências durante o movimento dos blocos, pode-se afirmar que a razão $\\dfrac{T'_B}{T_B}$ vale",
+  "alts": [
+   "$\\dfrac{1}{3}$",
+   "$1$",
+   "$\\dfrac{3}{2}$",
+   "$2$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa21-f21",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Duas partículas idênticas, A e B, se movimentam ao longo de uma mesma trajetória $x$, sendo suas posições, em função do tempo, dadas por $x_A = 2t$ e $x_B = 4 + t$, respectivamente, com $x$ em metros e $t$ em segundos. Em determinado instante, as partículas, que formam um sistema isolado, sofrem uma colisão parcialmente elástica, com coeficiente de restituição $e = 0{,}5$.\n\nNessas condições e desprezando o deslocamento dessas partículas durante a colisão, quando a partícula A estiver na posição $28\\ \\mathrm{m}$, a partícula B estará na posição, em m,",
+  "alts": [
+   "$18$",
+   "$28$",
+   "$36$",
+   "$46$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa21-f22",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": [
+   "figuras/afa-2021/afa21-f22-1.png",
+   "figuras/afa-2021/afa21-f22-2.png"
+  ],
+  "st": "Considere uma barra homogênea, retilínea e horizontal fixa em uma de suas extremidades pelo ponto O, e submetida à ação de uma força $\\vec{F}$ na outra extremidade, no ponto P, conforme mostra a Figura 1.\n\n{{fig}}\n\nA distância entre os pontos O e P vale $x$, e a ação da força $\\vec{F}$ gera um torque $M_1$ na barra, em relação ao ponto de fixação.\n\nDobrando-se a barra, de acordo com a Figura 2, e aplicando-se novamente a mesma força $\\vec{F}$ no ponto P, um novo torque $M_2$ é gerado em relação ao ponto O.\n\n{{fig2}}\n\nConsidere que a barra não possa ser deformada por ação da força $\\vec{F}$.\n\nNestas condições, a razão $\\dfrac{M_1}{M_2}$ entre os torques gerados pela força $\\vec{F}$, nas duas configurações apresentadas, é",
+  "alts": [
+   "$\\dfrac{3}{4}$",
+   "$\\dfrac{1}{3}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{4}{3}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa21-f23",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Pêndulo"
+  ],
+  "fig": null,
+  "st": "Um sistema massa-mola é composto de uma mola ideal de constante elástica $k$ e de um recipiente, de volume interno $V$ e massa desprezível, que é totalmente preenchido com um líquido homogêneo X de densidade constante e desconhecida.\n\nVerifica-se que, ao se colocar esse primeiro sistema para oscilar, seu período de oscilação se iguala ao período de oscilação de um segundo sistema, formado de um pêndulo simples de comprimento $L$ e massa $m$.\n\nConsidere que os dois sistemas oscilam em movimento harmônico simples em um local em que a aceleração gravitacional vale $g$; e que o recipiente preenchido pelo líquido comporte-se como uma massa pontual.\n\nNessas condições, a densidade do líquido X pode ser expressa por",
+  "alts": [
+   "$\\dfrac{VL}{gk}$",
+   "$\\dfrac{kL}{gV}$",
+   "$\\dfrac{gk}{LV}$",
+   "$\\dfrac{Vk}{gL}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa21-f24",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": "figuras/afa-2021/afa21-f24.png",
+  "st": "Considere uma dada massa gasosa de um gás perfeito que pode ser submetida a três transformações cíclicas diferentes I, II e III, como mostram os respectivos diagramas abaixo.\n\n{{fig}}\n\nO gás realiza trabalhos totais $\\tau_I$, $\\tau_{II}$ e $\\tau_{III}$ respectivamente nas transformações I, II e III.\n\nNessas condições, é correto afirmar que",
+  "alts": [
+   "nas transformações I e II, há conversão de calor em trabalho pelo gás e $\\tau_I > \\tau_{II}$.",
+   "na transformação III, há conversão de trabalho em calor pelo gás e $\\tau_{III} > \\tau_I > \\tau_{II}$.",
+   "as quantidades de calor trocadas pelo gás com o meio externo nas transformações I, II e III são iguais.",
+   "o trabalho total $\\tau_I$ é positivo enquanto que $\\tau_{III}$ e $\\tau_{II}$ são negativos."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa21-f25",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2021/afa21-f25-1.png",
+   "figuras/afa-2021/afa21-f25-2.png"
+  ],
+  "st": "Um observador O visualiza uma placa com a inscrição AFA através de um periscópio rudimentar construído com dois espelhos planos $E_1$ e $E_2$ paralelos e inclinados de $45^\\circ$ em relação ao eixo de um tubo opaco, conforme figura abaixo.\n\n{{fig}}\n\nNessas condições, a opção que melhor representa, respectivamente, a imagem da palavra AFA conjugada pelo espelho $E_1$ e a imagem final que o observador O visualiza através do espelho $E_2$ é\n\n{{fig2}}",
+  "alts": [
+   "opção (a) da figura",
+   "opção (b) da figura",
+   "opção (c) da figura",
+   "opção (d) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa21-f26",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Plano"
+  ],
+  "fig": "figuras/afa-2021/afa21-f26.png",
+  "st": "Considere um dioptro plano constituído de dois meios homogêneos e transparentes de índices de refração $n_1 = 1$ e $n_2 = \\dfrac{4}{3}$, separados por uma superfície S perfeitamente plana.\n\nNo meio de índice de refração $n_1$ encontra-se um objeto pontual B, distante $d$, da superfície S, assim como, no outro meio encontra-se um objeto idêntico A, também distante $d$, da superfície do dioptro como mostra a figura abaixo.\n\n{{fig}}\n\nA imagem $A_1$ de A é vista por um observador $O_1$ que se encontra no meio $n_1$; por sua vez, a imagem $B_1$ de B é vista por um observador $O_2$ que se encontra no meio $n_2$.\n\nO dioptro plano é considerado perfeitamente estigmático e os raios que saem de A e B são pouco inclinados em relação à vertical que passa pelos dois objetos.\n\nConsidere que A e B sejam aproximados verticalmente da superfície S de uma distância $\\dfrac{d}{2}$ e suas novas imagens, $A_2$ e $B_2$, respectivamente, sejam vistas pelos observadores $O_1$ e $O_2$.\n\nNessas condições, a razão $\\dfrac{d_A}{d_B}$ entre as distâncias, $d_A$ e $d_B$, percorridas pelas imagens dos objetos A e B, é",
+  "alts": [
+   "$\\dfrac{9}{16}$",
+   "$\\dfrac{3}{8}$",
+   "$\\dfrac{3}{4}$",
+   "$\\dfrac{8}{3}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa21-f27",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": null,
+  "st": "Uma partícula eletrizada positivamente com uma carga igual a $5\\ \\mu\\mathrm{C}$ é lançada com energia cinética de $3\\ \\mathrm{J}$, no vácuo, de um ponto muito distante e em direção a uma outra partícula fixa com a mesma carga elétrica.\n\nConsiderando apenas interações elétricas entre estas duas partículas, o módulo máximo da força elétrica de interação entre elas é, em N, igual a",
+  "alts": [
+   "$15$",
+   "$25$",
+   "$40$",
+   "$85$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa21-f28",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/afa-2021/afa21-f28.png",
+  "st": "No circuito abaixo, a bateria possui fem igual a $\\varepsilon$ e resistência interna $r$ constante e a lâmpada incandescente L apresenta resistência elétrica ôhmica igual a $2r$. O reostato R tem resistência elétrica variável entre os valores $2r$ e $4r$.\n\n{{fig}}\n\nAo deslocar o cursor C do reostato de A até B, verifica-se que o brilho de L",
+  "alts": [
+   "aumenta enquanto a potência dissipada por R diminui.",
+   "fica constante enquanto a potência dissipada por R aumenta.",
+   "e a potência dissipada por R diminuem.",
+   "e a potência dissipada por R aumentam."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa21-f29",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Geradores e Receptores|Associação de Geradores",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/afa-2021/afa21-f29.png",
+  "st": "A figura abaixo ilustra dois resistores de imersão dentro de recipientes termicamente isolados e com capacidades térmicas desprezíveis, contendo as mesmas quantidades de água. Os resistores $R_1$ e $R_2$ estão ligados, respectivamente, a uma associação de geradores em série e em paralelo.\n\n{{fig}}\n\nOs valores das resistências elétricas de $R_1$ e $R_2$ foram ajustados adequadamente de tal forma que cada associação de geradores transfere a máxima potência a cada um dos resistores.\n\nDespreze a influência da temperatura na resistência elétrica e no calor específico da água e considere que todos os geradores apresentem a mesma fem e a mesma resistência interna.\n\nFecha-se simultaneamente as chaves $\\mathrm{Ch_1}$ e $\\mathrm{Ch_2}$ e, após 5 min, verifica-se que a variação de temperatura da água no recipiente 1 foi de $20\\ {}^\\circ\\mathrm{C}$. Nesse mesmo intervalo, a água no recipiente 2 apresenta uma variação de temperatura, em °C, igual a",
+  "alts": [
+   "$5$",
+   "$10$",
+   "$15$",
+   "$20$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa21-f30",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": [
+   "figuras/afa-2021/afa21-f30-1.png",
+   "figuras/afa-2021/afa21-f30-2.png",
+   "figuras/afa-2021/afa21-f30-3.png"
+  ],
+  "st": "Considere um circuito ôhmico com capacitância e auto-indução desprezíveis. Através de uma superfície fixa delimitada por este circuito (Figura 1) aplica-se um campo magnético $\\vec{B}$ cuja intensidade varia no tempo $t$ de acordo com o gráfico mostrado na Figura 2.\n\n{{fig}}\n\n{{fig2}}\n\nNessas condições, a corrente induzida $i$ no circuito esquematizado na Figura 1, em função do tempo $t$, é melhor representada pelo gráfico\n\n{{fig3}}",
+  "alts": [
+   "gráfico (a) da figura",
+   "gráfico (b) da figura",
+   "gráfico (c) da figura",
+   "gráfico (d) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa21-f31",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 31,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "No interior do Sol, reações nucleares transformam quantidades enormes de núcleos de átomos de hidrogênio (H), que se combinam e produzem núcleos de átomos de hélio (He), liberando energia.\n\nA cada segundo ocorrem $10^{38}$ reações de fusão onde quatro átomos de hidrogênio se fundem para formar um átomo de hélio, conforme esquematizado abaixo:\n\n$$4\\mathrm{H} \\rightarrow \\mathrm{He} + \\text{Energia}$$\n\nA energia liberada pelo Sol, a cada segundo, seria capaz de manter acesas um certo número de lâmpadas de $100\\ \\mathrm{W}$. Nessas condições, a ordem de grandeza desse número de lâmpadas é igual a",
+  "alts": [
+   "$10^{12}$",
+   "$10^{18}$",
+   "$10^{24}$",
+   "$10^{56}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa21-f32",
+  "prova": "AFA",
+  "ano": "2021",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 32,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": null,
+  "st": "O ozônio ($\\mathrm{O_3}$) é naturalmente destruído na estratosfera superior pela radiação proveniente do Sol.\n\nPara cada molécula de ozônio que é destruída, um átomo de oxigênio (O) e uma molécula de oxigênio ($\\mathrm{O_2}$) são formadas, conforme representado abaixo:\n\n$$\\mathrm{O_3} \\xrightarrow{\\text{radiação}} \\mathrm{O_2} + \\mathrm{O}$$\n\nSabendo-se que a energia de ligação entre o átomo de oxigênio e a molécula $\\mathrm{O_2}$ tem módulo igual a $3{,}75\\ \\mathrm{eV}$, então o comprimento de onda dos fótons da radiação necessária para quebrar uma ligação do ozônio e formar uma molécula $\\mathrm{O_2}$ e um átomo de oxigênio vale, em nm,",
+  "alts": [
+   "$50$",
+   "$100$",
+   "$150$",
+   "$300$"
+  ],
+  "g": 3
+ }
+]

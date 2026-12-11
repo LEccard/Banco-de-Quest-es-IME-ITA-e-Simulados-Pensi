@@ -1,0 +1,356 @@
+[
+ {
+  "id": "afa20-f49",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2020/afa20-f49.png",
+  "st": "Em um local onde a aceleração da gravidade é $g$, as partículas idênticas, 1 e 2, são lançadas simultaneamente, e sobem sem atrito ao longo dos planos inclinados AC e BC, respectivamente, conforme figura a seguir.\n\n{{fig}}\n\nA partícula 2 é lançada do ponto B com velocidade $v_0$ e gasta um tempo $t$ para chegar ao ponto C.\n\nConsiderando que as partículas 1 e 2 colidem no vértice C, então a velocidade de lançamento da partícula 1 vale",
+  "alts": [
+   "$\\sqrt{3}\\cdot v_0 - 5t$",
+   "$\\sqrt{3}\\cdot v_0 - t$",
+   "$2\\cdot v_0 + t$",
+   "$v_0 + 5t$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa20-f50",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/afa-2020/afa20-f50.png",
+  "st": "A figura a seguir, em que as polias e os fios são ideais, ilustra uma montagem realizada num local onde a aceleração da gravidade é constante e igual a $g$, a resistência do ar e as dimensões dos blocos A, B, C e D são desprezíveis.\n\n{{fig}}\n\nO bloco B desliza com atrito sobre a superfície de uma mesa plana e horizontal, e o bloco A desce verticalmente com aceleração constante de módulo $a$.\n\nO bloco C desliza com atrito sobre o bloco B, e o bloco D desce verticalmente com aceleração constante de módulo $2a$.\n\nAs massas dos blocos A, B e D são iguais, e a massa do bloco C é o triplo da massa do bloco A. Nessas condições, o coeficiente de atrito cinético, que é o mesmo para todas as superfícies em contato, pode ser expresso pela razão",
+  "alts": [
+   "$\\dfrac{a}{g}$",
+   "$\\dfrac{g}{a}$",
+   "$\\dfrac{2g}{3a}$",
+   "$\\dfrac{3a}{2g}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa20-f51",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/afa-2020/afa20-f51.png",
+  "st": "Certo brinquedo de um parque aquático é esquematizado pela figura a seguir, onde um homem e uma boia, sobre a qual se assenta, formam um sistema, tratado como partícula.\n\n{{fig}}\n\nEssa “partícula” inicia seu movimento do repouso, no ponto A, situado a uma altura $H = 15\\ \\mathrm{m}$, escorregando ao longo do toboágua que está inclinado de $60^\\circ$ em relação ao solo, plano e horizontal. Considere a aceleração da gravidade constante e igual a $g$ e despreze as resistências do ar, do toboágua e os efeitos hidrodinâmicos sobre a partícula.\n\nPara freá-la, fazendo-a chegar ao ponto C com velocidade nula, um elástico inicialmente não deformado, que se comporta como uma mola ideal, foi acoplado ligando essa partícula ao topo do toboágua.\n\nNessa circunstância, a deformação máxima sofrida pelo elástico foi de $10\\sqrt{2}\\ \\mathrm{m}$.\n\nNa descida, ao passar pelo ponto B, que se encontra a uma altura $\\dfrac{H}{2}$, a partícula atinge sua velocidade máxima, que, em m/s, vale",
+  "alts": [
+   "$6{,}0$",
+   "$8{,}5$",
+   "$10$",
+   "$12$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa20-f52",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/afa-2020/afa20-f52.png",
+  "st": "A partícula 1, no ponto A, sofre uma colisão perfeitamente elástica e faz com que a partícula 2, inicialmente em repouso, percorra, sobre uma superfície, a trajetória ABMCD, conforme figura a seguir.\n\nO trecho BMC é um arco de $90^\\circ$ de uma circunferência de raio $R = 1{,}0\\ \\mathrm{m}$.\n\nAo passar sobre o ponto M, a partícula 2 está na iminência de perder o contato com a superfície. A energia mecânica perdida, devido ao atrito, pela partícula 2 ao longo do trecho ABM é exatamente igual à que ela perde no trecho MCD.\n\nNo ponto D, a partícula 2 sofre outra colisão, perfeitamente elástica, com a partícula 3, que está em repouso. As partículas 1 e 3 possuem mesma massa, sendo a massa de cada uma delas o dobro da massa da partícula 2.\n\nA velocidade da partícula 1, imediatamente antes da colisão no ponto A, era de $6{,}0\\ \\mathrm{m/s}$. A aceleração da gravidade é constante e igual a $g$. Desprezando a resistência do ar, a velocidade da partícula 3, imediatamente após a colisão no ponto D, em m/s, será igual a\n\n{{fig}}",
+  "alts": [
+   "$3{,}0$",
+   "$4{,}0$",
+   "$5{,}0$",
+   "$6{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa20-f53",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2020/afa20-f53.png",
+  "st": "Um pequeno tubo de ensaio, de massa $50\\ \\mathrm{g}$, no formato de cilindro, é usado como ludião – uma espécie de submarino miniatura, que sobe e desce, verticalmente, dentro de uma garrafa cheia de água. A figura 1, a seguir, ilustra uma montagem, onde o tubo, preenchido parcialmente de água, é mergulhado numa garrafa pet, completamente cheia de água. O tubo fica com sua extremidade aberta voltada para baixo e uma bolha de ar, de massa desprezível, é aprisionada dentro do tubo, formando com ele o sistema chamado ludião. A garrafa é hermeticamente fechada e o ludião tem sua extremidade superior fechada e encostada na tampa da garrafa.\n\n{{fig}}\n\nUma pessoa, ao aplicar, com a mão, uma pressão constante sobre a garrafa faz com que entre um pouco mais de água no ludião, comprimindo a bolha de ar. Nessa condição, o ludião desce, conforme figura 2, a partir do repouso, com aceleração constante, percorrendo $60\\ \\mathrm{cm}$, até chegar ao fundo da garrafa, em $1{,}0\\ \\mathrm{s}$. Após chegar ao fundo, estando o ludião em repouso, a pessoa deixa de pressionar a garrafa. A bolha expande e o ludião sobe, conforme figura 3, percorrendo os $60\\ \\mathrm{cm}$ em $0{,}5\\ \\mathrm{s}$.\n\nDespreze o atrito viscoso sobre o ludião e considere que, ao longo da descida e da subida, o volume da bolha permaneça constante e igual a $V_0$ e $V$, respectivamente.\n\nNessas condições, a variação de volume, $\\Delta V = V - V_0$, em $\\mathrm{cm^3}$, é igual a",
+  "alts": [
+   "$30$",
+   "$40$",
+   "$44$",
+   "$74$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa20-f54",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": [
+   "figuras/afa-2020/afa20-f54-1.png",
+   "figuras/afa-2020/afa20-f54-2.png"
+  ],
+  "st": "Uma força vertical de módulo $F$ atua em um ponto P de uma alavanca rígida e homogênea que pode girar em torno de um eixo O. A alavanca possui comprimento $d$, entre os pontos P e O, e faz um ângulo $\\theta$ com a direção horizontal, conforme figura abaixo.\n\n{{fig}}\n\nA força $\\vec{F}$ gera, assim, um torque sobre a alavanca.\n\nConsidere uma outra força $\\vec{G}$, de menor módulo possível, que pode ser aplicada sozinha no ponto P e causar o mesmo torque gerado pela força $\\vec{F}$.\n\nNessas condições, a opção que melhor apresenta a direção, o sentido e o módulo $G$ da força $\\vec{G}$ é\n\n{{fig2}}",
+  "alts": [
+   "opção (a) da figura: $G = F\\sec\\theta$",
+   "opção (b) da figura: $G = F\\,\\mathrm{sen}\\,\\theta$",
+   "opção (c) da figura: $G = F\\cos\\theta$",
+   "opção (d) da figura: $G = F\\,\\mathrm{tg}\\,\\theta$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa20-f55",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Estática dos sólidos|Tipos de Equilíbrio",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/afa-2020/afa20-f55.png",
+  "st": "O gráfico da energia potencial ($E_p$) de uma dada partícula em função de sua posição $x$ é apresentado na figura abaixo.\n\n{{fig}}\n\nQuando a partícula é colocada com velocidade nula nas posições $x_1$, $x_2$, $x_3$, $x_4$ e $x_5$, esta permanece em repouso de acordo com a 1ª Lei de Newton.\n\nConsiderando essas informações, caso haja uma perturbação sobre a partícula, ela poderá oscilar em movimento harmônico simples em torno das posições",
+  "alts": [
+   "$x_1$ e $x_5$",
+   "$x_2$ e $x_3$",
+   "$x_2$ e $x_4$",
+   "$x_3$ e $x_5$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa20-f56",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": [
+   "figuras/afa-2020/afa20-f56-1.png",
+   "figuras/afa-2020/afa20-f56-2.png"
+  ],
+  "st": "Considere uma máquina térmica ideal M que funciona realizando o ciclo de Carnot, como mostra a figura abaixo.\n\n{{fig}}\n\nEssa máquina retira uma quantidade de calor $Q$ de um reservatório térmico à temperatura constante $T$, realiza um trabalho total $\\tau$ e rejeita um calor $Q_2$ para a fonte fria à temperatura $\\dfrac{T}{2}$, também constante.\n\nA partir das mesmas fontes quente e fria projeta-se quatro máquinas térmicas A, B, C e D, respectivamente, de acordo com as figuras 1, 2, 3 e 4 abaixo; para que realizem, cada uma, o mesmo trabalho $\\tau$ da máquina M.\n\n{{fig2}}\n\nNessas condições, as máquinas térmicas que poderiam ser construídas, a partir dos projetos apresentados, seriam",
+  "alts": [
+   "A e B",
+   "B e C",
+   "C e D",
+   "A e D"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa20-f57",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Lentes|Posição e Aumento Imagem",
+   "MHS|MHS Genérico"
+  ],
+  "fig": [
+   "figuras/afa-2020/afa20-f57-1.png",
+   "figuras/afa-2020/afa20-f57-2.png"
+  ],
+  "st": "Um objeto pontual luminoso que oscila verticalmente em movimento harmônico simples, cuja equação da posição é $y = A\\cos(\\omega t)$, é disposto paralelamente a um espelho esférico gaussiano côncavo (E) de raio de curvatura igual a $8A$, e a uma distância $3A$ desse espelho (figura 1).\n\n{{fig}}\n\nUm observador visualiza a imagem desse objeto conjugada pelo espelho e mede a amplitude $A_1$ e a frequência de oscilação do movimento dessa imagem.\n\nTrocando-se apenas o espelho por uma lente esférica convergente delgada (L) de distância focal $A$ e índice de refração $n = 2$, (figura 2), o mesmo observador visualiza uma imagem projetada do objeto oscilante e mede a amplitude $A_2$ e a frequência do movimento da imagem.\n\n{{fig2}}\n\nConsidere que o eixo óptico dos dispositivos usados passe pelo ponto de equilíbrio estável do corpo que oscila e que as observações foram realizadas em um meio perfeitamente transparente e homogêneo de índice de refração igual a 1.\n\nNessas condições, a razão entre as amplitudes $A_2$ e $A_1$, $\\dfrac{A_2}{A_1}$, de oscilação das imagens conjugadas pela lente e pelo espelho é",
+  "alts": [
+   "$\\dfrac{1}{8}$",
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{1}{2}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa20-f58",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": "figuras/afa-2020/afa20-f58.png",
+  "st": "Considere duas fontes pontuais $F_1$ e $F_2$ produzindo perturbações, de mesma frequência e amplitude, na superfície de um líquido homogêneo e ideal. A configuração de interferência gerada por essas fontes é apresentada na figura abaixo.\n\n{{fig}}\n\nSabe-se que a linha de interferência (C) que passa pela metade da distância de dois metros que separa as duas fontes é uma linha nodal. O ponto P encontra-se a uma distância $d_1$ da fonte $F_1$ e $d_2$, da fonte $F_2$, e localiza-se na primeira linha nodal após a linha central.\n\nConsidere que a onda estacionária que se forma entre as fontes possua cinco nós e que dois destes estejam posicionados sobre as fontes.\n\nNessas condições, o produto $(d_1\\cdot d_2)$ entre as distâncias que separam as fontes do ponto P é",
+  "alts": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{7}{4}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa20-f59",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Lentes|Fabricante de Lentes",
+   "Lentes|Associação de Lentes"
+  ],
+  "fig": null,
+  "st": "Um telescópio refrator é construído com uma objetiva acromática formada pela justaposição de duas lentes esféricas delgadas, uma convexo-côncava, de índice de refração $n_1$ e raios de curvatura $R$ e $2R$; e a outra biconvexa de índice de refração $n_2$ e raio de curvatura $R$.\n\nJá a ocular é uma lente esférica delgada simples com uma distância focal que permite um aumento máximo para o telescópio igual, em módulo, a 5.\n\nObservando-se através desse telescópio um objeto muito distante, uma imagem final imprópria é conjugada por esse instrumento.\n\nConsidere que o telescópio seja utilizado em condições usuais nas quais é mínima a distância $L$ entre as lentes objetiva e ocular, que o local onde a observação é realizada tenha índice de refração constante e igual a 1; e que sejam desprezadas as características do sistema óptico do observador.\n\nNessas condições, o comprimento mínimo $L$ desse telescópio será dado por",
+  "alts": [
+   "$\\dfrac{20R}{4n_1 + 5n_2 + 1}$",
+   "$\\dfrac{5R}{5n_1 + 20(n_2 + 1)}$",
+   "$\\dfrac{10R}{20n_1 - (n_2 + 3)}$",
+   "$\\dfrac{12R}{20n_2 - 5(n_1 + 3)}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa20-f60",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": "figuras/afa-2020/afa20-f60.png",
+  "st": "Uma carga positiva $Q$ distribui-se uniformemente ao longo de um anel fixo não-condutor de centro C.\n\nNo ponto P, sobre o eixo do anel, abandona-se em repouso uma partícula com carga elétrica $q$, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nSabe-se que depois de um certo tempo essa partícula passa pelo centro C do anel. Considerando apenas as interações elétricas entre as cargas $Q$ e $q$, pode-se afirmar que",
+  "alts": [
+   "quando a partícula estiver no centro C do anel, ela experimentará um equilíbrio instável.",
+   "quando a partícula estiver no centro C do anel, ela experimentará um equilíbrio estável.",
+   "à medida que a partícula se desloca em direção ao centro C do anel, a energia potencial elétrica das cargas $Q$ e $q$ aumenta.",
+   "à medida que a partícula se desloca em direção ao centro C do anel, a energia potencial elétrica das cargas $Q$ e $q$ é igual à energia potencial do início do movimento."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa20-f61",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Disjuntores e Fusíveis",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": [
+   "figuras/afa-2020/afa20-f61-1.png",
+   "figuras/afa-2020/afa20-f61-2.png"
+  ],
+  "st": "Através da curva tempo ($t$) x corrente ($i$) de um fusível F (figura 1) pode-se determinar o tempo necessário para que ele derreta e assim desligue o circuito onde está inserido.\n\n{{fig}}\n\nA figura 2 mostra o circuito elétrico simplificado de um automóvel, composto por uma bateria ideal de fem $\\varepsilon$ igual a $12\\ \\mathrm{V}$, duas lâmpadas $L_F$, cujas resistências elétricas são ôhmicas e iguais a $6\\ \\Omega$ cada. Completam o circuito outras duas lâmpadas $L_M$, também ôhmicas, de resistências elétricas $3\\ \\Omega$ cada, além do fusível F e da chave Ch, inicialmente aberta.\n\n{{fig2}}\n\nA partir do instante em que a chave Ch for fechada, observar-se-á que as duas lâmpadas $L_F$",
+  "alts": [
+   "apagarão depois de 1,0 s.",
+   "permanecerão acesas por apenas 0,50 s.",
+   "terão seu brilho aumentado, mas não apagarão.",
+   "continuarão a brilhar com a mesma intensidade, mas não apagarão."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa20-f62",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Capacitores|Energia Armazenada"
+  ],
+  "fig": "figuras/afa-2020/afa20-f62.png",
+  "st": "O circuito elétrico esquematizado a seguir é constituído de uma bateria de resistência interna desprezível e fem $\\varepsilon$, de um resistor de resistência elétrica $R$, de um capacitor de capacitância $C$, inicialmente descarregado, e de uma chave Ch, inicialmente aberta.\n\n{{fig}}\n\nFecha-se a chave Ch e aguarda-se o capacitor carregar. Quando ele estiver completamente carregado, pode-se afirmar que a razão entre a energia dissipada no resistor ($E_R$) e a energia acumulada no capacitor ($E_C$), $\\dfrac{E_R}{E_C}$, é",
+  "alts": [
+   "maior que 1, desde que $\\dfrac{R}{C} > 1$",
+   "menor que 1, desde que $\\dfrac{R}{C} > 1$",
+   "igual a 1, somente se $\\dfrac{R}{C} = 1$",
+   "igual a 1, independentemente da razão $\\dfrac{R}{C}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa20-f63",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/afa-2020/afa20-f63.png",
+  "st": "Uma partícula de massa $1\\ \\mathrm{g}$ eletrizada com carga igual a $-4\\ \\mathrm{mC}$ encontra-se inicialmente em repouso imersa num campo elétrico $\\vec{E}$ vertical e num campo magnético $\\vec{B}$ horizontal, ambos uniformes e constantes. As intensidades de $\\vec{E}$ e $\\vec{B}$ são, respectivamente, $2\\ \\mathrm{V/m}$ e $1\\ \\mathrm{T}$.\n\nDevido exclusivamente à ação das forças elétrica e magnética, a partícula descreverá um movimento que resulta numa trajetória cicloidal no plano $xz$, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nSabendo-se que a projeção deste movimento da partícula na direção do eixo $oz$ resulta num movimento harmônico simples, pode-se concluir que a altura máxima $H$ atingida pela partícula vale, em cm,",
+  "alts": [
+   "$50$",
+   "$75$",
+   "$100$",
+   "$150$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa20-f64",
+  "prova": "AFA",
+  "ano": "2020",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "MHS|MHS Genérico"
+  ],
+  "fig": [
+   "figuras/afa-2020/afa20-f64-1.png",
+   "figuras/afa-2020/afa20-f64-2.png"
+  ],
+  "st": "Considere que a intensidade do campo magnético gerado por um ímã em forma de barra varia na razão inversa do quadrado da distância $d$ entre o centro C deste ímã e o centro de uma espira condutora E, ligada a uma lâmpada L, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nA partir do instante $t_0 = 0$, o ímã é movimentado para a direita e para a esquerda de tal maneira que o seu centro C passa a descrever um movimento harmônico simples indicado abaixo pelo gráfico da posição ($x$) em função do tempo ($t$).\n\n{{fig2}}\n\nDurante o movimento desse ímã, verifica-se que a luminosidade da lâmpada L",
+  "alts": [
+   "aumenta à medida que o centro C do ímã se move da posição $x = -1\\ \\mathrm{m}$ até $x = +1\\ \\mathrm{m}$.",
+   "diminui entre os instantes $t = \\dfrac{n}{2}T$ e $t' = \\dfrac{(n+1)}{2}T$, onde $T$ é o período do movimento e $n$ é ímpar.",
+   "é nula quando o centro C do ímã está na posição $x = \\pm1\\ \\mathrm{m}$.",
+   "é mínima nos instantes $t = \\dfrac{m}{4}T$, onde $T$ é o período do movimento e $m$ é um número par."
+  ],
+  "g": 2
+ }
+]
