@@ -1,0 +1,583 @@
+[
+ {
+  "id": "ita11-f01",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": "figuras/ita-2011/ita11-f01.png",
+  "st": "Um problema clássico da cinemática considera objetos que, a partir de certo instante, se movem conjuntamente com velocidade de módulo constante a partir dos vértices de um polígono regular, cada qual apontando à posição instantânea do objeto vizinho em movimento. A figura mostra a configuração desse movimento múltiplo no caso de um hexágono regular. Considere que o hexágono tinha $10{,}0\\ \\mathrm m$ de lado no instante inicial e que os objetos se movimentam com velocidade de módulo constante de $2{,}00\\ \\mathrm{m/s}$. Após quanto tempo estes se encontrarão e qual deverá ser a distância percorrida por cada um dos seis objetos?\n\n{{fig}}",
+  "alts": [
+   "$5{,}8\\ \\mathrm s$ e $11{,}5\\ \\mathrm m$",
+   "$11{,}5\\ \\mathrm s$ e $5{,}8\\ \\mathrm m$",
+   "$10{,}0\\ \\mathrm s$ e $20{,}0\\ \\mathrm m$",
+   "$20{,}0\\ \\mathrm s$ e $10{,}0\\ \\mathrm m$",
+   "$20{,}0\\ \\mathrm s$ e $40{,}0\\ \\mathrm m$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-f02",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ita-2011/ita11-f02.png",
+  "st": "Um cubo maciço homogêneo com $4{,}0\\ \\mathrm{cm}$ de aresta flutua na água tranquila de uma lagoa, de modo a manter 70% da área total da sua superfície em contato com a água, conforme mostra a figura. A seguir, uma pequena rã se acomoda no centro da face superior do cubo e este se afunda mais $0{,}50\\ \\mathrm{cm}$ na água. Assinale a opção com os valores aproximados da densidade do cubo e da massa da rã, respectivamente.\n\n{{fig}}",
+  "alts": [
+   "$0{,}20\\ \\mathrm{g/cm^3}$ e $6{,}4\\ \\mathrm g$",
+   "$0{,}70\\ \\mathrm{g/cm^3}$ e $6{,}4\\ \\mathrm g$",
+   "$0{,}70\\ \\mathrm{g/cm^3}$ e $8{,}0\\ \\mathrm g$",
+   "$0{,}80\\ \\mathrm{g/cm^3}$ e $6{,}4\\ \\mathrm g$",
+   "$0{,}80\\ \\mathrm{g/cm^3}$ e $8{,}0\\ \\mathrm g$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita11-f03",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Acústica|Doppler",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": null,
+  "st": "Uma pessoa de $80{,}0\\ \\mathrm{kg}$ deixa-se cair verticalmente de uma ponte amarrada a uma corda elástica de \"bungee jumping\" com $16{,}0\\ \\mathrm m$ de comprimento. Considere que a corda se esticará até $20{,}0\\ \\mathrm m$ de comprimento sob a ação do peso. Suponha que, em todo o trajeto, a pessoa toque continuamente uma vuvuzela, cuja frequência natural é de $235\\ \\mathrm{Hz}$. Qual(is) é(são) a(s) distância(s) abaixo da ponte em que a pessoa se encontra para que um som de $225\\ \\mathrm{Hz}$ seja percebido por alguém parado sobre a ponte?",
+  "alts": [
+   "$11{,}4\\ \\mathrm m$",
+   "$11{,}4\\ \\mathrm m$ e $14{,}4\\ \\mathrm m$",
+   "$11{,}4\\ \\mathrm m$ e $18{,}4\\ \\mathrm m$",
+   "$14{,}4\\ \\mathrm m$ e $18{,}4\\ \\mathrm m$",
+   "$11{,}4\\ \\mathrm m$, $14{,}4\\ \\mathrm m$ e $18{,}4\\ \\mathrm m$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-f04",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Na ficção científica *A Estrela*, de H.G. Wells, um grande asteroide passa próximo à Terra que, em consequência, fica com sua nova órbita mais próxima do Sol e tem seu ciclo lunar alterado para 80 dias. Pode-se concluir que, após o fenômeno, o ano terrestre e a distância Terra-Lua vão tornar-se, respectivamente,",
+  "alts": [
+   "mais curto - aproximadamente a metade do que era antes.",
+   "mais curto - aproximadamente duas vezes o que era antes.",
+   "mais curto - aproximadamente quatro vezes o que era antes.",
+   "mais longo - aproximadamente a metade do que era antes.",
+   "mais longo - aproximadamente um quarto do que era antes."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita11-f05",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2011/ita11-f05.png",
+  "st": "Sobre uma mesa sem atrito, uma bola de massa $M$ é presa por duas molas alinhadas, de constante de mola $k$ e comprimento natural $\\ell_0$, fixadas nas extremidades da mesa. Então, a bola é deslocada a uma distância $x$ na direção perpendicular à linha inicial das molas, como mostra a figura, sendo solta a seguir. Obtenha a aceleração da bola, usando a aproximação $(1+a)^\\alpha=1+\\alpha a$.\n\n{{fig}}",
+  "alts": [
+   "$a=-kx/M$",
+   "$a=-kx^2/2M\\ell_0$",
+   "$a=-kx^2/M\\ell_0$",
+   "$a=-kx^3/2M\\ell_0^2$",
+   "$a=-kx^3/M\\ell_0^2$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita11-f06",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um corpo de massa $M$, inicialmente em repouso, é erguido por uma corda de massa desprezível até uma altura $H$, onde fica novamente em repouso. Considere que a maior tração que a corda pode suportar tenha módulo igual a $nMg$, em que $n>1$. Qual deve ser o menor tempo possível para ser feito o erguimento desse corpo?",
+  "alts": [
+   "$\\sqrt{\\dfrac{2H}{(n-1)g}}$",
+   "$\\sqrt{\\dfrac{2nH}{(n-1)g}}$",
+   "$\\sqrt{\\dfrac{nH}{2(n-1)^2g}}$",
+   "$\\sqrt{\\dfrac{4nH}{(n-2)g}}$",
+   "$\\sqrt{\\dfrac{4nH}{(n-1)g}}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita11-f07",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "MHS|Fração de MHS"
+  ],
+  "fig": null,
+  "st": "Uma partícula de massa $m$ move-se sobre uma linha reta horizontal num Movimento Harmônico Simples (MHS) com centro O. Inicialmente, a partícula encontra-se na máxima distância $x_0$ de O e, a seguir, percorre uma distância $a$ no primeiro segundo e uma distância $b$ no segundo seguinte, na mesma direção e sentido. Quanto vale a amplitude $x_0$ desse movimento?",
+  "alts": [
+   "$2a^3/(3a^2-b^2)$",
+   "$2b^2/(4a-b)$",
+   "$2a^2/(3a-b)$",
+   "$2a^2b/(3a^2-b^2)$",
+   "$4a^2/(3a-2b)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-f08",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": null,
+  "st": "Duas partículas idênticas, de mesma massa $m$, são projetadas de uma origem O comum, num plano vertical, com velocidades iniciais de mesmo módulo $v_0$ e ângulos de lançamento respectivamente $\\alpha$ e $\\beta$ em relação à horizontal. Considere $T_1$ e $T_2$ os respectivos tempos de alcance do ponto mais alto de cada trajetória e $t_1$ e $t_2$ os respectivos tempos para as partículas alcançar um ponto comum de ambas as trajetórias. Assinale a opção com o valor da expressão $t_1T_1+t_2T_2$.",
+  "alts": [
+   "$2v_0^2(\\mathrm{tg}\\,\\alpha+\\mathrm{tg}\\,\\beta)/g^2$",
+   "$2v_0^2/g^2$",
+   "$4v_0^2\\,\\mathrm{sen}\\,\\alpha/g^2$",
+   "$4v_0^2\\,\\mathrm{sen}\\,\\beta/g^2$",
+   "$2v_0^2(\\mathrm{sen}\\,\\alpha+\\mathrm{sen}\\,\\beta)/g^2$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita11-f09",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Um exercício sobre a dinâmica da partícula tem seu início assim enunciado: *Uma partícula está se movendo com uma aceleração cujo módulo é dado por $\\mu\\,(r+a^3/r^2)$, sendo $r$ a distância entre a origem e a partícula. Considere que a partícula foi lançada a partir de uma distância $a$ com uma velocidade inicial $2\\sqrt{\\mu a}$.* Existe algum erro conceitual nesse enunciado? Por que razão?",
+  "alts": [
+   "Não, porque a expressão para a velocidade é consistente com a da aceleração;",
+   "Sim, porque a expressão correta para a velocidade seria $2a^2\\sqrt{\\mu}$;",
+   "Sim, porque a expressão correta para a velocidade seria $2a^2\\sqrt{\\mu/r}$;",
+   "Sim, porque a expressão correta para a velocidade seria $2\\sqrt{a^2\\mu/r}$;",
+   "Sim, porque a expressão correta para a velocidade seria $2a\\sqrt{\\mu}$;"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita11-f10",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Torque 3D"
+  ],
+  "fig": "figuras/ita-2011/ita11-f10.png",
+  "st": "Um prisma regular hexagonal homogêneo com peso de $15\\ \\mathrm N$ e aresta da base de $2{,}0\\ \\mathrm m$ é mantido de pé graças ao apoio de um dos seus vértices da base inferior (ver figura) e à ação de uma força vertical de suspensão de $10\\ \\mathrm N$ (não mostrada). Nessas condições, o ponto de aplicação da força na base superior do prisma encontra-se\n\n{{fig}}",
+  "alts": [
+   "sobre o segmento $\\overline{RM}$ a $2{,}0\\ \\mathrm m$ de $R$.",
+   "sobre o segmento $\\overline{RN}$ a $4{,}0\\ \\mathrm m$ de $R$.",
+   "sobre o segmento $\\overline{RN}$ a $3{,}0\\ \\mathrm m$ de $R$.",
+   "sobre o segmento $\\overline{RN}$ a $2{,}0\\ \\mathrm m$ de $R$.",
+   "sobre o segmento $\\overline{RP}$ a $2{,}5\\ \\mathrm m$ de $R$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-f11",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "MHS|Pêndulo"
+  ],
+  "fig": null,
+  "st": "Um relógio tem um pêndulo de $35\\ \\mathrm{cm}$ de comprimento. Para regular seu funcionamento, ele possui uma porca de ajuste que encurta o comprimento do pêndulo de $1\\ \\mathrm{mm}$ a cada rotação completa à direita e alonga este comprimento de $1\\ \\mathrm{mm}$ a cada rotação completa à esquerda. Se o relógio atrasa um minuto por dia, indique o número aproximado de rotações da porca e sua direção necessários para que ele funcione corretamente.",
+  "alts": [
+   "1 rotação à esquerda",
+   "1/2 rotação à esquerda",
+   "1/2 rotação à direita",
+   "1 rotação à direita",
+   "1 e 1/2 rotações à direita."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-f12",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Esférico"
+  ],
+  "fig": "figuras/ita-2011/ita11-f12.png",
+  "st": "Um hemisfério de vidro maciço de raio de $10\\ \\mathrm{cm}$ e índice de refração $n=3/2$ tem sua face plana apoiada sobre uma parede, como ilustra a figura. Um feixe colimado de luz de $1\\ \\mathrm{cm}$ de diâmetro incide sobre a face esférica, centrado na direção do eixo de simetria do hemisfério. Valendo-se das aproximações de ângulos pequenos, $\\mathrm{sen}\\,\\theta\\approx\\theta$ e $\\mathrm{tg}\\,\\theta\\approx\\theta$, o diâmetro do círculo de luz que se forma sobre a superfície da parede é de\n\n{{fig}}",
+  "alts": [
+   "$1\\ \\mathrm{cm}$.",
+   "$\\frac23\\ \\mathrm{cm}$.",
+   "$\\frac12\\ \\mathrm{cm}$.",
+   "$\\frac13\\ \\mathrm{cm}$.",
+   "$\\frac1{10}\\ \\mathrm{cm}$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita11-f13",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Máquinas Térmicas|Segunda Lei"
+  ],
+  "fig": null,
+  "st": "A inversão temporal de qual dos processos abaixo NÃO violaria a segunda lei de termodinâmica?",
+  "alts": [
+   "A queda de um objeto de uma altura $H$ e subsequente parada no chão",
+   "O movimento de um satélite ao redor da Terra",
+   "A freada brusca de um carro em alta velocidade",
+   "O esfriamento de um objeto quente num banho de água fria",
+   "A troca de matéria entre as duas estrelas de um sistema binário"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita11-f14",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Ondas 2|Fenda Única"
+  ],
+  "fig": null,
+  "st": "Fontes distantes de luz separadas por um ângulo $\\alpha$ numa abertura de diâmetro $D$ podem ser distinguidas quando $\\alpha>1{,}22\\lambda/D$, em que $\\lambda$ é o comprimento de onda da luz. Usando o valor de $5\\ \\mathrm{mm}$ para o diâmetro das suas pupilas, a que distância máxima aproximada de um carro você deveria estar para ainda poder distinguir seus faróis acesos? Considere uma separação entre os faróis de $2\\ \\mathrm m$.\n\n**Dado:** comprimento de onda médio da luz $=570\\ \\mathrm{nm}$.",
+  "alts": [
+   "$100\\ \\mathrm m$",
+   "$500\\ \\mathrm m$",
+   "$1\\ \\mathrm{km}$",
+   "$10\\ \\mathrm{km}$",
+   "$100\\ \\mathrm{km}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita11-f15",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ita-2011/ita11-f15.png",
+  "st": "Uma diferença de potencial eletrostático $V$ é estabelecida entre os pontos M e Q da rede cúbica de capacitores idênticos mostrada na figura. A diferença de potencial entre os pontos N e P é\n\n{{fig}}",
+  "alts": [
+   "$V/2$.",
+   "$V/3$.",
+   "$V/4$.",
+   "$V/5$.",
+   "$V/6$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita11-f16",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": null,
+  "st": "Um fio condutor é derretido quando o calor gerado pela corrente que passa por ele se mantém maior que o calor perdido pela superfície do fio (desprezando a condução de calor pelos contatos). Dado que uma corrente de $1\\ \\mathrm A$ é a mínima necessária para derreter um fio de seção transversal circular de $1\\ \\mathrm{mm}$ de raio e $1\\ \\mathrm{cm}$ de comprimento, determine a corrente mínima necessária para derreter um outro fio da mesma substância com seção transversal circular de $4\\ \\mathrm{mm}$ de raio e $4\\ \\mathrm{cm}$ de comprimento.",
+  "alts": [
+   "$1/8\\ \\mathrm A$",
+   "$1/4\\ \\mathrm A$",
+   "$1\\ \\mathrm A$",
+   "$4\\ \\mathrm A$",
+   "$8\\ \\mathrm A$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita11-f17",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": null,
+  "st": "Prótons (carga $e$ e massa $m_p$), deuterons (carga $e$ e massa $m_d=2m_p$) e partículas alfas (carga $2e$ e massa $m_a=4m_p$) entram em um campo magnético uniforme $\\vec B$ perpendicular a suas velocidades, onde se movimentam em órbitas circulares de períodos $T_p$, $T_d$ e $T_a$, respectivamente. Pode-se afirmar que as razões dos períodos $T_d/T_p$ e $T_a/T_p$ são, respectivamente,",
+  "alts": [
+   "$1$ e $1$.",
+   "$1$ e $\\sqrt2$.",
+   "$\\sqrt2$ e $2$.",
+   "$2$ e $\\sqrt2$.",
+   "$2$ e $2$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita11-f18",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": null,
+  "st": "Uma bobina de 100 espiras, com seção transversal de área de $400\\ \\mathrm{cm^2}$ e resistência de $20\\ \\Omega$, está alinhada com seu plano perpendicular ao campo magnético da Terra, de $7{,}0\\times10^{-4}\\ \\mathrm T$ na linha do Equador. Quanta carga flui pela bobina enquanto ela é virada de $180^\\circ$ em relação ao campo magnético?",
+  "alts": [
+   "$1{,}4\\times10^{-4}\\ \\mathrm C$",
+   "$2{,}8\\times10^{-4}\\ \\mathrm C$",
+   "$1{,}4\\times10^{-2}\\ \\mathrm C$",
+   "$2{,}8\\times10^{-2}\\ \\mathrm C$",
+   "$1{,}4\\ \\mathrm C$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita11-f19",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ita-2011/ita11-f19.png",
+  "st": "No circuito ideal da figura, inicialmente aberto, o capacitor de capacitância $C_X$ encontra-se carregado e armazena uma energia potencial elétrica $E$. O capacitor de capacitância $C_Y=2C_X$ está inicialmente descarregado. Após fechar o circuito e este alcançar um novo equilíbrio, pode-se afirmar que a soma das energias armazenadas nos capacitores é igual a\n\n{{fig}}",
+  "alts": [
+   "$0$.",
+   "$E/9$.",
+   "$E/3$.",
+   "$4E/9$.",
+   "$E$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-f20",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Gráfico i x V"
+  ],
+  "fig": [
+   "figuras/ita-2011/ita11-f20-1.png",
+   "figuras/ita-2011/ita11-f20-2.png"
+  ],
+  "st": "O aparato para estudar o efeito fotoelétrico mostrado na figura consiste de um invólucro de vidro que encerra o aparelho em um ambiente no qual se faz vácuo. Através de uma janela de quartzo, luz monocromática incide sobre a placa de metal P e libera elétrons. Os elétrons são então detectados sob a forma de uma corrente, devido à diferença de potencial $V$ estabelecida entre P e Q. Considerando duas situações distintas $a$ e $b$, nas quais a intensidade da luz incidente em $a$ é o dobro do caso $b$, assinale qual dos gráficos abaixo representa corretamente a corrente fotoelétrica em função da diferença de potencial.\n\n{{fig}}\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita11-d21",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ita-2011/ita11-d21.png",
+  "st": "Uma barra homogênea, articulada no pino $O$, é mantida na posição horizontal por um fio fixado a uma distância $x$ de $O$. Como mostra a figura, o fio passa por um conjunto de três polias que também sustentam um bloco de peso $P$. Desprezando efeitos de atrito e o peso das polias, determine a força de ação do pino $O$ sobre a barra.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita11-d22",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": null,
+  "st": "Um objeto de massa $m$ é projetado no ar a $45^\\circ$ do chão horizontal com uma velocidade $v$. No ápice de sua trajetória, este objeto é interceptado por um segundo objeto, de massa $M$ e velocidade $V$, que havia sido projetado verticalmente do chão. Considerando que os dois objetos \"se colam\" e desprezando qualquer tipo de resistência aos movimentos, determine a distância $d$ do ponto de queda dos objetos em relação ao ponto de lançamento do segundo objeto.",
+  "gab": null
+ },
+ {
+  "id": "ita11-d23",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2011/ita11-d23.png",
+  "st": "Um pêndulo, composto de uma massa $M$ fixada na extremidade de um fio inextensível de comprimento $L$, é solto de uma posição horizontal. Em dado momento do movimento circular, o fio é interceptado por uma barra metálica de diâmetro desprezível, que se encontra a uma distância $x$ na vertical abaixo do ponto $O$. Em consequência, a massa $M$ passa a se movimentar num círculo de raio $L-x$, conforme mostra a figura. Determine a faixa de valores de $x$ para os quais a massa do pêndulo alcance o ponto mais alto deste novo círculo.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita11-d24",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": "figuras/ita-2011/ita11-d24.png",
+  "st": "Um bloco, com distribuição homogênea de massa, tem o formato de um prisma regular cuja seção transversal é um triângulo equilátero. Tendo $0{,}5\\ \\mathrm{g/cm^3}$ de densidade, tal bloco poderá flutuar na água em qualquer das posições mostradas na figura. Qual das duas posições será a mais estável? Justifique sua resposta. Lembrar que o baricentro do triângulo encontra-se a $2/3$ da distância entre um vértice e seu lado oposto.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita11-d25",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": null,
+  "st": "Um filme fino de sabão é sustentado verticalmente no ar por uma argola. A parte superior do filme aparece escura quando é observada por meio de luz branca refletida. Abaixo da parte escura aparecem bandas coloridas. A primeira banda tem cor vermelha ou azul? Justifique sua resposta.",
+  "gab": null
+ },
+ {
+  "id": "ita11-d26",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": null,
+  "st": "O tubo mais curto de um órgão típico de tubos tem um comprimento de aproximadamente $7\\ \\mathrm{cm}$. Qual é o harmônico mais alto na faixa audível, considerada como estando entre $20\\ \\mathrm{Hz}$ e $20.000\\ \\mathrm{Hz}$, de um tubo deste comprimento aberto nas duas extremidades?\n\n**Dado:** velocidade do som no ar $=340\\ \\mathrm{m/s}$.",
+  "gab": null
+ },
+ {
+  "id": "ita11-d27",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Hidrostática|Stevin"
+  ],
+  "fig": null,
+  "st": "Uma bolha de gás metano com volume de $10\\ \\mathrm{cm^3}$ é formada a $30\\ \\mathrm m$ de profundidade num lago. Suponha que o metano comporta-se como um gás ideal de calor específico molar $C_V=3R$ e considere a pressão atmosférica igual a $10^5\\ \\mathrm{N/m^2}$. Supondo que a bolha não troque calor com a água ao seu redor, determine seu volume quando ela atinge a superfície.",
+  "gab": null
+ },
+ {
+  "id": "ita11-d28",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletromagnetismo 2|Espira Circular",
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ita-2011/ita11-d28.png",
+  "st": "Uma corrente $I_E$ percorre uma espira circular de raio $R$ enquanto uma corrente $I_F$ percorre um fio muito longo, que tangencia a espira, estando ambos no mesmo plano, como mostra a figura. Determine a razão entre as correntes $I_E/I_F$ para que uma carga $Q$ com velocidade $v$ paralela ao fio no momento que passa pelo centro $P$ da espira não sofra aceleração nesse instante.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita11-d29",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": "figuras/ita-2011/ita11-d29.png",
+  "st": "Um tarugo de vidro de índice de refração $n=3/2$ e seção transversal retangular é moldado na forma de uma ferradura, como ilustra a figura. Um feixe de luz incide perpendicularmente sobre a superfície plana $P$. Determine o valor mínimo da razão $R/d$ para o qual toda a luz que penetra pela superfície $P$ emerja do vidro pela superfície $Q$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita11-d30",
+  "prova": "ITA",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Física Quântica|Modelo de Bohr",
+   "Física Quântica|De Broglie"
+  ],
+  "fig": null,
+  "st": "Obtenha uma expressão para as energias das órbitas do modelo de Bohr do átomo de Hidrogênio usando a condição de que o comprimento da circunferência de uma órbita do elétron ao redor do próton seja igual um número inteiro de comprimentos de onda de de Broglie do elétron.",
+  "gab": null
+ }
+]

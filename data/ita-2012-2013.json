@@ -1,0 +1,585 @@
+[
+ {
+  "id": "ita13-f01",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": "figuras/ita-2013/ita13-f01.png",
+  "st": "Ao passar pelo ponto $O$, um helicóptero segue na direção norte com velocidade $v$ constante. Nesse momento, um avião passa pelo ponto $P$, a uma distância $\\delta$ de $O$, e voa para o oeste, em direção a $O$, com velocidade $u$ também constante, conforme mostra a figura. Considerando $t$ o instante em que a distância $d$ entre o helicóptero e o avião for mínima, assinale a alternativa correta.\n\n{{fig}}",
+  "alts": [
+   "A distância percorrida pelo helicóptero no instante em que o avião alcança o ponto $O$ é $\\delta u/v$.",
+   "A distância do helicóptero ao ponto $O$ no instante $t$ é igual a $\\delta v/\\sqrt{v^2+u^2}$.",
+   "A distância do avião ao ponto $O$ no instante $t$ é igual a $\\delta v^2/(v^2+u^2)$.",
+   "O instante $t$ é igual a $\\delta v/(v^2+u^2)$.",
+   "A distância $d$ é igual a $\\delta u/\\sqrt{v^2+u^2}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita13-f02",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/ita-2013/ita13-f02.png",
+  "st": "No interior de uma caixa de massa $M$, apoiada num piso horizontal, encontra-se fixada uma mola de constante elástica $k$ presa a um corpo de massa $m$, em equilíbrio na vertical. Conforme a figura, este corpo também se encontra preso a um fio tracionado, de massa desprezível, fixado à caixa, de modo que resulte uma deformação $b$ da mola. Considere que a mola e o fio se encontram no eixo vertical de simetria da caixa. Após o rompimento do fio, a caixa vai perder contato com o piso se\n\n{{fig}}",
+  "alts": [
+   "$b>(M+m)g/k$.",
+   "$b>(M+2m)g/k$.",
+   "$b>(M-m)g/k$.",
+   "$b>(2M-m)g/k$.",
+   "$b>(M-2m)g/k$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita13-f03",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ita-2013/ita13-f03.png",
+  "st": "Num experimento clássico de Young, $d$ representa a distância entre as fendas e $D$ a distância entre o plano destas fendas e a tela de projeção das franjas de interferência, como ilustrado na figura. Num primeiro experimento, no ar, utiliza-se luz de comprimento de onda $\\lambda_1$ e, num segundo experimento, na água, utiliza-se luz cujo comprimento de onda no ar é $\\lambda_2$. As franjas de interferência dos experimentos são registradas numa mesma tela. Sendo o índice de refração da água igual a $n$, assinale a expressão para a distância entre as franjas de interferência construtiva de ordem $m$ para o primeiro experimento e as de ordem $M$ para o segundo experimento.\n\n{{fig}}",
+  "alts": [
+   "$\\left|D(M\\lambda_2-mn\\lambda_1)/(nd)\\right|$",
+   "$\\left|D(M\\lambda_2-m\\lambda_1)/(nd)\\right|$",
+   "$\\left|D(M\\lambda_2-mn\\lambda_1)/d\\right|$",
+   "$\\left|Dn(M\\lambda_2-m\\lambda_1)/d\\right|$",
+   "$\\left|D(Mn\\lambda_2-m\\lambda_1)/d\\right|$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita13-f04",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Retilínea|D'Alambert",
+   "Dinâmica Retilínea|Vínculo Geométrico"
+  ],
+  "fig": "figuras/ita-2013/ita13-f04.png",
+  "st": "Num certo experimento, três cilindros idênticos encontram-se em contato pleno entre si, apoiados sobre uma mesa e sob a ação de uma força horizontal $\\vec F$, constante, aplicada na altura do centro de massa do cilindro da esquerda, perpendicularmente ao seu eixo, conforme a figura. Desconsiderando qualquer tipo de atrito, para que os três cilindros permaneçam em contato entre si, a aceleração $a$ provocada pela força deve ser tal que\n\n{{fig}}",
+  "alts": [
+   "$g/(3\\sqrt3)\\le a\\le g/\\sqrt3$.",
+   "$2g/(3\\sqrt2)\\le a\\le 4g/\\sqrt2$.",
+   "$g/(2\\sqrt3)\\le a\\le 4g/(3\\sqrt3)$.",
+   "$2g/(3\\sqrt2)\\le a\\le 3g/(4\\sqrt2)$.",
+   "$g/(2\\sqrt3)\\le a\\le 3g/(4\\sqrt3)$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita13-f05",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2013/ita13-f05.png",
+  "st": "Duas partículas, de massas $m$ e $M$, estão respectivamente fixadas nas extremidades de uma barra de comprimento $L$ e massa desprezível. Tal sistema é então apoiado no interior de uma casca hemisférica de raio $r$, de modo a se ter equilíbrio estático com $m$ posicionado na borda $P$ da casca e $M$, num ponto $Q$, conforme mostra a figura. Desconsiderando forças de atrito, a razão $m/M$ entre as massas é igual a\n\n{{fig}}",
+  "alts": [
+   "$(L^2-2r^2)/(2r^2)$.",
+   "$(2L^2-3r^2)/(2r^2)$.",
+   "$(L^2-2r^2)(r^2-L^2)$.",
+   "$(2L^2-3r^2)/(r^2-L^2)$.",
+   "$(3L^2-2r^2)/(L^2-2r^2)$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita13-f06",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2013/ita13-f06.png",
+  "st": "Uma corda, de massa desprezível, tem fixada em cada uma de suas extremidades, $F$ e $G$, uma partícula de massa $m$. Esse sistema encontra-se em equilíbrio apoiado numa superfície cilíndrica sem atrito, de raio $r$, abrangendo um ângulo de $90^\\circ$ e simetricamente disposto em relação ao ápice $P$ do cilindro, conforme mostra a figura. Se a corda for levemente deslocada e começa a escorregar no sentido anti-horário, o ângulo $\\theta\\equiv F\\hat OP$ em que a partícula na extremidade $F$ perde contato com a superfície é tal que\n\n{{fig}}",
+  "alts": [
+   "$2\\cos\\theta=1$.",
+   "$2\\cos\\theta-\\mathrm{sen}\\,\\theta=\\sqrt2$.",
+   "$2\\,\\mathrm{sen}\\,\\theta+\\cos\\theta=\\sqrt2$.",
+   "$2\\cos\\theta+\\mathrm{sen}\\,\\theta=\\sqrt2$.",
+   "$2\\cos\\theta+\\mathrm{sen}\\,\\theta=\\sqrt2/2$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita13-f07",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": "figuras/ita-2013/ita13-f07.png",
+  "st": "Uma pequena bola de massa $m$ é lançada de um ponto $P$ contra uma parede vertical lisa com uma certa velocidade $v_0$, numa direção de ângulo $\\alpha$ em relação à horizontal. Considere que após a colisão a bola retorna ao seu ponto de lançamento, a uma distância $d$ da parede, como mostra a figura. Nestas condições, o coeficiente de restituição deve ser\n\n{{fig}}",
+  "alts": [
+   "$e=gd/(v_0^2\\,\\mathrm{sen}\\,2\\alpha-gd)$.",
+   "$e=2gd/(v_0^2\\cos2\\alpha-2gd)$.",
+   "$e=3gd/(2v_0^2\\,\\mathrm{sen}\\,2\\alpha-2gd)$.",
+   "$e=4gd/(v_0^2\\cos2\\alpha-gd)$.",
+   "$e=2gd/(v_0^2\\tan2\\alpha-gd)$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita13-f08",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/ita-2013/ita13-f08.png",
+  "st": "A figura mostra um sistema, livre de qualquer força externa, com um êmbolo que pode ser deslocado sem atrito em seu interior. Fixando o êmbolo e preenchendo o recipiente de volume $V$ com um gás ideal a pressão $P$, e em seguida liberando o êmbolo, o gás expande-se adiabaticamente. Considerando as respectivas massas $m_c$, do cilindro, e $m_e$, do êmbolo, muito maiores que a massa $m_g$ do gás, e sendo $\\gamma$ o expoente de Poisson, a variação da energia interna $\\Delta U$ do gás quando a velocidade do cilindro for $v_c$ é dada aproximadamente por\n\n{{fig}}",
+  "alts": [
+   "$3PV^\\gamma/2$.",
+   "$3PV/(2(\\gamma-1))$.",
+   "$-m_c(m_e+m_c)v_c^2/(2m_e)$.",
+   "$-(m_c+m_e)v_c^2/2$.",
+   "$-m_e(m_e+m_c)v_c^2/(2m_c)$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita13-f09",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "Uma rampa maciça de $120\\ \\mathrm{kg}$ inicialmente em repouso, apoiada sobre um piso horizontal, tem sua declividade dada por $\\tan\\theta=3/4$. Um corpo de $80\\ \\mathrm{kg}$ desliza nessa rampa a partir do repouso, nela percorrendo $15\\ \\mathrm m$ até alcançar o piso. No final desse percurso, e desconsiderando qualquer tipo de atrito, a velocidade da rampa em relação ao piso é de aproximadamente",
+  "alts": [
+   "$1\\ \\mathrm{m/s}$.",
+   "$3\\ \\mathrm{m/s}$.",
+   "$5\\ \\mathrm{m/s}$.",
+   "$2\\ \\mathrm{m/s}$.",
+   "$4\\ \\mathrm{m/s}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita13-f10",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ita-2013/ita13-f10.png",
+  "st": "Certo produto industrial constitui-se de uma embalagem rígida cheia de óleo, de dimensões $L\\times L\\times d$, sendo transportado numa esteira que passa por um sensor capacitivo de duas placas paralelas e quadradas de lado $L$, afastadas entre si de uma distância ligeiramente maior que $d$, conforme a figura. Quando o produto estiver inteiramente inserido entre as placas, o sensor deve acusar um valor de capacitância $C_0$. Considere, contudo, tenha havido antes um indesejado vazamento de óleo, tal que a efetiva medida da capacitância seja $C=3/4\\,C_0$. Sendo dadas as respectivas constantes dielétricas do óleo, $\\kappa=2$; e do ar, $\\kappa_{ar}=1$, e desprezando o efeito da constante dielétrica da embalagem, assinale a percentagem do volume de óleo vazado em relação ao seu volume original.\n\n{{fig}}",
+  "alts": [
+   "5%",
+   "50%",
+   "100%",
+   "10%",
+   "75%"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita13-f11",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2013/ita13-f11.png",
+  "st": "O circuito mostrado na figura é constituído por um gerador com f.e.m. $\\varepsilon$ e um resistor de resistência $R$. Considere as seguintes afirmações, sendo a chave $S$ fechada:\n\nI - Logo após a chave $S$ ser fechada haverá uma f.e.m. autoinduzida no circuito.\n\nII - Após um tempo suficientemente grande cessará o fenômeno de autoindução no circuito.\n\nIII - A autoindução no circuito ocorrerá sempre que houver variação da corrente elétrica no tempo.\n\nAssinale a alternativa verdadeira.\n\n{{fig}}",
+  "alts": [
+   "Apenas a I é correta.",
+   "Apenas a II é correta.",
+   "Apenas a III é correta.",
+   "Apenas a II e a III são corretas.",
+   "Todas são corretas."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita13-f12",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Refração, Dioptros e Prismas|Prismas",
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano"
+  ],
+  "fig": "figuras/ita-2013/ita13-f12.png",
+  "st": "Um raio horizontal de luz monocromática atinge um espelho plano vertical após incidir num prisma com abertura de $4^\\circ$ e índice de refração $n=1{,}5$. Considere o sistema imerso no ar e que tanto o raio emergente do prisma como o refletido pelo espelho estejam no plano do papel, perpendicular ao plano do espelho, como mostrado na figura. Assinale a alternativa que indica respectivamente o ângulo e o sentido em que deve ser girado o espelho em torno do eixo perpendicular ao plano do papel que passa pelo ponto $O$, de modo que o raio refletido retorne paralelamente ao raio incidente no prisma.\n\n{{fig}}",
+  "alts": [
+   "$4^\\circ$, sentido horário.",
+   "$2^\\circ$, sentido horário.",
+   "$2^\\circ$, sentido anti-horário.",
+   "$1^\\circ$, sentido horário.",
+   "$1^\\circ$, sentido anti-horário."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita13-f13",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": null,
+  "st": "Um prato plástico com índice de refração $1{,}5$ é colocado no interior de um forno de micro-ondas que opera a uma frequência de $2{,}5\\times10^9\\ \\mathrm{Hz}$. Supondo que as micro-ondas incidam perpendicularmente ao prato, pode-se afirmar que a mínima espessura deste em que ocorre o máximo de reflexão das micro-ondas é de",
+  "alts": [
+   "$1{,}0\\ \\mathrm{cm}$.",
+   "$2{,}0\\ \\mathrm{cm}$.",
+   "$3{,}0\\ \\mathrm{cm}$.",
+   "$4{,}0\\ \\mathrm{cm}$.",
+   "$5{,}0\\ \\mathrm{cm}$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita13-f14",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ita-2013/ita13-f14.png",
+  "st": "Considere o circuito elétrico mostrado na figura formado por quatro resistores de mesma resistência, $R=10\\ \\Omega$, e dois geradores ideais cujas respectivas forças eletromotrizes são $\\varepsilon_1=30\\ \\mathrm V$ e $\\varepsilon_2=10\\ \\mathrm V$. Pode-se afirmar que as correntes $i_1$, $i_2$, $i_3$ e $i_4$ nos trechos indicados na figura, em ampères, são respectivamente de\n\n{{fig}}",
+  "alts": [
+   "$2$, $2/3$, $5/3$ e $4$.",
+   "$7/3$, $2/3$, $5/3$ e $4$.",
+   "$4$, $4/3$, $2/3$ e $2$.",
+   "$2$, $4/3$, $7/3$ e $5/3$.",
+   "$2$, $2/3$, $4/3$ e $4$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita13-f15",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/ita-2013/ita13-f15.png",
+  "st": "A figura mostra duas cascas esféricas condutoras concêntricas no vácuo, descarregadas, em que $a$ e $c$ são, respectivamente, seus raios internos, e $b$ e $d$ seus respectivos raios externos. A seguir, uma carga pontual negativa é fixada no centro das cascas. Estabelecido o equilíbrio eletrostático, a respeito do potencial nas superfícies externas das cascas e do sinal da carga na superfície de raio $d$, podemos afirmar, respectivamente, que\n\n{{fig}}",
+  "alts": [
+   "$V(b)>V(d)$ e a carga é positiva.",
+   "$V(b)<V(d)$ e a carga é positiva.",
+   "$V(b)=V(d)$ e a carga é negativa.",
+   "$V(b)>V(d)$ e a carga é negativa.",
+   "$V(b)<V(d)$ e a carga é negativa."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita13-f16",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2013/ita13-f16.png",
+  "st": "Um recipiente contém dois líquidos homogêneos e imiscíveis, $A$ e $B$, com densidades respectivas $\\rho_A$ e $\\rho_B$. Uma esfera sólida, maciça e homogênea, de massa $m=5\\ \\mathrm{kg}$, permanece em equilíbrio sob ação de uma mola de constante elástica $k=800\\ \\mathrm{N/m}$, com metade de seu volume imerso em cada um dos líquidos, respectivamente, conforme a figura. Sendo $\\rho_A=4\\rho$ e $\\rho_B=6\\rho$, em que $\\rho$ é a densidade da esfera, pode-se afirmar que a deformação da mola é de\n\n{{fig}}",
+  "alts": [
+   "$0\\ \\mathrm m$.",
+   "$9/16\\ \\mathrm m$.",
+   "$3/8\\ \\mathrm m$.",
+   "$1/4\\ \\mathrm m$.",
+   "$1/8\\ \\mathrm m$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita13-f17",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Máquinas Térmicas|Segunda Lei",
+   "Máquinas Térmicas|Entropia Irreversível"
+  ],
+  "fig": null,
+  "st": "Diferentemente da dinâmica newtoniana, que não distingue passado e futuro, a direção temporal tem papel marcante no nosso dia-a-dia. Assim, por exemplo, ao aquecer uma parte de um corpo macroscópico e o isolarmos termicamente, a temperatura deste se torna gradualmente uniforme, jamais se observando o contrário, o que indica a direcionalidade do tempo. Diz-se então que os processos macroscópicos são irreversíveis, evoluem do passado para o futuro e exibem o que o famoso cosmólogo Sir Arthur Eddington denominou de seta do tempo. A lei física que melhor traduz o tema do texto é",
+  "alts": [
+   "a segunda lei de Newton.",
+   "a lei de conservação da energia.",
+   "a segunda lei da termodinâmica.",
+   "a lei zero da termodinâmica.",
+   "a lei de conservação da quantidade de movimento."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita13-f18",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "Num experimento que usa o efeito fotoelétrico ilumina-se a superfície de um metal com luz proveniente de um gás de hidrogênio cujos átomos sofrem transições do estado $n$ para o estado fundamental. Sabe-se que a função trabalho $\\phi$ do metal é igual à metade da energia de ionização do átomo de hidrogênio cuja energia do estado $n$ é dada por $E_n=E_1/n^2$. Considere as seguintes afirmações:\n\nI - A energia cinética máxima do elétron emitido pelo metal é $E_C=E_1/n^2-E_1/2$.\n\nII - A função trabalho do metal é $\\phi=-E_1/2$.\n\nIII - A energia cinética máxima dos elétrons emitidos aumenta com o aumento da frequência da luz incidente no metal a partir da frequência mínima de emissão.\n\nAssinale a alternativa verdadeira.",
+  "alts": [
+   "Apenas a I e a III são corretas.",
+   "Apenas a II e a III são corretas.",
+   "Apenas a I e a II são corretas.",
+   "Apenas a III é correta.",
+   "Todas são corretas."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita13-f19",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletromagnetismo 2|Espira Circular",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/ita-2013/ita13-f19.png",
+  "st": "Uma espira circular de raio $R$ é percorrida por uma corrente elétrica $i$ criando um campo magnético. Em seguida, no mesmo plano da espira, mas em lados opostos, a uma distância $2R$ do seu centro colocam-se dois fios condutores retilíneos, muito longos e paralelos entre si, percorridos por correntes $i_1$ e $i_2$ não nulas, de sentidos opostos, como indicado na figura. O valor de $i$ e o seu sentido para que o módulo do campo de indução resultante no centro da espira não se altere são respectivamente\n\n{{fig}}",
+  "alts": [
+   "$i=(1/2\\pi)(i_1+i_2)$ e horário.",
+   "$i=(1/2\\pi)(i_1+i_2)$ e anti-horário.",
+   "$i=(1/4\\pi)(i_1+i_2)$ e horário.",
+   "$i=(1/4\\pi)(i_1+i_2)$ e anti-horário.",
+   "$i=(1/\\pi)(i_1+i_2)$ e horário."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita13-f20",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Segunda Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Uma lua de massa $m$ de um planeta distante, de massa $M\\gg m$, descreve uma órbita elíptica com semieixo maior $a$ e semieixo menor $b$, perfazendo um sistema de energia $E$. A lei das áreas de Kepler relaciona a velocidade $v$ da lua no apogeu com sua velocidade $v'$ no perigeu, isto é, $v'(a-e)=v(a+e)$, em que $e$ é a medida do centro ao foco da elipse. Nessas condições, podemos afirmar que",
+  "alts": [
+   "$E=-GMm/(2a)$.",
+   "$E=-GMm/(2b)$.",
+   "$E=-GMm/(2e)$.",
+   "$E=-GMm/\\sqrt{a^2+b^2}$.",
+   "$v'=\\sqrt{2GM/(a-e)}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita13-d21",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Relatividade Restrita|Massa Relativística"
+  ],
+  "fig": null,
+  "st": "Considere as seguintes relações fundamentais da dinâmica relativística de uma partícula: a massa relativística $m=m_0\\gamma$, o momentum relativístico $p=m_0\\gamma v$ e a energia relativística $E=m_0\\gamma c^2$, em que $m_0$ é a massa de repouso da partícula e $\\gamma=1/\\sqrt{1-v^2/c^2}$ é o fator de Lorentz. Demonstre que $E^2-p^2c^2=\\left(m_0c^2\\right)^2$ e, com base nessa relação, discuta a afirmação: \"Toda partícula com massa de repouso nula viaja com a velocidade da luz $c$\".",
+  "gab": null
+ },
+ {
+  "id": "ita13-d22",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Termometria e Dilatação|Escalas de Temperatura"
+  ],
+  "fig": "figuras/ita-2013/ita13-d22.png",
+  "st": "Um recipiente é inicialmente aberto para a atmosfera a temperatura de $0\\ {}^\\circ\\mathrm C$. A seguir, o recipiente é fechado e imerso num banho térmico com água em ebulição. Ao atingir o novo equilíbrio, observa-se o desnível do mercúrio indicado na escala das colunas do manômetro. Construa um gráfico $P\\times T$ para os dois estados do ar no interior do recipiente e o extrapole para encontrar a temperatura $T_0$ quando a pressão $P=0$, interpretando fisicamente este novo estado à luz da teoria cinética dos gases.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita13-d23",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/ita-2013/ita13-d23.png",
+  "st": "Num plano horizontal $x\\times y$, um projétil de massa $m$ é lançado com velocidade $\\vec v$, na direção $\\theta$ com o eixo $x$, contra o centro de massa de uma barra rígida, homogênea, de comprimento $L$ e massa $M$, que se encontra inicialmente em repouso a uma distância $D$ de uma parede, conforme a figura. Após uma primeira colisão elástica com a barra, o projétil retrocede e colide elasticamente com a parede. Desprezando qualquer atrito, determine o intervalo de valores de $\\theta$ para que ocorra uma segunda colisão com a barra, e também o tempo decorrido entre esta e a anterior na parede.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita13-d24",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ita-2013/ita13-d24.png",
+  "st": "Dois radiotelescópios num mesmo plano com duas estrelas operam como um interferômetro na frequência de $2{,}1\\ \\mathrm{GHz}$. As estrelas são interdistantes de $L=5{,}0$ anos-luz e situam-se a uma distância $D=2{,}5\\times10^7$ anos-luz da Terra. Ver figura. Calcule a separação mínima, $d$, entre os dois radiotelescópios necessária para distinguir as estrelas. Sendo $\\theta\\ll1$ em radianos, use a aproximação $\\theta\\simeq\\tan\\theta\\simeq\\mathrm{sen}\\,\\theta$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita13-d25",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": null,
+  "st": "Em atmosfera de ar calmo e densidade uniforme $d_a$, um balão aerostático, inicialmente de densidade $d$, desce verticalmente com aceleração constante de módulo $a$. A seguir, devido a uma variação de massa e de volume, o balão passa a subir verticalmente com aceleração de mesmo módulo $a$. Determine a variação relativa do volume em função da variação relativa da massa e das densidades $d_a$ e $d$.",
+  "gab": null
+ },
+ {
+  "id": "ita13-d26",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um mol de um gás ideal sofre uma expansão adiabática reversível de um estado inicial cuja pressão é $P_i$ e o volume é $V_i$ para um estado final em que a pressão é $P_f$ e o volume é $V_f$. Sabe-se que $\\gamma=C_p/C_v$ é o expoente de Poisson, em que $C_p$ e $C_v$ são os respectivos calores molares a pressão e a volume constantes. Obtenha a expressão do trabalho realizado pelo gás em função de $P_i$, $V_i$, $P_f$, $V_f$ e $\\gamma$.",
+  "gab": null
+ },
+ {
+  "id": "ita13-d27",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Termodinâmica|Velocidade Quadrática Média"
+  ],
+  "fig": "figuras/ita-2013/ita13-d27.png",
+  "st": "Um dispositivo é usado para determinar a distribuição de velocidades de um gás. Em $t=0$, com os orifícios $O'$ e $O$ alinhados no eixo $z$, moléculas ejetadas de $O'$, após passar por um colimador, penetram no orifício $O$ do tambor de raio interno $R$, que gira com velocidade angular constante $\\omega$. Considere, por simplificação, que neste instante inicial ($t=0$) as moléculas em movimento encontram-se agrupadas em torno do centro do orifício $O$. Enquanto o tambor gira, conforme mostra a figura, tais moléculas movem-se horizontalmente no interior deste ao longo da direção do eixo $z$, cada qual com sua própria velocidade, sendo paulatinamente depositadas na superfície interna do tambor no final de seus percursos. Nestas condições, obtenha em função do ângulo $\\theta$ a expressão para $v-v_{\\min}$, em que $v$ é a velocidade da molécula depositada correspondente ao giro $\\theta$ do tambor e $v_{\\min}$ é a menor velocidade possível para que as moléculas sejam depositadas durante a primeira volta deste.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita13-d28",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Geradores e Receptores|Rendimento",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ita-2013/ita13-d28.png",
+  "st": "O experimento mostrado na figura foi montado para elevar a temperatura de certo líquido no menor tempo possível, dispendendo uma quantidade de calor $Q$. Na figura, $G$ é um gerador de força eletromotriz $\\varepsilon$, com resistência elétrica interna $r$, e $R$ é a resistência externa submersa no líquido. Desconsiderando trocas de calor entre o líquido e o meio externo,\n\na) Determine o valor de $R$ e da corrente $i$ em função de $\\varepsilon$ e da potência elétrica $P$ fornecida pelo gerador nas condições impostas.\n\nb) Represente graficamente a equação característica do gerador, ou seja, a diferença de potencial $U$ em função da intensidade da corrente elétrica $i$.\n\nc) Determine o intervalo de tempo transcorrido durante o aquecimento em função de $Q$, $i$ e $\\varepsilon$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita13-d29",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Eletrização, Força e Campo elétrico|Placa Infinita"
+  ],
+  "fig": null,
+  "st": "Duas placas condutoras de raio $R$ e separadas por uma distância $d\\ll R$ são polarizadas com uma diferença de potencial $V$ por meio de uma bateria. Suponha sejam uniformes a densidade superficial de carga nas placas e o campo elétrico gerado no vácuo entre elas. Um pequeno disco fino, condutor, de massa $m$ e raio $r$, é colocado no centro da placa inferior. Com o sistema sob a ação da gravidade $g$, determine, em função dos parâmetros dados, a diferença de potencial mínima fornecida pela bateria para que o disco se desloque ao longo do campo elétrico na direção da placa superior.",
+  "gab": null
+ },
+ {
+  "id": "ita13-d30",
+  "prova": "ITA",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ita-2013/ita13-d30.png",
+  "st": "Um próton em repouso é abandonado do eletrodo positivo de um capacitor de placas paralelas submetidas a uma diferença de potencial $\\varepsilon=1000\\ \\mathrm V$ e espaçadas entre si de $d=1\\ \\mathrm{mm}$, conforme a figura. A seguir, ele passa através de um pequeno orifício no segundo eletrodo para uma região de campo magnético uniforme de módulo $B=1{,}0\\ \\mathrm T$. Faça um gráfico da energia cinética do próton em função do comprimento de sua trajetória até o instante em que a sua velocidade torna-se paralela às placas do capacitor. Apresente detalhadamente seus cálculos.\n\n{{fig}}",
+  "gab": null
+ }
+]

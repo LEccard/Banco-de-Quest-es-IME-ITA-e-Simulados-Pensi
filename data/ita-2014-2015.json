@@ -1,0 +1,581 @@
+[
+ {
+  "id": "ita15-f01",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Ondas 1|Taylor"
+  ],
+  "fig": null,
+  "st": "Um fio de comprimento $L$ e massa específica linear $\\mu$ é mantido esticado por uma força $F$ em suas extremidades. Assinale a opção com a expressão do tempo que um pulso demora para percorrê-lo.",
+  "alts": [
+   "$\\dfrac{2LF}{\\mu}$",
+   "$\\dfrac{F}{2\\pi L\\mu}$",
+   "$L\\sqrt{\\dfrac{\\mu}{F}}$",
+   "$\\dfrac{L}{\\pi}\\sqrt{\\dfrac{\\mu}{F}}$",
+   "$\\dfrac{L}{2\\pi}\\sqrt{\\dfrac{\\mu}{F}}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f02",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Uma pequena esfera metálica, de massa $m$ e carga positiva $q$, é lançada verticalmente para cima com velocidade inicial $v_0$ em uma região onde há um campo elétrico de módulo $E$, apontado para baixo, e um gravitacional de módulo $g$, ambos uniformes. A máxima altura que a esfera alcança é",
+  "alts": [
+   "$\\dfrac{v^2}{2g}$.",
+   "$\\dfrac{qe}{mv_0}$.",
+   "$\\dfrac{v_0}{qmE}$.",
+   "$\\dfrac{mv_0^2}{2(qE+mg)}$.",
+   "$\\sqrt{\\dfrac{3mEqv_0}{8g}}$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita15-f03",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": null,
+  "st": "Uma massa puntiforme é abandonada com impulso inicial desprezível do topo de um hemisfério maciço em repouso sobre uma superfície horizontal. Ao descolar-se da superfície do hemisfério, a massa terá percorrido um ângulo $\\theta$ em relação à vertical. Este experimento é realizado nas três condições seguintes, I, II e III, quando são medidos os respectivos ângulos $\\theta_I$, $\\theta_{II}$ e $\\theta_{III}$:\n\nI. O hemisfério é mantido preso à superfície horizontal e não há atrito entre a massa e o hemisfério.\n\nII. O hemisfério é mantido preso à superfície horizontal, mas há atrito entre a massa e o hemisfério.\n\nIII. O hemisfério e a massa podem deslizar livremente pelas respectivas superfícies.\n\nNestas condições, pode-se afirmar que",
+  "alts": [
+   "$\\theta_{II}<\\theta_I$ e $\\theta_{III}<\\theta_I$.",
+   "$\\theta_{II}<\\theta_I$ e $\\theta_{III}>\\theta_I$.",
+   "$\\theta_{II}>\\theta_I$ e $\\theta_{III}<\\theta_I$.",
+   "$\\theta_{II}>\\theta_I$ e $\\theta_{III}>\\theta_I$.",
+   "$\\theta_I=\\theta_{III}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f04",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": null,
+  "st": "Considere um tubo horizontal cilíndrico de comprimento $\\ell$, no interior do qual encontram-se respectivamente fixadas em cada extremidade de sua geratriz inferior as cargas $q_1$ e $q_2$, positivamente carregadas. Nessa mesma geratriz, numa posição entre as cargas, encontra-se uma pequena esfera em condição de equilíbrio, também positivamente carregada. Assinale a opção com as respostas corretas na ordem das seguintes perguntas:\n\nI. Essa posição de equilíbrio é estável?\n\nII. Essa posição de equilíbrio seria estável se não houvesse o tubo?\n\nIII. Se a esfera fosse negativamente carregada e não houvesse o tubo, ela estaria em equilíbrio estável?",
+  "alts": [
+   "Não. Sim. Não.",
+   "Não. Sim. Sim.",
+   "Sim. Não. Não.",
+   "Sim. Não. Sim.",
+   "Sim. Sim. Não."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f05",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Eletromagnetismo 2|Biot Savart",
+   "Eletromagnetismo 2|Força entre Fios"
+  ],
+  "fig": null,
+  "st": "Considere as seguintes proposições sobre campos magnéticos:\n\nI. Em um ponto $P$ no espaço, a intensidade do campo magnético produzido por uma carga puntiforme $q$ que se movimenta com velocidade constante ao longo de uma reta só depende da distância entre $P$ e a reta.\n\nII. Ao se aproximar um ímã de uma porção de limalha de ferro, esta se movimenta porque o campo magnético do ímã realiza trabalho sobre ela.\n\nIII. Dois fios paralelos por onde passam correntes uniformes num mesmo sentido se atraem.\n\nEntão,",
+  "alts": [
+   "apenas I é correta.",
+   "apenas II é correta.",
+   "apenas III é correta.",
+   "todas são corretas.",
+   "todas são erradas."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f06",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": null,
+  "st": "Uma chapa metálica homogênea quadrada de $100\\ \\mathrm{cm^2}$ de área, situada no plano $xy$ de um sistema de referência, com um dos lados no eixo $x$, tem o vértice inferior esquerdo na origem. Dela, retira-se uma porção circular de $5{,}00\\ \\mathrm{cm}$ de diâmetro com o centro posicionado em $x=2{,}50\\ \\mathrm{cm}$ e $y=5{,}00\\ \\mathrm{cm}$. Determine as coordenadas do centro de massa da chapa restante.",
+  "alts": [
+   "$(x_c,y_c)=(6{,}51;\\ 5{,}00)\\ \\mathrm{cm}$",
+   "$(x_c,y_c)=(5{,}61;\\ 5{,}00)\\ \\mathrm{cm}$",
+   "$(x_c,y_c)=(5{,}00;\\ 5{,}61)\\ \\mathrm{cm}$",
+   "$(x_c,y_c)=(5{,}00;\\ 6{,}51)\\ \\mathrm{cm}$",
+   "$(x_c,y_c)=(5{,}00;\\ 5{,}00)\\ \\mathrm{cm}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita15-f07",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Física Quântica|Pressão de Radiação",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "No espaço sideral, luz incide perpendicular e uniformemente numa placa de gelo inicialmente a $-10\\ {}^\\circ\\mathrm C$ e em repouso, sendo 99% refletida e 1% absorvida. O gelo então derrete pelo aquecimento, permanecendo a água aderida à placa. Determine a velocidade desta após a fusão de 10% do gelo.",
+  "alts": [
+   "$3\\ \\mathrm{mm/s}$.",
+   "$3\\ \\mathrm{cm/s}$.",
+   "$3\\ \\mathrm{dm/s}$.",
+   "$3\\ \\mathrm{m/s}$.",
+   "$3\\ \\mathrm{dam/s}$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita15-f08",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": null,
+  "st": "Um bloco cônico de massa $M$ apoiado pela base numa superfície horizontal tem altura $h$ e raio da base $R$. Havendo atrito suficiente na superfície da base de apoio, o cone pode ser tombado por uma força horizontal aplicada no vértice. O valor mínimo $F$ dessa força pode ser obtido pela razão $h/R$ dada pela opção",
+  "alts": [
+   "$\\dfrac{Mg}{F}$.",
+   "$\\dfrac{F}{Mg}$.",
+   "$\\dfrac{Mg+F}{Mg}$.",
+   "$\\dfrac{Mg+F}{F}$.",
+   "$\\dfrac{Mg+F}{2Mg}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita15-f09",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/ita-2015/ita15-f09.png",
+  "st": "Luz, que pode ser decomposta em componentes de comprimento de onda com $480\\ \\mathrm{nm}$ e $600\\ \\mathrm{nm}$, incide verticalmente em uma cunha de vidro com ângulo de abertura $\\alpha=3{,}00^\\circ$ e índice de refração de $1{,}50$, conforme a figura, formando linhas de interferência destrutivas. Qual é a distância entre essas linhas?\n\n{{fig}}",
+  "alts": [
+   "$11{,}5\\ \\mu\\mathrm m$",
+   "$12{,}8\\ \\mu\\mathrm m$",
+   "$16{,}0\\ \\mu\\mathrm m$",
+   "$22{,}9\\ \\mu\\mathrm m$",
+   "$32{,}0\\ \\mu\\mathrm m$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f10",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Hidrostática|Gravidade Aparente",
+   "Hidrostática|Tubo em U"
+  ],
+  "fig": null,
+  "st": "Um tubo em forma de U de seção transversal uniforme, parcialmente cheio até uma altura $h$ com um determinado líquido, é posto num veículo que viaja com aceleração horizontal, o que resulta numa diferença de altura $z$ do líquido entre os braços do tubo interdistantes de um comprimento $L$. Sendo desprezível o diâmetro do tubo em relação a $L$, a aceleração do veículo é dada por",
+  "alts": [
+   "$\\dfrac{2zg}{L}$.",
+   "$\\dfrac{(h-z)g}{L}$.",
+   "$\\dfrac{(h+z)g}{L}$.",
+   "$\\dfrac{2gh}{L}$.",
+   "$\\dfrac{zg}{L}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita15-f11",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2015/ita15-f11.png",
+  "st": "A figura mostra um dispositivo para medir o módulo de elasticidade (módulo de Young) de um fio metálico. Ele é definido como a razão entre a força por unidade de área da seção transversal do fio necessária para esticá-lo e o resultante alongamento deste por unidade de seu comprimento. Neste particular experimento, um fio homogêneo de $1{,}0\\ \\mathrm m$ de comprimento e $0{,}2\\ \\mathrm{mm}$ de diâmetro, fixado numa extremidade, é disposto horizontalmente e preso pela outra ponta ao topo de uma polia de raio $r$. Um outro fio preso neste mesmo ponto, envolvendo parte da polia, sustenta uma massa de $1\\ \\mathrm{kg}$. Solidário ao eixo da polia, um ponteiro de raio $R=10r$ acusa uma leitura de $10\\ \\mathrm{mm}$ na escala semicircular iniciada em zero. Nestas condições, o módulo de elasticidade do fio é de\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{10^{12}}{\\pi}\\ \\mathrm{N/m^2}$.",
+   "$\\dfrac{10^{12}}{2\\pi}\\ \\mathrm{N/m^2}$.",
+   "$\\dfrac{10^{12}}{3\\pi}\\ \\mathrm{N/m^2}$.",
+   "$\\dfrac{10^{12}}{4\\pi}\\ \\mathrm{N/m^2}$.",
+   "$\\dfrac{10^{12}}{8\\pi}\\ \\mathrm{N/m^2}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita15-f12",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": null,
+  "st": "Assinale a alternativa **incorreta** dentre as seguintes proposições a respeito de campos gravitacionais de corpos homogêneos de diferentes formatos geométricos:",
+  "alts": [
+   "Num cubo, a linha de ação do campo gravitacional num dos vértices tem a direção da diagonal principal que parte desse vértice.",
+   "Numa chapa quadrada de lado $\\ell$ e vazada no centro por um orifício circular de raio $a<\\ell/2$, em qualquer ponto dos seus eixos de simetria a linha de ação do campo gravitacional é normal ao plano da chapa.",
+   "Num corpo hemisférico, há pontos em que as linhas de ação do campo gravitacional passam pelo centro da sua base circular e outros pontos em que isto não acontece.",
+   "Num toro, há pontos em que o campo gravitacional é não nulo e normal à sua superfície.",
+   "Num tetraedro regular, a linha de ação do campo gravitacional em qualquer vértice é normal à face oposta ao mesmo."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita15-f13",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2015/ita15-f13.png",
+  "st": "Na figura, o eixo vertical giratório imprime uma velocidade angular $\\omega=10\\ \\mathrm{rad/s}$ ao sistema composto por quatro barras iguais, de comprimento $L=1\\ \\mathrm m$ e massa desprezível, graças a uma dupla articulação na posição fixa $X$. Por sua vez, as barras de baixo são articuladas na massa $M$ de $2\\ \\mathrm{kg}$ que, através de um furo central, pode deslizar sem atrito ao longo do eixo e esticar uma mola de constante elástica $k=100\\ \\mathrm{N/m}$, a partir da posição $O$ da extremidade superior da mola em repouso, a dois metros abaixo de $X$. O sistema completa-se com duas massas iguais de $m=1\\ \\mathrm{kg}$ cada uma, articuladas às barras. Sendo desprezíveis as dimensões das massas, então, a mola distender-se-á de uma altura $z$ acima de $O$ dada por\n\n{{fig}}",
+  "alts": [
+   "$0{,}2\\ \\mathrm m$",
+   "$0{,}5\\ \\mathrm m$",
+   "$0{,}6\\ \\mathrm m$",
+   "$0{,}7\\ \\mathrm m$",
+   "$0{,}9\\ \\mathrm m$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita15-f14",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": null,
+  "st": "Considere as quatro proposições seguintes:\n\nI. Os isótopos ${}^{16}\\mathrm O$ e ${}^{18}\\mathrm O$ do oxigênio diferenciam-se por dois nêutrons.\n\nII. Sendo de 24000 anos a meia-vida do ${}^{239}\\mathrm{Pu}$, sua massa de $600\\ \\mathrm g$ reduzir-se-á a $200\\ \\mathrm g$ após 72000 anos.\n\nIII. Um núcleo de ${}^{27}\\mathrm{Mg}$ se transmuta em ${}^{28}\\mathrm{Al}$ pela emissão de uma partícula $\\beta$.\n\nIV. Um fóton de luz vermelha incide sobre uma placa metálica causando a emissão de um elétron. Se esse fóton fosse de luz azul, provavelmente ocorreria a emissão de dois ou mais elétrons.\n\nEntão,",
+  "alts": [
+   "apenas uma das proposições é correta.",
+   "apenas duas das proposições são corretas.",
+   "apenas três das proposições são corretas.",
+   "todas elas são corretas.",
+   "nenhuma delas é correta."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita15-f15",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "MHS|MHS Genérico",
+   "MHS|Velocidade/Aceleração Máxima"
+  ],
+  "fig": "figuras/ita-2015/ita15-f15.png",
+  "st": "Na figura, as linhas cheia, tracejada e pontilhada representam a posição, a velocidade e a aceleração de uma partícula em um movimento harmônico simples. Com base nessas curvas assinale a opção correta dentre as seguintes proposições:\n\nI. As linhas cheia e tracejada representam, respectivamente, a posição e a aceleração da partícula.\n\nII. As linhas cheia e pontilhada representam, respectivamente, a posição e a velocidade da partícula.\n\nIII. A linha cheia necessariamente representa a velocidade da partícula.\n\n{{fig}}",
+  "alts": [
+   "Apenas I é correta.",
+   "Apenas II é correta.",
+   "Apenas III é correta.",
+   "Todas são incorretas.",
+   "Não há informações suficientes para análise."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita15-f16",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "Numa expansão muito lenta, o trabalho efetuado por um gás num processo adiabático é\n\n$$W_{12}=\\frac{P_1V_1^\\gamma}{1-\\gamma}\\left(V_2^{1-\\gamma}-V_1^{1-\\gamma}\\right),$$\n\nem que $P$, $V$, $T$ são, respectivamente, a pressão, o volume e a temperatura do gás, e $\\gamma$ uma constante, sendo os subscritos 1 e 2 representativos, respectivamente, do estado inicial e final do sistema. Lembrando que $PV^\\gamma$ é constante no processo adiabático, esta fórmula pode ser reescrita deste modo:",
+  "alts": [
+   "$\\dfrac{P_1\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_2/T_1)/\\ln(V_1/V_2)}$",
+   "$\\dfrac{P_2\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_2/T_1)/\\ln(V_2/V_1)}$",
+   "$\\dfrac{P_2\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_2/T_1)/\\ln(V_1/V_2)}$",
+   "$\\dfrac{P_1\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_2/T_1)/\\ln(V_2/V_1)}$",
+   "$\\dfrac{P_2\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_1/T_2)/\\ln(V_2/V_1)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita15-f17",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": null,
+  "st": "Assinale a alternativa que expressa o trabalho necessário para colocar cada uma de quatro cargas elétricas iguais, $q$, nos vértices de um retângulo de altura $a$ e base $2a\\sqrt2$, sendo $k=1/4\\pi\\epsilon_0$, em que $\\epsilon_0$ é a permissividade elétrica do vácuo.",
+  "alts": [
+   "$\\dfrac{k(4+\\sqrt2)q^2}{2a}$",
+   "$\\dfrac{k(8+2\\sqrt2)q^2}{2a}$",
+   "$\\dfrac{k(16+3\\sqrt2)q^2}{6a}$",
+   "$\\dfrac{k(20+3\\sqrt2)q^2}{6a}$",
+   "$\\dfrac{k(12+3\\sqrt2)q^2}{2a}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f18",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Binário em Espiras"
+  ],
+  "fig": "figuras/ita-2015/ita15-f18.png",
+  "st": "Uma espira quadrada, feita de um material metálico homogêneo e rígido, tem resistência elétrica $R$ e é solta em uma região onde atuam o campo gravitacional $\\vec g=-g\\,\\vec e_z$ e um campo magnético\n\n$$\\vec B=\\frac{B_0}{L}\\left(-x\\,\\vec e_x+z\\,\\vec e_z\\right).$$\n\nInicialmente a espira encontra-se suspensa, conforme a figura, com sua aresta inferior no plano $xy$ num ângulo $\\alpha$ com o eixo $y$, e o seu plano formando um ângulo $\\beta$ com $z$. Ao ser solta, a espira tende a\n\n{{fig}}",
+  "alts": [
+   "girar para $\\alpha>0^\\circ$ se $\\alpha=0^\\circ$ e $\\beta=0^\\circ$.",
+   "girar para $\\alpha<45^\\circ$ se $\\alpha=45^\\circ$ e $\\beta=0^\\circ$.",
+   "girar para $\\beta<90^\\circ$ se $\\alpha=0^\\circ$ e $\\beta=90^\\circ$.",
+   "girar para $\\alpha>0^\\circ$ se $\\alpha=0^\\circ$ e $\\beta=45^\\circ$.",
+   "não girar se $\\alpha=45^\\circ$ e $\\beta=90^\\circ$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita15-f19",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo"
+  ],
+  "fig": null,
+  "st": "Um múon de meia-vida de $1{,}5\\ \\mu\\mathrm s$ é criado a uma altura de $1\\ \\mathrm{km}$ da superfície da Terra devido à colisão de um raio cósmico com um núcleo e se desloca diretamente para o chão. Qual deve ser a magnitude mínima da velocidade do múon para que ele tenha 50% de probabilidade de chegar ao chão?",
+  "alts": [
+   "$6{,}7\\times10^7\\ \\mathrm{m/s}$",
+   "$1{,}2\\times10^8\\ \\mathrm{m/s}$",
+   "$1{,}8\\times10^8\\ \\mathrm{m/s}$",
+   "$2{,}0\\times10^8\\ \\mathrm{m/s}$",
+   "$2{,}7\\times10^8\\ \\mathrm{m/s}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita15-f20",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Relatividade Restrita|Composição de Velocidades"
+  ],
+  "fig": "figuras/ita-2015/ita15-f20.png",
+  "st": "Luz de uma fonte de frequência $f$ gerada no ponto $P$ é conduzida através do sistema mostrado na figura. Se o tubo superior transporta um líquido com índice de refração $n$ movendo-se com velocidade $u$, e o tubo inferior contém o mesmo líquido em repouso, qual o valor mínimo de $u$ para causar uma interferência destrutiva no ponto $P'$?\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{c^2}{2nLf}$",
+   "$\\dfrac{c^2}{2Lfn^2-cn}$",
+   "$\\dfrac{c^2}{2Lfn^2+cn}$",
+   "$\\dfrac{c^2}{2Lf(n^2-1)-cn}$",
+   "$\\dfrac{c^2}{2Lf(n^2-1)+cn}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita15-d21",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2015/ita15-d21.png",
+  "st": "A figura mostra um tubo cilíndrico de raio $R$ apoiado numa superfície horizontal, em cujo interior encontram-se em repouso duas bolas idênticas, de raio $r=3R/4$ e peso $P$ cada uma. Determine o peso mínimo $P_c$ do cilindro para que o sistema permaneça em equilíbrio.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita15-d22",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Momento Angular"
+  ],
+  "fig": "figuras/ita-2015/ita15-d22.png",
+  "st": "Uma nave espacial segue inicialmente uma trajetória circular de raio $r_A$ em torno da Terra. Para que a nave percorra uma nova órbita também circular, de raio $r_B>r_A$, é necessário por razões de economia fazer com que ela percorra antes uma trajetória semielíptica, denominada órbita de transferência de Hohmann, mostrada na figura. Para tanto, são fornecidos à nave dois impulsos, a saber: no ponto $A$, ao iniciar sua órbita de transferência, e no ponto $B$, ao iniciar sua outra órbita circular. Sendo $M$ a massa da Terra; $G$, a constante da gravitação universal; $m$ e $v$, respectivamente, a massa e a velocidade da nave; e constante a grandeza $mrv$ na órbita elíptica, pede-se a energia necessária para a transferência de órbita da nave no ponto $B$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita15-d23",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": null,
+  "st": "Num copo de guaraná, observa-se a formação de bolhas de $\\mathrm{CO_2}$ que sobem à superfície. Desenvolva um modelo físico simples para descrever este movimento e, com base em grandezas intervenientes, estime numericamente o valor da aceleração inicial de uma bolha formada no fundo do copo.",
+  "gab": null
+ },
+ {
+  "id": "ita15-d24",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": null,
+  "st": "Uma carga $q$ ocupa o centro de um hexágono regular de lado $d$ tendo em cada vértice uma carga idêntica $q$. Estando todas as sete cargas interligadas por fios inextensíveis, determine as tensões em cada um deles.",
+  "gab": null
+ },
+ {
+  "id": "ita15-d25",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Nêutrons podem atravessar uma fina camada de chumbo, mas têm sua energia cinética absorvida com alta eficiência na água ou em materiais com elevada concentração de hidrogênio. Explique este efeito considerando um nêutron de massa $m$ e velocidade $v_0$ que efetua uma colisão elástica e central com um átomo qualquer de massa $M$ inicialmente em repouso.",
+  "gab": null
+ },
+ {
+  "id": "ita15-d26",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Refração, Dioptros e Prismas|Prismas",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": "figuras/ita-2015/ita15-d26.png",
+  "st": "A base horizontal de um prisma de vidro encontra-se em contato com a superfície da água de um recipiente. A figura mostra a seção reta triangular deste prisma, com dois de seus ângulos, $\\alpha$ e $\\beta$. Um raio de luz propaga-se no ar paralelamente à superfície da água e perpendicular ao eixo do prisma, nele incidindo do lado do ângulo $\\beta$, cujo valor é tal que o raio sofre reflexão total na interface da superfície vidro-água. Determine o ângulo $\\alpha$ tal que o raio emerja horizontalmente do prisma. O índice de refração da água é $4/3$ e, o do vidro, $\\sqrt{19}/3$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita15-d27",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": null,
+  "st": "Morando em quartos separados e visando economizar energia, dois estudantes combinam de interligar em série cada uma de suas lâmpadas de $100\\ \\mathrm W$. Porém, verificando a redução da claridade em cada quarto, um estudante troca a sua lâmpada de $100\\ \\mathrm W$ para uma de $200\\ \\mathrm W$, enquanto o outro também troca a sua de $100\\ \\mathrm W$ para uma de $50\\ \\mathrm W$. Em termos de claridade, houve vantagem para algum deles? Por quê? Justifique quantitativamente.",
+  "gab": null
+ },
+ {
+  "id": "ita15-d28",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "MHS|Fração de MHS",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/ita-2015/ita15-d28.png",
+  "st": "Uma massa $m$ suspensa por uma mola elástica hipotética, de constante de mola $k$ e comprimento $d$, descreve um movimento oscilatório de frequência angular $w=\\sqrt{k/m}$ quando ela é deslocada para uma posição $z_0=2z_e$, abaixo de sua posição de equilíbrio em $z=z_e$, e solta em seguida. Considerando nula a força da mola para $z<0$, determine o período de oscilação da massa e os valores de $z$ entre os quais a mesma oscila.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita15-d29",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ita-2015/ita15-d29.png",
+  "st": "Um próton com uma velocidade $\\vec v=0{,}80\\times10^7\\,\\vec e_x\\ \\mathrm{m/s}$ move-se ao longo do eixo $x$ de um referencial, entrando numa região em que atuam campos de indução magnéticos. Para $x$ de $0$ a $L$, em que $L=0{,}85\\ \\mathrm m$, atua um campo de intensidade $B=50\\ \\mathrm{mT}$ na direção negativa do eixo $z$. Para $x>L$, um outro campo de mesma intensidade atua na direção positiva do eixo $z$. Sendo a massa do próton de $1{,}7\\times10^{-27}\\ \\mathrm{kg}$ e sua carga elétrica de $1{,}6\\times10^{-19}\\ \\mathrm C$, descreva a trajetória do próton e determine os pontos onde ele cruza a reta $x=0{,}85\\ \\mathrm m$ e a reta $y=0\\ \\mathrm m$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita15-d30",
+  "prova": "ITA",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Acústica|Cone de Mach",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ita-2015/ita15-d30.png",
+  "st": "Uma partícula eletricamente carregada move-se num meio de índice de refração $n$ com uma velocidade $v=\\beta c$, em que $\\beta>1$ e $c$ é a velocidade da luz. A cada instante, a posição da partícula se constitui no vértice de uma frente de onda cônica de luz por ela produzida que se propaga numa direção $\\alpha$ em relação à da trajetória da partícula, incidindo em um espelho esférico de raio $R$, como mostra a figura. Após se refletirem no espelho, as ondas convergem para um mesmo anel no plano focal do espelho em $F$. Calcule o ângulo $\\alpha$ e a velocidade $v$ da partícula em função de $c$, $r$, $R$ e $n$.\n\n{{fig}}",
+  "gab": null
+ }
+]

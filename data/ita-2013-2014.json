@@ -1,0 +1,585 @@
+[
+ {
+  "id": "ita14-f01",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": "figuras/ita-2014/ita14-f01.png",
+  "st": "O módulo de Young de um material mede sua resistência a deformações causadas por esforços externos. Numa parede vertical, encontra-se engastado um sólido maciço de massa específica $\\rho$ e módulo de Young $\\mathcal E$, em formato de paralelepípedo reto, cujas dimensões são indicadas na figura. Com base nas correlações entre grandezas físicas, assinale a alternativa que melhor expressa a deflexão vertical sofrida pela extremidade livre do sólido pela ação do seu próprio peso.\n\n{{fig}}",
+  "alts": [
+   "$3\\rho gab/(2\\mathcal E)$",
+   "$3\\rho gb^2/(2\\mathcal E)$",
+   "$3\\mathcal Eb^2h^2/(2\\rho ga^4)$",
+   "$3\\rho ga^4/(2\\mathcal Eh^2)$",
+   "$3\\rho gbh/(2\\mathcal E)$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita14-f02",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Gravitação Universal|Segunda Lei de Kepler",
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Considere dois satélites artificiais $S$ e $T$ em torno da Terra. $S$ descreve uma órbita elíptica com semieixo maior $a$, e $T$, uma órbita circular de raio $a$, com os respectivos vetores posição $\\vec r_S$ e $\\vec r_T$ com origem no centro da Terra. É correto afirmar que",
+  "alts": [
+   "para o mesmo intervalo de tempo, a área varrida por $\\vec r_S$ é igual à varrida por $\\vec r_T$.",
+   "para o mesmo intervalo de tempo, a área varrida por $\\vec r_S$ é maior que a varrida por $\\vec r_T$.",
+   "o período de translação de $S$ é igual ao de $T$.",
+   "o período de translação de $S$ é maior que o de $T$.",
+   "se $S$ e $T$ têm a mesma massa, então a energia mecânica de $S$ é maior que a de $T$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita14-f03",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ita-2014/ita14-f03.png",
+  "st": "Uma esfera de massa $m$ tampa um buraco circular de raio $r$ no fundo de um recipiente cheio de água de massa específica $\\rho$. Baixando-se lentamente o nível da água, num dado momento a esfera se desprende do fundo do recipiente. Assinale a alternativa que expressa a altura $h$ do nível de água para que isto aconteça, sabendo que o topo da esfera, a uma altura $a$ do fundo do recipiente, permanece sempre coberto de água.\n\n{{fig}}",
+  "alts": [
+   "$m/(\\rho\\pi a^2)$",
+   "$m/(\\rho\\pi r^2)$",
+   "$a(3r^2+a^2)/(6r^2)$",
+   "$a/2-m/(\\rho\\pi r^2)$",
+   "$a(3r^2+a^2)/(6r^2)-m/(\\rho\\pi r^2)$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita14-f04",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Ondas 2|Anéis de Newton",
+   "Lentes|Fabricante de Lentes"
+  ],
+  "fig": "figuras/ita-2014/ita14-f04.png",
+  "st": "Sobre uma placa de vidro plana é colocada uma lente plano-côncava, com $1{,}50$ de índice de refração e concavidade de $8{,}00\\ \\mathrm m$ de raio voltada para baixo. Com a lente iluminada perpendicularmente de cima por uma luz de comprimento de onda $589\\ \\mathrm{nm}$ (no ar), aparece um padrão de interferência com um ponto escuro central circundado por anéis, dos quais 50 são escuros, inclusive o mais externo na borda da lente. Este padrão de interferência aparece devido ao filme de ar entre a lente e a placa de vidro (como esquematizado na figura). A espessura da camada de ar no centro do padrão de interferência e a distância focal da lente são, respectivamente,\n\n{{fig}}",
+  "alts": [
+   "$14{,}7\\ \\mu\\mathrm m$ e $-10{,}0\\ \\mathrm m$.",
+   "$14{,}7\\ \\mu\\mathrm m$ e $-16{,}0\\ \\mathrm m$.",
+   "$238\\ \\mu\\mathrm m$ e $-8{,}00\\ \\mathrm m$.",
+   "$35{,}2\\ \\mu\\mathrm m$ e $16{,}0\\ \\mathrm m$.",
+   "$29{,}4\\ \\mu\\mathrm m$ e $-16{,}0\\ \\mathrm m$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita14-f05",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "MHS|Massa Mola",
+   "Capacitores|Energia Armazenada"
+  ],
+  "fig": "figuras/ita-2014/ita14-f05.png",
+  "st": "Um capacitor de placas planas paralelas de área $A$, separadas entre si por uma distância inicial $r_0$ muito menor que as dimensões dessa área, tem sua placa inferior fixada numa base isolante e a superior suspensa por uma mola (figura (1)). Dispondo-se uma massa $m$ sobre a placa superior, resultam pequenas oscilações de período $T$ do conjunto placa superior + massa $m$. Variando-se $m$, obtém-se um gráfico de $T^2$ *versus* $m$, do qual, após ajuste linear, se extrai o coeficiente angular $\\alpha$. A seguir, após remover a massa $m$ da placa superior e colocando entre as placas um meio dielétrico sem resistência ao movimento, aplica-se entre elas uma diferença de potencial $V$ e monitora-se a separação $r$ de equilíbrio (figuras (2) e (3)). Nestas condições, a permissividade $\\varepsilon$ do meio entre as placas é\n\n{{fig}}",
+  "alts": [
+   "$32\\pi^2r_0^3/(27\\alpha AV_m^2)$.",
+   "$16\\pi^2r_0^3/(27\\alpha AV_m^2)$.",
+   "$8\\pi^2r_0^3/(27\\alpha AV_m^2)$.",
+   "$4\\pi^2r_0^3/(\\alpha AV_m^2)$.",
+   "$16\\pi^2r^3/(27\\alpha AV^2)$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita14-f06",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ita-2014/ita14-f06.png",
+  "st": "A figura mostra um interferômetro de Michelson adaptado para determinar o índice de refração do ar. As características do padrão de interferência dos dois feixes incidentes no anteparo dependem da diferença de fase entre eles, neste caso, influenciada pela cápsula contendo ar. Reduzindo a pressão na cápsula de $1\\ \\mathrm{atm}$ até zero (vácuo), nota-se que a ordem das franjas de interferências sofre um deslocamento de $N$, ou seja, a franja de ordem 0 passa a ocupar o lugar da de ordem $N$, a franja de ordem 1 ocupa o lugar da de ordem $N+1$, e assim sucessivamente. Sendo $d$ a espessura da cápsula e $\\lambda$ o comprimento de onda da luz no vácuo, o índice de refração do ar é igual a\n\n{{fig}}",
+  "alts": [
+   "$N\\lambda/d$.",
+   "$N\\lambda/(2d)$.",
+   "$1+N\\lambda/d$.",
+   "$1+N\\lambda/(2d)$.",
+   "$1-N\\lambda/d$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita14-f07",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "É muito comum a ocorrência de impurezas em cristais semicondutores. Em primeira aproximação, a energia de ionização dessas impurezas pode ser calculada num modelo semelhante ao do átomo de hidrogênio. Considere um semicondutor com uma impureza de carga $+e$ atraindo um elétron de carga $-e$. Devido a interações com os átomos da rede cristalina, o elétron, no semicondutor, possui uma massa igual a $m_rm_0$, em que $m_0$ é a massa de repouso do elétron e $m_r$, uma constante adimensional. O conjunto impureza/elétron está imerso no meio semicondutor de permissividade relativa $\\varepsilon_r$. A razão entre a energia de ionização desta impureza e a energia de ionização do átomo de hidrogênio é igual a",
+  "alts": [
+   "$1$.",
+   "$m_r/\\varepsilon_r^2$.",
+   "$\\varepsilon_r^2/m_r$.",
+   "$m_r/\\varepsilon_r$.",
+   "$\\varepsilon_r/m_r$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita14-f08",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Relatividade Restrita|Equações de Lorentz",
+   "Relatividade Restrita|Contração do Comprimento"
+  ],
+  "fig": null,
+  "st": "Considere um capacitor de placas paralelas ao plano $yz$ tendo um campo elétrico de intensidade $E$ entre elas, medido por um referencial $S$ em repouso em relação ao capacitor. Dois outros referenciais, $S'$ e $S''$, que se movem com velocidade de módulo $v$ constante em relação a $S$ nas direções de $x$ e $y$, nesta ordem, medem as respectivas intensidades $E'$ e $E''$ dos campos elétricos entre as placas do capacitor. Sendo $\\gamma=1/\\sqrt{1-(v/c)^2}$, pode-se dizer que $E'/E$ e $E''/E$ são, respectivamente, iguais a",
+  "alts": [
+   "$1$ e $1$.",
+   "$\\gamma$ e $1$.",
+   "$1$ e $\\gamma$.",
+   "$\\gamma$ e $1/\\gamma$.",
+   "$1$ e $1/\\gamma$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita14-f09",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Potencial elétrico|Equilíbrio de Condutores"
+  ],
+  "fig": null,
+  "st": "Considere as afirmações a seguir:\n\nI. Em equilíbrio eletrostático, uma superfície metálica é equipotencial.\n\nII. Um objeto eletrostaticamente carregado induz uma carga uniformemente distribuída numa superfície metálica próxima quando em equilíbrio eletrostático.\n\nIII. Uma carga negativa desloca-se da região de maior para a de menor potencial elétrico.\n\nIV. É nulo o trabalho para se deslocar uma carga teste do infinito até o ponto médio entre duas cargas pontuais de mesmo módulo e sinais opostos.\n\nDestas afirmações, é (são) correta(s) somente",
+  "alts": [
+   "I e II.",
+   "I, II e III.",
+   "I, II e IV.",
+   "I e IV.",
+   "III."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita14-f10",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ita-2014/ita14-f10.png",
+  "st": "Um recipiente contém um gás monoatômico ideal inicialmente no estado $L$, com pressão $p$ e volume $V$. O gás é submetido a uma transformação cíclica $LMNL$, absorvendo de uma fonte quente uma quantidade de calor $Q_1$ e cedendo a uma fonte fria uma quantidade de calor $Q_2$. Pode-se afirmar que $Q_1$ é igual a\n\n{{fig}}",
+  "alts": [
+   "$30pV$.",
+   "$51pV/2$.",
+   "$8pV$.",
+   "$15pV/2$.",
+   "$9pV/2$."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ita14-f11",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2014/ita14-f11.png",
+  "st": "Considere um ímã cilíndrico vertical com o polo norte para cima, tendo um anel condutor posicionado acima do mesmo. Um agente externo imprime um movimento ao anel que, partindo do repouso, desce verticalmente em torno do ímã e atinge uma posição simétrica à original, iniciando, logo em seguida, um movimento ascendente e retornando à posição inicial em repouso. Considerando o eixo de simetria do anel sempre coincidente com o do ímã e sendo positiva a corrente no sentido anti-horário (visto por um observador de cima), o gráfico que melhor representa o comportamento da corrente induzida $i$ no anel é\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita14-f12",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": [
+   "figuras/ita-2014/ita14-f12-1.png",
+   "figuras/ita-2014/ita14-f12-2.png"
+  ],
+  "st": "Um circuito elétrico com dois pares de terminais é conhecido como quadripolo. Para um quadripolo passivo, as tensões medidas em cada par de terminais podem ser expressas em função das correntes mediante uma matriz de impedância $Z=\\begin{bmatrix}z_{11}&z_{12}\\\\z_{21}&z_{22}\\end{bmatrix}$, de tal forma que: $\\begin{bmatrix}v_1\\\\v_2\\end{bmatrix}=Z\\begin{bmatrix}i_1\\\\i_2\\end{bmatrix}$. Dos quadripolos propostos nas alternativas seguintes, assinale aquele cuja matriz de impedância seja $\\begin{bmatrix}4\\,\\Omega&2\\,\\Omega\\\\2\\,\\Omega&3\\,\\Omega\\end{bmatrix}$.\n\n{{fig}}\n\n{{fig2}}",
+  "alts": [
+   "quadripolo (A) da figura",
+   "quadripolo (B) da figura",
+   "quadripolo (C) da figura",
+   "quadripolo (D) da figura",
+   "quadripolo (E) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita14-f13",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Acústica|Doppler",
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": "figuras/ita-2014/ita14-f13.png",
+  "st": "Um sistema binário é formado por duas estrelas esféricas de respectivas massas $m$ e $M$, cujos centros distam $d$ entre si, cada qual descrevendo um movimento circular em torno do centro de massa desse sistema. Com a estrela de massa $m$ na posição mostrada na figura, devido ao efeito Doppler, um observador $T$ da Terra detecta uma raia do espectro do hidrogênio, emitida por essa estrela, com uma frequência $f$ ligeiramente diferente da sua frequência natural $f_0$. Considere a Terra em repouso em relação ao centro de massa do sistema e que o movimento das estrelas ocorre no mesmo plano de observação. Sendo as velocidades das estrelas muito menores que $c$, assinale a alternativa que explicita o valor absoluto de $(f-f_0)/f_0$. Se necessário, utilize $(1+x)^n\\cong1+nx$ para $x\\ll1$.\n\n{{fig}}",
+  "alts": [
+   "$\\sqrt{GM^2/[d(M+m)c^2]}$",
+   "$\\sqrt{Gm^2\\,\\mathrm{sen}^2\\alpha/[d(M+m)c^2]}$",
+   "$\\sqrt{Gm^2\\cos^2\\alpha/[d(M+m)c^2]}$",
+   "$\\sqrt{GM^2\\,\\mathrm{sen}^2\\alpha/[d(M+m)c^2]}$",
+   "$\\sqrt{GM^2\\cos^2\\alpha/[d(M+m)c^2]}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita14-f14",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Ondas 2|N Fendas"
+  ],
+  "fig": null,
+  "st": "Uma luz monocromática incide perpendicularmente num plano com três pequenos orifícios circulares formando um triângulo equilátero, acarretando um padrão de interferência em um anteparo paralelo ao triângulo, com o máximo de intensidade num ponto $P$ equidistante dos orifícios. Assinale as respectivas reduções da intensidade luminosa em $P$ com um e com dois orifícios tampados.",
+  "alts": [
+   "$4/9$ e $1/9$",
+   "$2/3$ e $1/3$",
+   "$8/27$ e $1/27$",
+   "$1/2$ e $1/3$",
+   "$1/4$ e $1/9$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita14-f15",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Máquinas Térmicas|Segunda Lei",
+   "Máquinas Térmicas|Entropia"
+  ],
+  "fig": null,
+  "st": "Pode-se associar a segunda lei da Termodinâmica a um princípio de degradação da energia. Assinale a alternativa que melhor justifica esta associação.",
+  "alts": [
+   "A energia se conserva sempre.",
+   "O calor não flui espontaneamente de um corpo quente para outro frio.",
+   "Uma máquina térmica operando em ciclo converte integralmente trabalho em calor.",
+   "Todo sistema tende naturalmente para o estado de equilíbrio.",
+   "É impossível converter calor totalmente em trabalho."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita14-f16",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Hidrostática|Gravidade Aparente",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ita-2014/ita14-f16.png",
+  "st": "Um cilindro de altura $h$ e raio $a$, com água até uma certa altura, gira com velocidade angular $\\omega$ constante. Qual o valor máximo de $\\omega$ para que a água não transborde, sabendo que neste limite a altura $z$ (ver figura) é igual a $h/3+\\omega^2a^2/(4g)$? Dado: num referencial que gira com o cilindro, e, portanto, considerando a força centrífuga, todos os pontos da superfície da água têm mesma energia potencial.\n\n{{fig}}",
+  "alts": [
+   "$\\omega=\\sqrt{2gh/(3a^2)}$",
+   "$\\omega=\\sqrt{4ga/(9h^2)}$",
+   "$\\omega=\\sqrt{4ga/(3h^2)}$",
+   "$\\omega=\\sqrt{4gh/(3a^2)}$",
+   "$\\omega=\\sqrt{4gh/(9a^2)}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita14-f17",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2014/ita14-f17.png",
+  "st": "Um disco rígido de massa $M$ e centro $O$ pode oscilar sem atrito num plano vertical em torno de uma articulação $P$. O disco é atingido por um projétil de massa $m\\ll M$ que se move horizontalmente com velocidade $\\vec v$ no plano do disco. Após a colisão, o projétil se incrusta no disco e o conjunto gira em torno de $P$ até o ângulo $\\theta$. Nestas condições, afirmam-se:\n\nI. A quantidade de movimento do conjunto projétil+disco se mantém a mesma imediatamente antes e imediatamente depois da colisão.\n\nII. A energia cinética do conjunto projétil+disco se mantém a mesma imediatamente antes e imediatamente depois da colisão.\n\nIII. A energia mecânica do conjunto projétil+disco imediatamente após a colisão é igual à da posição de ângulo $\\theta/2$.\n\nÉ (são) verdadeira(s) apenas a(s) assertiva(s)\n\n{{fig}}",
+  "alts": [
+   "I.",
+   "I e II.",
+   "I e III.",
+   "II e III.",
+   "III."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita14-f18",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletromagnetismo 2|Espira Circular"
+  ],
+  "fig": "figuras/ita-2014/ita14-f18.png",
+  "st": "As figuras mostram três espiras circulares concêntricas e coplanares percorridas por correntes de mesma intensidade $I$ em diferentes sentidos. Assinale a alternativa que ordena corretamente as magnitudes dos respectivos campos magnéticos nos centros $B_1$, $B_2$, $B_3$ e $B_4$.\n\n{{fig}}",
+  "alts": [
+   "$B_2>B_4>B_3>B_1$.",
+   "$B_1>B_4>B_3>B_2$.",
+   "$B_2>B_3>B_4>B_1$.",
+   "$B_3>B_2>B_4>B_1$.",
+   "$B_4>B_3>B_2>B_1$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita14-f19",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Gráfico i x V"
+  ],
+  "fig": "figuras/ita-2014/ita14-f19.png",
+  "st": "Duas placas de um mesmo metal e com a mesma área de $5{,}0\\ \\mathrm{cm^2}$, paralelas e próximas entre si, são conectadas aos terminais de um gerador de tensão ajustável. Sobre a placa conectada ao terminal negativo, faz-se incidir radiação e, por efeito fotoelétrico, aparece uma corrente no circuito, cuja relação com a tensão aplicada é explicitada no gráfico. Sabendo que a função trabalho do metal é de $4{,}1\\ \\mathrm{eV}$ e assumindo que na região de saturação da corrente todo fóton incidente sobre a placa gera um fotoelétron que é coletado, a medida da intensidade dessa radiação em $\\mu\\mathrm{W/cm^2}$ é igual a\n\n{{fig}}",
+  "alts": [
+   "$13$.",
+   "$8{,}2$.",
+   "$6{,}6$.",
+   "$3{,}2$.",
+   "$1{,}6$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita14-f20",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Relatividade Restrita|Doppler Relativístico",
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": null,
+  "st": "Uma amostra I de átomos de ${}^{57}\\mathrm{Fe}$, cujos núcleos excitados emitem fótons devido a uma transição nuclear, está situada a uma altura $d$ verticalmente acima de uma amostra II de ${}^{57}\\mathrm{Fe}$ que recebe a radiação emitida pela amostra I. Ao chegar a II, os fótons da amostra I sofrem um aumento de frequência devido à redução de sua energia potencial gravitacional, sendo, portanto, incapazes de excitar os núcleos de ${}^{57}\\mathrm{Fe}$ dessa amostra. No entanto, essa incapacidade pode ser anulada se a amostra I se afastar verticalmente da amostra II com uma velocidade $v$ adequada. Considerando $v\\ll c$ e que a energia potencial gravitacional do fóton de energia $\\mathcal E$ pode ser obtida mediante sua \"massa efetiva\" $\\mathcal E/c^2$, assinale a opção que explicita $v$. Se necessário, utilize $(1+x)^n\\cong1+nx$ para $x\\ll1$.",
+  "alts": [
+   "$\\sqrt{gd}$",
+   "$gd/c$",
+   "$2\\sqrt{gd}$",
+   "$2gd/c$",
+   "$gd\\sqrt{gd}/c^2$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita14-d21",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "No sistema de unidades atômicas de Hartree, as unidades de carga elétrica, de massa, de comprimento e de tempo podem ser representadas respectivamente por $q_A$, $m_A$, $L_A$ e $t_A$. Neste sistema, a carga elétrica $e$ do próton é igual a $1\\,q_A$, a massa do elétron $m_0$ vale $1\\,m_A$, a constante de Planck reduzida $\\hbar$ é igual a $1\\,m_A\\cdot L_A^2/t_A$ e a constante de Coulomb $K_0=1/(4\\pi\\epsilon_0)$ vale $1\\,m_A\\cdot L_A^3/(q_A^2\\cdot t_A^2)$. Dados no SI: $e=1{,}6\\times10^{-19}\\ \\mathrm C$. $m_0=9{,}1\\times10^{-31}\\ \\mathrm{kg}$. $\\hbar=1{,}1\\times10^{-34}\\ \\mathrm{J\\cdot s}$. $K_0=9{,}0\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$.\n\n(a) Qual a medida em metros de um comprimento igual a $1{,}0\\,L_A$?\n\n(b) Qual a medida em segundos de um tempo igual a $1{,}0\\,t_A$?",
+  "gab": null
+ },
+ {
+  "id": "ita14-d22",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "Considere uma esfera maciça de raio $r$, massa $m$, coeficiente de dilatação volumétrica $\\alpha$, feita de um material com calor específico a volume constante $c_V$. A esfera, sujeita à pressão atmosférica $p$, repousa sobre uma superfície horizontal isolante térmica e está inicialmente a uma temperatura $T$ alta o suficiente para garantir que a sua energia interna não se altera em processos isotérmicos. Determine a temperatura final da esfera após receber uma quantidade de calor $Q$, sem perdas para o ambiente. Dê sua resposta em função de $g$ e dos outros parâmetros explicitados.",
+  "gab": null
+ },
+ {
+  "id": "ita14-d23",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ita-2014/ita14-d23.png",
+  "st": "A figura mostra parte de uma camada de um cristal tridimensional infinito de sal de cozinha, em que a distância do átomo de Na ao de seu vizinho Cl é igual a $a$. Considere a existência dos seguintes defeitos neste cristal: ausência de um átomo de Cl e a presença de uma impureza de lítio (esfera cinza), cuja carga é igual à fundamental $+e$, situada no centro do quadrado formado pelos átomos de Na e Cl. Obtenha as componentes $F_x$ e $F_y$ da força eletrostática resultante $\\vec F=F_x\\hat x+F_y\\hat y$ que atua no átomo de lítio. Dê sua resposta em função de $e$, $a$ e da constante de Coulomb $K_0$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita14-d24",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": null,
+  "st": "Em uma experiência de interferência de Young, uma luz magenta, constituída por uma mistura de luz vermelha (de comprimento de onda de $660\\ \\mathrm{nm}$) e luz azul (comprimento de onda de $440\\ \\mathrm{nm}$) de mesma intensidade da luz vermelha, incide perpendicularmente num plano onde atravessa duas fendas paralelas separadas de $22{,}0\\ \\mu\\mathrm m$ e alcança um anteparo paralelo ao plano, a $5{,}00\\ \\mathrm m$ de distância. Neste, há um semieixo $Oy$ perpendicular à direção das fendas, cuja origem também está a $5{,}00\\ \\mathrm m$ do ponto médio entre estas. Obtenha o primeiro valor de $y>0$ onde há um máximo de luz magenta (intensidades máximas de vermelho e azul no mesmo local). Se necessário, utilize $\\tan\\theta\\cong\\mathrm{sen}\\,\\theta$, para $\\theta\\ll1\\ \\mathrm{rad}$.",
+  "gab": null
+ },
+ {
+  "id": "ita14-d25",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": null,
+  "st": "Partindo do repouso, uma bolinha cai verticalmente sobre um plano inclinado de um ângulo $\\theta$ com relação à horizontal, originando seguidos choques perfeitamente elásticos. Se $d$ é a distância inicial da bolinha ao plano, obtenha, em função de $d$, $n$ e $\\theta$, a distância do ponto do $n$-ésimo choque em relação ao ponto do primeiro choque.",
+  "gab": null
+ },
+ {
+  "id": "ita14-d26",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano"
+  ],
+  "fig": "figuras/ita-2014/ita14-d26.png",
+  "st": "O aparato esquematizado na figura mede a velocidade da luz usando o método do espelho rotativo de Foucault, em que um feixe de laser é refletido por um espelho rotativo I, que gira a velocidade angular $\\omega$ constante, sendo novamente refletido por um espelho estacionário II a uma distância $d$. Devido ao tempo de percurso do feixe, o espelho rotativo terá girado de um ângulo $\\theta$ quando o feixe retornar ao espelho I, que finalmente o deflete para o detector.\n\n(a) Obtenha o ângulo $\\alpha$ do posicionamento do detector em função de $\\theta$.\n\n(b) Determine a velocidade da luz em função de $d$, $\\omega$ e $\\theta$.\n\n(c) Explique como poderá ser levemente modificado este aparato experimental para demonstrar que a velocidade da luz na água é menor que no ar.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita14-d27",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Física Quântica|Heisenberg"
+  ],
+  "fig": null,
+  "st": "Pontos quânticos são nanoestruturas que permitem a manipulação do estado quântico de um único elétron, sendo um caminho promissor para a Computação Quântica. Em primeira aproximação, um ponto quântico confina elétrons com um potencial semelhante ao de um oscilador harmônico, isto é, com uma energia potencial do tipo $V(x)=m\\omega^2x^2/2$, em que $x$ é a posição da partícula em relação ao ponto de equilíbrio, $m$ é a massa da partícula confinada, $\\omega=\\sqrt{k/m}$ e $k$ é a \"constante de mola\" (embora não seja este um conceito apropriado no mundo quântico). De acordo com a Mecânica Clássica, a energia mecânica deste oscilador pode variar continuamente de zero até infinito. Por outro lado, na Mecânica Quântica, a energia deste oscilador varia de forma discreta, de acordo com a expressão $E_n=(n+1/2)\\hbar\\omega$, em que $n$ pode assumir os valores 0, 1, 2, .... Na descrição quântica do oscilador harmônico, o menor valor possível para a energia mecânica é $\\hbar\\omega/2$, diferentemente do previsto na Mecânica Clássica. Explique por que não é possível haver energia igual a zero na descrição quântica do oscilador harmônico.",
+  "gab": null
+ },
+ {
+  "id": "ita14-d28",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletromagnetismo 2|Espira Circular",
+   "Eletromagnetismo 1|Bússola"
+  ],
+  "fig": null,
+  "st": "Duas espiras verticais estacionárias com aproximadamente o mesmo diâmetro $d$, perpendiculares e isoladas eletricamente entre si, têm seu centro comum na origem de um sistema de coordenadas $xyz$, na qual também está centrado um ímã cilíndrico de comprimento $l\\ll d$ e raio $r\\ll l$. O ímã tem seu polo norte no semieixo $x$ positivo e pode girar livremente em torno do eixo vertical $z$, sendo mantido no plano $xy$. Numa das espiras, situada no plano $yz$, circula uma corrente $I_1=i\\cos(\\omega t)$, cujo sentido positivo é o anti-horário visto do semieixo $x$ positivo, e na outra circula uma corrente $I_2=i\\,\\mathrm{sen}(\\omega t)$, cujo sentido positivo é o anti-horário visto do semieixo $y$ positivo.\n\n(a) Desprezando a diferença de diâmetro entre as espiras, obtenha o campo magnético $\\vec B$ na origem devido às correntes $I_1$ e $I_2$, na forma $B_x\\hat x+B_y\\hat y$.\n\n(b) Explique, por que, partindo do repouso em $t=0$, o ímã adquire um movimento de rotação em torno de $z$. Em que sentido (horário ou anti-horário, visto a partir do semieixo $z$ positivo) ocorre este giro?\n\n(c) Ao se aumentar gradativamente a frequência angular $\\omega$ das correntes, nota-se que o ímã passa a girar cada vez mais rápido. Contudo, com o ímã inicialmente em repouso e se são repentinamente aplicadas correntes $I_1$ e $I_2$ de alta frequência angular, nota-se que o ímã praticamente não se move. Explique a(s) razão(ões).",
+  "gab": null
+ },
+ {
+  "id": "ita14-d29",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Capacitores|Carga Armazenada",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ita-2014/ita14-d29.png",
+  "st": "Uma fonte de corrente é um dispositivo que fornece uma corrente invariável independentemente da tensão entre seus terminais. No circuito da figura, a corrente $\\alpha i$ produzida pela fonte é proporcional à corrente $i$ que circula no resistor $R$. Inicialmente descarregadas, as placas $M$ e $N$ são carregadas após o fechamento das chaves $S_1$, $S_2$ e $S_3$, que serão novamente abertas após um intervalo de tempo $T$. A placa $M$ é então retirada do circuito e é posta em contato com um condutor $C$ descarregado (não mostrado na figura), ao qual transfere uma fração $f$ de sua carga. Em seguida, com esse contato desfeito, o condutor $C$ é totalmente descarregado. Na sequência, o mesmo procedimento é aplicado à placa $N$, a qual transfere a $C$ a mesma fração $f$ de sua carga, sendo então o contato desfeito e descarregando-se novamente $C$. Quando $M$ e $N$ são reintroduzidas no circuito, com as respectivas cargas remanescentes (de mesmo módulo, mas de sinais opostos), as chaves $S_1$, $S_2$ e $S_3$ são fechadas outra vez, permanecendo assim durante o intervalo de tempo $T$, após o que são novamente abertas. Então, como antes, repetem-se os contatos entre cada placa e $C$, e este processo de carga/descarga das placas é repetido indefinidamente. Nestas condições, considerando os sucessivos processos de transferência de carga entre $M$ e $C$, e $N$ e $C$, determine a carga $q$ de $M$ após todo esse procedimento em função de $\\alpha$, $f$, $r$, $R$, $V_1$, $V_2$, $V_3$ e $T$. Considere $V_3<V_2<V_1$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita14-d30",
+  "prova": "ITA",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2014/ita14-d30.png",
+  "st": "Um recipiente cilíndrico vertical contém em seu interior três esferas idênticas de mesmo peso $P$ que são tangentes entre si e também à parede interna do recipiente. Uma quarta esfera, idêntica às anteriores, é então sobreposta às três esferas como ilustrado em pontilhado. Determine as respectivas intensidades das forças normais em função de $P$ que a parede do recipiente exerce nas três esferas.\n\n{{fig}}",
+  "gab": null
+ }
+]

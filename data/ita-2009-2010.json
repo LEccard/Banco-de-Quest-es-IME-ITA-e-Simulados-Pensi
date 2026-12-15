@@ -1,0 +1,582 @@
+[
+ {
+  "id": "ita10-f01",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "Pela teoria Newtoniana da gravitação, o potencial gravitacional devido ao Sol, assumindo simetria esférica, é dado por $-V=GM/r$, em que $r$ é a distância média do corpo ao centro do Sol. Segundo a teoria da relatividade de Einstein, essa equação de Newton deve ser corrigida para $-V=GM/r+A/r^2$, em que $A$ depende somente de $G$, de $M$ e da velocidade da luz, $c$. Com base na análise dimensional e considerando $k$ uma constante adimensional, assinale a opção que apresenta a expressão da constante $A$, seguida da ordem de grandeza da razão entre o termo de correção, $A/r^2$, obtido por Einstein, e o termo $GM/r$ da equação de Newton, na posição da Terra, sabendo a priori que $k=1$.\n\n**Dados:** $G=6{,}67\\times10^{-11}\\ \\mathrm{m^3/s^2kg}$; massa do Sol $M=1{,}99\\times10^{30}\\ \\mathrm{kg}$; $c=3\\times10^8\\ \\mathrm{m/s}$; distância média do centro da Terra ao centro do Sol: $1{,}5\\times10^{11}\\ \\mathrm m$.",
+  "alts": [
+   "$A=kGM/c$ e $10^{-5}$",
+   "$A=kG^2M^2/c$ e $10^{-8}$",
+   "$A=kG^2M^2/c$ e $10^{-3}$",
+   "$A=kG^2M^2/c^2$ e $10^{-5}$",
+   "$A=kG^2M^2/c^2$ e $10^{-8}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita10-f02",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Gravitação Universal|Gravidade Efetiva"
+  ],
+  "fig": "figuras/ita-2010/ita10-f02.png",
+  "st": "Considere a Terra como uma esfera homogênea de raio $R$ que gira com velocidade angular uniforme $\\omega$ em torno do seu próprio eixo Norte-Sul. Na hipótese de ausência de rotação da Terra, sabe-se que a aceleração da gravidade seria dada por $g=GM/R^2$. Como $\\omega\\neq0$, um corpo em repouso na superfície da Terra na realidade fica sujeito forçosamente a um peso aparente, que pode ser medido, por exemplo, por um dinamômetro, cuja direção pode não passar pelo centro do planeta. Então, o peso aparente de um corpo de massa $m$ em repouso na superfície da Terra a uma latitude $\\lambda$ é dado por\n\n{{fig}}",
+  "alts": [
+   "$mg-m\\omega^2R\\cos\\lambda$.",
+   "$mg-m\\omega^2R\\,\\mathrm{sen}^2\\lambda$.",
+   "$mg\\sqrt{1-\\left[2\\omega^2R/g+(\\omega^2R/g)^2\\right]\\mathrm{sen}^2\\lambda}$.",
+   "$mg\\sqrt{1-\\left[2\\omega^2R/g-(\\omega^2R/g)^2\\right]\\cos^2\\lambda}$.",
+   "$mg\\sqrt{1-\\left[2\\omega^2R/g-(\\omega^2R/g)^2\\right]\\mathrm{sen}^2\\lambda}$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita10-f03",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Gravitação Universal|Segunda Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Considere um segmento de reta que liga o centro de qualquer planeta do sistema solar ao centro do Sol. De acordo com a 2ª Lei de Kepler, tal segmento percorre áreas iguais em tempos iguais. Considere, então, que em dado instante deixasse de existir o efeito da gravitação entre o Sol e o planeta. Assinale a alternativa correta.",
+  "alts": [
+   "O segmento de reta em questão continuaria a percorrer áreas iguais em tempos iguais.",
+   "A órbita do planeta continuaria a ser elíptica, porém com focos diferentes e a 2ª Lei de Kepler continuaria válida.",
+   "A órbita do planeta deixaria de ser elíptica e a 2ª Lei de Kepler não seria mais válida.",
+   "A 2ª Lei de Kepler só é válida quando se considera uma força que depende do inverso do quadrado das distâncias entre os corpos e, portanto, deixaria de ser válida.",
+   "O planeta iria se dirigir em direção ao Sol."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita10-f04",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Termodinâmica|Velocidade Quadrática Média",
+   "Gravitação Universal|Velocidade de Escape"
+  ],
+  "fig": null,
+  "st": "A temperatura para a qual a velocidade associada à energia cinética média de uma molécula de nitrogênio, $N_2$, é igual à velocidade de escape desta molécula da superfície da Terra é de, aproximadamente,\n\n**Dados:** $g=9{,}8\\ \\mathrm{m/s^2}$; raio da Terra: $6380\\ \\mathrm{km}$; constante universal dos gases: $8{,}31\\ \\mathrm{J/mol\\,K}$; massa atômica do nitrogênio: 14.",
+  "alts": [
+   "$1{,}4\\times10^5\\ \\mathrm K$.",
+   "$1{,}4\\times10^8\\ \\mathrm K$.",
+   "$7{,}0\\times10^{27}\\ \\mathrm K$.",
+   "$7{,}2\\times10^4\\ \\mathrm K$.",
+   "$8{,}4\\times10^{28}\\ \\mathrm K$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita10-f05",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2010/ita10-f05.png",
+  "st": "No plano inclinado, o corpo de massa $m$ é preso a uma mola de constante elástica $k$, sendo barrado à frente por um anteparo. Com a mola no seu comprimento natural, o anteparo, de alguma forma, inicia seu movimento de descida com uma aceleração constante $a$. Durante parte dessa descida, o anteparo mantém contato com o corpo, dele se separando somente após um certo tempo. Desconsiderando quaisquer atritos, podemos afirmar que a variação máxima do comprimento da mola é dada por\n\n{{fig}}",
+  "alts": [
+   "$\\left[mg\\,\\mathrm{sen}\\,\\alpha+m\\sqrt{a(2g\\,\\mathrm{sen}\\,\\alpha+a)}\\right]/k$.",
+   "$\\left[mg\\cos\\alpha+m\\sqrt{a(2g\\cos\\alpha+a)}\\right]/k$.",
+   "$\\left[mg\\,\\mathrm{sen}\\,\\alpha+m\\sqrt{a(2g\\,\\mathrm{sen}\\,\\alpha-a)}\\right]/k$.",
+   "$m(g\\,\\mathrm{sen}\\,\\alpha-a)/k$.",
+   "$mg\\,\\mathrm{sen}\\,\\alpha/k$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita10-f06",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2010/ita10-f06.png",
+  "st": "Um quadro quadrado de lado $\\ell$ e massa $m$, feito de um material de coeficiente de dilatação superficial $\\beta$, é pendurado no pino O por uma corda inextensível, de massa desprezível, com as extremidades fixadas no meio das arestas laterais do quadro, conforme a figura. A força de tração máxima que a corda pode suportar é $F$. A seguir, o quadro é submetido a uma variação de temperatura $\\Delta T$, dilatando. Considerando desprezível a variação no comprimento da corda devida à dilatação, podemos afirmar que o comprimento mínimo da corda para que o quadro possa ser pendurado com segurança é dado por\n\n{{fig}}",
+  "alts": [
+   "$2\\ell F\\sqrt{\\beta\\Delta T}/mg$.",
+   "$2\\ell F(1+\\beta\\Delta T)/mg$.",
+   "$2\\ell F(1+\\beta\\Delta T)\\big/\\sqrt{4F^2-m^2g^2}$.",
+   "$2\\ell F\\sqrt{1+\\beta\\Delta T}\\big/(2F-mg)$.",
+   "$2\\ell F\\sqrt{(1+\\beta\\Delta T)/(4F^2-m^2g^2)}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita10-f07",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2010/ita10-f07.png",
+  "st": "Considere um semicilindro de peso $P$ e raio $R$ sobre um plano horizontal não liso, mostrado em corte na figura. Uma barra homogênea de comprimento $L$ e peso $Q$ está articulada no ponto O. A barra está apoiada na superfície lisa do semicilindro, formando um ângulo $\\alpha$ com a vertical. Quanto vale o coeficiente de atrito mínimo entre o semicilindro e o plano horizontal para que o sistema todo permaneça em equilíbrio?\n\n{{fig}}",
+  "alts": [
+   "$\\mu=\\cos\\alpha/[\\cos\\alpha+2P(2h/LQ\\cos(2\\alpha)-R/LQ\\,\\mathrm{sen}\\,\\alpha)]$",
+   "$\\mu=\\cos\\alpha/[\\cos\\alpha+P(2h/LQ\\,\\mathrm{sen}(2\\alpha)-2R/LQ\\cos\\alpha)]$",
+   "$\\mu=\\cos\\alpha/[\\mathrm{sen}\\,\\alpha+2P(2h/LQ\\,\\mathrm{sen}(2\\alpha)-R/LQ\\cos\\alpha)]$",
+   "$\\mu=\\mathrm{sen}\\,\\alpha/[\\mathrm{sen}\\,\\alpha+2P(2h/LQ\\cos(\\alpha)-2R/LQ\\cos\\alpha)]$",
+   "$\\mu=\\mathrm{sen}\\,\\alpha/[\\cos\\alpha+P(2h/LQ\\,\\mathrm{sen}(\\alpha)-2R/LQ\\cos\\alpha)]$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita10-f08",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": null,
+  "st": "Um elétron é acelerado do repouso através de uma diferença de potencial $V$ e entra numa região na qual atua um campo magnético, onde ele inicia um movimento ciclotrônico, movendo-se num círculo de raio $R_E$ com período $T_E$. Se um próton fosse acelerado do repouso através de uma diferença de potencial de mesma magnitude e entrasse na mesma região em que atua o campo magnético, poderíamos afirmar sobre seu raio $R_P$ e período $T_P$ que",
+  "alts": [
+   "$R_P=R_E$ e $T_P=T_E$.",
+   "$R_P>R_E$ e $T_P>T_E$.",
+   "$R_P>R_E$ e $T_P=T_E$.",
+   "$R_P<R_E$ e $T_P=T_E$.",
+   "$R_P=R_E$ e $T_P<T_E$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita10-f09",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "MHS|Massa Mola",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ita-2010/ita10-f09.png",
+  "st": "Considere um oscilador harmônico simples composto por uma mola de constante elástica $k$, tendo uma extremidade fixada e a outra acoplada a uma partícula de massa $m$. O oscilador gira num plano horizontal com velocidade angular constante $\\omega$ em torno da extremidade fixa, mantendo-se apenas na direção radial, conforme mostra a figura. Considerando $R_0$ a posição de equilíbrio do oscilador para $\\omega=0$, pode-se afirmar que\n\n{{fig}}",
+  "alts": [
+   "o movimento é harmônico simples para qualquer que seja velocidade angular $\\omega$.",
+   "o ponto de equilíbrio é deslocado para $R<R_0$.",
+   "a frequência do MHS cresce em relação ao caso de $\\omega=0$.",
+   "o quadrado da frequência do MHS depende linearmente do quadrado da velocidade angular.",
+   "se a partícula tiver carga, um campo magnético na direção do eixo de rotação só poderá aumentar a frequência do MHS."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita10-f10",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Entropia"
+  ],
+  "fig": "figuras/ita-2010/ita10-f10.png",
+  "st": "Uma máquina térmica opera segundo o ciclo JKLMJ mostrado no diagrama T-S da figura. Pode-se afirmar que\n\n{{fig}}",
+  "alts": [
+   "o processo JK corresponde a uma compressão isotérmica.",
+   "o trabalho realizado pela máquina em um ciclo é $W=(T_2-T_1)(S_2-S_1)$.",
+   "o rendimento da máquina é dado por $\\eta=1-\\frac{T_2}{T_1}$.",
+   "durante o processo LM uma quantidade de calor $Q_{LM}=T_1(S_2-S_1)$ é absorvida pelo sistema.",
+   "outra máquina térmica que opere entre $T_2$ e $T_1$ poderia eventualmente possuir um rendimento maior que a desta."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita10-f11",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Ondas 2|Anéis de Newton"
+  ],
+  "fig": "figuras/ita-2010/ita10-f11.png",
+  "st": "Um feixe luminoso vertical, de $500\\ \\mathrm{nm}$ de comprimento de onda, incide sobre uma lente plano-convexa apoiada numa lâmina horizontal de vidro, como mostra a figura. Devido à variação da espessura da camada de ar existente entre a lente e a lâmina, torna-se visível sobre a lente uma sucessão de anéis claros e escuros, chamados de anéis de Newton. Sabendo-se que o diâmetro do menor anel escuro mede $2\\ \\mathrm{mm}$, a superfície convexa da lente deve ter um raio de\n\n{{fig}}",
+  "alts": [
+   "$1{,}0\\ \\mathrm m$.",
+   "$1{,}6\\ \\mathrm m$.",
+   "$2{,}0\\ \\mathrm m$.",
+   "$4{,}0\\ \\mathrm m$.",
+   "$8{,}0\\ \\mathrm m$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita10-f12",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado"
+  ],
+  "fig": "figuras/ita-2010/ita10-f12.png",
+  "st": "Considere o modelo de flauta simplificado mostrado na figura, aberta na sua extremidade D, dispondo de uma abertura em A (próxima à boca), um orifício em B e outro em C. Sendo $\\overline{AD}=34{,}00\\ \\mathrm{cm}$, $\\overline{AB}=\\overline{BD}$, $\\overline{BC}=\\overline{CD}$ e a velocidade do som de $340{,}0\\ \\mathrm{m/s}$, as frequências esperadas nos casos: (i) somente o orifício C está fechado, e (ii) os orifícios B e C estão fechados, devem ser, respectivamente\n\n{{fig}}",
+  "alts": [
+   "$2000\\ \\mathrm{Hz}$ e $1000\\ \\mathrm{Hz}$.",
+   "$500\\ \\mathrm{Hz}$ e $1000\\ \\mathrm{Hz}$.",
+   "$1000\\ \\mathrm{Hz}$ e $500\\ \\mathrm{Hz}$.",
+   "$50\\ \\mathrm{Hz}$ e $100\\ \\mathrm{Hz}$.",
+   "$10\\ \\mathrm{Hz}$ e $5\\ \\mathrm{Hz}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita10-f13",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ita-2010/ita10-f13.png",
+  "st": "Uma jovem encontra-se no assento de um carrossel circular que gira a uma velocidade angular constante com período $T$. Uma sirene posicionada fora do carrossel emite um som de frequência $f_o$ em direção ao centro de rotação. No instante $t=0$, a jovem está à menor distância em relação à sirene. Nesta situação, assinale a melhor representação da frequência $f$ ouvida pela jovem.\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita10-f14",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": null,
+  "st": "Considere as cargas elétricas $q_1=1\\ \\mathrm C$, situada em $x=-2\\ \\mathrm m$, e $q_2=-2\\ \\mathrm C$, situada em $x=-8\\ \\mathrm m$. Então, o lugar geométrico dos pontos de potencial nulo é",
+  "alts": [
+   "uma esfera que corta o eixo $x$ nos pontos $x=-4\\ \\mathrm m$ e $x=4\\ \\mathrm m$.",
+   "uma esfera que corta o eixo $x$ nos pontos $x=-16\\ \\mathrm m$ e $x=16\\ \\mathrm m$.",
+   "um elipsoide que corta o eixo $x$ nos pontos $x=-4\\ \\mathrm m$ e $x=16\\ \\mathrm m$.",
+   "um hiperboloide que corta o eixo $x$ no ponto $x=-4\\ \\mathrm m$.",
+   "um plano perpendicular ao eixo $x$ que o corta no ponto $x=-4\\ \\mathrm m$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita10-f15",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2010/ita10-f15.png",
+  "st": "Considere uma balança de braços desiguais, de comprimentos $\\ell_1$ e $\\ell_2$, conforme mostra a figura. No lado esquerdo encontra-se pendurada uma carga de magnitude $Q$ e massa desprezível, situada a uma certa distância de outra carga, $q$. No lado direito encontra-se uma massa $m$ sobre um prato de massa desprezível. Considerando as cargas como puntuais e desprezível a massa do prato da direita, o valor de $q$ para equilibrar a massa $m$ é dado por\n\n{{fig}}",
+  "alts": [
+   "$-mg\\ell_2d^2/(k_0Q\\ell_1)$.",
+   "$-8mg\\ell_2d^2/(k_0Q\\ell_1)$.",
+   "$-4mg\\ell_2d^2/(3k_0Q\\ell_1)$.",
+   "$-2mg\\ell_2d^2/(\\sqrt3k_0Q\\ell_1)$.",
+   "$-8mg\\ell_2d^2/(3\\sqrt3k_0Q\\ell_1)$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita10-f16",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ita-2010/ita10-f16.png",
+  "st": "A figura mostra três camadas de dois materiais com condutividade $\\sigma_1$ e $\\sigma_2$, respectivamente. Da esquerda para a direita, temos uma camada do material com condutividade $\\sigma_1$, de largura $d/2$, seguida de uma camada do material de condutividade $\\sigma_2$, de largura $d/4$, seguida de outra camada do primeiro material de condutividade $\\sigma_1$, de largura $d/4$. A área transversal é a mesma para todas as camadas e igual a $A$. Sendo a diferença de potencial entre os pontos $a$ e $b$ igual a $V$, a corrente do circuito é dada por\n\n{{fig}}",
+  "alts": [
+   "$4VA/d(3\\sigma_1+\\sigma_2)$.",
+   "$4VA/d(3\\sigma_2+\\sigma_1)$.",
+   "$4VA\\sigma_1\\sigma_2/d(3\\sigma_1+\\sigma_2)$.",
+   "$4VA\\sigma_1\\sigma_2/d(3\\sigma_2+\\sigma_1)$.",
+   "$AV(6\\sigma_1+4\\sigma_2)/d$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita10-f17",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/ita-2010/ita10-f17.png",
+  "st": "Uma esfera condutora de raio $R$ possui no seu interior duas cavidades esféricas, de raio $a$ e $b$, respectivamente, conforme mostra a figura. No centro de uma cavidade há uma carga puntual $q_a$ e no centro da outra, uma carga também puntual $q_b$, cada qual distando do centro da esfera condutora de $x$ e $y$, respectivamente. É correto afirmar que\n\n{{fig}}",
+  "alts": [
+   "a força entre as cargas $q_a$ e $q_b$ é $k_0q_aq_b/(x^2+y^2-2xy\\cos\\theta)$.",
+   "a força entre as cargas $q_a$ e $q_b$ é nula.",
+   "não é possível determinar a força entre as cargas, pois não há dados suficientes.",
+   "se nas proximidades do condutor houvesse uma terceira carga, $q_c$, esta não sentiria força alguma.",
+   "se nas proximidades do condutor houvesse uma terceira carga, $q_c$, a força entre $q_a$ e $q_b$ seria alterada."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita10-f18",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletromagnetismo 2|Biot Savart"
+  ],
+  "fig": "figuras/ita-2010/ita10-f18.png",
+  "st": "Uma corrente $I$ flui em quatro das arestas do cubo da figura (a) e produz no seu centro um campo magnético de magnitude $B$ na direção $y$, cuja representação no sistema de coordenadas é $(0,B,0)$. Considerando um outro cubo (figura (b)) pelo qual uma corrente de mesma magnitude $I$ flui através do caminho indicado, podemos afirmar que o campo magnético no centro desse cubo será dado por\n\n{{fig}}",
+  "alts": [
+   "$(-B,-B,-B)$.",
+   "$(-B,B,B)$.",
+   "$(B,B,B)$.",
+   "$(0,0,B)$.",
+   "$(0,0,0)$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita10-f19",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Solenoide"
+  ],
+  "fig": "figuras/ita-2010/ita10-f19.png",
+  "st": "Considere um aparato experimental composto de um solenoide com $n$ voltas por unidade de comprimento, pelo qual passa uma corrente $I$, e uma espira retangular de largura $\\ell$, resistência $R$ e massa $m$ presa por um de seus lados a uma corda inextensível, não condutora, a qual passa por uma polia de massa desprezível e sem atrito, conforme a figura. Se alguém puxar a corda com velocidade constante $v$, podemos afirmar que a força exercida por esta pessoa é igual a\n\n{{fig}}",
+  "alts": [
+   "$(\\mu_0nI\\ell)^2v/R+mg$ com a espira dentro do solenoide.",
+   "$(\\mu_0nI\\ell)^2v/R+mg$ com a espira saindo do solenoide.",
+   "$(\\mu_0nI\\ell)^2v/R+mg$ com a espira entrando no solenoide.",
+   "$\\mu_0nI^2\\ell+mg$ com a espira dentro do solenoide.",
+   "$mg$ e independe da posição da espira com relação ao solenoide."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita10-f20",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": null,
+  "st": "No processo de fotossíntese, as moléculas de clorofila do tipo $a$ nas plantas verdes apresentam um pico de absorção da radiação eletromagnética no comprimento de onda $\\lambda=6{,}80\\times10^{-7}\\ \\mathrm m$. Considere que a formação de glicose ($\\mathrm{C_6H_{12}O_6}$) por este processo de fotossíntese é descrita, de forma simplificada, pela reação:\n\n$$\\mathrm{6CO_2+6H_2O\\longrightarrow C_6H_{12}O_6+6O_2}$$\n\nSabendo-se que a energia total necessária para que uma molécula de $\\mathrm{CO_2}$ reaja é de $2{,}34\\times10^{-18}\\ \\mathrm J$, o número de fótons que deve ser absorvido para formar 1 mol de glicose é\n\n**Dados:** $h=6{,}62\\times10^{-34}\\ \\mathrm{m^2kg/s}$; $c=3\\times10^8\\ \\mathrm{m/s}$; número de Avogadro: $6{,}023\\times10^{23}\\ \\mathrm{mol^{-1}}$.",
+  "alts": [
+   "$8$.",
+   "$24$.",
+   "$48$.",
+   "$120$.",
+   "$240$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita10-d21",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Eletromagnetismo 1|Força Magnética",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ita-2010/ita10-d21.png",
+  "st": "Um disco, com o eixo de rotação inclinado de um ângulo $\\alpha$ em relação à vertical, gira com velocidade angular $\\omega$ constante. O disco encontra-se imerso numa região do espaço onde existe um campo magnético $\\vec B$ uniforme e constante, orientado paralelamente ao eixo de rotação do disco. Uma partícula de massa $m$ e carga $q>0$ encontra-se no plano do disco, em repouso em relação a este, e situada a uma distância $R$ do centro, conforme a figura. Sendo $\\mu$ o coeficiente de atrito da partícula com o disco e $g$ a aceleração da gravidade, determine até que valor de $\\omega$ o disco pode girar de modo que a partícula permaneça em repouso.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d22",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2010/ita10-d22.png",
+  "st": "Um pequeno bloco desliza sobre uma rampa e logo em seguida por um \"loop\" circular de raio $R$, onde há um rasgo de comprimento de arco $2R\\varphi$, como ilustrado na figura. Sendo $g$ a aceleração da gravidade e desconsiderando qualquer atrito, obtenha a expressão para a altura inicial em que o bloco deve ser solto de forma a vencer o rasgo e continuar em contato com o restante da pista.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d23",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2010/ita10-d23.png",
+  "st": "Uma massa $m_1$ com velocidade inicial $V_0$ colide com um sistema massa-mola $m_2$ e constante elástica $k$, inicialmente em repouso sobre uma superfície sem atrito, conforme ilustra a figura. Determine o máximo comprimento de compressão da mola, considerando desprezível a sua massa.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d24",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2010/ita10-d24.png",
+  "st": "Uma esfera maciça de massa específica $\\rho$ e volume $V$ está imersa entre dois líquidos, cujas massas específicas são $\\rho_1$ e $\\rho_2$, respectivamente, estando suspensa por uma corda e uma mola de constante elástica $k$, conforme mostra a figura. No equilíbrio, 70% do volume da esfera está no líquido 1 e 30% no líquido 2. Sendo $g$ a aceleração da gravidade, determine a força de tração na corda.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d25",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2010/ita10-d25.png",
+  "st": "Uma parte de um cilindro está preenchida com um mol de um gás ideal monoatômico a uma pressão $P_0$ e temperatura $T_0$. Um êmbolo de massa desprezível separa o gás da outra seção do cilindro, na qual há vácuo e uma mola em seu comprimento natural presa ao êmbolo e à parede oposta do cilindro, como mostra a figura (a). O sistema está termicamente isolado e o êmbolo, inicialmente fixo, é então solto, deslocando-se vagarosamente até passar pela posição de equilíbrio, em que a sua aceleração é nula e o volume ocupado pelo gás é o dobro do original, conforme mostra a figura (b). Desprezando os atritos, determine a temperatura do gás na posição de equilíbrio em função da sua temperatura inicial.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d26",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ita-2010/ita10-d26.png",
+  "st": "A figura mostra uma barra LM de $10\\sqrt2\\ \\mathrm{cm}$ de comprimento, formando um ângulo de $45^\\circ$ com a horizontal, tendo o seu centro situado a $x=30{,}0\\ \\mathrm{cm}$ de uma lente divergente, com distância focal igual a $20{,}0\\ \\mathrm{cm}$, e a $y=10{,}0\\ \\mathrm{cm}$ acima do eixo ótico da mesma. Determine o comprimento da imagem da barra e faça um desenho esquemático para mostrar a orientação da imagem.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d27",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Derive a 3ª Lei de Kepler do movimento planetário a partir da Lei da Gravitação Universal de Newton considerando órbitas circulares.",
+  "gab": null
+ },
+ {
+  "id": "ita10-d28",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletromagnetismo 2|Binário em Espiras",
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/ita-2010/ita10-d28.png",
+  "st": "Considere uma espira retangular de lados $\\sqrt3\\,a$ e $a$, respectivamente, em que circula uma corrente $I$, de acordo com a figura. A espira pode girar livremente em torno do eixo $z$. Nas proximidades da espira há um fio infinito, paralelo ao eixo $z$, que corta o plano $xy$ no ponto $x=a/2$ e $y=0$. Se pelo fio passa uma corrente de mesma magnitude $I$, calcule o momento resultante da força magnética sobre a espira em relação ao eixo $z$, quando esta encontra-se no plano $yz$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d29",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Lentes|Visão"
+  ],
+  "fig": "figuras/ita-2010/ita10-d29.png",
+  "st": "O olho humano é uma câmara com um pequeno diafragma de entrada (pupila), uma lente (cristalino) e uma superfície fotossensível (retina). Chegando à retina, os fótons produzem impulsos elétricos que são conduzidos pelo nervo ótico até o cérebro, onde são decodificados. Quando devidamente acostumada à obscuridade, a pupila se dilata até um raio de $3\\ \\mathrm{mm}$ e o olho pode ser sensibilizado por apenas 400 fótons por segundo. Numa noite muito escura, duas fontes monocromáticas, ambas com potência de $6\\times10^{-5}\\ \\mathrm W$, emitem, respectivamente, luz azul ($\\lambda=475\\ \\mathrm{nm}$) e vermelha ($\\lambda=650\\ \\mathrm{nm}$) isotropicamente, isto é, em todas as direções. Desprezando a absorção de luz pelo ar e considerando a área da pupila circular, qual das duas fontes pode ser vista a uma maior distância? Justifique com cálculos.\n\n**Dados:** $h=6{,}62\\times10^{-34}\\ \\mathrm{m^2kg/s}$; $c=3\\times10^8\\ \\mathrm{m/s}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita10-d30",
+  "prova": "ITA",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Geradores e Receptores|Rendimento"
+  ],
+  "fig": "figuras/ita-2010/ita10-d30.png",
+  "st": "No gráfico da figura estão representadas as características de um gerador, de força eletromotriz igual a $\\varepsilon$ e resistência interna $r$, e um receptor ativo de força contraeletromotriz $\\varepsilon'$ e resistência interna $r'$. Sabendo que os dois estão interligados, determine a resistência interna e o rendimento para o gerador e para o receptor.\n\n{{fig}}",
+  "gab": null
+ }
+]

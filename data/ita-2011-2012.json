@@ -1,0 +1,585 @@
+[
+ {
+  "id": "ita12-f01",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Ondas acústicas são ondas de compressão, ou seja, propagam-se em meios compressíveis. Quando uma barra metálica é golpeada em sua extremidade, uma onda longitudinal propaga-se por ela com velocidade $v=\\sqrt{Ea/\\rho}$. A grandeza $E$ é conhecida como módulo de Young, enquanto $\\rho$ é a massa específica e $a$ uma constante adimensional. Qual das alternativas é condizente à dimensão de $E$?",
+  "alts": [
+   "$\\mathrm{J/m^2}$",
+   "$\\mathrm{N/m^2}$",
+   "$\\mathrm{J/s{\\cdot}m}$",
+   "$\\mathrm{kg{\\cdot}m/s^2}$",
+   "$\\mathrm{dyn/cm^3}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita12-f02",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": null,
+  "st": "Considere uma rampa plana, inclinada de um ângulo $\\theta$ em relação à horizontal, no início da qual encontra-se um carrinho. Ele então recebe uma pancada que o faz subir até uma certa distância, durante o tempo $t_s$, descendo em seguida até sua posição inicial. A \"viagem\" completa dura um tempo total $t$. Sendo $\\mu$ o coeficiente de atrito cinético entre o carrinho e a rampa, a relação $t/t_s$ é igual a",
+  "alts": [
+   "$2$",
+   "$1+\\sqrt{(\\tan\\theta+\\mu)/|\\tan\\theta-\\mu|}$",
+   "$1+\\sqrt{(\\cos\\theta+\\mu)/|\\cos\\theta-\\mu|}$",
+   "$1+\\sqrt{(\\mathrm{sen}\\,\\theta+\\mu)/|\\cos\\theta-\\mu|}$",
+   "$1-\\sqrt{(\\tan\\theta+\\mu)/|\\tan\\theta-\\mu|}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita12-f03",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ita-2012/ita12-f03.png",
+  "st": "Um elevador sobe verticalmente com aceleração constante e igual a $a$. No seu teto está preso um conjunto de dois sistemas massa-mola acoplados em série, conforme a figura. O primeiro tem massa $m_1$ e constante de mola $k_1$, e o segundo, massa $m_2$ e constante de mola $k_2$. Ambas as molas têm o mesmo comprimento natural (sem deformação) $\\ell$. Na condição de equilíbrio estático relativo ao elevador, a deformação da mola de constante $k_1$ é $y$, e a da outra, $x$. Pode-se então afirmar que $(y-x)$ é\n\n{{fig}}",
+  "alts": [
+   "$[(k_2-k_1)m_2+k_2m_1](g-a)/k_1k_2$.",
+   "$[(k_2+k_1)m_2+k_2m_1](g-a)/k_1k_2$.",
+   "$[(k_2-k_1)m_2+k_2m_1](g+a)/k_1k_2$.",
+   "$[(k_2+k_1)m_2+k_2m_1](g+a)/k_1k_2-2\\ell$.",
+   "$[(k_2-k_1)m_2+k_2m_1](g+a)/k_1k_2+2\\ell$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita12-f04",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": null,
+  "st": "Apoiado sobre patins numa superfície horizontal sem atrito, um atirador dispara um projétil de massa $m$ com velocidade $v$ contra um alvo a uma distância $d$. Antes do disparo, a massa total do atirador e seus equipamentos é $M$. Sendo $v_s$ a velocidade do som no ar e desprezando a perda de energia em todo o processo, quanto tempo após o disparo o atirador ouviria o ruído do impacto do projétil no alvo?",
+  "alts": [
+   "$\\dfrac{d(v_s+v)(M-m)}{v\\left(Mv_s-m(v_s+v)\\right)}$",
+   "$\\dfrac{d(v_s+v)(M+m)}{v\\left(Mv_s+m(v_s+v)\\right)}$",
+   "$\\dfrac{d(v_s-v)(M+m)}{v\\left(Mv_s+m(v_s+v)\\right)}$",
+   "$\\dfrac{d(v_s+v)(M-m)}{v\\left(Mv_s-m(v_s-v)\\right)}$",
+   "$\\dfrac{d(v_s-v)(M-m)}{v\\left(Mv_s+m(v_s+v)\\right)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita12-f05",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Geradores e Receptores|Rendimento"
+  ],
+  "fig": null,
+  "st": "Um gerador elétrico alimenta um circuito cuja resistência equivalente varia de 50 a $150\\ \\Omega$, dependendo das condições de uso desse circuito. Lembrando que, com resistência mínima, a potência útil do gerador é máxima, então, o rendimento do gerador na situação de resistência máxima, é igual a",
+  "alts": [
+   "$0{,}25$.",
+   "$0{,}50$.",
+   "$0{,}67$.",
+   "$0{,}75$.",
+   "$0{,}90$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita12-f06",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ita-2012/ita12-f06.png",
+  "st": "Um funil que gira com velocidade angular uniforme em torno do seu eixo vertical de simetria apresenta uma superfície cônica que forma um ângulo $\\theta$ com a horizontal, conforme a figura. Sobre esta superfície, uma pequena esfera gira com a mesma velocidade angular mantendo-se a uma distância $d$ do eixo de rotação. Nestas condições, o período de rotação do funil é dado por\n\n{{fig}}",
+  "alts": [
+   "$2\\pi\\sqrt{d/g\\,\\mathrm{sen}\\,\\theta}$.",
+   "$2\\pi\\sqrt{d/g\\cos\\theta}$.",
+   "$2\\pi\\sqrt{d/g\\tan\\theta}$.",
+   "$2\\pi\\sqrt{2d/g\\,\\mathrm{sen}\\,2\\theta}$.",
+   "$2\\pi\\sqrt{d\\cos\\theta/g\\tan\\theta}$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita12-f07",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/ita-2012/ita12-f07.png",
+  "st": "No interior de um carrinho de massa $M$ mantido em repouso, uma mola de constante elástica $k$ encontra-se comprimida de uma distância $x$, tendo uma extremidade presa e a outra conectada a um bloco de massa $m$, conforme a figura. Sendo o sistema então abandonado e considerando que não há atrito, pode-se afirmar que o valor inicial da aceleração do bloco relativa ao carrinho é\n\n{{fig}}",
+  "alts": [
+   "$kx/m$.",
+   "$kx/M$.",
+   "$kx/(m+M)$.",
+   "$kx(M-m)/mM$.",
+   "$kx(M+m)/mM$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita12-f08",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": null,
+  "st": "Um corpo movimenta-se numa superfície horizontal sem atrito, a partir do repouso, devido à ação contínua de um dispositivo que lhe fornece uma potência mecânica constante. Sendo $v$ sua velocidade após certo tempo $t$, pode-se afirmar que",
+  "alts": [
+   "a aceleração do corpo é constante.",
+   "a distância percorrida é proporcional a $v^2$.",
+   "o quadrado da velocidade é proporcional a $t$.",
+   "a força que atua sobre o corpo é proporcional a $\\sqrt t$.",
+   "a taxa de variação temporal da energia cinética não é constante."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita12-f09",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Gravitação Universal|Energia Potencial",
+   "Gravitação Universal|Velocidade de Escape"
+  ],
+  "fig": null,
+  "st": "Acredita-se que a colisão de um grande asteroide com a Terra tenha causado a extinção dos dinossauros. Para se ter uma ideia de um impacto dessa ordem, considere um asteroide esférico de ferro, com $2\\ \\mathrm{km}$ de diâmetro, que se encontra em repouso quase no infinito, estando sujeito somente à ação da gravidade terrestre. Desprezando as forças de atrito atmosférico, assinale a opção que expressa a energia liberada no impacto, medida em número aproximado de bombas de hidrogênio de 10 megatons de TNT.\n\n**Dado:** $1\\ \\mathrm{ton}$ de TNT $=4{,}0\\times10^9\\ \\mathrm J$; massa específica do ferro $\\rho=8000\\ \\mathrm{kg/m^3}$; raio da Terra $R=6400\\ \\mathrm{km}$.",
+  "alts": [
+   "$1$",
+   "$10$",
+   "$500$",
+   "$50.000$",
+   "$1.000.000$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita12-f10",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Segunda Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Boa parte das estrelas do Universo formam sistemas binários nos quais duas estrelas giram em torno do centro de massa comum, CM. Considere duas estrelas esféricas de um sistema binário em que cada qual descreve uma órbita circular em torno desse centro. Sobre tal sistema são feitas duas afirmações:\n\nI. O período de revolução é o mesmo para as duas estrelas e depende apenas da distância entre elas, da massa total deste binário e da constante gravitacional.\n\nII. Considere que $\\vec R_1$ e $\\vec R_2$ são os vetores que ligam o CM ao respectivo centro de cada estrela. Num certo intervalo de tempo $\\Delta t$, o raio vetor $\\vec R_1$ varre uma certa área $A$. Durante este mesmo intervalo de tempo, o raio vetor $\\vec R_2$ também varre uma área igual a $A$.\n\nDiante destas duas proposições, assinale a alternativa correta.",
+  "alts": [
+   "As afirmações I e II são falsas.",
+   "Apenas a afirmação I é verdadeira.",
+   "Apenas a afirmação II é verdadeira.",
+   "As afirmações I e II são verdadeiras, mas a II não justifica a I.",
+   "As afirmações I e II são verdadeiras e, além disso, a II justifica a I."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita12-f11",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Ondas 1|Ressonância",
+   "MHS|Pêndulo"
+  ],
+  "fig": "figuras/ita-2012/ita12-f11.png",
+  "st": "Um cilindro vazado pode deslizar sem atrito num eixo horizontal no qual se apoia. Preso ao cilindro, há um cabo de $40\\ \\mathrm{cm}$ de comprimento tendo uma esfera na ponta, conforme figura. Uma força externa faz com que o cilindro adquira um movimento na horizontal do tipo $y=y_0\\,\\mathrm{sen}(2\\pi ft)$. Qual deve ser o valor de $f$ em hertz para que seja máxima a amplitude das oscilações da esfera?\n\n{{fig}}",
+  "alts": [
+   "$0{,}40$",
+   "$0{,}80$",
+   "$1{,}3$",
+   "$2{,}5$",
+   "$5{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita12-f12",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Hidrostática|Gravidade Aparente",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ita-2012/ita12-f12.png",
+  "st": "No interior de um elevador encontra-se um tubo de vidro fino, em forma de U, contendo um líquido sob vácuo na extremidade vedada, sendo a outra conectada a um recipiente de volume $V$ com ar mantido à temperatura constante. Com o elevador em repouso, verifica-se uma altura $h$ de $10\\ \\mathrm{cm}$ entre os níveis do líquido em ambos os braços do tubo. Com o elevador subindo com aceleração constante $\\vec a$ (ver figura), os níveis do líquido sofrem um deslocamento de altura de $1{,}0\\ \\mathrm{cm}$. Pode-se dizer então que a aceleração do elevador é igual a\n\n{{fig}}",
+  "alts": [
+   "$-1{,}1\\ \\mathrm{m/s^2}$.",
+   "$-0{,}91\\ \\mathrm{m/s^2}$.",
+   "$0{,}91\\ \\mathrm{m/s^2}$.",
+   "$1{,}1\\ \\mathrm{m/s^2}$.",
+   "$2{,}5\\ \\mathrm{m/s^2}$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita12-f13",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ita-2012/ita12-f13.png",
+  "st": "Conforme a figura, um circuito elétrico dispõe de uma fonte de tensão de $100\\ \\mathrm V$ e de dois resistores, cada qual de $0{,}50\\ \\Omega$. Um resistor encontra-se imerso no recipiente contendo $2{,}0\\ \\mathrm{kg}$ de água com temperatura inicial de $20\\ {}^\\circ\\mathrm C$, calor específico $4{,}18\\ \\mathrm{kJ/kg\\,{}^\\circ C}$ e calor latente de vaporização $2230\\ \\mathrm{kJ/kg}$. Com a chave S fechada, a corrente elétrica do circuito faz com que o resistor imerso dissipe calor, que é integralmente absorvido pela água. Durante o processo, o sistema é isolado termicamente e a temperatura da água permanece sempre homogênea. Mantido o resistor imerso durante todo o processo, o tempo necessário para vaporizar $1{,}0\\ \\mathrm{kg}$ de água é\n\n{{fig}}",
+  "alts": [
+   "$67{,}0\\ \\mathrm s$.",
+   "$223\\ \\mathrm s$.",
+   "$256\\ \\mathrm s$.",
+   "$446\\ \\mathrm s$.",
+   "$580\\ \\mathrm s$."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita12-f14",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Ondas 1|Equação da Onda",
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ita-2012/ita12-f14.png",
+  "st": "Em uma superfície líquida, na origem de um sistema de coordenadas encontra-se um emissor de ondas circulares transversais. Bem distante dessa origem, elas têm a forma aproximada dada por $h_1(x,y,t)=h_0\\,\\mathrm{sen}\\left(2\\pi(r/\\lambda-ft)\\right)$, em que $\\lambda$ é o comprimento de onda, $f$ é a frequência e $r$, a distância de um ponto da onda até a origem. Uma onda plana transversal com a forma $h_2(x,y,t)=h_0\\,\\mathrm{sen}\\left(2\\pi(x/\\lambda-ft)\\right)$ superpõe-se à primeira, conforme a figura. Na situação descrita, podemos afirmar, sendo $\\mathbb Z$ o conjunto dos números inteiros, que\n\n{{fig}}",
+  "alts": [
+   "nas posições $\\left(y_P^2/(2n\\lambda)-n\\lambda/8,\\ y_P\\right)$ as duas ondas estão em fase se $n\\in\\mathbb Z$.",
+   "nas posições $\\left(y_P^2/(2n\\lambda)-n\\lambda/2,\\ y_P\\right)$ as duas ondas estão em oposição de fase se $n\\in\\mathbb Z$ e $n\\neq0$.",
+   "nas posições $\\left(y_P^2/(2n\\lambda)-(n+1/2)\\lambda/2,\\ y_P\\right)$ as duas ondas estão em oposição de fase se $n\\in\\mathbb Z$ e $n\\neq0$.",
+   "nas posições $\\left(y_P^2/((2n+1)\\lambda)-(n+1/2)\\lambda/2,\\ y_P\\right)$ as duas ondas estão em oposição de fase se $n\\in\\mathbb Z$.",
+   "na posição $\\left(2y_P^2/\\lambda-\\lambda/8,\\ y_P\\right)$ a diferença de fase entre as ondas é de $45^\\circ$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita12-f15",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ita-2012/ita12-f15.png",
+  "st": "Um capacitor de placas paralelas de área $A$ e distância $3h$ possui duas placas metálicas idênticas, de espessura $h$ e área $A$ cada uma. Compare a capacitância $C$ deste capacitor com a capacitância $C_0$ que ele teria sem as duas placas metálicas.\n\n{{fig}}",
+  "alts": [
+   "$C=C_0$",
+   "$C>4C_0$",
+   "$0<C<C_0$",
+   "$C_0<C<2C_0$",
+   "$2C_0<C<4C_0$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita12-f16",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ita-2012/ita12-f16.png",
+  "st": "A figura mostra uma região espacial de campo elétrico uniforme de módulo $E=20\\ \\mathrm{N/C}$. Uma carga $Q=4\\ \\mathrm C$ é deslocada com velocidade constante ao longo do perímetro do quadrado de lado $L=1\\ \\mathrm m$, sob ação de uma força $\\vec F$ igual e contrária à força coulombiana que atua na carga $Q$. Considere, então, as seguintes afirmações:\n\nI. O trabalho da força $\\vec F$ para deslocar a carga $Q$ do ponto 1 para 2 é o mesmo do dispendido no seu deslocamento ao longo do caminho fechado 1-2-3-4-1.\n\nII. O trabalho de $\\vec F$ para deslocar a carga $Q$ de 2 para 3 é maior que o para deslocá-la de 1 para 2.\n\nIII. É nula a soma do trabalho da força $\\vec F$ para deslocar a carga $Q$ de 2 para 3 com seu trabalho para deslocá-la de 4 para 1.\n\nEntão, pode-se afirmar que\n\n{{fig}}",
+  "alts": [
+   "todas são corretas.",
+   "todas são incorretas.",
+   "apenas a II é correta.",
+   "apenas a I é incorreta.",
+   "apenas a II e III são corretas."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita12-f17",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Espelhos Planos e Esféricos|Sombra e Eclipses"
+  ],
+  "fig": null,
+  "st": "Uma fonte luminosa uniforme no vértice de um cone reto tem iluminamento energético (fluxo energético por unidade de área) $H_A$ na área $A$ da base desse cone. O iluminamento incidente numa seção desse cone que forma ângulo de $30^\\circ$ com a sua base, e de projeção vertical $S$ sobre esta, é igual a",
+  "alts": [
+   "$AH_A/S$.",
+   "$SH_A/A$.",
+   "$AH_A/2S$.",
+   "$\\sqrt3AH_A/2S$.",
+   "$2AH_A/\\sqrt3S$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita12-f18",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone"
+  ],
+  "fig": "figuras/ita-2012/ita12-f18.png",
+  "st": "Alguns tipos de sensores piezorresistivos podem ser usados na confecção de sensores de pressão baseados em pontes de Wheatstone. Suponha que o resistor $R_x$ do circuito da figura seja um piezorresistor com variação de resistência dada por $R_x=kp+10\\ \\Omega$, em que $k=2{,}0\\times10^{-4}\\ \\Omega/\\mathrm{Pa}$ e $p$, a pressão. Usando este piezorresistor na construção de um sensor para medir pressões na faixa de $0{,}10\\ \\mathrm{atm}$ a $1{,}0\\ \\mathrm{atm}$, assinale a faixa de valores do resistor $R_1$ para que a ponte de Wheatstone seja balanceada. São dados: $R_2=20\\ \\Omega$ e $R_3=15\\ \\Omega$ ($1\\ \\mathrm{atm}=10^5\\ \\mathrm{Pa}$).\n\n{{fig}}",
+  "alts": [
+   "De $R_{1\\min}=25\\ \\Omega$ a $R_{1\\max}=30\\ \\Omega$",
+   "De $R_{1\\min}=20\\ \\Omega$ a $R_{1\\max}=30\\ \\Omega$",
+   "De $R_{1\\min}=10\\ \\Omega$ a $R_{1\\max}=25\\ \\Omega$",
+   "De $R_{1\\min}=9{,}0\\ \\Omega$ a $R_{1\\max}=23\\ \\Omega$",
+   "De $R_{1\\min}=7{,}7\\ \\Omega$ a $R_{1\\max}=9{,}0\\ \\Omega$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita12-f19",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletromagnetismo 2|Solenoide"
+  ],
+  "fig": null,
+  "st": "Assinale em qual das situações descritas nas opções abaixo as linhas de campo magnético formam circunferências no espaço.",
+  "alts": [
+   "Na região externa de um toroide.",
+   "Na região interna de um solenoide.",
+   "Próximo a um ímã com formato esférico.",
+   "Ao redor de um fio retilíneo percorrido por corrente elétrica.",
+   "Na região interna de uma espira circular percorrida por corrente elétrica."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita12-f20",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Física Quântica|Modelo de Bohr",
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Heisenberg"
+  ],
+  "fig": null,
+  "st": "Considere as seguintes afirmações:\n\nI. As energias do átomo de Hidrogênio do modelo de Bohr satisfazem à relação, $E_n=-13{,}6/n^2\\ \\mathrm{eV}$, com $n=1,2,3,\\cdots$; portanto, o elétron no estado fundamental do átomo de Hidrogênio pode absorver energia menor que $13{,}6\\ \\mathrm{eV}$.\n\nII. Não existe um limiar de frequência de radiação no efeito fotoelétrico.\n\nIII. O modelo de Bohr, que resulta em energias quantizadas, viola o princípio da incerteza de Heisenberg.\n\nEntão, pode-se afirmar que",
+  "alts": [
+   "apenas a II é incorreta.",
+   "apenas a I e II são corretas.",
+   "apenas a I e III são incorretas.",
+   "apenas a I é incorreta.",
+   "todas são incorretas."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita12-d21",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": null,
+  "st": "100 cápsulas com água, cada uma de massa $m=1{,}0\\ \\mathrm g$, são disparadas à velocidade de $10{,}0\\ \\mathrm{m/s}$ perpendicularmente a uma placa vertical com a qual colidem inelasticamente. Sendo as cápsulas enfileiradas com espaçamento de $1{,}0\\ \\mathrm{cm}$, determine a força média exercida pelas mesmas sobre a placa.",
+  "gab": null
+ },
+ {
+  "id": "ita12-d22",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Dinâmica Retilínea|Polias",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ita-2012/ita12-d22.png",
+  "st": "O arranjo de polias da figura é preso ao teto para erguer uma massa de $24\\ \\mathrm{kg}$, sendo os fios inextensíveis, e desprezíveis as massas das polias e dos fios. Desprezando os atritos, determine:\n\n1. O valor do módulo da força $\\vec F$ necessário para equilibrar o sistema.\n\n2. O valor do módulo da força $\\vec F$ necessário para erguer a massa com velocidade constante.\n\n3. A força ($\\vec F$ ou peso?) que realiza maior trabalho, em módulo, durante o tempo $T$ em que a massa está sendo erguida com velocidade constante.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d23",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ita-2012/ita12-d23.png",
+  "st": "A figura mostra uma chapa fina de massa $M$ com o formato de um triângulo equilátero, tendo um lado na posição vertical, de comprimento $a$, e um vértice articulado numa barra horizontal contida no plano da figura. Em cada um dos outros vértices encontra-se fixada uma carga elétrica $q$ e, na barra horizontal, a uma distância $a\\sqrt3/2$ do ponto de articulação, encontra-se fixada uma carga $Q$. Sendo as três cargas de mesmo sinal e massa desprezível, determine a magnitude da carga $Q$ para que o sistema permaneça em equilíbrio.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d24",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Dinâmica Retilínea|Vínculo Geométrico",
+   "Dinâmica Retilínea|Polias",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ita-2012/ita12-d24.png",
+  "st": "A figura mostra um sistema formado por dois blocos, A e B, cada um com massa $m$. O bloco A pode deslocar-se sobre a superfície plana e horizontal onde se encontra. O bloco B está conectado a um fio inextensível fixado à parede, e que passa por uma polia ideal com eixo preso ao bloco A. Um suporte vertical sem atrito mantém o bloco B descendo sempre paralelo a ele, conforme mostra a figura. Sendo $\\mu$ o coeficiente de atrito cinético entre o bloco A e a superfície, $g$ a aceleração da gravidade, e $\\theta=30^\\circ$ mantido constante, determine a tração no fio após o sistema ser abandonado do repouso.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d25",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": "figuras/ita-2012/ita12-d25.png",
+  "st": "Átomos neutros ultrafrios restritos a um plano são uma realidade experimental atual em armadilhas magneto-ópticas. Imagine que possa existir uma situação na qual átomos do tipo A e B estão restritos respectivamente aos planos $\\alpha$ e $\\beta$, perpendiculares entre si, sendo suas massas tais que $m_A=2m_B$. Os átomos A e B colidem elasticamente entre si não saindo dos respectivos planos, sendo as quantidades de movimento iniciais $\\vec p_A$ e $\\vec p_B$, e as finais, $\\vec q_A$ e $\\vec q_B$. $\\vec p_A$ forma um ângulo $\\theta$ com o plano horizontal e $\\vec p_B=0$. Sabendo que houve transferência de momento entre A e B, qual é a razão das energias cinéticas de B e A após a colisão?\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d26",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Capacitores|Associação de Capacitores",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": null,
+  "st": "Dois capacitores em série, de capacitância $C_1$ e $C_2$, respectivamente, estão sujeitos a uma diferença de potencial $V$. O capacitor de capacitância $C_1$ tem carga $Q_1$ e está relacionado com $C_2$ através de $C_2=xC_1$, sendo $x$ um coeficiente de proporcionalidade. Os capacitores carregados são então desligados da fonte e entre si, sendo a seguir religados com os respectivos terminais de carga de mesmo sinal. Determine o valor de $x$ para que a carga $Q_2$ final do capacitor de capacitância $C_2$ seja $Q_1/4$.",
+  "gab": null
+ },
+ {
+  "id": "ita12-d27",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Gravitação Universal|Momento Angular",
+   "Gravitação Universal|Energia Mecânica"
+  ],
+  "fig": "figuras/ita-2012/ita12-d27.png",
+  "st": "O momento angular é uma grandeza importante na Física. O seu módulo é definido como $L=rp\\,\\mathrm{sen}\\,\\theta$, em que $r$ é o módulo do vetor posição com relação à origem de um dado sistema de referência, $p$ o módulo do vetor quantidade de movimento e $\\theta$ o ângulo por eles formado. Em particular, no caso de um satélite girando ao redor da Terra, em órbita elíptica ou circular, seu momento angular (medido em relação ao centro da Terra) é conservado. Considere, então, três satélites de mesma massa com órbitas diferentes entre si, I, II e III, sendo I e III circulares e II elíptica e tangencial a I e III, como mostra a figura. Sendo $L_{\\mathrm I}$, $L_{\\mathrm{II}}$ e $L_{\\mathrm{III}}$ os respectivos módulos do momento angular dos satélites em suas órbitas, ordene, de forma crescente, $L_{\\mathrm I}$, $L_{\\mathrm{II}}$ e $L_{\\mathrm{III}}$. Justifique com equações a sua resposta.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d28",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "MHS|Fração de MHS",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ita-2012/ita12-d28.png",
+  "st": "Uma partícula de massa $m$ está sujeita exclusivamente à ação da força $\\vec F=F(x)\\vec e_x$, que varia de acordo com o gráfico da figura, sendo $\\vec e_x$ o versor no sentido positivo de $x$. Se em $t=0$, a partícula se encontra em $x=0$ com velocidade $v$ no sentido positivo de $x$, pedem-se:\n\n1. O período do movimento da partícula em função de $F_1$, $F_2$, $L$ e $m$.\n\n2. A máxima distância da partícula à origem em função de $F_1$, $F_2$, $L$, $m$ e $v$.\n\n3. Explicar se o movimento descrito pela partícula é do tipo harmônico simples.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d29",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios"
+  ],
+  "fig": "figuras/ita-2012/ita12-d29.png",
+  "st": "Considere dois fios paralelos, muito longos e finos, dispostos horizontalmente conforme mostra a figura. O fio de cima pesa $0{,}080\\ \\mathrm{N/m}$, é percorrido por uma corrente $I_1=20\\ \\mathrm A$ e se encontra dependurado por dois cabos. O fio de baixo encontra-se preso e é percorrido por uma corrente $I_2=40\\ \\mathrm A$, em sentido oposto. Para qual distância $r$ indicada na figura, a tensão $T$ nos cabos será nula? ($\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{N/A^2}$)\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita12-d30",
+  "prova": "ITA",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2012/ita12-d30.png",
+  "st": "Considere uma espira com $N$ voltas de área $A$, imersa num campo magnético $\\vec B$ uniforme e constante, cujo sentido aponta para dentro da página. A espira está situada inicialmente no plano perpendicular ao campo e possui uma resistência $R$. Se a espira gira $180^\\circ$ em torno do eixo mostrado na figura, calcule a carga que passa pelo ponto P.\n\n{{fig}}",
+  "gab": null
+ }
+]

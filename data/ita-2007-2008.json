@@ -1,0 +1,579 @@
+[
+ {
+  "id": "ita08-f01",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ita-2008/ita08-f01.png",
+  "st": "No circuito representado na figura, têm-se duas lâmpadas incandescentes idênticas, $L_1$ e $L_2$, e três fontes idênticas, de mesma tensão $V$. Então, quando a chave é fechada,\n\n{{fig}}",
+  "alts": [
+   "apagam-se as duas lâmpadas.",
+   "o brilho da $L_1$ aumenta e o da $L_2$ permanece o mesmo.",
+   "o brilho da $L_2$ aumenta e o da $L_1$ permanece o mesmo.",
+   "o brilho das duas lâmpadas aumenta.",
+   "o brilho das duas lâmpadas permanece o mesmo."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita08-f02",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "A estrela anã vermelha Gliese 581 possui um planeta que, num período de 13 dias terrestres, realiza em torno da estrela uma órbita circular, cujo raio é igual a $1/14$ da distância média entre o Sol e a Terra. Sabendo que a massa do planeta é aproximadamente igual à da Terra, pode-se dizer que a razão entre as massas da Gliese 581 e do nosso Sol é de aproximadamente",
+  "alts": [
+   "$0{,}05$",
+   "$0{,}1$",
+   "$0{,}6$",
+   "$0{,}3$",
+   "$4{,}0$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita08-f03",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2008/ita08-f03.png",
+  "st": "A figura mostra uma barra de $50\\ \\mathrm{cm}$ de comprimento e massa desprezível, suspensa por uma corda OQ, sustentando um peso de $3000\\ \\mathrm N$ no ponto indicado. Sabendo que a barra se apoia sem atrito nas paredes do vão, a razão entre a tensão na corda e a reação na parede no ponto S, no equilíbrio estático, é igual a\n\n{{fig}}",
+  "alts": [
+   "$1{,}5$",
+   "$3{,}0$",
+   "$2{,}0$",
+   "$1{,}0$",
+   "$5{,}0$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita08-f04",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Gravitação Universal|Gravidade Efetiva"
+  ],
+  "fig": null,
+  "st": "Numa dada balança, a leitura é baseada na deformação de uma mola quando um objeto é colocado sobre sua plataforma. Considerando a Terra como uma esfera homogênea, assinale a opção que indica uma posição da balança sobre a superfície terrestre onde o objeto terá a maior leitura.",
+  "alts": [
+   "Latitude de $45^\\circ$.",
+   "Latitude de $60^\\circ$.",
+   "Latitude de $90^\\circ$.",
+   "Em qualquer ponto do Equador.",
+   "A leitura independe da localização da balança já que a massa do objeto é invariável."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita08-f05",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Define-se intensidade $I$ de uma onda como a razão entre a potência que essa onda transporta por unidade de área perpendicular à direção dessa propagação. Considere que para uma certa onda de amplitude $a$, frequência $f$ e velocidade $v$, que se propaga em um meio de densidade $\\rho$, foi determinada que a intensidade é dada por: $I=2\\pi^2f^x\\rho va^y$. Indique quais são os valores adequados para $x$ e $y$, respectivamente.",
+  "alts": [
+   "$x=2$; $y=2$",
+   "$x=1$; $y=2$",
+   "$x=1$; $y=1$",
+   "$x=-2$; $y=2$",
+   "$x=-2$; $y=-2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita08-f06",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "MHS|MHS Genérico"
+  ],
+  "fig": null,
+  "st": "Uma partícula $P_1$ de dimensões desprezíveis oscila em movimento harmônico simples ao longo de uma reta com período de $8/3\\ \\mathrm s$ e amplitude $a$. Uma segunda partícula, $P_2$, semelhante a $P_1$, oscila de modo idêntico numa reta muito próxima e paralela à primeira, porém com atraso de $\\pi/12\\ \\mathrm{rad}$ em relação a $P_1$. Qual a distância que separa $P_1$ de $P_2$, $8/9\\ \\mathrm s$ depois de $P_2$ passar por um ponto de máximo deslocamento?",
+  "alts": [
+   "$1{,}00\\,a$",
+   "$0{,}29\\,a$",
+   "$1{,}21\\,a$",
+   "$0{,}21\\,a$",
+   "$1{,}71\\,a$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita08-f07",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito"
+  ],
+  "fig": "figuras/ita-2008/ita08-f07.png",
+  "st": "Uma corrente elétrica passa por um fio longo, (L) coincidente com o eixo $y$ no sentido negativo. Uma outra corrente de mesma intensidade passa por outro fio longo, (M), coincidente com o eixo $x$ no sentido negativo, conforme mostra a figura. O par de quadrantes nos quais as correntes produzem campos magnéticos em sentidos opostos entre si é\n\n{{fig}}",
+  "alts": [
+   "I e II",
+   "II e III",
+   "I e IV",
+   "II e IV",
+   "I e III"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita08-f08",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletromagnetismo 2|Binário em Espiras"
+  ],
+  "fig": null,
+  "st": "Considere uma espira retangular de lados $a$ e $b$ percorrida por uma corrente $I$, cujo plano da espira é paralelo a um campo magnético $\\mathbf B$. Sabe-se que o módulo do torque sobre essa espira é dado por $\\tau=IBab$. Supondo que a mesma espira possa assumir qualquer outra forma geométrica, indique o valor máximo possível que se consegue para o torque.",
+  "alts": [
+   "$\\dfrac{IB(a+b)^2}{\\pi}$",
+   "$IBab$",
+   "$2IBab$",
+   "$\\dfrac{IBab}{2\\pi}$",
+   "$\\dfrac{IBab}{\\pi}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita08-f09",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": "figuras/ita-2008/ita08-f09.png",
+  "st": "Um elétron e um pósitron, de massa $m=9{,}11\\times10^{-31}\\ \\mathrm{kg}$, cada qual com energia cinética de $1{,}20\\ \\mathrm{MeV}$ e mesma quantidade de movimento, colidem entre si em sentidos opostos. Neste processo colisional as partículas aniquilam-se, produzindo dois fótons $\\gamma_1$ e $\\gamma_2$. Sendo dados: constante de Planck $h=6{,}63\\times10^{-34}\\ \\mathrm{J\\,s}$; velocidade da luz $c=3{,}00\\times10^8\\ \\mathrm{m/s}$; $1\\ \\mathrm{eV}=1{,}6\\times10^{-19}\\ \\mathrm J$; $1$ femtometro $=1\\ \\mathrm{fm}=1\\times10^{-15}\\ \\mathrm m$, indique os respectivos valores de energia $E$ e do comprimento de onda dos fótons.\n\n{{fig}}",
+  "alts": [
+   "$E=1{,}20\\ \\mathrm{MeV}$; $\\lambda=2435\\ \\mathrm{fm}$",
+   "$E=1{,}20\\ \\mathrm{MeV}$; $\\lambda=1035\\ \\mathrm{fm}$",
+   "$E=1{,}71\\ \\mathrm{MeV}$; $\\lambda=726\\ \\mathrm{fm}$",
+   "$E=1{,}46\\ \\mathrm{MeV}$; $\\lambda=0{,}28\\times10^{-2}\\ \\mathrm{fm}$",
+   "$E=1{,}71\\ \\mathrm{MeV}$; $\\lambda=559\\ \\mathrm{fm}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita08-f10",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/ita-2008/ita08-f10.png",
+  "st": "A figura mostra uma bobina com 80 espiras de $0{,}5\\ \\mathrm{m^2}$ de área e $40\\ \\Omega$ de resistência. Uma indução magnética de 4 teslas é inicialmente aplicada ao longo do plano da bobina. Esta é então girada de modo que seu plano perfaça um ângulo de $30^\\circ$ em relação à posição inicial. Nesse caso, qual o valor da carga elétrica que deve fluir pela bobina?\n\n{{fig}}",
+  "alts": [
+   "$0{,}025\\ \\mathrm C$",
+   "$2{,}0\\ \\mathrm C$",
+   "$0{,}25\\ \\mathrm C$",
+   "$3{,}5\\ \\mathrm C$",
+   "$0{,}50\\ \\mathrm C$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita08-f11",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo"
+  ],
+  "fig": "figuras/ita-2008/ita08-f11.png",
+  "st": "A figura mostra um circuito formado por uma barra fixa FGHJ e uma barra móvel MN, imerso num campo magnético perpendicular ao plano desse circuito. Considerando desprezível o atrito entre as barras e também que o circuito seja alimentado por um gerador de corrente constante $I$, o que deve acontecer com a barra móvel MN?\n\n{{fig}}",
+  "alts": [
+   "Permanece no mesmo lugar.",
+   "Move-se para a direita com velocidade constante.",
+   "Move-se para a esquerda com velocidade constante.",
+   "Move-se para a direita com aceleração constante.",
+   "Move-se para a esquerda com aceleração constante."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita08-f12",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ita-2008/ita08-f12.png",
+  "st": "Na figura, um bloco sobe um plano inclinado, com velocidade inicial $V_0$. Considere $\\mu$ o coeficiente de atrito entre o bloco e a superfície. Indique a sua velocidade na descida ao passar pela posição inicial.\n\n{{fig}}",
+  "alts": [
+   "$V_0\\sqrt{\\dfrac{\\mathrm{sen}\\,\\theta-\\mu\\,\\mathrm{sen}\\,\\theta}{\\cos\\theta-\\mu\\cos\\theta}}$",
+   "$V_0\\sqrt{\\dfrac{\\mathrm{sen}\\,\\theta-\\mu\\cos\\theta}{\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta}}$",
+   "$V_0\\sqrt{\\dfrac{\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta}{\\mathrm{sen}\\,\\theta-\\mu\\cos\\theta}}$",
+   "$V_0\\sqrt{\\dfrac{\\mu\\,\\mathrm{sen}\\,\\theta+\\cos\\theta}{\\mu\\,\\mathrm{sen}\\,\\theta-\\cos\\theta}}$",
+   "$V_0\\sqrt{\\dfrac{\\mu\\,\\mathrm{sen}\\,\\theta-\\cos\\theta}{\\mu\\,\\mathrm{sen}\\,\\theta+\\cos\\theta}}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita08-f13",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ita-2008/ita08-f13.png",
+  "st": "Na figura, um gato de massa $m$ encontra-se parado próximo a uma das extremidades de uma prancha de massa $M$ que flutua em repouso na superfície de um lago. A seguir, o gato salta e alcança uma nova posição na prancha, à distância $L$. Desprezando o atrito entre a água e a prancha, sendo $\\theta$ o ângulo entre a velocidade inicial do gato e a horizontal, e $g$ a aceleração da gravidade, indique qual deve ser a velocidade $u$ de deslocamento da prancha logo após o salto.\n\n{{fig}}",
+  "alts": [
+   "$u=\\sqrt{\\dfrac{gLM}{\\left(1+\\frac Mm\\right)m\\,\\mathrm{sen}\\,\\theta\\cos\\theta}}$",
+   "$u=\\sqrt{\\dfrac{gLM}{\\left(1+\\frac Mm\\right)2m\\,\\mathrm{sen}\\,2\\theta}}$",
+   "$u=\\sqrt{\\dfrac{gLM}{\\left(1+\\frac Mm\\right)2m\\,\\mathrm{sen}\\,\\theta}}$",
+   "$u=\\sqrt{\\dfrac{gLm}{\\left(1+\\frac Mm\\right)2M\\tan\\theta}}$",
+   "$u=\\sqrt{\\dfrac{2gLm}{\\left(1+\\frac Mm\\right)M\\tan\\theta}}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita08-f14",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ita-2008/ita08-f14.png",
+  "st": "Um aro de $1\\ \\mathrm{kg}$ de massa encontra-se preso a uma mola de massa desprezível, constante elástica $k=10\\ \\mathrm{N/m}$ e comprimento inicial $L_0=1\\ \\mathrm m$ quando não distendida, afixada no ponto O. A figura mostra o aro numa posição P em uma barra horizontal fixa ao longo da qual o aro pode deslizar sem atrito. Soltando o aro do ponto P, qual deve ser sua velocidade, em m/s, ao alcançar o ponto T, a $2\\ \\mathrm m$ de distância?\n\n{{fig}}",
+  "alts": [
+   "$\\sqrt{30{,}0}$",
+   "$\\sqrt{40{,}0}$",
+   "$\\sqrt{23{,}4}$",
+   "$\\sqrt{69{,}5}$",
+   "$\\sqrt{8{,}2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita08-f15",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Ondas 1|Refração",
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/ita-2008/ita08-f15.png",
+  "st": "No estudo de ondas que se propagam em meios elásticos, a impedância característica de um material é dada pelo produto da sua densidade pela velocidade da onda nesse material, ou seja, $z=\\mu v$. Sabe-se, também, que uma onda de amplitude $a_1$, que se propaga em um meio 1 ao penetrar em uma outra região, de meio 2, origina ondas, refletida e transmitida, cujas amplitudes são, respectivamente:\n\n$$a_r=\\left[\\frac{\\frac{z_1}{z_2}-1}{\\frac{z_1}{z_2}+1}\\right]a_1\\qquad a_t=\\left[\\frac{2}{1+\\frac{z_2}{z_1}}\\right]a_1$$\n\nNum fio, sob tensão $\\tau$, a velocidade da onda nesse meio é dada por $v=\\sqrt{\\tau/\\mu}$. Considere agora o caso de uma onda que se propaga num fio de densidade linear $\\mu$ (meio 1) e penetra num trecho desse fio em que a densidade linear muda para $4\\mu$ (meio 2). Indique a figura que representa corretamente as ondas refletidas (r) e transmitidas (t)?\n\n{{fig}}",
+  "alts": [
+   "opção (A) da figura",
+   "opção (B) da figura",
+   "opção (C) da figura",
+   "opção (D) da figura",
+   "opção (E) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita08-f16",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": "figuras/ita-2008/ita08-f16.png",
+  "st": "Indique a opção que explicita o representado pelo gráfico da figura:\n\n{{fig}}",
+  "alts": [
+   "A soma de uma frequência fundamental com a sua primeira harmônica mais a sua segunda harmônica, todas elas de mesma amplitude.",
+   "A soma de uma frequência fundamental com a sua primeira harmônica de amplitude 5 vezes menor mais a segunda harmônica de amplitude 10 vezes menor.",
+   "A soma de uma frequência fundamental com a sua segunda harmônica, ambas com amplitudes iguais.",
+   "A soma de uma frequência fundamental com a sua segunda harmônica com metade da amplitude.",
+   "A soma de uma frequência fundamental com a sua primeira harmônica com metade da amplitude."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita08-f17",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2008/ita08-f17.png",
+  "st": "Numa brincadeira de aventura, o garoto (de massa $M$) lança-se por uma corda amarrada num galho de árvore num ponto de altura $L$ acima do gatinho (de massa $m$) da figura, que pretende resgatar. Sendo $g$ a aceleração da gravidade e $H$ a altura da plataforma de onde se lança, indique o valor da tensão na corda, imediatamente após o garoto apanhar o gato para aterrisá-lo na outra margem do lago.\n\n{{fig}}",
+  "alts": [
+   "$Mg\\left(1+\\dfrac{2H}{L}\\right)$",
+   "$(M+m)g\\left[1-\\left(\\dfrac{M+m}{M}\\right)^2\\dfrac{2H}{L}\\right]$",
+   "$Mg\\left(1-\\dfrac{2H}{L}\\right)$",
+   "$(M+m)g\\left[1+\\left(\\dfrac{M}{M+m}\\right)^2\\dfrac{2H}{L}\\right]$",
+   "$(m+M)g\\left[\\left(\\dfrac{M}{M+m}\\right)^2\\dfrac{2H}{L}-1\\right]$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita08-f18",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ita-2008/ita08-f18.png",
+  "st": "Um feixe de luz é composto de luzes de comprimentos de onda $\\lambda_1$ e $\\lambda_2$, sendo $\\lambda_1$ 15% maior que $\\lambda_2$. Esse feixe de luz incide perpendicularmente num anteparo com dois pequenos orifícios, separados entre si por uma distância $d$. A luz que sai dos orifícios é projetada num segundo anteparo, onde se observa uma figura de interferência. Pode-se afirmar então, que\n\n{{fig}}",
+  "alts": [
+   "o ângulo de $\\arcsin(5\\lambda_1/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_1$ é observada.",
+   "o ângulo de $\\arcsin(10\\lambda_1/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_1$ é observada.",
+   "o ângulo de $\\arcsin(15\\lambda_1/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_1$ é observada.",
+   "o ângulo de $\\arcsin(10\\lambda_2/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_2$ é observada.",
+   "o ângulo de $\\arcsin(15\\lambda_2/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_2$ é observada."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita08-f19",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ita-2008/ita08-f19.png",
+  "st": "A figura 1 mostra um capacitor de placas paralelas com vácuo entre as placas, cuja capacitância é $C_0$. Num determinado instante, uma placa dielétrica de espessura $d/4$ e constante dielétrica $K$ é colocada entre as placas do capacitor, conforme a figura 2. Tal modificação altera a capacitância do capacitor para um valor $C_1$. Determine a razão $C_0/C_1$.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{3K+1}{4K}$",
+   "$\\dfrac{4K}{3K+1}$",
+   "$\\dfrac{4+12K}{3}$",
+   "$\\dfrac{3}{4+12K}$",
+   "$\\dfrac{1}{4+12K}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita08-f20",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Certa quantidade de oxigênio (considerado aqui como gás ideal) ocupa um volume $v_i$ a uma temperatura $T_i$ e pressão $p_i$. A seguir, toda essa quantidade é comprimida, por meio de um processo adiabático e quase estático, tendo reduzido o seu volume para $v_f=v_i/2$. Indique o valor do trabalho realizado sobre esse gás.",
+  "alts": [
+   "$W=\\frac32(p_iv_i)\\left(2^{0,7}-1\\right)$",
+   "$W=\\frac52(p_iv_i)\\left(2^{0,7}-1\\right)$",
+   "$W=\\frac52(p_iv_i)\\left(2^{0,4}-1\\right)$",
+   "$W=\\frac32(p_iv_i)\\left(2^{1,7}-1\\right)$",
+   "$W=\\frac52(p_iv_i)\\left(2^{1,4}-1\\right)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita08-d21",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Potencial elétrico|Capacitância"
+  ],
+  "fig": "figuras/ita-2008/ita08-d21.png",
+  "st": "Considere um condutor esférico A de $20\\ \\mathrm{cm}$ de diâmetro colocado sobre um pedestal fixo e isolante. Uma esfera condutora B de $0{,}5\\ \\mathrm{mm}$ de diâmetro, do mesmo material da esfera A, é suspensa por um fio fixo e isolante. Em posição oposta à esfera A é colocada uma campainha C ligada à terra, conforme mostra a figura. O condutor A é então carregado a um potencial eletrostático $V_0$, de forma a atrair a esfera B. As duas esferas entram em contacto devido à indução eletrostática e, após a transferência de carga, a esfera B é repelida, chocando-se com a campainha C, onde a carga adquirida é escoada para a terra. Após 20 contatos com a campainha, verifica-se que o potencial da esfera A é de $10000\\ \\mathrm V$. Determine o potencial inicial da esfera A.\n\nConsidere $(1+x)^n\\cong1+nx$ se $|x|<1$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d22",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2008/ita08-d22.png",
+  "st": "Num dos pratos de uma balança que se encontra em equilíbrio estático, uma mosca de massa $m$ está em repouso no fundo de um frasco de massa $M$. Mostrar em que condições a mosca poderá voar dentro do frasco sem que o equilíbrio seja afetado.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d23",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional"
+  ],
+  "fig": "figuras/ita-2008/ita08-d23.png",
+  "st": "A figura mostra uma bola de massa $m$ que cai com velocidade $\\vec v_1$ sobre a superfície de um suporte rígido, inclinada de um ângulo $\\theta$ em relação ao plano horizontal. Sendo $e$ o coeficiente de restituição para esse impacto, calcule o módulo da velocidade $\\vec v_2$ com que a bola é ricocheteada, em função de $v_1$, $\\theta$ e $e$. Calcule também o ângulo $\\alpha$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d24",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Acústica|Velocidade do Som",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ita-2008/ita08-d24.png",
+  "st": "Um apreciador de música ao vivo vai a um teatro, que não dispõe de amplificação eletrônica, para assistir a um show de seu artista predileto. Sendo detalhista, ele toma todas as informações sobre as dimensões do auditório, cujo teto é plano e nivelado. Estudos comparativos em auditórios indicam preferência para aqueles em que seja de $30\\ \\mathrm{ms}$ a diferença de tempo entre o som direto e aquele que primeiro chega após uma reflexão. Portanto, ele conclui que deve se sentar a $20\\ \\mathrm m$ do artista, na posição indicada na figura. Admitindo a velocidade do som no ar de $340\\ \\mathrm{m/s}$, a que altura $h$ deve estar o teto com relação a sua cabeça?\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d25",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ita-2008/ita08-d25.png",
+  "st": "Um resistor $R_x$ é mergulhado num reservatório de óleo isolante. A fim de estudar a variação da temperatura do reservatório, o circuito de uma ponte de Wheatstone foi montado, conforme mostra a figura 1. Sabe-se que $R_x$ é um resistor de fio metálico de $10\\ \\mathrm m$ de comprimento, área da seção transversal de $0{,}1\\ \\mathrm{mm^2}$, e resistividade elétrica $\\rho_0$ de $2{,}0\\times10^{-8}\\ \\Omega\\,\\mathrm m$, a $20\\ {}^\\circ\\mathrm C$. O comportamento da resistividade $\\rho$ versus temperatura $t$ é mostrado na figura 2. Sabendo-se que o resistor $R_x$ foi variado entre os valores de $10\\ \\Omega$ e $12\\ \\Omega$ para que o circuito permanecesse em equilíbrio, determine a variação da temperatura nesse reservatório.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d26",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": "figuras/ita-2008/ita08-d26.png",
+  "st": "Um cilindro de diâmetro $D$ e altura $h$ repousa sobre um disco que gira num plano horizontal, com velocidade angular $\\omega$. Considere o coeficiente de atrito entre o disco e o cilindro $\\mu>D/h$, $L$ a distância entre o eixo do disco e o eixo do cilindro, e $g$ a aceleração da gravidade. O cilindro pode escapar do movimento circular de duas maneiras: por tombamento ou por deslizamento. Mostrar o que ocorrerá primeiro, em função das variáveis.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d27",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": null,
+  "st": "Durante a realização de um teste, colocou-se 1 litro de água a $20\\ {}^\\circ\\mathrm C$ no interior de um forno de micro-ondas. Após permanecer ligado por 20 minutos, restou meio litro de água. Considere a tensão da rede de $127\\ \\mathrm V$ e de $12\\ \\mathrm A$ a corrente consumida pelo forno. Calcule o fator de rendimento do forno.\n\n**Dados:** calor de vaporização da água $L_v=540\\ \\mathrm{cal/g}$; calor específico da água $C=1\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm C$; $1$ caloria $=4{,}2$ joules.",
+  "gab": null
+ },
+ {
+  "id": "ita08-d28",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletromagnetismo 2|Transformadores"
+  ],
+  "fig": "figuras/ita-2008/ita08-d28.png",
+  "st": "Considere o transformador da figura, onde $V_p$ é a tensão no primário, $V_s$ é a tensão no secundário, $R$ um resistor, $N_1$ e $N_2$ são o número de espiras no primário e secundário, respectivamente, e S uma chave. Quando a chave é fechada, qual deve ser a corrente $I_p$ no primário?\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita08-d29",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Calorimetria|Stefan-Boltzmann"
+  ],
+  "fig": null,
+  "st": "De acordo com a Lei de Stefan-Boltzmann, o equilíbrio da atmosfera terrestre é obtido pelo balanço energético entre a energia de radiação do Sol absorvida pela Terra e a reemitida pela mesma. Considere que a energia fornecida por unidade de tempo pela radiação solar é dada por $P=Ae\\sigma T^4$, em que $\\sigma=5{,}67\\times10^{-8}\\ \\mathrm{W\\,m^{-2}K^{-4}}$; $A$ é a área da superfície do corpo; $T$ a temperatura absoluta, e o parâmetro $e$ é a emissividade que representa a razão entre a taxa de radiação de uma superfície particular e a taxa de radiação de uma superfície de um corpo ideal, com a mesma área e mesma temperatura. Considere a temperatura média da Terra $\\overline T=287\\ \\mathrm K$ e, nesta situação, $e=1$. Sabendo que a emissão de gases responsáveis pelo aquecimento global reduz a emissividade, faça uma estimativa de quanto aumentará a temperatura média da Terra devido à emissão de gases responsáveis pelo aquecimento global, se a emissividade diminuir 8%.\n\nConsidere $(1-x)^{1/4}\\cong1-\\frac x4$.",
+  "gab": null
+ },
+ {
+  "id": "ita08-d30",
+  "prova": "ITA",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Refração, Dioptros e Prismas|Dispersão da Luz"
+  ],
+  "fig": "figuras/ita-2008/ita08-d30.png",
+  "st": "Foi René Descartes em 1637 o primeiro a discutir claramente a formação do arco-íris. Ele escreveu: \"*Considerando que esse arco-íris aparece não apenas no céu, mas também no ar perto de nós, sempre que haja gotas de água iluminadas pelo sol, como podemos ver em certas fontes, eu imediatamente entendi que isso acontece devido apenas ao caminho que os raios de luz traçam nessas gotas e atingem nossos olhos. Ainda mais, sabendo que as gotas são redondas, como fora anteriormente provado e, mesmo que sejam grandes ou pequenas, a aparência do arco-íris não muda de forma nenhuma, tive a ideia de considerar uma bem grande, para que pudesse examinar melhor...*\"\n\nEle então apresentou a figura onde estão representadas as trajetórias para os arco-íris primário e secundário. Determinar o ângulo entre o raio incidente na gota, AB, e o incidente no olho do observador, DE, no caso do arco-íris primário, em termos do ângulo de incidência, e do índice de refração da água $n_a$. Considere o índice de refração do ar $n=1$.\n\n{{fig}}",
+  "gab": null
+ }
+]

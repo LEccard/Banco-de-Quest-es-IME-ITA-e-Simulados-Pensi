@@ -1,0 +1,585 @@
+[
+ {
+  "id": "ita09-f01",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Sabe-se que o momento angular de uma massa pontual é dado pelo produto vetorial do vetor posição dessa massa pelo seu momento linear. Então, em termos das dimensões de comprimento ($L$), de massa ($M$), e de tempo ($T$), um momento angular qualquer tem sua dimensão dada por",
+  "alts": [
+   "$L^0MT^{-1}$.",
+   "$LM^0T^{-1}$.",
+   "$LMT^{-1}$.",
+   "$L^2MT^{-1}$.",
+   "$L^2MT^{-2}$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita09-f02",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ita-2009/ita09-f02.png",
+  "st": "Uma partícula carregada negativamente está se movendo na direção $+x$ quando entra em um campo elétrico uniforme atuando nessa mesma direção e sentido. Considerando que sua posição em $t=0\\ \\mathrm s$ é $x=0\\ \\mathrm m$, qual gráfico representa melhor a posição da partícula como função do tempo durante o primeiro segundo?\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita09-f03",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um barco leva 10 horas para subir e 4 horas para descer um mesmo trecho do rio Amazonas, mantendo constante o módulo de sua velocidade em relação à água. Quanto tempo o barco leva para descer esse trecho com os motores desligados?",
+  "alts": [
+   "14 horas e 30 minutos",
+   "13 horas e 20 minutos",
+   "7 horas e 20 minutos",
+   "10 horas",
+   "Não é possível resolver porque não foi dada a distância percorrida pelo barco."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita09-f04",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": "figuras/ita-2009/ita09-f04.png",
+  "st": "Na figura, um ciclista percorre o trecho $AB$ com velocidade escalar média de $22{,}5\\ \\mathrm{km/h}$ e, em seguida, o trecho $BC$ de $3{,}00\\ \\mathrm{km}$ de extensão. No retorno, ao passar em $B$, verifica ser de $20{,}0\\ \\mathrm{km/h}$ sua velocidade escalar média no percurso então percorrido, $ABCB$. Finalmente, ele chega em $A$ perfazendo todo o percurso de ida e volta em $1{,}00\\ \\mathrm h$, com velocidade escalar média de $24{,}0\\ \\mathrm{km/h}$. Assinale o módulo $v$ do vetor velocidade média referente ao percurso $ABCB$.\n\n{{fig}}",
+  "alts": [
+   "$v=12{,}0\\ \\mathrm{km/h}$",
+   "$v=12{,}00\\ \\mathrm{km/h}$",
+   "$v=20{,}0\\ \\mathrm{km/h}$",
+   "$v=20{,}00\\ \\mathrm{km/h}$",
+   "$v=36{,}0\\ \\mathrm{km/h}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita09-f05",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ita-2009/ita09-f05.png",
+  "st": "A partir do repouso, um carrinho de montanha russa desliza de uma altura $H=20\\sqrt3\\ \\mathrm m$ sobre uma rampa de $60^\\circ$ de inclinação e corre $20\\ \\mathrm m$ num trecho horizontal antes de chegar em um *loop* circular, de pista sem atrito. Sabendo que o coeficiente de atrito da rampa e do plano horizontal é $1/2$, assinale o valor do raio máximo que pode ter esse *loop* para que o carrinho faça todo o percurso sem perder o contato com a sua pista.\n\n{{fig}}",
+  "alts": [
+   "$R=8\\sqrt3\\ \\mathrm m$",
+   "$R=4(\\sqrt3-1)\\ \\mathrm m$",
+   "$R=8(\\sqrt3-1)\\ \\mathrm m$",
+   "$R=4(2\\sqrt3-1)\\ \\mathrm m$",
+   "$R=40(\\sqrt3-1)/3\\ \\mathrm m$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita09-f06",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Gravitação Universal|Força no interior do planeta",
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": null,
+  "st": "Desde os idos de 1930, observações astronômicas indicam a existência da chamada matéria escura. Tal matéria não emite luz, mas a sua presença é inferida pela influência gravitacional que ela exerce sobre o movimento de estrelas no interior de galáxias. Suponha que, numa galáxia, possa ser removida sua matéria escura de massa específica $\\rho>0$, que se encontra uniformemente distribuída. Suponha também que no centro dessa galáxia haja um buraco negro de massa $M$, em volta do qual uma estrela de massa $m$ descreve uma órbita circular. Considerando órbitas de mesmo raio na presença e na ausência de matéria escura, a respeito da força gravitacional resultante $\\vec F$ exercida sobre a estrela e seu efeito sobre o movimento desta, pode-se afirmar que",
+  "alts": [
+   "$\\vec F$ é atrativa e a velocidade orbital de $m$ não se altera na presença da matéria escura.",
+   "$\\vec F$ é atrativa e a velocidade orbital de $m$ é menor na presença da matéria escura.",
+   "$\\vec F$ é atrativa e a velocidade orbital de $m$ é maior na presença da matéria escura.",
+   "$\\vec F$ é repulsiva e a velocidade orbital de $m$ é maior na presença da matéria escura.",
+   "$\\vec F$ é repulsiva e a velocidade orbital de $m$ é menor na presença da matéria escura."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita09-f07",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ita-2009/ita09-f07.png",
+  "st": "Diagramas causais servem para representar relações qualitativas de causa e efeito entre duas grandezas de um sistema. Na sua construção, utilizamos figuras como $r\\xrightarrow{\\;+\\;}s$ para indicar que o aumento da grandeza $r$ implica aumento da grandeza $s$ e $r\\xrightarrow{\\;-\\;}s$ para indicar que o aumento da grandeza $r$ implica diminuição da grandeza $s$. Sendo $a$ a aceleração, $v$ a velocidade e $x$ a posição, qual dos diagramas abaixo melhor representa o modelamento do oscilador harmônico?\n\n{{fig}}",
+  "alts": [
+   "diagrama (A) da figura",
+   "diagrama (B) da figura",
+   "diagrama (C) da figura",
+   "diagrama (D) da figura",
+   "diagrama (E) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita09-f08",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ita-2009/ita09-f08.png",
+  "st": "Uma balsa tem o formato de um prisma reto de comprimento $L$ e seção transversal como vista na figura. Quando sem carga, ela submerge parcialmente até a uma profundidade $h_0$. Sendo $\\rho$ a massa específica da água e $g$ a aceleração da gravidade, e supondo seja mantido o equilíbrio hidrostático, assinale a carga $P$ que a balsa suporta quando submersa a uma profundidade $h_1$.\n\n{{fig}}",
+  "alts": [
+   "$P=\\rho gL(h_1^2-h_0^2)\\,\\mathrm{sen}\\,\\theta$",
+   "$P=\\rho gL(h_1^2-h_0^2)\\tan\\theta$",
+   "$P=\\rho gL(h_1^2-h_0^2)\\,\\mathrm{sen}\\,\\theta/2$",
+   "$P=\\rho gL(h_1^2-h_0^2)\\tan\\theta/2$",
+   "$P=\\rho gL(h_1^2-h_0^2)2\\tan\\theta/2$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita09-f09",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Considere hipoteticamente duas bolas lançadas de um mesmo lugar ao mesmo tempo: a bola 1, com velocidade para cima de $30\\ \\mathrm{m/s}$, e a bola 2, com velocidade de $50\\ \\mathrm{m/s}$ formando um ângulo de $30^\\circ$ com a horizontal. Considerando $g=10\\ \\mathrm{m/s^2}$, assinale a distância entre as bolas no instante em que a primeira alcança sua máxima altura.",
+  "alts": [
+   "$d=\\sqrt{6250}\\ \\mathrm m$",
+   "$d=\\sqrt{7217}\\ \\mathrm m$",
+   "$d=\\sqrt{17100}\\ \\mathrm m$",
+   "$d=\\sqrt{19375}\\ \\mathrm m$",
+   "$d=\\sqrt{26875}\\ \\mathrm m$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita09-f10",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "Considere uma bola de basquete de $600\\ \\mathrm g$ a $5\\ \\mathrm m$ de altura e, logo acima dela, uma de tênis de $60\\ \\mathrm g$. A seguir, num dado instante, ambas as bolas são deixadas cair. Supondo choques perfeitamente elásticos e ausência de eventuais resistências, e considerando $g=10\\ \\mathrm{m/s^2}$, assinale o valor que mais se aproxima da altura máxima alcançada pela bola de tênis em sua ascensão após o choque.",
+  "alts": [
+   "$5\\ \\mathrm m$",
+   "$10\\ \\mathrm m$",
+   "$15\\ \\mathrm m$",
+   "$25\\ \\mathrm m$",
+   "$35\\ \\mathrm m$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita09-f11",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um espelho esférico convexo reflete uma imagem equivalente a $3/4$ da altura de um objeto dele situado a uma distância $p_1$. Então, para que essa imagem seja refletida com apenas $1/4$ da sua altura, o objeto deverá se situar a uma distância $p_2$ do espelho, dada por",
+  "alts": [
+   "$p_2=9p_1$.",
+   "$p_2=9p_1/4$.",
+   "$p_2=9p_1/7$.",
+   "$p_2=15p_1/7$.",
+   "$p_2=-15p_1/7$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita09-f12",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/ita-2009/ita09-f12.png",
+  "st": "Uma lâmina de vidro com índice de refração $n$ em forma de cunha é iluminada perpendicularmente por uma luz monocromática de comprimento de onda $\\lambda$. Os raios refletidos pela superfície superior e pela inferior apresentam uma série de franjas escuras com espaçamento $e$ entre elas, sendo que a $m$-ésima encontra-se a uma distância $x$ do vértice. Assinale o ângulo $\\theta$, em radianos, que as superfícies da cunha formam entre si.\n\n{{fig}}",
+  "alts": [
+   "$\\theta=\\lambda/2ne$",
+   "$\\theta=\\lambda/4ne$",
+   "$\\theta=(m+1)\\lambda/2nme$",
+   "$\\theta=(2m+1)\\lambda/4nme$",
+   "$\\theta=(2m-1)\\lambda/4nme$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita09-f13",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores"
+  ],
+  "fig": null,
+  "st": "Uma carga $q$ distribui-se uniformemente na superfície de uma esfera condutora, isolada, de raio $R$. Assinale a opção que apresenta a magnitude do campo elétrico e o potencial elétrico num ponto situado a uma distância $r=R/3$ do centro da esfera.",
+  "alts": [
+   "$E=0\\ \\mathrm{V/m}$ e $U=0\\ \\mathrm V$",
+   "$E=0\\ \\mathrm{V/m}$ e $U=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{q}{R}$",
+   "$E=0\\ \\mathrm{V/m}$ e $U=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{3q}{R}$",
+   "$E=0\\ \\mathrm{V/m}$ e $U=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{qr}{R^2}$",
+   "$E=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{rq}{R^3}$ e $U=0\\ \\mathrm V$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita09-f14",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ita-2009/ita09-f14.png",
+  "st": "Uma haste metálica com $5{,}0\\ \\mathrm{kg}$ de massa e resistência de $2{,}0\\ \\Omega$ desliza sem atrito sobre duas barras paralelas separadas de $1{,}0\\ \\mathrm m$, interligadas por um condutor de resistência nula e apoiadas em um plano de $30^\\circ$ com a horizontal, conforme a figura. Tudo encontra-se imerso num campo magnético $\\vec B$, perpendicular ao plano do movimento, e as barras de apoio têm resistência e atrito desprezíveis. Considerando que após deslizar durante um certo tempo a velocidade da haste permanece constante em $2{,}0\\ \\mathrm{m/s}$, assinale o valor do campo magnético.\n\n{{fig}}",
+  "alts": [
+   "$25{,}0\\ \\mathrm T$",
+   "$20{,}0\\ \\mathrm T$",
+   "$15{,}0\\ \\mathrm T$",
+   "$10{,}0\\ \\mathrm T$",
+   "$5{,}0\\ \\mathrm T$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ita09-f15",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Eletromagnetismo 2|Força entre Fios"
+  ],
+  "fig": "figuras/ita-2009/ita09-f15.png",
+  "st": "A figura representa o campo magnético de dois fios paralelos que conduzem correntes elétricas. A respeito da força magnética resultante no fio da esquerda, podemos afirmar que ela\n\n{{fig}}",
+  "alts": [
+   "atua para a direita e tem magnitude maior que a da força no fio da direita.",
+   "atua para a direita e tem magnitude igual à da força no fio da direita.",
+   "atua para a esquerda e tem magnitude maior que a da força no fio da direita.",
+   "atua para a esquerda e tem magnitude igual à da força no fio da direita.",
+   "atua para a esquerda e tem magnitude menor que a da força no fio da direita."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita09-f16",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": "figuras/ita-2009/ita09-f16.png",
+  "st": "Na figura, o circuito consiste de uma bateria de tensão $V$ conectada a um capacitor de placas paralelas, de área $S$ e distância $d$ entre si, dispondo de um dielétrico de permissividade elétrica $\\epsilon$ que preenche completamente o espaço entre elas. Assinale a magnitude da carga $q$ induzida sobre a superfície do dielétrico.\n\n{{fig}}",
+  "alts": [
+   "$q=\\epsilon Vd$",
+   "$q=\\epsilon SV/d$",
+   "$q=(\\epsilon-\\epsilon_0)Vd$",
+   "$q=(\\epsilon-\\epsilon_0)SV/d$",
+   "$q=(\\epsilon+\\epsilon_0)SV/d$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ita09-f17",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Ondas 2|Fenda Única"
+  ],
+  "fig": "figuras/ita-2009/ita09-f17.png",
+  "st": "Luz monocromática, com $500\\ \\mathrm{nm}$ de comprimento de onda, incide numa fenda retangular em uma placa, ocasionando a dada figura de difração sobre um anteparo a $10\\ \\mathrm{cm}$ de distância. Então, a largura da fenda é\n\n{{fig}}",
+  "alts": [
+   "$1{,}25\\ \\mu\\mathrm m$.",
+   "$2{,}50\\ \\mu\\mathrm m$.",
+   "$5{,}00\\ \\mu\\mathrm m$.",
+   "$12{,}50\\ \\mu\\mathrm m$.",
+   "$25{,}00\\ \\mu\\mathrm m$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita09-f18",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Cinemática escalar|Lançamento Vertical e Queda Livre",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": null,
+  "st": "Dentro de um elevador em queda livre num campo gravitacional $g$, uma bola é jogada para baixo com velocidade $v$ de uma altura $h$. Assinale o tempo previsto para a bola atingir o piso do elevador.",
+  "alts": [
+   "$t=v/g$",
+   "$t=h/v$",
+   "$t=\\sqrt{2h/g}$",
+   "$t=(\\sqrt{v^2+2gh}-v)/g$",
+   "$t=(\\sqrt{v^2-2gh}-v)/g$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ita09-f19",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "MHS|Massa Mola",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": null,
+  "st": "Um cubo de $81{,}0\\ \\mathrm{kg}$ e $1{,}00\\ \\mathrm m$ de lado flutua na água cuja massa específica é $\\rho=1000\\ \\mathrm{kg/m^3}$. O cubo é então calcado ligeiramente para baixo e, quando liberado, oscila em um movimento harmônico simples com uma certa frequência angular. Desprezando-se as forças de atrito e tomando $g=10\\ \\mathrm{m/s^2}$, essa frequência angular é igual a",
+  "alts": [
+   "$100/9\\ \\mathrm{rad/s}$.",
+   "$1000/81\\ \\mathrm{rad/s}$.",
+   "$1/9\\ \\mathrm{rad/s}$.",
+   "$9/100\\ \\mathrm{rad/s}$.",
+   "$81/1000\\ \\mathrm{rad/s}$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ita09-f20",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "Considere um pêndulo simples de comprimento $L$ e massa $m$ abandonado da horizontal. Então, para que não arrebente, o fio do pêndulo deve ter uma resistência à tração pelo menos igual a",
+  "alts": [
+   "$mg$.",
+   "$2mg$.",
+   "$3mg$.",
+   "$4mg$.",
+   "$5mg$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ita09-d21",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Física Quântica|Pressão de Radiação",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ita-2009/ita09-d21.png",
+  "st": "Um feixe de laser com energia $E$ incide sobre um espelho de massa $m$ dependurado por um fio. Sabendo que o momentum do feixe de luz laser é $E/c$, em que $c$ é a velocidade da luz, calcule a que altura $h$ o espelho subirá.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d22",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ita-2009/ita09-d22.png",
+  "st": "Chapas retangulares rígidas, iguais e homogêneas, são sobrepostas e deslocadas entre si, formando um conjunto que se apoia parcialmente na borda de uma calçada. A figura ilustra esse conjunto com $n$ chapas, bem como a distância $D$ alcançada pela sua parte suspensa. Desenvolva uma fórmula geral da máxima distância $D$ possível de modo que o conjunto ainda se mantenha em equilíbrio. A seguir, calcule essa distância $D$ em função do comprimento $L$ de cada chapa, para $n=6$ unidades.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d23",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "Em 1998, a hidrelétrica de Itaipu forneceu aproximadamente $87600\\ \\mathrm{GWh}$ de energia elétrica. Imagine então um painel fotovoltaico gigante que possa converter em energia elétrica, com rendimento de 20%, a energia solar incidente na superfície da Terra, aqui considerada com valor médio diurno (24 h) aproximado de $170\\ \\mathrm{W/m^2}$. Calcule:\n\na) a área horizontal (em $\\mathrm{km^2}$) ocupada pelos coletores solares para que o painel possa gerar, durante um ano, energia equivalente àquela de Itaipu, e,\n\nb) o percentual médio com que a usina operou em 1998 em relação à sua potência instalada de $14000\\ \\mathrm{MW}$.",
+  "gab": null
+ },
+ {
+  "id": "ita09-d24",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "Num filme de ficção, um foguete de massa $m$ segue uma estação espacial, dela aproximando-se com aceleração relativa $a$. Para reduzir o impacto do acoplamento, na estação existe uma mola de comprimento $L$ e constante $k$. Calcule a deformação máxima sofrida pela mola durante o acoplamento sabendo-se que o foguete alcançou a mesma velocidade da estação quando dela se aproximou de uma certa distância $d>L$, por hipótese em sua mesma órbita.",
+  "gab": null
+ },
+ {
+  "id": "ita09-d25",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": "figuras/ita-2009/ita09-d25.png",
+  "st": "Lua e Sol são os principais responsáveis pelas forças de maré. Estas são produzidas devido às diferenças na aceleração gravitacional sofrida por massas distribuídas na Terra em razão das respectivas diferenças de suas distâncias em relação a esses astros. A figura mostra duas massas iguais, $m_1=m_2=m$, dispostas sobre a superfície da Terra em posições diametralmente opostas e alinhadas em relação à Lua, bem como uma massa $m_0=m$ situada no centro da Terra. Considere $G$ a constante de gravitação universal, $M$ a massa da Lua, $r$ o raio da Terra e $R$ a distância entre os centros da Terra e da Lua. Considere, também, $f_{0z}$, $f_{1z}$ e $f_{2z}$ as forças produzidas pela Lua respectivamente sobre as massas $m_0$, $m_1$ e $m_2$. Determine as diferenças $(f_{1z}-f_{0z})$ e $(f_{2z}-f_{0z})$ sabendo que deverá usar a aproximação $\\frac{1}{(1+x)^\\alpha}=1-\\alpha x$, quando $x\\ll1$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d26",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Termodinâmica|Transformações no PxV",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ita-2009/ita09-d26.png",
+  "st": "Para ilustrar os princípios de Arquimedes e de Pascal, Descartes emborcou na água um tubo de ensaio de massa $m$, comprimento $L$ e área da seção transversal $A$. Sendo $g$ a aceleração da gravidade, $\\rho$ a massa específica da água, e desprezando variações de temperatura no processo, calcule:\n\na) o comprimento da coluna de ar no tubo, estando o tanque aberto sob pressão atmosférica $P_a$, e\n\nb) o comprimento da coluna de ar no tubo, de modo que a pressão no interior do tanque fechado possibilite uma posição de equilíbrio em que o topo do tubo se situe no nível da água (ver figura).\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d27",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ita-2009/ita09-d27.png",
+  "st": "Três processos compõem o ciclo termodinâmico ABCA mostrado no diagrama $P\\times V$ da figura. O processo AB ocorre a temperatura constante. O processo BC ocorre a volume constante com decréscimo de $40\\ \\mathrm J$ de energia interna e, no processo CA, adiabático, um trabalho de $40\\ \\mathrm J$ é efetuado sobre o sistema. Sabendo-se também que em um ciclo completo o trabalho total realizado pelo sistema é de $30\\ \\mathrm J$, calcule a quantidade de calor trocado durante o processo AB.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d28",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ita-2009/ita09-d28.png",
+  "st": "Três esferas condutoras, de raio $a$ e carga $Q$, ocupam os vértices de um triângulo equilátero de lado $b\\gg a$, conforme mostra a figura (1). Considere as figuras (2), (3) e (4), em que, respectivamente, cada uma das esferas se liga e desliga da Terra, uma de cada vez. Determine, nas situações (2), (3) e (4), a carga das esferas $Q_1$, $Q_2$ e $Q_3$, respectivamente, em função de $a$, $b$ e $Q$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d29",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Solenoide"
+  ],
+  "fig": "figuras/ita-2009/ita09-d29.png",
+  "st": "Um longo solenoide de comprimento $L$, raio $a$ e com $n$ espiras por unidade de comprimento, possui ao seu redor um anel de resistência $R$. O solenoide está ligado a uma fonte de corrente $I$, de acordo com a figura. Se a fonte variar conforme mostra o gráfico, calcule a expressão da corrente que flui pelo anel durante esse mesmo intervalo de tempo e apresente esse resultado em um novo gráfico.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ita09-d30",
+  "prova": "ITA",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ita-2009/ita09-d30.png",
+  "st": "Considere um circuito constituído por um gerador de tensão $E=122{,}4\\ \\mathrm V$, pelo qual passa uma corrente $I=12\\ \\mathrm A$, ligado a uma linha de transmissão com condutores de resistência $r=0{,}1\\ \\Omega$. Nessa linha encontram-se um motor e uma carga de 5 lâmpadas idênticas, cada qual com resistência $R=99\\ \\Omega$, ligadas em paralelo, de acordo com a figura. Determinar a potência absorvida pelo motor, $P_M$, pelas lâmpadas, $P_L$, e a dissipada na rede, $P_r$.\n\n{{fig}}",
+  "gab": null
+ }
+]
