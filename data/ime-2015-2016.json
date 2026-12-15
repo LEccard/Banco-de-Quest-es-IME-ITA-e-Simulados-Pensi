@@ -1,0 +1,486 @@
+[
+ {
+  "id": "ime16-f16",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Atrito",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ime-2016/ime16-f16.png",
+  "st": "{{fig}}\n\nUm corpo de carga positiva, inicialmente em repouso sobre uma rampa plana isolante com atrito, está apoiado em uma mola, comprimindo-a. Após ser liberado, o corpo entra em movimento e atravessa uma região do espaço com diferença de potencial $V$, sendo acelerado. Para que o corpo chegue ao final da rampa com velocidade nula, a distância $d$ indicada na figura é\n\n**Dados:**\n\n- deformação inicial da mola comprimida: $x$;\n- massa do corpo: $m$;\n- carga do corpo: $+Q$;\n- aceleração da gravidade: $g$;\n- coeficiente de atrito dinâmico entre o corpo e a rampa: $\\mu$;\n- ângulo de inclinação da rampa: $\\theta$;\n- constante elástica da mola: $K$.\n\n**Considerações:**\n\n- despreze os efeitos de borda;\n- a carga do corpo permanece constante ao longo da trajetória.",
+  "alts": [
+   "$\\dfrac{Kx^2+2QV}{2(1+\\mu)mg\\,\\mathrm{sen}(\\theta)}$",
+   "$\\dfrac{Kx^2+QV}{2(1+\\mu)mg\\,\\mathrm{sen}(\\theta)}$",
+   "$\\dfrac{\\dfrac{Kx^2}{2}+QV}{2(1+\\mu)mg\\cos(\\theta)}$",
+   "$\\dfrac{Kx^2-2QV}{2mg(\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta))}$",
+   "$\\dfrac{Kx^2+2QV}{2mg(\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta))}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime16-f17",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2016/ime16-f17.png",
+  "st": "{{fig}}\n\nUma partícula de massa $m$ e carga $+Q$ encontra-se confinada no plano $XY$ entre duas lâminas infinitas de vidro, movimentando-se sem atrito com vetor velocidade $(v,0,0)$ no instante $t=0$, quando um dispositivo externo passa a gerar um campo magnético dependente do tempo, cujo vetor é $(f(t),f(t),B)$, onde $B$ é uma constante. Pode-se afirmar que a força normal exercida sobre as lâminas é nula quando $t$ é\n\n**Consideração:**\n\n- desconsidere o efeito gravitacional.",
+  "alts": [
+   "$\\left(\\dfrac{m}{QB}\\right)\\dfrac{\\pi}{8}$",
+   "$\\left(\\dfrac{m}{QB}\\right)\\dfrac{\\pi}{4}$",
+   "$\\left(\\dfrac{m}{QB}\\right)\\dfrac{\\pi}{2}$",
+   "$\\left(\\dfrac{m}{QB}\\right)\\pi$",
+   "$2\\left(\\dfrac{m}{QB}\\right)\\pi$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime16-f18",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Treliças|Estrutura"
+  ],
+  "fig": "figuras/ime-2016/ime16-f18.png",
+  "st": "{{fig}}\n\nA figura acima, cujas cotas estão em metros, exibe uma estrutura em equilíbrio formada por três barras rotuladas $AB$, $BC$ e $CD$. Nos pontos $B$ e $C$ existem cargas concentradas verticais. A maior força de tração que ocorre em uma barra, em kN, e a altura $h$, em metros, da estrutura são\n\n**Consideração:**\n\n- as barras são rígidas, homogêneas, inextensíveis e de pesos desprezíveis.",
+  "alts": [
+   "50,0 e 2,50",
+   "31,6 e 1,67",
+   "58,3 e 3,33",
+   "50,0 e 1,67",
+   "58,3 e 2,50"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime16-f19",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Ondas 2|Fenda Dupla",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": null,
+  "st": "Uma fonte sonora está situada no ponto de coordenadas $x=0\\ \\mathrm m$ e $y=0\\ \\mathrm m$ e outra no ponto de coordenadas $x=0\\ \\mathrm m$ e $y=4\\ \\mathrm m$. As ondas produzidas pelas duas fontes têm a mesma frequência e estão em fase. Um observador situado no ponto de coordenadas $x=3\\ \\mathrm m$ e $y=0\\ \\mathrm m$ nota que a intensidade do som diminui quando ele se move paralelamente ao eixo $y$ no sentido positivo ou no sentido negativo. Se a velocidade do som no local é $340\\ \\mathrm{m/s}$, a menor frequência das fontes, em Hz, que pode explicar essa observação é",
+  "alts": [
+   "85",
+   "170",
+   "340",
+   "680",
+   "1360"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime16-f20",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2016/ime16-f20.png",
+  "st": "{{fig}}\n\nNa Figura 1, o corpo A, constituído de gelo, possui massa $m$ e é solto em uma rampa a uma altura $h$. Enquanto desliza pela rampa, ele derrete e alcança o plano horizontal com metade da energia mecânica e metade da massa iniciais. Após atingir o plano horizontal, o corpo A se choca, no instante $4T$, com o corpo B, de massa $m$, que foi retirado do repouso através da aplicação da força $f(t)$, cujo gráfico é exibido na Figura 2.\n\nPara que os corpos parem no momento do choque, $F$ deve ser dado por\n\n**Dado:** aceleração da gravidade: $g$.\n\n**Observações:**\n\n- o choque entre os corpos é perfeitamente inelástico;\n- o corpo não perde massa ao longo de seu movimento no plano horizontal.",
+  "alts": [
+   "$\\dfrac{m\\sqrt{2gh}}{8T}$",
+   "$\\dfrac{m\\sqrt{2gh}}{6T}$",
+   "$\\dfrac{m\\sqrt{2gh}}{4T}$",
+   "$\\dfrac{m\\sqrt{2gh}}{3T}$",
+   "$\\dfrac{m\\sqrt{2gh}}{2T}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime16-f21",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Hidrostática|Tubo em U",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/ime-2016/ime16-f21.png",
+  "st": "{{fig}}\n\nConsiderando o esquema acima, um pesquisador faz três afirmações que se encontram listadas a seguir:\n\n**Afirmação I.** Se a diferença de pressão entre os dois reservatórios ($P_A-P_B$) for equivalente a $20\\ \\mathrm{mm}$ de coluna de água, a variação de massa específica entre os dois fluidos ($\\rho_1-\\rho_2$) é igual a $0{,}2\\ \\mathrm{kg/L}$.\n\n**Afirmação II.** Se o Fluido 1 for água e se a diferença de pressão ($P_A-P_B$) for de $0{,}3\\ \\mathrm{kPa}$, a massa específica do Fluido 2 é igual a $0{,}7\\ \\mathrm{kg/L}$.\n\n**Afirmação III.** Caso o Fluido 1 tenha massa específica igual à metade da massa específica da água, o Fluido 3 (que substitui o Fluido 2 da configuração original) deve ser mais denso do que a água para que a diferença de pressão entre os reservatórios seja a mesma da afirmação I.\n\nEstá(ão) correta(s) a(s) afirmação(ões)\n\n**Dados:**\n\n- massa específica da água: $1\\ \\mathrm{kg/L}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- Para as afirmações I e II: $L_1=0{,}30\\ \\mathrm m$ e $L_2=0{,}40\\ \\mathrm m$;\n- Para a afirmação III apenas: $L_1=0{,}60\\ \\mathrm m$ e $L_2=0{,}80\\ \\mathrm m$.\n\n**Consideração:**\n\n- os fluidos são imiscíveis.",
+  "alts": [
+   "I apenas.",
+   "II apenas.",
+   "III apenas.",
+   "I e II apenas.",
+   "I, II e III."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime16-f22",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": "figuras/ime-2016/ime16-f22.png",
+  "st": "{{fig}}\n\nUm corpo rígido e homogêneo apresenta seção reta com dimensões representadas na figura acima. Considere que uma força horizontal $F$, paralela ao eixo $x$, é aplicada sobre o corpo a uma distância de 1,5 u.c. do solo e que o corpo desliza sem atrito pelo solo plano horizontal. Para que as duas reações do solo sobre a base do corpo sejam iguais, a distância $y$, em u.c., deverá ser\n\n**Consideração:**\n\n- u.c. – unidade de comprimento.",
+  "alts": [
+   "$\\cos(\\pi/3)$",
+   "$\\mathrm{sen}(\\pi/3)$",
+   "$2\\cos(\\pi/3)$",
+   "$2\\,\\mathrm{sen}(\\pi/3)$",
+   "$3\\cos(\\pi/3)$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime16-f23",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2016/ime16-f23.png",
+  "st": "{{fig}}\n\nA figura acima apresenta o esquema de ligação de um instrumento usado para medir a potência fornecida a uma carga. Sabe-se que a leitura de potência do instrumento em regime permanente é $P_{\\text{instrumento}}=C\\cdot I_p\\cdot I_c$ e que o erro relativo é $\\varepsilon=\\dfrac{P_{\\text{instrumento}}-P_{\\text{real}}}{P_{\\text{real}}}$. Diante do exposto, o valor da resistência $R_p$ do instrumento deve ser igual a\n\n**Dados:**\n\n- potência medida na resistência $R$ empregando-se o instrumento: $P_{\\text{instrumento}}$;\n- potência real dissipada na resistência $R$: $P_{\\text{real}}$;\n- constante do instrumento: $C$;\n- tensão de alimentação do circuito: $V$;\n- corrente da bobina de potencial ($B_p$): $I_p$;\n- corrente da bobina de corrente ($B_c$): $I_c$.\n\n**Considerações:**\n\n- $R\\ll R_p$; e\n- $R\\gg R_c$.",
+  "alts": [
+   "$\\dfrac{C}{\\varepsilon}$",
+   "$\\dfrac{2C}{\\varepsilon}$",
+   "$\\dfrac{C}{1+\\varepsilon}$",
+   "$\\dfrac{C}{1-\\varepsilon}$",
+   "$\\dfrac{C}{2(1+\\varepsilon)}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime16-f24",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ime-2016/ime16-f24.png",
+  "st": "{{fig}}\n\nUm circuito é composto por capacitores de mesmo valor $C$ e organizado em três malhas infinitas. A capacitância equivalente vista pelos terminais A e B é",
+  "alts": [
+   "$(3^{1/2}+7)\\dfrac C6$",
+   "$(3^{1/2}+1)\\dfrac C3$",
+   "$(3^{1/2}+1)\\dfrac C6$",
+   "$(3^{1/2}+5)\\dfrac C2$",
+   "$(3^{1/2}+1)\\dfrac C2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime16-f25",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2016/ime16-f25.png",
+  "st": "{{fig}}\n\nUma corda de comprimento $L$ e densidade linear constante gira em um plano em torno da extremidade fixa no ponto A a uma velocidade angular constante igual a $\\omega$. Um pulso ondulatório é gerado a partir de uma das extremidades. A velocidade $v$ do pulso, no referencial da corda, a uma distância $r$ da extremidade fixa é dada por",
+  "alts": [
+   "$\\omega\\dfrac{L-r}{\\sqrt2}$",
+   "$\\omega\\sqrt{\\dfrac{L(L-r)}{2}}$",
+   "$\\dfrac{\\omega}{\\sqrt2L}(L^2-r^2)$",
+   "$\\omega\\sqrt{\\dfrac{L^2-r^2}{2}}$",
+   "$\\dfrac{\\omega L}{\\sqrt2}\\sqrt{\\dfrac{L-r}{L+r}}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime16-f26",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": null,
+  "st": "Dois observadores em movimento acompanham o deslocamento de uma partícula no plano. O observador 1, considerando estar no centro de seu sistema de coordenadas, verifica que a partícula descreve um movimento dado pelas equações $x_1(t)=3\\cos(t)$ e $y_1(t)=4\\,\\mathrm{sen}(t)$, sendo $t$ a variável tempo. O observador 2, considerando estar no centro de seu sistema de coordenadas, equaciona o movimento da partícula como $x_2(t)=5\\cos(t)$ e $y_2(t)=5\\,\\mathrm{sen}(t)$. O observador 1 descreveria o movimento do observador 2 por meio da equação:\n\n**Observações:**\n\n- os eixos $x_1$ e $x_2$ são paralelos e possuem o mesmo sentido; e\n- os eixos $y_1$ e $y_2$ são paralelos e possuem o mesmo sentido.",
+  "alts": [
+   "$9x^2+16y^2=25$",
+   "$\\dfrac{x^2}{9}+\\dfrac{y^2}{16}=25$",
+   "$4x^2+y^2=1$",
+   "$\\dfrac{x^2}{4}+y^2=1$",
+   "$4x^2+y^2=4$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime16-f27",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Disjuntores e Fusíveis",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2016/ime16-f27.png",
+  "st": "{{fig}}\n\nUm circuito é alimentado por uma bateria através de uma chave temporizada $ch$ que após o seu fechamento, abrir-se-á depois de transcorrido um período de tempo igual a $T$. Esse circuito é formado por segmentos de condutores com a mesma seção, mesma resistividade e comprimentos indicados na figura. Também estão inseridos cinco fusíveis $f_1$ a $f_5$, que têm a função de manter a continuidade do fluxo de corrente e de manter os segmentos conectados. Sempre que um dos fusíveis queimar, o segmento imediatamente à esquerda vai girar no sentido horário, fechando o contato, através de um batente, após decorridos $T/4$. Sabe-se que cada fusível necessita de $T/4$ para se romper diante de uma corrente maior ou igual à corrente de ruptura. A partir do fechamento da chave temporizada $ch$ até a sua abertura, a energia consumida pelo circuito é igual a\n\n**Dados:**\n\n- correntes de ruptura para cada fusível a partir da direita: $f_1$: $0{,}9\\,I$; $f_2$: $1{,}1\\,I$; $f_3$: $1{,}5\\,I$; $f_4$: $1{,}8\\,I$; e $f_5$: $2{,}1\\,I$.\n- resistividade do segmento: $\\rho$;\n- seção do fio: $S$;\n- diferença de potencial da bateria: $U$.\n\n**Observações:**\n\n- $I$ corresponde a corrente elétrica com todos os fusíveis ligados;\n- desconsidere a resistência dos fusíveis, da chave, dos fios e dos engates que conectam a fonte ao circuito.",
+  "alts": [
+   "$\\left(\\dfrac1{24}+\\dfrac1{20}\\right)\\dfrac{U^2ST}{\\rho L}$",
+   "$\\left(\\dfrac1{34}+\\dfrac1{24}\\right)\\dfrac{U^2ST}{\\rho L}$",
+   "$\\left(\\dfrac1{42}+\\dfrac1{34}\\right)\\dfrac{U^2ST}{\\rho L}$",
+   "$\\left(\\dfrac1{62}+\\dfrac1{44}\\right)\\dfrac{U^2ST}{\\rho L}$",
+   "$\\left(\\dfrac1{62}+\\dfrac1{22}\\right)\\dfrac{U^2ST}{\\rho L}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime16-f28",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2016/ime16-f28.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um desenho esquemático de um projetor de imagens, onde A é um espelho e B e C são lentes. Com relação aos elementos do aparelho e à imagem formada, pode-se afirmar que",
+  "alts": [
+   "o espelho convexo A, colocado atrás da lâmpada, tem por finalidade aumentar a intensidade da luz que incide no objeto (filme).",
+   "o filamento da lâmpada deve situar-se no plano focal do espelho A, para que sua imagem real se forme nesse mesmo plano.",
+   "a imagem projetada na tela é virtual, invertida e maior.",
+   "a lente delgada C é convergente de borda delgada, possuindo índice de refração menor que o meio.",
+   "as lentes plano-convexas B poderiam ser substituídas por lentes de Fresnel, menos espessas, mais leves, proporcionando menor perda da energia luminosa."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime16-f29",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Refração, Dioptros e Prismas|Prismas"
+  ],
+  "fig": "figuras/ime-2016/ime16-f29.png",
+  "st": "{{fig}}\n\nUm raio luminoso atravessa um prisma de vidro de índice de refração $n$, imerso em água, com índice de refração $n_{\\text{água}}$. Sabendo que tanto o ângulo $\\alpha$ como o ângulo de incidência são pequenos, a razão entre o desvio angular $\\Delta$ e o $\\alpha$ será",
+  "alts": [
+   "$\\dfrac{n}{n_{\\text{água}}}-1$",
+   "$\\dfrac{n}{n_{\\text{água}}}+1$",
+   "$\\dfrac{n}{n_{\\text{água}}}-\\dfrac12$",
+   "$\\dfrac{n}{n_{\\text{água}}}+\\dfrac12$",
+   "$\\dfrac{n_{\\text{água}}}{n}-1$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime16-f30",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ime-2016/ime16-f30.png",
+  "st": "{{fig}}\n\nUm êmbolo está conectado a uma haste, a qual está fixada a uma parede. A haste é aquecida, recebendo uma energia de $400\\ \\mathrm J$. A haste se dilata, movimentando o êmbolo que comprime um gás ideal, confinado no reservatório, representado na figura. O gás é comprimido isotermicamente.\n\nDiante do exposto, o valor da expressão $\\dfrac{P_f-P_i}{P_f}$ é\n\n**Dados:**\n\n- pressão final do gás: $P_f$;\n- pressão inicial do gás: $P_i$;\n- capacidade térmica da haste: $4\\ \\mathrm{J/K}$;\n- coeficiente de dilatação térmica linear da haste: $0{,}000001\\ \\mathrm K^{-1}$.",
+  "alts": [
+   "0,01",
+   "0,001",
+   "0,0001",
+   "0,00001",
+   "0,000001"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime16-d01",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Um copo está sobre uma mesa com a boca voltada para cima. Um explosivo no estado sólido preenche completamente o copo, estando todo o sistema a $300\\ \\mathrm K$. O copo e o explosivo são aquecidos. Nesse processo, o explosivo passa ao estado líquido, transbordando para fora do copo. Sabendo que a temperatura final do sistema é $400\\ \\mathrm K$, determine:\n\na) a temperatura de fusão do explosivo;\n\nb) o calor total fornecido ao explosivo.\n\n**Dados:**\n\n- volume transbordado do explosivo líquido: $10^{-6}\\ \\mathrm{m^3}$;\n- coeficiente de dilatação volumétrica do explosivo no estado líquido: $10^{-4}\\ \\mathrm K^{-1}$;\n- coeficiente de dilatação volumétrica do material do copo: $4\\times10^{-5}\\ \\mathrm K^{-1}$;\n- volume inicial do interior do copo: $10^{-3}\\ \\mathrm{m^3}$;\n- massa do explosivo: $1{,}6\\ \\mathrm{kg}$;\n- calor específico do explosivo no estado sólido: $10^3\\ \\mathrm{J\\cdot kg^{-1}\\cdot K^{-1}}$;\n- calor específico do explosivo no estado líquido: $10^3\\ \\mathrm{J\\cdot kg^{-1}\\cdot K^{-1}}$; e\n- calor latente de fusão do explosivo: $10^5\\ \\mathrm{J\\cdot kg^{-1}}$.\n\n**Consideração:**\n\n- o coeficiente de dilatação volumétrica do explosivo no estado sólido é muito menor que o coeficiente de dilatação volumétrica do material do copo.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d02",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": null,
+  "st": "Os pulsos emitidos verticalmente por uma fonte sonora situada no fundo de uma piscina de profundidade $d$ são refletidos pela face inferior de um cubo de madeira de aresta $a$ que boia na água da piscina, acima da fonte sonora. Um sensor situado na mesma posição da fonte capta as reflexões dos pulsos emitidos pela fonte sonora. Se o intervalo de tempo entre a emissão e captação de um pulso é $\\Delta t$, determine a massa específica da madeira.\n\n**Dados:**\n\n- velocidade do som na água: $v_s=1500\\ \\mathrm{m/s}$;\n- massa específica da água: $\\rho_a=10^3\\ \\mathrm{kg/m^3}$;\n- profundidade da piscina: $d=3{,}1\\ \\mathrm m$;\n- aresta do cubo: $a=0{,}2\\ \\mathrm m$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- $\\Delta t=4\\ \\mathrm{ms}$.\n\n**Consideração:**\n\n- o cubo boia com sua base paralela à superfície da água da piscina.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d03",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2016/ime16-d03.png",
+  "st": "{{fig}}\n\nUma mola presa ao corpo A está distendida. Um fio passa por uma roldana e tem suas extremidades presas ao corpo A e ao corpo B, que realiza um movimento circular uniforme horizontal com raio $R$ e velocidade angular $\\omega$. O corpo A encontra-se sobre uma mesa com coeficiente de atrito estático $\\mu$ e na iminência do movimento no sentido de reduzir a deformação da mola. Determine o valor da deformação da mola.\n\n**Dados:**\n\n- massa do corpo A: $m_A$;\n- massa do corpo B: $m_B$;\n- constante elástica da mola: $k$;\n- aceleração da gravidade: $g$.\n\n**Consideração:**\n\n- A massa $m_A$ é suficiente para garantir que o corpo A permaneça no plano horizontal da mesa.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d04",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/ime-2016/ime16-d04.png",
+  "st": "{{fig}}\n\nUm canhão movimenta-se com velocidade constante ao longo do eixo $Y$ de um sistema de coordenadas e dispara continuamente um feixe de elétrons com vetor velocidade inicial constante e paralelo ao eixo $X$. Ao deixar o canhão, o feixe de elétrons passa a sofrer exclusivamente a ação do campo elétrico indicado nas duas situações das figuras.\n\na) Na situação 1, sabendo que, em $t=0$, o canhão está em $y=y_0$, determine a equação da curva de $y$ em função de $x$ e $t$ do feixe de elétrons que é observada momentaneamente no instante $t$, resultante do disparo contínuo de elétrons.\n\nb) Na situação 1, determine a máxima coordenada $y$ da curva observada no instante $t$.\n\nc) Repita o item (a) para o campo elétrico em conformidade com a situação 2, determinando a equação da curva de $x$ em função de $y$ e $t$.\n\n**Dados:**\n\n- módulo do campo elétrico do plano $XY$: $E$;\n- massa do elétron: $m$;\n- carga do elétron: $-q$;\n- velocidade escalar do canhão e velocidade de saída do feixe: $v$.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d05",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Treliças|Treliça 3D"
+  ],
+  "fig": "figuras/ime-2016/ime16-d05.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma estrutura em equilíbrio, formada por nove barras AB, AC, AD, AE, BC, BE, CD, CE e DE conectadas por articulações e apoiadas nos pontos A, B e C. O apoio A impede as translações nas direções dos eixos $x$, $y$ e $z$, enquanto o apoio B impede as translações nas direções $x$ e $y$. No ponto C, há um cabo CF que só restringe a translação da estrutura na direção do eixo $y$. Todas as barras possuem material uniforme e homogêneo e peso desprezível. No ponto E há uma carga concentrada, paralela ao eixo $z$, de cima para baixo, de $60\\ \\mathrm{kN}$. Determine, em kN:\n\na) as componentes da reação do apoio B.\n\nb) as componentes da reação do apoio A.\n\nc) o módulo da força do cabo CF.\n\nd) os módulos das forças das barras BE, BC, AB e AC.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d06",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Geradores e Receptores|Thevenin",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2016/ime16-d06.png",
+  "st": "{{fig}}\n\nUm circuito elétrico tem uma resistência de $2\\ \\Omega$ ligada entre seus terminais A e B. Essa resistência é usada para aquecer o Corpo I durante 21 minutos, conforme apresentado na Figura 1. Após ser aquecido, o Corpo I é colocado em contato com o Corpo II e a temperatura se estabiliza em $50\\ {}^\\circ\\mathrm C$, conforme apresentado na figura 2.\n\nDetermine o valor da fonte de tensão $U$.\n\n**Dados:**\n\n- massa do Corpo I: $0{,}4\\ \\mathrm{kg}$;\n- massa do Corpo II: $1{,}0\\ \\mathrm{kg}$;\n- calor específico dos Corpos I e II: $0{,}075\\ \\mathrm{kcal/(kg\\,{}^\\circ C)}$;\n- temperatura inicial do Corpo I: $20\\ {}^\\circ\\mathrm C$;\n- temperatura inicial do Corpo II: $30\\ {}^\\circ\\mathrm C$.\n\n**Considerações:**\n\n- $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm J$;\n- não há perda de calor no sistema.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d07",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Polias",
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2016/ime16-d07.png",
+  "st": "{{fig}}\n\nSeis blocos idênticos, identificados conforme a figura, encontram-se interligados por um sistema de cordas e polias ideais, inicialmente em equilíbrio estático sob ação de uma força $F$, paralela ao plano de deslizamento do bloco II e sentido representado na figura. Considere que: o conjunto de polias de raios $r$ e $R$ são solidárias entre si; não existe deslizamento entre os cabos e as polias; e existe atrito entre os blocos I e II e entre os blocos II e IV com as suas respectivas superfícies de contato. Determine:\n\na) o menor valor do módulo da força $F$ para que o sistema permaneça em equilíbrio estático;\n\nb) o maior valor do módulo da força $F$ para que o sistema permaneça em equilíbrio estático quando a válvula for aberta e o líquido totalmente escoado;\n\nc) o maior valor do módulo da força $F$ para que não haja deslizamento entre os blocos I e II, admitindo que a válvula tenha sido aberta, o tanque esvaziado e a força $F$ aumentado de modo que o sistema tenha entrado em movimento.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- massa específica de cada bloco: $\\rho_B$;\n- volume de cada bloco: $V_B$;\n- massa específica do líquido: $\\rho_L$;\n- coeficiente de atrito entre os blocos I e II: $\\mu$;\n- coeficiente de atrito estático entre o bloco II e o solo: $1{,}5\\mu$;\n- coeficiente de atrito dinâmico entre o bloco II e o solo: $1{,}4\\mu$;\n- coeficiente de atrito estático entre o bloco IV e a superfície com líquido: $0{,}5\\mu$;\n- coeficiente de atrito estático entre o bloco IV e a superfície sem líquido: $0{,}85\\mu$;\n- coeficiente de atrito dinâmico entre o bloco IV e a superfície sem líquido: $0{,}75\\mu$;\n- ângulo entre a superfície de contato do bloco IV e a horizontal: $\\alpha$.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d08",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Ondas 2|Fenda Única"
+  ],
+  "fig": "figuras/ime-2016/ime16-d08.png",
+  "st": "{{fig}}\n\nUma fenda é iluminada com luz monocromática cujo comprimento de onda é igual a $510\\ \\mathrm{nm}$. Em um grande anteparo, capaz de refletir toda a luz que atravessa a fenda, são observados apenas cinco mínimos de intensidade de cada lado do máximo central. Sabendo que um dos mínimos encontra-se em $\\theta$, tal que $\\mathrm{sen}(\\theta)=\\dfrac34$ e $\\cos(\\theta)=\\dfrac{\\sqrt7}{4}$, determine a largura da fenda.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d09",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Transformadores"
+  ],
+  "fig": "figuras/ime-2016/ime16-d09.png",
+  "st": "{{fig}}\n\nO circuito magnético apresentado na Figura 1 é constituído pelas bobinas $B_1$ e $B_2$, formadas por 100 e 10 espiras, respectivamente, e por um material ferromagnético que possui a curva de magnetização apresentada na Figura 2. Considerando que seja aplicada no lado de $B_1$ a corrente $i_1(t)$ apresentada na Figura 3, desenhe:\n\na) o gráfico do fluxo magnético $\\phi(t)$ indicado na Figura 1;\n\nb) o gráfico da tensão induzida $e_2(t)$ indicada na Figura 1.\n\n**Consideração:**\n\n- todo o fluxo magnético criado fica confinado ao material ferromagnético.",
+  "gab": null
+ },
+ {
+  "id": "ime16-d10",
+  "prova": "IME",
+  "ano": "2016",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "MHS|Massa Mola",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/ime-2016/ime16-d10.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma fonte luminosa e uma lente convergente, presas a molas idênticas, de massas desprezíveis e relaxadas. A fonte e a lente são colocadas em contato, provocando a mesma elongação nas três molas. Em seguida são soltas e movimentam-se sem atrito.\n\nDo instante inicial até o instante em que a fonte e a lente se encontram novamente, determine o tempo total em que a imagem formada é virtual.\n\n**Dados:**\n\n- constante elástica das molas: $k=20\\ \\mathrm{g/s^2}$;\n- massa da fonte luminosa + suporte: $20\\ \\mathrm g$;\n- massa da lente: $10\\ \\mathrm g$;\n- elongação das molas no instante do contato: $10\\ \\mathrm{cm}$;\n- distância focal da lente: $26{,}25\\ \\mathrm{cm}$.",
+  "gab": null
+ }
+]

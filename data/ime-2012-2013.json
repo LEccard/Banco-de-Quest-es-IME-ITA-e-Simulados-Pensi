@@ -1,0 +1,477 @@
+[
+ {
+  "id": "ime13-f16",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "MHS|MHS Genérico"
+  ],
+  "fig": null,
+  "st": "Uma partícula de carga $q$ e massa $m$ está sujeita a dois campos elétricos ortogonais $E_x(t)$ e $E_y(t)$, dados pelas equações:\n\n$$E_x(t)=5\\,\\mathrm{sen}(2t)$$\n$$E_y(t)=12\\cos(2t)$$\n\nSabe-se que a trajetória da partícula constitui uma elipse. A velocidade escalar máxima atingida pela partícula é:",
+  "alts": [
+   "$\\dfrac52\\left|\\dfrac{q}{m}\\right|$",
+   "$5\\left|\\dfrac{q}{m}\\right|$",
+   "$6\\left|\\dfrac{q}{m}\\right|$",
+   "$\\dfrac{13}{2}\\left|\\dfrac{q}{m}\\right|$",
+   "$13\\left|\\dfrac{q}{m}\\right|$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime13-f17",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano"
+  ],
+  "fig": "figuras/ime-2013/ime13-f17.png",
+  "st": "{{fig}}\n\nUm foguete de brinquedo voa na direção e sentido indicados pela figura com velocidade constante $v$. Durante todo o voo, um par de espelhos, composto por um espelho fixo e um espelho giratório que gira em torno do ponto $A$, faz com que um raio laser sempre atinja o foguete, como mostra a figura acima. O módulo da velocidade de rotação do espelho é:",
+  "alts": [
+   "$[v\\,\\mathrm{sen}(\\theta)]/d$",
+   "$[v\\,\\mathrm{sen}^2(\\theta/2)]/d$",
+   "$[v\\,\\mathrm{sen}^2(\\theta)]/d$",
+   "$[v\\,\\mathrm{sen}(\\theta)]/2d$",
+   "$[v\\,\\mathrm{sen}^2(\\theta)]/2d$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime13-f18",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2013/ime13-f18.png",
+  "st": "{{fig}}\n\nUm objeto puntiforme encontra-se a uma distância $L$ de sua imagem, localizada em uma tela, como mostra a figura acima. Faz-se o objeto executar um movimento circular uniforme de raio $r$ ($r\\ll L$) com centro no eixo principal e em um plano paralelo à lente. A distância focal da lente é $3L/16$ e a distância entre o objeto e a lente é $x$. A razão entre as velocidades escalares das imagens para os possíveis valores de $x$ para os quais se forma uma imagem na posição da tela é:",
+  "alts": [
+   "1",
+   "3",
+   "6",
+   "9",
+   "12"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime13-f19",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2013/ime13-f19.png",
+  "st": "{{fig}}\n\nUm corpo de $300\\ \\mathrm g$ de massa é lançado de uma altura de $2{,}20\\ \\mathrm m$ em relação ao chão como mostrado na figura acima. O vetor velocidade inicial $v_0$ tem módulo de $20\\ \\mathrm{m/s}$ e faz um ângulo de $60^\\circ$ com a vertical. O módulo do vetor diferença entre o momento linear no instante do lançamento e o momento linear no instante em que o objeto atinge o solo, em $\\mathrm{kg\\cdot m/s}$, é:\n\n**Dado:** aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "0,60",
+   "1,80",
+   "2,25",
+   "3,00",
+   "6,60"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime13-f20",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2013/ime13-f20.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma estrutura em equilíbrio, formada por uma barra vertical $AC$ e um cabo $CD$, de pesos desprezíveis, e por uma barra horizontal $BD$. A barra vertical é fixada em $A$ e apoia a barra horizontal $BD$. O cabo de seção transversal de $100\\ \\mathrm{mm^2}$ de área é inextensível e está preso nos pontos $C$ e $D$. A barra horizontal é composta por dois materiais de densidades lineares de massa $\\mu_1$ e $\\mu_2$. Diante do exposto, a força normal por unidade de área, em $\\mathrm{MPa}$, no cabo $CD$ é:\n\n**Dados:**\n\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- densidades lineares de massa: $\\mu_1=600\\ \\mathrm{kg/m}$ e $\\mu_2=800\\ \\mathrm{kg/m}$.",
+  "alts": [
+   "100",
+   "125",
+   "150",
+   "175",
+   "200"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime13-f21",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Ondas 1|Velocidade da Onda"
+  ],
+  "fig": null,
+  "st": "Quando uma corda de violão é tocada, o comprimento de onda da onda sonora produzida pela corda",
+  "alts": [
+   "é maior que o comprimento de onda da onda produzida na corda, já que a distância entre as moléculas do ar é maior que a distância entre os átomos da corda.",
+   "é menor que o comprimento de onda da onda produzida na corda, já que a massa específica do ar é menor que a massa específica da corda.",
+   "é igual ao comprimento de onda da onda produzida na corda, já que as frequências das duas ondas são iguais.",
+   "pode ser maior ou menor que o comprimento de onda da onda produzida na corda, dependendo das velocidades de propagação da onda sonora e da onda produzida na corda.",
+   "pode ser maior ou menor que o comprimento de onda da onda produzida na corda, dependendo das frequências da onda sonora e da onda produzida na corda."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime13-f22",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2013/ime13-f22.png",
+  "st": "{{fig}}\n\nA figura acima apresenta uma partícula com velocidade $v$, carga $q$ e massa $m$ penetrando perpendicularmente em um ambiente submetido a um campo magnético $B$. Um anteparo está a uma distância $d$ do centro do arco de raio $r$ correspondente à trajetória da partícula. O tempo, em segundos, necessário para que a partícula venha a se chocar com o anteparo é:\n\n**Dados:**\n\n- $v=10\\ \\mathrm{m/s}$\n- $B=0{,}5\\ \\mathrm T$\n- $q=10\\ \\mu\\mathrm C$\n- $m=10\\times10^{-20}\\ \\mathrm{kg}$\n- $d=\\dfrac{\\sqrt2}{2}r$",
+  "alts": [
+   "$40\\pi\\times10^{-15}$",
+   "$20\\pi\\times10^{-15}$",
+   "$10\\pi\\times10^{-15}$",
+   "$5\\pi\\times10^{-15}$",
+   "$2{,}5\\pi\\times10^{-15}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime13-f23",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Em certos problemas relacionados ao escoamento de fluidos no interior de dutos, encontram-se expressões do tipo:\n\n$$\\gamma=\\dfrac{kal^3}{v^2}$$\n\nA grandeza $\\gamma$ possui a mesma dimensão da razão entre potência e temperatura. O termo $k$ é a condutividade térmica, conforme descrito pela Lei de Fourier. As dimensões dos parâmetros $a$ e $l$ são, respectivamente, as mesmas de aceleração e comprimento. A dimensão de $v$ para que a equação acima seja dimensionalmente correta é igual a:",
+  "alts": [
+   "raiz quadrada da aceleração.",
+   "quadrado da velocidade.",
+   "produto do comprimento pela raiz quadrada da velocidade.",
+   "produto da velocidade pela raiz quadrada do comprimento.",
+   "produto do comprimento pelo quadrado da velocidade."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime13-f24",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Acústica|Doppler"
+  ],
+  "fig": "figuras/ime-2013/ime13-f24.png",
+  "st": "{{fig}}\n\nUma onda plana de frequência $f$ propaga-se com velocidade $v$ horizontalmente para a direita. Um observador em $A$ desloca-se com velocidade constante $u$ ($u<v$) no sentido indicado na figura acima. Sabendo que $\\alpha$ é o ângulo entre a direção de propagação da onda e de deslocamento do observador, a frequência medida por ele é:",
+  "alts": [
+   "$\\left[1+\\dfrac uv\\cos(\\alpha)\\right]f$",
+   "$\\left[1-\\dfrac uv\\cos(\\alpha)\\right]f$",
+   "$\\dfrac{f}{1-\\dfrac uv\\cos(\\alpha)}$",
+   "$\\dfrac{f}{1+\\dfrac uv\\cos(\\alpha)}$",
+   "$\\dfrac{\\cos(\\alpha)}{1+\\dfrac uv}f$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime13-f25",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lâminas de Faces Paralelas"
+  ],
+  "fig": null,
+  "st": "Um feixe de luz de intensidade $I$ incide perpendicularmente em uma lâmina de vidro de espessura constante. A intensidade da onda transmitida do ar para o vidro e vice-versa é reduzida por um fator $q$ ($0<q<1$). Ao chegar a cada interface de separação entre o ar e o vidro, a onda se divide em refletida e transmitida. A intensidade total da luz que atravessa o vidro, após sucessivas reflexões internas no vidro, é dada por:",
+  "alts": [
+   "$q^2I$",
+   "$\\dfrac{qI}{2-q^2}$",
+   "$\\dfrac{2qI}{1+q}$",
+   "$\\dfrac{qI}{2-q}$",
+   "$\\dfrac12q(1+q)I$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime13-f26",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2013/ime13-f26.png",
+  "st": "{{fig}}\n\nUm objeto puntiforme de massa $m$ é lançado do ponto $A$ descrevendo inicialmente uma trajetória circular de raio $R$, como mostrado na figura acima. Ao passar pelo ponto $P$ o módulo da força resultante sobre o objeto é $\\sqrt{17}\\,mg$, sendo $g$ a aceleração da gravidade. A altura máxima $h_{max}$ que o objeto atinge na rampa é:",
+  "alts": [
+   "$3R$",
+   "$(\\sqrt{17}-1)R$",
+   "$(\\sqrt{17}+1)R$",
+   "$(\\sqrt{17}+2)R$",
+   "$18R$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime13-f27",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Um automóvel percorre uma estrada reta de um ponto $A$ para um ponto $B$. Um radar detecta que o automóvel passou pelo ponto $A$ a $72\\ \\mathrm{km/h}$. Se esta velocidade fosse mantida constante, o automóvel chegaria ao ponto $B$ em $10\\ \\mathrm{min}$. Entretanto, devido a uma eventualidade ocorrida na metade do caminho entre $A$ e $B$, o motorista foi obrigado a reduzir uniformemente a velocidade até $36\\ \\mathrm{km/h}$, levando para isso, $20\\ \\mathrm s$. Restando $1\\ \\mathrm{min}$ para alcançar o tempo total inicialmente previsto para o percurso, o veículo é acelerado uniformemente até $108\\ \\mathrm{km/h}$, levando para isso, $22\\ \\mathrm s$, permanecendo nesta velocidade até chegar ao ponto $B$. O tempo de atraso, em segundos, em relação à previsão inicial, é:",
+  "alts": [
+   "46,3",
+   "60,0",
+   "63,0",
+   "64,0",
+   "66,7"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime13-f28",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2013/ime13-f28.png",
+  "st": "{{fig}}\n\nUm cabo subterrâneo inicialmente isolado, instalado entre os pontos $A$ e $B$, possui resistência de $0{,}01\\ \\Omega/\\mathrm m$. Este cabo se rompeu e seu ponto de ruptura apresenta fuga de corrente para a terra. Para determinar o ponto de rompimento do cabo e escavar o terreno de modo a sanar o problema, foi montado o aparato apresentado na figura acima, composto por uma bateria $V_b$ ajustada para fornecer uma corrente constante de $10\\ \\mathrm A$ ao circuito formado pela resistência $R$ e pelo cabo. O valor da tensão da bateria é mostrado por um voltímetro que apresenta um erro de medição de $\\pm10\\%$. Sabendo que a leitura do voltímetro é $16{,}67\\ \\mathrm V$, é CORRETO afirmar que:",
+  "alts": [
+   "a partir da leitura do voltímetro no ensaio, pode-se concluir que o comprimento total do cabo é $2\\ \\mathrm{km}$.",
+   "a distância mínima de $x$ para se iniciar a escavação é $224\\ \\mathrm m$.",
+   "a distância máxima de $x$ para se encerrar a escavação é $176\\ \\mathrm m$.",
+   "o ponto $x=240\\ \\mathrm m$ está dentro do intervalo provável de ruptura do cabo.",
+   "o ponto $x=210\\ \\mathrm m$ está dentro do intervalo provável de ruptura do cabo."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime13-f29",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Termometria e Dilatação|Escalas de Temperatura",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Em um experimento existem três recipientes $E_1$, $E_2$ e $E_3$. Um termômetro graduado numa escala $X$ assinala $10\\ {}^\\circ\\mathrm X$ quando imerso no recipiente $E_1$, contendo uma massa $M_1$ de água a $41\\ {}^\\circ\\mathrm F$. O termômetro, quando imerso no recipiente $E_2$ contendo uma massa $M_2$ de água a $293\\ \\mathrm K$, assinala $19\\ {}^\\circ\\mathrm X$. No recipiente $E_3$ existe inicialmente uma massa de água $M_3$ a $10\\ {}^\\circ\\mathrm C$. As massas de água $M_1$ e $M_2$, dos recipientes $E_1$ e $E_2$, são transferidas para o recipiente $E_3$ e, no equilíbrio, a temperatura assinalada pelo termômetro é de $13\\ {}^\\circ\\mathrm X$. Considerando que existe somente troca de calor entre as massas de água, a razão $\\dfrac{M_1}{M_2}$ é:",
+  "alts": [
+   "$2+0{,}2\\dfrac{M_3}{M_2}$",
+   "2",
+   "$1+\\dfrac{M_3}{M_2}$",
+   "0,5",
+   "$0{,}5-2\\dfrac{M_3}{M_2}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime13-f30",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Eletrodinâmica e associação de resistores|Disjuntores e Fusíveis"
+  ],
+  "fig": "figuras/ime-2013/ime13-f30.png",
+  "st": "{{fig}}\n\nNo circuito apresentado na figura acima, a chave $S$ é fechada e a corrente fornecida pela bateria é $20\\ \\mathrm A$. Para que o fusível $F$, de $1{,}5\\ \\mathrm A$, não abra durante o funcionamento do circuito, o valor da resistência variável $R$, em ohms, é:\n\n**Consideração:** O capacitor está descarregado antes do fechamento da chave $S$.",
+  "alts": [
+   "$R\\geq120$",
+   "$95\\leq R\\leq115$",
+   "$80\\leq R\\leq100$",
+   "$55\\leq R\\leq65$",
+   "$R\\leq45$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime13-d01",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2013/ime13-d01.png",
+  "st": "{{fig}}\n\nUm corpo de $4\\ \\mathrm{kg}$ está preso a um fio e descreve um movimento circular em um plano perpendicular ao solo. Na posição indicada na figura, ele sofre a ação de uma força, no plano $xy$, perpendicular ao seu movimento que o libera do fio, sendo o impulso nesta direção igual a $40\\sqrt3\\ \\mathrm{kg\\cdot m/s}$. Determine:\n\na) a variação do vetor momento linear entre o instante em que o corpo é liberado do fio e o instante que atinge o solo;\n\nb) a coordenada $x$ do ponto onde o corpo atinge o solo.\n\n**Dados:**\n\n- raio do movimento circular: $6{,}4\\ \\mathrm m$;\n- velocidade do corpo preso no fio no ponto mais alto: $6\\ \\mathrm{m/s}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d02",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Curvilínea|Cálculo de Raio de Curvatura (Analogia ao lançamento oblíquo)"
+  ],
+  "fig": "figuras/ime-2013/ime13-d02.png",
+  "st": "{{fig}}\n\nUma partícula de carga $+Q$ e massa $m$ move-se dentro de um túnel estreito no plano $xy$, sem atrito, sujeita à força provocada pelo campo elétrico $(E,0)$, seguindo a trajetória conforme apresentado na figura acima. Sabe-se que:\n\n- a partícula entra no túnel com velocidade $(v,0)$ no ponto de coordenadas $(0,0)$;\n- a trajetória da partícula forçada pelo túnel é um quarto de circunferência de raio $R$;\n- não há influência da força da gravidade.\n\nAo passar por um ponto genérico dentro do túnel, determine, em função da abscissa $x$:\n\na) o módulo da velocidade da partícula;\n\nb) as componentes $v_x$ e $v_y$ do vetor velocidade da partícula;\n\nc) o módulo da aceleração tangencial da partícula;\n\nd) o módulo da reação normal exercida pela parede do túnel sobre a partícula;\n\ne) o raio instantâneo da trajetória da partícula imediatamente após deixar o túnel.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d03",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Esférico",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2013/ime13-d03.png",
+  "st": "{{fig}}\n\nUma esfera de gelo de raio $R$ flutua parcialmente imersa em um copo com água, como mostra a figura acima. Com a finalidade de iluminar uma bolha de ar, também esférica, localizada no centro da esfera de gelo, utilizou-se um feixe luminoso de seção reta circular de área $\\dfrac{\\pi R^2}{100}\\ \\mathrm{m^2}$ que incide verticalmente na esfera. Considerando que os raios mais externos do feixe refratado tangenciam a bolha conforme a figura, determine a massa específica do gelo.\n\n**Dados:**\n\n- Índice de refração do ar: 1,0\n- Índice de refração do gelo: 1,3\n- Massa específica do ar: $1{,}0\\ \\mathrm{kg/m^3}$\n- Massa específica da água: $10^3\\ \\mathrm{kg/m^3}$\n- Volume da calota esférica: $v=2\\cdot10^{-2}\\pi R^3$",
+  "gab": null
+ },
+ {
+  "id": "ime13-d04",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Cinemática escalar|MRU e MUV",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": null,
+  "st": "Existe um intervalo mínimo de tempo entre dois sons, conhecido como limiar de fusão, para que estes sejam percebidos pelo ouvido humano como sons separados. Um bloco desliza para baixo, a partir do repouso, em um plano inclinado com ressaltos igualmente espaçados que produzem ruídos. Desprezando o atrito do bloco com o plano inclinado e a força exercida pelos ressaltos sobre o bloco, determine o limiar de fusão $\\tau$ de uma pessoa que escuta um ruído contínuo após o bloco passar pelo enésimo ressalto.\n\n**Observação:**\n\n- Despreze o tempo de propagação do som.\n\n**Dados:**\n\n- ângulo do plano inclinado com a horizontal: $\\theta$\n- aceleração da gravidade: $g$\n- distância entre os ressaltos: $d$",
+  "gab": null
+ },
+ {
+  "id": "ime13-d05",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2013/ime13-d05.png",
+  "st": "{{fig}}\n\nA figura acima apresenta uma barra $ABC$ apoiada sem atrito em $B$. Na extremidade $A$, um corpo de massa $M_A$ é preso por um fio. Na extremidade $C$ existe um corpo com carga elétrica negativa $Q$ e massa desprezível. Abaixo desse corpo se encontram três cargas elétricas positivas, $Q_1$, $Q_2$ e $Q_3$, em um mesmo plano horizontal, formando um triângulo isósceles, onde o lado formado pelas cargas $Q_1$ e $Q_3$ é igual ao formado pelas cargas $Q_2$ e $Q_3$. Sabe-se, ainda, que o triângulo formado pelas cargas $Q$, $Q_1$ e $Q_2$ é equilátero de lado igual a $2\\dfrac{\\sqrt3}{3}\\ \\mathrm m$.\n\nDetermine a distância $EF$ para que o sistema possa ficar em equilíbrio.\n\n**Dados:**\n\n- massa específica linear do segmento $AB$ da barra: $1{,}0\\ \\mathrm{g/cm}$;\n- massa específica linear do segmento $BC$ da barra: $1{,}5\\ \\mathrm{g/cm}$;\n- segmento $AB$ barra: $50\\ \\mathrm{cm}$;\n- segmento $BC$ barra: $100\\ \\mathrm{cm}$;\n- segmento $DE$: $60\\ \\mathrm{cm}$;\n- $M_A=150\\ \\mathrm g$;\n- $|Q|=|Q_1|=|Q_2|=3^{1/4}\\times10^{-6}\\ \\mathrm C$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- constante de Coulomb: $9\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$.\n\n**Observação:**\n\n- As cargas $Q_1$ e $Q_2$ são fixas e a carga $Q_3$, após o seu posicionamento, também permanecerá fixa.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d06",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": null,
+  "st": "Um industrial deseja lançar no mercado uma máquina térmica que opere entre dois reservatórios térmicos cujas temperaturas são $900\\ \\mathrm K$ e $300\\ \\mathrm K$, com rendimento térmico de 40% do máximo teoricamente admissível. Ele adquire os direitos de um engenheiro que depositou uma patente de uma máquina térmica operando em um ciclo termodinâmico composto por quatro processos descritos a seguir:\n\n- Processo 1 – 2: processo isovolumétrico com aumento de pressão: $(V_i,p_i)\\to(V_i,p_f)$.\n- Processo 2 – 3: processo isobárico com aumento de volume: $(V_i,p_f)\\to(V_f,p_f)$.\n- Processo 3 – 4: processo isovolumétrico com redução de pressão: $(V_f,p_f)\\to(V_f,p_i)$.\n- Processo 4 – 1: processo isobárico com redução de volume: $(V_f,p_i)\\to(V_i,p_i)$.\n\nO engenheiro afirma que o rendimento desejado é obtido para qualquer valor de $\\dfrac{p_f}{p_i}>1$ desde que a razão entre os volumes $\\dfrac{V_f}{V_i}$ seja igual a 2. Porém, testes exaustivos do protótipo da máquina indicam que o rendimento é inferior ao desejado. Ao ser questionado sobre o assunto, o engenheiro argumenta que os testes não foram conduzidos de forma correta e mantém sua afirmação original. Supondo que a substância de trabalho que percorre o ciclo 1-2-3-4-1 seja um gás ideal monoatômico e baseado em uma análise termodinâmica do problema, verifique se o rendimento desejado pode ser atingido.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d07",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Gravitação Universal|Segunda Lei de Kepler",
+   "Gravitação Universal|Energia Mecânica"
+  ],
+  "fig": null,
+  "st": "Um planeta desloca-se em torno de uma estrela de massa $M$, em uma órbita elíptica de semi-eixos $a$ e $b$ ($a>b$). Considere a estrela fixa em um dos focos. Determine as velocidades mínima e máxima do planeta.\n\n**Dados:**\n\n- constante gravitacional: $G$;\n- distância entre os focos: $2c$.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d08",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Dinâmica Retilínea|Associação de Molas"
+  ],
+  "fig": "figuras/ime-2013/ime13-d08.png",
+  "st": "{{fig}}\n\nUm aparato óptico é constituído de uma tela de projeção e uma lente delgada convergente móvel guiada por trilhos e fixada em um dos lados por duas molas, conforme ilustrado na figura. O aparato encontra-se imerso em um campo magnético uniforme $B$, ortogonal ao eixo óptico e às duas hastes condutoras de suporte da lente. Ao dispor-se um objeto luminoso na extremidade do aparato, com as molas relaxadas, verifica-se a formação de uma imagem nítida na tela de projeção de tamanho $L_1$. Aplicando-se uma diferença de potencial constante entre as extremidades das hastes de suporte da lente através dos trilhos, observa-se a mudança na posição da lente, formando-se na tela de projeção uma nova imagem nítida, de tamanho $L_2$, sendo $L_2>L_1$. Determine:\n\na) o tamanho do objeto luminoso;\n\nb) a distância entre o objeto luminoso e a lente quando os trilhos não estão energizados;\n\nc) o valor da ddp que faz formar a nova imagem nítida.\n\n**Dados:**\n\n- Intensidade do campo magnético: $B$\n- Constante elástica de cada mola: $k$\n- Distância focal da lente: $f$\n- Comprimento de cada haste condutora: $a$\n- Resistência elétrica de cada haste condutora: $R$\n\n**Observações:**\n\n- Desconsidere a resistência elétrica do trilho e da fonte elétrica.\n- Desconsidere a massa do conjunto móvel da lente e os atritos nos roletes.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d09",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2013/ime13-d09.png",
+  "st": "{{fig}}\n\nA figura acima representa um sistema, inicialmente em equilíbrio mecânico e termodinâmico, constituído por um recipiente cilíndrico com um gás ideal, um êmbolo e uma mola. O êmbolo confina o gás dentro do recipiente. Na condição inicial, a mola, conectada ao êmbolo e ao ponto fixo $A$, não exerce força sobre o êmbolo. Após $3520\\ \\mathrm J$ de calor serem fornecidos ao gás, o sistema atinge um novo estado de equilíbrio mecânico e termodinâmico, ficando o êmbolo a uma altura de $1{,}2\\ \\mathrm m$ em relação à base do cilindro. Determine a pressão e a temperatura do gás ideal:\n\na) na condição inicial;\n\nb) no novo estado de equilíbrio.\n\n**Observação:**\n\n- Considere que não existe atrito entre o cilindro e o êmbolo.\n\n**Dados:**\n\n- Massa do gás ideal: $0{,}01\\ \\mathrm{kg}$;\n- Calor específico a volume constante do gás ideal: $1000\\ \\mathrm{J/(kg\\cdot K)}$;\n- Altura inicial do êmbolo em relação à base do cilindro: $X_1=1\\ \\mathrm m$;\n- Área da base do êmbolo: $0{,}01\\ \\mathrm{m^2}$;\n- Constante elástica da mola: $4000\\ \\mathrm{N/m}$;\n- Massa do êmbolo: $20\\ \\mathrm{kg}$;\n- Aceleração da gravidade: $10\\ \\mathrm{m/s^2}$; e\n- Pressão atmosférica: $100\\,000\\ \\mathrm{Pa}$.",
+  "gab": null
+ },
+ {
+  "id": "ime13-d10",
+  "prova": "IME",
+  "ano": "2013",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2013/ime13-d10.png",
+  "st": "{{fig}}\n\nA Figura 1a apresenta um circuito composto por uma fonte de tensão alimentando um elemento desconhecido, denominado CAIXA PRETA, em paralelo com uma resistência de $0{,}5\\ \\Omega$. As formas de onda da tensão fornecida pela fonte e da potência solicitada pelo circuito são apresentadas nas figuras 1b e 1c, respectivamente. Pede-se:\n\na) o esboço dos gráficos das correntes $i_T(t)$, $i_1(t)$ e $i_2(t)$;\n\nb) o esboço do gráfico da potência dissipada no resistor de $0{,}5\\ \\Omega$;\n\nc) a energia consumida pelo circuito no intervalo de tempo entre 0 e 5 s.",
+  "gab": null
+ }
+]

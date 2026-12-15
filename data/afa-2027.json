@@ -1,0 +1,342 @@
+[
+ {
+  "id": "afa27-f49",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/afa-2027/afa27-f49.png",
+  "st": "Ao analisar o movimento de uma partícula é possível classificá-lo em função de sua velocidade (progressivo ou retrógrado) e aceleração (uniforme, acelerado ou retardado).\n\nOs gráficos, a seguir, representam o movimento de três partículas distintas A, B e C, respectivamente.\n\n{{fig}}\n\nNessas condições, é correto afirmar que, para instantes de tempo de $0$ a $t$, o movimento de",
+  "alts": [
+   "A é acelerado e retrógrado.",
+   "B é acelerado e retrógrado.",
+   "B é retardado e progressivo.",
+   "C é, necessariamente, uniforme e progressivo."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa27-f50",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/afa-2027/afa27-f50.png",
+  "st": "Uma mola ideal, de constante elástica $k = 100\\ \\mathrm{N/m}$, está inicialmente travada e comprimida de um valor $x = 20\\ \\mathrm{cm}$. Uma esfera de chumbo, de dimensões desprezíveis e massa $m = 1{,}0\\ \\mathrm{g}$, está encostada nessa mola. Quando a mola é destravada a esfera sobe, sem atrito, o plano inclinado de $45^\\circ$ e é lançada, ao fim desse plano, descrevendo uma trajetória parabólica, conforme figura a seguir.\n\n{{fig}}\n\nObserve que, após o lançamento, ao atingir a altura máxima de sua trajetória, a esfera terá percorrido horizontalmente uma distância $1{,}5$ vezes a altura do ponto de lançamento da esfera no plano inclinado.\n\nAo chegar no ponto mais alto de sua trajetória parabólica, a esfera colide com um bloco de madeira. A colisão deforma, aquece e para a esfera. Considere que metade da energia cinética que a esfera possuía, imediatamente antes da colisão, seja utilizada no aumento de sua temperatura.\n\nNessas condições, a variação de temperatura, em $^\\circ\\mathrm{C}$, que vai ocorrer na esfera devido à colisão com o bloco de madeira será igual a",
+  "alts": [
+   "$9{,}6$",
+   "$4{,}8$",
+   "$2{,}4$",
+   "$1{,}2$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa27-f51",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Energia MHS"
+  ],
+  "fig": "figuras/afa-2027/afa27-f51.png",
+  "st": "Em um experimento, uma mola ideal é fixada verticalmente no teto do laboratório e apresenta comprimento natural igual a $100\\ \\mathrm{cm}$. Uma partícula é então presa na extremidade inferior da mola e abandonada a partir do repouso.\n\nAtravés de um sensor, mediu-se a velocidade dessa partícula e plotou-se o gráfico de sua energia cinética ($E_c$) em função do comprimento ($L$) da mola, conforme ilustrado a seguir.\n\n{{fig}}\n\nDesprezando quaisquer forças dissipativas e analisando o gráfico, pode-se afirmar que o período de oscilação do sistema massa-mola é, em s, igual a",
+  "alts": [
+   "$0{,}1$",
+   "$0{,}3$",
+   "$0{,}6$",
+   "$0{,}8$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa27-f52",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Cinemática escalar|Transmissão de Movimento",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": [
+   "figuras/afa-2027/afa27-f52-1.png",
+   "figuras/afa-2027/afa27-f52-2.png"
+  ],
+  "st": "Um trator trabalha em ciclos, acelerando, movendo-se com velocidade constante e desacelerando várias vezes, ao longo do seu serviço diário. Em um desses ciclos, ao plotar o gráfico de sua velocidade escalar pelo tempo, verifica-se que o trator acelera uniformemente até o instante $t_1$, quando então atinge uma velocidade $v$, que permanece constante até o instante $t_2$, e, finalmente, desacelera uniformemente até o instante $t_3$, conforme ilustrado a seguir.\n\n{{fig}}\n\nEsse trator tem suas rodas traseiras com raios duas vezes maiores que os raios das rodas dianteiras.\n\nConsiderando que não há escorregamento das rodas com o solo, o gráfico que melhor representa as velocidades angulares das rodas dianteiras ($\\omega_D$) e traseiras ($\\omega_T$) desse trator ao longo do tempo ($t$) é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa27-f53",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Hidrodinâmica|Asa de Avião",
+   "Hidrodinâmica|Bernoulli"
+  ],
+  "fig": null,
+  "st": "Considere o escoamento do ar ao redor das asas de um avião em voo, modelado como incompressível, invíscido e estacionário. Considerando o Princípio de Bernoulli, a força de sustentação pode ser corretamente interpretada como resultado da",
+  "alts": [
+   "separação das partículas do ar no bordo de ataque e seus reencontros simultâneos no bordo de fuga, o que implica maior velocidade na parte superior e, portanto, menor pressão.",
+   "conversão direta de energia cinética em energia potencial gravitacional do ar, na parte superior das asas, reduzindo a pressão nessa região.",
+   "diferença de pressão hidrostática do ar, sendo maior na parte inferior da asa que na parte superior, devido à sua espessura.",
+   "diferença de pressão entre as superfícies inferior e superior das asas, decorrente da variação da velocidade de escoamento do ar, sendo a pressão menor na superfície onde a velocidade é maior."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa27-f54",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Calorimetria|Diagrama de Fases"
+  ],
+  "fig": null,
+  "st": "Considere um balão de vidro pirex aberto e preenchido com água até metade do seu volume total. A água é aquecida pela chama de um bico de Bunsen e, ao entrar em ebulição, o balão é retirado da chama e tampado com uma rolha.\n\nEm seguida, o balão é virado com a rolha para baixo e o fundo é coberto por um pano molhado. À medida que o balão esfria, observa-se, até certa temperatura, a formação de bolhas no interior de todo o líquido, caracterizando que a água volta a ferver, embora discretamente.\n\nIsso ocorre porque",
+  "alts": [
+   "a rolha retém o calor dentro do balão resfriado, permitindo que a energia térmica seja novamente absorvida pela água, provocando nova ebulição.",
+   "as moléculas de maior energia cinética do vapor retornam para a água aumentando a temperatura da fase líquida até o ponto de ebulição.",
+   "o vapor contido no balão torna-se saturado, como consequência do resfriamento, possibilitando o retorno de moléculas energéticas para o líquido, fazendo com que volte a ferver.",
+   "o vapor contido no balão condensa, devido à troca de calor com o pano molhado, diminuindo a pressão de vapor e, como a água permanece a uma temperatura considerável, ela volta a ferver."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa27-f55",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/afa-2027/afa27-f55.png",
+  "st": "Uma partícula é abandonada no topo de uma calha metálica linear, homogênea e perfeitamente lisa. Para chegar à base da calha inclinada, conforme figura a seguir, essa partícula gasta um intervalo de tempo $t$.\n\n{{fig}}\n\nPosteriormente, essa calha, que possui coeficiente de dilatação linear $\\alpha$, constante, é aquecida, sofrendo uma variação de temperatura $\\Delta\\theta$. Abandona-se novamente a partícula, agora no topo dessa calha aquecida.\n\nNessas condições, e considerando que a calha continua com a mesma inclinação em relação à horizontal, o tempo gasto pela partícula para chegar à base da calha será igual a",
+  "alts": [
+   "$t\\cdot\\alpha\\cdot\\Delta\\theta$",
+   "$t\\cdot(1+\\alpha\\cdot\\Delta\\theta)^{1/2}$",
+   "$t\\cdot(1+\\alpha\\cdot\\Delta\\theta)$",
+   "$t\\cdot(1+\\alpha\\cdot\\Delta\\theta)^2$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa27-f56",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano"
+  ],
+  "fig": null,
+  "st": "Uma partícula carregada eletricamente se desloca com velocidade constante, numa trajetória horizontal e perpendicular a um espelho plano fixo. O conjunto partícula-espelho encontra-se em uma região na qual atuam, simultaneamente, dois campos uniformes perpendiculares entre si, um elétrico e outro magnético, cujas intensidades são $4{,}0\\ \\mathrm{N/C}$ e $2{,}0\\cdot10^{-1}\\ \\mathrm{T}$. À medida que a partícula se aproxima do espelho, desprezando a ação gravitacional e a resistência do ar, a imagem também se aproxima do espelho com uma velocidade, em m/s, de",
+  "alts": [
+   "$10$",
+   "$20$",
+   "$40$",
+   "$80$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa27-f57",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Em períodos frios, é comum, entre usuários de chuveiros elétricos, a redução da vazão de água com o propósito de elevar sua temperatura.\n\nConsiderando um dia em que a temperatura da água, antes de passar pelo chuveiro, é de $11\\ {}^\\circ\\mathrm{C}$, uma pessoa, no seu banho, abre a torneira de forma que a vazão é de $182\\ \\mathrm{mL/s}$ e verifica que a água está saindo do chuveiro com uma temperatura de $31\\ {}^\\circ\\mathrm{C}$, abaixo do que lhe seria agradável. Então, buscando aumentar a temperatura de seu banho, a pessoa fecha parcialmente a torneira, fazendo com que a vazão de água no chuveiro diminua para $130\\ \\mathrm{mL/s}$.\n\nNessa nova condição, considerando desprezíveis as influências da temperatura na resistividade elétrica e no calor específico dos elementos envolvidos, e, sem fazer qualquer alteração no sistema elétrico do chuveiro, tem-se que a temperatura, em $^\\circ\\mathrm{C}$, com que a água sairá do chuveiro será igual a",
+  "alts": [
+   "$38$",
+   "$39$",
+   "$40$",
+   "$41$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa27-f58",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/afa-2027/afa27-f58.png",
+  "st": "Uma barra metálica homogênea AC, de massa $m$ e comprimento $L$, está totalmente imersa numa região na qual atua um campo magnético uniforme, de intensidade $B$, e dirigido perpendicularmente para dentro da folha. A barra é sustentada em uma de suas extremidades por um fio ideal e isolante, que forma um ângulo $\\theta$ com a vertical e, na outra extremidade, é apoiada sobre um suporte de borracha, cujo coeficiente de atrito estático entre as superfícies é $\\mu$, conforme figura a seguir.\n\n{{fig}}\n\nAo ser percorrida por uma corrente elétrica $i$, de C para A, verifica-se que a barra fica na iminência de se movimentar.\n\nConsiderando $g$ o módulo do vetor aceleração da gravidade, a intensidade da tração no fio pode ser expressa por",
+  "alts": [
+   "$\\dfrac{\\mu}{2\\,\\mathrm{sen}\\,\\theta}\\cdot(mg-BiL)$",
+   "$\\dfrac{\\mu}{2\\cos\\theta}\\cdot(mg+BiL)$",
+   "$\\dfrac{\\mu}{\\mu\\cos\\theta+\\mathrm{sen}\\,\\theta}\\cdot(mg+BiL)$",
+   "$\\dfrac{\\mu\\,\\mathrm{sen}\\,\\theta+\\cos\\theta}{\\mu}\\cdot(mg-BiL)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa27-f59",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Relatividade Restrita|Energia e Momento Relativístico",
+   "Física Quântica|Efeito Compton",
+   "Análise Dimensional|Ordem de Grandeza"
+  ],
+  "fig": null,
+  "st": "A tomografia por emissão de pósitrons (PET) é um exame de diagnóstico por imagem, utilizado na medicina nuclear, para estudar a atividade metabólica de tecidos e órgãos. Nesse procedimento, o paciente recebe um radiofármaco que emite pósitrons. Quando um desses pósitrons encontra um elétron presente nos tecidos do corpo, ocorre um processo de aniquilação entre matéria e antimatéria. Nesse processo, as duas partículas (pósitron e elétron) desaparecem e suas massas de repouso são convertidas em energia, originando dois fótons que têm momentos de mesmos módulos e sentidos opostos, sendo detectados pelos sensores do equipamento e usados para formar a imagem do exame.\n\nA ordem de grandeza da frequência mínima de cada fóton criado é, em Hz, igual a",
+  "alts": [
+   "$10^{12}$",
+   "$10^{15}$",
+   "$10^{20}$",
+   "$10^{24}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa27-f60",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Eletrização, Força e Campo elétrico|Conservação de Cargas"
+  ],
+  "fig": "figuras/afa-2027/afa27-f60.png",
+  "st": "Considere o sistema eletricamente isolado, representado na figura a seguir, onde três cargas elétricas puntiformes, $Q_A$, $Q_B$ e $Q_C$, encontram-se fixas nos vértices de um triângulo equilátero.\n\n{{fig}}\n\nAs únicas interações relevantes entre as cargas são as de origem elétrica, e o módulo de $Q_A$ é igual a $1\\ \\mu\\mathrm{C}$, mas não se conhece seu sinal e nada se sabe a respeito da carga $Q_C$.\n\nJá a carga $Q_B$ vale $-3\\ \\mu\\mathrm{C}$ e está submetida a uma força eletrostática resultante $\\vec F$ devido à interação eletrostática com as demais cargas do sistema. Assim, a soma das cargas elétricas, em $\\mu\\mathrm{C}$, nesse sistema, vale",
+  "alts": [
+   "$-4{,}0$",
+   "$-1{,}5$",
+   "$0$",
+   "$+6{,}0$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa27-f61",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Física Quântica|De Broglie",
+   "Relatividade Restrita|Energia e Momento Relativístico"
+  ],
+  "fig": null,
+  "st": "Quando raios cósmicos interagem com as altas camadas da atmosfera terrestre produzem partículas instáveis, denominadas múons, com energia cinética igual a $K$, medida no referencial da Terra. Sendo $h$ a constante de Planck, $c$ a velocidade da luz no vácuo e $m_0$ a massa de repouso dos múons, pode-se afirmar que, no referencial de um observador em repouso na Terra, o comprimento de onda de De Broglie vale",
+  "alts": [
+   "$\\dfrac{h}{\\sqrt{2m_0K+\\dfrac{K^2}{c^2}}}$",
+   "$\\dfrac{h}{\\sqrt{\\dfrac{K^2}{c^2}-2m_0K}}$",
+   "$\\dfrac{h}{\\sqrt{2m_0K+\\dfrac{K}{c}}}$",
+   "$\\dfrac{h}{\\sqrt{\\dfrac{K}{c}-2m_0K}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa27-f62",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um espelho côncavo e um espelho convexo estão associados, coaxialmente, com suas superfícies refletoras voltadas uma para outra, cuja distância entre seus vértices vale $2R$, em que $R$ é o raio de curvatura de ambos, em módulo.\n\nUm objeto extenso é colocado a uma distância $0{,}75R$ do espelho côncavo. Aponte as características da imagem conjugada pelo espelho convexo, devido aos raios de luz que emanam do objeto, incidem no espelho côncavo e, finalmente, refletem-se no convexo.",
+  "alts": [
+   "Virtual, direita em relação à imagem fornecida pelo espelho côncavo e com metade da altura do objeto.",
+   "Real, direita em relação à imagem fornecida pelo espelho côncavo e do mesmo tamanho do objeto.",
+   "Real, invertida em relação ao objeto e do mesmo tamanho da imagem fornecida pelo espelho côncavo.",
+   "Virtual, invertida em relação ao objeto e com metade da altura da imagem fornecida pelo espelho côncavo."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa27-f63",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/afa-2027/afa27-f63.png",
+  "st": "A partícula 1, de massa $m$, desce um plano inclinado com velocidade constante quando o ângulo de inclinação é $\\theta$.\n\nSobre o mesmo plano, porém, agora com inclinação $\\alpha$, a partícula 1 é abandonada do ponto A, que se encontra a uma altura $H$ do solo, plano e horizontal, conforme figura a seguir.\n\n{{fig}}\n\nA partícula 1 desce uniformemente acelerada de A até B; a partir do ponto B, move-se sem atrito e colide de forma perfeitamente elástica com a partícula 2, de massa $2m$ e que se encontra inicialmente em repouso sobre o plano horizontal BC. Após essa colisão, a partícula 2 move-se sem atrito e sobe o plano CD, de inclinação $\\Omega$, em relação à horizontal, até atingir o ponto D e para.\n\nNessas condições, a altura $h$, do ponto D em relação ao solo é igual a",
+  "alts": [
+   "$\\left(1-\\dfrac{\\mathrm{tg}\\,\\theta}{\\mathrm{tg}\\,\\alpha}\\right)H$",
+   "$\\dfrac{4}{9}\\left(1-\\dfrac{\\mathrm{tg}\\,\\theta}{\\mathrm{tg}\\,\\alpha}\\right)H$",
+   "$\\dfrac{4}{9}\\left(\\mathrm{tg}\\,\\Omega-\\mathrm{tg}\\,\\alpha\\right)H$",
+   "$\\left(1-\\dfrac{\\mathrm{tg}\\,\\alpha}{\\mathrm{tg}\\,\\Omega}\\right)H$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa27-f64",
+  "prova": "AFA",
+  "ano": "2027",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/afa-2027/afa27-f64.png",
+  "st": "O helicóptero, ilustrado na figura a seguir, possui uma hélice cuja pá metálica MN, de comprimento $L$, pode ser modelada como uma haste condutora, em que a extremidade M está fixada no eixo de rotação do rotor e a outra extremidade N descreve uma trajetória circular contida no plano horizontal, com uma frequência constante igual a $f$.\n\n{{fig}}\n\nNo local onde se encontra o helicóptero, o campo magnético terrestre $\\vec B$ possui componentes vertical e horizontal de intensidades, respectivamente, iguais a $B_V$ e $B_H$.\n\nDevido a rotação da pá metálica, no campo magnético terrestre, surge uma força eletromotriz induzida entre as extremidades M e N de módulo igual a",
+  "alts": [
+   "$\\dfrac{\\pi}{2}B_HL^2f$",
+   "$\\pi B_VL^2f$",
+   "$\\pi\\left(B_V^2+B_H^2\\right)^{1/2}L^2f$",
+   "$\\dfrac{\\pi}{2}\\left[(B_V+B_H)Lf\\right]^{1/2}$"
+  ],
+  "g": 1
+ }
+]

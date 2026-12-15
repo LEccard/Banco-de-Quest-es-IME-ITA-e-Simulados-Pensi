@@ -1,0 +1,483 @@
+[
+ {
+  "id": "ime14-f16",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Dois corpos iguais deslizam na mesma direção e em sentidos opostos em um movimento retilíneo uniforme, ambos na mesma velocidade em módulo e à mesma temperatura. Em seguida, os corpos colidem. A colisão é perfeitamente inelástica, sendo toda energia liberada no choque utilizada para aumentar a temperatura dos corpos em $2\\ \\mathrm K$. Diante do exposto, o módulo da velocidade inicial do corpo, em $\\mathrm{m/s}$, é\n\n**Dado:** calor específico dos corpos: $2\\ \\dfrac{\\mathrm J}{\\mathrm{kg\\cdot K}}$.",
+  "alts": [
+   "$\\sqrt2$",
+   "2",
+   "$2\\sqrt2$",
+   "4",
+   "6"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime14-f17",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano"
+  ],
+  "fig": "figuras/ime-2014/ime14-f17.png",
+  "st": "{{fig}}\n\nUm espelho plano gira na velocidade angular constante $\\omega$ em torno de um ponto fixo $P$, enquanto um objeto se move na velocidade $v$, de módulo constante, por uma trajetória não retilínea. Em um determinado instante, a uma distância $d$ do ponto $P$, o objeto pode tomar um movimento em qualquer direção e sentido, conforme a figura acima, sempre mantendo constante a velocidade escalar $v$. A máxima e a mínima velocidades escalares da imagem do objeto gerada pelo espelho são, respectivamente",
+  "alts": [
+   "$\\omega d+v$ e $|\\omega d-v|$",
+   "$\\omega d+v$ e $\\sqrt{(\\omega d)^2+v^2}$",
+   "$\\sqrt{(\\omega d)^2+v^2}$ e $|\\omega d-v|$",
+   "$2\\omega d+v$ e $|2\\omega d-v|$",
+   "$2\\omega d+v$ e $\\sqrt{(2\\omega d)^2+v^2}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime14-f18",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ime-2014/ime14-f18.png",
+  "st": "{{fig}}\n\nSobre um trilho sem atrito, uma carga $+Q$ vem deslizando do infinito na velocidade inicial $v$, aproximando-se de duas cargas fixas de valor $-Q$. Sabendo que $r\\ll d$, pode-se afirmar que",
+  "alts": [
+   "a carga poderá entrar em oscilação apenas em torno de um ponto próximo à primeira carga fixa, dependendo do valor de $v$.",
+   "a carga poderá entrar em oscilação apenas em torno de um ponto próximo à segunda carga fixa, dependendo do valor de $v$.",
+   "a carga poderá entrar em oscilação apenas em torno de um ponto próximo ao ponto médio do segmento formado pelas duas cargas, dependendo do valor de $v$.",
+   "a carga poderá entrar em oscilação em torno de qualquer ponto, dependendo do valor de $v$.",
+   "a carga passará por perto das duas cargas fixas e prosseguirá indefinidamente pelo trilho."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime14-f19",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": "figuras/ime-2014/ime14-f19.png",
+  "st": "{{fig}}\n\nUma buzina $B$ localizada na proa de um barco, $1\\ \\mathrm m$ acima da superfície da água, é ouvida simultaneamente por uma pessoa $P$ na margem, a $20\\ \\mathrm m$ de distância, e por um mergulhador $M$, posicionado diretamente abaixo da buzina. A profundidade do mergulhador, em metros, é\n\n**Dados:**\n\n- Temperatura do ar e da água: $20\\ {}^\\circ\\mathrm C$;\n- Razão entre as massas molares da água e do ar: 0,04.",
+  "alts": [
+   "75",
+   "80",
+   "85",
+   "90",
+   "95"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime14-f20",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2014/ime14-f20.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma viga em equilíbrio. Essa viga mede $4\\ \\mathrm m$ e seu peso é desprezível. Sobre ela, há duas cargas concentradas, sendo uma fixa e outra variável. A carga fixa de $20\\ \\mathrm{kN}$ está posicionada a $1\\ \\mathrm m$ do apoio A, enquanto a carga variável só pode se posicionar entre a carga fixa e o apoio B. Para que as reações verticais (de baixo para cima) dos apoios A e B sejam iguais a $25\\ \\mathrm{kN}$ e $35\\ \\mathrm{kN}$, respectivamente, a posição da carga variável, em relação ao apoio B, e o seu módulo devem ser",
+  "alts": [
+   "1,0 m e 50 kN",
+   "1,0 m e 40 kN",
+   "1,5 m e 40 kN",
+   "1,5 m e 50 kN",
+   "2,0 m e 40 kN"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime14-f21",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": null,
+  "st": "Um bloco, que se movia à velocidade constante $v$ em uma superfície horizontal sem atrito, sobe em um plano inclinado até atingir uma altura $h$, permanecendo em seguida em equilíbrio estável. Se a aceleração da gravidade local é $g$, pode-se afirmar que",
+  "alts": [
+   "$v^2=2gh$.",
+   "$v^2>2gh$.",
+   "$v^2<2gh$.",
+   "$v^2=\\dfrac12gh$",
+   "$v^2=4gh$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime14-f22",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ime-2014/ime14-f22.png",
+  "st": "{{fig}}\n\nNo circuito da Figura 1, após o fechamento da chave $Ch$, o resistor $R$ dissipa uma energia de $8\\times10^{-6}\\ \\mathrm{Wh}$ (watts-hora). Para que essa energia seja dissipada, o capacitor $C$ de $100\\ \\mu\\mathrm F$ deve ser carregado completamente pelo circuito da Figura 2, ao ser ligado entre os pontos",
+  "alts": [
+   "$A$ e $B$",
+   "$B$ e $C$",
+   "$C$ e $E$",
+   "$C$ e $D$",
+   "$B$ e $E$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime14-f23",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2014/ime14-f23.png",
+  "st": "{{fig}}\n\nUm cone de base circular, de vértice $V$ e altura $h$ é parcialmente imerso em um líquido de massa específica $\\mu$, conforme as situações I e II, apresentadas na figura acima. Em ambas as situações, o cone está em equilíbrio estático e seu eixo cruza a superfície do líquido, perpendicularmente, no ponto $A$. A razão entre o comprimento do segmento $\\overline{VA}$ e a altura $h$ do cone é dada por",
+  "alts": [
+   "$\\dfrac23$",
+   "$\\dfrac12$",
+   "$\\dfrac13$",
+   "$\\dfrac{1}{\\sqrt2}$",
+   "$\\dfrac{1}{\\sqrt[3]2}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime14-f24",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Gravitação Universal|Força no interior do planeta",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ime-2014/ime14-f24.png",
+  "st": "{{fig}}\n\nConsidere um túnel retilíneo que atravesse um planeta esférico ao longo do seu diâmetro. O tempo que um ponto material abandonado sobre uma das extremidades do túnel leva para atingir a outra extremidade é\n\n**Dados:**\n\n- constante de gravitação universal: $G$;\n- massa específica do planeta: $\\rho$.\n\n**Consideração:**\n\n- Para efeito de cálculo do campo gravitacional, desconsidere a presença do túnel.",
+  "alts": [
+   "$\\sqrt{\\dfrac{3}{\\pi\\rho G}}$",
+   "$\\sqrt{\\dfrac{3\\pi}{4\\rho G}}$",
+   "$\\dfrac{2\\pi}{\\sqrt{\\rho G}}$",
+   "$\\dfrac{2}{\\sqrt{\\pi\\rho G}}$",
+   "$\\dfrac{2\\pi}{\\sqrt{3\\rho G}}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime14-f25",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Refração, Dioptros e Prismas|Dioptro Plano",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": null,
+  "st": "Um banhista faz o lançamento horizontal de um objeto na velocidade igual a $5\\sqrt3\\ \\mathrm{m/s}$ em direção a uma piscina. Após tocar a superfície da água, o objeto submerge até o fundo da piscina em velocidade horizontal desprezível. Em seguida, o banhista observa esse objeto em um ângulo de $30^\\circ$ em relação ao horizonte. Admitindo-se que a altura de observação do banhista e do lançamento do objeto são iguais a $1{,}80\\ \\mathrm m$ em relação ao nível da água da piscina, a profundidade da piscina, em metros, é\n\n**Dados:**\n\n- índice de refração do ar: $n_{ar}=1$;\n- índice de refração da água: $n_{\\text{água}}=\\dfrac{5\\sqrt3}{6}$",
+  "alts": [
+   "2",
+   "1,6",
+   "$1{,}6\\sqrt3$",
+   "$2\\sqrt3$",
+   "$\\sqrt3$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime14-f26",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ime-2014/ime14-f26.png",
+  "st": "{{fig}}\n\nO dispositivo apresentado na figura acima é composto por dois cabos condutores conectados a um teto nos pontos $a$ e $b$. Esses dois cabos sustentam uma barra condutora $cd$. Entre os pontos $a$ e $d$, está conectada uma bateria e, entre os pontos $a$ e $b$, está conectada uma resistência $R$. Quando não há objetos sobre a barra, a diferença de potencial $V_{cb}$ é $5\\ \\mathrm V$ e os cabos possuem comprimento e seção transversal iguais a $L_0$ e $S_0$, respectivamente. Quando um objeto é colocado sobre a barra, o comprimento dos cabos sofre um aumento de 10% e a sua seção transversal sofre uma redução de 10%. Diante do exposto, o valor da tensão $V_{cb}$, em volts, após o objeto ser colocado na balança é aproximadamente\n\n**Dados:**\n\n- Tensão da bateria: $V_{bat}=10\\ \\mathrm V$\n- Resistência da barra: $R_{barra}=1\\ \\mathrm{k\\Omega}$\n- Resistência $R=1\\ \\mathrm{k\\Omega}$",
+  "alts": [
+   "2,0",
+   "2,7",
+   "3,5",
+   "4,2",
+   "5,0"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime14-f27",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": null,
+  "st": "Considere duas fontes pontuais localizadas em $(0,-a/2)$ e $(0,a/2)$, sendo $\\lambda$ o comprimento de onda e $a=\\sqrt2\\lambda$. Em coordenadas cartesianas, o lugar geométrico de todos os pontos onde ocorrem interferências construtivas de primeira ordem é",
+  "alts": [
+   "$\\dfrac{y^2}{2}-x^2=\\lambda^2$",
+   "$y^2-\\dfrac{x^2}{2}=\\lambda^2$",
+   "$y^2-2x^2=\\lambda^2$",
+   "$y^2-x^2=\\dfrac{\\lambda^2}{2}$",
+   "$y^2-x^2=\\dfrac{\\lambda^2}{4}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime14-f28",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": "figuras/ime-2014/ime14-f28.png",
+  "st": "{{fig}}\n\nUm objeto de $160\\ \\mathrm g$ de massa repousa, durante um minuto, sobre a superfície de uma placa de $30\\ \\mathrm{cm}$ de espessura e, ao final deste experimento, percebe-se que o volume do objeto é 1% superior ao inicial. A base da placa é mantida em $195\\ {}^\\circ\\mathrm C$ e nota-se que a sua superfície permanece em $175\\ {}^\\circ\\mathrm C$. A fração de energia, em percentagem, efetivamente utilizada para deformar a peça é\n\n**Dados:**\n\n- Condutividade térmica da placa: $50\\ \\dfrac{\\mathrm W}{\\mathrm m\\,{}^\\circ\\mathrm C}$\n- Calor específico do objeto: $432\\ \\dfrac{\\mathrm J}{\\mathrm{kg}\\,{}^\\circ\\mathrm C}$\n- Coeficiente de dilatação linear: $1{,}6\\cdot10^{-5}\\ {}^\\circ\\mathrm C^{-1}$\n- Área da placa: $0{,}6\\ \\mathrm{m^2}$",
+  "alts": [
+   "4",
+   "12",
+   "18",
+   "36",
+   "60"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime14-f29",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Hidrodinâmica|Continuidade"
+  ],
+  "fig": null,
+  "st": "Um gerador eólico de diâmetro $d$ é acionado por uma corrente de ar de velocidade $v$ durante um tempo $t$ na direção frontal à turbina. Sabendo-se que a massa específica do ar é $\\rho$ e o rendimento do sistema é $\\eta$, sua potência elétrica é dada por",
+  "alts": [
+   "$\\dfrac{\\pi\\eta\\rho d^2v^3}{2}$",
+   "$\\dfrac{\\pi\\eta\\rho d^2v^3}{4}$",
+   "$\\dfrac{\\pi\\eta\\rho d^2v^3}{8}$",
+   "$\\dfrac{\\pi\\eta\\rho d^3v^3}{10}$",
+   "$\\dfrac{\\pi\\eta\\rho d^3v^3}{12}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime14-f30",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ime-2014/ime14-f30.png",
+  "st": "{{fig}}\n\nA figura acima mostra um bloco de massa $m$ e carga $q$, preso a uma mola $\\overline{OP}$ ideal, paralela ao eixo $x$ e de constante elástica $K$. O bloco encontra-se em equilíbrio estático, sob a ação de um campo elétrico uniforme $\\vec E$, um campo magnético uniforme $\\vec B$ e um campo gravitacional uniforme $\\vec g$, todos no plano $xy$, conforme indicados na figura.\n\nSe o bloco for desconectado da mola no ponto $P$, um observador posicionado no ponto $O$ verá o bloco descrever um movimento curvilíneo",
+  "alts": [
+   "paralelo ao plano $xz$, afastando-se.",
+   "no plano $xy$, mantendo fixo o centro de curvatura.",
+   "no plano $xy$, afastando-se.",
+   "no plano $xy$, aproximando-se",
+   "paralelo ao plano $xz$, aproximando-se."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime14-d01",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Acústica|Doppler",
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": null,
+  "st": "O cérebro humano determina a direção de onde provém um som por meio da diferença de fase entre as ondas sonoras que chegam ao ouvido. Um carro que se aproxima de um pedestre a uma velocidade de $36\\ \\mathrm{km/h}$ faz soar continuamente a buzina, cuja frequência é $1200\\ \\mathrm{Hz}$. Calcule a diferença de fase, em graus, entre o som que chega ao ouvido direito e o som que chega ao ouvido esquerdo do pedestre.\n\n**Dados:**\n\n- velocidade do som no local: $340\\ \\mathrm{m/s}$;\n- distância entre os ouvidos do pedestre: $20\\ \\mathrm{cm}$;\n- o pedestre está voltado para o norte;\n- o carro se move no sentido leste-oeste diretamente para o local onde se encontra o pedestre.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d02",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Acústica|Batimento",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": null,
+  "st": "Dois músicos com seus respectivos violões afinados participam de um dueto. No início do concerto, é ligado um aparelho de ar condicionado próximo a um deles e, após alguns minutos, percebe-se uma frequência de batimento $f_{bat}$ produzida pela quinta corda dos violões, no modo fundamental. Considerando que ambas as cordas permaneçam com o comprimento inicial $L_0$, determine a variação de temperatura sofrida pela corda do violão próximo ao ar condicionado.\n\n**Dados:**\n\n- constante elástica da corda: $k$;\n- massa específica linear da corda: $\\mu$;\n- coeficiente de dilatação linear: $\\alpha$;\n- frequência da quinta corda do violão afinado: $f$.\n\n**Observação:**\n\n- despreze o efeito da temperatura no outro violão.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d03",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Curvilínea|Cálculo de Raio de Curvatura (Analogia ao lançamento oblíquo)",
+   "Cinemática escalar|Derivada",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": null,
+  "st": "Uma partícula de carga $+Q$ e massa $m$ move-se pelo espaço presa a um carrinho. Esse movimento é regido pelas seguintes equações de posição nos três eixos, para $k$, $\\omega_1$ e $\\omega_2$ constantes:\n\n$$x(t)=\\dfrac{k}{\\omega_1}\\mathrm{sen}(\\omega_1t)-\\dfrac{k}{\\omega_2}\\mathrm{sen}(\\omega_2t)$$\n$$y(t)=\\dfrac{k}{\\omega_1}\\cos(\\omega_1t)+\\dfrac{k}{\\omega_2}\\cos(\\omega_2t)$$\n$$z(t)=\\dfrac{4k}{\\omega_1+\\omega_2}\\mathrm{sen}\\left(\\dfrac{\\omega_1+\\omega_2}{2}t\\right)$$\n\nDurante todo o movimento, um campo elétrico atua na partícula, o que provoca uma força que tende a arrancá-la do carrinho.\n\n**Dado:** coordenadas nos três eixos do campo elétrico: $(0,0,E)$.\n\nPortanto:\n\na) mostre que a partícula se move com velocidade escalar constante;\n\nb) determine os instantes em que a força provocada pelo campo elétrico na partícula é ortogonal à sua trajetória;\n\nc) determine as equações dos vetores aceleração tangencial e aceleração normal decompostos nos três eixos;\n\nd) supondo que em $t_x=\\dfrac{2\\pi}{\\omega_1+\\omega_2}$ a partícula se solte do carrinho, determine as acelerações normal e tangencial da partícula imediatamente após $t_x$.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d04",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Treliças|Treliça"
+  ],
+  "fig": "figuras/ime-2014/ime14-d04.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma estrutura em equilíbrio de peso desprezível em relação ao carregamento externo. As barras desta estrutura só resistem aos esforços normais de tração ou de compressão. Sobre o nó $D$ há uma carga vertical concentrada de $10\\ \\mathrm{kN}$, enquanto no nó $C$ há uma carga vertical concentrada de $10\\ \\mathrm{kN}$ e uma carga horizontal. Sabendo que o apoio $A$ não restringe o deslocamento vertical e a força de compressão na barra $AB$ é $5\\ \\mathrm{kN}$, determine:\n\na) a intensidade, em kN, e o sentido da carga horizontal no nó $C$;\n\nb) as reações de apoio, em kN, nos nós $A$ e $B$, indicando suas direções e sentidos;\n\nc) as barras que estão tracionadas, indicando suas magnitudes em kN;\n\nd) as barras que estão comprimidas, indicando suas magnitudes em kN.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d05",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Capacitores|Carga Armazenada",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2014/ime14-d05.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um circuito elétrico composto de quatro baterias, dois resistores fixos e dois resistores variáveis (reostatos) lineares. Os dois reostatos são iguais e os dois cursores (que ajustam os valores das resistências) são solidários. Um dos reostatos é imerso em 100 litros de água a uma temperatura inicial de $20\\ {}^\\circ\\mathrm C$ e um capacitor é conectado entre os nós $A$ e $B$. Sabendo que o potencial de $B$ é maior que o potencial de $A$ e que o capacitor está com uma carga de $0{,}0625\\ \\mathrm C$, determine a temperatura da água após uma hora de funcionamento do circuito.\n\n**Dados:**\n\n- massa específica da água: $1\\ \\mathrm{kg/L}$;\n- capacitor: $1000\\ \\mu\\mathrm F$;\n- calor específico da água: $4000\\ \\mathrm{J/(kg\\,{}^\\circ C)}$;\n- rendimento do processo de aquecimento: 95%;\n- resistência total do reostato: $12{,}5\\ \\Omega$.\n\n**Observação:**\n\n- despreze o tempo de carga do capacitor.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d06",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2014/ime14-d06.png",
+  "st": "Um corpo luminoso encontra-se posicionado sobre o eixo óptico de uma lente esférica convergente de distância focal $f$, distando $d$ do vértice da lente. Esse corpo se encontra sob a ação da gravidade e é lançado com velocidade $v$, formando um ângulo $\\theta$ com a horizontal.\n\n{{fig}}\n\nDetermine o ângulo de lançamento $\\theta$ necessário para que a distância entre esse eixo e a imagem do corpo luminoso produzida pela lente varie linearmente com o tempo, até o instante anterior ao de seu retorno ao eixo óptico.\n\n**Dados:**\n\n- $g=10\\ \\mathrm{m/s^2}$;\n- $v=4\\ \\mathrm{m/s}$;\n- $f=1{,}2\\ \\mathrm m$;\n- $d=2\\ \\mathrm m$.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d07",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Termodinâmica|Primeira Lei",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2014/ime14-d07.png",
+  "st": "{{fig}}\n\nNo interior de um ambiente submetido à pressão atmosférica, encontra-se um cilindro que contém $10\\ \\mathrm{mL}$ de um determinado gás ideal. Esse gás é mantido no interior do cilindro por um êmbolo móvel de área igual a $30\\ \\mathrm{cm^2}$, conforme apresentado na figura acima. Inicialmente a mola não exerce força sobre o êmbolo. Em seguida, o gás recebe uma quantidade de calor igual a 50% daquele rejeitado por uma máquina térmica, operando em um ciclo termodinâmico, cujas características técnicas se encontram listadas abaixo. Como consequência do processo de expansão, observa-se que a mola foi comprimida em $2\\ \\mathrm{cm}$. O rótulo de identificação do gás está ilegível, mas sabe-se que existem apenas duas opções – o gás é hélio ou oxigênio. Baseado em uma análise termodinâmica da situação descrita, identifique o gás.\n\n**Dados:**\n\n- temperaturas da fonte quente e da fonte fria da máquina térmica: $600\\ \\mathrm K$ e $450\\ \\mathrm K$;\n- razão entre o rendimento da máquina térmica e o do ciclo de Carnot associado: 0,8;\n- quantidade de calor recebido pela máquina térmica: $105\\ \\mathrm J$;\n- constante da mola: $3\\times10^4\\ \\mathrm{N/m}$;\n- pressão atmosférica: $1\\ \\mathrm{kgf/cm^2}$;\n- $1\\ \\mathrm{kgf}=10\\ \\mathrm N$;\n- peso do êmbolo: desprezível.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d08",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": "figuras/ime-2014/ime14-d08.png",
+  "st": "{{fig}}\n\nUm raio de luz monocromática incide perpendicularmente no fundo transparente de um balde cilíndrico, inicialmente em repouso. Continuando a sua trajetória, o raio de luz atravessa a água a uma distância $b$ do eixo $z$ (eixo de simetria do balde) até ser transmitido para o ar, de acordo com a figura acima.\n\nSe o balde e a água giram em torno do eixo $z$ a uma velocidade angular constante $\\omega$, calcule o menor valor de $b$ para o qual a luz sofre reflexão total.\n\n**Dados:**\n\n- índice de refração da água: $n$;\n- índice de refração do ar: 1;\n- raio do balde: $R>b$.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d09",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ime-2014/ime14-d09.png",
+  "st": "{{fig}}\n\nUma placa rígida e homogênea de massa $M$ e espessura desprezível está apoiada na quina de um degrau sem atrito e em equilíbrio, como mostrado na figura. Sobre a placa, encontra-se fixado um cubo de aresta $L$ e massa $m$, a uma distância $x$ do extremo esquerdo da placa. O extremo direito da placa está preso por um fio a um conjunto de polias, que sustenta uma esfera totalmente imersa em um líquido. Determine:\n\na) o valor de $x$, considerando que tanto o fio quanto a placa fazem um ângulo $\\alpha$ com a horizontal;\n\nb) o valor do raio $R$ da esfera.\n\n**Dados:**\n\n- massa específica da esfera: $\\rho_e$;\n- massa específica do líquido: $\\rho_L$;\n- aceleração da gravidade: $g$.\n- distância da quina ao extremo esquerdo da barra: $a$;\n- distância da quina ao extremo direito da barra: $b$.\n\n**Observação:**\n\n- considere o fio ideal e despreze a massa das polias.",
+  "gab": null
+ },
+ {
+  "id": "ime14-d10",
+  "prova": "IME",
+  "ano": "2014",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Geradores e Receptores|Associação de Geradores",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Geradores e Receptores|Rendimento"
+  ],
+  "fig": "figuras/ime-2014/ime14-d10.png",
+  "st": "{{fig}}\n\nA Figura 1 apresenta a planta de uma usina térmica de ciclo combinado. As saídas das máquinas térmicas 1 e 2 (MT1 e MT2) alimentam os geradores G1 e G2, fornecendo-lhes, respectivamente, as potências $P_{G1}$ e $P_{G2}$. As curvas de **Tensão Terminal** *versus* **Corrente do Gerador** dos dois geradores são apresentadas na Figura 2. Os dois geradores estão conectados em paralelo fornecendo uma potência de saída ($P_{\\text{saída}}$) de $\\dfrac{20\\,000}{3}\\ \\mathrm{kW}$, com uma tensão de $10\\ \\mathrm{kV}$. Determine:\n\na) a resistência interna de cada gerador;\n\nb) o percentual da carga total fornecida por cada gerador;\n\nc) a perda na resistência de cada gerador;\n\nd) as potências $P_{G1}$ e $P_{G2}$ fornecidas aos geradores;\n\ne) o rendimento do sistema.\n\n**Dados:**\n\n- a máquina térmica MT1 opera entre as temperaturas de $800\\ {}^\\circ\\mathrm C$ e $300\\ {}^\\circ\\mathrm C$ e o seu rendimento é 35% do rendimento máximo do ciclo de Carnot a ela associado;\n- a máquina térmica MT2 opera entre as temperaturas de $500\\ {}^\\circ\\mathrm C$ e $50\\ {}^\\circ\\mathrm C$ e o seu rendimento é 40% do rendimento máximo do ciclo de Carnot a ela associado.\n\n**Observação:**\n\n- considere nos geradores somente as perdas em suas resistências internas.",
+  "gab": null
+ }
+]

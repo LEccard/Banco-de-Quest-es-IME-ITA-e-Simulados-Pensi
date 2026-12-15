@@ -1,0 +1,495 @@
+[
+ {
+  "id": "ime15-f16",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2015/ime15-f16.png",
+  "st": "{{fig}}\n\nUm corpo puntiforme de massa $m_A$ parte de ponto $A$, percorrendo a rampa circular representada na figura acima, sem atrito, colide com outro corpo puntiforme de massa $m_B$, que se encontrava inicialmente em repouso no ponto $B$. Sabendo que este choque é perfeitamente inelástico e que o corpo resultante deste choque atinge o ponto $C$, ponto mais alto da rampa, com a menor velocidade possível mantendo o contato com a rampa, a velocidade inicial do corpo no ponto $A$, em $\\mathrm{m/s}$, é\n\n**Dados:**\n\n- raio da rampa circular: $2\\ \\mathrm m$;\n- aceleração da gravidade $g$: $10\\ \\mathrm{m/s^2}$;\n- massa $m_A$: $1\\ \\mathrm{kg}$;\n- massa $m_B$: $1\\ \\mathrm{kg}$.",
+  "alts": [
+   "10",
+   "20",
+   "$4\\sqrt{15}$",
+   "$10\\sqrt5$",
+   "$8\\sqrt5$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime15-f17",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": "figuras/ime-2015/ime15-f17.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma onda transversal na forma de um pulso ondulatório em uma corda esticada. A onda está se propagando no sentido positivo do eixo $x$ com velocidade igual a $0{,}5\\ \\mathrm{m/s}$. Se o deslocamento $y$, em metros, para uma coordenada $x$, em metros, no instante $t=0$ é dado por\n\n$$y(x)=\\dfrac{1}{x^2+4}$$\n\no deslocamento $y$, em centímetros, para $x=3$ metros e $t=2$ segundos é",
+  "alts": [
+   "5,50",
+   "6,25",
+   "8,50",
+   "12,50",
+   "15,25"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime15-f18",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/ime-2015/ime15-f18.png",
+  "st": "{{fig}}\n\nUma chapa rígida e homogênea encontra-se em equilíbrio. Com base nas dimensões apresentadas na figura, o valor da razão $x/a$ é",
+  "alts": [
+   "10,5975",
+   "11,5975",
+   "12,4025",
+   "12,5975",
+   "13,5975"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime15-f19",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2015/ime15-f19.png",
+  "st": "{{fig}}\n\nA figura acima mostra um circuito elétrico composto por resistências e fontes de tensão. Diante do exposto, a potência dissipada, em W, no resistor de $10\\ \\Omega$ do circuito é",
+  "alts": [
+   "3,42",
+   "6,78",
+   "9,61",
+   "12,05",
+   "22,35"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime15-f20",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "MHS|Pêndulo",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/ime-2015/ime15-f20.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um pêndulo simples constituído por um corpo de massa $4\\ \\mathrm g$ e carga $+50\\ \\mu\\mathrm C$ e um fio inextensível de $1\\ \\mathrm m$. Esse sistema se encontra sob a ação de um campo elétrico $\\vec E$ de $128\\ \\mathrm{kN/C}$, indicado na figura.\n\nConsiderando que o pêndulo oscile com amplitude pequena e que o campo gravitacional seja desprezível, o período de oscilação, em segundos, é",
+  "alts": [
+   "$\\dfrac{\\pi}{20}$",
+   "$\\dfrac{\\pi}{10}$",
+   "$\\dfrac{\\pi}{5}$",
+   "$\\dfrac{2\\pi}{5}$",
+   "$\\dfrac{4\\pi}{5}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime15-f21",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Uma partícula eletricamente carregada está presa a um carrinho que se move com velocidade de módulo constante por uma trajetória no plano $XY$ definida pela parábola\n\n$$y=x^2-9x+3$$\n\nSabe-se que, em $XY$, um campo magnético uniforme paralelo ao vetor $(3B,B)$ provoca força sobre a partícula. O ponto onde a partícula é submetida ao maior módulo de força magnética é",
+  "alts": [
+   "$(-6,;93)$",
+   "$(-3,;39)$",
+   "$(1,;-5)$",
+   "$(2,;-2)$",
+   "$(3,;-15)$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime15-f22",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ime-2015/ime15-f22.png",
+  "st": "{{fig}}\n\nDuas fontes puntiformes idênticas estão localizadas nos pontos $A$ e $B$. As fontes emitem ondas coerentes e em fase entre si. Se a distância $d$ entre as fontes é igual a um múltiplo inteiro positivo $N$ do comprimento de onda, o número de máximos de interferência que podem ser observados no eixo $x$ à direita do ponto $B$ é",
+  "alts": [
+   "$N-1$",
+   "$N$",
+   "$2N-1$",
+   "$2N$",
+   "infinitos"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime15-f23",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2015/ime15-f23.png",
+  "st": "{{fig}}\n\nUm varal de roupas é constituído por um fio de comprimento $10{,}0\\ \\mathrm m$ e massa $2{,}5\\ \\mathrm{kg}$, suspenso nas extremidades por duas hastes uniformes de $200\\ \\mathrm N$ de peso, com articulação nas bases, inclinadas de $45^\\circ$ em relação às bases e de iguais comprimentos. Um vento forte faz com que o fio vibre com pequena amplitude em seu quinto harmônico, sem alterar a posição das hastes. A frequência, em Hz, neste fio é\n\n**Observação:**\n\n- a vibração no fio não provoca vibração nas hastes.",
+  "alts": [
+   "3",
+   "5",
+   "10",
+   "20",
+   "80"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime15-f24",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ime-2015/ime15-f24.png",
+  "st": "{{fig}}\n\nA figura acima mostra um conjunto massa-mola conectado a uma roldana por meio de um cabo. Na extremidade do cabo há um recipiente na forma de um tronco de cone de $10\\ \\mathrm{cm}\\times20\\ \\mathrm{cm}\\times30\\ \\mathrm{cm}$ de dimensões (diâmetro da base superior × diâmetro da base inferior × altura) e com peso desprezível. O cabo é inextensível e também tem peso desprezível. Não há atrito entre o cabo e a roldana. No estado inicial, o carro encontra-se em uma posição tal que o alongamento na mola é nulo e o cabo não se encontra tracionado. A partir de um instante, o recipiente começa a ser completado lentamente com um fluido com massa específica de $3000\\ \\mathrm{kg/m^3}$. Sabendo que o coeficiente de rigidez da mola é $3300\\ \\mathrm{N/m}$ e a aceleração da gravidade é $10\\ \\mathrm{m/s^2}$, o alongamento da mola no instante em que o recipiente se encontrar totalmente cheio, em cm, é igual a",
+  "alts": [
+   "0,5",
+   "1,5",
+   "5,0",
+   "10,0",
+   "15,0"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime15-f25",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2015/ime15-f25.png",
+  "st": "{{fig}}\n\nA figura acima mostra um sistema posicionado no vácuo formado por um recipiente contendo um gás ideal de massa molecular $M$ e calor específico $c$ em duas situações distintas. Esse recipiente é fechado por um êmbolo preso a uma mola de constante elástica $k$, ambos de massa desprezível. Inicialmente (Situação 1), o sistema encontra-se em uma temperatura $T_0$, o êmbolo está a uma altura $h_0$ em relação à base do recipiente e a mola comprimida de $x_0$ em relação ao seu comprimento relaxado.\n\nSe uma quantidade de calor $Q$ for fornecida ao gás (Situação 2), fazendo com que o êmbolo se desloque para uma altura $h$ e a mola passe a estar comprimida de $x$, a grandeza que varia linearmente com $Q$ é",
+  "alts": [
+   "$x+h$",
+   "$x-h$",
+   "$(x+h)^2$",
+   "$(x-h)^2$",
+   "$xh$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime15-f26",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/ime-2015/ime15-f26.png",
+  "st": "{{fig}}\n\nA figura acima representa uma lâmina de espessura e densidade constantes na forma de um semicírculo de raio $a$. A lâmina está suspensa por um fio no ponto $A$ e o seu centro de massa está a uma distância de $\\dfrac{4a}{3\\pi}$ da reta que contém o segmento $DB$. Uma das metades da lâmina é retirada após um corte feito ao longo do segmento $AC$. Para a metade que permanece suspensa pelo ponto $A$ nessa nova situação de equilíbrio, a tangente do ângulo que a direção do segmento de reta $AC$ passa a fazer com a vertical é",
+  "alts": [
+   "$\\dfrac{3}{4\\pi-3}$",
+   "$\\dfrac{4\\pi}{3\\pi-4}$",
+   "$\\dfrac{\\pi}{\\pi-3}$",
+   "$\\dfrac{4}{3\\pi-4}$",
+   "$\\dfrac{4}{4-\\pi}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime15-f27",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2015/ime15-f27.png",
+  "st": "{{fig}}\n\nA Figura 1 apresenta um sistema composto por um trilho fixo em U e uma barra móvel que se desloca na vertical com velocidade $v$ suspensa por um balão de massa desprezível. O trilho e a barra são condutores elétricos e permanecem sempre em contato sem atrito. Este conjunto está em uma região sujeita a uma densidade de fluxo magnético $\\vec B$ que forma com a horizontal um ângulo $\\theta$, como ilustrado na Figura 2.\n\nDiante do exposto, o valor da corrente induzida no sistema, em ampères, no estado estacionário é:\n\n**Dados:**\n\n- massa da barra: $1\\ \\mathrm{kg}$;\n- aceleração da gravidade $g$: $10\\ \\mathrm{m/s^2}$;\n- ângulo $\\theta$ entre a horizontal e o vetor $B$: $60^\\circ$;\n- massa específica do ar: $1{,}2\\ \\mathrm{kg/m^3}$;\n- volume constante do balão: $0{,}5\\ \\mathrm{m^3}$;\n- comprimento da barra entre os trilhos: $0{,}2\\ \\mathrm m$;\n- densidade de fluxo magnético $B$: $4\\ \\mathrm T$.\n\n**Observação:**\n\n- despreze a massa do balão com o hélio e o atrito entre a barra e os trilhos.",
+  "alts": [
+   "5,7",
+   "10,0",
+   "23,0",
+   "30,0",
+   "40,0"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime15-f28",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Hidrostática|Tubo em U"
+  ],
+  "fig": "figuras/ime-2015/ime15-f28.png",
+  "st": "{{fig}}\n\nEm um laboratório localizado em um planeta desconhecido, um grupo de pesquisadores observa o deslizamento de um bloco em um plano inclinado. Nota-se que o bloco parte do repouso e atinge o final da rampa em 10 segundos e com velocidade de $4\\ \\mathrm{m/s}$. Neste mesmo ambiente, encontra-se instalado um manômetro do tipo “tubo em U” que tem por objetivo medir o diferencial de pressão entre dois reservatórios que se localizam em cada ponta do tubo. Sabe-se que o fluido manométrico é feito através da mistura da mesma quantidade em massa de dois óleos miscíveis distintos. Levando em conta os dados abaixo, pode-se afirmar que o coeficiente de atrito (dinâmico) entre o bloco e o plano inclinado na situação física descrita é:\n\n**Dados:**\n\n- altura máxima do plano em relação à horizontal: $6\\ \\mathrm m$;\n- comprimento da rampa: $10\\ \\mathrm m$;\n- diferença entre as pressões nos reservatórios: $0{,}18\\ \\mathrm{kPa}$;\n- cota de desnível do fluido manométrico: $30\\ \\mathrm{cm}$;\n- massas específicas dos óleos: $0{,}3\\ \\mathrm{g/cm^3}$, $0{,}9\\ \\mathrm{g/cm^3}$.\n\n**Observação:**\n\n- considere que a massa, em kg, da mistura dos óleos é igual a soma das massas, em kg, das massas de cada óleo.",
+  "alts": [
+   "0,25",
+   "0,45",
+   "0,50",
+   "0,70",
+   "0,75"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime15-f29",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Capacitores|Circuito RC (Thevenin)",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2015/ime15-f29.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um circuito elétrico e um sistema de balança. O circuito é composto por uma Fonte em $U$, cinco resistores, um capacitor, um quadrado formado por um fio homogêneo, duas chaves e um eletroímã interligados por fios de resistência desprezível. O sistema de balança é composto por um bloco e um balde de massa desprezível que está sendo preenchido por água através de um dispositivo. Sabe-se que, imediatamente após o carregamento do capacitor, a chave $Ch_a$ se abrirá e a chave $Ch_b$ se fechará, fazendo com que o capacitor alimente o eletroímã, de modo que este acione um dispositivo que interromperá o fluxo de água para o balde. O valor do capacitor para que o sistema balde e bloco fique em equilíbrio e a energia dissipada no fio a partir do momento em que o capacitor esteja completamente carregado até o vigésimo segundo são, respectivamente\n\n**Dados:**\n\n- $U=100\\ \\mathrm V$;\n- resistência total do fio: $32\\ \\mathrm{k\\Omega}$;\n- fluxo de água: $200\\ \\mathrm{mL/s}$;\n- massa específica da água $=1\\ \\mathrm{g/cm^3}$;\n- massa do bloco: $0{,}8\\ \\mathrm{kg}$.\n\n**Observações:**\n\n- despreze a massa do balde;\n- considere o capacitor carregado em um tempo correspondente a cinco vezes a constante de tempo.",
+  "alts": [
+   "$6\\ \\mu\\mathrm F$ e $10\\ \\mathrm J$",
+   "$8\\ \\mu\\mathrm F$ e $10\\ \\mathrm J$",
+   "$8\\ \\mu\\mathrm F$ e $20\\ \\mathrm J$",
+   "$10\\ \\mu\\mathrm F$ e $10\\ \\mathrm J$",
+   "$10\\ \\mu\\mathrm F$ e $20\\ \\mathrm J$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime15-f30",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ime-2015/ime15-f30.png",
+  "st": "{{fig}}\n\nUm capacitor de placas paralelas carregado gera um campo elétrico constante em seu interior. Num instante inicial, uma partícula de massa $m$ e carga $+Q$, localizada no interior do capacitor, é liberada com velocidade nula. Neste mesmo instante, o capacitor começa a girar com velocidade angular constante $\\omega$ em torno do eixo $z$. Enquanto estiver no interior do capacitor e antes de colidir com uma das placas, a trajetória da carga será uma\n\n**Observação:**\n\n- desconsidere as ações dos campos magnético e gravitacional.",
+  "alts": [
+   "superposição de um movimento circular uniforme com um movimento uniforme no eixo Y.",
+   "superposição de um movimento circular uniforme com um movimento uniforme no eixo X.",
+   "elipse, não se constituindo uma circunferência.",
+   "circunferência.",
+   "parábola."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime15-d01",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2015/ime15-d01.png",
+  "st": "{{fig}}\n\nUma mola comprimida por uma deformação $x$ está em contato com um corpo de massa $m$, que se encontra inicialmente em repouso no Ponto A da rampa circular. O corpo é liberado e inicia um movimento sem atrito na rampa. Ao atingir o ponto B sob um ângulo $\\theta$ indicado na figura, o corpo abandona a superfície da rampa. No ponto mais alto da trajetória, entra em contato com uma superfície plana horizontal com coeficiente de atrito cinético $\\mu$. Após deslocar-se por uma distância $d$ nesta superfície horizontal, o corpo atinge o repouso. Determine, em função dos parâmetros mencionados:\n\na) a altura final do corpo $H_f$ em relação ao solo;\n\nb) a distância $d$ percorrida ao longo da superfície plana horizontal.\n\n**Dados:**\n\n- aceleração da gravidade: $g$;\n- constante elástica da mola: $k$;\n- raio da rampa circular: $h$.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d02",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "MHS|Massa Mola",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2015/ime15-d02.png",
+  "st": "{{fig}}\n\nUm corpo com massa $m$, inicialmente em repouso sobre uma superfície horizontal e preso a uma mola de constante elástica $k$, representado na figura, recebe um impulso $I$, para a direita, dando início a um Movimento Harmônico Simples (MHS). Inicialmente não existe atrito entre o corpo e a superfície horizontal devido à presença de um lubrificante. Contudo, após 1000 ciclos do MHS, o lubrificante perde eficiência e passa a existir atrito constante entre o corpo e a superfície horizontal. Diante do exposto, determine:\n\na) a máxima amplitude de oscilação;\n\nb) o módulo da aceleração máxima;\n\nc) a máxima energia potencial elástica;\n\nd) a distância total percorrida pelo corpo até que este pare definitivamente.\n\n**Dados:**\n\n- massa do corpo: $m=2\\ \\mathrm{kg}$;\n- impulso aplicado ao corpo: $I=4\\ \\mathrm{kg\\cdot m/s}$;\n- constante elástica da mola: $k=8\\ \\mathrm{N/m}$;\n- coeficiente de atrito: $\\mu=0{,}1$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.\n\n**Observação:**\n\n- a massa da mola é desprezível em relação à massa do corpo.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d03",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Capacitores|Energia Armazenada",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": [
+   "figuras/ime-2015/ime15-d03-1.png",
+   "figuras/ime-2015/ime15-d03-2.png"
+  ],
+  "st": "{{fig}}\n\n{{fig2}}\n\nUm feixe de elétrons atravessa um capacitor carregado e furado em suas duas placas paralelas ao plano $yz$, sendo acelerado durante a sua permanência no interior do capacitor, conforme as figuras. Logo após deixar o capacitor, o feixe penetra em uma região do espaço sujeita a um campo magnético uniforme, conforme indicado nas figuras. Sabendo que a coordenada $x$ de qualquer elétron do feixe é não decrescente, determine:\n\na) o módulo da velocidade final dos elétrons;\n\nb) as coordenadas do ponto onde o feixe deixa a região sujeita ao campo magnético;\n\nc) a tensão $E$ para que se obtenha $\\theta=0$;\n\nd) os valores $\\alpha$ e $\\beta$ tais que, para um valor muito alto de $E$, a coordenada $x$ do ponto onde o feixe de elétrons deixa a região do campo magnético possa ser aproximada por $X_{\\text{saída}}\\approx\\alpha E^\\beta$.\n\n**Dados:**\n\n- carga do elétron: $-q$;\n- massa do elétron: $m$;\n- tensão aplicada ao capacitor: $E$;\n- capacitância do capacitor: $C$;\n- coordenadas do vetor campo magnético dentro da região ABCD: $(0,0,+B)$;\n- comprimento dos segmentos AB e CD: $L$;\n- comprimento dos segmentos BC e AD: infinito;\n- velocidade inicial do feixe de elétrons: $v_0$.\n\n**Observações:**\n\n- todas as respostas não devem ser expressas em função de $\\theta$;\n- a trajetória do feixe antes de entrar no capacitor coincide com o semieixo $x$ negativo;\n- o campo elétrico no interior do capacitor é constante;\n- não há campo gravitacional presente.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d04",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Solenoide",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": "figuras/ime-2015/ime15-d04.png",
+  "st": "{{fig}}\n\nConsidere a figura acima. A bobina I, com $N_1$ espiras, corrente $i$ e comprimento $L$, gera um campo magnético constante na região da bobina II. Devido à variação da temperatura da água que passa no cano, surge uma tensão induzida na bobina II com $N_2$ espiras e raio inicial $r_0$. Determine a tensão induzida na bobina II medida pelo voltímetro da figura.\n\n**Dados:**\n\n- permissividade da água: $\\mu$;\n- coeficiente de dilatação da bobina: $\\alpha$;\n- variação temporal da temperatura: $b$.\n\n**Observações:**\n\n- considere que $\\dfrac{\\Delta r^2}{\\Delta t}\\approx2r_0\\dfrac{\\Delta r}{\\Delta t}$, onde $\\Delta r$ e $\\Delta t$ são respectivamente, a variação do raio da bobina II e a variação do tempo;\n- suponha que o campo magnético a que a bobina II está sujeita é constante na região da bobina e igual à determinada no eixo central das bobinas.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d05",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Treliças|Treliça",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2015/ime15-d05.png",
+  "st": "{{fig}}\n\nA figura mostra uma estrutura em equilíbrio, formada por barras fixadas por pinos. As barras AE e DE são feitas de um material uniforme e homogêneo. Cada uma das barras restantes tem massa desprezível e seção transversal circular de $16\\ \\mathrm{mm}$ de diâmetro. O apoio B, deformável, é elástico e só apresenta força de reação na horizontal. No ponto D, duas cargas são aplicadas, sendo uma delas conhecida e igual a $10\\ \\mathrm{kN}$ e outra na direção vertical, conforme indicadas na figura. Sabendo que a estrutura no ponto B apresenta um deslocamento horizontal para a esquerda de $2\\ \\mathrm{cm}$, determine:\n\na) a magnitude e o sentido da reação do apoio B;\n\nb) as reações horizontal e vertical no apoio A da estrutura, indicando seu sentido;\n\nc) a magnitude e o sentido da carga vertical concentrada no ponto D;\n\nd) o esforço normal (força) por unidade de área da barra BC, indicando sua magnitude e seu tipo (tração ou compressão).\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- densidade linear de massa: $\\mu=100\\ \\mathrm{kg/m}$;\n- constante elástica do apoio B: $k=1600\\ \\mathrm{kN/m}$.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d06",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2015/ime15-d06.png",
+  "st": "{{fig}}\n\nA figura acima apresenta um circuito composto por quatro baterias e três resistores. Sabendo-se que $I_1$ é igual a $10\\dfrac UR$, determine, em função de $U$ e $R$:\n\na) a resistência $r$;\n\nb) o somatório de $I_1$, $I_2$ e $I_3$;\n\nc) a potência total dissipada pelos resistores;\n\nd) a energia consumida pelo resistor $3R$ em 30 minutos.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d07",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Acústica|Doppler"
+  ],
+  "fig": "figuras/ime-2015/ime15-d07.png",
+  "st": "{{fig}}\n\nA figura acima apresenta duas fontes sonoras P e Q que emitem ondas de mesma frequência. As fontes estão presas às extremidades de uma haste que gira no plano da figura com velocidade angular constante em torno do ponto C, equidistante de P e Q. Um observador, situado no ponto B também no plano da figura, percebe dois tons sonoros simultâneos distintos devido ao movimento das fontes. Sabendo-se que, para o observador, o menor intervalo de tempo entre a percepção de tons com a máxima frequência possível é $T$ e a razão entre a máxima e a mínima frequência de tons é $k$, determine a distância entre as fontes.\n\n**Dado:** velocidade da onda sonora: $v$.\n\n**Observação:**\n\n- a distância entre B e C é maior que a distância entre P e C.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d08",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2015/ime15-d08.png",
+  "st": "{{fig}}\n\nA figura acima mostra uma rampa AB no formato de um quarto de circunferência de centro O e raio $r$. Essa rampa está apoiada na interface de dois meios de índices de refração $n_1$ e $n_2$. Um corpo de dimensões desprezíveis é lançado do ponto A com velocidade escalar $v_0$, desliza sem atrito pela rampa e desprende-se dela por efeito da gravidade. Nesse momento, o corpo emite um feixe de luz perpendicular à sua trajetória na rampa, que encontra a Base 2 a uma distância $d$ do ponto P.\n\nDetermine:\n\na) a altura relativa à Base 1 no momento em que o corpo se desprende da rampa, em função de $v_0$;\n\nb) o valor de $v_0$ para que $d$ seja igual a $0{,}75\\ \\mathrm m$;\n\nc) a faixa de valores que $d$ pode assumir, variando-se $v_0$.\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- raio da rampa: $|\\overline{OA}|=2\\ \\mathrm m$;\n- espessura do meio 2: $h=1\\ \\mathrm m$;\n- índice de refração do meio 1: $n_1=1$;\n- índice de refração do meio 2: $n_2=4/3$.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d09",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": [
+   "figuras/ime-2015/ime15-d09-1.png",
+   "figuras/ime-2015/ime15-d09-2.png"
+  ],
+  "st": "Uma fábrica produz um tipo de resíduo industrial na fase líquida que, devido à sua toxidade, deve ser armazenado em um tanque especial monitorado à distância, para posterior tratamento e descarte. Durante uma inspeção diária, o controlador desta operação verifica que o medidor de capacidade do tanque se encontra inoperante, mas uma estimativa confiável indica que 1/3 do volume do tanque se encontra preenchido pelo resíduo. O tempo estimado para que o novo medidor esteja totalmente operacional é de três dias e neste intervalo de tempo a empresa produzirá, no máximo, oito litros por dia de resíduo.\n\nDurante o processo de tratamento do resíduo, constata-se que, com o volume já previamente armazenado no tanque, são necessários dois minutos para que uma determinada quantidade de calor eleve a temperatura do líquido em $60\\ {}^\\circ\\mathrm C$. Adicionalmente, com um corpo feito do mesmo material do tanque de armazenamento, são realizadas duas experiências relatadas abaixo:\n\n**Experiência 1:** Confecciona-se uma chapa de espessura $10\\ \\mathrm{mm}$ cuja área de seção reta é um quadrado de lado $500\\ \\mathrm{mm}$. Com a mesma taxa de energia térmica utilizada no aquecimento do resíduo, nota-se que a face esquerda da chapa atinge a temperatura de $100\\ {}^\\circ\\mathrm C$ enquanto que a face direita alcança $80\\ {}^\\circ\\mathrm C$.\n\n{{fig}}\n\n**Experiência 2:** A chapa da experiência anterior é posta em contato com uma chapa padrão de mesma área de seção reta e espessura $210\\ \\mathrm{mm}$. Nota-se que, submetendo este conjunto a 50% da taxa de calor empregada no tratamento do resíduo, a temperatura da face livre da chapa padrão é $60\\ {}^\\circ\\mathrm C$ enquanto que a face livre da chapa da experiência atinge $100\\ {}^\\circ\\mathrm C$.\n\n{{fig2}}\n\nCom base nestes dados, determine se o tanque pode acumular a produção do resíduo nos próximos três dias sem risco de transbordar. Justifique sua conclusão através de uma análise termodinâmica da situação descrita e levando em conta os dados abaixo:\n\n**Dados:**\n\n- calor específico do resíduo: $5000\\ \\mathrm{J/(kg\\,{}^\\circ C)}$;\n- massa específica do resíduo: $1200\\ \\mathrm{kg/m^3}$;\n- condutividade térmica da chapa padrão: $420\\ \\mathrm{W/(m\\,{}^\\circ C)}$.",
+  "gab": null
+ },
+ {
+  "id": "ime15-d10",
+  "prova": "IME",
+  "ano": "2015",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Hidrostática|Pascal/Prensa Hidráulica",
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Associação de Molas"
+  ],
+  "fig": "figuras/ime-2015/ime15-d10.png",
+  "st": "{{fig}}\n\nQuatro corpos rígidos e homogêneos (I, II, III e IV) de massa específica $\\mu_0$, todos com espessura $a$ (profundidade em relação à figura), encontram-se em equilíbrio estático, com dimensões de seção reta representadas na figura. Os corpos I, II e IV apresentam seção reta quadrada, sendo: o corpo I apoiado em um plano inclinado sem atrito e sustentado por um fio ideal; o corpo II apoiado no êmbolo menor de diâmetro $2a$ de uma prensa hidráulica que contém um líquido ideal; e o corpo IV imerso em um tanque contendo dois líquidos de massa específica $\\mu_1$ e $\\mu_2$. O corpo III apresenta seção reta em forma de H e encontra-se pivotado exatamente no ponto correspondente ao seu centro de gravidade. Um sistema de molas ideais, comprimido de $x$, atua sobre o corpo III. O sistema de molas é composto por três molas idênticas de constante elástica $K_1$ associadas a outra mola de constante elástica $K_2$. No vértice superior direito do corpo III encontra-se uma força proveniente de um cabo ideal associado a um conjunto de polias ideais que sustentam o corpo imerso em dois líquidos imiscíveis. A parte inferior direita do corpo III se encontra imersa em um dos líquidos e a parte inferior esquerda está totalmente apoiada sobre o êmbolo maior de diâmetro $3a$ da prensa hidráulica. Determine o ângulo $\\beta$ do plano inclinado em função das variáveis enunciadas, assumindo a condição de equilíbrio estático na geometria apresentada e a aceleração da gravidade como $g$.",
+  "gab": null
+ }
+]
