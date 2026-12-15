@@ -1,0 +1,486 @@
+[
+ {
+  "id": "ime12-f16",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ime-2012/ime12-f16.png",
+  "st": "{{fig}}\n\nA figura 1 mostra dois corpos de massas iguais a $m$ presos por uma haste rígida de massa desprezível, na iminência do movimento sobre um plano inclinado, de ângulo $\\theta$ com a horizontal. Na figura 2, o corpo inferior é substituído por outro com massa $2m$. Para as duas situações, o coeficiente de atrito estático é $\\mu$ e o coeficiente de atrito cinético é $\\mu/2$ para a massa superior, e não há atrito para a massa inferior. A aceleração do conjunto ao longo do plano inclinado, na situação da figura 2, é",
+  "alts": [
+   "$(2g\\,\\mathrm{sen}\\,\\theta)/3$",
+   "$(3g\\,\\mathrm{sen}\\,\\theta)/2$",
+   "$(g\\,\\mathrm{sen}\\,\\theta)/2$",
+   "$g(2\\,\\mathrm{sen}\\,\\theta-\\cos\\theta)$",
+   "$g(2\\,\\mathrm{sen}\\,\\theta+\\cos\\theta)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime12-f17",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2012/ime12-f17.png",
+  "st": "{{fig}}\n\nUm objeto de massa $m$ e carga $+q$ faz um movimento circular uniforme, com velocidade escalar tangencial $v$, preso a um trilho sem atrito de raio $r$. Sabendo que o objeto está sujeito a um campo magnético de módulo $B$, paralelo ao plano do trilho conforme mostra a figura, o módulo da força normal contra o trilho, em função de $\\theta$, é",
+  "alts": [
+   "$qvB\\,\\mathrm{sen}\\,\\theta+mv^2/r$",
+   "$\\left|qvB\\,\\mathrm{sen}\\,\\theta-mv^2/r\\right|$",
+   "$\\left|qvB\\cos\\theta-mv^2/r\\right|$",
+   "$v\\sqrt{q^2B^2\\,\\mathrm{sen}^2\\theta+m^2v^2/r^2}$",
+   "$v\\sqrt{q^2B^2\\cos^2\\theta+m^2v^2/r^2}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime12-f18",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano"
+  ],
+  "fig": "figuras/ime-2012/ime12-f18.png",
+  "st": "{{fig}}\n\nNum instante inicial, um espelho começa a girar em uma de suas extremidades, apoiada em $P$, com aceleração angular constante e valor inicial de $\\theta=\\pi/2$. A trajetória que a imagem do objeto puntiforme parado em $Q$ percorre até que a outra extremidade do espelho atinja o solo é um(a)",
+  "alts": [
+   "semicircunferência.",
+   "arco de parábola.",
+   "arco de senóide.",
+   "arco de espiral.",
+   "arco de elipse, sem se constituir em uma circunferência."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime12-f19",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2012/ime12-f19.png",
+  "st": "{{fig}}\n\nA figura mostra um corpo cúbico de $50\\ \\mathrm{cm}$ de aresta suspenso por dois cabos $AB$ e $AC$ em equilíbrio. Sabe-se que o peso específico volumétrico do material do corpo cúbico, a rigidez da mola do cabo $AC$ e o comprimento do cabo $AC$ antes da colocação do corpo cúbico são iguais a $22{,}4\\ \\mathrm{kN/m^3}$, $10{,}0\\ \\mathrm{kN/m}$ e $0{,}5\\ \\mathrm m$. O valor do comprimento do cabo $AB$, em metros, após a colocação do corpo cúbico é\n\n**Adote:** $\\sqrt3=1{,}73$ e $\\sqrt2=1{,}41$.",
+  "alts": [
+   "$1{,}0$",
+   "$1{,}5$",
+   "$2{,}0$",
+   "$2{,}5$",
+   "$3{,}0$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime12-f20",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2012/ime12-f20.png",
+  "st": "{{fig}}\n\nDuas bolas, 1 e 2, movem-se em um piso perfeitamente liso. A bola 1, de massa $m_1=2\\ \\mathrm{kg}$, move-se no sentido da esquerda para direita com velocidade $v_1=1\\ \\mathrm{m/s}$. A bola 2, de massa $m_2=1\\ \\mathrm{kg}$, move-se com ângulo de $60^\\circ$ com o eixo $x$, com velocidade $v_2=2\\ \\mathrm{m/s}$. Sabe-se que o coeficiente de atrito cinético entre as bolas e o piso rugoso é $0{,}10\\sec^2\\beta$ e a aceleração gravitacional é $10\\ \\mathrm{m/s^2}$. Ao colidirem, permanecem unidas após o choque e movimentam-se em um outro piso rugoso, conforme mostra a figura. A distância percorrida, em metros, pelo conjunto bola 1 e bola 2 até parar é igual a",
+  "alts": [
+   "$0{,}2$",
+   "$0{,}5$",
+   "$0{,}7$",
+   "$0{,}9$",
+   "$1{,}2$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime12-f21",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": null,
+  "st": "Um capacitor de placas paralelas, entre as quais existe vácuo, está ligado a uma fonte de tensão. Ao se introduzir um dielétrico entre as placas,",
+  "alts": [
+   "a carga armazenada nas placas aumenta.",
+   "o campo elétrico na região entre as placas aumenta.",
+   "a diferença de potencial entre as placas aumenta.",
+   "a capacitância diminui.",
+   "a energia armazenada no capacitor diminui."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime12-f22",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2012/ime12-f22.png",
+  "st": "{{fig}}\n\nA figura apresenta um fio condutor rígido sustentado por dois segmentos, imersos em uma região com campo magnético uniforme de módulo $B$, que aponta para dentro da página. O primeiro segmento é composto de uma mola ($M_1$) e o segundo de uma associação de duas molas ($M_2$ e $M_3$). Ao passar uma corrente elétrica por esse condutor, cada segmento apresenta uma tração $T$. Sabe-se que o campo magnético não atua sobre as molas e que a deformação da mola $M_1$ é $x$. A relação entre a diferença de potencial a que o fio é submetido e o produto das deformações dos segmentos é igual a\n\n**Dados:**\n\n- comprimento do fio: $L$\n- resistência do fio: $R$\n- massa do fio: $M$\n- constante elástica da mola $M_1$: $k$\n- constante elástica das molas $M_2$ e $M_3$: $2k$\n- módulo do campo magnético: $B$\n- aceleração da gravidade: $g$",
+  "alts": [
+   "$R(Mg-T)/L.B.x$",
+   "$R(Mg-2T)/L.B.x^2$",
+   "$R(Mg-2T)/4.L.B.x^2$",
+   "$(Mg-T)/2.R.L.B.x$",
+   "$(Mg-2T)/2.R.L.B.x$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime12-f23",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Em problemas relacionados ao aproveitamento de energia térmica, é comum encontrar expressões com o seguinte formato: $V=k\\cdot\\alpha\\cdot\\beta$, onde:\n\n- $V$: variável de interesse com dimensão de razão entre a potência e o produto área $\\times$ temperatura;\n- $\\alpha$: representa a taxa de variação de temperatura com relação a uma posição;\n- $\\beta$: é a viscosidade dinâmica de um fluido, cuja dimensão é a razão (força $\\times$ tempo)/área.\n\nSabendo-se que as dimensões básicas para temperatura, comprimento e tempo são designadas pelos símbolos $\\theta$, $L$ e $T$, a dimensão de $k$ é dada por",
+  "alts": [
+   "$L^{-2}\\theta^{-2}T^{-1}$",
+   "$L^{2}\\theta^{-2}T^{-2}$",
+   "$L^{-2}\\theta^{-2}T$",
+   "$L^{-2}\\theta^{-2}T^{2}$",
+   "$L^{-2}\\theta^{2}T^{-1}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime12-f24",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2012/ime12-f24.png",
+  "st": "{{fig}}\n\nA Figura 1 apresenta um circuito elétrico e a Figura 2 um corpo lançado obliquamente. Na situação inicial do circuito elétrico, a chave $k$ faz contato com o ponto $a$, carregando o capacitor $C$ com uma energia de $0{,}0162\\ \\mathrm J$. Em certo instante $t_0$, o corpo é lançado com velocidade $v_0$, com um ângulo de $30^\\circ$ e, simultaneamente, a chave $k$ é transferida para o ponto $b$. Sabe-se que a energia dissipada no resistor de $3\\ \\Omega$ entre $t_0$ e o instante em que a partícula atinge a altura máxima é igual a $432\\ \\mathrm J$. O alcance do lançamento em metros é",
+  "alts": [
+   "$1350\\sqrt3$",
+   "$1440\\sqrt3$",
+   "$1530\\sqrt3$",
+   "$1620\\sqrt3$",
+   "$1710\\sqrt3$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime12-f25",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Lentes|Associação de Lentes"
+  ],
+  "fig": "figuras/ime-2012/ime12-f25.png",
+  "st": "{{fig}}\n\nA figura apresenta o esquema de um telescópio refletor composto de:\n\n- um espelho esférico de Gauss com distância focal $f_E$;\n- um espelho plano inclinado $45^\\circ$ em relação ao eixo principal do espelho esférico e disposto a uma distância $a$ do vértice do espelho esférico, sendo $a<f_E$;\n- uma lente ocular delgada convergente com distância focal $f_L$, disposta a uma distância $b$ do eixo do espelho esférico.\n\nPara que um objeto no infinito, cujos raios luminosos são oblíquos ao eixo óptico do espelho esférico, apresente uma imagem final focada nas condições usuais de observação (imagem da ocular no seu plano focal) o valor de $b$ deve ser:",
+  "alts": [
+   "$f_L+f_E-a$",
+   "$f_E-f_L-a$",
+   "$\\dfrac{f_Lf_E}{a}$",
+   "$\\dfrac{af_E}{f_L}$",
+   "$f_L+\\dfrac{af_E}{f_L}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime12-f26",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "As componentes da velocidade em função do tempo ($t$) de um corpo em MCU de velocidade angular $2\\ \\mathrm{rad/s}$ são:\n\n$$v_x=3\\cos2t\\,;\\qquad v_y=3\\,\\mathrm{sen}\\,2t.$$\n\nConsidere as seguintes afirmações:\n\nI) O vetor momento linear é constante.\n\nII) A aceleração é nula, pois o momento da força que atua sobre o corpo em relação ao ponto $(0,0)$ é nulo.\n\nIII) O trabalho da força que atua no corpo é nulo.\n\nÉ correto APENAS o que se afirma em",
+  "alts": [
+   "II",
+   "III",
+   "I e II",
+   "I e III",
+   "II e III"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime12-f27",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2012/ime12-f27.png",
+  "st": "{{fig}}\n\nA figura apresenta uma placa positiva metálica $P_1$, de massa desprezível, fixada no teto, que dista $10\\ \\mathrm{cm}$ de uma placa idêntica $P_2$. Ambas constituem um capacitor de $16\\ \\mathrm{pF}$, carregado com $32\\ \\mathrm{pC}$. A placa $P_2$ está colada em um bloco de madeira com massa $m=1\\ \\mathrm{kg}$, mantido em repouso, encostado sobre uma mola não comprimida. Libera-se o movimento do bloco e, no instante que a compressão da mola é máxima, fecha-se a chave $S$. Sabe-se que nesse instante a potência dissipada em $R_2$ é $2/3\\ \\mathrm W$ e que a aceleração da gravidade é $g=10\\ \\mathrm{m/s^2}$. A constante da mola, em N/m, é",
+  "alts": [
+   "$100$",
+   "$120$",
+   "$150$",
+   "$160$",
+   "$180$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime12-f28",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/ime-2012/ime12-f28.png",
+  "st": "{{fig}}\n\nUma luz com comprimento de onda $\\lambda$ incide obliquamente sobre duas fendas paralelas, separadas pela distância $a$. Após serem difratados, os feixes de luz que emergem das fendas sofrem interferência e seus máximos podem ser observados num anteparo, situado a uma distância $d$ $(d\\gg a)$ das fendas. Os valores de $\\theta$ associados aos máximos de intensidades no anteparo são dados por:",
+  "alts": [
+   "$\\cos\\theta=n\\lambda/a-\\cos\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$",
+   "$\\mathrm{sen}\\,\\theta=(2n+1)\\lambda/a-\\mathrm{sen}\\,\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$",
+   "$\\mathrm{sen}\\,\\theta=n\\lambda/a-\\mathrm{sen}\\,\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$",
+   "$\\cos\\theta=n\\lambda/a-\\mathrm{sen}\\,\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$",
+   "$\\mathrm{sen}\\,\\theta=2n\\lambda/a-\\cos\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime12-f29",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": null,
+  "st": "Um corpo estava em órbita circular em torno da Terra a uma distância do solo igual a $2R_T$, sendo $R_T$ o raio da Terra. Esse corpo é colocado em órbita de outro planeta que tem $1/20$ da massa e $1/3$ do raio da Terra. A distância ao solo deste novo planeta, de modo que sua energia cinética seja $1/10$ da energia cinética de quando está em torno da Terra é:",
+  "alts": [
+   "$5/6\\ R_T$",
+   "$R_T$",
+   "$7/6\\ R_T$",
+   "$4/3\\ R_T$",
+   "$3/2\\ R_T$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime12-f30",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2012/ime12-f30.png",
+  "st": "{{fig}}\n\nUma chapa triangular, cujo material constituinte tem 3 vezes a densidade específica da água, está parcialmente imersa na água, podendo girar sem atrito em torno do ponto $P$, situado na superfície da água. Na parte superior da chapa, há uma carga positiva que interage com uma carga negativa presa no teto. Sabe-se que, se colocadas a uma distância $L$, essas cargas de massas desprezíveis provocam uma força de atração igual ao peso da chapa. Para manter o equilíbrio mostrado na figura, a razão $d/L$, onde $d$ é a distância entre as cargas, deve ser igual a",
+  "alts": [
+   "$\\dfrac{\\sqrt{10}}{6}$",
+   "$\\dfrac{3\\sqrt{10}}{5}$",
+   "$\\dfrac{\\sqrt{14}}{6}$",
+   "$\\dfrac{\\sqrt{14}}{4}$",
+   "$\\dfrac{\\sqrt{30}}{6}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime12-d01",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Acústica|Batimento",
+   "Ondas 1|Taylor",
+   "Ondas 1|Harmônicos"
+  ],
+  "fig": "figuras/ime-2012/ime12-d01.png",
+  "st": "{{fig}}\n\nUm varal de roupas foi construído utilizando uma haste rígida $DB$ de massa desprezível, com a extremidade $D$ apoiada no solo e a $B$ em um ponto de um fio $ABC$ com $2{,}0\\ \\mathrm m$ de comprimento, $100\\ \\mathrm g$ de massa e tensionado de $15\\ \\mathrm N$, como mostra a figura. As extremidades $A$ e $C$ do fio estão fixadas no solo, equidistantes de $0{,}5\\ \\mathrm m$ da extremidade $D$ da haste.\n\nSabe-se que uma frequência de batimento de $10\\ \\mathrm{Hz}$ foi produzida pela vibração dos segmentos $AB$ e $BC$ em suas frequências fundamentais após serem percutidos simultaneamente. Diante do exposto, determine a inclinação $\\theta$ da haste.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d02",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Retilínea|Atrito",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2012/ime12-d02.png",
+  "st": "{{fig}}\n\nUm corpo de massa $m_1=4\\ \\mathrm{kg}$ está em repouso suspenso por um fio a uma altura $h$ do solo, conforme mostra a figura. Ao ser solto, choca-se com o corpo $m_2$ de $2\\ \\mathrm{kg}$ no ponto $A$, desprendendo-se do fio. Após o choque, os corpos $m_1$ e $m_2$ passam a deslizar unidos sobre uma superfície lisa e colidem com um corpo em repouso, de massa $m_3=8\\ \\mathrm{kg}$. Nesse ponto, o conjunto $m_1+m_2$ para e o corpo $m_3$ move-se em uma superfície rugosa de coeficiente de atrito cinético igual a $0{,}45$, estacionando no ponto $C$, situado na extremidade da viga $CE$. A viga é constituída por um material uniforme e homogêneo, cuja massa específica linear é $4\\ \\mathrm{kg/m}$. Determine:\n\na) a altura $h$;\n\nb) o valor e o sentido da reação vertical do apoio $E$ depois que o corpo $m_3$ atinge o ponto $C$ da viga.\n\n**Dado:** aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\n**Observação:** considerar que os corpos $m_1$, $m_2$ e $m_3$ apresentam dimensões desprezíveis.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d03",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Em visita a uma instalação fabril, um engenheiro observa o funcionamento de uma máquina térmica que produz trabalho e opera em um ciclo termodinâmico, extraindo energia de um reservatório térmico a $1000\\ \\mathrm K$ e rejeitando calor para um segundo reservatório a $600\\ \\mathrm K$. Os dados de operação da máquina indicam que seu índice de desempenho é 80%. Ele afirma que é possível racionalizar a operação acoplando uma segunda máquina térmica ao reservatório de menor temperatura e fazendo com que esta rejeite calor para o ambiente, que se encontra a $300\\ \\mathrm K$. Ao ser informado de que apenas 60% do calor rejeitado pela primeira máquina pode ser efetivamente aproveitado, o engenheiro argumenta que, sob estas condições, a segunda máquina pode disponibilizar uma quantidade de trabalho igual a 30% da primeira máquina. Admite-se que o índice de desempenho da segunda máquina, que também opera em um ciclo termodinâmico, é metade do da primeira máquina. Por meio de uma análise termodinâmica do problema, verifique se o valor de 30% está correto.\n\n**Observação:** o índice de desempenho de uma máquina térmica é a razão entre o seu rendimento real e o rendimento máximo teoricamente admissível.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d04",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2012/ime12-d04.png",
+  "st": "{{fig}}\n\nUm corpo com velocidade $v$ parte do ponto $A$, sobe a rampa $AB$ e atinge o repouso no ponto $B$. Sabe-se que existe atrito entre o corpo e a rampa e que a metade da energia dissipada pelo atrito é transferida ao corpo sob a forma de calor. Determine a variação volumétrica do corpo devido à sua dilatação.\n\n**Dados:**\n\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- volume inicial do corpo: $v_i=0{,}001\\ \\mathrm{m^3}$;\n- coeficiente de dilatação térmica linear do corpo: $\\alpha=0{,}00001\\ \\mathrm{K^{-1}}$;\n- calor específico do corpo: $c=400\\ \\mathrm{J\\cdot kg^{-1}\\cdot K^{-1}}$.\n\n**Observações:**\n\n- o coeficiente de atrito cinético é igual a 80% do coeficiente de atrito estático;\n- o coeficiente de atrito estático é o menor valor para o qual o corpo permanece em repouso sobre a rampa no ponto $B$.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d05",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2012/ime12-d05.png",
+  "st": "{{fig}}\n\nA figura apresenta um carrinho que se desloca a uma velocidade constante de $5\\ \\mathrm{m/s}$ para a direita em relação a um observador que está no solo. Sobre o carrinho encontra-se um conjunto formado por um plano inclinado de $30^\\circ$, uma mola comprimida inicialmente de $10\\ \\mathrm{cm}$ e uma pequena bola apoiada em sua extremidade. A bola é liberada e se desprende do conjunto na posição em que a mola deixa de ser comprimida. Considerando que a mola permaneça não comprimida após a liberação da bola, devido a um dispositivo mecânico, determine:\n\na) o vetor momento linear da bola em relação ao solo no momento em que se desprende do conjunto;\n\nb) a distância entre a bola e a extremidade da mola quando a bola atinge a altura máxima.\n\n**Dados:**\n\n- constante elástica da mola: $k=100\\ \\mathrm{N/m}$\n- massa da bola: $m=200\\ \\mathrm g$\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$\n\n**Observação:** a massa do carrinho é muito maior que a massa da bola.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d06",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2012/ime12-d06.png",
+  "st": "{{fig}}\n\nA figura mostra a trajetória parabólica de um raio luminoso em um meio não homogêneo. Determine o índice de refração $n$ desse meio, que é uma função de $y$, sabendo que a trajetória do raio é descrita pela equação $y=ax^2$, onde $a>0$.\n\n**Dados:**\n\n- $\\mathrm{cotg}\\,\\theta=2ax$;\n- $n(0)=n_0$.\n\n**Observação:** $P(x,y)$ é o ponto de tangência entre a reta $t$ e a parábola.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d07",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/ime-2012/ime12-d07.png",
+  "st": "{{fig}}\n\nA figura apresenta uma fonte de luz e um objeto com carga $+q$ e massa $m$ que penetram numa região sujeita a um campo elétrico $E$ uniforme e sem a influência da força da gravidade. No instante $t=0$, suas velocidades horizontais iniciais são $v$ e $2v$, respectivamente. Determine:\n\na) o instante $t$ em que o objeto se choca com o anteparo;\n\nb) a equação da posição da sombra do objeto no anteparo em função do tempo;\n\nc) a velocidade máxima da sombra do objeto no anteparo;\n\nd) a equação da velocidade da sombra do objeto no anteparo em função do tempo caso o campo elétrico esteja agindo horizontalmente da esquerda para a direita.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d08",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2012/ime12-d08.png",
+  "st": "{{fig}}\n\nUma balsa de $2\\times10^6\\ \\mathrm{kg}$ encontra-se ancorada em um cais realizando uma operação de carregamento. O alinhamento horizontal da balsa é controlado por dois tanques denominados tanque de proa e tanque de popa ($T_{proa}$ e $T_{popa}$). Cada um desses tanques possui uma bomba que realiza a transferência da água contida em seu interior para o outro tanque. Além desses dois tanques, existe o tanque de calado, denominado $T_{calado}$, que controla a profundidade (posição vertical) da balsa, captando ou rejeitando a água do mar, de modo que seu plano de embarque permaneça no nível do cais. Um corpo de massa $400\\times10^3\\ \\mathrm{kg}$ está embarcado na balsa, a uma distância de $12{,}5\\ \\mathrm m$ à esquerda do centro de gravidade da balsa ($cg$) e centralizado em relação ao eixo $y$. Toda situação descrita acima se encontra representada na Figura 1.\n\nPara a determinação do volume de água contido no tanque de calado, foi idealizado um dispositivo composto por duas cargas positivas iguais a $1\\ \\mu\\mathrm C$, que é capaz de medir a força de repulsão entre as cargas. A primeira carga se localiza em uma boia no interior do tanque e a segunda carga se localiza no teto, conforme apresentado na Figura 2.\n\nSabendo-se que: a massa total de água dos tanques de proa e de popa é $1{,}4\\times10^6\\ \\mathrm{kg}$; a altura do cais ($h_{cais}$) medida a partir da lâmina d'água é $4\\ \\mathrm m$; a balsa encontra-se nivelada com o cais; e em equilíbrio mecânico, determine:\n\na) a massa de água em cada um dos três tanques;\n\nb) o módulo da força de repulsão entre as cargas.\n\n**Dados:**\n\n- densidade da água: $\\rho=1000\\ \\mathrm{kg/m^3}$\n- permissividade do vácuo: $\\varepsilon_0=8{,}85\\times10^{-12}\\ \\mathrm{F/m}$\n- dimensões da balsa: comprimento $c=100\\ \\mathrm m$; altura $h=10\\ \\mathrm m$; largura $10\\ \\mathrm m$\n- dimensões do tanque de calado: comprimento $30\\ \\mathrm m$; altura $9\\ \\mathrm m$; largura $9\\ \\mathrm m$\n\n**Observações:**\n\n- o corpo possui dimensões desprezíveis quando comparado à balsa;\n- só é permitida a rotação da balsa em torno de seu eixo $y$ (ver Figura 1).",
+  "gab": null
+ },
+ {
+  "id": "ime12-d09",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "MHS|Massa Mola",
+   "MHS|Energia MHS"
+  ],
+  "fig": "figuras/ime-2012/ime12-d09.png",
+  "st": "{{fig}}\n\nNa Figura 1 é apresentado um corpo de massa $m$ e carga $+q$ imerso em um campo magnético $B$. O corpo possui uma velocidade $v$ perpendicular ao campo magnético. Nele incide um feixe de luz paralela que o ilumina, projetando a sua sombra em uma tela onde executa um movimento equivalente ao de um corpo com massa $m$ preso a uma mola, conforme apresentado na Figura 2. Determine:\n\na) o valor da constante elástica da mola;\n\nb) a energia potencial elástica máxima;\n\nc) a velocidade máxima do corpo;\n\nd) a frequência do movimento.\n\n**Observação:** despreze a ação da gravidade.",
+  "gab": null
+ },
+ {
+  "id": "ime12-d10",
+  "prova": "IME",
+  "ano": "2012",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Acústica|Doppler",
+   "Ondas 1|Tubos Aberto e Fechado"
+  ],
+  "fig": "figuras/ime-2012/ime12-d10.png",
+  "st": "{{fig}}\n\nA figura apresenta um carro $C$ que está se movendo a uma velocidade de $36\\ \\mathrm{km/h}$ em direção a um observador situado no ponto $A$ e que passa próximo de um observador situado no ponto $B$. A reta $CB$ forma um ângulo $\\theta$ com a reta $CA$. A buzina do carro, cuja frequência é $440\\ \\mathrm{Hz}$, é acionada no momento em que $\\theta=60^\\circ$. Sabendo que a frequência ouvida pelo observador situado em $A$ é igual à frequência fundamental de um tubo de $0{,}19\\ \\mathrm m$ de comprimento aberto em uma das extremidades, determine:\n\na) a velocidade do som no local;\n\nb) a frequência ouvida pelo observador situado em $B$.\n\n**Observação:** o tubo encontra-se no mesmo local dos observadores.",
+  "gab": null
+ }
+]

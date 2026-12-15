@@ -1,0 +1,470 @@
+[
+ {
+  "id": "ime07-f16",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ime-2007/ime07-f16.png",
+  "st": "{{fig}}\n\nA chave $S$ no circuito elétrico possui duas posições de contato, conforme mostra a figura acima. Para que a potência total dissipada no circuito seja a mesma estando a chave $S$ na posição 1 ou na posição 2, o valor aproximado da resistência $R$, em ohms, deve ser:",
+  "alts": [
+   "$1{,}5$",
+   "$3{,}4$",
+   "$5{,}6$",
+   "$8{,}2$",
+   "$12{,}3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime07-f17",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Dinâmica Retilínea|D'Alambert"
+  ],
+  "fig": null,
+  "st": "Um peso está suspenso por uma corda no teto de um elevador. A tração na corda é maior quando o elevador está:",
+  "alts": [
+   "subindo com uma velocidade constante de $1\\ \\mathrm{m/s}$.",
+   "descendo com uma velocidade constante de $1\\ \\mathrm{m/s}$.",
+   "subindo com uma aceleração constante de $1\\ \\mathrm{m/s^2}$.",
+   "descendo com uma aceleração constante de $1\\ \\mathrm{m/s^2}$.",
+   "parado."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime07-f18",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": null,
+  "st": "Entre as grandezas abaixo, a única conservada nas colisões elásticas, mas não nas inelásticas é o(a):",
+  "alts": [
+   "energia cinética.",
+   "energia potencial.",
+   "energia total.",
+   "momento linear.",
+   "momento angular."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime07-f19",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Ondas 1|Refração"
+  ],
+  "fig": null,
+  "st": "Quando a luz, que estava se propagando no ar, penetra na água de uma piscina, sua velocidade \\_\\_(I)\\_\\_, sua frequência \\_\\_(II)\\_\\_ e seu comprimento de onda \\_\\_(III)\\_\\_.\n\nA opção que corresponde ao preenchimento correto das lacunas (I), (II) e (III) é:",
+  "alts": [
+   "(I) diminui; (II) aumenta; (III) permanece constante",
+   "(I) aumenta; (II) permanece constante; (III) diminui",
+   "(I) diminui; (II) permanece constante; (III) diminui",
+   "(I) aumenta; (II) diminui; (III) aumenta",
+   "(I) diminui; (II) diminui; (III) diminui"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime07-f20",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": null,
+  "st": "Uma partícula com carga elétrica penetra, ortogonalmente, num campo magnético uniforme com velocidade $v$ no ponto cujas coordenadas $(x,y)$ são $(0,0)$ e sai do campo no ponto $(0,2R)$. Durante a permanência no campo magnético, a componente $x$ da velocidade da partícula no instante $t$ é dada por:",
+  "alts": [
+   "$v\\,\\mathrm{sen}\\left(\\dfrac{\\pi vt}{R}\\right)$",
+   "$v\\cos\\left(\\dfrac{\\pi vt}{R}\\right)$",
+   "$v\\cos\\left(\\dfrac{vt}{R}\\right)$",
+   "$v\\cos\\left(\\dfrac{2vt}{R}\\right)$",
+   "$v\\cos\\left(\\dfrac{vt}{2R}\\right)$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime07-f21",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Analisando certo fenômeno físico, um pesquisador verificou que determinada grandeza era diretamente proporcional ao produto de uma força por uma velocidade e inversamente proporcional ao produto do quadrado de um peso pelo cubo de uma aceleração. Sabendo-se que a constante de proporcionalidade é adimensional, a expressão dimensional da referida grandeza é:",
+  "alts": [
+   "$[L]^{-4}[M]^{-2}[T]^{5}$",
+   "$[L]^{-2}[M]^{-1}[T]^{3}$",
+   "$[L]^{-5}[M]^{-3}[T]^{6}$",
+   "$[L]^{-2}[M]^{-4}[T]^{4}$",
+   "$[L]^{-3}[M]^{-1}[T]^{7}$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime07-f22",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Hidrostática|Stevin"
+  ],
+  "fig": [
+   "figuras/ime-2007/ime07-f22-1.png",
+   "figuras/ime-2007/ime07-f22-2.png"
+  ],
+  "st": "{{fig}}\n\nA figura acima ilustra um plano transversal de corte de um navio, incluindo a água e o fundo do rio em que a embarcação navega. Considere um segmento de reta horizontal hipotético X-Y, contido nesse plano, paralelo à superfície da água. O gráfico que melhor ilustra a pressão hidrostática ao longo dos pontos desse segmento é:\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime07-f23",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": null,
+  "st": "A constante elástica da mola de uma espingarda é $k=1\\ \\mathrm{N/cm}$. Para atirar um projétil de $0{,}5\\ \\mathrm g$ com velocidade de $50\\ \\mathrm{m/s}$, o comprimento de compressão da mola, em cm, deverá ser:",
+  "alts": [
+   "$1{,}12$",
+   "$1{,}25$",
+   "$6{,}25$",
+   "$11{,}20$",
+   "$12{,}50$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime07-f24",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Acústica|Doppler"
+  ],
+  "fig": "figuras/ime-2007/ime07-f24.png",
+  "st": "{{fig}}\n\nA figura acima apresenta uma fonte sonora que se desloca pela trajetória representada pela linha cheia, com velocidade escalar constante, emitindo um som de frequência constante. Um observador localizado no ponto $P$ escutará o som de forma mais aguda quando a fonte passar pelo ponto:",
+  "alts": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime07-f25",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2007/ime07-f25.png",
+  "st": "{{fig}}\n\nUm bloco de massa $M=20\\ \\mathrm{kg}$ está pendurado por três cabos em repouso, conforme mostra a figura acima. Considerando a aceleração da gravidade igual a $10\\ \\mathrm{m/s^2}$, $\\sqrt2\\cong1{,}414$ e $\\sqrt3\\cong1{,}732$, os valores das forças de tração, em newtons, nos cabos 1 e 2 são, respectivamente:",
+  "alts": [
+   "146 e 179.",
+   "179 e 146.",
+   "200 e 146.",
+   "200 e 179.",
+   "146 e 200."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime07-f26",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um espelho e uma lente, ambos esféricos, encontram-se posicionados de maneira que seus eixos ópticos coincidam. Uma vela acesa é posicionada entre o espelho e a lente, perpendicularmente ao eixo óptico, com a base sobre o mesmo. Para que as imagens formadas individualmente pelos dois instrumentos, a partir do objeto, possam ser direitas e coincidentes, os tipos de espelho e de lente devem ser, respectivamente:",
+  "alts": [
+   "convexo e convergente.",
+   "convexo e divergente.",
+   "côncavo e convergente.",
+   "côncavo e divergente.",
+   "não existe combinação que torne as imagens coincidentes."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime07-f27",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Máquinas Térmicas|Segunda Lei",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Considere uma máquina térmica operando em um ciclo termodinâmico. Esta máquina recebe $300\\ \\mathrm J$ de uma fonte quente cuja temperatura é de $400\\ \\mathrm K$ e produz um trabalho de $150\\ \\mathrm J$. Ao mesmo tempo, rejeita $150\\ \\mathrm J$ para uma fonte fria que se encontra a $300\\ \\mathrm K$. A análise termodinâmica da máquina térmica descrita revela que o ciclo proposto é um(a):",
+  "alts": [
+   "máquina frigorífica na qual tanto a Primeira Lei quanto a Segunda Lei da termodinâmica são violadas.",
+   "máquina frigorífica na qual a Primeira Lei é atendida, mas a Segunda Lei é violada.",
+   "motor térmico no qual tanto a Primeira Lei quanto a Segunda Lei da termodinâmica são atendidas.",
+   "motor térmico no qual a Primeira Lei é violada, mas a Segunda Lei é atendida.",
+   "motor térmico no qual a Primeira Lei é atendida, mas a Segunda Lei é violada."
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime07-f28",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Um astronauta encontra-se em um planeta onde a altura máxima que atinge com seus pulos verticais é de $0{,}5\\ \\mathrm m$. Em um segundo planeta, a altura máxima alcançada é seis vezes maior. Supondo que os dois planetas tenham densidades uniformes $\\mu$ e $2\\mu/3$, respectivamente, a razão entre o raio do segundo planeta e o raio do primeiro é:",
+  "alts": [
+   "$\\dfrac12$",
+   "$\\dfrac13$",
+   "$\\dfrac14$",
+   "$\\dfrac16$",
+   "$\\dfrac18$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime07-f29",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Energia Armazenada",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2007/ime07-f29.png",
+  "st": "{{fig}}\n\nA figura acima ilustra um cubo de madeira parcialmente submerso em um líquido de densidade $\\mu$. Sua face superior está coberta por uma placa metálica quadrada $P_1$. Uma placa idêntica $P_2$, fixada em um suporte, forma com a primeira um capacitor de placas paralelas. As placas estão carregadas com uma carga $Q$, havendo entre elas uma capacitância $C$ e uma tensão elétrica $V$, armazenando o capacitor uma energia $E$. Se o líquido for substituído por igual quantidade de outro com densidade maior, a capacitância \\_\\_(I)\\_\\_, a tensão entre as placas \\_\\_(II)\\_\\_ e a energia armazenada \\_\\_(III)\\_\\_.\n\nA opção que corresponde ao preenchimento correto das lacunas (I), (II) e (III) é:",
+  "alts": [
+   "(I) aumenta; (II) aumenta; (III) aumenta",
+   "(I) aumenta; (II) diminui; (III) aumenta",
+   "(I) aumenta; (II) diminui; (III) diminui",
+   "(I) diminui; (II) aumenta; (III) aumenta",
+   "(I) diminui; (II) diminui; (III) diminui"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime07-f30",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": null,
+  "st": "Considere um corpo que descreve um movimento circular uniforme. Pode-se afirmar que:",
+  "alts": [
+   "o módulo da força que age sobre o corpo é diferente de zero, o vetor quantidade de movimento não muda com o tempo, o trabalho realizado é nulo e a energia cinética é constante.",
+   "o módulo da força que age sobre o corpo é diferente de zero, o vetor quantidade de movimento muda com o tempo, o trabalho realizado é nulo e a energia cinética é constante.",
+   "o módulo da força que age sobre o corpo é nulo, o vetor quantidade de movimento não muda com o tempo, o trabalho realizado é constante e a energia cinética é constante.",
+   "o módulo da força que age sobre o corpo é nulo, o vetor quantidade de movimento muda com o tempo, o trabalho realizado é nulo e a energia cinética é constante.",
+   "o módulo da força que age sobre o corpo é diferente de zero, o vetor quantidade de movimento muda com o tempo, o trabalho realizado é diferente de zero e a energia cinética é diferente de zero."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime07-d01",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Acústica|Doppler",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "No instante $t=0$, uma fonte sonora que gera um tom com frequência de $500\\ \\mathrm{Hz}$ é arremessada verticalmente do solo com velocidade inicial de $40\\ \\mathrm{m/s}$. Pede-se:\n\na) a maior e a menor frequência do som ouvido por um observador estacionário situado muito próximo do local do arremesso;\n\nb) um esboço do gráfico da frequência ouvida pelo observador em função do tempo após o lançamento para $0<t<10\\ \\mathrm s$.\n\n**Dados:**\n\n- aceleração da gravidade $(g)=10\\ \\mathrm{m/s^2}$;\n- velocidade do som $(v_S)=340\\ \\mathrm{m/s}$.\n\n**Obs.:** despreze o atrito da fonte sonora com o ar e suponha que a fonte permaneça imóvel após atingir o solo.",
+  "gab": null
+ },
+ {
+  "id": "ime07-d02",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Capacitores|Energia Armazenada",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2007/ime07-d02.png",
+  "st": "A figura ilustra um bloco $M$ de madeira com formato cúbico, parcialmente submerso em água, ao qual está fixado um cursor metálico conectado a um circuito elétrico. Na situação inicial, a face do fundo do bloco se encontra a $48\\ \\mathrm{cm}$ da superfície da água, a chave $K$ está aberta e o capacitor $C_1$ descarregado. O comprimento do fio resistivo entre a posição $b$ do cursor metálico e o ponto $a$ é $10\\ \\mathrm{cm}$. A potência dissipada no resistor $R_1$ é $16\\ \\mathrm W$.\n\nEm determinado instante, a água é substituída por outro líquido mais denso, mantendo-se constante o nível $H$ da coluna de água inicialmente existente. Fecha-se a chave $K$ e observa-se que, após um longo intervalo de tempo, a energia armazenada em $C_1$ se estabiliza em $28{,}8\\ \\mu\\mathrm J$. Considerando que a resistência por unidade de comprimento do fio resistivo é constante, determine a massa específica do líquido que substituiu a água.\n\n**Dados:**\n\n- aceleração da gravidade $(g)=10\\ \\mathrm{m/s^2}$;\n- massa específica da água $(\\mu_a)=1\\ \\mathrm{g/cm^3}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime07-d03",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Atrito",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2007/ime07-d03.png",
+  "st": "Um pequeno corpo é abandonado com velocidade inicial nula no ponto $A$ de uma rampa, conforme ilustra a Figura 1. No instante em que esse corpo passa pelo ponto $P$, um dispositivo provoca o fechamento da chave $S_1$ do circuito elétrico apresentado na Figura 2.\n\nNo instante em que o resistor $R_1$ desse circuito atinge o consumo de $0{,}05\\ \\mathrm{W\\cdot h}$, um percussor é disparado, perpendicularmente ao trecho plano $B$-$C$, com o objetivo de atingir o corpo mencionado. Sabe-se que ao percorrer a distância $d$ mostrada na Figura 1, o corpo tem sua velocidade reduzida a $1/3$ da alcançada no ponto $B$. Considerando que os trechos $A$-$B$ e $P$-$C$ não possuem atrito e que o corpo permanece em contato com o solo até o choque, determine o ângulo de inclinação $\\theta$ da rampa para que o corpo seja atingido pelo percussor.\n\n**Dado:** aceleração da gravidade $(g)=10\\ \\mathrm{m/s^2}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime07-d05",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Rendimento",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2007/ime07-d05.png",
+  "st": "A Figura 1 ilustra uma bateria, modelada através de uma fonte de tensão elétrica $V_F$ em série com um resistor $R_S$, conectada a um voltímetro $V$, cuja leitura indica $24\\ \\mathrm V$. Essa bateria é ligada em série com o amperímetro $A$ e com um circuito composto por uma resistência de aquecimento $R_A$ em paralelo com uma resistência $R_B$, conforme mostra a Figura 2. A resistência $R_A$ encontra-se imersa em $0{,}2\\ \\mathrm L$ de um líquido com massa específica de $1{,}2\\ \\mathrm{g/cm^3}$.\n\nInicialmente, as chaves $S_1$ e $S_2$ da Figura 2 encontram-se abertas. A chave $S_1$ é acionada. Observa-se que o amperímetro indica $2\\ \\mathrm A$ e que a temperatura do líquido se eleva de $10\\ {}^\\circ\\mathrm C$ para $40\\ {}^\\circ\\mathrm C$ em 30 minutos. Em seguida, a chave $S_2$ é fechada e o amperímetro passa a indicar $2{,}4\\ \\mathrm A$. Considerando que não exista perda de energia no aquecimento da água e que o voltímetro e o amperímetro sejam ideais, determine:\n\na) a resistência $R_A$ em ohms;\n\nb) a resistência $R_S$ em ohms;\n\nc) a resistência $R_B$ em ohms.\n\n**Dados:**\n\n- calor específico do líquido $(c)=2\\ \\mathrm{cal/(g\\cdot{}^\\circ C)}$;\n- $1\\ \\mathrm{cal}\\cong4\\ \\mathrm J$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime07-d06",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Uma massa $m$ de ar, inicialmente a uma pressão de $3\\ \\mathrm{atm}$, ocupa $0{,}1\\ \\mathrm{m^3}$ em um balão. Este gás é expandido isobaricamente até um volume de $0{,}2\\ \\mathrm{m^3}$ e, em seguida, ocorre uma nova expansão através de um processo isotérmico, sendo o trabalho realizado pelo gás durante esta última expansão igual a $66000\\ \\mathrm J$. Determine:\n\na) o trabalho total realizado em joules pelo gás durante todo o processo de expansão;\n\nb) o calor total associado às duas expansões, interpretando fisicamente o sinal desta grandeza.\n\n**Dados:** $1\\ \\mathrm{atm}=1\\ \\dfrac{\\mathrm{kgf}}{\\mathrm{cm^2}}$, $1\\ \\mathrm{kgf}=10\\ \\mathrm N$ e $\\gamma=\\dfrac{C_p}{C_v}=1{,}4$.\n\n**Obs.:** suponha que o ar nestas condições possa ser considerado como gás ideal.",
+  "gab": null
+ },
+ {
+  "id": "ime07-d07",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2007/ime07-d07.png",
+  "st": "Um pêndulo com comprimento $L=1\\ \\mathrm m$, inicialmente em repouso, sustenta uma partícula com massa $m=1\\ \\mathrm{kg}$. Uma segunda partícula com massa $M=1\\ \\mathrm{kg}$ movimenta-se na direção horizontal com velocidade constante $v_0$ até realizar um choque perfeitamente inelástico com a primeira. Em função do choque, o pêndulo entra em movimento e atinge um obstáculo, conforme ilustrado na figura. Observa-se que a maior altura alcançada pela partícula sustentada pelo pêndulo é a mesma do ponto inferior do obstáculo. O fio pendular possui massa desprezível e permanece sempre esticado. Considerando a aceleração da gravidade $g=10\\ \\mathrm{m/s^2}$ e a resistência do ar desprezível, determine:\n\na) a velocidade $v_0$ da partícula com massa $M$ antes do choque;\n\nb) a força que o fio exerce sobre a partícula de massa $m$ imediatamente após o fio bater no obstáculo.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime07-d08",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Eletromagnetismo 1|Raio e Período",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/ime-2007/ime07-d08.png",
+  "st": "Uma partícula de massa $m$ e carga elétrica $q$ é arremessada com velocidade escalar $v$ numa região entre duas placas de comprimento $d$, onde existe um campo elétrico uniforme $\\vec E$, conforme ilustra a figura. Ao sair da região entre as placas, a partícula entra numa região sujeita a um campo magnético uniforme $\\vec B$ e segue uma trajetória igual a uma semicircunferência, retornando à região entre as placas. Pede-se:\n\na) o ângulo $\\theta$ de arremesso da partícula indicado na figura;\n\nb) a energia cinética da partícula no instante de seu retorno à região entre as placas;\n\nc) a faixa de valores de $|\\vec B|$ para que a partícula volte à região entre as placas;\n\nd) verificar, justificando, se existe a certeza da partícula se chocar com alguma das placas após regressar à região entre as placas.\n\n**Obs.:** desconsidere a ação da gravidade.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime07-d09",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "MHS|Pêndulo",
+   "Lentes|Associação de Lentes"
+  ],
+  "fig": null,
+  "st": "Um explorador espacial sofreu um acidente e encontra-se em um planeta desconhecido. Entre seus equipamentos, ele dispõe de um telescópio, um dinamômetro, um bloco de massa $M$ conhecida e um fio de comprimento $L$. O telescópio é composto por uma objetiva e uma ocular com distâncias focais $f$ e $f'$, respectivamente. O explorador observou a existência de um satélite no céu deste planeta e o telescópio apresentou uma imagem de diâmetro máximo $2r'$. Medidas anteriores ao acidente indicavam que o raio deste satélite era, na realidade, $R$. O astronauta determinou que o período de revolução do satélite em torno do planeta era equivalente a 5000 períodos de um pêndulo improvisado com o bloco e o fio. Se o dinamômetro registra que este bloco causa uma força $F$ sob efeito da gravidade na superfície do planeta, determine:\n\na) item anulado;\n\nb) o diâmetro $D$ deste planeta em função dos parâmetros fornecidos.\n\n**Dado:** constante de gravitação universal $=G$.",
+  "gab": null
+ },
+ {
+  "id": "ime07-d10",
+  "prova": "IME",
+  "ano": "2007",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Ondas 2|Fenda Única",
+   "Capacitores|Cálculo Capacitância"
+  ],
+  "fig": "figuras/ime-2007/ime07-d10.png",
+  "st": "A figura ilustra uma empacotadora de papel que utiliza um capacitor de placas quadradas e paralelas para empilhar a quantidade exata de folhas contidas em cada embalagem. Ao atingir a altura limite do bloco de papel, o laser $L$ acoplado à fenda simples $F_s$ projeta os mínimos de intensidade de difração de primeira ordem nos pontos $A$ e $B$, equidistantes da linha tracejada $ED$. Sabendo que cada folha de papel possui uma espessura $e_f$, determine o número de folhas contidas em cada embalagem.\n\n**Dados:**\n\n- comprimento de onda do laser $=\\lambda$;\n- largura da fenda simples $=a$;\n- distância entre a fenda e a reta $AB=2d$;\n- área da superfície das placas do capacitor $=d^2$;\n- permissividade do vácuo $=\\varepsilon_0$;\n- permissividade do papel $=\\varepsilon$;\n- capacitância do capacitor com o limite máximo de folhas de papel $=C$.\n\n**Obs.:** despreze o efeito da borda do capacitor.\n\n{{fig}}",
+  "gab": null
+ }
+]

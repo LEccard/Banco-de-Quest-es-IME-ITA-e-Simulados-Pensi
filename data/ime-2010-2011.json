@@ -1,0 +1,478 @@
+[
+ {
+  "id": "ime11-f16",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/ime-2011/ime11-f16.png",
+  "st": "{{fig}}\n\nA figura apresenta duas massas $m_1=5\\ \\mathrm{kg}$ e $m_2=20\\ \\mathrm{kg}$ presas por um fio que passa por uma roldana. As massas são abandonadas a partir do repouso, ambas a uma altura $h$ do solo, no exato instante em que um cilindro oco de massa $m=5\\ \\mathrm{kg}$ atinge $m_1$ com velocidade $v=36\\ \\mathrm{m/s}$, ficando ambas coladas. Determine a altura $h$, em metros, para que $m_1$ chegue ao solo com velocidade nula.\n\n**Dado:** aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$\n\n**Observação:** a roldana e o fio são ideais.",
+  "alts": [
+   "$5{,}4$",
+   "$2{,}7$",
+   "$3{,}6$",
+   "$10{,}8$",
+   "$1{,}8$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime11-f17",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ime-2011/ime11-f17.png",
+  "st": "{{fig}}\n\nA figura apresenta um cilindro que executa um movimento simultâneo de translação e rotação com velocidades constantes no interior de um tubo longo. O cilindro está sempre coaxial ao tubo. A folga e o atrito entre o tubo e o cilindro são desprezíveis. Ao se deslocar no interior do tubo, o cilindro executa uma rotação completa em torno do seu eixo a cada $600\\ \\mathrm{mm}$ de comprimento do tubo. Sabendo que a velocidade de translação do cilindro é $6\\ \\mathrm{m/s}$, a velocidade de rotação do cilindro em rpm é:",
+  "alts": [
+   "$6$",
+   "$10$",
+   "$360$",
+   "$600$",
+   "$3600$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime11-f18",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Acústica|Doppler"
+  ],
+  "fig": null,
+  "st": "Um observador e uma fonte sonora de frequência constante movem-se, respectivamente, segundo as equações temporais projetadas nos eixos $X$ e $Y$:\n\n| | Eixo X | Eixo Y |\n|---|---|---|\n| Observador | $X_o(t)=\\cos(t)$ | $Y_o(t)=-\\cos(t)$ |\n| Fonte | $X_f(t)=\\mathrm{sen}(t)+\\cos(t)$ | $Y_f(t)=-2\\cos(t)$ |\n\n**Observação:** a velocidade de propagação da onda é muito maior que as velocidades do observador e da fonte.\n\nCom relação ao instante $t$ $(0\\le t<\\pi)$, o observador perceberá uma frequência:",
+  "alts": [
+   "constante.",
+   "variável e mais aguda em $t=0$.",
+   "variável e mais aguda em $t=\\frac14\\pi$.",
+   "variável e mais aguda em $t=\\frac12\\pi$.",
+   "variável e mais aguda em $t=\\frac34\\pi$."
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime11-f19",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ime-2011/ime11-f19.png",
+  "st": "{{fig}}\n\nO valor da resistência equivalente entre os terminais $A$ e $B$ do circuito mostrado na figura é:",
+  "alts": [
+   "$R/2$",
+   "$6R/11$",
+   "$6R/13$",
+   "$16R/29$",
+   "$15R/31$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime11-f20",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2011/ime11-f20.png",
+  "st": "{{fig}}\n\nUma lente convergente de distância focal $f$ situa-se entre o objeto $A$ e a tela $T$, como mostra a figura. Sendo $L$ a distância entre o objeto e a tela, considere as seguintes afirmativas:\n\nI) Se $L>4f$, existem duas posições da lente separadas por uma distância $\\sqrt{L(L-4f)}$, para as quais é formada na tela uma imagem real.\n\nII) Se $L<4f$, existe apenas uma posição da lente para a qual é formada na tela uma imagem real.\n\nIII) Se $L=4f$, existe apenas uma posição da lente para a qual é formada na tela uma imagem real.\n\nEstá(ão) correta(s) a(s) afirmativa(s):",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III.",
+   "III, apenas."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime11-f21",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2011/ime11-f21.png",
+  "st": "{{fig}}\n\nA figura apresenta um perfil metálico $AB$, com dimensões $AC=0{,}20\\ \\mathrm m$ e $CB=0{,}18\\ \\mathrm m$, apoiado em $C$ por meio de um pino sem atrito. Admitindo-se desprezível o peso do perfil $AB$, o valor da força vertical $F$, em newtons, para que o sistema fique em equilíbrio na situação da figura é:\n\n**Dados:** $\\mathrm{sen}(15^\\circ)=0{,}26$ e $\\cos(15^\\circ)=0{,}97$",
+  "alts": [
+   "$242{,}5$",
+   "$232{,}5$",
+   "$222{,}5$",
+   "$212{,}5$",
+   "$210{,}5$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime11-f22",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": "figuras/ime-2011/ime11-f22.png",
+  "st": "{{fig}}\n\nA figura apresenta um pequeno corpo de massa $m$ em queda livre na direção do centro de um planeta de massa $M$ e de raio $r$ sem atmosfera, cujas superfícies distam $D$. É correto afirmar que, se $D\\gg r$ e $M\\gg m$, a aceleração do corpo",
+  "alts": [
+   "é constante.",
+   "não depende da massa do planeta.",
+   "diminui com o tempo.",
+   "aumenta com o tempo.",
+   "depende da massa do corpo."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime11-f23",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Solenoide"
+  ],
+  "fig": "figuras/ime-2011/ime11-f23.png",
+  "st": "{{fig}}\n\nA figura apresenta um circuito composto por dois solenoides com resistências desprezíveis e dois resistores de $2\\ \\Omega$ ligados a uma bateria. Uma corrente é induzida em uma espira situada entre os dois solenoides quando esta se desloca da direita para a esquerda, a partir da posição equidistante em relação aos solenoides. Sabendo-se que as influências mútuas dos campos magnéticos no interior de cada solenoide são desprezíveis, pode-se afirmar que o valor da tensão da bateria em volts e o sentido da corrente induzida na espira para o observador são:\n\n**Dados:**\n\n- intensidade do campo magnético no interior de cada solenoide: $4\\times10^{-3}\\ \\mathrm T$;\n- permeabilidade magnética no vácuo: $\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{T\\cdot m/A}$;\n- número de espiras de cada solenoide: 10;\n- comprimento de cada solenoide: $4\\ \\mathrm{cm}$.",
+  "alts": [
+   "$40/\\pi$, anti-horário",
+   "$80/\\pi$, horário",
+   "$80/\\pi$, anti-horário",
+   "$160/\\pi$, horário",
+   "$160/\\pi$, anti-horário"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime11-f24",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2011/ime11-f24.png",
+  "st": "{{fig}}\n\nConsidere um meio estratificado em $N$ camadas com índices de refração $n_1,n_2,n_3,\\dots,n_N$, como mostrado na figura, onde estão destacados os raios traçados por uma onda luminosa que os atravessa, assim como seus respectivos ângulos com as normais a cada interface. Se $n_{i+1}=n_i/2$ para $i=1,2,3,\\dots,N-1$ e $\\mathrm{sen}\\,\\theta_N=1024\\,\\mathrm{sen}\\,\\theta_1$, então $N$ é igual a:\n\n**Observação:** a escala da figura não está associada aos dados.",
+  "alts": [
+   "$5$",
+   "$6$",
+   "$9$",
+   "$10$",
+   "$11$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime11-f25",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Ondas 1|Velocidade da Onda"
+  ],
+  "fig": "figuras/ime-2011/ime11-f25.png",
+  "st": "{{fig}}\n\nA figura apresenta uma fonte sonora pontual que emite uma onda harmônica esférica em um meio não dispersivo. Sabendo que a média temporal da intensidade da onda é diretamente proporcional ao quadrado da sua amplitude, pode-se afirmar que a amplitude, a uma distância $r$ da fonte, é proporcional a:",
+  "alts": [
+   "$\\dfrac{1}{r^{1/2}}$",
+   "$\\dfrac1r$",
+   "$\\dfrac{1}{r^{3/2}}$",
+   "$\\dfrac{1}{r^2}$",
+   "$\\dfrac{1}{r^3}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime11-f26",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Energia Armazenada",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2011/ime11-f26.png",
+  "st": "{{fig}}\n\nUma fina placa metálica $P_1$, apoiada em um tablete de cortiça no fundo de um frasco cilíndrico, dista 5 metros de uma placa idêntica $P_2$, fixa no teto, conforme a figura. As duas placas formam um capacitor carregado com $Q$ coulombs. Enche-se o referido frasco com um líquido de índice de refração $n=2{,}5$, até que a superfície de $P_1$ atinja a altura de $h$ metros. Em seguida, lança-se sobre o centro da superfície um raio de luz monocromática, sob um ângulo de $30^\\circ$ com a vertical. Sabendo que a energia armazenada no capacitor fica reduzida a $0{,}6$ do valor inicial, que o raio refratado atinge um ponto situado a $x$ metros do centro do fundo do frasco e desprezando o efeito de borda do capacitor, podemos dizer que o valor aproximado de $x$ é:\n\n**Observação:** as espessuras da cortiça e da placa são desprezíveis em relação à altura $h$.",
+  "alts": [
+   "$0{,}1$",
+   "$0{,}2$",
+   "$0{,}3$",
+   "$0{,}4$",
+   "$0{,}5$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime11-f27",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2011/ime11-f27.png",
+  "st": "{{fig}}\n\nUma pedra está presa a um fio e oscila da maneira mostrada na figura. Chamando $T$ a tração no fio e $\\theta$ o ângulo entre o fio e a vertical, considere as seguintes afirmativas:\n\nI) O módulo da força resultante que atua na pedra é igual a $T\\,\\mathrm{sen}\\,\\theta$.\n\nII) O módulo da componente, na direção do movimento, da força resultante que atua na pedra é máximo quando a pedra atinge a altura máxima.\n\nIII) A componente, na direção do fio, da força resultante que atua na pedra é nula no ponto em que a pedra atinge a altura máxima.\n\nEstá(ão) correta(s) a(s) afirmativa(s):",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III.",
+   "II, apenas."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime11-f28",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2011/ime11-f28.png",
+  "st": "{{fig}}\n\nA figura representa o sistema de bombeamento de água de uma residência. As alturas de sucção ($H_s$) e recalque ($H_r$) valem, respectivamente, $10$ e $15\\ \\mathrm m$. O sistema é projetado para trabalhar com uma vazão de $54\\ \\mathrm{m^3/h}$. A bomba que efetua o recalque da água é acionada por um motor elétrico, de corrente contínua, que é alimentado por uma tensão de $200\\ \\mathrm V$. A corrente de operação do motor, em ampères, para que o sistema opere com a vazão projetada é, aproximadamente:\n\n**Observação:** as perdas internas do motor elétrico e da bomba são desprezíveis.\n\n**Dados:**\n\n- as perdas devido ao acoplamento entre o motor e a bomba são de 30%;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- massa específica da água: $1\\ \\mathrm{kg/L}$.",
+  "alts": [
+   "$13$",
+   "$19$",
+   "$27$",
+   "$33$",
+   "$39$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime11-f29",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Associação de Geradores"
+  ],
+  "fig": "figuras/ime-2011/ime11-f29.png",
+  "st": "{{fig}}\n\nUm sistema composto por dois geradores denominados $G_1$ e $G_2$, cuja tensão de saída é $V_G$, é apresentado na figura. Este sistema alimenta uma carga que opera com uma tensão $V$ e demanda da rede uma corrente $I$. O valor de $R_2$ em função de $R_1$, de modo que o gerador $G_2$ atenda 40% da potência da carga, é:",
+  "alts": [
+   "$\\dfrac{R_1}{2}$",
+   "$R_1$",
+   "$\\dfrac{3R_1}{2}$",
+   "$2R_1$",
+   "$\\dfrac{5R_1}{2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime11-f30",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Hidrodinâmica|Continuidade"
+  ],
+  "fig": null,
+  "st": "A água que alimenta um reservatório, inicialmente vazio, escoa por uma tubulação de $2\\ \\mathrm m$ de comprimento e seção reta circular. Percebe-se que uma escala no reservatório registra um volume de $36\\ \\mathrm L$ após $30\\ \\mathrm{min}$ de operação. Nota-se também que a temperatura na entrada da tubulação é $25\\ {}^\\circ\\mathrm C$ e a temperatura na saída é $57\\ {}^\\circ\\mathrm C$. A água é aquecida por um dispositivo que fornece $16{,}8\\ \\mathrm{kW}$ para cada metro quadrado da superfície do tubo. Dessa forma, o diâmetro da tubulação, em mm, e a velocidade da água no interior do tubo, em cm/s, valem, respectivamente:\n\n**Dados:**\n\n- $\\pi/4=0{,}8$\n- massa específica da água: $1\\ \\mathrm{kg/L}$;\n- calor específico da água: $4200\\ \\mathrm{J/kg\\,{}^\\circ C}$.",
+  "alts": [
+   "$2{,}5$ e $40$",
+   "$25$ e $4$",
+   "$25$ e $40$",
+   "$2{,}5$ e $4$",
+   "$25$ e $0{,}4$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime11-d01",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/ime-2011/ime11-d01.png",
+  "st": "{{fig}}\n\nA figura mostra um sistema composto por uma parede vertical com altura $H$, uma barra com comprimento inicial $L_0$ e uma mola. A barra está apoiada em uma superfície horizontal sem atrito e presa no ponto $A$ por um vínculo, de forma que esta possa girar no plano da figura. A mola, inicialmente sem deformação, está conectada à parede vertical e à barra.\n\nApós ser aquecida, a barra atinge um novo estado de equilíbrio térmico e mecânico. Nessa situação a força de reação vertical no apoio $B$ tem módulo igual a $30\\ \\mathrm N$. Determine a quantidade de calor recebida pela barra.\n\n**Dados:**\n\n- $H=3\\ \\mathrm m$;\n- $L_0=3\\sqrt2\\ \\mathrm m$;\n- o peso da barra: $P=30\\ \\mathrm N$;\n- constante elástica da mola: $k=20\\ \\mathrm{N/m}$;\n- $\\dfrac{Pc}{g\\alpha}=\\dfrac{50+30\\sqrt2}{3\\sqrt2}$ joules, onde $c$ é o calor específico da barra; $\\alpha$ é o coeficiente de dilatação linear da barra; $g$ é a aceleração da gravidade; e $P$ é o peso da barra.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d02",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "MHS|Massa Mola",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2011/ime11-d02.png",
+  "st": "{{fig}}\n\nUm corpo está sobre um plano horizontal e ligado a uma mola. Ele começa a ser observado quando a mola tem máxima compressão (Figura 1a). Durante a observação, verificou-se que, para a deformação nula da mola (em $x=0$), sua velocidade é $5\\ \\mathrm{m/s}$ (Figura 1b). Para $x=0{,}2\\ \\mathrm m$ (Figura 1c), o corpo é liberado da mola a partir dessa posição e fica submetido a uma força de atrito até parar. Faça um gráfico da aceleração $a$ do corpo em função da posição $x$, registrando os valores de $a$ e de $x$ quando:\n\na) a observação se inicia;\n\nb) a velocidade é máxima;\n\nc) o corpo é liberado da mola;\n\nd) o corpo para.\n\n**Dados:**\n\n- massa do corpo: $500\\ \\mathrm g$;\n- constante elástica da mola: $50\\ \\mathrm{N/m}$;\n- coeficiente de atrito entre o plano e o corpo: $0{,}3$.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d03",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2011/ime11-d03.png",
+  "st": "{{fig}}\n\nUma carga positiva está presa a um espelho plano. O espelho aproxima-se, sem rotação, com velocidade constante paralela ao eixo $x$, de uma carga negativa, pendurada no teto por um fio inextensível. No instante ilustrado na figura, a carga negativa se move no sentido oposto ao da carga positiva, com a mesma velocidade escalar do espelho. Determine, para esse instante:\n\na) as componentes $x$ e $y$ do vetor velocidade da imagem da carga negativa refletida no espelho;\n\nb) as acelerações tangencial e centrípeta da carga negativa;\n\nc) as componentes $x$ e $y$ do vetor aceleração da imagem da carga negativa refletida no espelho.\n\n**Dados:**\n\n- ângulo entre o eixo $x$ e o espelho: $\\alpha$;\n- ângulo entre o eixo $x$ e o segmento de reta formado pelas cargas: $\\beta$;\n- diferença entre as coordenadas $y$ das cargas: $d$;\n- comprimento do fio: $L$;\n- velocidade escalar do espelho: $v$;\n- módulo das cargas elétricas: $Q$;\n- massa da carga negativa: $m$;\n- constante elétrica do meio: $K$.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d04",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2011/ime11-d04.png",
+  "st": "{{fig}}\n\nDe acordo com a figura, um raio luminoso que estava se propagando no ar penetra no dielétrico de um capacitor, é refletido no centro de uma das placas, segundo um ângulo $\\alpha$, e deixa o dielétrico. A área das placas é $A$ e o tempo que o raio luminoso passa no interior do dielétrico é $t$. Supondo que se trata de um capacitor ideal de placas paralelas e que o dielétrico é um bloco de vidro que preenche totalmente o espaço entre as placas, determine a capacitância do capacitor em picofarads.\n\n**Dados:**\n\n- $A=1{,}0\\ \\mathrm{cm^2}$\n- $t=2{,}0\\times10^{-12}\\ \\mathrm s$\n- $\\alpha=30^\\circ$\n- permissividade elétrica do vácuo: $\\varepsilon_0\\approx9{,}0\\times10^{-12}\\ \\mathrm{F/m}$\n- velocidade da luz no vácuo: $c\\approx3{,}0\\times10^8\\ \\mathrm{m/s}$\n- índice de refração do vidro: $n=1{,}5$\n- constante dielétrica do vidro: $k=5{,}0$",
+  "gab": null
+ },
+ {
+  "id": "ime11-d05",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Solenoide",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ime-2011/ime11-d05.png",
+  "st": "{{fig}}\n\nA figura apresenta um prisma apoiado em um elevador no interior de um cilindro de material isolante. Uma armação, encostada no prisma, é composta por uma parte metálica com resistência desprezível em forma de \"U\" e por uma barra metálica de $0{,}25\\ \\mathrm m$ e resistência de $1\\ \\Omega$. Essa barra desliza ao longo da barra em \"U\", mantendo o contato elétrico. As extremidades da armação em \"U\" são fixadas no cilindro, conforme a figura. Ao longo de todo o cilindro, um fio é enrolado, formando uma bobina com 1000 espiras, perfazendo uma altura $h=0{,}8\\ \\mathrm m$, sendo alimentada por uma fonte, de modo que flua uma corrente de $\\dfrac{10^3}{\\pi}\\ \\mathrm A$. O elevador sobe com velocidade constante $v$, de modo que seja exercida sobre a barra metálica uma força normal de $\\dfrac{\\sqrt2}{4}\\ \\mathrm N$. Determine a velocidade $v$.\n\n**Dados:**\n\n- as faces triangulares do prisma são triângulos retângulos isósceles;\n- permeabilidade magnética do meio: $\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{T\\cdot m/A}$.\n\n**Observações:**\n\n- não há atrito em nenhuma parte do sistema;\n- a barra metálica é feita de material não magnético;\n- as espiras percorrem todo o cilindro.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d06",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": "figuras/ime-2011/ime11-d06.png",
+  "st": "{{fig}}\n\nUma fábrica foi multada pela prefeitura local, pois a temperatura externa da parede de um forno industrial encontrava-se em um nível superior ao previsto pelas normas de segurança (Figura 1).\n\nPara atender às normas recomenda-se o seguinte procedimento (Figura 2):\n\nA parede externa do forno deve ser recoberta com um material de condutividade térmica igual a 4% da parede do forno. Isso faz com que a transferência de calor fique igual a 20% da original e que a redução de temperatura entre a superfície interna da parede do forno e a superfície externa do isolante fique 20% maior que a situação inicial.\n\nDetermine a razão entre a espessura do isolante ($e_i$) e a espessura da parede do forno ($e_f$).",
+  "gab": null
+ },
+ {
+  "id": "ime11-d07",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/ime-2011/ime11-d07.png",
+  "st": "{{fig}}\n\nA figura mostra um corpo sólido cilíndrico de altura $h$, densidade $\\rho$ e área da base $A$, imerso em um líquido de mesma densidade em um tanque também cilíndrico com base interna de área $4A$. A partir do instante $t=0$ (situação da figura), o líquido passa a ser bombeado para fora do tanque a uma vazão variável dada por $U(t)=bAt$, onde $b$ é uma constante positiva.\n\n**Dados:**\n\n- comprimento da corda entre os pontos $B$ e $C$: $L$;\n- densidade linear da corda entre os pontos $B$ e $C$: $\\mu$;\n- aceleração gravitacional local: $g$.\n\n**Observações:**\n\n- desconsidere o peso da corda no cálculo da tração;\n- a tensão instantânea na corda é a mesma em toda a sua extensão.\n\nPede-se:\n\na) a expressão do nível $y$ do líquido (onde $y\\le h$) em função do tempo;\n\nb) a velocidade $v(t)$ de um pulso ondulatório transversal, partindo do ponto $B$ em $t=0$, e sua respectiva posição $x(t)$;\n\nc) a razão $L/h$ para que o pulso ondulatório transversal, partindo do ponto $B$ em $t=0$, chegue até $C$ no mesmo instante em que o nível do líquido alcança o ponto $E$.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d08",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone",
+   "Hidrostática|Empuxo",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2011/ime11-d08.png",
+  "st": "{{fig}}\n\nO circuito apresentado na figura é composto por uma fonte de tensão contínua $E$, que alimenta um reostato linear e as resistências $R_1$ e $R_2$. No ponto $C$ do reostato encontra-se fixo um balão de massa $m$ e volume $V$, inicialmente na posição $y=0$. O sistema encontra-se imerso em um tanque, que contém um líquido isolante, de massa específica $\\rho$. Entre os pontos $C$ e $D$ do sistema, encontra-se conectado um voltímetro ideal. No instante $t=0$, o balão é liberado e começa a afundar no líquido.\n\nDetermine:\n\na) a leitura do voltímetro no instante em que o balão é liberado;\n\nb) a coordenada $y$ em que a leitura do voltímetro é zero;\n\nc) o tempo decorrido para que seja obtida a leitura indicada no item b;\n\nd) o valor da energia, em joules, dissipada no resistor $R_2$, no intervalo de tempo calculado em c.\n\n**Dados:**\n\n- $R_1=1\\ \\mathrm{k\\Omega}$;\n- $R_2=3\\ \\mathrm{k\\Omega}$;\n- fonte de tensão: $E=10\\ \\mathrm V$;\n- massa do balão: $m=50\\ \\mathrm g$;\n- volume do balão: $V=0{,}0001\\ \\mathrm{m^3}$;\n- resistência total do resistor linear: $R_{AB}=10\\ \\mathrm{k\\Omega}$;\n- massa específica do líquido: $\\rho=50\\ \\mathrm{kg/m^3}$;\n- aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d09",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/ime-2011/ime11-d09.png",
+  "st": "{{fig}}\n\nA figura mostra dois raios luminosos $r_1$ e $r_2$, de mesma frequência e inicialmente com diferença de fase $\\delta_1$, ambos incidindo perpendicularmente em uma das paredes de um reservatório que contém líquido.\n\nO reservatório possui uma fenda de comprimento $h$ preenchida pelo líquido, na direção de $r_2$. Determine o comprimento da fenda para que a diferença de fase medida no Detector $D$ entre os raios seja $\\delta_2$.\n\n**Dados:**\n\n- índice de refração do líquido: $n$;\n- índice de refração da parede do reservatório: $n_R$;\n- comprimento de onda dos raios luminosos no ar: $\\lambda$.\n\n**Observação:** considere o índice de refração da parede do reservatório maior que o índice de refração do líquido.",
+  "gab": null
+ },
+ {
+  "id": "ime11-d10",
+  "prova": "IME",
+  "ano": "2011",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Capacitores|Associação de Capacitores",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2011/ime11-d10.png",
+  "st": "{{fig}}\n\nO carrinho $D$ desloca-se com velocidade de $60\\ \\mathrm{m/s}$ na direção do carrinho $E$, que está parado. O corpo $A$ possui uma carga elétrica idêntica à armazenada em um circuito capacitivo e está apoiado sobre o carrinho $E$, conforme a figura. Dá-se a colisão dos dois carrinhos, com um coeficiente de restituição igual a $0{,}9$. Após alguns segundos, o carrinho $E$ para bruscamente e o corpo $A$ penetra em uma região em que existe um campo magnético uniforme normal ao plano da figura, que o faz descrever um movimento helicoidal de raio $4{,}75\\ \\mathrm m$. Desprezando o efeito da massa de $A$ na colisão, determine a massa do carrinho $E$.\n\n**Dados:**\n\n- massa do carrinho $D$: $m_D=2\\ \\mathrm{kg}$;\n- massa do corpo $A$: $m_A=4\\times10^{-6}\\ \\mathrm{kg}$;\n- campo magnético: $B=16\\ \\mathrm T$.",
+  "gab": null
+ }
+]

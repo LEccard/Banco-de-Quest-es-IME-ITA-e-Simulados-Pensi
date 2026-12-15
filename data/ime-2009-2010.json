@@ -1,0 +1,481 @@
+[
+ {
+  "id": "ime10-f16",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Calorimetria|Fourier"
+  ],
+  "fig": "figuras/ime-2010/ime10-f16.png",
+  "st": "{{fig}}\n\nA figura composta por dois materiais sólidos diferentes $A$ e $B$, apresenta um processo de condução de calor, cujas temperaturas não variam com o tempo. É correto afirmar que a temperatura $T_2$ da interface desses materiais, em kelvins, é:\n\n**Observações:**\n\n- $T_1$: Temperatura da interface do material $A$ com o meio externo\n- $T_3$: Temperatura da interface do material $B$ com o meio externo\n- $K_A$: Coeficiente de condutividade térmica do material $A$\n- $K_B$: Coeficiente de condutividade térmica do material $B$",
+  "alts": [
+   "400",
+   "500",
+   "600",
+   "700",
+   "800"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime10-f17",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Lentes|Lente em um Dioptro"
+  ],
+  "fig": "figuras/ime-2010/ime10-f17.png",
+  "st": "{{fig}}\n\nA figura apresenta, esquematicamente, uma lente convergente de distância focal $f$ posicionada no plano de transição entre o vácuo e um material de índice de refração $n$. O fator de ampliação (tamanho da imagem dividido pelo tamanho do objeto) de um objeto **muito pequeno** (se comparado com as dimensões da lente) colocado a uma distância $p$ da lente é:",
+  "alts": [
+   "$\\dfrac{f}{|p-f|}$",
+   "$\\dfrac{f}{n|p-f|}$",
+   "$\\dfrac{nf}{|p-f|}$",
+   "$\\dfrac{nf}{|p-nf|}$",
+   "$\\dfrac{f}{|np-f|}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime10-f18",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Treliças|Treliça"
+  ],
+  "fig": "figuras/ime-2010/ime10-f18.png",
+  "st": "{{fig}}\n\nA figura mostra duas barras $AC$ e $BC$ que suportam, em equilíbrio, uma força $\\mathbf F$ aplicada no ponto $C$. Para que os esforços nas barras $AC$ e $BC$ sejam, respectivamente, $36\\ \\mathrm N$ (compressão) e $160\\ \\mathrm N$ (tração), o valor e o sentido das componentes vertical e horizontal da força $\\mathbf F$ devem ser:\n\n**Observação:** despreze os pesos das barras e adote $\\sqrt3=1{,}7$.",
+  "alts": [
+   "$80\\ \\mathrm N\\ (\\downarrow)$, $100\\ \\mathrm N\\ (\\rightarrow)$",
+   "$100\\ \\mathrm N\\ (\\downarrow)$, $80\\ \\mathrm N\\ (\\rightarrow)$",
+   "$80\\ \\mathrm N\\ (\\uparrow)$, $100\\ \\mathrm N\\ (\\leftarrow)$",
+   "$100\\ \\mathrm N\\ (\\uparrow)$, $80\\ \\mathrm N\\ (\\leftarrow)$",
+   "$100\\ \\mathrm N\\ (\\downarrow)$, $80\\ \\mathrm N\\ (\\leftarrow)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime10-f19",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": null,
+  "st": "Um bloco de $4\\ \\mathrm{kg}$ e velocidade inicial de $2\\ \\mathrm{m/s}$ percorre $70\\ \\mathrm{cm}$ em uma superfície horizontal rugosa até atingir uma mola de constante elástica $200\\ \\mathrm{N/m}$. A aceleração da gravidade é $10\\ \\mathrm{m/s^2}$ e o bloco comprime $10\\ \\mathrm{cm}$ da mola até que sua velocidade se anule. Admitindo que durante o processo de compressão da mola o bloco desliza sem atrito, o valor do coeficiente de atrito da superfície rugosa é:",
+  "alts": [
+   "$0{,}15$",
+   "$0{,}20$",
+   "$0{,}25$",
+   "$0{,}30$",
+   "$0{,}35$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f20",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2010/ime10-f20.png",
+  "st": "{{fig}}\n\nUma partícula eletrizada penetra perpendicularmente em um local imerso em um campo magnético de intensidade $B$. Este campo é dividido em duas regiões, onde os seus sentidos são opostos, conforme é apresentado na figura. Para que a partícula deixe o local com um ângulo de $30^\\circ$, é correto afirmar que a eletrização da partícula e a intensidade do campo magnético que possui o sentido saindo do plano do papel devem ser, respectivamente:\n\n**Dados:**\n\n- $R$: raio da trajetória da partícula na região onde existe um campo magnético.\n- $L/R=3$",
+  "alts": [
+   "positiva e de valor $B/3$.",
+   "positiva e de valor $B/6$.",
+   "negativa e de valor $B/6$.",
+   "positiva e de valor $2B/3$.",
+   "negativa e de valor $2B/3$."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f21",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação Infinita"
+  ],
+  "fig": "figuras/ime-2010/ime10-f21.png",
+  "st": "{{fig}}\n\nSabendo que todos os resistores da malha infinita da figura têm resistência $R$, a resistência equivalente entre $A$ e $B$ é:",
+  "alts": [
+   "$R\\left(1+\\sqrt2\\right)/2$",
+   "$R\\left(1+\\sqrt3\\right)/2$",
+   "$3R/2$",
+   "$R\\left(1+\\sqrt5\\right)/2$",
+   "$R\\left(1+\\sqrt6\\right)/2$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime10-f22",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Gravitação Universal|Gravidade Efetiva",
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": null,
+  "st": "No interior da Estação Espacial Internacional, que está em órbita em torno da Terra a uma altura correspondente a aproximadamente 5% do raio da Terra, o valor da aceleração da gravidade é",
+  "alts": [
+   "aproximadamente zero.",
+   "aproximadamente 10% do valor na superfície da Terra.",
+   "aproximadamente 90% do valor na superfície da Terra.",
+   "duas vezes o valor na superfície da Terra.",
+   "igual ao valor na superfície da Terra."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f23",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Em certo fenômeno físico, uma determinada grandeza referente a um corpo é expressa como sendo o produto da massa específica, do calor específico, da área superficial, da velocidade de deslocamento do corpo, do inverso do volume e da diferença de temperatura entre o corpo e o ambiente. A dimensão desta grandeza em termos de massa ($M$), comprimento ($L$) e tempo ($t$) é dada por:",
+  "alts": [
+   "$M^2L^{-1}t^{-3}$",
+   "$M\\,L^{-1}t^{-2}$",
+   "$M\\,L^{-1}t^{-3}$",
+   "$M\\,L^{-2}t^{-3}$",
+   "$M^2L^{-2}t^{-2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f24",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2010/ime10-f24.png",
+  "st": "{{fig}}\n\nNa Situação I da figura, em equilíbrio estático, a Massa $M$, presa a molas idênticas, está a uma altura $h/3$. Na Situação II, a mola inferior é subitamente retirada. As molas, em repouso, têm comprimento $h/2$. O módulo da velocidade da Massa $M$ na iminência de tocar o solo na Situação II é:\n\n**Observação:** $g$: aceleração da gravidade",
+  "alts": [
+   "$4gh/\\left[2\\sqrt2\\right]$",
+   "$3gh/\\left[2\\sqrt2\\right]$",
+   "$2gh/\\left[2\\sqrt2\\right]$",
+   "$gh/\\left[2\\sqrt2\\right]$",
+   "$0$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime10-f25",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Calorimetria|Calor Sensível e Latente",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2010/ime10-f25.png",
+  "st": "{{fig}}\n\nNa figura, o frasco de vidro não condutor térmico e elétrico contém $0{,}20\\ \\mathrm{kg}$ de um líquido isolante elétrico que está inicialmente a $20\\ {}^\\circ\\mathrm C$. Nesse líquido está mergulhado um resistor $R_1$ de $8\\ \\Omega$. A chave $K$ está inicialmente na vertical e o capacitor $C$, de $16\\ \\mu\\mathrm F$, está descarregado. Ao colocar a chave no Ponto $A$ verifica-se que a energia do capacitor é de $0{,}08\\ \\mathrm J$. Em seguida, comutando a chave para o Ponto $B$ e ali permanecendo durante $5\\ \\mathrm s$, a temperatura do líquido subirá para $26\\ {}^\\circ\\mathrm C$. Admita que todo o calor gerado pelo resistor $R_1$ seja absorvido pelo líquido e que o calor gerado nos resistores $R_2$ e $R_3$ não atinja o frasco. Nessas condições, é correto afirmar que o calor específico do líquido, em $\\mathrm{cal\\cdot g^{-1}\\cdot{}^\\circ C^{-1}}$, é\n\n**Dado:** $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm J$",
+  "alts": [
+   "$0{,}4$",
+   "$0{,}6$",
+   "$0{,}8$",
+   "$0{,}9$",
+   "$1{,}0$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f26",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Um soldado em pé sobre um lago congelado (sem atrito) atira horizontalmente com uma bazuca. A massa total do soldado e da bazuca é $100\\ \\mathrm{kg}$ e a massa do projétil é $1\\ \\mathrm{kg}$. Considerando que a bazuca seja uma máquina térmica com rendimento de 5% e que o calor fornecido a ela no instante do disparo é $100\\ \\mathrm{kJ}$, a velocidade de recuo do soldado é, em m/s,",
+  "alts": [
+   "$0{,}1$",
+   "$0{,}5$",
+   "$1{,}0$",
+   "$10{,}0$",
+   "$100{,}0$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f27",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Três satélites orbitam ao redor da Terra: o satélite $S_1$ em uma órbita elíptica com o semieixo maior $a_1$ e o semieixo menor $b_1$; o satélite $S_2$ em outra órbita elíptica com semieixo maior $a_2$ e semieixo menor $b_2$; e o satélite $S_3$ em uma órbita circular com raio $r$.\n\nConsiderando que $r=a_1=b_2$, $a_1\\neq b_1$ e $a_2\\neq b_2$, é correto afirmar que",
+  "alts": [
+   "os períodos de revolução dos três satélites são iguais.",
+   "os períodos de revolução dos três satélites são diferentes.",
+   "$S_1$ e $S_3$ têm períodos de revolução idênticos, maiores do que o de $S_2$.",
+   "$S_1$ e $S_3$ têm períodos de revolução idênticos, menores do que o de $S_2$.",
+   "$S_2$ e $S_3$ têm períodos de revolução idênticos, maiores do que o de $S_1$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime10-f28",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Acústica|Doppler",
+   "Dinâmica Curvilínea|Cálculo de Raio de Curvatura (Analogia ao lançamento oblíquo)"
+  ],
+  "fig": null,
+  "st": "Uma partícula emite um som de frequência constante e se desloca no plano $XY$ de acordo com as seguintes equações de posição em função do tempo $t$:\n\n$$x=a\\cos(wt)$$\n$$y=b\\,\\mathrm{sen}(wt)$$\n\nonde $a$, $b$ e $w$ são constantes positivas, com $a>b$.\n\nSejam as afirmativas:\n\nI) o som na origem é percebido com a mesma frequência quando a partícula passa pelas coordenadas $(a,0)$ e $(0,b)$.\n\nII) o raio de curvatura máximo da trajetória ocorre quando a partícula passa pelos pontos $(0,b)$ e $(0,-b)$.\n\nIII) a velocidade máxima da partícula ocorre com a passagem da mesma pelo eixo $Y$.\n\nA(s) afirmativa(s) correta(s) é(são):",
+  "alts": [
+   "I, apenas",
+   "I e II, apenas",
+   "II, apenas",
+   "II e III, apenas",
+   "I, II e III"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime10-f29",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2010/ime10-f29.png",
+  "st": "{{fig}}\n\nA figura ilustra uma mola feita de material isolante elétrico, não deformada, toda contida no interior de um tubo plástico não condutor elétrico, de altura $h=50\\ \\mathrm{cm}$. Colocando-se sobre a mola um pequeno corpo (raio desprezível) de massa $0{,}2\\ \\mathrm{kg}$ e carga positiva de $9\\times10^{-6}\\ \\mathrm C$, a mola passa a ocupar metade da altura do tubo. O valor da carga, em coulombs, que deverá ser fixada na extremidade superior do tubo, de modo que o corpo possa ser posicionado em equilíbrio estático a $5\\ \\mathrm{cm}$ do fundo, é\n\n**Dados:**\n\n- Aceleração da Gravidade: $g=10\\ \\mathrm{m/s^2}$\n- Constante Eletrostática: $K=9\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$",
+  "alts": [
+   "$2\\times10^{-6}$",
+   "$4\\times10^{-4}$",
+   "$4\\times10^{-6}$",
+   "$8\\times10^{-4}$",
+   "$8\\times10^{-6}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime10-f30",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/ime-2010/ime10-f30.png",
+  "st": "{{fig}}\n\nUm raio de luz monocromática incide em um líquido contido em um tanque, como mostrado na figura. O fundo do tanque é espelhado, refletindo o raio luminoso sobre a parede posterior do tanque exatamente no nível do líquido. O índice de refração do líquido em relação ao ar é:",
+  "alts": [
+   "$1{,}35$",
+   "$1{,}44$",
+   "$1{,}41$",
+   "$1{,}73$",
+   "$1{,}33$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime10-d01",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone"
+  ],
+  "fig": "figuras/ime-2010/ime10-d01.png",
+  "st": "Um dispositivo óptico de foco automático, composto por uma lente biconvexa delgada móvel, posiciona automaticamente a lente, de modo a obter no anteparo fixo a imagem focada do objeto, conforme apresentado na figura. Sobre esse dispositivo, instalou-se um circuito elétrico alimentado por $12\\ \\mathrm V$, composto de dois resistores fixos de $200\\ \\Omega$ e dois resistores variáveis de $2{,}5\\ \\Omega/\\mathrm{mm}$. Quando a distância entre o objeto e a lente é $1{,}2\\ \\mathrm m$, a ddp no circuito entre os pontos $A$ e $B$ é zero. Determine a distância $d$ entre o objeto e a lente do dispositivo para a ddp $V_B-V_A$, medida pelo voltímetro $V$, de $2{,}4\\ \\mathrm V$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d02",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Capacitores|Cálculo Capacitância",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2010/ime10-d02.png",
+  "st": "Um capacitor de capacitância inicial $C_0$ tem suas placas metálicas mantidas paralelas e afastadas de uma distância $d$ pelos suportes e conectadas a uma fonte de $V_0$ volts, conforme a figura (SITUAÇÃO 1). No interior de tal capacitor, encostada às placas, se encontra uma mola totalmente relaxada, feita de material isolante e massa desprezível. Em determinado instante a fonte é desconectada e, em seguida, a placa superior é liberada dos suportes, deslocando-se no eixo vertical. Considerando que a placa superior não entre em oscilação após ser liberada e que pare a uma distância $L$ da placa inferior (SITUAÇÃO 2), determine:\n\na) a energia total em cada uma das duas situações, em função de $C_0$, $V_0$, $d$ e $L$;\n\nb) a constante elástica da mola em função de $C_0$, $V_0$ e $d$ que resulte em um afastamento de $L=d/2$ entre as placas do capacitor.\n\n**Observações:**\n\n- Despreze o peso da placa superior, o efeito de borda no capacitor e o efeito da mola sobre a capacitância.\n- Os suportes são de material isolante.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d03",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Acústica|Doppler",
+   "Ondas 1|Tubos Aberto e Fechado"
+  ],
+  "fig": null,
+  "st": "Dois vagões estão posicionados sobre um trilho retilíneo, equidistantes de um ponto de referência sobre o trilho. No primeiro vagão existe um tubo sonoro aberto onde se forma uma onda estacionária com 4 nós, cuja distância entre o primeiro e o último nó é $255\\ \\mathrm{cm}$, enquanto no segundo vagão existe um observador.\n\nInicialmente, apenas o vagão do observador se move e com velocidade constante. Posteriormente, o vagão do tubo sonoro também passa a se mover com velocidade constante, distinta da velocidade do vagão do observador. Sabendo que a frequência percebida pelo observador na situação inicial é $210\\ \\mathrm{Hz}$ e na situação posterior é $204\\ \\mathrm{Hz}$, determine:\n\na) a frequência do som que o tubo emite;\n\nb) a velocidade do vagão do observador, na situação inicial;\n\nc) a velocidade do vagão da fonte, na situação final.\n\n**Dado:** velocidade do som no ar: $v_{som}=340\\ \\mathrm{m/s}$.",
+  "gab": null
+ },
+ {
+  "id": "ime10-d04",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Espelhos Planos e Esféricos|Imagens Múltiplas",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2010/ime10-d04.png",
+  "st": "A figura mostra o perfil de um par de espelhos planos articulado no ponto $O$ e, inicialmente, na vertical. Ao centro do espelho $OB$ é colado um pequeno corpo, cuja massa é muito maior que a do espelho. O espelho $OA$ encontra-se fixo e, frente ao mesmo, é colocado um objeto $P$. Em um dado instante, é aplicado um impulso no espelho $OB$, conferindo à extremidade $B$ uma velocidade inicial $v_0$, no sentido de fechar os espelhos face contra face. Tomando como referência o eixo $x$, determine:\n\na) a altura máxima atingida pela extremidade $B$.\n\nb) os módulos dos vetores velocidade da extremidade $B$, para cada instante em que uma imagem adicional do objeto $P$ é formada, até que $B$ atinja sua altura máxima.\n\n**Dados:**\n\n- $L=90\\ \\mathrm{cm}$\n- $v_0=7\\ \\mathrm{m/s}$\n- $g=10\\ \\mathrm{m/s^2}$\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d05",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Atendendo a um edital do governo, um fabricante deseja certificar junto aos órgãos competentes uma geladeira de baixos custo e consumo. Esta geladeira apresenta um coeficiente de desempenho igual a 2 e rejeita $9/8\\ \\mathrm{kW}$ para o ambiente externo. De acordo com o fabricante, estes dados foram medidos em uma situação típica de operação, na qual o compressor da geladeira se manteve funcionando durante $1/8$ do tempo a temperatura ambiente de $27\\ {}^\\circ\\mathrm C$. O edital preconiza que, para obter a certificação, é necessário que o custo mensal de operação da geladeira seja, no máximo igual a 5,00 reais e que a temperatura interna do aparelho seja inferior a $8\\ {}^\\circ\\mathrm C$. O fabricante afirma que os dois critérios são atendidos, pois o desempenho da geladeira é $1/7$ do máximo possível. Verifique, baseado nos princípios da termodinâmica, se esta assertiva do fabricante está tecnicamente correta. Considere que a tarifa referente ao consumo de $1\\ \\mathrm{kWh}$ é 0,20 reais.",
+  "gab": null
+ },
+ {
+  "id": "ime10-d06",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Treliças|Estrutura",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ime-2010/ime10-d06.png",
+  "st": "Uma mola com constante elástica $k$, que está presa a uma parede vertical, encontra-se inicialmente comprimida de $\\Delta x$ por um pequeno bloco de massa $m$, conforme mostra a figura. Após liberado do repouso, o bloco desloca-se ao longo da superfície horizontal lisa $EG$, com atrito desprezível, e passa a percorrer um trecho rugoso $DE$ até atingir o repouso na estrutura (que permanece em equilíbrio), formada por barras articuladas com peso desprezível. Determine os valores das reações horizontal e vertical no apoio $A$ e da reação vertical no apoio $B$, além das reações horizontal e vertical nas ligações em $C$, $D$ e $F$.\n\n**Dados:**\n\n- constante elástica: $k=100\\ \\mathrm{kN/m}$;\n- compressão da mola: $\\Delta x=2\\ \\mathrm{cm}$;\n- massa do bloco: $m=10\\ \\mathrm{kg}$;\n- coeficiente de atrito cinético do trecho $DE$: $\\mu_c=0{,}20$;\n- aceleração gravitacional: $g=10\\ \\mathrm{m/s^2}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d07",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/ime-2010/ime10-d07.png",
+  "st": "A figura ilustra um plano inclinado com ângulo $\\theta=30^\\circ$ cuja superfície apresenta atrito. Um bloco de massa $m=1\\ \\mathrm{kg}$, carregado eletricamente com a carga negativa $q=10^{-2}\\ \\mathrm C$, apresenta velocidade inicial $v_0=2\\ \\mathrm{m/s}$ e realiza um movimento retilíneo sobre o eixo $x$ (paralelo ao plano horizontal) a partir do instante $t=0$. Além disso, este bloco se encontra submetido à força constante $\\mathbf F=4{,}5\\ \\mathrm N$ na direção $x$ e a um campo magnético $\\mathbf B=100\\ \\mathrm T$ normal à superfície (direção $z$). Considerando que o gráfico ilustra o trabalho da força resultante $\\mathbf R$ que age sobre o bloco em função da distância percorrida, determine:\n\na) o tempo gasto e a velocidade do bloco após percorrer $60\\ \\mathrm m$;\n\nb) os gráficos das componentes da força de atrito (direções $x$ e $y$) em função do tempo até o bloco percorrer $60\\ \\mathrm m$.\n\n**Dado:** aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d08",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "MHS|MHS Genérico"
+  ],
+  "fig": "figuras/ime-2010/ime10-d08.png",
+  "st": "A figura apresenta 4 situações, nas quais 2 cargas de valor $+Q$ são fixas e uma carga móvel, inicialmente em repouso, pode deslizar sem atrito por um trilho não condutor. Os trilhos das situações 1 e 2 estão na horizontal, enquanto os das situações 3 e 4 estão na vertical. Considerando cada uma das situações, ao submeter a carga móvel a uma pequena perturbação, pede-se:\n\na) verificar, justificando, se haverá movimento oscilatório em torno do ponto de equilíbrio;\n\nb) calcular o período de oscilação para pequenas amplitudes se comparadas com a distância $d$, em caso de haver movimento oscilatório.\n\n**Dados:**\n\n- $1/(d^2\\pm x^2)\\approx1/d^2$ se $d\\gg x$;\n- massa das cargas: $M_{cargas}=m$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d09",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/ime-2010/ime10-d09.png",
+  "st": "As situações 1 e 2 da figura apresentam uma caldeira que fornece vapor sob pressão a uma turbina, a fim de proporcionar a sua rotação. A turbina está ligada solidariamente ao Gerador 1 por meio de seu eixo, que gera a energia elétrica $E_1$. O vapor expelido é aproveitado para impulsionar as pás de um sistema de geração eólico, que são acopladas por meio de seu eixo ao Gerador 2, que gera a energia elétrica $E_2$.\n\nDetermine:\n\na) a energia a ser fornecida pelo aquecedor à caldeira, em função de $E_1$ e $E_2$, mantidas constantes, nas seguintes situações:\n\n- SITUAÇÃO 1: as energias $E_1$ e $E_2$ são utilizadas para atender o consumidor final.\n- SITUAÇÃO 2: toda a energia elétrica $E_2$ é utilizada por um conversor eletrotérmico, mantendo $E_1$ com a mesma destinação da SITUAÇÃO 1.\n\nb) o rendimento do sistema para as duas situações.\n\nc) a potência térmica necessária a ser fornecida pelo aquecedor, a fim de permitir que um sistema de bombeamento eleve $1000\\ \\mathrm{m^3}$ de água a uma altura de $100\\ \\mathrm m$ em 4 horas, utilizando as energias $E_1$ e $E_2$ da SITUAÇÃO 1.\n\n**Dados:**\n\n- rendimentos: caldeira: 40%; turbina: 60%; gerador 1: 70%; das pás (gerador eólico): 30%; gerador 2: 50%; conversor eletrotérmico: 50%; sistema de bombeamento de água: 70%;\n- massa específica da água: $1\\ \\mathrm{kg/L}$;\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime10-d10",
+  "prova": "IME",
+  "ano": "2010",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Ondas 2|Fenda Dupla",
+   "Hidrostática|Empuxo",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/ime-2010/ime10-d10.png",
+  "st": "Na figura, a SITUAÇÃO 1 apresenta um bloco cúbico de madeira, de aresta $1\\ \\mathrm m$, com metade de seu volume imerso em água, sustentando o anteparo $A_2$ e mantendo-o afastado $4{,}6\\ \\mathrm m$ do anteparo $A_1$, sobre o qual estão duas fendas separadas de $2\\ \\mathrm{mm}$.\n\nNa SITUAÇÃO 2, troca-se a água por um líquido de densidade menor, mantendo o mesmo nível $H$. Coloca-se uma prancha de massa desprezível e de comprimento $20\\ \\mathrm{cm}$, apoiada pela aresta superior direita do bloco e a borda do tanque.\n\nEm seguida, um corpo puntiforme de massa $2\\times10^{-6}\\ \\mathrm{kg}$ e carga positiva de $2\\times10^{-6}\\ \\mathrm C$ é abandonado do ponto mais alto da prancha, deslizando sem atrito. Ao sair da prancha, com velocidade $\\sqrt2\\ \\mathrm{m/s}$, penetra em um campo magnético uniforme $\\mathbf B=4\\ \\mathrm T$, com as linhas de indução paralelas ao plano do papel, descrevendo uma trajetória helicoidal de raio $\\left(\\sqrt6/8\\right)\\ \\mathrm m$.\n\nNeste momento incide, na fenda localizada no teto, uma luz monocromática que, ao passar pelas fendas em $A_1$, produz em $A_2$ duas franjas claras consecutivas separadas por $1{,}6\\ \\mathrm{mm}$. Admitindo a densidade da água igual a 1, determine:\n\na) o comprimento de onda da luz incidente nos anteparos;\n\nb) a densidade do líquido na SITUAÇÃO 2.\n\n{{fig}}",
+  "gab": null
+ }
+]

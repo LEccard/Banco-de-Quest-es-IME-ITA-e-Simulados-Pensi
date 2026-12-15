@@ -1,0 +1,488 @@
+[
+ {
+  "id": "ime09-f16",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Ondas 1|Velocidade da Onda"
+  ],
+  "fig": "figuras/ime-2009/ime09-f16.png",
+  "st": "{{fig}}\n\nUm raio de luz de frequência $5\\times10^{14}\\ \\mathrm{Hz}$ passa por uma película composta por 4 materiais diferentes, com características em conformidade com a figura acima. O tempo gasto para o raio percorrer toda a película, em ns, é",
+  "alts": [
+   "$0{,}250$",
+   "$0{,}640$",
+   "$0{,}925$",
+   "$1{,}000$",
+   "$3{,}700$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime09-f17",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/ime-2009/ime09-f17.png",
+  "st": "{{fig}}\n\nA figura apresenta uma barra metálica de comprimento $L=12\\ \\mathrm m$, inicialmente na temperatura de $20\\ {}^\\circ\\mathrm C$, exatamente inserida entre a parede $P_1$ e o bloco $B$ feito de um material isolante térmico e elétrico. Na face direita do bloco $B$ está engastada uma carga $Q_1$ afastada $20\\ \\mathrm{cm}$ da carga $Q_2$, engastada na parede $P_2$. Entre as duas cargas existe uma força elétrica de $F_1$ newtons.\n\nSubstitui-se a carga $Q_2$ por uma carga $Q_3=2Q_2$ e aquece-se a barra até a temperatura de $270\\ {}^\\circ\\mathrm C$. Devido a esse aquecimento, a barra sofre uma dilatação linear que provoca o deslocamento do bloco para a direita. Nesse instante a força elétrica entre as cargas é $F_2=32F_1$.\n\nConsiderando que as dimensões do bloco não sofrem alterações e que não exista qualquer força elétrica entre as cargas e a barra, o coeficiente de dilatação térmica linear da barra, em ${}^\\circ\\mathrm C^{-1}$, é",
+  "alts": [
+   "$2{,}0\\times10^{-5}$",
+   "$3{,}0\\times10^{-5}$",
+   "$4{,}0\\times10^{-5}$",
+   "$5{,}0\\times10^{-5}$",
+   "$6{,}0\\times10^{-5}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime09-f18",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/ime-2009/ime09-f18.png",
+  "st": "{{fig}}\n\nUma chapa de metal com densidade superficial de massa $\\rho$ foi dobrada, formando as quatro faces laterais de um cubo de aresta $L$. Na parte inferior, fixou-se uma peça sólida em forma de paralelepípedo com dimensões $h\\times L\\times L$ e massa específica $\\mu_P$, de maneira a compor o fundo de um recipiente. Este é colocado em uma piscina e 25% do seu volume é preenchido com água da piscina, de massa específica $\\mu_a$. Observa-se que, em equilíbrio, o nível externo da água corresponde à metade da altura do cubo, conforme ilustra a figura. Neste caso, a dimensão $h$ da peça sólida em função dos demais parâmetros é",
+  "alts": [
+   "$\\dfrac{16\\rho-L\\mu_a}{4(\\mu_a-\\mu_P)}$",
+   "$\\dfrac{8\\rho-L\\mu_a}{2(\\mu_a-\\mu_P)}$",
+   "$\\dfrac{16\\rho+L\\mu_a}{2(\\mu_a-\\mu_P)}$",
+   "$\\dfrac{8\\rho+L\\mu_a}{4(\\mu_a-\\mu_P)}$",
+   "$\\dfrac{16\\rho-L\\mu_a}{2(\\mu_a-\\mu_P)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime09-f19",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": "figuras/ime-2009/ime09-f19.png",
+  "st": "{{fig}}\n\nUm objeto com massa de $1\\ \\mathrm{kg}$ é largado de uma altura de $20\\ \\mathrm m$ e atinge o solo com velocidade de $10\\ \\mathrm{m/s}$. Sabe-se que a força $F$ de resistência do ar que atua sobre o objeto varia com a altura, conforme o gráfico acima. Considerando que $g=10\\ \\mathrm{m/s^2}$, a altura $h$, em metros, em que a força de resistência do ar passa a ser constante é",
+  "alts": [
+   "4",
+   "5",
+   "6",
+   "8",
+   "10"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime09-f20",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/ime-2009/ime09-f20.png",
+  "st": "{{fig}}\n\nUm reservatório possui duas faces metálicas que se comportam como placas de um capacitor paralelo. Ao ligar a chave **Ch**, com o reservatório vazio, o capacitor fica com uma carga $Q_1$ e com uma capacitância $C_1$. Ao repetir a experiência com o reservatório totalmente cheio com um determinado líquido, a carga passa a ser $Q_2$ e a capacitância $C_2$. Se a relação $Q_1/Q_2$ é $0{,}5$, a capacitância no momento em que o líquido preenche metade do reservatório é",
+  "alts": [
+   "$C_1$",
+   "$\\dfrac34C_2$",
+   "$C_2$",
+   "$\\dfrac32C_2$",
+   "$\\dfrac34C_1$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime09-f21",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Simetria"
+  ],
+  "fig": "figuras/ime-2009/ime09-f21.png",
+  "st": "{{fig}}\n\nA resistência equivalente entre os terminais $A$ e $B$ da figura acima é",
+  "alts": [
+   "$\\dfrac13R$",
+   "$\\dfrac12R$",
+   "$\\dfrac23R$",
+   "$\\dfrac43R$",
+   "$2R$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime09-f22",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": null,
+  "st": "Uma viga de $8{,}0\\ \\mathrm m$ de comprimento, apoiada nas extremidades, tem peso de $40\\ \\mathrm{kN}$. Sobre ela, desloca-se um carro de $20\\ \\mathrm{kN}$ de peso, cujos 2 eixos de roda distam entre si $2{,}0\\ \\mathrm m$. No instante em que a reação vertical em um apoio é $27{,}5\\ \\mathrm{kN}$, um dos eixos do carro dista, em metros, do outro apoio",
+  "alts": [
+   "$1{,}0$",
+   "$1{,}5$",
+   "$2{,}0$",
+   "$2{,}5$",
+   "$3{,}0$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime09-f23",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": [
+   "figuras/ime-2009/ime09-f23-1.png",
+   "figuras/ime-2009/ime09-f23-2.png"
+  ],
+  "st": "{{fig}}\n\nNa figura dada, o bloco realiza o movimento descrito a seguir:\n\n- Em $t=0$, desloca-se para a direita, com velocidade constante;\n- Em $t=t_1$, cai da plataforma;\n- Em $t=t_2$, atinge o solo e continua a se mover para a direita, sem quicar;\n- Em $t=t_3$, é lançado para cima, pela ação do impulso $\\vec I$;\n- Em $t=t_4$, volta a atingir o solo.\n\nNestas condições, a opção que melhor representa graficamente a energia cinética do bloco em função do tempo é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura",
+   "gráfico (E) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime09-f24",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/ime-2009/ime09-f24.png",
+  "st": "{{fig}}\n\nConsidere o sistema acima, onde um objeto $PP'$ é colocado sobre um carrinho de massa $m$ que se move, em movimento harmônico simples e sem atrito, ao longo do eixo óptico de um espelho esférico côncavo de raio de curvatura $R$. Este carrinho está preso a uma mola de constante $k$ fixada ao centro do espelho, ficando a mola relaxada quando o objeto passa pelo foco do espelho. Sendo $x$ a distância entre o centro do carrinho e o foco $F$, as expressões da frequência $w$ de inversão entre imagem real e virtual e do aumento $M$ do objeto são",
+  "alts": [
+   "$w=\\sqrt{\\dfrac km}$ e $M=-\\dfrac{R}{2x}$",
+   "$w=\\sqrt{\\dfrac mk}$ e $M=-\\dfrac{R(R+2x)}{4x\\left(\\dfrac R2+x\\right)}$",
+   "$w=\\sqrt{\\dfrac km}$ e $M=\\dfrac{R(R+x)}{4x\\left(\\dfrac R2+x\\right)}$",
+   "$w=\\sqrt{\\dfrac kR}$ e $M=-\\dfrac{2x}{R}$",
+   "$w=\\sqrt{\\dfrac km}$ e $M=-\\dfrac{R+2x}{4x\\left(\\dfrac R2-x\\right)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime09-f25",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/ime-2009/ime09-f25.png",
+  "st": "{{fig}}\n\nUm feixe de elétrons passa por um equipamento composto por duas placas paralelas, com uma abertura na direção do feixe, e penetra em uma região onde existe um campo magnético constante. Entre as placas existe uma d.d.p. igual a $V$ e o campo magnético é perpendicular ao plano da figura.\n\nConsidere as seguintes afirmativas:\n\nI. O vetor quantidade de movimento varia em toda a trajetória.\n\nII. Tanto o trabalho da força elétrica quanto o da força magnética fazem a energia cinética variar.\n\nIII. A energia potencial diminui quando os elétrons passam na região entre as placas.\n\nIV. O vetor força elétrica na região entre as placas e o vetor força magnética na região onde existe o campo magnético são constantes.\n\nAs afirmativas corretas são apenas:",
+  "alts": [
+   "I e II",
+   "I e III",
+   "II e III",
+   "I, II e IV",
+   "II, III e IV"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime09-f26",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": "figuras/ime-2009/ime09-f26.png",
+  "st": "{{fig}}\n\nDuas partículas $A$ e $B$ de massas $m_A=0{,}1\\ \\mathrm{kg}$ e $m_B=0{,}2\\ \\mathrm{kg}$ sofrem colisão não frontal. As componentes $x$ e $y$ do vetor quantidade de movimento em função do tempo são apresentadas nos gráficos acima.\n\nConsidere as seguintes afirmativas:\n\nI. A energia cinética total é conservada.\n\nII. A quantidade de movimento total é conservada.\n\nIII. O impulso correspondente à partícula $B$ é $2\\vec i+4\\vec j$.\n\nIV. O impulso correspondente à partícula $A$ é $-3\\vec i+2\\vec j$.\n\nAs afirmativas corretas são apenas:",
+  "alts": [
+   "I e II",
+   "I e III",
+   "II e III",
+   "II e IV",
+   "III e IV"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime09-f27",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Ondas 1|Velocidade da Onda"
+  ],
+  "fig": "figuras/ime-2009/ime09-f27.png",
+  "st": "{{fig}}\n\nUma estaca de comprimento $L$ de um determinado material homogêneo foi cravada no solo. Suspeita-se que no processo de cravação a estaca tenha sido danificada, sofrendo possivelmente uma fissura abrangendo toda sua seção transversal conforme ilustra a figura acima. Para tirar a dúvida, foi realizada uma percussão em seu topo com uma marreta. Após $t_1$ segundos da percussão, observou-se um repique (pulso) no topo da estaca e, $t_2$ segundos após o primeiro repique, percebeu-se um segundo e último repique de intensidade significativa (também no topo da estaca), sendo $t_1\\neq t_2$.\n\nAdmitindo-se que a estaca esteja danificada em um único ponto, a distância do topo da estaca em que se encontra a fissura é",
+  "alts": [
+   "$\\dfrac{Lt_1}{t_2}$",
+   "$\\dfrac{Lt_1}{3t_2}$",
+   "$\\dfrac{Lt_1}{t_1+t_2}$",
+   "$\\dfrac{Lt_2}{t_1+t_2}$",
+   "$\\dfrac{Lt_2}{2t_1}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime09-f28",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Ao analisar um fenômeno térmico em uma chapa de aço, um pesquisador constata que o calor transferido por unidade de tempo é diretamente proporcional à área da chapa e à diferença de temperatura entre as superfícies da chapa. Por outro lado, o pesquisador verifica que o calor transferido por unidade de tempo diminui conforme a espessura da chapa aumenta. Uma possível unidade da constante de proporcionalidade associada a este fenômeno no sistema SI é",
+  "alts": [
+   "$\\mathrm{kg\\cdot m\\cdot s^{-3}\\cdot K^{-1}}$",
+   "$\\mathrm{kg\\cdot m^2\\cdot s\\cdot K}$",
+   "$\\mathrm{m\\cdot s\\cdot K^{-1}}$",
+   "$\\mathrm{m^2\\cdot s^{-3}\\cdot K}$",
+   "$\\mathrm{kg\\cdot m\\cdot s^{-1}\\cdot K^{-1}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime09-f29",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "MHS|Pêndulo"
+  ],
+  "fig": null,
+  "st": "Um planeta de massa $m$ e raio $r$ gravita ao redor de uma estrela de massa $M$ em uma órbita circular de raio $R$ e período $T$. Um pêndulo simples de comprimento $L$ apresenta, sobre a superfície do planeta, um período de oscilação $t$.\n\nDado que a constante de gravitação universal é $G$ e que a aceleração da gravidade, na superfície do planeta, é $g$, as massas da estrela e do planeta são, respectivamente:",
+  "alts": [
+   "$\\dfrac{4\\pi^2r^2R}{T^2G}$ e $\\dfrac{4\\pi^2Lr^2}{t^2G}$",
+   "$\\dfrac{4\\pi^2R^3}{T^2G}$ e $\\dfrac{4\\pi^2L^2r}{t^2G}$",
+   "$\\dfrac{4\\pi^2R^3}{T^2G}$ e $\\dfrac{4\\pi^2Lr^2}{t^2G}$",
+   "$\\dfrac{4\\pi^2rR^2}{T^2G}$ e $\\dfrac{4\\pi^2L^3}{t^2G}$",
+   "$\\dfrac{4\\pi^2rR^2}{T^2G}$ e $\\dfrac{4\\pi^2L^2r}{t^2G}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime09-f30",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um corpo está a $40\\ \\mathrm{cm}$ de distância de uma lente cuja distância focal é $-10\\ \\mathrm{cm}$. A imagem deste corpo é",
+  "alts": [
+   "real e reduzida.",
+   "real e aumentada.",
+   "virtual e reduzida.",
+   "virtual e aumentada.",
+   "real e invertida."
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime09-d01",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/ime-2009/ime09-d01.png",
+  "st": "Considere o sistema mostrado abaixo onde um recipiente cilíndrico com gás ideal é mantido a uma temperatura $T$ por ação de uma placa quente. A tampa do recipiente, com massa $m$, é equilibrada pela ação do gás. Esta tampa está conectada, por meio de uma haste não deformável, ao êmbolo de um tubo de ar, aberto na extremidade inferior. Sabendo-se que existe um diapasão vibrando a uma frequência $f$ na extremidade aberta, determine o menor número de mols do gás necessário para que seja observado o modo fundamental de ressonância do tubo de ar.\n\n**Dado:** velocidade de propagação do som no ar: $v$\n\n**Observação:** o conjunto haste-êmbolo possui massa desprezível.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d02",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Dinâmica Retilínea|Força Elástica",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": "figuras/ime-2009/ime09-d02.png",
+  "st": "Um bloco $B$, de material isolante elétrico, sustenta uma fina placa metálica $P_1$, de massa desprezível, distante $8\\ \\mathrm{cm}$ de outra placa idêntica, $P_2$, estando ambas com uma carga $Q=0{,}12\\ \\mu\\mathrm C$. Presa à parede $A$ e ao bloco está uma mola de constante $k=80\\ \\mathrm{N/m}$, inicialmente não deformada. A posição de equilíbrio do bloco depende da força exercida pelo vento. Esta força é uma função quadrática da velocidade do vento, conforme apresenta o gráfico abaixo. Na ausência de vento, a leitura do medidor de tensão ideal é de $16\\ \\mathrm{mV}$. Calcule a velocidade do vento quando o bloco estiver estacionário e a leitura do medidor for de $12\\ \\mathrm{mV}$. Despreze o atrito.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d03",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Dois corpos $A$ e $B$ encontram-se sobre um plano horizontal sem atrito. Um observador inercial $O$ está na origem do eixo $x$. Os corpos $A$ e $B$ sofrem colisão frontal perfeitamente elástica, sendo que o corpo $A$ tem velocidade $v_A=2\\ \\mathrm{m/s}$ (na direção $x$ com sentido positivo) e o corpo $B$ está parado na posição $x=2\\ \\mathrm m$. Considere um outro observador inercial $O'$, que no instante da colisão tem a sua posição coincidente com a do observador $O$. Se a velocidade relativa de $O'$ em relação a $O$ é $v_{O'}=2\\ \\mathrm{m/s}$ (na direção $x$ com sentido positivo), determine em relação a $O'$:\n\na) as velocidades dos corpos $A$ e $B$ após a colisão;\n\nb) a posição do corpo $A$ dois segundos após a colisão.\n\n**Dados:**\n\n- massa de $A=100\\ \\mathrm g$\n- massa de $B=200\\ \\mathrm g$",
+  "gab": null
+ },
+ {
+  "id": "ime09-d04",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2009/ime09-d04.png",
+  "st": "Um dispositivo fotovoltaico circular de raio $\\alpha$ produz uma tensão proporcional à intensidade de luz incidente. Na experiência da figura 1, um feixe largo de luz, bem maior que a área do dispositivo fotovoltaico, incide ortogonalmente sobre o mesmo, provocando a tensão $V_1$ entre os terminais do resistor.\n\nNa experiência da figura 2, mantendo-se as mesmas condições de iluminação da primeira experiência, uma lente convergente de distância focal $f$ é colocada a uma distância $p$ do dispositivo fotovoltaico, provocando um aumento da tensão sobre o resistor.\n\nCalcule a corrente que circulará pelo resistor durante a segunda experiência nos seguintes casos:\n\na) $p<f$;\n\nb) $f<p<2f$.\n\n**Observações:**\n\n- o feixe de luz incide paralelamente ao eixo óptico da lente da segunda experiência;\n- o feixe de luz tem intensidade uniformemente distribuída no plano incidente.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d05",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Thevenin",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/ime-2009/ime09-d05.png",
+  "st": "Os pontos $A$ e $B$ da malha de resistores da figura 2 são conectados aos pontos $x$ e $y$ do circuito da figura 1. Nesta situação, observa-se uma dissipação de $P$ watts na malha. Em seguida, conecta-se o ponto $C$ ao ponto $F$ e o ponto $E$ ao ponto $H$, o que produz um incremento de 12,5% na potência dissipada na malha. Calcule a resistência $R$ dos resistores da malha.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d06",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/ime-2009/ime09-d06.png",
+  "st": "A figura mostra uma estrutura em equilíbrio, formada por uma barra $BD$, dois cabos $AD$ e $DE$, e uma viga horizontal $CF$. A barra é fixada em $B$. Os cabos, de seção transversal circular de $5\\ \\mathrm{mm}$ de diâmetro, são inextensíveis e fixados nos pontos $A$, $D$ e $E$. A viga de material uniforme e homogêneo é apoiada em $C$ e sustentada pelo cabo $DE$. Ao ser colocado um bloco de $100\\ \\mathrm{kg}$ de massa na extremidade $F$ da viga, determine:\n\na) a força no trecho $ED$ do cabo;\n\nb) as reações horizontal e vertical no apoio $C$ da viga;\n\nc) as reações horizontal e vertical no apoio $B$ da barra.\n\n**Dados:** aceleração da gravidade: $10\\ \\mathrm{m/s^2}$; densidades lineares de massa: $\\mu_1=30\\ \\mathrm{kg/m}$, $\\mu_2=20\\ \\mathrm{kg/m}$, $\\mu_3=10\\ \\mathrm{kg/m}$; $\\sqrt{20}\\approx4{,}5$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d07",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "Um industrial possui uma máquina térmica operando em um ciclo termodinâmico, cuja fonte de alimentação advém da queima de óleo combustível a $800\\ \\mathrm K$. Preocupado com os elevados custos do petróleo, ele contrata os serviços de um inventor. Após estudo, o inventor afirma que o uso do óleo combustível pode ser minimizado através do esquema descrito a seguir: um quarto do calor necessário para acionar a máquina seria originado da queima de bagaço de cana a $400\\ \\mathrm K$, enquanto o restante seria proveniente da queima de óleo combustível aos mesmos $800\\ \\mathrm K$. Ao ser inquirido sobre o desempenho da máquina nesta nova configuração, o inventor argumenta que a queda no rendimento será inferior a 5%. Você julga esta afirmação procedente? Justifique estabelecendo uma análise termodinâmica do problema para corroborar seu ponto de vista. Considere que, em ambas as situações, a máquina rejeita parte da energia para o ar atmosférico, cuja temperatura é $300\\ \\mathrm K$.",
+  "gab": null
+ },
+ {
+  "id": "ime09-d08",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/ime-2009/ime09-d08.png",
+  "st": "Um motociclista de massa $m_1$ deseja alcançar o topo de uma plataforma. Para isso, ele faz uso de uma moto de massa $m_2$, uma corda inextensível de massa desprezível e uma rampa de inclinação $\\theta$. Ao saltar da rampa, o motociclista atinge a corda na situação em que esta permanece esticada e o esforço despendido por ele é o menor possível. Para evitar ruptura por excesso de peso, o motociclista libera a moto no momento do contato com a corda, que o conduz para o topo da plataforma.\n\nNestas condições, determine o vetor velocidade do motociclista na saída da rampa.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d09",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Espelhos Planos e Esféricos|Rotação Espelho Plano",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/ime-2009/ime09-d09.png",
+  "st": "Na figura abaixo, há um espelho com a face refletora para baixo, tendo uma de suas extremidades presa a um eixo que permite um movimento pendular, e um canhão, que emite concomitantemente um raio de luz. Abaixo do espelho existem dois corpos de massa $m$ e cargas de mesmo módulo e sinais opostos. Os corpos estão apoiados sobre um trilho sem atrito, fixados em suas extremidades e no mesmo plano vertical que o canhão de luz. Os corpos estão imersos no campo elétrico uniforme existente entre as placas de um capacitor, que é energizado por uma fonte variável $U(x)$.\n\nNo momento em que o espelho inicia o movimento, a partir da posição inicial e com aceleração tangencial de módulo constante, o corpo de carga negativa é liberado. Para que a aceleração deste corpo seja constante e máxima no sentido do eixo $X$, determine:\n\na) a expressão de $U(x)$, onde $x$ representa a posição do corpo de carga negativa relativa à origem $O$ do eixo $X$;\n\nb) o módulo da aceleração tangencial da extremidade livre do espelho, para que o raio de luz atinja a carga de prova negativa no momento em que o deslocamento angular do espelho seja de $50^\\circ$.\n\n**Dados:** $Q=10^{-4}\\ \\mathrm C$; $m=20\\ \\mathrm g$, $l=1{,}0\\ \\mathrm m$, $d=0{,}5\\ \\mathrm m$, $g=10\\ \\mathrm{m/s^2}$\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime09-d10",
+  "prova": "IME",
+  "ano": "2009",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/ime-2009/ime09-d10.png",
+  "st": "A figura apresenta um plano inclinado, sobre o qual estão dois blocos, e, em sua parte inferior, uma mola com massa desprezível. A superfície deste plano apresenta coeficiente de atrito estático $\\mu_e=5\\sqrt3/13$ e coeficiente de atrito cinético $\\mu_c=0{,}3\\sqrt3$. O bloco $A$ está fixado na superfície. O bloco $B$ possui massa de $1\\ \\mathrm{kg}$ e encontra-se solto. Sabe-se que a superfície abaixo da mola não possui atrito e que os blocos $A$ e $B$ estão eletricamente carregados com, respectivamente, $+40\\times10^{-4}\\ \\mathrm C$ e $-(\\sqrt3/39)\\times10^{-3}\\ \\mathrm C$. Desconsiderando as situações em que, ao atingir o equilíbrio, o bloco $B$ esteja em contato com o bloco $A$ ou com a mola, determine:\n\na) as alturas máxima e mínima, em relação à referência de altura, que determinam a faixa em que é possível manter o bloco $B$ parado em equilíbrio;\n\nb) a velocidade inicial máxima $v$ com que o bloco $B$ poderá ser lançado em direção à mola, a partir da altura $h_B=20\\ \\mathrm m$, para que, após começar a subir o plano inclinado, atinja uma posição de equilíbrio e lá permaneça.\n\n**Dados:**\n\n- aceleração da gravidade: $10\\ \\mathrm{m/s^2}$;\n- constante eletrostática: $9\\times10^9\\ \\mathrm{N\\cdot m^2/C^2}$.\n\n**Observação:** desconsidere as dimensões dos blocos para os cálculos.\n\n{{fig}}",
+  "gab": null
+ }
+]

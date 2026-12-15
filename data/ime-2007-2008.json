@@ -1,0 +1,481 @@
+[
+ {
+  "id": "ime08-f16",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/ime-2008/ime08-f16.png",
+  "st": "{{fig}}\n\nO gráfico acima apresenta a velocidade de um objeto em função do tempo. A aceleração média do objeto no intervalo de tempo de $0$ a $4t$ é",
+  "alts": [
+   "$\\dfrac vt$",
+   "$\\dfrac{3v}{4t}$",
+   "$\\dfrac{v}{4t}$",
+   "$-\\dfrac{v}{4t}$",
+   "$-\\dfrac{3v}{4t}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "ime08-f17",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Hidrostática|Empuxo",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": null,
+  "st": "Um cubo de material homogêneo, de lado $L=0{,}4\\ \\mathrm m$ e massa $M=40\\ \\mathrm{kg}$, está preso à extremidade superior de uma mola, cuja outra extremidade está fixada no fundo de um recipiente vazio. O peso do cubo provoca na mola uma deformação de $20\\ \\mathrm{cm}$. Coloca-se água no recipiente até que o cubo fique com a metade de seu volume submerso. Se a massa específica da água é $1000\\ \\mathrm{kg/m^3}$, a deformação da mola passa a ser",
+  "alts": [
+   "$2\\ \\mathrm{cm}$",
+   "$3\\ \\mathrm{cm}$",
+   "$4\\ \\mathrm{cm}$",
+   "$5\\ \\mathrm{cm}$",
+   "$6\\ \\mathrm{cm}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime08-f18",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica"
+  ],
+  "fig": null,
+  "st": "Uma nave em órbita circular em torno da Terra usa seus motores para assumir uma nova órbita circular a uma distância menor da superfície do planeta. Considerando desprezível a variação da massa do foguete, na nova órbita",
+  "alts": [
+   "a aceleração centrípeta é menor",
+   "a energia cinética é menor",
+   "a energia potencial é maior",
+   "a energia total é maior",
+   "a velocidade tangencial é maior"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime08-f19",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um gás ideal sofre uma expansão isotérmica, seguida de uma compressão adiabática. A variação total da energia interna do gás poderá ser nula se, dentre as opções abaixo, a transformação seguinte for uma",
+  "alts": [
+   "compressão isotérmica",
+   "expansão isobárica",
+   "compressão isobárica",
+   "expansão isocórica",
+   "compressão isocórica"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime08-f20",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/ime-2008/ime08-f20.png",
+  "st": "{{fig}}\n\nA figura acima ilustra um circuito resistivo conectado a duas fontes de tensão constante. Considere as resistências em ohms. O módulo da corrente $I$ que atravessa o resistor de 2 ohms é, aproximadamente,",
+  "alts": [
+   "$0{,}86\\ \\mathrm A$",
+   "$1{,}57\\ \\mathrm A$",
+   "$2{,}32\\ \\mathrm A$",
+   "$2{,}97\\ \\mathrm A$",
+   "$3{,}65\\ \\mathrm A$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime08-f21",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/ime-2008/ime08-f21.png",
+  "st": "Uma pequena barra metálica é solta no instante $t=0\\ \\mathrm s$ do topo de um prédio de $32\\ \\mathrm m$ de altura. A aceleração da gravidade local é $10\\ \\mathrm{m/s^2}$.\n\n{{fig}}\n\nA barra cai na direção de um espelho côncavo colocado no solo, conforme indicado na figura. Em certo instante, a imagem da barra fica invertida, $30\\ \\mathrm{cm}$ acima da barra e quatro vezes maior que ela. O instante em que isso ocorre é, aproximadamente,",
+  "alts": [
+   "$2{,}1\\ \\mathrm s$",
+   "$2{,}2\\ \\mathrm s$",
+   "$2{,}3\\ \\mathrm s$",
+   "$2{,}4\\ \\mathrm s$",
+   "$2{,}5\\ \\mathrm s$"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime08-f22",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Estática dos sólidos|Torque 3D"
+  ],
+  "fig": "figuras/ime-2008/ime08-f22.png",
+  "st": "{{fig}}\n\nUma partícula de massa $5\\ \\mathrm g$ move-se sobre uma mesa descrevendo uma trajetória circular de raio $0{,}2\\ \\mathrm{cm}$. Ela está presa a um fio que faz um ângulo de $60^\\circ$ com a vertical, conforme mostra a figura acima. Desta forma, é correto afirmar que",
+  "alts": [
+   "a força resultante é nula e o módulo da quantidade de movimento é $2\\sqrt3\\ \\mathrm{g\\cdot cm/s}$.",
+   "o vetor quantidade de movimento não é constante e o momento da força resultante em relação ao centro da trajetória é nulo.",
+   "a energia cinética e o vetor quantidade de movimento são constantes.",
+   "a força resultante e o momento da força resultante em relação ao centro da trajetória são nulos.",
+   "o momento da força resultante em relação ao centro da trajetória é $20\\ \\mathrm{N\\cdot m}$, e a força resultante não é nula."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime08-f23",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado"
+  ],
+  "fig": null,
+  "st": "Uma fonte de $680\\ \\mathrm{Hz}$, posicionada na boca de um tubo de ensaio vazio, provoca ressonância no harmônico fundamental. Sabendo que o volume do tubo é $100\\ \\mathrm{mL}$ e que a velocidade do som no ar é $340\\ \\mathrm{m/s}$, o intervalo que contém o raio $R$ do tubo é",
+  "alts": [
+   "$1{,}2\\ \\mathrm{cm}<R<1{,}4\\ \\mathrm{cm}$",
+   "$1{,}5\\ \\mathrm{cm}<R<1{,}7\\ \\mathrm{cm}$",
+   "$1{,}8\\ \\mathrm{cm}<R<2{,}0\\ \\mathrm{cm}$",
+   "$2{,}1\\ \\mathrm{cm}<R<2{,}3\\ \\mathrm{cm}$",
+   "$2{,}4\\ \\mathrm{cm}<R<2{,}6\\ \\mathrm{cm}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime08-f24",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/ime-2008/ime08-f24.png",
+  "st": "{{fig}}\n\nUm objeto se desloca com velocidade constante $v$ em direção a uma lente convergente, como mostra a figura acima. Sabendo que o ponto 3 é o foco da lente, a velocidade de sua imagem é maior no ponto",
+  "alts": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "g": 4
+ },
+ {
+  "id": "ime08-f25",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Geradores e Receptores|Rendimento",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2008/ime08-f25.png",
+  "st": "{{fig}}\n\nA figura acima apresenta o modelo de uma fonte de tensão conectada a um resistor variável $R$. A tensão $V$ e a resistência interna $r$ da fonte possuem valores constantes. Com relação à resistência do resistor $R$, é correto afirmar que",
+  "alts": [
+   "aumentando seu valor, necessariamente aumentará a potência dissipada em $R$.",
+   "aumentando seu valor, aumentará a tensão sobre $R$, mas não necessariamente a potência dissipada em $R$.",
+   "aumentando seu valor, aumentará a corrente fornecida pela fonte, mas não necessariamente a potência dissipada em $R$.",
+   "diminuindo seu valor, aumentará a corrente fornecida pela fonte e, consequentemente, a potência dissipada em $R$.",
+   "diminuindo seu valor, necessariamente aumentará a potência dissipada em $R$."
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime08-f26",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Dinâmica Retilínea|D'Alambert",
+   "MHS|Pêndulo"
+  ],
+  "fig": null,
+  "st": "Um vagão de trem desloca-se horizontalmente com aceleração $a$, sendo $g$ a aceleração da gravidade no local. Em seu interior, preso no teto, encontra-se um fio ideal de comprimento $L$, que sustenta uma massa $m$ puntiforme. Em um determinado instante, o vagão passa a se deslocar com velocidade constante, mantendo a direção e o sentido anteriores. Nesse momento, a aceleração angular $\\alpha$ da massa $m$ em relação ao ponto do vagão em que o fio foi preso é",
+  "alts": [
+   "$\\alpha=\\dfrac gL\\,\\mathrm{sen}\\left[\\mathrm{arctg}\\,\\dfrac ag\\right]$",
+   "$\\alpha=\\dfrac gL\\cos\\left[\\mathrm{arctg}\\,\\dfrac ag\\right]$",
+   "$\\alpha=\\dfrac Lg\\cos\\left[\\mathrm{arctg}\\,\\dfrac ag\\right]$",
+   "$\\alpha=\\dfrac aL$",
+   "$\\alpha=0$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime08-f27",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Ondas 2|Fenda Única",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/ime-2008/ime08-f27.png",
+  "st": "Uma fonte de luz de comprimento de onda $\\lambda$ é apontada para uma fenda formada por duas placas conectadas entre si por duas molas de constante $K$, estando a placa superior fixada ao teto, conforme mostra a figura abaixo. A distância entre as placas é pequena o suficiente para causar a difração da luz. As placas possuem largura $L$, comprimento $C$ e espessura $E$. Uma figura de difração é projetada em uma parede a uma distância $D$ da fenda. Sendo $g$ a aceleração da gravidade, a massa específica $\\rho$ das placas para que o segundo máximo de difração esteja a uma distância $B$ do primeiro é:\n\n{{fig}}",
+  "alts": [
+   "$\\rho=\\dfrac{2KB}{CLEg}$",
+   "$\\rho=\\dfrac{2KD\\lambda}{CLEg}$",
+   "$\\rho=\\dfrac{K\\lambda\\sqrt{D^2+B^2}}{CLEgB}$",
+   "$\\rho=\\dfrac{2K\\lambda\\sqrt{D^2+B^2}}{CLEgB}$",
+   "$\\rho=\\dfrac{2K\\sqrt{D^2+B^2}}{CLEg}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "ime08-f28",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": null,
+  "st": "Um bloco de massa $m=4\\ \\mathrm{kg}$ parte de um plano horizontal sem atrito e sobe um plano inclinado com velocidade inicial de $6\\ \\mathrm{m/s}$. Quando o bloco atinge a altura de $1\\ \\mathrm m$, sua velocidade se anula; em seguida, o bloco escorrega de volta, passando pela posição inicial. Admitindo que a aceleração da gravidade seja igual a $10\\ \\mathrm{m/s^2}$ e que o atrito do plano inclinado produza a mesma perda de energia mecânica no movimento de volta, a velocidade do bloco, ao passar pela posição inicial, é",
+  "alts": [
+   "$1\\ \\mathrm{m/s}$",
+   "$2\\ \\mathrm{m/s}$",
+   "$3\\ \\mathrm{m/s}$",
+   "$4\\ \\mathrm{m/s}$",
+   "$5\\ \\mathrm{m/s}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "ime08-f29",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Um campo magnético é expresso através da seguinte equação $B=c\\,Q^x\\,I^y\\,L^z\\,V^w$, onde $c$ é uma constante adimensional, $Q$ é uma quantidade de calor, $I$ é um impulso, $L$ é um comprimento e $V$ é uma tensão elétrica. Para que esta equação esteja correta, os valores de $x$, $y$, $z$ e $w$ devem ser, respectivamente,",
+  "alts": [
+   "$-1$, $+1$, $+1$ e $-1$",
+   "$+1$, $-1$, $+1$ e $-1$",
+   "$-1$, $+1$, $-1$ e $+1$",
+   "$+1$, $-1$, $-1$ e $+1$",
+   "$-1$, $-1$, $-1$ e $+1$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "ime08-f30",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/ime-2008/ime08-f30.png",
+  "st": "{{fig}}\n\nUm caminhão de três eixos se desloca sobre uma viga biapoiada de $4{,}5\\ \\mathrm m$ de comprimento, conforme ilustra a figura acima. A distância entre os eixos do caminhão é $1{,}5\\ \\mathrm m$ e o peso por eixo aplicado à viga é $150\\ \\mathrm{kN}$. Desprezando o peso da viga, para que a reação vertical do apoio $A$ seja o dobro da reação vertical no apoio $B$, a distância $D$ entre o eixo dianteiro do caminhão e o apoio $A$ deverá ser",
+  "alts": [
+   "$0\\ \\mathrm m$",
+   "$0{,}3\\ \\mathrm m$",
+   "$0{,}6\\ \\mathrm m$",
+   "$0{,}9\\ \\mathrm m$",
+   "$1{,}2\\ \\mathrm m$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "ime08-d01",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Bidimensional",
+   "MHS|Energia MHS",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2008/ime08-d01.png",
+  "st": "A figura abaixo ilustra um pequeno bloco e uma mola sobre uma mesa retangular de largura $d$, vista de cima. A mesa é constituída por dois materiais diferentes, um sem atrito e o outro com coeficiente de atrito cinético $\\mu$ igual a $0{,}5$. A mola tem uma de suas extremidades fixada no ponto $A$ e a outra no bloco. A mola está inicialmente comprimida de $4\\ \\mathrm{cm}$, sendo liberada para que o bloco oscile na região sem atrito na direção $y$. Depois de várias oscilações, ao passar pela posição na qual tem máxima velocidade, o bloco é atingido por uma bolinha que se move com velocidade de $2\\ \\mathrm{m/s}$ na direção $x$ e se aloja nele. O sistema é imediatamente liberado da mola e se desloca na parte áspera da mesa. Determine:\n\na) o vetor quantidade de movimento do sistema bloco + bolinha no instante em que ele é liberado da mola;\n\nb) a menor largura e o menor comprimento da mesa para que o sistema pare antes de cair.\n\n**Dados:**\n\n- comprimento da mola $=25\\ \\mathrm{cm}$;\n- constante elástica da mola $=10\\ \\mathrm{N/cm}$;\n- massa da bolinha $=0{,}2\\ \\mathrm{kg}$;\n- massa do bloco $=0{,}4\\ \\mathrm{kg}$;\n- aceleração da gravidade $=10\\ \\mathrm{m/s^2}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d02",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/ime-2008/ime08-d02.png",
+  "st": "Em um recipiente, hermeticamente fechado por uma tampa de massa $M$, com volume interno na forma de um cubo de lado $a$, encontram-se $n$ mols de um gás ideal a uma temperatura absoluta $T$. A tampa está presa a uma massa $m$ por um fio que passa por uma roldana, ambos ideais. A massa $m$ encontra-se na iminência de subir um plano inclinado de ângulo $\\theta$ com a horizontal e coeficiente de atrito estático $\\mu$. Considerando que as variáveis estejam no Sistema Internacional e que não exista atrito entre a tampa $M$ e as paredes do recipiente, determine $m$ em função das demais variáveis.\n\n**Dados:**\n\n- aceleração da gravidade $=g$;\n- constante universal dos gases perfeitos $=R$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d03",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Máquinas Térmicas|Entropia"
+  ],
+  "fig": "figuras/ime-2008/ime08-d03.png",
+  "st": "Uma máquina térmica opera a 6000 ciclos termodinâmicos por minuto, executando o ciclo de Carnot, mostrado na figura abaixo. O trabalho desta máquina térmica é utilizado para elevar verticalmente uma carga de $1000\\ \\mathrm{kg}$ com velocidade constante de $10\\ \\mathrm{m/s}$. Determine a variação da entropia no processo $AB$, representado na figura. Considere a aceleração da gravidade igual a $10\\ \\mathrm{m/s^2}$ e os processos termodinâmicos reversíveis.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d04",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Simetria",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/ime-2008/ime08-d04.png",
+  "st": "{{fig}}\n\nA malha de resistores apresentada na figura acima é conectada pelos terminais $A$ e $C$ a uma fonte de tensão constante. A malha é submersa em um recipiente com água e, após 20 minutos, observa-se que o líquido entra em ebulição. Repetindo as condições mencionadas, determine o tempo que a água levaria para entrar em ebulição, caso a fonte tivesse sido conectada aos terminais $A$ e $B$.",
+  "gab": null
+ },
+ {
+  "id": "ime08-d05",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Hidrodinâmica|Continuidade"
+  ],
+  "fig": "figuras/ime-2008/ime08-d05.png",
+  "st": "A figura abaixo mostra uma caixa d'água vazia, com peso de $125\\ \\mathrm{kgf}$, sustentada por um cabo inextensível e de massa desprezível, fixado nos pontos $A$ e $D$. A partir de um certo instante, a caixa d'água começa a ser enchida com uma vazão constante de $500\\ \\mathrm{L/h}$. A roldana em $B$ possui atrito desprezível. Sabendo que o cabo possui seção transversal circular com $1\\ \\mathrm{cm}$ de diâmetro e que admite força de tração por unidade de área de no máximo $750\\ \\mathrm{kgf/cm^2}$, determine o tempo de entrada de água na caixa, em minutos, até que o cabo se rompa.\n\n**Dados:**\n\n- peso específico da água $=1000\\ \\mathrm{kgf/m^3}$;\n- $\\pi\\cong3{,}14$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d06",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Capacitores|Cálculo Capacitância"
+  ],
+  "fig": "figuras/ime-2008/ime08-d06.png",
+  "st": "Em certa experiência, ilustrada na figura abaixo, uma fina barra de latão, de comprimento $L=8\\ \\mathrm m$, inicialmente à temperatura de $20\\ {}^\\circ\\mathrm C$, encontra-se fixada pelo ponto médio a um suporte preso à superfície e pelas extremidades a dois cubos idênticos $A$ e $B$, feitos de material isolante térmico e elétrico. A face esquerda do cubo $A$ está coberta por uma fina placa metálica quadrada $P_1$, distante $d_0=5\\ \\mathrm{cm}$ de uma placa idêntica $P_2$ fixa, formando um capacitor de $12\\ \\mu\\mathrm F$, carregado com $9\\ \\mu\\mathrm C$. Na face direita do cubo $B$ está fixado um espelho côncavo distante $11\\ \\mathrm{cm}$ de um objeto $O$, cuja imagem $I$ está invertida. Aquece-se a barra até a temperatura $T$ em ${}^\\circ\\mathrm C$, quando então a distância entre $O$ e $I$ se torna igual a $24\\ \\mathrm{cm}$ e a imagem $I$, ainda invertida, fica com quatro vezes o tamanho do objeto $O$. Considerando a superfície sob os cubos sem atrito, determine:\n\na) a distância focal do espelho;\n\nb) a tensão elétrica entre as placas ao ser atingida a temperatura $T$;\n\nc) a temperatura $T$.\n\n**Dados:** coeficiente de dilatação linear do latão $(\\alpha)=1{,}8\\times10^{-5}\\ ({}^\\circ\\mathrm C)^{-1}$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d07",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 1|Taylor",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": null,
+  "st": "Considere uma pequena bola de gelo de massa $M$ suspensa por um fio de densidade linear de massa $\\rho$ e comprimento $L$ à temperatura ambiente. Logo abaixo deste fio, há um copo de altura $H$ e diâmetro $D$ boiando na água. Inicialmente o copo está em equilíbrio com um comprimento $C$ submerso. Este fio é mantido vibrando em sua frequência natural à medida que a bola de gelo derrete e a água cai no copo. Determine a frequência de vibração do fio quando o empuxo for máximo, ou seja, quando o copo perder a sua flutuabilidade.\n\n**Dados:**\n\n- aceleração da gravidade $=g$;\n- massa específica da água $=\\mu$.",
+  "gab": null
+ },
+ {
+  "id": "ime08-d08",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Termometria e Dilatação|Dilatação",
+   "Capacitores|Energia Armazenada",
+   "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
+  ],
+  "fig": "figuras/ime-2008/ime08-d08.png",
+  "st": "O circuito ilustrado na figura abaixo apresenta um dispositivo $F$ capaz de gerar uma corrente contínua e constante $I$, independentemente dos valores da resistência $R$ e da capacitância $C$. Este circuito encontra-se sujeito a variações na temperatura ambiente $\\Delta\\theta$. O calor dilata apenas as áreas $A_C$ das placas do capacitor e $A_R$ da seção reta do resistor. Considere que não variem com a temperatura a distância $d$ entre as placas do capacitor, a permissividade $\\varepsilon$ do seu dielétrico, o comprimento $L$ do resistor e sua resistividade $\\rho$. Determine a relação entre os coeficientes de dilatação superficial $\\beta_C$ das placas do capacitor e $\\beta_R$ da seção reta do resistor, para que a energia armazenada pelo capacitor permaneça constante e independente da variação da temperatura $\\Delta\\theta$. Despreze o efeito Joule no resistor e adote no desenvolvimento da questão que $(\\beta_R\\,\\Delta\\theta)^2\\ll1$.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d09",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/ime-2008/ime08-d09.png",
+  "st": "Uma partícula com carga elétrica positiva $q$ e massa $M$ apresenta velocidade inicial $v$ na direção $y$ em $t=0$, de acordo com a figura abaixo. A partícula está submetida a um campo magnético variável e periódico, cujas componentes estão mostradas na figura em função do tempo. Verifica-se que, durante o primeiro pulso da componente $B_z$, a partícula realiza uma trajetória de um quarto de circunferência, enquanto que no primeiro pulso da componente $B_y$ realiza uma trajetória de meia circunferência. Determine:\n\na) o período $T$ em função de $M$, $q$ e $b_z$;\n\nb) a relação $b/b_z$;\n\nc) o gráfico da componente $x$ da velocidade da partícula em função do tempo durante um período.\n\n{{fig}}",
+  "gab": null
+ },
+ {
+  "id": "ime08-d10",
+  "prova": "IME",
+  "ano": "2008",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Acústica|Doppler",
+   "Espelhos Planos e Esféricos|Imagens Múltiplas",
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano"
+  ],
+  "fig": "figuras/ime-2008/ime08-d10.png",
+  "st": "Um radar Doppler foi projetado para detectar, simultaneamente, diversos alvos com suas correspondentes velocidades radiais de aproximação. Para isso, ele emite uma onda eletromagnética, uniformemente distribuída em todas as direções e, em seguida, capta os ecos refletidos que retornam ao radar.\n\nNum experimento, o radar é deslocado com velocidade constante $v$ em direção a um par de espelhos, conforme ilustra a figura abaixo. Calcule os vetores de velocidade relativa (módulo e direção) de aproximação dos quatro alvos simulados que serão detectados pelo radar após as reflexões no conjunto de espelhos, esboçando para cada um dos alvos a trajetória do raio eletromagnético no processo de detecção.\n\n**Dado:** $\\dfrac\\pi4<\\theta<\\dfrac\\pi3$.\n\n{{fig}}",
+  "gab": null
+ }
+]
