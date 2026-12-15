@@ -1,0 +1,411 @@
+[
+ {
+  "id": "afa10-f01",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/afa-2010/afa10-f01.png",
+  "st": "O gráfico da posição ($S$) em função do tempo ($t$) a seguir representa o movimento retilíneo de um móvel.\n\n{{fig}}\n\nA partir do gráfico é correto afirmar que,",
+  "alts": [
+   "no primeiro segundo, o seu movimento é progressivo.",
+   "entre 1 s e 3 s, a aceleração é negativa.",
+   "no instante 2 s, a velocidade do móvel é nula.",
+   "nos instantes 1 s e 3 s, os vetores velocidades são iguais."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa10-f02",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Vetores|Operações com Vetores",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/afa-2010/afa10-f02.png",
+  "st": "Um carro percorre uma curva circular com velocidade linear constante de $15\\ \\mathrm{m/s}$ completando-a em $5\\sqrt2\\ \\mathrm s$, conforme figura abaixo.\n\n{{fig}}\n\nÉ correto afirmar que o módulo da aceleração média experimentada pelo carro nesse trecho, em $\\mathrm{m/s^2}$, é",
+  "alts": [
+   "$0$",
+   "$1{,}8$",
+   "$3{,}0$",
+   "$5{,}3$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa10-f03",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": null,
+  "st": "No instante $t=0$, uma partícula A é lançada obliquamente, a partir do solo, com velocidade de $80\\ \\mathrm{m/s}$ sob um ângulo de $30^\\circ$ com a horizontal. No instante $t=2\\ \\mathrm s$, outra partícula B é lançada verticalmente para cima, também a partir do solo, com velocidade de $70\\ \\mathrm{m/s}$, de um ponto situado a $200\\sqrt3\\ \\mathrm m$ da posição de lançamento da primeira. Sabendo-se que essas duas partículas colidem no ar, pode-se afirmar que no momento do encontro",
+  "alts": [
+   "ambas estão subindo.",
+   "A está subindo e B descendo.",
+   "B está subindo e A descendo.",
+   "ambas estão descendo."
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa10-f04",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "Um satélite cujo raio da órbita vale $R$ gira ao redor da Terra com velocidade angular constante $\\omega$. Por necessidade técnica será feito um ajuste na trajetória que dobrará o raio orbital desse satélite, fazendo-o girar com uma nova velocidade angular constante $\\omega'$. A razão $\\omega/\\omega'$ vale",
+  "alts": [
+   "$2\\sqrt2$",
+   "$\\sqrt2/2$",
+   "$2$",
+   "$1/2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa10-f05",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Retilínea|D'Alambert",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2010/afa10-f05.png",
+  "st": "Um vagão movimenta-se sobre trilhos retos e horizontais obedecendo à equação horária $S=20t-5t^2$ (SI). Um fio ideal tem uma de suas extremidades presa ao teto do vagão e, na outra, existe uma esfera formando um pêndulo. As figuras que melhor representam as configurações do sistema vagão-pêndulo de velocidade $\\vec v$ e aceleração $\\vec a$, nos instantes 1 s, 2 s e 3 s, são respectivamente\n\n{{fig}}",
+  "alts": [
+   "sequência (A) da figura",
+   "sequência (B) da figura",
+   "sequência (C) da figura",
+   "sequência (D) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa10-f06",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/afa-2010/afa10-f06.png",
+  "st": "A figura abaixo representa três formas distintas para um bloco entrar em movimento.\n\n{{fig}}\n\nSabe-se que as forças $\\vec F_1$, $\\vec F_2$ e $\\vec F_3$ são constantes e de mesma intensidade. Desprezando-se qualquer resistência, pode-se afirmar que, depois de percorrida uma mesma distância, a energia cinética, $E_1$, $E_2$ e $E_3$, adquirida em cada situação, é tal que",
+  "alts": [
+   "$E_1=E_2=E_3$",
+   "$E_1>E_2=E_3$",
+   "$E_1<E_2<E_3$",
+   "$E_1=E_2>E_3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa10-f07",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso"
+  ],
+  "fig": "figuras/afa-2010/afa10-f07.png",
+  "st": "O bloco da Figura 1 entra em movimento sob ação de uma força resultante de módulo $F$ que pode atuar de três formas diferentes, conforme os diagramas da Figura 2.\n\n{{fig}}\n\nCom relação aos módulos das velocidades $v_1$, $v_2$ e $v_3$ atingidas pelo bloco no instante $t=2\\ \\mathrm s$, nas três situações descritas, pode-se afirmar que",
+  "alts": [
+   "$v_1>v_2>v_3$",
+   "$v_2>v_3>v_1$",
+   "$v_3<v_1<v_2$",
+   "$v_2<v_3<v_1$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa10-f08",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/afa-2010/afa10-f08.png",
+  "st": "Uma esfera de massa $m$, pendurada na extremidade livre de um dinamômetro ideal, é imersa totalmente em um líquido A e a seguir em um outro líquido B, conforme figura abaixo.\n\n{{fig}}\n\nAs leituras do dinamômetro nos líquidos A e B, na condição de equilíbrio, são, respectivamente, $F_1$ e $F_2$. Sendo $g$ a aceleração da gravidade local, a razão entre as massas específicas de A e B é",
+  "alts": [
+   "$\\dfrac{mg+F_1}{mg+F_2}$",
+   "$\\dfrac{F_1-mg}{mg+F_2}$",
+   "$\\dfrac{mg+F_1}{F_2-mg}$",
+   "$\\dfrac{mg-F_1}{mg-F_2}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa10-f09",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/afa-2010/afa10-f09.png",
+  "st": "A água, em condições normais, solidifica-se a $0\\ {}^\\circ\\mathrm C$. Entretanto, em condições especiais, a curva de resfriamento de $160\\ \\mathrm g$ de água pode ter o aspecto a seguir.\n\n{{fig}}\n\nSabendo-se que o calor latente de fusão do gelo e o calor específico da água valem, respectivamente, $80\\ \\mathrm{cal/g}$ e $1{,}0\\ \\mathrm{cal/g\\,{}^\\circ C}$, a massa de água, em gramas, que se solidifica no trecho MN é",
+  "alts": [
+   "$8$",
+   "$10$",
+   "$16$",
+   "$32$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa10-f10",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente"
+  ],
+  "fig": null,
+  "st": "Um recipiente tem capacidade de $3.000\\ \\mathrm{cm^3}$ a $20\\ {}^\\circ\\mathrm C$ e está completamente cheio de um determinado líquido. Ao aquecer o conjunto até $120\\ {}^\\circ\\mathrm C$, transbordam $27\\ \\mathrm{cm^3}$. O coeficiente de dilatação aparente desse líquido, em relação ao material de que é feito o recipiente é, em ${}^\\circ\\mathrm C^{-1}$, igual a",
+  "alts": [
+   "$3{,}0\\cdot10^{-5}$",
+   "$9{,}0\\cdot10^{-5}$",
+   "$2{,}7\\cdot10^{-4}$",
+   "$8{,}1\\cdot10^{-4}$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa10-f11",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/afa-2010/afa10-f11.png",
+  "st": "Considere um objeto AB, perpendicular ao eixo óptico de um espelho esférico gaussiano, e sua imagem A'B' conjugada pelo espelho, como mostra a figura abaixo.\n\n{{fig}}\n\nMovendo-se o objeto AB para outra posição $p$ em relação ao espelho, uma nova imagem é conjugada de tal forma que o aumento linear transversal proporcionado é igual a 2. Nessas condições, essa nova posição $p$ do objeto, em cm, é",
+  "alts": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa10-f12",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": [
+   "figuras/afa-2010/afa10-f12-1.png",
+   "figuras/afa-2010/afa10-f12-2.png"
+  ],
+  "st": "No diagrama a seguir, do volume ($V$) em função da temperatura absoluta ($T$), estão indicadas as transformações AB e BC sofridas por uma determinada massa de gás ideal.\n\n{{fig}}\n\nNum diagrama da pressão ($P$) em função do volume ($V$), essas transformações deveriam ser indicadas por\n\n{{fig2}}",
+  "alts": [
+   "diagrama (A) da figura",
+   "diagrama (B) da figura",
+   "diagrama (C) da figura",
+   "diagrama (D) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa10-f13",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/afa-2010/afa10-f13.png",
+  "st": "Considere a palavra ACADEMIA parcialmente vista de cima por um observador através de uma lente esférica gaussiana, como mostra a figura abaixo.\n\n{{fig}}\n\nEstando todo o conjunto imerso em ar, a lente que pode representar a situação é",
+  "alts": [
+   "plano-côncava.",
+   "côncavo-convexa.",
+   "bicôncava.",
+   "convexo-côncava."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa10-f14",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/afa-2010/afa10-f14.png",
+  "st": "A figura abaixo representa a variação da intensidade luminosa $I$ das franjas de interferência, em função da posição $x$, resultado da montagem experimental, conhecida como Experiência de Young.\n\n{{fig}}\n\nA razão entre as distâncias $\\overline{AB}$ e $\\overline{BC}$ é",
+  "alts": [
+   "$2$",
+   "$\\dfrac13$",
+   "$\\dfrac12$",
+   "$3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa10-f15",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/afa-2010/afa10-f15.png",
+  "st": "Dois anéis idênticos de centros O e O', uniformemente eletrizados com cargas de naturezas opostas e mesmo módulo, são mantidos em planos paralelos conforme indica a figura.\n\n{{fig}}\n\nOs pontos O, O' e B são colineares e A pertence à mediatriz do segmento OO'. O trabalho realizado pela força aplicada por um agente externo para deslocar uma carga de prova negativa do ponto A até o ponto B, com velocidade constante,",
+  "alts": [
+   "dependerá da posição do ponto A.",
+   "será nulo.",
+   "será positivo.",
+   "será negativo."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa10-f16",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Trabalho Energia e Potência|Trabalho Externo"
+  ],
+  "fig": "figuras/afa-2010/afa10-f16.png",
+  "st": "Uma esfera de massa $m$, eletrizada positivamente com carga $q$, está fixada na extremidade de um fio ideal e isolante de comprimento $\\ell$. O pêndulo, assim constituído, está imerso em uma região onde além do campo gravitacional $\\vec g$ atua um campo elétrico horizontal e uniforme $\\vec E$. Este pêndulo é abandonado do ponto A e faz um ângulo $\\theta$ com a vertical conforme mostra a figura.\n\n{{fig}}\n\nDesprezando-se quaisquer resistências, ao passar pelo ponto B, simétrico de A em relação à vertical, sua energia cinética vale",
+  "alts": [
+   "$2qE\\ell\\,\\mathrm{sen}\\,\\theta$",
+   "$\\ell\\,(mg+qE\\,\\mathrm{sen}\\,\\theta)$",
+   "$2\\ell\\,(mg\\cos\\theta+qE\\,\\mathrm{sen}\\,\\theta)$",
+   "$qE\\ell\\cos\\theta$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa10-f17",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Primeira Lei de Ohm"
+  ],
+  "fig": "figuras/afa-2010/afa10-f17.png",
+  "st": "No circuito abaixo, alimentado por três pilhas ideais de $1{,}5\\ \\mathrm V$ cada, o amperímetro A e os voltímetros $V_1$ e $V_2$ são considerados ideais.\n\n{{fig}}\n\nSabe-se que o voltímetro $V_2$ indica $2{,}0\\ \\mathrm V$ e que as resistências elétricas dos resistores $R_1$ e $R_3$ são, respectivamente, $2{,}5\\ \\Omega$ e $3{,}0\\ \\Omega$. Nestas condições, as indicações de $V_1$, em volts, de A, em ampères, e o valor da resistência elétrica do resistor $R_2$, em ohms, são, respectivamente",
+  "alts": [
+   "$\\frac12$, $\\frac23$, $6$",
+   "$\\frac12$, $\\frac13$, $3$",
+   "$\\frac52$, $\\frac13$, $6$",
+   "$\\frac52$, $\\frac23$, $3$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa10-f18",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": "figuras/afa-2010/afa10-f18.png",
+  "st": "No circuito elétrico abaixo, a carga elétrica do capacitor, em $\\mu\\mathrm C$, é\n\n{{fig}}",
+  "alts": [
+   "$12$",
+   "$8$",
+   "$4$",
+   "$0$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa10-f19",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2010/afa10-f19.png",
+  "st": "Uma partícula de massa $m$ carregada eletricamente com carga $q$, é solta em queda livre de uma altura $h$ acima do plano horizontal $xy$, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nSe nesta região, além do campo gravitacional $\\vec g$, atua também um campo magnético uniforme $\\vec B$ na direção Oy, a energia cinética da partícula ao passar pelo plano $xy$ valerá",
+  "alts": [
+   "$mgh$",
+   "$mh\\sqrt{g^2+B^2}$",
+   "$mqh(g+B)$",
+   "$mqh(g^2-B^2)$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa10-f20",
+  "prova": "AFA",
+  "ano": "2010",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/afa-2010/afa10-f20.png",
+  "st": "Considere um campo magnético uniforme de intensidade $B$ e um condutor metálico retilíneo deslocando-se com velocidade vetorial constante $\\vec v$, perpendicularmente às linhas desse campo, conforme a figura abaixo.\n\n{{fig}}\n\nSobre a situação descrita acima, são feitas as seguintes afirmações:\n\nI) A separação de cargas nas extremidades do condutor dá origem a um campo elétrico $\\vec E$ que exerce sobre os portadores de carga uma força elétrica $\\vec F_e$.\n\nII) A força elétrica $\\vec F_e$, que surge devido a separação de cargas no condutor, tende a equilibrar a ação da força magnética $\\vec F_m$ exercida pelo campo magnético uniforme.\n\nIII) O campo elétrico $\\vec E$, que surge devido a separação de cargas no condutor, dá origem a uma força eletromotriz $\\varepsilon$, que é a diferença de potencial nas extremidades do condutor.\n\nSão corretas",
+  "alts": [
+   "somente I e II.",
+   "somente I e III.",
+   "somente II e III.",
+   "I, II e III."
+  ],
+  "g": 3
+ }
+]

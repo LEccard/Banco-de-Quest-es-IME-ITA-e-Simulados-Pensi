@@ -1,0 +1,628 @@
+[
+ {
+  "id": "afa08-f01",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Uma partícula move-se com velocidade de $50\\ \\mathrm{m/s}$. Sob a ação de uma aceleração de módulo $0{,}2\\ \\mathrm{m/s^2}$, ela chega a atingir a mesma velocidade em sentido contrário. O tempo gasto, em segundos, para ocorrer essa mudança no sentido da velocidade é",
+  "alts": [
+   "$500$",
+   "$250$",
+   "$100$",
+   "$50$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f02",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Um corpo é abandonado do repouso de uma altura $h$ acima do solo. No mesmo instante, um outro é lançado para cima, a partir do solo, segundo a mesma vertical, com velocidade $v$. Sabendo que os corpos se encontram na metade da altura da descida do primeiro, pode-se afirmar que $h$ vale",
+  "alts": [
+   "$\\dfrac vg$",
+   "$\\dfrac{v^2}{g}$",
+   "$\\left(\\dfrac vg\\right)^{1/2}$",
+   "$\\left(\\dfrac vg\\right)^2$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa08-f03",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": null,
+  "st": "Considere um pequeno avião voando em trajetória retilínea com velocidade constante nas situações a seguir.\n\n(1) A favor do vento.\n\n(2) Perpendicularmente ao vento.\n\nSabe-se que a velocidade do vento é 75% da velocidade do avião. Para uma mesma distância percorrida, a razão $\\dfrac{\\Delta t_1}{\\Delta t_2}$, entre os intervalos de tempo nas situações (1) e (2), vale",
+  "alts": [
+   "$\\dfrac13$",
+   "$\\dfrac35$",
+   "$\\dfrac57$",
+   "$\\dfrac79$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa08-f04",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2008/afa08-f04.png",
+  "st": "Um corpo de massa $m$, preso à extremidade de um fio, constituindo um pêndulo cônico, gira num círculo horizontal de raio $R$, como mostra a figura.\n\n{{fig}}\n\nSendo $g$ a aceleração da gravidade local e $\\theta$ o ângulo do fio com a vertical, a velocidade do corpo pode ser calculada por",
+  "alts": [
+   "$\\sqrt{Rg}$",
+   "$\\sqrt{2Rg}$",
+   "$\\sqrt{Rg\\,\\mathrm{sen}\\,\\theta}$",
+   "$\\sqrt{Rg\\,\\mathrm{tg}\\,\\theta}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f05",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Retilínea|Resistência do Ar",
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": [
+   "figuras/afa-2008/afa08-f05-1.png",
+   "figuras/afa-2008/afa08-f05-2.png"
+  ],
+  "st": "A figura mostra uma bola de isopor caindo, a partir do repouso, sob efeito da resistência do ar, e outra bola idêntica, abandonada no vácuo no instante $t_1$ em que a primeira atinge a velocidade limite.\n\n{{fig}}\n\nA opção que pode representar os gráficos da altura $h$ em função do tempo $t$ para as situações descritas é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa08-f06",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Trabalho Energia e Potência|Trabalho Externo",
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": null,
+  "st": "Na questão anterior, considere que a bola da situação 2 atinge o solo com uma velocidade duas vezes maior que a velocidade limite alcançada pela bola na situação 1. Nestas condições, pode-se afirmar que o percentual de energia dissipada na situação 1 foi de",
+  "alts": [
+   "10%",
+   "25%",
+   "50%",
+   "75%"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f07",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2008/afa08-f07.png",
+  "st": "A figura abaixo representa dois corpos idênticos girando horizontalmente em MCU com velocidades lineares $v_1$ e $v_2$. A razão $\\dfrac{T_1}{T_2}$ entre as intensidades das trações nos fios ideais 1 e 2 é\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{2v_1^2+v_2^2}{v_2^2}$",
+   "$\\dfrac{v_1^2+v_2^2}{v_2^2}$",
+   "$\\dfrac{v_1^2-v_2^2}{v_2^2}$",
+   "$\\dfrac{v_2^2}{v_1^2}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f08",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": null,
+  "st": "O volume de água necessário para acionar cada turbina de uma determinada central hidrelétrica é cerca de $700\\ \\mathrm{m^3}$ por segundo, \"guiado\" através de um conduto forçado de queda nominal igual a $112\\ \\mathrm m$. Considere a densidade da água igual a $1\\ \\mathrm{kg/L}$. Se cada turbina geradora assegura uma potência de $700\\ \\mathrm{MW}$, a perda de energia nesse processo de transformação mecânica em elétrica é, aproximadamente, igual a\n\n**Dado:** $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "5%",
+   "10%",
+   "15%",
+   "20%"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa08-f09",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": [
+   "figuras/afa-2008/afa08-f09-1.png",
+   "figuras/afa-2008/afa08-f09-2.png"
+  ],
+  "st": "A figura representa um brinquedo de parque de diversão em que as pessoas, apenas em contato com a parede vertical, giram juntamente com uma espécie de cilindro gigante em movimento de rotação.\n\n{{fig}}\n\nConsidere as forças envolvidas abaixo relacionadas.\n\n$\\vec P$ é a força peso; $\\vec F_{at}$ é a força de atrito estático; $\\vec F_{cp}$ é a força centrípeta; $\\vec F_{cf}$ é a força centrífuga.\n\nPara um referencial externo, fixo na terra, as forças que atuam sobre uma pessoa estão representadas pela opção\n\n{{fig2}}",
+  "alts": [
+   "opção (A) da figura",
+   "opção (B) da figura",
+   "opção (C) da figura",
+   "opção (D) da figura"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa08-f10",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte"
+  ],
+  "fig": "figuras/afa-2008/afa08-f10.png",
+  "st": "Em uma apresentação da Esquadrilha da Fumaça, uma das acrobacias é o \"loop\", representado pela trajetória circular da figura. Ao passar pelo ponto mais baixo da trajetória, a força que o assento do avião exerce sobre o piloto é\n\n{{fig}}",
+  "alts": [
+   "maior que o peso do piloto.",
+   "igual ao peso do piloto.",
+   "menor que o peso do piloto.",
+   "nula."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f11",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/afa-2008/afa08-f11.png",
+  "st": "Três esferas idênticas estão suspensas por fios ideais conforme a figura. Se a esfera A for deslocada da posição inicial e solta, ela atingirá uma velocidade $v$ e colidirá frontalmente com as outras duas esferas estacionadas. Considerando o choque entre as esferas perfeitamente elástico, pode-se afirmar que as velocidades $v_A$, $v_B$ e $v_C$ de A, B e C, imediatamente após as colisões, serão\n\n{{fig}}",
+  "alts": [
+   "$v_A=v_B=v_C=v$",
+   "$v_A=v_B=0$ e $v_C=v$",
+   "$v_A=0$ e $v_B=v_C=\\dfrac v2$",
+   "$v_A=v_B=v_C=\\dfrac v3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa08-f12",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional",
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "A respeito de um satélite artificial estacionário em órbita sobre um ponto do equador terrestre, afirma-se que\n\nI - a força que a Terra exerce sobre ele é a resultante centrípeta necessária para mantê-lo em órbita.\n\nII - o seu período de translação é 24 horas.\n\nIII - os objetos soltos em seu interior ficam flutuando devido à ausência da gravidade.\n\nEstá(ão) correta(s)",
+  "alts": [
+   "apenas I.",
+   "apenas I e II.",
+   "apenas II e III.",
+   "I, II e III."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa08-f13",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/afa-2008/afa08-f13.png",
+  "st": "A figura abaixo apresenta dois corpos de massa $m$ suspensos por fios ideais que passam por roldanas também ideais. Um terceiro corpo, também de massa $m$, é suspenso no ponto médio M do fio e baixado até a posição de equilíbrio.\n\n{{fig}}\n\nO afastamento do ponto M em relação à sua posição inicial é",
+  "alts": [
+   "$\\dfrac{d\\sqrt3}{2}$",
+   "$\\dfrac{d\\sqrt3}{3}$",
+   "$\\dfrac{d\\sqrt3}{4}$",
+   "$\\dfrac{d\\sqrt3}{6}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f14",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/afa-2008/afa08-f14.png",
+  "st": "Uma viga homogênea é suspensa horizontalmente por dois fios verticais como mostra a figura abaixo.\n\n{{fig}}\n\nA razão entre as trações nos fios A e B vale",
+  "alts": [
+   "$\\dfrac12$",
+   "$\\dfrac23$",
+   "$\\dfrac34$",
+   "$\\dfrac56$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa08-f15",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": null,
+  "st": "Uma balança está em equilíbrio, no ar, tendo bolinhas de ferro num prato e rolhas de cortiça no outro. Se esta balança for levada para o vácuo, pode-se afirmar que ela",
+  "alts": [
+   "penderia para o lado das bolinhas de ferro, pois a densidade do mesmo é maior que a densidade da cortiça.",
+   "não penderia para nenhum lado, porque o peso das bolinhas de ferro é igual ao peso das rolhas de cortiça.",
+   "penderia para o lado das rolhas de cortiça, pois enquanto estava no ar o empuxo sobre a cortiça é maior que o empuxo sobre o ferro.",
+   "não penderia para nenhum lado, porque no vácuo não tem empuxo."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa08-f16",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/afa-2008/afa08-f16.png",
+  "st": "Duas esferas A e B de mesmo volume, de materiais diferentes e presas por fios ideais, encontram-se em equilíbrio no interior de um vaso com água conforme a figura.\n\n{{fig}}\n\nConsiderando-se as forças peso ($P_A$ e $P_B$), empuxo ($E_A$ e $E_B$) e tensão no fio ($T_A$ e $T_B$) relacionadas a cada esfera, é INCORRETO afirmar que",
+  "alts": [
+   "$P_A>P_B$",
+   "$E_A=E_B$",
+   "$T_A+T_B=P_A-P_B$",
+   "$T_A<T_B$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f17",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Calorimetria|Diagrama de Fases"
+  ],
+  "fig": "figuras/afa-2008/afa08-f17.png",
+  "st": "O diagrama de fases apresentado a seguir pertence a uma substância hipotética. Com relação a essa substância, pode-se afirmar que,\n\n{{fig}}",
+  "alts": [
+   "nas condições normais de temperatura e pressão, a referida substância se encontra no estado sólido.",
+   "se certa massa de vapor da substância à temperatura de $300\\ {}^\\circ\\mathrm C$ for comprimida lentamente, não poderá sofrer condensação pois está abaixo da temperatura crítica.",
+   "para a temperatura de $0\\ {}^\\circ\\mathrm C$ e pressão de $0{,}5\\ \\mathrm{atm}$, a substância se encontra no estado de vapor.",
+   "se aumentarmos gradativamente a temperatura da substância, quando ela se encontra a $70\\ {}^\\circ\\mathrm C$ e sob pressão de $3\\ \\mathrm{atm}$, ocorrerá sublimação da mesma."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa08-f18",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/afa-2008/afa08-f18.png",
+  "st": "A figura a seguir representa o Ciclo de Carnot realizado por um gás ideal que sofre transformações numa máquina térmica. Considerando-se que o trabalho útil fornecido pela máquina, em cada ciclo, é igual a $1500\\ \\mathrm J$ e, ainda que, $T_1=600\\ \\mathrm K$ e $T_2=300\\ \\mathrm K$, é INCORRETO afirmar que\n\n{{fig}}",
+  "alts": [
+   "a quantidade de calor retirada da fonte quente é de $3000\\ \\mathrm J$.",
+   "de A até B o gás se expande isotermicamente.",
+   "de D até A o gás é comprimido sem trocar calor com o meio externo.",
+   "de B até C o gás expande devido ao calor recebido do meio externo."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f19",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2008/afa08-f19.png",
+  "st": "Um cilindro de volume constante contém determinado gás ideal à temperatura $T_0$ e pressão $p_0$. Mantém-se constante a temperatura do cilindro e introduz-se, lentamente, a partir do instante $t=0$, certa massa do mesmo gás. O gráfico abaixo representa a massa $m$ de gás existente no interior do cilindro em função do tempo $t$.\n\n{{fig}}\n\nNessas condições, a pressão do gás existente no recipiente, para o instante $t=a$, é igual a",
+  "alts": [
+   "$1{,}5\\,p_0$",
+   "$2{,}0\\,p_0$",
+   "$2{,}5\\,p_0$",
+   "$4{,}0\\,p_0$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f20",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/afa-2008/afa08-f20.png",
+  "st": "A figura mostra um objeto A, colocado a $8\\ \\mathrm m$ de um espelho plano, e um observador O, colocado a $4\\ \\mathrm m$ desse mesmo espelho.\n\n{{fig}}\n\nUm raio de luz que parte de A e atinge o observador O por reflexão no espelho percorrerá, nesse trajeto de A para O,",
+  "alts": [
+   "$10\\ \\mathrm m$",
+   "$12\\ \\mathrm m$",
+   "$15\\ \\mathrm m$",
+   "$18\\ \\mathrm m$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa08-f21",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/afa-2008/afa08-f21.png",
+  "st": "Um espelho esférico E de distância focal $f$ e uma lente convergente L estão dispostos coaxialmente, com seus eixos ópticos coincidentes. Uma fonte pontual de grande potência, capaz de emitir luz exclusivamente para direita, é colocada em P. Os raios luminosos do ponto acendem um palito de fósforo com a cabeça em Q, conforme mostra a figura.\n\n{{fig}}\n\nConsiderando-se as medidas do esquema, pode-se afirmar que a distância focal da lente vale",
+  "alts": [
+   "$f$",
+   "$\\dfrac f2$",
+   "$\\dfrac f3$",
+   "$\\dfrac23f$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f22",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Ondas 2|Interferência Película Refletida"
+  ],
+  "fig": "figuras/afa-2008/afa08-f22.png",
+  "st": "Considere uma película transparente de faces paralelas com índice de refração $n$ iluminada por luz monocromática de comprimento de onda no ar igual a $\\lambda$, como mostra a figura abaixo.\n\n{{fig}}\n\nSendo a incidência de luz pouco inclinada, a mínima espessura de película para que um observador a veja brilhante por luz refletida é",
+  "alts": [
+   "$\\dfrac\\lambda n$",
+   "$\\dfrac{\\lambda}{2n}$",
+   "$\\dfrac{\\lambda}{4n}$",
+   "$\\dfrac{\\lambda}{5n}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa08-f23",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "MHS|Massa Mola",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/afa-2008/afa08-f23.png",
+  "st": "Um projétil de massa $m$ e velocidade $v$ atinge horizontalmente um bloco de massa $M$ que se encontra acoplado a uma mola de constante elástica $K$, como mostra a figura abaixo.\n\n{{fig}}\n\nApós o impacto, o projétil se aloja no bloco e o sistema massa-mola-projétil passa a oscilar em MHS com amplitude $a$. Não há atrito entre o bloco e o plano horizontal nem resistência do ar. Nessas condições, a posição em função do tempo para o oscilador harmônico simples é dada pela expressão $x=a\\cos(\\omega t+\\varphi_0)$, onde $a$ e $\\omega$ valem, respectivamente,",
+  "alts": [
+   "$\\dfrac{mv}{M+m}\\sqrt{\\dfrac{M+m}{K}}$ e $\\sqrt{\\dfrac{K}{M+m}}$",
+   "$\\sqrt{\\dfrac{(M+m)v}{K}}$ e $\\sqrt{\\dfrac{K}{M+m}}$",
+   "$\\sqrt{\\dfrac{K}{M+m}}$ e $\\sqrt{\\dfrac{M+m}{K}}$",
+   "$\\dfrac{M+m}{mv}\\sqrt{\\dfrac{K}{M+m}}$ e $\\sqrt{\\dfrac{M+m}{K}}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f24",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Ondas 1|Refração"
+  ],
+  "fig": [
+   "figuras/afa-2008/afa08-f24-1.png",
+   "figuras/afa-2008/afa08-f24-2.png"
+  ],
+  "st": "Considere um sistema formado por duas cordas diferentes, com densidades $\\mu_1$ e $\\mu_2$ tal que $\\mu_1>\\mu_2$, em que se propagam dois pulsos idênticos, conforme mostra a figura abaixo.\n\n{{fig}}\n\nA opção que melhor representa a configuração resultante no sistema após os pulsos passarem pela junção das cordas é\n\n{{fig2}}",
+  "alts": [
+   "configuração (A) da figura",
+   "configuração (B) da figura",
+   "configuração (C) da figura",
+   "configuração (D) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f25",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/afa-2008/afa08-f25.png",
+  "st": "Um corpo B, de massa igual a $4\\ \\mathrm{kg}$ e carga elétrica $+6\\ \\mu\\mathrm C$, dista $30\\ \\mathrm{mm}$ do corpo A, fixo e com carga elétrica $-1\\ \\mu\\mathrm C$. O corpo B é suspenso por um fio isolante, de massa desprezível ligado a uma mola presa ao solo, como mostra a figura. O comprimento natural da mola é $L_0=1{,}2\\ \\mathrm m$ e ao sustentar estaticamente o corpo B ela se distende, atingindo o comprimento $L=1{,}6\\ \\mathrm m$. Considerando-se a constante eletrostática do meio $k=9\\cdot10^9\\ \\mathrm{N\\,m^2/C^2}$, que as cargas originais dos corpos pontuais A e B são mantidas e desprezando-se os possíveis atritos, o valor da constante elástica da mola, em N/m, é\n\n{{fig}}",
+  "alts": [
+   "$200$",
+   "$320$",
+   "$600$",
+   "$800$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f26",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Geradores e Receptores|Rendimento",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": null,
+  "st": "Aqueceu-se certa quantidade de um líquido utilizando um gerador de f.e.m. $\\varepsilon=50\\ \\mathrm V$ e resistência interna $r=3\\ \\Omega$ e um resistor de resistência $R$. Se a quantidade de calor fornecida pelo resistor ao líquido foi de $2\\cdot10^5\\ \\mathrm J$, pode-se afirmar que o tempo de aquecimento foi",
+  "alts": [
+   "inferior a 5 minutos.",
+   "entre 6 e 10 minutos.",
+   "entre 12 e 15 minutos.",
+   "superior a 15 minutos."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa08-f27",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/afa-2008/afa08-f27.png",
+  "st": "No circuito representado abaixo, os geradores $G_1$ e $G_2$ são ideais e os resistores têm a mesma resistência $R$.\n\n{{fig}}\n\nSe a potência dissipada por $R_2$ é nula, então a razão entre as f.e.m. de $G_1$ e $G_2$ é",
+  "alts": [
+   "$\\dfrac14$",
+   "$\\dfrac12$",
+   "$2$",
+   "$4$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa08-f28",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": [
+   "figuras/afa-2008/afa08-f28-1.png",
+   "figuras/afa-2008/afa08-f28-2.png"
+  ],
+  "st": "No circuito esquematizado abaixo, C é um capacitor, G um gerador de f.e.m. $\\varepsilon$ e resistência interna $r$ e AB um reostato.\n\n{{fig}}\n\nO gráfico que melhor representa a carga acumulada $Q$ no capacitor em função da resistência $R$ do reostato é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa08-f29",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/afa-2008/afa08-f29.png",
+  "st": "A figura mostra uma região na qual atua um campo magnético uniforme de módulo $B$. Uma partícula de massa $m$, carregada positivamente com carga $q$, é lançada no ponto A com uma velocidade de módulo $v$ e direção perpendicular às linhas do campo. O tempo que a partícula levará para atingir o ponto B é\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{\\pi Bq}{m}$",
+   "$\\dfrac{\\pi m}{Bq}$",
+   "$\\dfrac{2\\pi m}{Bq}$",
+   "$\\dfrac{\\pi Bq}{2m}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa08-f30",
+  "prova": "AFA",
+  "ano": "2008",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/afa-2008/afa08-f30.png",
+  "st": "Uma espira condutora é colocada no mesmo plano e ao lado de um circuito constituído de uma pilha, de uma lâmpada e de um interruptor.\n\n{{fig}}\n\nAs alternativas a seguir apresentam situações em que, após o interruptor ser ligado, o condutor AB gera uma corrente elétrica induzida na espira, EXCETO",
+  "alts": [
+   "desligar o interruptor.",
+   "\"queimar\" a lâmpada.",
+   "mover a espira na direção $x$.",
+   "mover a espira na direção $y$."
+  ],
+  "g": 3
+ }
+]

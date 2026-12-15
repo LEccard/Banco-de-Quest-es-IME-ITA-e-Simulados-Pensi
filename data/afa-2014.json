@@ -1,0 +1,346 @@
+[
+ {
+  "id": "afa14-f49",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/afa-2014/afa14-f49.png",
+  "st": "Um motociclista, pilotando sua motocicleta, move-se com velocidade constante durante a realização do looping da figura abaixo.\n\n{{fig}}\n\nQuando está passando pelo ponto mais alto dessa trajetória circular, o motociclista lança, para trás, um objeto de massa desprezível, comparada à massa de todo o conjunto motocicleta-motociclista. Dessa forma, o objeto cai, em relação à superfície da Terra, como se tivesse sido abandonado em A, percorrendo uma trajetória retilínea até B. Ao passar, após esse lançamento, em B, o motociclista consegue recuperar o objeto imediatamente antes dele tocar o solo. Desprezando a resistência do ar e as dimensões do conjunto motocicleta-motociclista, e considerando $\\pi^2=10$, a razão entre a normal ($N$), que age sobre a motocicleta no instante em que passa no ponto A, e o peso ($P$) do conjunto motocicleta-motociclista, ($N/P$), será igual a",
+  "alts": [
+   "$0{,}5$",
+   "$1{,}0$",
+   "$1{,}5$",
+   "$3{,}5$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa14-f50",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": [
+   "figuras/afa-2014/afa14-f50-1.png",
+   "figuras/afa-2014/afa14-f50-2.png"
+  ],
+  "st": "Quando necessário, use: $g=10\\ \\mathrm{m/s^2}$; $\\operatorname{sen}37^\\circ=0{,}6$; $\\cos37^\\circ=0{,}8$.\n\nUm bloco, de massa 2 kg, desliza sobre um plano inclinado, conforme a figura seguinte.\n\n{{fig}}\n\nO gráfico $v\\times t$ abaixo representa a velocidade desse bloco em função do tempo, durante sua subida, desde o ponto A até o ponto B.\n\n{{fig2}}\n\nConsidere a existência de atrito entre o bloco e o plano inclinado e despreze quaisquer outras formas de resistência ao movimento. Sabendo que o bloco retorna ao ponto A, a velocidade com que ele passa por esse ponto, na descida, em m/s, vale",
+  "alts": [
+   "$4$",
+   "$2\\sqrt2$",
+   "$2$",
+   "$\\sqrt3$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa14-f51",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/afa-2014/afa14-f51.png",
+  "st": "A figura abaixo mostra um sistema em equilíbrio estático, formado por uma barra homogênea e uma mola ideal que estão ligadas através de uma de suas extremidades e livremente articuladas às paredes.\n\n{{fig}}\n\nA barra possui massa $m$ e comprimento $L_0$, a mola possui comprimento natural $L_0$ e a distância entre as articulações é de $2L_0$. Esse sistema (barra-mola) está sujeito à ação da gravidade, cujo módulo da aceleração é $g$ e, nessas condições, a constante elástica da mola vale",
+  "alts": [
+   "$\\dfrac{m\\cdot g\\cdot L_0^{-1}}{4\\left(\\sqrt3-1\\right)}$",
+   "$m\\cdot g\\cdot L_0^{-1}$",
+   "$2m\\cdot g\\cdot L_0^{-1}$",
+   "$\\dfrac{m\\cdot g}{\\sqrt6-2}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa14-f52",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Dispõe-se de duas máquinas térmicas de Carnot. A máquina 1 trabalha entre as temperaturas de $227\\ {}^\\circ\\mathrm C$ e $527\\ {}^\\circ\\mathrm C$, enquanto a máquina 2 opera entre $227\\ \\mathrm K$ e $527\\ \\mathrm K$. Analise as afirmativas a seguir e responda ao que se pede.\n\nI. A máquina 2 tem maior rendimento que a máquina 1.\n\nII. Se a máquina 1 realizar um trabalho de 2000 J terá retirado 6000 J de calor da fonte quente.\n\nIII. Se a máquina 2 retirar 4000 J de calor da fonte quente irá liberar aproximadamente 1720 J de calor para a fonte fria.\n\nIV. Para uma mesma quantidade de calor retirada da fonte quente pelas duas máquinas, a máquina 2 rejeita mais calor para a fonte fria.\n\nSão corretas apenas",
+  "alts": [
+   "I e II.",
+   "I e III.",
+   "II e IV.",
+   "III e IV."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa14-f53",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": "figuras/afa-2014/afa14-f53.png",
+  "st": "Um corpo homogêneo e maciço de massa $M$ e coeficiente de dilatação volumétrica constante $\\gamma$ é imerso inicialmente em um líquido também homogêneo à temperatura de $0\\ {}^\\circ\\mathrm C$, e é equilibrado por uma massa $m_1$ através de uma balança hidrostática, como mostra a figura abaixo.\n\n{{fig}}\n\nLevando o sistema formado pelo corpo imerso e o líquido até uma nova temperatura de equilíbrio térmico $x$, a nova condição de equilíbrio da balança hidrostática é atingida com uma massa igual a $m_2$, na ausência de quaisquer resistências. Nessas condições, o coeficiente de dilatação volumétrica real do líquido pode ser determinado por",
+  "alts": [
+   "$\\left(\\dfrac{m_2-m_1}{M-m_2}\\right)\\dfrac1x+\\left(\\dfrac{M-m_1}{M-m_2}\\right)\\gamma$",
+   "$\\left(\\dfrac{m_1-m_2}{M-m_1}\\right)\\dfrac1x+\\left(\\dfrac{m-m_2}{M-m_1}\\right)\\gamma$",
+   "$\\left(\\dfrac{M-m_1}{M-m_2}\\right)\\dfrac1x+\\left(\\dfrac{m_2-m_1}{M-m_2}\\right)\\gamma$",
+   "$\\left(\\dfrac{M-m_2}{M-m_1}\\right)\\dfrac1x+\\left(\\dfrac{m_1-m_2}{M-m_1}\\right)\\gamma$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa14-f54",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2014/afa14-f54.png",
+  "st": "Um estudante, ao repetir a experiência de James P. Joule para a determinação do equivalente mecânico do calor, fez a montagem da figura abaixo.\n\n{{fig}}\n\nPara conseguir o seu objetivo, ele deixou os corpos de massas $M_1=6{,}0\\ \\mathrm{kg}$ e $M_2=4{,}0\\ \\mathrm{kg}$ caírem 40 vezes com velocidade constante de uma altura de 2,0 m, girando as pás e aquecendo 1,0 kg de água contida no recipiente adiabático. Admitindo que toda a variação de energia mecânica ocorrida durante as quedas dos corpos produza aquecimento da água, que os fios e as polias sejam ideais e que o calor específico da água seja igual a $4{,}0\\ \\mathrm{J/g}\\,{}^\\circ\\mathrm C$, o aumento de temperatura dela, em °C, foi de",
+  "alts": [
+   "$2{,}0$",
+   "$4{,}0$",
+   "$6{,}0$",
+   "$8{,}0$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa14-f55",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Máquinas Térmicas|Entropia",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": "figuras/afa-2014/afa14-f55.png",
+  "st": "Considere um gás ideal que pode ser submetido a duas transformações cíclicas reversíveis e não simultâneas, 1 e 2, como mostrado no diagrama $PV$ abaixo.\n\n{{fig}}\n\nNa transformação 1 o gás recebe uma quantidade de calor $Q_1$ de uma fonte quente à temperatura $T_1$ e cede a quantidade de calor $Q_2$ para a fonte fria à temperatura $T_2$. Enquanto que, na transformação 2, as quantidades de calor recebida, $Q'_1$, e cedida, $Q'_2$, são trocadas respectivamente com duas fontes às temperaturas $T_3$ e $T_4$. Nessas condições, é correto afirmar que",
+  "alts": [
+   "a variação da entropia nas transformações BC, DA, FG e HE é não nula.",
+   "nas transformações AB e EF, a variação da entropia é negativa, enquanto que, nas transformações CD e GH, é positiva.",
+   "na transformação 1, a variação da entropia é não nula e $Q_1=\\dfrac54Q_2$.",
+   "na transformação 2, a variação da entropia é nula e $Q'_1=3Q'_2$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa14-f56",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "MHS|Energia MHS"
+  ],
+  "fig": "figuras/afa-2014/afa14-f56.png",
+  "st": "A figura abaixo apresenta os gráficos da posição ($x$) em função do tempo ($t$) para dois sistemas A e B de mesma massa $m$ que oscilam em MHS, de igual amplitude.\n\n{{fig}}\n\nSendo $E_{CA}$ e $E_{CB}$ as energias cinéticas dos sistemas A e B respectivamente no tempo $t_1$; $E_{PA}$ e $E_{PB}$ as energias potenciais dos sistemas A e B respectivamente no tempo $t_2$, é correto afirmar que",
+  "alts": [
+   "$E_{CA}=E_{CB}$",
+   "$E_{PA}>E_{PB}$",
+   "$E_{CA}>E_{CB}$",
+   "$E_{PB}>E_{PA}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa14-f57",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Espelhos Planos e Esféricos|Imagens Múltiplas",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2014/afa14-f57-1.png",
+   "figuras/afa-2014/afa14-f57-2.png"
+  ],
+  "st": "Um pequeno objeto plano e luminoso pode ser utilizado em três arranjos ópticos distintos (I, II e III), imersos em ar, como apresentado na figura abaixo.\n\n{{fig}}\n\nNo arranjo I, o objeto é colocado sobre um plano onde se apoiam dois espelhos planos ortogonais entre si. Nos arranjos II e III, respectivamente, o objeto é disposto de forma perpendicular ao eixo óptico de um espelho esférico côncavo gaussiano e de uma lente convergente delgada. Dessa maneira, o plano do objeto se encontra paralelo aos planos focais desses dois dispositivos. Considere que as distâncias do objeto ao vértice do espelho esférico e ao centro óptico da lente sejam maiores do que as distâncias focais do espelho côncavo e da lente. Nessas condições, das imagens abaixo, a que não pode ser conjugada por nenhum dos três arranjos ópticos é\n\n{{fig2}}",
+  "alts": [
+   "imagem (A) da figura",
+   "imagem (B) da figura",
+   "imagem (C) da figura",
+   "imagem (D) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa14-f58",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Ondas 2|N Fendas"
+  ],
+  "fig": [
+   "figuras/afa-2014/afa14-f58-1.png",
+   "figuras/afa-2014/afa14-f58-2.png"
+  ],
+  "st": "Um estudante montou um experimento com uma rede de difração de 1000 linhas por milímetro, um laser que emite um feixe cilíndrico de luz monocromática de comprimento de onda igual a $4\\cdot10^{-7}\\ \\mathrm m$ e um anteparo, conforme figura abaixo.\n\n{{fig}}\n\nO espectro de difração, observado no anteparo pelo estudante, foi registrado por uma câmera digital e os picos de intensidade apareceram como pequenos pontos brilhantes na imagem. Nessas condições, a opção que melhor representa a imagem do espectro de difração obtida pelo estudante é:\n\n{{fig2}}",
+  "alts": [
+   "opção (A) da figura",
+   "opção (B) da figura",
+   "opção (C) da figura",
+   "opção (D) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa14-f59",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/afa-2014/afa14-f59.png",
+  "st": "Três cargas elétricas puntiformes $q_A$, $q_B$ e $q_C$ estão fixas, respectivamente, nos vértices A, B e C de um triângulo isósceles, conforme indica a figura abaixo.\n\n{{fig}}\n\nConsiderando $F_A$ o módulo da força elétrica de interação entre as cargas $q_A$ e $q_C$; $F_B$ o módulo da força elétrica de interação entre as cargas $q_B$ e $q_C$ e sabendo-se que a força resultante sobre a carga $q_C$ é perpendicular ao lado AB e aponta para dentro do triângulo, pode-se afirmar, certamente, que a relação entre os valores das cargas elétricas é",
+  "alts": [
+   "$\\dfrac{q_A+q_C}{q_B}<0$",
+   "$\\dfrac{q_A+q_C}{q_B}>0$",
+   "$0<\\dfrac{q_A}{q_B}<4\\dfrac{F_A}{F_B}$",
+   "$0<\\dfrac{|q_A|}{|q_B|}<\\dfrac{F_B}{F_A}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa14-f60",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/afa-2014/afa14-f60.png",
+  "st": "Uma partícula A, de massa $m$ e carga elétrica $q$, está em repouso no momento em que uma segunda partícula B, de massa e carga elétrica iguais às de A, é lançada com velocidade de módulo igual a $v_0$, na direção x, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nA partícula B foi lançada de um ponto muito distante de A, de tal forma que, no instante do lançamento, as forças elétricas coulombianas entre elas possam ser desprezadas. Sendo $K$ a constante eletrostática do meio e considerando apenas interações eletrostáticas entre essas partículas, a distância mínima entre A e B será igual a",
+  "alts": [
+   "$\\dfrac83\\dfrac{mv_0^2}{Kq^2}$",
+   "$\\dfrac34\\dfrac{Kv_0^2}{mq^2}$",
+   "$2\\dfrac{Kq}{mv_0^2}$",
+   "$4\\dfrac{Kq^2}{mv_0^2}$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa14-f61",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 61,
+  "ass": [
+   "Geradores e Receptores|Associação de Geradores",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": [
+   "figuras/afa-2014/afa14-f61-1.png",
+   "figuras/afa-2014/afa14-f61-2.png"
+  ],
+  "st": "Dispõe-se de duas pilhas idênticas de f.e.m $\\varepsilon$ e resistência interna $r$ constante e de um reostato, cuja resistência elétrica $R$ varia de zero até $6r$. Essas pilhas podem ser associadas em série ou em paralelo, conforme ilustram as figuras I e II, respectivamente.\n\n{{fig}}\n\nO gráfico que melhor representa a potência $P$ dissipada pelo reostato, para cada uma das associações, em função da resistência $R$ é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa14-f62",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 62,
+  "ass": [
+   "Eletromagnetismo 2|Fio Infinito",
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": "figuras/afa-2014/afa14-f62.png",
+  "st": "Na figura abaixo, estão representados dois longos fios paralelos, dispostos a uma distância $\\ell$ um do outro, que conduzem a mesma corrente elétrica $i$ em sentidos opostos.\n\n{{fig}}\n\nNum ponto P do plano xy, situado a uma distância $d$ de cada um dos fios, lança-se uma partícula, com carga elétrica positiva $q$ na direção do eixo y, cuja velocidade tem módulo igual a $v$. Sendo $\\mu$ a permeabilidade absoluta do meio e considerando desprezível a força de interação entre as correntes elétricas nos fios, a força magnética que atua sobre essa partícula, imediatamente após o lançamento, tem módulo igual a",
+  "alts": [
+   "zero",
+   "$\\dfrac{\\mu iqv}{2\\pi d^2}$",
+   "$\\dfrac{\\mu i\\ell qv}{2\\pi d^2}$",
+   "$\\dfrac{\\mu i\\ell qv}{2\\pi d}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa14-f63",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 63,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo",
+   "Relatividade Restrita|Contração do Comprimento"
+  ],
+  "fig": "figuras/afa-2014/afa14-f63.png",
+  "st": "Uma garota de nome Julieta se encontra em uma nave espacial brincando em um balanço que oscila com período constante igual a $T_0$, medido no interior da nave, como mostra a figura abaixo.\n\n{{fig}}\n\nA nave de Julieta passa paralelamente com velocidade $0{,}5c$, em que $c$ é a velocidade da luz, por uma plataforma espacial, em relação à qual, o astronauta Romeu se encontra parado. Durante essa passagem, Romeu mede o período de oscilação do balanço como sendo $T$ e o comprimento da nave, na direção do movimento, como sendo $L$. Nessas condições, o período $T$, medido por Romeu, e o comprimento da nave, medido por Julieta, são respectivamente",
+  "alts": [
+   "$\\dfrac23T_0\\sqrt3$ e $\\dfrac23L\\sqrt3$",
+   "$\\dfrac23T_0\\sqrt3$ e $\\dfrac{L\\sqrt3}{2}$",
+   "$\\dfrac{T_0\\sqrt3}{2}$ e $\\dfrac23L\\sqrt3$",
+   "$\\dfrac{T_0\\sqrt3}{2}$ e $\\dfrac{L\\sqrt3}{2}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa14-f64",
+  "prova": "AFA",
+  "ano": "2014",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 64,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": "figuras/afa-2014/afa14-f64.png",
+  "st": "Para a construção de uma célula fotoelétrica, que será utilizada na abertura e fechamento automático de uma porta, um pesquisador dispõe de quatro metais, cujas funções trabalho ($\\omega$) estão listadas na tabela abaixo.\n\n| Metal | $\\omega$ (eV) |\n|---|---|\n| Platina | 6,4 |\n| Prata | 4,7 |\n| Chumbo | 4,1 |\n| Sódio | 2,3 |\n\nSendo que essa célula deverá ser projetada para funcionar com luz visível, poderá(ão) ser usado(s) somente o(s) metal(is)\n\nDados: $h=4{,}1\\cdot10^{-15}\\ \\mathrm{eV\\cdot s}$\n\nDiagrama do espectro visível\n\n{{fig}}",
+  "alts": [
+   "platina.",
+   "sódio.",
+   "chumbo e prata.",
+   "chumbo e sódio."
+  ],
+  "g": 1
+ }
+]

@@ -1,0 +1,525 @@
+[
+ {
+  "id": "afa09-f01",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/afa-2009/afa09-f01.png",
+  "st": "O diagrama abaixo representa as posições de dois corpos A e B em função do tempo.\n\n{{fig}}\n\nPor este diagrama, afirma-se que o corpo A iniciou o seu movimento, em relação ao corpo B, depois de",
+  "alts": [
+   "$2{,}5\\ \\mathrm s$",
+   "$5{,}0\\ \\mathrm s$",
+   "$7{,}5\\ \\mathrm s$",
+   "$10\\ \\mathrm s$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f02",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2009/afa09-f02.png",
+  "st": "Uma bola rola com velocidade $\\vec v$, constante, sobre uma superfície de vidro plana e horizontal, descrevendo uma trajetória retilínea. Enquanto a bola se desloca, a sua sombra percorre os planos representados pelos trechos 1 e 2 da figura abaixo, com velocidades escalares médias $v_1$ e $v_2$, respectivamente.\n\n{{fig}}\n\nConsiderando que a sombra está sendo gerada por uma projeção ortogonal à superfície de vidro, pode-se afirmar que o seu movimento é",
+  "alts": [
+   "acelerado no trecho 1 e retardado no trecho 2, sendo $v_1>v>v_2$",
+   "acelerado nos dois trechos, sendo $v_1=v_2>v$",
+   "uniforme nos dois trechos, sendo $v_1=v_2>v$",
+   "uniforme nos dois trechos, sendo $v_1=v_2=v$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f03",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/afa-2009/afa09-f03.png",
+  "st": "Uma bola de basquete descreve a trajetória mostrada na figura após ser arremessada por um jovem atleta que tenta bater um recorde de arremesso.\n\n{{fig}}\n\nA bola é lançada com uma velocidade de $10\\ \\mathrm{m/s}$ e, ao cair na cesta, sua componente horizontal vale $6{,}0\\ \\mathrm{m/s}$. Despreze a resistência do ar e considere $g=10\\ \\mathrm{m/s^2}$. Pode-se afirmar que a distância horizontal ($x$) percorrida pela bola desde o lançamento até cair na cesta, em metros, vale",
+  "alts": [
+   "$3{,}0$",
+   "$3{,}6$",
+   "$4{,}8$",
+   "$6{,}0$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f04",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Cinemática escalar|Lançamento Vertical e Queda Livre",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": "figuras/afa-2009/afa09-f04.png",
+  "st": "Uma pessoa, brincando em uma roda-gigante, ao passar pelo ponto mais alto, arremessa uma pequena bola (Figura 1), de forma que esta descreve, em relação ao solo, a trajetória de um lançamento vertical para cima.\n\n{{fig}}\n\nA velocidade de lançamento da bola na direção vertical tem o mesmo módulo da velocidade escalar ($v$) da roda-gigante, que executa um movimento circular uniforme. Despreze a resistência do ar, considere a aceleração da gravidade igual a $g$ e $\\pi=3$. Se a pessoa consegue pegar a bola no ponto mais próximo do solo (Figura 2), o período de rotação da roda-gigante pode ser igual a",
+  "alts": [
+   "$\\dfrac vg$",
+   "$\\dfrac{10}{7}\\dfrac vg$",
+   "$\\dfrac{20}{3}\\dfrac vg$",
+   "$12\\dfrac vg$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f05",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2009/afa09-f05.png",
+  "st": "Uma partícula é abandonada de uma determinada altura e percorre o trilho esquematizado na figura abaixo, sem perder contato com ele.\n\n{{fig}}\n\nConsidere que não há atrito entre a partícula e o trilho, que a resistência do ar seja desprezível e que a aceleração da gravidade seja $g$. Nessas condições, a menor velocidade possível da partícula ao terminar de executar o terceiro looping é",
+  "alts": [
+   "$\\sqrt{3Rg}$",
+   "$\\sqrt{7Rg}$",
+   "$\\sqrt{11Rg}$",
+   "$\\sqrt{15Rg}$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f06",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Cinemática escalar|Transmissão de Movimento"
+  ],
+  "fig": "figuras/afa-2009/afa09-f06.png",
+  "st": "Dispõe-se de quatro polias ideais de raios $R_A=R$, $R_B=3R$, $R_C=\\dfrac R2$ e $R_D=\\dfrac{R}{10}$ que podem ser combinadas e acopladas a um motor cuja frequência de funcionamento tem valor $f$. As polias podem ser ligadas por correias ideais ou unidas por eixos rígidos e, nos acoplamentos, não ocorre escorregamento. Considere que a combinação dessas polias com o motor deve acionar uma serra circular (S) para que ela tenha uma frequência de rotação igual a $5/3$ da frequência do motor. Sendo assim, marque a alternativa que representa essa combinação de polias.\n\n{{fig}}",
+  "alts": [
+   "combinação (A) da figura",
+   "combinação (B) da figura",
+   "combinação (C) da figura",
+   "combinação (D) da figura"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f07",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Gravitação Universal|Segunda Lei de Kepler"
+  ],
+  "fig": "figuras/afa-2009/afa09-f07.png",
+  "st": "Um planeta Alpha descreve uma trajetória elíptica em torno do seu sol como mostra a figura abaixo.\n\n{{fig}}\n\nConsidere que as áreas $A_1$, $A_2$ e $A_3$ são varridas pelo raio vetor que une o centro do planeta ao centro do sol quando Alpha se move respectivamente das posições de 1 a 2, de 2 a 3 e de 4 a 5. Os trajetos de 1 a 2 e de 2 a 3 são realizados no mesmo intervalo de tempo $\\Delta t$ e o trajeto de 4 a 5 num intervalo $\\Delta t'<\\Delta t$. Nessas condições é correto afirmar que",
+  "alts": [
+   "$A_1<A_3$",
+   "$A_2<A_3$",
+   "$A_1>A_2$",
+   "$A_3<A_2$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f08",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Gravitação Universal|Força Gravitacional"
+  ],
+  "fig": [
+   "figuras/afa-2009/afa09-f08-1.png",
+   "figuras/afa-2009/afa09-f08-2.png"
+  ],
+  "st": "Dois corpos A e B, esféricos, inicialmente estacionários no espaço, com massas respectivamente iguais a $m_A$ e $m_B$, encontram-se separados, centro a centro, de uma distância $x$ muito maior que os seus raios, conforme figura abaixo.\n\n{{fig}}\n\nNa ausência de outras forças de interação, existe um ponto P do espaço que se localiza a uma distância $d$ do centro do corpo A. Nesse ponto P é nula a intensidade da força gravitacional resultante, devido à ação dos corpos A e B sobre um corpo de prova de massa $m$, ali colocado.\n\nConsidere que os corpos A e B passem a se afastar com uma velocidade constante ao longo de uma trajetória retilínea que une os seus centros e que $m_A=16m_B$. Nessas condições, o gráfico que melhor representa $d$ em função de $x$ é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f09",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Dinâmica Retilínea|Polias",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/afa-2009/afa09-f09.png",
+  "st": "Na situação de equilíbrio abaixo, os fios e as polias são ideais e a aceleração da gravidade é $g$. Considere $\\mu_e$ o coeficiente de atrito estático entre o bloco A, de massa $m_A$, e o plano horizontal em que se apoia.\n\n{{fig}}\n\nA maior massa que o bloco B pode ter, de modo que o equilíbrio se mantenha, é",
+  "alts": [
+   "$\\mu_em_A$",
+   "$3\\mu_em_A$",
+   "$2\\mu_em_A$",
+   "$4\\mu_em_A$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f10",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Dinâmica Retilínea|D'Alambert",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": [
+   "figuras/afa-2009/afa09-f10-1.png",
+   "figuras/afa-2009/afa09-f10-2.png"
+  ],
+  "st": "A figura abaixo representa um vagão em repouso, no interior do qual se encontram um pêndulo simples e um recipiente fixo no piso, cheio de água. O pêndulo simples é composto de uma bolinha de ferro presa ao teto do vagão por um fio ideal e, dentro do recipiente, existe uma bolinha de isopor, totalmente imersa na água e presa no seu fundo também por um fio ideal.\n\n{{fig}}\n\nAssinale a alternativa que melhor representa a situação física no interior do vagão, se este começar a se mover com aceleração constante para a direita.\n\n{{fig2}}",
+  "alts": [
+   "situação (A) da figura",
+   "situação (B) da figura",
+   "situação (C) da figura",
+   "situação (D) da figura"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f11",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Termometria e Dilatação|Escalas de Temperatura"
+  ],
+  "fig": "figuras/afa-2009/afa09-f11.png",
+  "st": "Um paciente, após ser medicado às 10 h, apresentou o seguinte quadro de temperatura:\n\n{{fig}}\n\nA temperatura desse paciente às 11 h 30 min, em °F, é",
+  "alts": [
+   "$104$",
+   "$98{,}6$",
+   "$54{,}0$",
+   "$42{,}8$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f12",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente"
+  ],
+  "fig": null,
+  "st": "Um frasco de vidro, cujo volume é $2000\\ \\mathrm{cm^3}$ a $0\\ {}^\\circ\\mathrm C$, está completamente cheio de mercúrio a esta temperatura. Sabe-se que o coeficiente de dilatação volumétrica do mercúrio é $1{,}8\\times10^{-4}\\ {}^\\circ\\mathrm C^{-1}$ e o coeficiente de dilatação linear do vidro de que é feito o frasco é $1{,}0\\times10^{-5}\\ {}^\\circ\\mathrm C^{-1}$. O volume de mercúrio que irá entornar, em $\\mathrm{cm^3}$, quando o conjunto for aquecido até $100\\ {}^\\circ\\mathrm C$, será",
+  "alts": [
+   "$6{,}0$",
+   "$18$",
+   "$30$",
+   "$36$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f13",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Um estudante, querendo determinar o equivalente em água de um calorímetro, colocou em seu interior $250\\ \\mathrm g$ de água fria e, aguardando um certo tempo, verificou que o conjunto alcançou o equilíbrio térmico a uma temperatura de $20\\ {}^\\circ\\mathrm C$. Em seguida, acrescentou ao mesmo $300\\ \\mathrm g$ de água morna, a $45\\ {}^\\circ\\mathrm C$. Fechando rapidamente o aparelho, esperou até que o equilíbrio térmico fosse refeito; verificando, então, que a temperatura final era de $30\\ {}^\\circ\\mathrm C$. Baseando-se nesses dados, o equivalente em água do calorímetro vale, em gramas,",
+  "alts": [
+   "$400$",
+   "$300$",
+   "$200$",
+   "$100$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f14",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2009/afa09-f14.png",
+  "st": "O diagrama a seguir representa o ciclo percorrido por 3 mols de um gás perfeito.\n\n{{fig}}\n\nSabendo-se que no estado A a temperatura é $-23\\ {}^\\circ\\mathrm C$ e considerando $R=8\\ \\mathrm{J/mol\\cdot K}$, o trabalho, em joules, realizado pelo gás no ciclo é",
+  "alts": [
+   "$12000$",
+   "$-6000$",
+   "$1104$",
+   "$-552$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f15",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2009/afa09-f15.png",
+  "st": "O gás contido no balão A de volume $V$ e pressão $p$ é suavemente escoado através de dutos rígidos e de volumes desprezíveis, para os balões B, C, D e E, idênticos e inicialmente vazios, após a abertura simultânea das válvulas 1, 2, 3 e 4, como mostra a figura abaixo.\n\n{{fig}}\n\nApós atingido o equilíbrio, a pressão no sistema de balões assume o valor $\\dfrac p3$. Considerando que não ocorre variação de temperatura, o volume de dois dos balões menores é",
+  "alts": [
+   "$0{,}5\\,V$",
+   "$1{,}0\\,V$",
+   "$1{,}5\\,V$",
+   "$2{,}0\\,V$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f16",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2009/afa09-f16-1.png",
+   "figuras/afa-2009/afa09-f16-2.png",
+   "figuras/afa-2009/afa09-f16-3.png"
+  ],
+  "st": "A figura I representa uma lente delgada convergente com uma de suas faces escurecida por tinta opaca, de forma que a luz só passa pela letra F impressa.\n\n{{fig}}\n\nUm objeto, considerado muito distante da lente, é disposto ao longo do eixo óptico dessa lente, como mostra a figura II.\n\n{{fig2}}\n\nNessas condições, a imagem fornecida pela lente e projetada no anteparo poderá ser\n\n{{fig3}}",
+  "alts": [
+   "imagem (A) da figura",
+   "imagem (B) da figura",
+   "imagem (C) da figura",
+   "imagem (D) da figura"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f17",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/afa-2009/afa09-f17.png",
+  "st": "A imagem de um ponto P, posicionado a uma distância $d$ de um espelho plano E, pode ser visualizada por dois observadores A e B, como mostra a figura abaixo.\n\n{{fig}}\n\nA respeito da imagem P' do ponto P vista pelos observadores, é correto afirmar que",
+  "alts": [
+   "o observador A visualiza P' a uma distância $d/2$ do espelho.",
+   "o observador B visualiza P' a uma distância $d/4$ do espelho.",
+   "o observador A visualiza P' a uma distância $3d/2$ do espelho e o observador B, à distância $5d/4$ do espelho.",
+   "ambos os observadores visualizam P' a uma distância $2d$ do ponto P."
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f18",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Ondas 1|Taylor"
+  ],
+  "fig": "figuras/afa-2009/afa09-f18.png",
+  "st": "Considere dois pássaros A e B em repouso sobre um fio homogêneo de densidade linear $\\mu$, que se encontra tensionado, como mostra a figura abaixo. Suponha que a extremidade do fio que não aparece esteja muito distante da situação apresentada.\n\n{{fig}}\n\nSubitamente o pássaro A faz um movimento para alçar voo, emitindo um pulso que percorre o fio e atinge o pássaro B $\\Delta t$ segundos depois. Despreze os efeitos que o peso dos pássaros possa exercer sobre o fio. O valor da força tensora para que o pulso retorne à posição onde se encontrava o pássaro A, em um tempo igual a $3\\Delta t$, é",
+  "alts": [
+   "$\\dfrac{9\\mu d^2}{(\\Delta t)^2}$",
+   "$\\dfrac{4\\mu d^2}{(\\Delta t)^2}$",
+   "$\\dfrac{\\mu d^2}{(\\Delta t)^2}$",
+   "$\\dfrac{\\mu d^2}{9(\\Delta t)^2}$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f19",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "MHS|Energia MHS",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/afa-2009/afa09-f19.png",
+  "st": "Um par de blocos A e B, de massas $m_A=2\\ \\mathrm{kg}$ e $m_B=10\\ \\mathrm{kg}$, apoiados em um plano sem atrito, é acoplado a duas molas ideais de mesma constante elástica $K=50\\ \\mathrm{N/m}$, como mostra a figura abaixo.\n\n{{fig}}\n\nAfastando-se horizontalmente o par de blocos de sua posição de equilíbrio, o sistema passa a oscilar em movimento harmônico simples com energia mecânica igual a $50\\ \\mathrm J$. Considerando $g=10\\ \\mathrm{m/s^2}$, o mínimo coeficiente de atrito estático que deve existir entre os dois blocos para que o bloco A não escorregue sobre o bloco B é",
+  "alts": [
+   "$1/10$",
+   "$5/12$",
+   "$5/6$",
+   "$1$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f20",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/afa-2009/afa09-f20.png",
+  "st": "Os valores do potencial elétrico $V$ em cada vértice de um quadrado estão indicados na figura abaixo.\n\n{{fig}}\n\nOs valores desses potenciais condizem com o fato de o quadrado estar situado num campo eletrostático",
+  "alts": [
+   "uniforme, na direção do eixo $x$.",
+   "uniforme, na direção da bissetriz do 1º quadrante.",
+   "criado por duas cargas puntiformes situadas no eixo $y$.",
+   "criado por duas cargas puntiformes situadas nas bissetrizes dos quadrantes ímpares."
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f21",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/afa-2009/afa09-f21.png",
+  "st": "Na figura abaixo, uma partícula com carga elétrica positiva $q$ e massa $m$ é lançada obliquamente de uma superfície plana, com velocidade inicial de módulo $v_0$, no vácuo, inclinada de um ângulo $\\theta$ em relação à horizontal.\n\n{{fig}}\n\nConsidere que, além do campo gravitacional de intensidade $g$, atua também um campo elétrico uniforme de módulo $E$. Pode-se afirmar que a partícula voltará à altura inicial de lançamento após percorrer, horizontalmente, uma distância igual a",
+  "alts": [
+   "$\\dfrac{v_0^2}{g}\\,\\mathrm{sen}\\,2\\theta\\left(1+\\dfrac{qE}{mg}\\,\\mathrm{tg}\\,\\theta\\right)$",
+   "$\\dfrac{v_0^2}{2g}\\,\\mathrm{sen}\\,\\theta\\left(\\cos\\theta+\\dfrac{qE}{m}\\,\\mathrm{sen}\\,\\theta\\right)$",
+   "$\\dfrac{v_0}{g}\\left(\\mathrm{sen}\\,2\\theta+\\dfrac{qE}{mg}\\right)$",
+   "$\\dfrac{v_0}{2g}\\left(1+\\dfrac{qE}{m}\\,\\mathrm{sen}\\,2\\theta\\right)$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f22",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/afa-2009/afa09-f22.png",
+  "st": "O elemento de aquecimento de uma torneira elétrica é constituído de dois resistores e de uma chave C, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nCom a chave C aberta, a temperatura da água na saída da torneira aumenta em $10\\ {}^\\circ\\mathrm C$. Mantendo-se a mesma vazão d'água e fechando C, pode-se afirmar que a elevação de temperatura da água, em graus Celsius, será de",
+  "alts": [
+   "$2{,}5$",
+   "$5{,}0$",
+   "$15$",
+   "$20$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f23",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/afa-2009/afa09-f23.png",
+  "st": "Parte de um circuito elétrico é constituída por seis resistores ôhmicos cujas resistências elétricas estão indicadas ao lado de cada resistor, na figura abaixo.\n\n{{fig}}\n\nSe a d.d.p. entre os pontos A e B é igual a $U$, pode-se afirmar que a potência dissipada pelo resistor $R_3$ é igual a",
+  "alts": [
+   "$\\dfrac{1}{2R}\\left(\\dfrac U3\\right)^2$",
+   "$\\dfrac2R\\left(\\dfrac U3\\right)^2$",
+   "$\\dfrac23\\left(\\dfrac UR\\right)^2$",
+   "$\\dfrac{1}{2R}\\left(\\dfrac U6\\right)^2$"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f24",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Geradores e Receptores|Rendimento",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": [
+   "figuras/afa-2009/afa09-f24-1.png",
+   "figuras/afa-2009/afa09-f24-2.png"
+  ],
+  "st": "Uma bateria de f.e.m. igual a $\\varepsilon$ e resistência interna de valor igual a $r$ (constante) alimenta o circuito formado por uma lâmpada L e um reostato R, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nConsiderando constante a resistência da lâmpada, o gráfico que melhor representa a potência por ela dissipada quando o cursor do reostato move-se de A para B é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": null
+ },
+ {
+  "id": "afa09-f25",
+  "prova": "AFA",
+  "ano": "2009",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletromagnetismo 1|Força em condutor retilíneo",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": "figuras/afa-2009/afa09-f25.png",
+  "st": "O trecho AB, de comprimento $30\\ \\mathrm{cm}$, do circuito elétrico abaixo, está imerso num campo magnético uniforme de intensidade $4\\ \\mathrm T$ e direção perpendicular ao plano da folha. Quando a chave CH é fechada e o capacitor completamente carregado, atua sobre o trecho AB uma força magnética de intensidade $3\\ \\mathrm N$, deformando-o, conforme a figura.\n\n{{fig}}\n\nSabe-se que os fios são ideais. A intensidade da corrente elétrica, em ampères, e a diferença de potencial elétrico entre os pontos C e D, em volts, são, respectivamente",
+  "alts": [
+   "$25$ e $50$",
+   "$5$ e $10$",
+   "$2{,}5$ e $5$",
+   "$1{,}25$ e $2{,}5$"
+  ],
+  "g": null
+ }
+]

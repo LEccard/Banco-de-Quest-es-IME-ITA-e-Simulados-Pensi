@@ -1,0 +1,430 @@
+[
+ {
+  "id": "afa12-f41",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 41,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": "figuras/afa-2012/afa12-f41.png",
+  "st": "Considere um móvel deslocando-se numa trajetória horizontal e descrevendo um movimento retilíneo uniformemente acelerado e retrógrado. A alternativa que contém o gráfico que melhor representa o movimento descrito pelo móvel é\n\n{{fig}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa12-f42",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 42,
+  "ass": [
+   "Cinemática escalar|Gráficos"
+  ],
+  "fig": [
+   "figuras/afa-2012/afa12-f42-1.png",
+   "figuras/afa-2012/afa12-f42-2.png"
+  ],
+  "st": "Um bloco se movimenta retilineamente, do ponto A até o ponto C, conforme figura abaixo.\n\n{{fig}}\n\nSua velocidade $v$ em função do tempo $t$, ao longo da trajetória, é descrita pelo diagrama $v\\times t$ mostrado abaixo.\n\n{{fig2}}\n\nConsiderando que o bloco passa pelos pontos A e B nos instantes $0$ e $t_1$, respectivamente, e para no ponto C no instante $t_2$, a razão entre as distâncias percorridas pelo bloco nos trechos $\\overline{BC}$ e $\\overline{AB}$, vale",
+  "alts": [
+   "$\\dfrac{t_2+t_1}{t_1}$",
+   "$\\dfrac{(t_2-t_1)^2}{t_2^2}$",
+   "$\\dfrac{t_2-t_1}{2t_1}$",
+   "$\\dfrac{t_2+t_1}{2t_2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa12-f43",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 43,
+  "ass": [
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": "figuras/afa-2012/afa12-f43.png",
+  "st": "Os vetores $\\vec A$ e $\\vec B$, na figura abaixo, representam, respectivamente, a velocidade do vento e a velocidade de um avião em pleno voo, ambas medidas em relação ao solo. Sabendo-se que o movimento resultante do avião acontece em uma direção perpendicular à direção da velocidade do vento, tem-se que o cosseno do ângulo $\\theta$ entre os vetores velocidades $\\vec A$ e $\\vec B$ vale\n\n{{fig}}",
+  "alts": [
+   "$-\\dfrac{|\\vec B|}{|\\vec A|}$",
+   "$-\\dfrac{|\\vec A|}{|\\vec B|}$",
+   "$-|\\vec A|\\cdot|\\vec B|$",
+   "$|\\vec A|\\cdot|\\vec B|$"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa12-f44",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 44,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2012/afa12-f44.png",
+  "st": "De acordo com a figura abaixo, a partícula A, ao ser abandonada de uma altura $H$, desce a rampa sem atritos ou resistência do ar até sofrer uma colisão, perfeitamente elástica, com a partícula B que possui o dobro da massa de A e que se encontra inicialmente em repouso. Após essa colisão, B entra em movimento e A retorna, subindo a rampa e atingindo uma altura igual a\n\n{{fig}}",
+  "alts": [
+   "$H$",
+   "$\\dfrac H2$",
+   "$\\dfrac H3$",
+   "$\\dfrac H9$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa12-f45",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 45,
+  "ass": [
+   "Gravitação Universal|Terceira Lei de Kepler"
+  ],
+  "fig": null,
+  "st": "A tabela a seguir resume alguns dados sobre dois satélites de Júpiter.\n\n| Nome | Diâmetro aproximado (km) | Raio médio da órbita em relação ao centro de Júpiter (km) |\n|---|---|---|\n| Io | $3{,}64\\cdot10^3$ | $4{,}20\\cdot10^5$ |\n| Europa | $3{,}14\\cdot10^3$ | $6{,}72\\cdot10^5$ |\n\nSabendo-se que o período orbital de Io é de aproximadamente 1,8 dia terrestre, pode-se afirmar que o período orbital de Europa expresso em dia(s) terrestre(s), é um valor mais próximo de",
+  "alts": [
+   "$0{,}90$",
+   "$1{,}50$",
+   "$3{,}60$",
+   "$7{,}20$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa12-f46",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 46,
+  "ass": [
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": null,
+  "st": "O motor de um determinado veículo consome 8,0 litros de combustível em uma hora. Sabendo-se que o calor de combustão desse combustível é de $10000\\ \\mathrm{cal/g}$, que sua densidade é $0{,}675\\ \\mathrm{g/cm^3}$ e que o motor desenvolve uma potência de $24\\ \\mathrm{kW}$, o rendimento desse motor, em porcentagem, é de (considere $1\\ \\mathrm{cal}=4\\ \\mathrm J$)",
+  "alts": [
+   "32",
+   "36",
+   "40",
+   "44"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa12-f47",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 47,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um motorista calibra os pneus de seu carro com uma pressão de $30\\ \\mathrm{libras/pol^2}$ a uma temperatura de $27\\ {}^\\circ\\mathrm C$. Após uma viagem, a temperatura deles subiu para $47\\ {}^\\circ\\mathrm C$. Desprezando-se a variação de volume dos pneus e sabendo-se que 10% da massa de ar contida em um dos pneus escapou pela válvula durante a viagem, a pressão do ar neste pneu, ao término desta viagem, em $\\mathrm{libras/pol^2}$, é de aproximadamente",
+  "alts": [
+   "25",
+   "26",
+   "29",
+   "32"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa12-f48",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 48,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": [
+   "figuras/afa-2012/afa12-f48-1.png",
+   "figuras/afa-2012/afa12-f48-2.png",
+   "figuras/afa-2012/afa12-f48-3.png"
+  ],
+  "st": "Considere uma prancha homogênea de peso $P$ e comprimento $L$ que se encontra equilibrada horizontalmente em duas hastes A e B como mostra a figura 1 abaixo.\n\n{{fig}}\n\nSobre a prancha, em uma posição $x<L/2$, é colocado um recipiente de massa desprezível e volume $V$, como mostrado na figura 2. Esse recipiente é preenchido lentamente com um líquido homogêneo de densidade constante até sua borda sem transbordar.\n\n{{fig2}}\n\nNessas condições, o gráfico que melhor representa a intensidade da reação do apoio B, $R_B$, em função da razão entre o volume $V'$ do líquido contido no recipiente pelo volume $V$ do recipiente, $V'/V$, é\n\n{{fig3}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa12-f49",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Máquinas Térmicas|Segunda Lei",
+   "Máquinas Térmicas|Ciclo de Carnot"
+  ],
+  "fig": null,
+  "st": "Com relação às máquinas térmicas e a Segunda Lei da Termodinâmica, analise as proposições a seguir.\n\nI - Máquinas térmicas são dispositivos usados para converter energia mecânica em energia térmica com consequente realização de trabalho.\n\nII - O enunciado da Segunda Lei da Termodinâmica, proposto por Clausius, afirma que o calor não passa espontaneamente de um corpo frio para um corpo mais quente, a não ser forçado por um agente externo como é o caso do refrigerador.\n\nIII - É possível construir uma máquina térmica que, operando em transformações cíclicas, tenha como único efeito transformar completamente em trabalho a energia térmica de uma fonte quente.\n\nIV - Nenhuma máquina térmica operando entre duas temperaturas fixadas pode ter rendimento maior que a máquina ideal de Carnot, operando entre essas mesmas temperaturas.\n\nSão corretas apenas",
+  "alts": [
+   "I e II",
+   "II e III",
+   "I, III e IV",
+   "II e IV"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa12-f50",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Hidrostática|Gravidade Aparente"
+  ],
+  "fig": "figuras/afa-2012/afa12-f50.png",
+  "st": "Considere um recipiente fixo contendo um líquido em repouso no interior de um vagão em movimento retilíneo e uniforme que se desloca para a direita. A superfície de separação entre o líquido e o ar contido no vagão forma um dióptro perfeitamente plano que é atravessado por um raio luminoso monocromático emitido por uma fonte F fixa no teto do vagão, como mostra a figura abaixo. Nessa condição, o ângulo de incidência do raio luminoso é $\\theta_1=60^\\circ$.\n\n{{fig}}\n\nNum determinado momento, o vagão é acelerado horizontalmente para a esquerda com aceleração constante de módulo $a=\\dfrac{\\sqrt3}{3}g$ e, nessa nova situação, o ângulo de incidência do raio, neste dióptro plano, passa a ser $\\theta_2$. Considerando que a aceleração gravitacional no local é constante e possui módulo igual a $g$, a razão entre os senos dos ângulos de refração dos raios refratados na primeira e na segunda situações, respectivamente, é",
+  "alts": [
+   "$\\dfrac12$",
+   "$1$",
+   "$\\sqrt2$",
+   "$\\sqrt3$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa12-f51",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Ondas 2|Fenda Dupla"
+  ],
+  "fig": "figuras/afa-2012/afa12-f51.png",
+  "st": "Uma fonte de luz monocromática ilumina um obstáculo, contendo duas fendas separadas por uma distância $d$, e produz em um anteparo distante $D$ das fendas, tal que $D\\gg d$, uma configuração de interferência com franjas claras e escuras igualmente espaçadas, como mostra a figura abaixo.\n\n{{fig}}\n\nConsidere que a distância entre os centros geométricos de uma franja clara e da franja escura, adjacente a ela, seja $x$. Nessas condições, são feitas as seguintes afirmativas.\n\nI - O comprimento de onda da luz monocromática que ilumina o obstáculo é obtido como $\\dfrac{2xd}{D}$.\n\nII - A distância entre o máximo central e o segundo máximo secundário é $3x$.\n\nIII - A diferença de caminhos percorridos pela luz que atravessa as fendas do anteparo e chegam no primeiro mínimo de intensidade é dado por $\\dfrac{xd}{2D}$.\n\nÉ (São) correta(s) apenas",
+  "alts": [
+   "I",
+   "II e III",
+   "II",
+   "I e III"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa12-f52",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Lentes|Associação de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2012/afa12-f52-1.png",
+   "figuras/afa-2012/afa12-f52-2.png"
+  ],
+  "st": "A figura 1 abaixo ilustra o que um observador visualiza quando este coloca uma lente delgada côncavo-convexa a uma distância $d$ sobre uma folha de papel onde está escrita a palavra LENTE.\n\n{{fig}}\n\nJustapondo-se uma outra lente delgada à primeira, mantendo esta associação à mesma distância $d$ da folha, o observador passa a enxergar, da mesma posição, uma nova imagem, duas vezes menor, como mostra a figura 2.\n\n{{fig2}}\n\nConsiderando que o observador e as lentes estão imersos em ar, são feitas as seguintes afirmativas.\n\nI - a primeira lente é convergente.\n\nII - a segunda lente pode ser uma lente plano-côncava.\n\nIII - quando as duas lentes estão justapostas, a distância focal da lente equivalente é menor do que a distância focal da primeira lente.\n\nSão corretas apenas",
+  "alts": [
+   "I e II apenas.",
+   "I e III apenas.",
+   "II e III apenas.",
+   "I, II e III"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa12-f53",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": [
+   "figuras/afa-2012/afa12-f53-1.png",
+   "figuras/afa-2012/afa12-f53-2.png"
+  ],
+  "st": "A figura abaixo representa as linhas de força de um determinado campo elétrico.\n\n{{fig}}\n\nSendo $V_A$, $V_B$ e $V_C$ os potenciais eletrostáticos em três pontos A, B e C, respectivamente, com $0<V_A-V_C<V_B-V_C$, pode-se afirmar que a posição desses pontos é melhor representada na alternativa\n\n{{fig2}}",
+  "alts": [
+   "opção (A) da figura",
+   "opção (B) da figura",
+   "opção (C) da figura",
+   "opção (D) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa12-f54",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Taylor",
+   "Hidrostática|Empuxo"
+  ],
+  "fig": [
+   "figuras/afa-2012/afa12-f54-1.png",
+   "figuras/afa-2012/afa12-f54-2.png"
+  ],
+  "st": "A figura 1 abaixo apresenta a configuração de uma onda estacionária que se forma em uma corda inextensível de comprimento $L$ e densidade linear $\\mu$ quando esta é submetida a oscilações de frequência constante $f_0$, através de uma fonte presa em uma de suas extremidades. A corda é tencionada por um corpo homogêneo e maciço de densidade $\\rho$, preso na outra extremidade, que se encontra dentro de um recipiente inicialmente vazio.\n\n{{fig}}\n\nConsidere que o recipiente seja lentamente preenchido com um líquido homogêneo de densidade $\\delta$ e que, no equilíbrio, o corpo M fique completamente submerso nesse líquido. Dessa forma, a nova configuração de onda estacionária que se estabelece na corda é mostrada na figura 2.\n\n{{fig2}}\n\nNessas condições, a razão $\\left(\\dfrac\\rho\\delta\\right)$ entre as densidades do corpo e do líquido, é",
+  "alts": [
+   "$3/2$",
+   "$4/3$",
+   "$5/4$",
+   "$6/5$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa12-f55",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/afa-2012/afa12-f55.png",
+  "st": "A figura abaixo ilustra um campo elétrico uniforme, de módulo $E$, que atua na direção da diagonal BD de um quadrado de lado $\\ell$.\n\n{{fig}}\n\nSe o potencial elétrico é nulo no vértice D, pode-se afirmar que a ddp entre o vértice A e o ponto O, intersecção das diagonais do quadrado, é",
+  "alts": [
+   "nula",
+   "$\\ell\\dfrac{\\sqrt2}{2}E$",
+   "$\\ell\\sqrt2E$",
+   "$\\ell E$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa12-f56",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/afa-2012/afa12-f56.png",
+  "st": "A região entre as placas de um capacitor plano é preenchida por dois dielétricos de permissividades $\\varepsilon_1$ e $\\varepsilon_2$, conforme ilustra a figura a seguir.\n\n{{fig}}\n\nSendo $S$ a área de cada placa, $d$ a distância que as separa e $U$ a ddp entre os pontos A e B, quando o capacitor está totalmente carregado, o módulo da carga $Q$ de cada placa é igual a",
+  "alts": [
+   "$\\dfrac{2S}{d(\\varepsilon_1+\\varepsilon_2)}\\cdot U$",
+   "$\\dfrac{2S(\\varepsilon_1+\\varepsilon_2)}{d}\\cdot U$",
+   "$\\dfrac{2S\\varepsilon_1\\varepsilon_2}{d(\\varepsilon_1+\\varepsilon_2)}\\cdot U$",
+   "$\\dfrac{d(\\varepsilon_1+\\varepsilon_2)}{2S\\varepsilon_1\\varepsilon_2}\\cdot U$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa12-f57",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/afa-2012/afa12-f57.png",
+  "st": "A figura abaixo mostra quatro passarinhos pousados em um circuito elétrico ligado a uma fonte de tensão, composto de fios ideais e cinco lâmpadas idênticas L.\n\n{{fig}}\n\nAo ligar a chave Ch, o(s) passarinho(s) pelo(s) qual(quais) certamente não passará(ão) corrente elétrica é(são) o(s) indicado(s) pelo(s) número(s)",
+  "alts": [
+   "I",
+   "II e IV",
+   "II, III e IV",
+   "III"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa12-f58",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Geradores e Receptores|Associação de Geradores",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Um estudante dispõe de 40 pilhas, sendo que cada uma delas possui fem igual a $1{,}5\\ \\mathrm V$ e resistência interna de $0{,}25\\ \\Omega$. Elas serão associadas e, posteriormente, ligadas num resistor de imersão de resistência elétrica igual a $2{,}5\\ \\Omega$. Desejando-se elevar a temperatura em $10\\ {}^\\circ\\mathrm C$ de $1000\\ \\mathrm g$ de um líquido cujo calor específico é igual a $4{,}5\\ \\mathrm{J/g}\\,{}^\\circ\\mathrm C$, no menor tempo possível, este estudante montou uma associação utilizando todas as pilhas. Sendo assim, o tempo de aquecimento do líquido, em minutos, foi, aproximadamente, igual a",
+  "alts": [
+   "5",
+   "8",
+   "12",
+   "15"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa12-f59",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": [
+   "figuras/afa-2012/afa12-f59-1.png",
+   "figuras/afa-2012/afa12-f59-2.png"
+  ],
+  "st": "Uma partícula de massa $m$ e carga elétrica negativa de módulo igual a $q$ é lançada com velocidade $\\vec v_0$, na direção y, numa região onde atuam, na direção z, um campo elétrico $\\vec E$ e o campo gravitacional $\\vec g$ e, na direção x, um campo magnético $\\vec B$, todos uniformes e constantes, conforme esquematizado na figura abaixo.\n\n{{fig}}\n\nSendo retilínea a trajetória dessa partícula, nessa região, e os eixos x, y e z perpendiculares entre si, pode-se afirmar que o gráfico que melhor representa a sua velocidade $v$ em função do tempo $t$ é\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa12-f60",
+  "prova": "AFA",
+  "ano": "2012",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/afa-2012/afa12-f60.png",
+  "st": "A figura a seguir mostra um ímã oscilando próximo a uma espira circular, constituída de material condutor, ligada a uma lâmpada.\n\n{{fig}}\n\nA resistência elétrica do conjunto espira, fios de ligação e lâmpada é igual a $R$ e o ímã oscila em MHS com período igual a $T$. Nessas condições, o número de elétrons que atravessa o filamento da lâmpada, durante cada aproximação do ímã",
+  "alts": [
+   "é diretamente proporcional a $T$.",
+   "é diretamente proporcional a $T^2$.",
+   "é inversamente proporcional a $T$.",
+   "não depende de $T$."
+  ],
+  "g": 3
+ }
+]

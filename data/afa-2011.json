@@ -1,0 +1,426 @@
+[
+ {
+  "id": "afa11-f41",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 41,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2011/afa11-f41.png",
+  "st": "Um turista, passeando de bugre pelas areias de uma praia em Natal – RN, percorre uma trajetória triangular, que pode ser dividida em três trechos, conforme a figura abaixo.\n\n{{fig}}\n\nOs trechos B e C possuem o mesmo comprimento, mas as velocidades médias desenvolvidas nos trechos A, B e C foram, respectivamente, $v$, $2v$ e $v$. A velocidade escalar média desenvolvida pelo turista para percorrer toda a trajetória triangular vale",
+  "alts": [
+   "$v\\sqrt2$",
+   "$2v\\sqrt2$",
+   "$4v$",
+   "$(4-2\\sqrt2)v$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f42",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 42,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Dois automóveis A e B encontram-se estacionados paralelamente ao marco zero de uma estrada. Em um dado instante, o automóvel A parte, movimentando-se com velocidade escalar constante $v_A=80\\ \\mathrm{km/h}$. Depois de certo intervalo de tempo, $\\Delta t$, o automóvel B parte no encalço de A com velocidade escalar constante $v_B=100\\ \\mathrm{km/h}$. Após 2 h de viagem, o motorista de A verifica que B se encontra 10 km atrás e conclui que o intervalo $\\Delta t$, em que o motorista B ainda permaneceu estacionado, em horas, é igual a",
+  "alts": [
+   "$0{,}25$",
+   "$0{,}50$",
+   "$1{,}00$",
+   "$4{,}00$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa11-f43",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 43,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2011/afa11-f43.png",
+  "st": "Duas partículas, A e B, que executam movimentos retilíneos uniformemente variados, se encontram em $t=0$ na mesma posição. Suas velocidades, a partir desse instante, são representadas pelo gráfico abaixo.\n\n{{fig}}\n\nAs acelerações experimentadas por A e B têm o mesmo módulo de $0{,}2\\ \\mathrm{m/s^2}$. Com base nesses dados, é correto afirmar que essas partículas se encontrarão novamente no instante",
+  "alts": [
+   "$10\\ \\mathrm s$",
+   "$50\\ \\mathrm s$",
+   "$100\\ \\mathrm s$",
+   "$500\\ \\mathrm s$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f44",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 44,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/afa-2011/afa11-f44.png",
+  "st": "Um garoto, que se encontra em repouso, faz girar, com velocidade constante, uma pedra de massa $m$ presa a um fio ideal. Descrevendo uma trajetória circular de raio $R$ num plano vertical, essa pedra dá diversas voltas, até que, em um dado instante, o fio arrebenta e ela é lançada horizontalmente, conforme ilustra a figura a seguir.\n\n{{fig}}\n\nSujeita apenas à aceleração da gravidade $g$, a pedra passou, então, a descrever uma trajetória parabólica, percorrendo uma distância horizontal $x$ equivalente a $4R$. A tração experimentada pelo fio toda vez que a pedra passava pelo ponto onde ele se rompeu era igual a",
+  "alts": [
+   "$mg$",
+   "$2mg$",
+   "$3mg$",
+   "$4mg$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa11-f45",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 45,
+  "ass": [
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": null,
+  "st": "Considere que dois vetores $\\vec A$ e $\\vec B$ fazem entre si um ângulo de $60^\\circ$, quando têm suas origens sobre um ponto em comum. Além disso, considere também, que o módulo de $\\vec B$ é duas vezes maior que o de $\\vec A$, ou seja, $B=2A$. Sendo o vetor soma $\\vec S=\\vec A+\\vec B$ e o vetor diferença $\\vec D=\\vec A-\\vec B$, a razão entre os módulos $\\dfrac SD$ vale",
+  "alts": [
+   "$\\dfrac{\\sqrt{21}}{3}$",
+   "$1$",
+   "$\\sqrt7$",
+   "$3$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa11-f46",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 46,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Teorema do Impulso",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": null,
+  "st": "Analise as afirmativas abaixo sobre impulso e quantidade de movimento.\n\nI - Considere dois corpos A e B deslocando-se com quantidades de movimento constantes e iguais. Se a massa de A for o dobro de B, então, o módulo da velocidade de A será metade do de B.\n\nII - A força de atrito sempre exerce impulso sobre os corpos em que atua.\n\nIII - A quantidade de movimento de uma luminária fixa no teto de um trem é nula para um passageiro, que permanece em seu lugar durante todo o trajeto, mas não o é para uma pessoa na plataforma que vê o trem passar.\n\nIV - Se um jovem que está afundando na areia movediça de um pântano puxar seus cabelos para cima, ele se salvará.\n\nSão corretas",
+  "alts": [
+   "apenas I e III.",
+   "apenas I, II e III.",
+   "apenas III e IV.",
+   "todas as afirmativas."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa11-f47",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 47,
+  "ass": [
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2011/afa11-f47.png",
+  "st": "Duas esferinhas A e B, de massas $2m$ e $m$, respectivamente, são lançadas com a mesma energia cinética do ponto P e seguem as trajetórias indicadas na figura abaixo.\n\n{{fig}}\n\nSendo a aceleração da gravidade local constante e a resistência do ar desprezível, é correto afirmar que a razão $\\left(\\dfrac{v_A}{v_B}\\right)$ entre as velocidades das esferinhas A e B imediatamente antes de atingir o solo é",
+  "alts": [
+   "igual a 1",
+   "maior que 1",
+   "maior que 2",
+   "menor que 1"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f48",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 48,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente",
+   "Calorimetria|Lei Zero"
+  ],
+  "fig": null,
+  "st": "Quando usamos um termômetro clínico de mercúrio para medir a nossa temperatura, esperamos um certo tempo para que o mesmo possa indicar a temperatura correta do nosso corpo. Com base nisso, analise as proposições a seguir.\n\nI) Ao indicar a temperatura do nosso corpo, o termômetro entra em equilíbrio térmico com ele, o que demora algum tempo para acontecer.\n\nII) Inicialmente, a indicação do termômetro irá baixar pois o vidro transmite mal o calor e se aquece primeiro que o mercúrio, o tubo capilar de vidro se dilata e o nível do líquido desce.\n\nIII) Após algum tempo, como o mercúrio se dilata mais que o vidro do tubo, a indicação começa a subir até estabilizar, quando o termômetro indica a temperatura do nosso corpo.\n\nPodemos afirmar que são corretas as afirmativas",
+  "alts": [
+   "I e II apenas.",
+   "I e III apenas.",
+   "II e III apenas.",
+   "I, II e III."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f49",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/afa-2011/afa11-f49.png",
+  "st": "O esquema abaixo mostra uma rede elétrica constituída de dois fios fase e um neutro, alimentando cinco resistores ôhmicos.\n\n{{fig}}\n\nSe o fio neutro se romper no ponto A, a potência dissipada irá aumentar apenas no(s) resistor(es)",
+  "alts": [
+   "$R_1$ e $R_3$",
+   "$R_2$ e $R_5$",
+   "$R_3$",
+   "$R_4$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa11-f50",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Calorimetria|Stefan-Boltzmann"
+  ],
+  "fig": null,
+  "st": "Com base nos processos de transmissão de calor, analise as proposições a seguir.\n\nI - A serragem é melhor isolante térmico do que a madeira, da qual foi retirada, porque entre as partículas de madeira da serragem existe ar, que é um isolante térmico melhor que a madeira.\n\nII - Se a superfície de um lago estiver congelada, a maior temperatura que a camada de água do fundo poderá atingir é $2\\ {}^\\circ\\mathrm C$.\n\nIII - O interior de uma estufa de plantas é mais quente que o exterior, porque a energia solar que atravessa o vidro na forma de raios infravermelhos é parcialmente absorvida pelas plantas e demais corpos presentes e depois emitida por eles na forma de raios ultravioletas que não atravessam o vidro, aquecendo assim o interior da estufa.\n\nIV - Durante o dia, sob as túnicas claras que refletem boa parte da energia do sol, os beduínos no deserto usam roupa de lã, para minimizar as trocas de calor com o ambiente.\n\nSão verdadeiras apenas as proposições",
+  "alts": [
+   "I e II.",
+   "I e IV.",
+   "II e III.",
+   "III e IV."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa11-f51",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Máquinas Térmicas|Motor"
+  ],
+  "fig": "figuras/afa-2011/afa11-f51.png",
+  "st": "O diagrama abaixo representa um ciclo realizado por um sistema termodinâmico constituído por $n$ mols de um gás ideal.\n\n{{fig}}\n\nSabendo-se que em cada segundo o sistema realiza 40 ciclos iguais a este, é correto afirmar que a(o)",
+  "alts": [
+   "potência desse sistema é de $1600\\ \\mathrm W$.",
+   "trabalho realizado em cada ciclo é $-40\\ \\mathrm J$.",
+   "quantidade de calor trocada pelo gás com o ambiente em cada ciclo é nula.",
+   "temperatura do gás é menor no ponto C."
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa11-f52",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Capacitores|Energia Armazenada",
+   "Capacitores|Carga e Descarga de Capacitores"
+  ],
+  "fig": "figuras/afa-2011/afa11-f52.png",
+  "st": "No circuito representado pela figura abaixo, estando o capacitor completamente carregado, leva-se a chave K da posição A para a posição B.\n\n{{fig}}\n\nA quantidade de energia, em mJ, dissipada pelo resistor de $1\\ \\Omega$, após essa operação, é igual a",
+  "alts": [
+   "$5{,}0$",
+   "$10$",
+   "$25$",
+   "$50$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f53",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Refração, Dioptros e Prismas|Dispersão da Luz"
+  ],
+  "fig": "figuras/afa-2011/afa11-f53.png",
+  "st": "Três raios de luz monocromáticos correspondendo às cores vermelho (Vm), amarelo (Am) e violeta (Vi) do espectro eletromagnético visível incidem na superfície de separação, perfeitamente plana, entre o ar e a água, fazendo o mesmo ângulo $\\theta$ com essa superfície, como mostra a figura abaixo.\n\n{{fig}}\n\nSabe-se que $\\alpha$, $\\beta$ e $\\gamma$ são, respectivamente, os ângulos de refração, dos raios vermelho, amarelo e violeta, em relação à normal no ponto de incidência. A opção que melhor representa a relação entre esses ângulos é",
+  "alts": [
+   "$\\alpha>\\beta>\\gamma$",
+   "$\\alpha>\\gamma>\\beta$",
+   "$\\gamma>\\beta>\\alpha$",
+   "$\\beta>\\alpha>\\gamma$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa11-f54",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Ondas 1|Harmônicos",
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": [
+   "figuras/afa-2011/afa11-f54-1.png",
+   "figuras/afa-2011/afa11-f54-2.png"
+  ],
+  "st": "Um instantâneo de uma corda, onde se estabeleceu uma onda estacionária, é apresentado na figura abaixo.\n\n{{fig}}\n\nNesta situação, considerada ideal, a energia associada aos pontos 1, 2 e 3 da corda é apenas potencial. No instante igual a $\\frac34$ de ciclo após a situação inicial acima, a configuração que melhor representa a forma da corda e o sentido das velocidades dos pontos 1, 2 e 3 é\n\n{{fig2}}",
+  "alts": [
+   "configuração (A) da figura",
+   "configuração (B) da figura",
+   "configuração (C) da figura",
+   "configuração (D) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa11-f55",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Espelhos Planos e Esféricos|Sombra e Eclipses",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": [
+   "figuras/afa-2011/afa11-f55-1.png",
+   "figuras/afa-2011/afa11-f55-2.png"
+  ],
+  "st": "Um objeto luminoso é colocado em frente ao orifício de uma câmara escura como mostra a figura abaixo.\n\n{{fig}}\n\nDo lado oposto ao orifício é colocado um espelho plano com sua face espelhada voltada para o anteparo translúcido da câmara e paralela a este, de forma que um observador em A possa visualizar a imagem do objeto estabelecida no anteparo pelo espelho. Nessas condições, a configuração que melhor representa a imagem vista pelo observador através do espelho é\n\n{{fig2}}",
+  "alts": [
+   "imagem (A) da figura",
+   "imagem (B) da figura",
+   "imagem (C) da figura",
+   "imagem (D) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f56",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "MHS|Energia MHS",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/afa-2011/afa11-f56.png",
+  "st": "Dois corpos, de dimensões desprezíveis, A e B presos a molas ideais, não deformadas, de constantes elásticas $k_A$ e $k_B$, respectivamente, estão, inicialmente, separados de uma distância $d$ numa plataforma sem atrito como mostra a figura a seguir.\n\n{{fig}}\n\nA partir dessa situação, os blocos são então lentamente puxados por forças de mesma intensidade, aproximando-se, até se encostarem. Em seguida, são abandonados, passando a oscilar em movimento harmônico simples. Considere que não haja interação entre os blocos quando esses se encontram. Nessas condições, a soma das energias mecânicas dos corpos A e B será",
+  "alts": [
+   "$\\dfrac{k_Ak_Bd^2}{2(k_A+k_B)}$",
+   "$\\dfrac{k_A^2d^2}{2k_B(k_A+k_B)^2}$",
+   "$\\dfrac{k_Ak_Bd^2}{2(k_A+k_B)^2}$",
+   "$\\dfrac{k_B^2d^2}{2k_A(k_A+k_B)}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa11-f57",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": "figuras/afa-2011/afa11-f57.png",
+  "st": "A figura abaixo mostra um ímã AB se deslocando, no sentido indicado pela seta, sobre um trilho horizontal envolvido por uma bobina metálica fixa.\n\n{{fig}}\n\nNessas condições, é correto afirmar que, durante a aproximação do ímã, a bobina",
+  "alts": [
+   "sempre o atrairá.",
+   "sempre o repelirá.",
+   "somente o atrairá se o polo A for o Norte.",
+   "somente o repelirá se o polo A for o Sul."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa11-f58",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/afa-2011/afa11-f58.png",
+  "st": "Uma partícula de massa $m$ e carga elétrica $+q$ é lançada obliquamente com velocidade $\\vec v_0$ numa região R onde existe um campo elétrico uniforme $\\vec E$, vertical, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nDevido à ação deste campo elétrico $\\vec E$ e do gravitacional $\\vec g$, enquanto a partícula estiver nessa região R, sua aceleração vetorial",
+  "alts": [
+   "nunca poderá ser nula.",
+   "varia de ponto para ponto.",
+   "independe do ângulo $\\theta_0$.",
+   "sempre formará o mesmo ângulo $\\theta_0$ com o vetor velocidade instantânea."
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa11-f59",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Ondas 1|Tubos Aberto e Fechado",
+   "Ondas 1|Ressonância"
+  ],
+  "fig": [
+   "figuras/afa-2011/afa11-f59-1.png",
+   "figuras/afa-2011/afa11-f59-2.png"
+  ],
+  "st": "Um diapasão de frequência conhecida igual a $340\\ \\mathrm{Hz}$ é posto a vibrar continuamente próximo à boca de um tubo, de $1\\ \\mathrm m$ de comprimento, que possui em sua base um dispositivo que permite a entrada lenta e gradativa de água como mostra o desenho abaixo.\n\n{{fig}}\n\nQuando a água no interior do tubo atinge uma determinada altura $h$ a partir da base, o som emitido pelo tubo é muito reforçado. Considerando a velocidade do som no local de $340\\ \\mathrm{m/s}$, a opção que melhor representa as ondas estacionárias que se formam no interior do tubo no momento do reforço é\n\n{{fig2}}",
+  "alts": [
+   "opção (A) da figura",
+   "opção (B) da figura",
+   "opção (C) da figura",
+   "opção (D) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa11-f60",
+  "prova": "AFA",
+  "ano": "2011",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": null,
+  "st": "Considere um elétron partindo do repouso e percorrendo uma distância retilínea, somente sob a ação de um campo elétrico uniforme gerado por uma ddp $U$, até passar por um orifício e penetrar numa região na qual atua somente um campo magnético uniforme de intensidade $B$. Devido à ação desse campo magnético, o elétron descreve uma semicircunferência atingindo um segundo orifício, diametralmente oposto ao primeiro. Considerando o módulo da carga do elétron igual a $q$ e sua massa igual a $m$, o raio da semicircunferência descrita é igual a",
+  "alts": [
+   "$\\dfrac{Bq}{mU}$",
+   "$\\left(\\dfrac{Bq}{mU}\\right)^2$",
+   "$\\dfrac1B\\cdot\\left(\\dfrac{2mU}{q}\\right)^{1/2}$",
+   "$\\left(\\dfrac{2mU}{Bq}\\right)^{1/2}$"
+  ],
+  "g": 2
+ }
+]

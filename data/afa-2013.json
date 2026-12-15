@@ -1,0 +1,426 @@
+[
+ {
+  "id": "afa13-f41",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 41,
+  "ass": [
+   "Vetores|Operações com Vetores"
+  ],
+  "fig": null,
+  "st": "Sejam três vetores $\\vec A$, $\\vec B$ e $\\vec C$. Os módulos dos vetores $\\vec A$ e $\\vec B$ são, respectivamente, $6u$ e $8u$. O módulo do vetor $\\vec S=\\vec A+\\vec B$ vale $10u$, já o módulo do vetor $\\vec D=\\vec A+\\vec C$ é nulo. Sendo o vetor $\\vec R=\\vec B+\\vec C$, tem-se que o módulo de $\\vec F=\\vec S+\\vec R$ é igual a",
+  "alts": [
+   "$16u$",
+   "$10u$",
+   "$8u$",
+   "$6u$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa13-f42",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 42,
+  "ass": [
+   "Cinemática escalar|Transmissão de Movimento",
+   "Cinemática escalar|MCU e MCUV"
+  ],
+  "fig": [
+   "figuras/afa-2013/afa13-f42-1.png",
+   "figuras/afa-2013/afa13-f42-2.png",
+   "figuras/afa-2013/afa13-f42-3.png"
+  ],
+  "st": "A figura 1 abaixo apresenta um sistema formado por dois pares de polias coaxiais, AB e CD, acoplados por meio de uma correia ideal e inextensível e que não desliza sobre as polias C e B, tendo respectivamente raios $R_A=1\\ \\mathrm m$, $R_B=2\\ \\mathrm m$, $R_C=10\\ \\mathrm m$ e $R_D=0{,}5\\ \\mathrm m$.\n\n{{fig}}\n\nA polia A tem a forma de um cilindro no qual está enrolado um fio ideal e inextensível de comprimento $L=10\\pi\\ \\mathrm m$ em uma única camada, como mostra a figura 2.\n\n{{fig2}}\n\nNum dado momento, a partir do repouso, o fio é puxado pela ponta P, por uma força $\\vec F$ constante que imprime uma aceleração linear $a$, também constante, na periferia da polia A, até que o fio se solte por completo desta polia. A partir desse momento, a polia C gira até parar após $n$ voltas, sob a ação de uma aceleração angular constante de tal forma que o gráfico da velocidade angular da polia D em função do tempo é apresentado na figura 3.\n\n{{fig3}}\n\nNessas condições, o número total de voltas dadas pela polia A até parar e o módulo da aceleração $a$, em $\\mathrm{m/s^2}$, são, respectivamente,",
+  "alts": [
+   "$5n$, $\\pi$",
+   "$5n$, $5\\pi$",
+   "$2(n-1)$, $3\\pi$",
+   "$5(n+1)$, $5\\pi$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa13-f43",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 43,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/afa-2013/afa13-f43.png",
+  "st": "Duas partículas, $a$ e $b$, que se movimentam ao longo de um mesmo trecho retilíneo tem as suas posições ($S$) dadas em função do tempo ($t$), conforme o gráfico abaixo.\n\n{{fig}}\n\nO arco de parábola que representa o movimento da partícula $b$ e o segmento de reta que representa o movimento de $a$ tangenciam-se em $t=3\\ \\mathrm s$. Sendo a velocidade inicial da partícula $b$ de $8\\ \\mathrm{m/s}$, o espaço percorrido pela partícula $a$ do instante $t=0$ até o instante $t=4\\ \\mathrm s$, em metros, vale",
+  "alts": [
+   "$3{,}0$",
+   "$4{,}0$",
+   "$6{,}0$",
+   "$8{,}0$"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa13-f44",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 44,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/afa-2013/afa13-f44.png",
+  "st": "Uma pequena esfera de massa $m$ é mantida comprimindo uma mola ideal de constante elástica $k$ de tal forma que a sua deformação vale $x$. Ao ser disparada, essa esfera percorre a superfície horizontal até passar pelo ponto A subindo por um plano inclinado de $45^\\circ$ e, ao final dele, no ponto B, é lançada, atingindo uma altura máxima $H$ e caindo no ponto C distante $3h$ do ponto A, conforme figura abaixo.\n\n{{fig}}\n\nConsiderando a aceleração da gravidade igual a $g$ e desprezando quaisquer formas de atrito, pode-se afirmar que a deformação $x$ é dada por",
+  "alts": [
+   "$\\left(\\dfrac35\\dfrac{mgh}{k}\\right)^{1/2}$",
+   "$2\\dfrac{h^2k}{mg}$",
+   "$\\left(\\dfrac52\\dfrac{mgH}{k}\\right)^{1/2}$",
+   "$\\left(3\\dfrac{H^2k}{mg}\\right)^{1/2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa13-f45",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 45,
+  "ass": [
+   "Hidrostática|Empuxo"
+  ],
+  "fig": [
+   "figuras/afa-2013/afa13-f45-1.png",
+   "figuras/afa-2013/afa13-f45-2.png",
+   "figuras/afa-2013/afa13-f45-3.png"
+  ],
+  "st": "Uma esfera homogênea, rígida, de densidade $\\mu_1$ e de volume $V$ se encontra apoiada e em equilíbrio na superfície inferior de um recipiente, como mostra a figura 1. Nesta situação a superfície inferior exerce uma força $N_1$ sobre a esfera.\n\n{{fig}}\n\nA partir dessa condição, o recipiente vai sendo preenchido lentamente por um líquido de densidade $\\mu$, de tal forma que esse líquido esteja sempre em equilíbrio hidrostático. Num determinado momento, a situação de equilíbrio do sistema, no qual a esfera apresenta metade de seu volume submerso, é mostrada na figura 2.\n\n{{fig2}}\n\nQuando o recipiente é totalmente preenchido pelo líquido, o sistema líquido-esfera se encontra em uma nova condição de equilíbrio com a esfera apoiada na superfície superior do recipiente (figura 3), que exerce uma força de reação normal $N_2$ sobre a esfera.\n\n{{fig3}}\n\nNessas condições, a razão $\\dfrac{N_2}{N_1}$ é dada por",
+  "alts": [
+   "$\\dfrac12$",
+   "$1$",
+   "$\\dfrac32$",
+   "$2$"
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa13-f46",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 46,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/afa-2013/afa13-f46.png",
+  "st": "Em um local onde a aceleração da gravidade vale $g$, uma partícula move-se sem atrito sobre uma pista circular que, por sua vez, possui uma inclinação $\\theta$. Essa partícula está presa a um poste central, por meio de um fio ideal de comprimento $\\ell$ que, através de uma articulação, pode girar livremente em torno do poste. O fio é mantido paralelo à superfície da pista, conforme figura abaixo.\n\n{{fig}}\n\nAo girar com uma determinada velocidade constante, a partícula fica “flutuando” sobre a superfície inclinada da pista, ou seja, a partícula fica na iminência de perder o contato com a pista e, além disso, descreve uma trajetória circular com centro em C, também indicado na figura. Nessas condições, a velocidade linear da partícula deve ser igual a",
+  "alts": [
+   "$\\sqrt{\\dfrac32g\\ell}$",
+   "$\\sqrt{g\\ell}$",
+   "$\\sqrt3\\,g\\ell$",
+   "$\\sqrt[4]{2}\\sqrt{g\\ell}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa13-f47",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 47,
+  "ass": [
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": "figuras/afa-2013/afa13-f47.png",
+  "st": "No gráfico a seguir, está representado o comprimento $L$ de duas barras A e B em função da temperatura $\\theta$.\n\n{{fig}}\n\nSabendo-se que as retas que representam os comprimentos da barra A e da barra B são paralelas, pode-se afirmar que a razão entre o coeficiente de dilatação linear da barra A e o da barra B é",
+  "alts": [
+   "0,25.",
+   "0,50.",
+   "1,00.",
+   "2,00."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa13-f48",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 48,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/afa-2013/afa13-f48.png",
+  "st": "Uma máquina térmica funciona fazendo com que 5 mols de um gás ideal percorra o ciclo ABCDA representado na figura.\n\n{{fig}}\n\nSabendo-se que a temperatura em A é $227\\ {}^\\circ\\mathrm C$, que os calores específicos molares do gás, a volume constante e a pressão constante, valem, respectivamente, $2/3\\,R$ e $5/2\\,R$ e que $R$ vale aproximadamente $8\\ \\mathrm{J/mol\\,K}$, o rendimento dessa máquina, em porcentagem, está mais próximo de",
+  "alts": [
+   "12",
+   "15",
+   "18",
+   "21"
+  ],
+  "g": null,
+  "gab": "Questão anulada"
+ },
+ {
+  "id": "afa13-f49",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 49,
+  "ass": [
+   "Termometria e Dilatação|Escalas de Temperatura"
+  ],
+  "fig": null,
+  "st": "Dois termômetros idênticos, cuja substância termométrica é o álcool etílico, um deles graduado na escala Celsius e o outro graduado na escala Fahrenheit, estão sendo usados simultaneamente por um aluno para medir a temperatura de um mesmo sistema físico no laboratório de sua escola. Nessas condições, pode-se afirmar corretamente que",
+  "alts": [
+   "os dois termômetros nunca registrarão valores numéricos iguais.",
+   "a unidade de medida do termômetro graduado na escala Celsius é 1,8 vezes maior que a da escala Fahrenheit.",
+   "a altura da coluna líquida será igual nos dois termômetros, porém com valores numéricos sempre diferentes.",
+   "a altura da coluna líquida será diferente nos dois termômetros."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa13-f50",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 50,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell",
+   "Refração, Dioptros e Prismas|Ângulo Limite e Reflexão Total"
+  ],
+  "fig": "figuras/afa-2013/afa13-f50.png",
+  "st": "A figura abaixo mostra uma face de um arranjo cúbico, montado com duas partes geometricamente iguais. A parte 1 é totalmente preenchida com um líquido de índice de refração $n_1$ e a parte 2 é um bloco maciço de um material transparente com índice de refração $n_2$.\n\n{{fig}}\n\nNeste arranjo, um raio de luz monocromático, saindo do ponto P, chega ao ponto C sem sofrer desvio de sua direção inicial. Retirando-se o líquido $n_1$ e preenchendo-se completamente a parte 1 com um outro líquido de índice de refração $n_3$, tem-se que o mesmo raio, saindo do ponto P, chega integralmente ao ponto D. Considere que todos os meios sejam homogêneos, transparentes e isotrópicos, e que a interface entre eles forme um dióptro perfeitamente plano. Nessas condições, é correto afirmar que o índice de refração $n_3$ pode ser igual a",
+  "alts": [
+   "$1{,}5\\,n_1$",
+   "$1{,}3\\,n_1$",
+   "$1{,}2\\,n_1$",
+   "$1{,}1\\,n_1$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa13-f51",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 51,
+  "ass": [
+   "Ondas 1|Equação da Onda"
+  ],
+  "fig": "figuras/afa-2013/afa13-f51.png",
+  "st": "A figura abaixo apresenta a configuração instantânea de uma onda plana longitudinal em um meio ideal. Nela, estão representadas apenas três superfícies de onda $\\alpha$, $\\beta$ e $\\gamma$, separadas respectivamente por $\\lambda$ e $\\lambda/2$, onde $\\lambda$ é o comprimento de onda da onda.\n\n{{fig}}\n\nEm relação aos pontos que compõem essas superfícies de onda, pode-se fazer as seguintes afirmativas:\n\nI - estão todos mutuamente em oposição de fase;\n\nII - estão em fase os pontos das superfícies $\\alpha$ e $\\gamma$;\n\nIII - estão em fase apenas os pontos das superfícies $\\alpha$ e $\\beta$;\n\nIV - estão em oposição de fase apenas os pontos das superfícies $\\gamma$ e $\\beta$.\n\nNessas condições, é (são) verdadeira(s)",
+  "alts": [
+   "I",
+   "I e II",
+   "III",
+   "III e IV"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa13-f52",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 52,
+  "ass": [
+   "Acústica|Batimento",
+   "Ondas 1|Taylor"
+  ],
+  "fig": null,
+  "st": "Ondas sonoras são produzidas por duas cordas A e B próximas, vibrando em seus modos fundamentais, de tal forma que se percebe $x$ batimentos sonoros por segundo como resultado da superposição dessas ondas. As cordas possuem iguais comprimentos e densidades lineares sempre constantes, mas são submetidas a diferentes tensões. Aumentando-se lentamente a tensão na corda A, chega-se a uma condição onde a frequência de batimento é nula e ouve-se apenas uma única onda sonora de frequência $f$. Nessas condições, a razão entre a maior e a menor tensão na corda A é",
+  "alts": [
+   "$\\dfrac{f}{f+x}$",
+   "$\\dfrac{f}{f-x}$",
+   "$\\left(\\dfrac{f}{f-x}\\right)^2$",
+   "$\\left(\\dfrac{f}{f-x}\\right)^{1/2}$"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa13-f53",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 53,
+  "ass": [
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/afa-2013/afa13-f53.png",
+  "st": "Num local onde a aceleração da gravidade é constante, um corpo de massa $m$, com dimensões desprezíveis, é posto a oscilar, unido a uma mola ideal de constante elástica $k$, em um plano fixo e inclinado de um ângulo $\\theta$, como mostra a figura abaixo.\n\n{{fig}}\n\nNessas condições, o sistema massa-mola executa um movimento harmônico simples de período $T$. Colocando-se o mesmo sistema massa-mola para oscilar na vertical, também em movimento harmônico simples, o seu novo período passa a ser $T'$. Nessas condições, a razão $T'/T$ é",
+  "alts": [
+   "$1$",
+   "$\\operatorname{sen}\\theta$",
+   "$\\dfrac12$",
+   "$\\dfrac{1}{\\operatorname{sen}\\theta}$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa13-f54",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 54,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/afa-2013/afa13-f54.png",
+  "st": "Uma partícula de massa $m$ e carga elétrica negativa gira em órbita circular com velocidade escalar constante de módulo igual a $v$, próxima a uma carga elétrica positiva fixa, conforme ilustra a figura abaixo.\n\n{{fig}}\n\nDesprezando a interação gravitacional entre as partículas e adotando a energia potencial elétrica nula quando elas estão infinitamente afastadas, é correto afirmar que a energia deste sistema é igual a",
+  "alts": [
+   "$-\\dfrac12mv^2$",
+   "$+\\dfrac12mv^2$",
+   "$+\\dfrac{\\sqrt2}{2}mv^2$",
+   "$-\\dfrac{\\sqrt2}{2}mv^2$"
+  ],
+  "g": 0
+ },
+ {
+  "id": "afa13-f55",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 55,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/afa-2013/afa13-f55.png",
+  "st": "No circuito elétrico esquematizado abaixo, a leitura no amperímetro A não se altera quando as chaves $C_1$ e $C_2$ são simultaneamente fechadas.\n\n{{fig}}\n\nConsiderando que a fonte de tensão $\\varepsilon$, o amperímetro e os fios de ligação são ideais e os resistores ôhmicos, o valor de $R$ é igual a",
+  "alts": [
+   "$50\\ \\Omega$.",
+   "$100\\ \\Omega$.",
+   "$150\\ \\Omega$.",
+   "$600\\ \\Omega$."
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa13-f56",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 56,
+  "ass": [
+   "Capacitores|Cálculo Capacitância",
+   "Capacitores|Associação de Capacitores"
+  ],
+  "fig": "figuras/afa-2013/afa13-f56.png",
+  "st": "No circuito esquematizado abaixo, $C_1$ e $C_2$ são capacitores de placas paralelas, a ar, sendo que $C_2$ pode ter sua capacitância alterada por meio da inclinação de sua armadura A, que é articulada no ponto P.\n\n{{fig}}\n\nEstando os capacitores completamente carregados, desliga-se a chave Ch e inclina-se a armadura A sem deixá-la aproximar muito de B. Nessas condições, a ddp nos terminais de $C_1$ e $C_2$, respectivamente,",
+  "alts": [
+   "aumenta e diminui.",
+   "fica constante e diminui.",
+   "diminui e aumenta.",
+   "fica constante e aumenta."
+  ],
+  "g": 1
+ },
+ {
+  "id": "afa13-f57",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 57,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida"
+  ],
+  "fig": [
+   "figuras/afa-2013/afa13-f57-1.png",
+   "figuras/afa-2013/afa13-f57-2.png"
+  ],
+  "st": "Um gerador homopolar consiste de um disco metálico que é posto a girar com velocidade angular constante em um campo magnético uniforme, cuja ação é extensiva a toda a área do disco, conforme ilustrado na figura abaixo.\n\n{{fig}}\n\nAo conectar, entre a borda do disco e o eixo metálico de rotação, uma lâmpada L cuja resistência elétrica tem comportamento ôhmico, a potência dissipada no seu filamento, em função do tempo, é melhor representada pelo gráfico\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa13-f58",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 58,
+  "ass": [
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": "figuras/afa-2013/afa13-f58.png",
+  "st": "O elétron do átomo de hidrogênio, ao passar do primeiro estado estacionário excitado, $n=2$, para o estado fundamental, $n=1$, emite um fóton. Tendo em vista o diagrama da figura abaixo, que apresenta, de maneira aproximada, os comprimentos de onda das diversas radiações, componentes do espectro eletromagnético, pode-se concluir que o comprimento de onda desse fóton emitido corresponde a uma radiação na região do(s)\n\n{{fig}}",
+  "alts": [
+   "raios gama",
+   "raios X",
+   "ultravioleta",
+   "infravermelho"
+  ],
+  "g": 2
+ },
+ {
+  "id": "afa13-f59",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 59,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética"
+  ],
+  "fig": [
+   "figuras/afa-2013/afa13-f59-1.png",
+   "figuras/afa-2013/afa13-f59-2.png"
+  ],
+  "st": "Na região próxima a uma bobina percorrida por corrente elétrica contínua, existe um campo de indução magnética $\\vec B$, simétrico ao seu eixo (eixo x), cuja magnitude diminui com o aumento do módulo da abscissa $x$, como mostrado na figura abaixo.\n\n{{fig}}\n\nUma partícula de carga negativa é lançada em $x=x_0$ com uma velocidade $\\vec v_0$, formando um ângulo $\\theta$ com o sentido positivo do eixo x. O módulo da velocidade $\\vec v$ descrita por essa partícula, devido somente à ação desse campo magnético, em função da posição $x$, é melhor representado pelo gráfico\n\n{{fig2}}",
+  "alts": [
+   "gráfico (A) da figura",
+   "gráfico (B) da figura",
+   "gráfico (C) da figura",
+   "gráfico (D) da figura"
+  ],
+  "g": 3
+ },
+ {
+  "id": "afa13-f60",
+  "prova": "AFA",
+  "ano": "2013",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 60,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": null,
+  "st": "Dados: velocidade da luz no vácuo $c=3{,}0\\cdot10^8\\ \\mathrm{m/s}$; constante de Planck $h=6{,}6\\cdot10^{-34}\\ \\mathrm{J\\cdot s}=4{,}1\\cdot10^{-15}\\ \\mathrm{eV\\cdot s}$; carga elementar $e=1{,}6\\cdot10^{-19}\\ \\mathrm C$.\n\nRaios X são produzidos em tubos de vácuo nos quais elétrons são acelerados por uma ddp de $4{,}0\\cdot10^4\\ \\mathrm V$ e, em seguida, submetidos a uma intensa desaceleração ao colidir com um alvo metálico. Assim, um valor possível para o comprimento de onda, em angstrons, desses raios X é,",
+  "alts": [
+   "$0{,}15$",
+   "$0{,}20$",
+   "$0{,}25$",
+   "$0{,}35$"
+  ],
+  "g": 3
+ }
+]
