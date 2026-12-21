@@ -447,7 +447,8 @@
   ],
   "fig": null,
   "st": "100 cápsulas com água, cada uma de massa $m=1{,}0\\ \\mathrm g$, são disparadas à velocidade de $10{,}0\\ \\mathrm{m/s}$ perpendicularmente a uma placa vertical com a qual colidem inelasticamente. Sendo as cápsulas enfileiradas com espaçamento de $1{,}0\\ \\mathrm{cm}$, determine a força média exercida pelas mesmas sobre a placa.",
-  "gab": null
+  "gab": "$F=10\\ \\mathrm N$",
+  "res": "Com espaçamento de $1{,}0\\ \\mathrm{cm}$ e velocidade de $10{,}0\\ \\mathrm{m/s}$, chegam à placa\n\n$$n=\\frac{v}{d}=\\frac{10{,}0}{0{,}010}=1000\\ \\text{cápsulas por segundo}.$$\n\nNa colisão inelástica, cada cápsula perde toda a quantidade de movimento $mv$. A força média é a taxa de transferência de momento:\n\n$$F=n\\,m\\,v=1000\\cdot1{,}0\\times10^{-3}\\cdot10{,}0$$\n\n$$\\boxed{F=10\\ \\mathrm N}$$\n\n(a força atua durante $100/1000=0{,}1\\ \\mathrm s$)."
  },
  {
   "id": "ita12-d22",
@@ -462,7 +463,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d22.png",
   "st": "O arranjo de polias da figura é preso ao teto para erguer uma massa de $24\\ \\mathrm{kg}$, sendo os fios inextensíveis, e desprezíveis as massas das polias e dos fios. Desprezando os atritos, determine:\n\n1. O valor do módulo da força $\\vec F$ necessário para equilibrar o sistema.\n\n2. O valor do módulo da força $\\vec F$ necessário para erguer a massa com velocidade constante.\n\n3. A força ($\\vec F$ ou peso?) que realiza maior trabalho, em módulo, durante o tempo $T$ em que a massa está sendo erguida com velocidade constante.\n\n{{fig}}",
-  "gab": null
+  "gab": "1) $F=60\\ \\mathrm N$; 2) $F=60\\ \\mathrm N$; 3) os trabalhos têm o mesmo módulo ($|W_F|=|W_P|$)",
+  "res": "Adotando $g=10\\ \\mathrm{m/s^2}$, o peso vale $P=240\\ \\mathrm N$.\n\n**1)** O fio puxado por $F$ passa pela polia fixa, contorna por baixo a polia móvel do meio e sobe até o teto: tração $T=F$ nos dois ramos, e a polia do meio é sustentada por $2F$. Dessa polia sai o segundo fio, que contorna por baixo a polia inferior e sobe até o teto: tração $2F$ nos dois ramos. A polia inferior (com a massa) fica sustentada por $4F$:\n\n$$4F=P\\ \\Rightarrow\\ \\boxed{F=60\\ \\mathrm N}$$\n\n**2)** Com velocidade constante a aceleração é nula e a resultante continua nula (polias e fios ideais, sem atrito):\n\n$$\\boxed{F=60\\ \\mathrm N}$$\n\n**3)** Pelo teorema da energia cinética, $W_F+W_P=\\Delta E_c=0$, pois a velocidade é constante (polias sem massa e sem atrito não dissipam nem armazenam energia). Logo\n\n$$\\boxed{|W_F|=|W_P|}$$\n\nnenhuma das duas realiza trabalho maior. A força $F$ é 4 vezes menor, mas seu ponto de aplicação se desloca 4 vezes mais."
  },
  {
   "id": "ita12-d23",
@@ -477,7 +479,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d23.png",
   "st": "A figura mostra uma chapa fina de massa $M$ com o formato de um triângulo equilátero, tendo um lado na posição vertical, de comprimento $a$, e um vértice articulado numa barra horizontal contida no plano da figura. Em cada um dos outros vértices encontra-se fixada uma carga elétrica $q$ e, na barra horizontal, a uma distância $a\\sqrt3/2$ do ponto de articulação, encontra-se fixada uma carga $Q$. Sendo as três cargas de mesmo sinal e massa desprezível, determine a magnitude da carga $Q$ para que o sistema permaneça em equilíbrio.\n\n{{fig}}",
-  "gab": null
+  "gab": "$Q=\\dfrac{7\\sqrt7\\,Mga^2}{12kq\\,(7\\sqrt7+2)}\\approx0{,}075\\,\\dfrac{Mga^2}{kq}$, com $k=\\dfrac1{4\\pi\\varepsilon_0}$",
+  "res": "Origem na articulação O, eixo $x$ ao longo da barra e $y$ vertical. Vértices com carga: $A=(0,\\,a)$ e $B=\\left(\\tfrac{a\\sqrt3}2,\\,\\tfrac a2\\right)$; carga $Q$ em $\\left(\\tfrac{a\\sqrt3}2,\\,0\\right)$, logo abaixo de B. O centro de massa da chapa está em $x_{CM}=\\dfrac{a\\sqrt3}6$.\n\nAs forças entre as duas cargas $q$ são internas à chapa e não dão torque resultante. Tomamos momentos em relação a O.\n\n**Peso** (horário):\n\n$$\\tau_P=Mg\\,\\frac{a\\sqrt3}{6}.$$\n\n**Força de Q sobre B:** distância $a/2$, vertical para cima, braço $\\tfrac{a\\sqrt3}2$ (anti-horário):\n\n$$\\tau_B=\\frac{kQq}{(a/2)^2}\\cdot\\frac{a\\sqrt3}2=\\frac{2\\sqrt3\\,kQq}{a}.$$\n\n**Força de Q sobre A:** distância $\\tfrac{a\\sqrt7}2$, na direção $\\left(-\\tfrac{\\sqrt3}{\\sqrt7},\\,\\tfrac2{\\sqrt7}\\right)$. Com $\\vec r=(0,\\,a)$, só a componente horizontal dá torque (anti-horário):\n\n$$\\tau_A=a\\cdot\\frac{4kQq}{7a^2}\\cdot\\frac{\\sqrt3}{\\sqrt7}=\\frac{4\\sqrt3\\,kQq}{7\\sqrt7\\,a}.$$\n\n**Equilíbrio de momentos:**\n\n$$Mg\\,\\frac{a\\sqrt3}6=\\frac{\\sqrt3\\,kQq}{a}\\left(2+\\frac4{7\\sqrt7}\\right)$$\n\n$$\\boxed{Q=\\frac{7\\sqrt7\\,Mga^2}{12kq\\,(7\\sqrt7+2)}\\approx0{,}075\\,\\frac{Mga^2}{kq}}\\qquad\\left(k=\\frac1{4\\pi\\varepsilon_0}\\right)$$"
  },
  {
   "id": "ita12-d24",
@@ -493,7 +496,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d24.png",
   "st": "A figura mostra um sistema formado por dois blocos, A e B, cada um com massa $m$. O bloco A pode deslocar-se sobre a superfície plana e horizontal onde se encontra. O bloco B está conectado a um fio inextensível fixado à parede, e que passa por uma polia ideal com eixo preso ao bloco A. Um suporte vertical sem atrito mantém o bloco B descendo sempre paralelo a ele, conforme mostra a figura. Sendo $\\mu$ o coeficiente de atrito cinético entre o bloco A e a superfície, $g$ a aceleração da gravidade, e $\\theta=30^\\circ$ mantido constante, determine a tração no fio após o sistema ser abandonado do repouso.\n\n{{fig}}",
-  "gab": null
+  "gab": "$T=\\dfrac{2mg(\\sqrt3+\\mu)}{3\\sqrt3-\\mu}$",
+  "res": "Seja $a$ a aceleração de A (para a esquerda). Com $\\theta$ constante, quando A avança $x$ o trecho inclinado do fio encurta $x/\\cos\\theta$, e B desce esse mesmo comprimento em relação à polia. Então B tem aceleração horizontal $a$ (junto com A) e vertical\n\n$$b=\\frac{a}{\\cos\\theta}.$$\n\n**Bloco B (vertical):** $mg-T=mb$.\n\n**Sistema A + B** (a polia está presa em A; o trecho vertical do fio é interno). Forças externas: a tração do trecho inclinado, $T$, puxando para a esquerda e para cima; o peso $2mg$; a normal $N$; o atrito $\\mu N$ para a direita.\n\n$$\\text{Vertical: }N+T\\sin\\theta-2mg=-mb\\ \\Rightarrow\\ N=2mg-T\\sin\\theta-mb$$\n\n$$\\text{Horizontal: }T\\cos\\theta-\\mu N=2ma=2mb\\cos\\theta$$\n\nSubstituindo $mb=mg-T$:\n\n$$T\\cos\\theta-\\mu\\,(mg+T-T\\sin\\theta)=2\\cos\\theta\\,(mg-T)$$\n\n$$T\\,(3\\cos\\theta+\\mu\\sin\\theta-\\mu)=mg\\,(2\\cos\\theta+\\mu)$$\n\nCom $\\theta=30^\\circ$:\n\n$$\\boxed{T=\\frac{2mg\\,(\\sqrt3+\\mu)}{3\\sqrt3-\\mu}}$$\n\n(para $\\mu=0$, $T=\\tfrac23mg$)."
  },
  {
   "id": "ita12-d25",
@@ -507,7 +511,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d25.png",
   "st": "Átomos neutros ultrafrios restritos a um plano são uma realidade experimental atual em armadilhas magneto-ópticas. Imagine que possa existir uma situação na qual átomos do tipo A e B estão restritos respectivamente aos planos $\\alpha$ e $\\beta$, perpendiculares entre si, sendo suas massas tais que $m_A=2m_B$. Os átomos A e B colidem elasticamente entre si não saindo dos respectivos planos, sendo as quantidades de movimento iniciais $\\vec p_A$ e $\\vec p_B$, e as finais, $\\vec q_A$ e $\\vec q_B$. $\\vec p_A$ forma um ângulo $\\theta$ com o plano horizontal e $\\vec p_B=0$. Sabendo que houve transferência de momento entre A e B, qual é a razão das energias cinéticas de B e A após a colisão?\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\dfrac{K_B}{K_A}=\\dfrac{8}{1+9\\tan^2\\theta}$",
+  "res": "O plano $\\alpha$ é o plano $xz$ e o plano $\\beta$, o plano $xy$; a colisão ocorre sobre o eixo $x$, interseção dos planos. Como A não sai de $\\alpha$ e B não sai de $\\beta$, a única direção em que ambos podem trocar momento é o eixo $x$. A componente vertical de $\\vec p_A$ não é transferida, porque B não pode se mover em $z$ (a armadilha absorve o vínculo).\n\nVelocidades de A antes do choque: $v_x=v\\cos\\theta$ e $v_z=v\\sin\\theta$. Em $x$ a colisão é elástica e unidimensional, com B parado e $m_A=2m_B=2m$:\n\n$$v_{Ax}'=\\frac{2m-m}{3m}\\,v_x=\\frac{v_x}3,\\qquad v_B'=\\frac{2\\cdot2m}{3m}\\,v_x=\\frac43\\,v_x.$$\n\nEnergias finais:\n\n$$K_B=\\frac12\\,m\\left(\\frac43v_x\\right)^2=\\frac89\\,m v_x^2$$\n\n$$K_A=\\frac12\\,(2m)\\left(\\frac{v_x^2}9+v_z^2\\right)=m v_x^2\\left(\\frac19+\\tan^2\\theta\\right)$$\n\n$$\\boxed{\\frac{K_B}{K_A}=\\frac{8}{1+9\\tan^2\\theta}}$$"
  },
  {
   "id": "ita12-d26",
@@ -522,7 +527,8 @@
   ],
   "fig": null,
   "st": "Dois capacitores em série, de capacitância $C_1$ e $C_2$, respectivamente, estão sujeitos a uma diferença de potencial $V$. O capacitor de capacitância $C_1$ tem carga $Q_1$ e está relacionado com $C_2$ através de $C_2=xC_1$, sendo $x$ um coeficiente de proporcionalidade. Os capacitores carregados são então desligados da fonte e entre si, sendo a seguir religados com os respectivos terminais de carga de mesmo sinal. Determine o valor de $x$ para que a carga $Q_2$ final do capacitor de capacitância $C_2$ seja $Q_1/4$.",
-  "gab": null
+  "gab": "$x=\\dfrac17$",
+  "res": "Em série, os dois capacitores têm a mesma carga: $Q_1$ cada.\n\nReligados com os terminais de mesmo sinal (em paralelo), a carga total é $2Q_1$ e a tensão comum é\n\n$$U=\\frac{2Q_1}{C_1+C_2}=\\frac{2Q_1}{C_1(1+x)}.$$\n\nCarga final de $C_2$:\n\n$$Q_2=C_2U=\\frac{2x\\,Q_1}{1+x}=\\frac{Q_1}4\\ \\Rightarrow\\ 8x=1+x$$\n\n$$\\boxed{x=\\frac17}$$"
  },
  {
   "id": "ita12-d27",
@@ -537,7 +543,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d27.png",
   "st": "O momento angular é uma grandeza importante na Física. O seu módulo é definido como $L=rp\\,\\mathrm{sen}\\,\\theta$, em que $r$ é o módulo do vetor posição com relação à origem de um dado sistema de referência, $p$ o módulo do vetor quantidade de movimento e $\\theta$ o ângulo por eles formado. Em particular, no caso de um satélite girando ao redor da Terra, em órbita elíptica ou circular, seu momento angular (medido em relação ao centro da Terra) é conservado. Considere, então, três satélites de mesma massa com órbitas diferentes entre si, I, II e III, sendo I e III circulares e II elíptica e tangencial a I e III, como mostra a figura. Sendo $L_{\\mathrm I}$, $L_{\\mathrm{II}}$ e $L_{\\mathrm{III}}$ os respectivos módulos do momento angular dos satélites em suas órbitas, ordene, de forma crescente, $L_{\\mathrm I}$, $L_{\\mathrm{II}}$ e $L_{\\mathrm{III}}$. Justifique com equações a sua resposta.\n\n{{fig}}",
-  "gab": null
+  "gab": "$L_{\\mathrm I}<L_{\\mathrm{II}}<L_{\\mathrm{III}}$",
+  "res": "Sejam $r_1$ e $r_3$ os raios das órbitas circulares I e III ($r_1<r_3$). A órbita II é tangente a I no perigeu ($r_1$) e a III no apogeu ($r_3$).\n\n**Órbitas circulares:** $\\dfrac{GMm}{r^2}=\\dfrac{mv^2}{r}\\Rightarrow v=\\sqrt{\\dfrac{GM}{r}}$, e\n\n$$L=mvr=m\\sqrt{GMr}\\ \\Rightarrow\\ L_{\\mathrm I}=m\\sqrt{GMr_1},\\quad L_{\\mathrm{III}}=m\\sqrt{GMr_3}.$$\n\n**Órbita elíptica:** no perigeu e no apogeu a velocidade é perpendicular ao raio, e\n\n$$v_pr_1=v_ar_3\\quad(\\text{conservação de }L),\\qquad \\frac12v_p^2-\\frac{GM}{r_1}=\\frac12v_a^2-\\frac{GM}{r_3}.$$\n\nDaí $v_p^2=\\dfrac{2GMr_3}{r_1(r_1+r_3)}$ e\n\n$$L_{\\mathrm{II}}=mv_pr_1=m\\sqrt{GM\\,\\frac{2r_1r_3}{r_1+r_3}}.$$\n\nO termo $\\dfrac{2r_1r_3}{r_1+r_3}$ é a média harmônica de $r_1$ e $r_3$, que fica entre $r_1$ e $r_3$. Logo\n\n$$\\boxed{L_{\\mathrm I}<L_{\\mathrm{II}}<L_{\\mathrm{III}}}$$"
  },
  {
   "id": "ita12-d28",
@@ -552,7 +559,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d28.png",
   "st": "Uma partícula de massa $m$ está sujeita exclusivamente à ação da força $\\vec F=F(x)\\vec e_x$, que varia de acordo com o gráfico da figura, sendo $\\vec e_x$ o versor no sentido positivo de $x$. Se em $t=0$, a partícula se encontra em $x=0$ com velocidade $v$ no sentido positivo de $x$, pedem-se:\n\n1. O período do movimento da partícula em função de $F_1$, $F_2$, $L$ e $m$.\n\n2. A máxima distância da partícula à origem em função de $F_1$, $F_2$, $L$, $m$ e $v$.\n\n3. Explicar se o movimento descrito pela partícula é do tipo harmônico simples.\n\n{{fig}}",
-  "gab": null
+  "gab": "1) $T=\\pi\\left(\\sqrt{\\dfrac{mL}{F_1}}+\\sqrt{\\dfrac{mL}{F_2}}\\right)$; 2) $x_{max}=v\\sqrt{\\dfrac{mL}{F_1}}$ (lado positivo, pois $F_1<F_2$); 3) não é MHS: é a junção de duas metades de MHS com constantes diferentes",
+  "res": "Pelo gráfico, a força é restauradora e linear por partes:\n\n$$x>0:\\ F=-\\frac{F_1}{L}\\,x\\ \\ (k_1=F_1/L),\\qquad x<0:\\ F=-\\frac{F_2}{L}\\,x\\ \\ (k_2=F_2/L).$$\n\n**1)** Em cada lado a partícula faz meia oscilação de um MHS: sai de $x=0$ com velocidade $v$, vai ao extremo e volta a $x=0$ em meio período. Então\n\n$$\\boxed{T=\\pi\\left(\\sqrt{\\frac{mL}{F_1}}+\\sqrt{\\frac{mL}{F_2}}\\right)}$$\n\n**2)** Em $x=0$ a velocidade tem módulo $v$ nos dois sentidos. As amplitudes são\n\n$$A_1=v\\sqrt{\\frac{m}{k_1}}=v\\sqrt{\\frac{mL}{F_1}}\\ (x>0),\\qquad A_2=v\\sqrt{\\frac{mL}{F_2}}\\ (x<0).$$\n\nComo no gráfico $F_1<F_2$, a maior distância à origem ocorre do lado positivo:\n\n$$\\boxed{x_{max}=v\\sqrt{\\frac{mL}{F_1}}}$$\n\n(supondo que a força siga linear além de $L$, caso a amplitude ultrapasse $L$).\n\n**3)** O movimento é periódico, mas **não é harmônico simples**: a força não é $-kx$ com um único $k$, e $x(t)$ não é uma única senoide. São duas meias senoides com frequências angulares diferentes, $\\sqrt{F_1/(mL)}$ e $\\sqrt{F_2/(mL)}$, e amplitudes diferentes. Só seria MHS se $F_1=F_2$."
  },
  {
   "id": "ita12-d29",
@@ -566,7 +574,8 @@
   ],
   "fig": "figuras/ita-2012/ita12-d29.png",
   "st": "Considere dois fios paralelos, muito longos e finos, dispostos horizontalmente conforme mostra a figura. O fio de cima pesa $0{,}080\\ \\mathrm{N/m}$, é percorrido por uma corrente $I_1=20\\ \\mathrm A$ e se encontra dependurado por dois cabos. O fio de baixo encontra-se preso e é percorrido por uma corrente $I_2=40\\ \\mathrm A$, em sentido oposto. Para qual distância $r$ indicada na figura, a tensão $T$ nos cabos será nula? ($\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{N/A^2}$)\n\n{{fig}}",
-  "gab": null
+  "gab": "$r=2{,}0\\times10^{-3}\\ \\mathrm m=2{,}0\\ \\mathrm{mm}$",
+  "res": "Correntes opostas se repelem: o fio de baixo empurra o de cima para cima. A tração nos cabos se anula quando essa força, por metro, iguala o peso por metro:\n\n$$\\frac{\\mu_0I_1I_2}{2\\pi r}=0{,}080\\ \\mathrm{N/m}$$\n\n$$r=\\frac{2\\times10^{-7}\\cdot20\\cdot40}{0{,}080}$$\n\n$$\\boxed{r=2{,}0\\times10^{-3}\\ \\mathrm m=2{,}0\\ \\mathrm{mm}}$$"
  },
  {
   "id": "ita12-d30",
@@ -580,6 +589,7 @@
   ],
   "fig": "figuras/ita-2012/ita12-d30.png",
   "st": "Considere uma espira com $N$ voltas de área $A$, imersa num campo magnético $\\vec B$ uniforme e constante, cujo sentido aponta para dentro da página. A espira está situada inicialmente no plano perpendicular ao campo e possui uma resistência $R$. Se a espira gira $180^\\circ$ em torno do eixo mostrado na figura, calcule a carga que passa pelo ponto P.\n\n{{fig}}",
-  "gab": null
+  "gab": "$q=\\dfrac{2NBA}{R}$",
+  "res": "A força eletromotriz induzida é $\\varepsilon=-\\dfrac{d\\Phi}{dt}$, com $\\Phi=NBA\\cos\\varphi$. A corrente é $i=\\varepsilon/R$, e a carga que passa por P é\n\n$$q=\\int i\\,dt=\\frac{|\\Delta\\Phi|}{R}.$$\n\nAo girar $180^\\circ$, o fluxo passa de $+NBA$ para $-NBA$: $|\\Delta\\Phi|=2NBA$. Logo\n\n$$\\boxed{q=\\frac{2NBA}{R}}$$\n\nO resultado não depende da rapidez da rotação."
  }
 ]
