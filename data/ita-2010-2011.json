@@ -444,7 +444,8 @@
   ],
   "fig": "figuras/ita-2011/ita11-d21.png",
   "st": "Uma barra homogênea, articulada no pino $O$, é mantida na posição horizontal por um fio fixado a uma distância $x$ de $O$. Como mostra a figura, o fio passa por um conjunto de três polias que também sustentam um bloco de peso $P$. Desprezando efeitos de atrito e o peso das polias, determine a força de ação do pino $O$ sobre a barra.\n\n{{fig}}",
-  "gab": null
+  "gab": "$F_O=\\dfrac{P\\,(x-y)}{4\\,(x+y)}$, vertical, para cima (se $x>y$, como na figura)",
+  "res": "**Tração no fio.** O fio preso à barra passa pela polia fixa, contorna por baixo a primeira polia móvel e sobe ao teto: tração $T$ nos dois ramos, e essa polia é sustentada por $2T$. Dela pende o segundo fio, que contorna a polia ligada ao bloco e sobe ao teto: tração $2T$ nos dois ramos, que sustentam $4T$. Assim\n\n$$4T=P\\ \\Rightarrow\\ T=\\frac P4.$$\n\n**Peso da barra.** O peso $W$ da barra não é dado, mas sai do equilíbrio de momentos em relação a O (barra de comprimento $x+y$, centro de massa no meio):\n\n$$T\\,x=W\\,\\frac{x+y}2\\ \\Rightarrow\\ W=\\frac{P\\,x}{2\\,(x+y)}.$$\n\n**Força do pino.** As forças na barra são todas verticais, logo a do pino também é. Com $F_O$ para cima:\n\n$$F_O+T=W\\ \\Rightarrow\\ F_O=\\frac{Px}{2(x+y)}-\\frac P4$$\n\n$$\\boxed{F_O=\\frac{P\\,(x-y)}{4\\,(x+y)}}$$\n\nvertical, para cima se $x>y$ (como na figura) e para baixo se $x<y$."
  },
  {
   "id": "ita11-d22",
@@ -459,7 +460,8 @@
   ],
   "fig": null,
   "st": "Um objeto de massa $m$ é projetado no ar a $45^\\circ$ do chão horizontal com uma velocidade $v$. No ápice de sua trajetória, este objeto é interceptado por um segundo objeto, de massa $M$ e velocidade $V$, que havia sido projetado verticalmente do chão. Considerando que os dois objetos \"se colam\" e desprezando qualquer tipo de resistência aos movimentos, determine a distância $d$ do ponto de queda dos objetos em relação ao ponto de lançamento do segundo objeto.",
-  "gab": null
+  "gab": "$d=\\dfrac{m v}{\\sqrt2\\,(m+M)\\,g}\\left[\\dfrac{MV}{m+M}+\\sqrt{\\left(\\dfrac{MV}{m+M}\\right)^2+\\dfrac{v^2}2}\\right]$ ($V$ = velocidade do 2º objeto no instante do choque)",
+  "res": "**No ápice.** O primeiro objeto tem velocidade horizontal $\\dfrac{v}{\\sqrt2}$ e está à altura\n\n$$H=\\frac{(v\\sin45^\\circ)^2}{2g}=\\frac{v^2}{4g}.$$\n\nO segundo objeto, lançado verticalmente, o atinge exatamente acima do seu ponto de lançamento. Tomamos $V$ como a velocidade dele (para cima) no instante do choque.\n\n**Colisão perfeitamente inelástica** (conservação da quantidade de movimento):\n\n$$u=\\frac{m\\,v}{\\sqrt2\\,(m+M)}\\ (\\text{horizontal}),\\qquad w=\\frac{MV}{m+M}\\ (\\text{vertical, para cima}).$$\n\n**Queda.** O tempo até o chão vem de $H+wt-\\dfrac{gt^2}2=0$:\n\n$$t=\\frac{w+\\sqrt{w^2+2gH}}{g}=\\frac{w+\\sqrt{w^2+v^2/2}}{g}.$$\n\nA distância ao ponto de lançamento do segundo objeto é $d=ut$:\n\n$$\\boxed{d=\\frac{m v}{\\sqrt2\\,(m+M)\\,g}\\left[\\frac{MV}{m+M}+\\sqrt{\\left(\\frac{MV}{m+M}\\right)^2+\\frac{v^2}2}\\right]}$$\n\nSe $V$ for entendida como a velocidade de lançamento do segundo objeto, basta trocar $V$ por $\\sqrt{V^2-v^2/2}$, a velocidade dele ao chegar à altura $H$."
  },
  {
   "id": "ita11-d23",
@@ -474,7 +476,8 @@
   ],
   "fig": "figuras/ita-2011/ita11-d23.png",
   "st": "Um pêndulo, composto de uma massa $M$ fixada na extremidade de um fio inextensível de comprimento $L$, é solto de uma posição horizontal. Em dado momento do movimento circular, o fio é interceptado por uma barra metálica de diâmetro desprezível, que se encontra a uma distância $x$ na vertical abaixo do ponto $O$. Em consequência, a massa $M$ passa a se movimentar num círculo de raio $L-x$, conforme mostra a figura. Determine a faixa de valores de $x$ para os quais a massa do pêndulo alcance o ponto mais alto deste novo círculo.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\dfrac{3L}5\\le x<L$",
+  "res": "Com o raio novo $r=L-x$, o ponto mais alto do novo círculo fica a uma distância\n\n$$h=x-r=2x-L$$\n\nabaixo de O, que é a altura de partida (pêndulo solto da horizontal, do repouso).\n\n**Energia:** $v^2=2g\\,(2x-L)$.\n\n**Condição para passar pelo topo com o fio esticado:** $T\\ge0$, ou seja, $\\dfrac{Mv^2}{r}\\ge Mg$:\n\n$$2g\\,(2x-L)\\ge g\\,(L-x)\\ \\Rightarrow\\ 5x\\ge3L.$$\n\nComo a barra precisa estar acima da massa no ponto mais baixo, $x<L$. Logo\n\n$$\\boxed{\\frac{3L}5\\le x<L}$$"
  },
  {
   "id": "ita11-d24",
@@ -489,7 +492,8 @@
   ],
   "fig": "figuras/ita-2011/ita11-d24.png",
   "st": "Um bloco, com distribuição homogênea de massa, tem o formato de um prisma regular cuja seção transversal é um triângulo equilátero. Tendo $0{,}5\\ \\mathrm{g/cm^3}$ de densidade, tal bloco poderá flutuar na água em qualquer das posições mostradas na figura. Qual das duas posições será a mais estável? Justifique sua resposta. Lembrar que o baricentro do triângulo encontra-se a $2/3$ da distância entre um vértice e seu lado oposto.\n\n{{fig}}",
-  "gab": null
+  "gab": "As duas posições são igualmente estáveis (mesma altura metacêntrica, $GM=\\dfrac{s}{3\\sqrt6}-\\dfrac{\\sqrt3\\,(2-\\sqrt2)}{6}s\\approx-0{,}033\\,s$); na verdade ambas são equilíbrios instáveis, e a posição estável é com uma face vertical",
+  "res": "Com densidade $0{,}5\\ \\mathrm{g/cm^3}$, metade do volume fica submersa. Seja $s$ o lado do triângulo e $h=\\dfrac{s\\sqrt3}2$ a altura. Em ambas as posições, as partes acima e abaixo da linha d'água são um triângulo semelhante de área $A/2$ e um trapézio; a razão de semelhança é $1/\\sqrt2$.\n\n**Linha d'água:** nos dois casos tem largura $w=\\dfrac{s}{\\sqrt2}$.\n\n**Distância entre o centro de gravidade G e o centro de empuxo B** (B abaixo de G):\n\n- a) vértice para cima: G a $\\tfrac h3$ da base e B a $\\tfrac{(\\sqrt2-1)h}3$; $BG=\\dfrac{(2-\\sqrt2)\\,h}{3}$.\n- b) vértice para baixo: G a $\\tfrac{2h}3$ do vértice e B a $\\tfrac23\\cdot\\tfrac{h}{\\sqrt2}$; $BG=\\dfrac{(2-\\sqrt2)\\,h}{3}$.\n\n**Raio metacêntrico** (por unidade de comprimento do prisma), igual nos dois casos:\n\n$$BM=\\frac{I}{V_{sub}}=\\frac{w^3/12}{A/2}=\\frac{s}{3\\sqrt6}\\approx0{,}136\\,s.$$\n\n**Altura metacêntrica:**\n\n$$GM=BM-BG=\\frac{s}{3\\sqrt6}-\\frac{\\sqrt3\\,(2-\\sqrt2)}{6}\\,s\\approx0{,}136\\,s-0{,}169\\,s\\approx-0{,}033\\,s.$$\n\n$$\\boxed{\\text{As duas posições têm a mesma estabilidade}}$$\n\nIsso decorre da simetria: com densidade $1/2$, a posição b) é a posição a) com os papéis de água e ar trocados. Como $GM<0$, ambas são, na verdade, equilíbrios **instáveis**. Calculando a energia potencial $Mg\\,(y_G-y_B)$ para todas as inclinações, ela é máxima nas posições a) e b) e mínima quando o prisma gira $30^\\circ$, com uma face vertical. Essa é a posição estável."
  },
  {
   "id": "ita11-d25",
@@ -503,7 +507,8 @@
   ],
   "fig": null,
   "st": "Um filme fino de sabão é sustentado verticalmente no ar por uma argola. A parte superior do filme aparece escura quando é observada por meio de luz branca refletida. Abaixo da parte escura aparecem bandas coloridas. A primeira banda tem cor vermelha ou azul? Justifique sua resposta.",
-  "gab": null
+  "gab": "Azul: a interferência construtiva da reflexão exige $2ne=\\lambda/2$, e o menor $\\lambda$ (azul) aparece na menor espessura, logo abaixo da região escura",
+  "res": "O filme escorre e fica mais fino em cima. Na reflexão ar–sabão há inversão de fase (meio comprimento de onda) e na reflexão sabão–ar não há. Por isso, onde a espessura $e\\to0$ as duas ondas refletidas se cancelam: região **escura**.\n\nDescendo, a espessura cresce. A primeira interferência construtiva para um comprimento de onda $\\lambda$ ocorre quando\n\n$$2ne=\\frac{\\lambda}2\\ \\Rightarrow\\ e=\\frac{\\lambda}{4n}.$$\n\nA espessura necessária é proporcional a $\\lambda$. Como a espessura aumenta de cima para baixo, a primeira cor reforçada é a de menor comprimento de onda:\n\n$$\\boxed{\\text{a primeira banda é azul}}$$\n\nO vermelho, com $\\lambda$ maior, aparece mais abaixo."
  },
  {
   "id": "ita11-d26",
@@ -518,7 +523,8 @@
   ],
   "fig": null,
   "st": "O tubo mais curto de um órgão típico de tubos tem um comprimento de aproximadamente $7\\ \\mathrm{cm}$. Qual é o harmônico mais alto na faixa audível, considerada como estando entre $20\\ \\mathrm{Hz}$ e $20.000\\ \\mathrm{Hz}$, de um tubo deste comprimento aberto nas duas extremidades?\n\n**Dado:** velocidade do som no ar $=340\\ \\mathrm{m/s}$.",
-  "gab": null
+  "gab": "8º harmônico ($f\\approx1{,}94\\times10^4\\ \\mathrm{Hz}$)",
+  "res": "Num tubo aberto nas duas extremidades,\n\n$$f_n=\\frac{n\\,v}{2L}=n\\cdot\\frac{340}{2\\cdot0{,}07}\\approx n\\cdot2{,}43\\times10^3\\ \\mathrm{Hz}.$$\n\nPara ficar na faixa audível:\n\n$$n\\cdot2{,}43\\times10^3\\le2{,}0\\times10^4\\ \\Rightarrow\\ n\\le8{,}2.$$\n\n$$\\boxed{n=8,\\quad f_8\\approx1{,}94\\times10^4\\ \\mathrm{Hz}}$$\n\nO 9º harmônico ($\\approx2{,}19\\times10^4\\ \\mathrm{Hz}$) já é ultrassom."
  },
  {
   "id": "ita11-d27",
@@ -533,7 +539,8 @@
   ],
   "fig": null,
   "st": "Uma bolha de gás metano com volume de $10\\ \\mathrm{cm^3}$ é formada a $30\\ \\mathrm m$ de profundidade num lago. Suponha que o metano comporta-se como um gás ideal de calor específico molar $C_V=3R$ e considere a pressão atmosférica igual a $10^5\\ \\mathrm{N/m^2}$. Supondo que a bolha não troque calor com a água ao seu redor, determine seu volume quando ela atinge a superfície.",
-  "gab": null
+  "gab": "$V\\approx28\\ \\mathrm{cm^3}$ ($=10\\cdot4^{3/4}$)",
+  "res": "Pressão a $30\\ \\mathrm m$ de profundidade (água com $\\rho=10^3\\ \\mathrm{kg/m^3}$, $g=10\\ \\mathrm{m/s^2}$):\n\n$$P_1=10^5+10^3\\cdot10\\cdot30=4\\times10^5\\ \\mathrm{N/m^2},\\qquad P_2=10^5\\ \\mathrm{N/m^2}.$$\n\nSem troca de calor, a transformação é adiabática, com\n\n$$C_P=C_V+R=4R,\\qquad\\gamma=\\frac{C_P}{C_V}=\\frac43.$$\n\nDe $P_1V_1^\\gamma=P_2V_2^\\gamma$:\n\n$$V_2=V_1\\left(\\frac{P_1}{P_2}\\right)^{1/\\gamma}=10\\cdot4^{3/4}=10\\cdot2\\sqrt2$$\n\n$$\\boxed{V_2\\approx28\\ \\mathrm{cm^3}}$$"
  },
  {
   "id": "ita11-d28",
@@ -549,7 +556,8 @@
   ],
   "fig": "figuras/ita-2011/ita11-d28.png",
   "st": "Uma corrente $I_E$ percorre uma espira circular de raio $R$ enquanto uma corrente $I_F$ percorre um fio muito longo, que tangencia a espira, estando ambos no mesmo plano, como mostra a figura. Determine a razão entre as correntes $I_E/I_F$ para que uma carga $Q$ com velocidade $v$ paralela ao fio no momento que passa pelo centro $P$ da espira não sofra aceleração nesse instante.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\dfrac{I_E}{I_F}=\\dfrac1\\pi$",
+  "res": "Para a carga não sofrer aceleração, a força magnética $Q\\,\\vec v\\times\\vec B$ deve ser nula. Os campos da espira e do fio em P são perpendiculares ao plano, logo perpendiculares a $\\vec v$; então o campo resultante em P deve ser nulo.\n\n**Espira** (corrente no sentido horário, pela figura): campo no centro **entrando** na página,\n\n$$B_E=\\frac{\\mu_0I_E}{2R}.$$\n\n**Fio** (acima de P, a uma distância $R$, corrente para a esquerda): pela regra da mão direita, campo em P **saindo** da página,\n\n$$B_F=\\frac{\\mu_0I_F}{2\\pi R}.$$\n\nOs sentidos são opostos; impondo $B_E=B_F$:\n\n$$\\boxed{\\frac{I_E}{I_F}=\\frac1\\pi}$$"
  },
  {
   "id": "ita11-d29",
@@ -563,7 +571,8 @@
   ],
   "fig": "figuras/ita-2011/ita11-d29.png",
   "st": "Um tarugo de vidro de índice de refração $n=3/2$ e seção transversal retangular é moldado na forma de uma ferradura, como ilustra a figura. Um feixe de luz incide perpendicularmente sobre a superfície plana $P$. Determine o valor mínimo da razão $R/d$ para o qual toda a luz que penetra pela superfície $P$ emerja do vidro pela superfície $Q$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\left(\\dfrac Rd\\right)_{min}=2$",
+  "res": "Um raio que entra por P a uma distância $r$ do centro da curva ($R\\le r\\le R+d$) percorre, dentro da parte curva, cordas que ficam sempre à distância $r$ do centro. Ele atinge a superfície externa (raio $R+d$) com ângulo de incidência $\\varphi$ dado por\n\n$$\\sin\\varphi=\\frac{r}{R+d}.$$\n\nEsse ângulo é o mesmo em todas as reflexões, e o raio nunca atinge a superfície interna. Para haver reflexão total em todos os raios, o pior caso é o raio mais interno, $r=R$:\n\n$$\\frac{R}{R+d}\\ge\\frac1n=\\frac23\\ \\Rightarrow\\ 3R\\ge2R+2d$$\n\n$$\\boxed{\\left(\\frac Rd\\right)_{min}=2}$$"
  },
  {
   "id": "ita11-d30",
@@ -578,6 +587,7 @@
   ],
   "fig": null,
   "st": "Obtenha uma expressão para as energias das órbitas do modelo de Bohr do átomo de Hidrogênio usando a condição de que o comprimento da circunferência de uma órbita do elétron ao redor do próton seja igual um número inteiro de comprimentos de onda de de Broglie do elétron.",
-  "gab": null
+  "gab": "$E_n=-\\dfrac{me^4}{8\\varepsilon_0^2h^2}\\cdot\\dfrac1{n^2}\\approx-\\dfrac{13{,}6}{n^2}\\ \\mathrm{eV}$",
+  "res": "**Condição de quantização:**\n\n$$2\\pi r=n\\lambda=n\\,\\frac{h}{mv}\\ \\Rightarrow\\ mvr=n\\,\\frac{h}{2\\pi}.$$\n\n**Força coulombiana como resultante centrípeta:**\n\n$$\\frac{mv^2}{r}=\\frac{e^2}{4\\pi\\varepsilon_0r^2}\\ \\Rightarrow\\ mv^2=\\frac{e^2}{4\\pi\\varepsilon_0r}.$$\n\nEliminando $v$:\n\n$$r_n=\\frac{\\varepsilon_0h^2}{\\pi me^2}\\,n^2.$$\n\n**Energia:** $E=\\dfrac12mv^2-\\dfrac{e^2}{4\\pi\\varepsilon_0r}=-\\dfrac{e^2}{8\\pi\\varepsilon_0r}$. Então\n\n$$\\boxed{E_n=-\\frac{me^4}{8\\varepsilon_0^2h^2}\\cdot\\frac1{n^2}\\approx-\\frac{13{,}6}{n^2}\\ \\mathrm{eV}}\\qquad(n=1,2,3,\\dots)$$"
  }
 ]
