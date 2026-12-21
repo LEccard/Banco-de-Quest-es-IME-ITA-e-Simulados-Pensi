@@ -446,7 +446,8 @@
   ],
   "fig": "figuras/ita-2018/ita18-d21.png",
   "st": "Uma prancha homogênea de massa $m$ é sustentada por dois roletes, interdistantes de $2\\ell$, que giram rapidamente em sentidos opostos, conforme a figura. Inicialmente o centro de massa da prancha dista $x$ da linha intermediária entre os roletes. Sendo $\\mu$ o coeficiente de atrito cinético entre os roletes e a prancha, determine a posição do centro de massa da prancha em função do tempo.\n\n{{fig}}",
-  "gab": null
+  "gab": "$x(t)=x\\cos\\left(\\sqrt{\\dfrac{\\mu g}{\\ell}}\\,t\\right)$, medido a partir da linha intermediária (MHS)",
+  "res": "Pela figura, o rolete da esquerda gira no sentido horário e o da direita no anti-horário: as superfícies de contato se movem em direção ao centro, e os atritos cinéticos sobre a prancha apontam para a linha intermediária (o da esquerda para a direita e o da direita para a esquerda).\n\nCom o centro de massa na posição $X$ (positiva para a direita a partir da linha intermediária), torques e forças verticais dão\n\n$$N_E=\\frac{mg(\\ell-X)}{2\\ell},\\qquad N_D=\\frac{mg(\\ell+X)}{2\\ell}.$$\n\nA força horizontal resultante é\n\n$$F=\\mu N_E-\\mu N_D=-\\frac{\\mu mg}{\\ell}X,$$\n\numa força restauradora elástica: a prancha executa MHS com $\\omega=\\sqrt{\\dfrac{\\mu g}{\\ell}}$. Partindo do repouso a uma distância $x$ da linha intermediária:\n\n$$\\boxed{x(t)=x\\cos\\left(\\sqrt{\\frac{\\mu g}{\\ell}}\\,t\\right)}$$\n\n(os roletes giram rápido o bastante para o atrito ser sempre cinético e com esse sentido)."
  },
  {
   "id": "ita18-d22",
@@ -460,7 +461,8 @@
   ],
   "fig": null,
   "st": "Uma esfera sólida e homogênea de volume $V$ e massa específica $\\rho$ repousa totalmente imersa na interface entre dois líquidos imiscíveis. O líquido de cima tem massa específica $\\rho_c$ e o de baixo, $\\rho_b$, tal que $\\rho_c<\\rho<\\rho_b$. Determine a fração imersa no líquido superior do volume da esfera.",
-  "gab": null
+  "gab": "$f=\\dfrac{\\rho_b-\\rho}{\\rho_b-\\rho_c}$",
+  "res": "Seja $f$ a fração do volume no líquido de cima. Em equilíbrio, o peso é igual à soma dos empuxos:\n\n$$\\rho Vg=\\rho_c fVg+\\rho_b(1-f)Vg\\quad\\Rightarrow\\quad\\boxed{f=\\frac{\\rho_b-\\rho}{\\rho_b-\\rho_c}}$$"
  },
  {
   "id": "ita18-d23",
@@ -475,7 +477,8 @@
   ],
   "fig": null,
   "st": "Dois capacitores em paralelo de igual capacitância $C$ estão ligados a uma fonte cuja diferença de potencial é $U$. A seguir, com essa fonte desligada, introduz-se um dielétrico de constante dielétrica $k$ num dos capacitores, ocupando todo o espaço entre suas placas. Calcule:\n\na) a carga livre que flui de um capacitor para outro;\n\nb) a nova diferença de potencial entre as placas dos capacitores;\n\nc) a variação da energia total dos capacitores entre as duas situações.",
-  "gab": null
+  "gab": "a) $\\Delta Q=\\dfrac{k-1}{k+1}CU$; b) $U'=\\dfrac{2U}{k+1}$; c) $\\Delta E=-\\dfrac{k-1}{k+1}CU^2$",
+  "res": "Inicialmente cada capacitor tem carga $CU$, total $2CU$. Com a fonte desligada, a carga total se conserva; com o dielétrico, um deles passa a ter capacitância $kC$, e eles continuam em paralelo.\n\n**a)** A nova tensão comum é $U'=\\dfrac{2CU}{(k+1)C}=\\dfrac{2U}{k+1}$. O capacitor sem dielétrico fica com $CU'=\\dfrac{2CU}{k+1}$; a carga que fluiu dele para o outro é\n\n$$\\boxed{\\Delta Q=CU-\\frac{2CU}{k+1}=\\frac{k-1}{k+1}CU}$$\n\n**b)** Como calculado acima:\n\n$$\\boxed{U'=\\frac{2U}{k+1}}$$\n\n**c)** Energias antes e depois:\n\n$$E_i=2\\cdot\\frac12CU^2=CU^2,\\qquad E_f=\\frac12(k+1)C\\,U'^2=\\frac{2CU^2}{k+1}$$\n\n$$\\boxed{\\Delta E=E_f-E_i=-\\frac{k-1}{k+1}CU^2}$$\n\nA energia diminui: o dielétrico é puxado para dentro do capacitor."
  },
  {
   "id": "ita18-d24",
@@ -490,7 +493,8 @@
   ],
   "fig": null,
   "st": "Seja um cometa numa órbita elíptica com as distâncias do afélio, $r_a$, e periélio, $r_p$. Com o Sol num dos focos como origem de um sistema de coordenadas polares, a equação que descreve o módulo do vetor posição $\\boldsymbol{r}$ em função do ângulo $\\theta$ medido a partir do periélio é $r(\\theta)=\\alpha/(1+\\epsilon\\cos\\theta)$, em que $\\alpha$ e $\\epsilon$ são constantes, sendo $0<\\epsilon<1$. Expresse a excentricidade $\\epsilon$, a constante $\\alpha$ e o período da órbita em função de $r_a$ e $r_p$.",
-  "gab": null
+  "gab": "$\\epsilon=\\dfrac{r_a-r_p}{r_a+r_p}$; $\\alpha=\\dfrac{2r_ar_p}{r_a+r_p}$; $T=\\pi\\sqrt{\\dfrac{(r_a+r_p)^3}{2GM_\\odot}}$ (depende também de $GM_\\odot$)",
+  "res": "No periélio ($\\theta=0$) e no afélio ($\\theta=\\pi$):\n\n$$r_p=\\frac{\\alpha}{1+\\epsilon},\\qquad r_a=\\frac{\\alpha}{1-\\epsilon}.$$\n\nDividindo e somando:\n\n$$\\boxed{\\epsilon=\\frac{r_a-r_p}{r_a+r_p}},\\qquad\\boxed{\\alpha=r_p(1+\\epsilon)=\\frac{2r_ar_p}{r_a+r_p}}$$\n\nO semieixo maior é $a=\\dfrac{r_a+r_p}{2}$ e, pela terceira lei de Kepler,\n\n$$\\boxed{T=2\\pi\\sqrt{\\frac{a^3}{GM_\\odot}}=\\pi\\sqrt{\\frac{(r_a+r_p)^3}{2GM_\\odot}}}$$\n\nSó com $r_a$ e $r_p$ o período não fica determinado: é preciso a massa do Sol (ou o período de outro corpo em órbita do Sol, como a Terra: $T=T_{Terra}\\left(\\dfrac{r_a+r_p}{2\\ \\mathrm{UA}}\\right)^{3/2}$)."
  },
  {
   "id": "ita18-d25",
@@ -505,7 +509,8 @@
   ],
   "fig": "figuras/ita-2018/ita18-d25.png",
   "st": "Na figura, os dois trens se aproximam, um com velocidade constante $v_1=108\\ \\mathrm{km/h}$ e o outro com velocidade também constante $v_2=144\\ \\mathrm{km/h}$. Considere os trens condutores perfeitos e os trilhos interdistantes de $d=2{,}0\\ \\mathrm{m}$, com resistência elétrica por unidade de comprimento igual a $0{,}10\\ \\Omega/\\mathrm{km}$. Sabendo que em $t=0$ os trens estão a 10 km de distância entre si e que o componente vertical local do campo magnético da Terra é $B=5{,}0\\times10^{-5}\\ \\mathrm{T}$, determine a corrente nos trilhos em função do tempo.\n\n{{fig}}",
-  "gab": null
+  "gab": "$I(t)=\\dfrac{35}{10\\,000-70t}\\ \\mathrm A=\\dfrac{1}{285{,}7-2t}\\ \\mathrm A$ ($t$ em s, até o encontro em $t\\approx143\\ \\mathrm s$); $I(0)=3{,}5\\ \\mathrm{mA}$",
+  "res": "Os trens (condutores perfeitos) fecham um circuito retangular com os dois trilhos entre eles. A distância entre os trens é\n\n$$L(t)=10\\,000-(30+40)t=10\\,000-70t\\quad(\\mathrm m,\\ \\mathrm s),$$\n\npois $v_1=30\\ \\mathrm{m/s}$ e $v_2=40\\ \\mathrm{m/s}$. A área diminui com taxa $d(v_1+v_2)$, então a f.e.m. induzida é\n\n$$\\varepsilon=Bd(v_1+v_2)=5{,}0\\times10^{-5}\\cdot2{,}0\\cdot70=7{,}0\\times10^{-3}\\ \\mathrm V.$$\n\nA resistência do circuito são os dois trechos de trilho de comprimento $L$, com $1{,}0\\times10^{-4}\\ \\Omega/\\mathrm m$ cada:\n\n$$R(t)=2\\cdot1{,}0\\times10^{-4}\\cdot L(t).$$\n\n$$I(t)=\\frac{\\varepsilon}{R}\\quad\\Rightarrow\\quad\\boxed{I(t)=\\frac{35}{10\\,000-70t}\\ \\mathrm A=\\frac{1}{285{,}7-2t}\\ \\mathrm A}$$\n\nválida até o encontro ($t\\approx143\\ \\mathrm s$); em $t=0$, $I=3{,}5\\ \\mathrm{mA}$."
  },
  {
   "id": "ita18-d26",
@@ -520,7 +525,8 @@
   ],
   "fig": null,
   "st": "Contando com um prisma e um contador de número de fótons por segundo, deseja-se medir a temperatura de uma estrela com base no seu espectro eletromagnético obtido por meio de um telescópio.\n\na) Projete esquematicamente esse experimento representando o prisma como um triângulo e o contador de fótons por segundo como um quadrado.\n\nb) Explique os conceitos usados em (a) para obter a temperatura da estrela.",
-  "gab": null
+  "gab": "a) telescópio → fenda/colimador → prisma → contador de fótons montado num braço giratório (varre os ângulos de saída); b) o prisma separa os comprimentos de onda (dispersão); o contador mede a distribuição espectral; pelo pico e pela lei de Wien ($\\lambda_{max}T\\approx2{,}9\\times10^{-3}\\ \\mathrm{m\\,K}$), modelando a estrela como corpo negro, obtém-se $T$",
+  "res": "**a)** Esquema: a luz da estrela, coletada pelo telescópio, passa por uma fenda e um colimador e incide no prisma (triângulo). Na saída, cada comprimento de onda sai num ângulo diferente. O contador de fótons (quadrado) fica num braço que gira em torno do prisma, de modo a varrer os ângulos de saída e registrar o número de fótons por segundo em cada direção.\n\n**b)** Conceitos:\n\n- **Dispersão:** o índice de refração do prisma depende de $\\lambda$, então cada cor é desviada de um ângulo diferente. Com a curva de calibração do prisma (ângulo $\\times\\lambda$, obtida com fontes de linhas conhecidas), cada posição do contador corresponde a um $\\lambda$.\n- **Espectro:** a contagem em função de $\\lambda$ dá a distribuição espectral da estrela.\n- **Radiação de corpo negro e lei de Wien:** modelando a estrela como corpo negro, o espectro tem um pico em $\\lambda_{max}$, com $\\lambda_{max}T\\approx2{,}9\\times10^{-3}\\ \\mathrm{m\\cdot K}$. Medindo $\\lambda_{max}$, obtém-se $T$.\n\nObservação: como se contam fótons (e não energia), o pico da distribuição de número de fótons por intervalo de $\\lambda$ fica em $\\lambda T\\approx3{,}7\\times10^{-3}\\ \\mathrm{m\\cdot K}$; basta usar a constante correspondente, ou converter a contagem em potência multiplicando por $hc/\\lambda$."
  },
  {
   "id": "ita18-d27",
@@ -535,7 +541,8 @@
   ],
   "fig": "figuras/ita-2018/ita18-d27.png",
   "st": "No circuito abaixo os medidores de corrente e de tensão elétrica possuem resistência interna. Sabendo-se que a fonte fornece a ddp $U$, o voltímetro mede 4,0 V, o amperímetro mede 1,0 A e que os valores das resistências $R_1$, $R_2$ e $R_3$ estão indicadas na figura, calcule o valor da resistência interna do voltímetro.\n\n{{fig}}",
-  "gab": null
+  "gab": "$R_V=20\\ \\Omega$",
+  "res": "O voltímetro está em paralelo com $R_2$ e $R_3$ e mede a tensão sobre eles, $4{,}0\\ \\mathrm V$. O amperímetro, em série com a fonte, mede a corrente total, $1{,}0\\ \\mathrm A$.\n\nCorrente em $R_2\\parallel R_3=5{,}0\\ \\Omega$:\n\n$$i=\\frac{4{,}0}{5{,}0}=0{,}80\\ \\mathrm A.$$\n\nO restante passa pelo voltímetro:\n\n$$i_V=1{,}0-0{,}80=0{,}20\\ \\mathrm A\\quad\\Rightarrow\\quad R_V=\\frac{4{,}0}{0{,}20}\\quad\\Rightarrow\\quad\\boxed{R_V=20\\ \\Omega}$$"
  },
  {
   "id": "ita18-d28",
@@ -550,7 +557,8 @@
   ],
   "fig": "figuras/ita-2018/ita18-d28.png",
   "st": "{{fig}}\n\nNa figura, presa a um fio de comprimento de 1,0 m, uma massa de 1,0 kg gira com uma certa velocidade angular num plano vertical sob a ação da gravidade, com eixo de rotação a $h=6{,}0\\ \\mathrm{m}$ do piso. Determine a velocidade angular mínima dessa massa para a ruptura do fio que suporta no máximo a tração de 46 N, bem como a distância ao ponto P do ponto em que, nesse caso, a massa tocará o solo.",
-  "gab": null
+  "gab": "$\\omega=6{,}0\\ \\mathrm{rad/s}$ (no ponto mais baixo); toca o solo a $6{,}0\\ \\mathrm m$ de P",
+  "res": "A tração é máxima no ponto mais baixo da trajetória ($g=10\\ \\mathrm{m/s^2}$):\n\n$$T-mg=m\\omega^2r\\quad\\Rightarrow\\quad46-10=1{,}0\\cdot\\omega^2\\cdot1{,}0\\quad\\Rightarrow\\quad\\boxed{\\omega=6{,}0\\ \\mathrm{rad/s}}$$\n\nO fio rompe nesse ponto, a $h-r=5{,}0\\ \\mathrm m$ do piso, com velocidade horizontal $v=\\omega r=6{,}0\\ \\mathrm{m/s}$. Queda:\n\n$$t=\\sqrt{\\frac{2\\cdot5{,}0}{10}}=1{,}0\\ \\mathrm s\\quad\\Rightarrow\\quad\\boxed{d=v\\,t=6{,}0\\ \\mathrm m}$$\n\ndo ponto P (que fica logo abaixo do ponto de ruptura)."
  },
  {
   "id": "ita18-d29",
@@ -564,7 +572,8 @@
   ],
   "fig": null,
   "st": "Um átomo de Hidrogênio emite um fóton de energia 2,55 eV na transição entre dois estados estacionários. A razão entre as velocidades dos elétrons nesses dois estados é 1/2. Determine a energia potencial do elétron no estado final desse átomo, sabendo que energia total no estado $n$ é $E_n=-13{,}6/n^2\\ \\mathrm{eV}$ e o raio é $r=n^2r_B$, em que $r_B$ é o raio de Bohr e $n=1,2,3\\cdots$.",
-  "gab": null
+  "gab": "$U=-6{,}8\\ \\mathrm{eV}$ (estado final $n=2$)",
+  "res": "No modelo de Bohr, $v\\propto\\dfrac1n$. Como o átomo emite, o estado inicial é o de maior $n$ (menor velocidade): $\\dfrac{v_i}{v_f}=\\dfrac12\\Rightarrow n_i=2n_f$. Energia do fóton:\n\n$$13{,}6\\left(\\frac1{n_f^2}-\\frac1{4n_f^2}\\right)=\\frac{10{,}2}{n_f^2}=2{,}55\\quad\\Rightarrow\\quad n_f=2,\\ n_i=4.$$\n\nNo estado final, $E_2=-3{,}4\\ \\mathrm{eV}$. Para órbitas coulombianas, $U=2E$ (e $K=-E$):\n\n$$\\boxed{U=-6{,}8\\ \\mathrm{eV}}$$"
  },
  {
   "id": "ita18-d30",
@@ -579,6 +588,7 @@
   ],
   "fig": "figuras/ita-2018/ita18-d30.png",
   "st": "A figura mostra um fio por onde passa uma corrente $I$ conectado a uma espira circular de raio $a$. A semicircunferência superior tem resistência igual a $2R$ e a inferior, igual a $R$. Encontre a expressão para o campo magnético no centro da espira em termos da corrente $I$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$B=\\dfrac{\\mu_0I}{12a}$, perpendicular ao plano da espira (sentido dado pela corrente na semicircunferência inferior: saindo do plano da figura)",
+  "res": "Os trechos retos estão alinhados com o centro da espira e não produzem campo lá. As semicircunferências estão em paralelo: a superior ($2R$) recebe $I/3$ e a inferior ($R$) recebe $2I/3$.\n\nCada semicircunferência com corrente $i$ produz no centro $B=\\dfrac{\\mu_0i}{4a}$. Indo da esquerda para a direita, a corrente na metade de cima circula no sentido horário e na de baixo no anti-horário: os campos são opostos.\n\n$$B=\\frac{\\mu_0}{4a}\\left(\\frac{2I}3-\\frac I3\\right)\\quad\\Rightarrow\\quad\\boxed{B=\\frac{\\mu_0I}{12a}}$$\n\nperpendicular ao plano da espira, saindo da figura (sentido do campo da semicircunferência inferior)."
  }
 ]
