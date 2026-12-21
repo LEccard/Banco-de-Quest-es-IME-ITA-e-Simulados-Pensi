@@ -442,7 +442,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d21.png",
   "st": "Considere um condutor esférico A de $20\\ \\mathrm{cm}$ de diâmetro colocado sobre um pedestal fixo e isolante. Uma esfera condutora B de $0{,}5\\ \\mathrm{mm}$ de diâmetro, do mesmo material da esfera A, é suspensa por um fio fixo e isolante. Em posição oposta à esfera A é colocada uma campainha C ligada à terra, conforme mostra a figura. O condutor A é então carregado a um potencial eletrostático $V_0$, de forma a atrair a esfera B. As duas esferas entram em contacto devido à indução eletrostática e, após a transferência de carga, a esfera B é repelida, chocando-se com a campainha C, onde a carga adquirida é escoada para a terra. Após 20 contatos com a campainha, verifica-se que o potencial da esfera A é de $10000\\ \\mathrm V$. Determine o potencial inicial da esfera A.\n\nConsidere $(1+x)^n\\cong1+nx$ se $|x|<1$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$V_0\\approx1{,}05\\times10^4\\ \\mathrm V$ ($10\\,500\\ \\mathrm V$)",
+  "res": "Raios: $R_A=10\\ \\mathrm{cm}$ e $R_B=0{,}25\\ \\mathrm{mm}$, logo $\\dfrac{R_B}{R_A}=2{,}5\\times10^{-3}$.\n\nEm cada contato, B chega descarregada (a carga anterior foi escoada pela campainha) e as duas esferas ficam no mesmo potencial. Como B está longe de A após a separação, as cargas se dividem na razão dos raios. A fica com a fração\n\n$$\\frac{R_A}{R_A+R_B}=\\left(1+\\frac{R_B}{R_A}\\right)^{-1}$$\n\nda carga e, portanto, do potencial. Após 20 contatos:\n\n$$V=V_0\\left(1+\\frac{R_B}{R_A}\\right)^{-20}\\ \\Rightarrow\\ V_0=V\\left(1+\\frac{R_B}{R_A}\\right)^{20}\\approx V\\left(1+20\\cdot2{,}5\\times10^{-3}\\right)$$\n\n$$V_0\\approx10\\,000\\cdot1{,}05$$\n\n$$\\boxed{V_0\\approx1{,}05\\times10^4\\ \\mathrm V}$$"
  },
  {
   "id": "ita08-d22",
@@ -457,7 +458,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d22.png",
   "st": "Num dos pratos de uma balança que se encontra em equilíbrio estático, uma mosca de massa $m$ está em repouso no fundo de um frasco de massa $M$. Mostrar em que condições a mosca poderá voar dentro do frasco sem que o equilíbrio seja afetado.\n\n{{fig}}",
-  "gab": null
+  "gab": "O equilíbrio não se altera se a mosca pairar ou voar com velocidade constante (aceleração vertical nula); só durante acelerações verticais a leitura muda",
+  "res": "Considere o sistema frasco + ar + mosca sobre o prato. A força do prato sobre o sistema é\n\n$$N=(M+m)\\,g+m\\,a_y,$$\n\nem que $a_y$ é a aceleração vertical da mosca (aceleração para cima positiva). O ar e o frasco estão em repouso.\n\nEnquanto a mosca voa, ela empurra o ar para baixo, e o ar transmite esse esforço ao fundo do frasco. Se a mosca **pairar** ou voar com **velocidade constante** (aceleração nula), a força que o ar exerce sobre ela é igual ao seu peso, e o mesmo esforço chega ao prato:\n\n$$\\boxed{a_y=0\\ \\Rightarrow\\ N=(M+m)\\,g}$$\n\nO equilíbrio não é afetado. Se a mosca acelerar para cima, a balança indica mais; se acelerar para baixo, menos (só durante as acelerações)."
  },
  {
   "id": "ita08-d23",
@@ -471,7 +473,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d23.png",
   "st": "A figura mostra uma bola de massa $m$ que cai com velocidade $\\vec v_1$ sobre a superfície de um suporte rígido, inclinada de um ângulo $\\theta$ em relação ao plano horizontal. Sendo $e$ o coeficiente de restituição para esse impacto, calcule o módulo da velocidade $\\vec v_2$ com que a bola é ricocheteada, em função de $v_1$, $\\theta$ e $e$. Calcule também o ângulo $\\alpha$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$v_2=v_1\\sqrt{\\sin^2\\theta+e^2\\cos^2\\theta}$; $\\alpha=\\arctan\\left(\\dfrac{e}{\\tan\\theta}\\right)$",
+  "res": "Decompomos $\\vec v_1$ (vertical) nas direções do plano inclinado:\n\n$$v_{1n}=v_1\\cos\\theta\\ (\\text{normal}),\\qquad v_{1t}=v_1\\sin\\theta\\ (\\text{tangente, ladeira abaixo}).$$\n\nSem atrito, a componente tangencial se conserva; a normal é invertida e multiplicada por $e$:\n\n$$v_{2t}=v_1\\sin\\theta,\\qquad v_{2n}=e\\,v_1\\cos\\theta.$$\n\n$$\\boxed{v_2=v_1\\sqrt{\\sin^2\\theta+e^2\\cos^2\\theta}}$$\n\nO ângulo $\\alpha$ entre $\\vec v_2$ e a superfície (lado ladeira abaixo, como na figura) é tal que\n\n$$\\tan\\alpha=\\frac{v_{2n}}{v_{2t}}=\\frac{e\\cos\\theta}{\\sin\\theta}\\ \\Rightarrow\\ \\boxed{\\alpha=\\arctan\\left(\\frac{e}{\\tan\\theta}\\right)}$$"
  },
  {
   "id": "ita08-d24",
@@ -486,7 +489,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d24.png",
   "st": "Um apreciador de música ao vivo vai a um teatro, que não dispõe de amplificação eletrônica, para assistir a um show de seu artista predileto. Sendo detalhista, ele toma todas as informações sobre as dimensões do auditório, cujo teto é plano e nivelado. Estudos comparativos em auditórios indicam preferência para aqueles em que seja de $30\\ \\mathrm{ms}$ a diferença de tempo entre o som direto e aquele que primeiro chega após uma reflexão. Portanto, ele conclui que deve se sentar a $20\\ \\mathrm m$ do artista, na posição indicada na figura. Admitindo a velocidade do som no ar de $340\\ \\mathrm{m/s}$, a que altura $h$ deve estar o teto com relação a sua cabeça?\n\n{{fig}}",
-  "gab": null
+  "gab": "$h\\approx11{,}3\\ \\mathrm m$",
+  "res": "Pela figura, a cabeça do ouvinte e a fonte estão na mesma altura, a $h$ do teto e a $20{,}0\\ \\mathrm m$ uma da outra.\n\nA diferença de caminho corresponde a $30\\ \\mathrm{ms}$:\n\n$$\\Delta s=340\\cdot0{,}030=10{,}2\\ \\mathrm m.$$\n\nPela lei da reflexão, a reflexão no teto ocorre no ponto médio, e o caminho refletido mede $2\\sqrt{10^2+h^2}$:\n\n$$2\\sqrt{100+h^2}=20+10{,}2=30{,}2\\ \\Rightarrow\\ 100+h^2=15{,}1^2=228{,}01$$\n\n$$\\boxed{h=\\sqrt{128{,}01}\\approx11{,}3\\ \\mathrm m}$$"
  },
  {
   "id": "ita08-d25",
@@ -501,7 +505,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d25.png",
   "st": "Um resistor $R_x$ é mergulhado num reservatório de óleo isolante. A fim de estudar a variação da temperatura do reservatório, o circuito de uma ponte de Wheatstone foi montado, conforme mostra a figura 1. Sabe-se que $R_x$ é um resistor de fio metálico de $10\\ \\mathrm m$ de comprimento, área da seção transversal de $0{,}1\\ \\mathrm{mm^2}$, e resistividade elétrica $\\rho_0$ de $2{,}0\\times10^{-8}\\ \\Omega\\,\\mathrm m$, a $20\\ {}^\\circ\\mathrm C$. O comportamento da resistividade $\\rho$ versus temperatura $t$ é mostrado na figura 2. Sabendo-se que o resistor $R_x$ foi variado entre os valores de $10\\ \\Omega$ e $12\\ \\Omega$ para que o circuito permanecesse em equilíbrio, determine a variação da temperatura nesse reservatório.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\Delta t=40\\ ^\\circ\\mathrm C$ (de $20$ a $60\\ ^\\circ\\mathrm C$)",
+  "res": "**Resistência a $20\\ ^\\circ\\mathrm C$:**\n\n$$R_x=\\frac{\\rho_0\\ell}{A}=\\frac{2{,}0\\times10^{-8}\\cdot10}{0{,}1\\times10^{-6}}=2{,}0\\ \\Omega.$$\n\nEsse valor não é compatível com $R_x$ entre $10$ e $12\\ \\Omega$. Entendemos que o resistor ajustado foi o reostato $R_1$, variado entre $10$ e $12\\ \\Omega$ para manter a ponte em equilíbrio.\n\n**Equilíbrio da ponte** (produtos dos braços opostos):\n\n$$R_xR_1=R_3R_2=2\\cdot12=24\\ \\Omega^2\\ \\Rightarrow\\ R_x=\\frac{24}{R_1}.$$\n\n$R_1=12\\ \\Omega$ dá $R_x=2{,}0\\ \\Omega$ ($20\\ ^\\circ\\mathrm C$); $R_1=10\\ \\Omega$ dá $R_x=2{,}4\\ \\Omega$.\n\n**Resistividade × temperatura** (pelos pontos do gráfico): de $20$ para $100\\ ^\\circ\\mathrm C$, $\\rho$ passa de $\\rho_0$ para $1{,}4\\,\\rho_0$:\n\n$$\\rho=\\rho_0\\,[1+0{,}005\\,(t-20)].$$\n\n$R_x$ aumenta 20%: $0{,}005\\,\\Delta t=0{,}2$.\n\n$$\\boxed{\\Delta t=40\\ ^\\circ\\mathrm C}$$\n\n(o óleo vai de $20$ a $60\\ ^\\circ\\mathrm C$)."
  },
  {
   "id": "ita08-d26",
@@ -516,7 +521,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d26.png",
   "st": "Um cilindro de diâmetro $D$ e altura $h$ repousa sobre um disco que gira num plano horizontal, com velocidade angular $\\omega$. Considere o coeficiente de atrito entre o disco e o cilindro $\\mu>D/h$, $L$ a distância entre o eixo do disco e o eixo do cilindro, e $g$ a aceleração da gravidade. O cilindro pode escapar do movimento circular de duas maneiras: por tombamento ou por deslizamento. Mostrar o que ocorrerá primeiro, em função das variáveis.\n\n{{fig}}",
-  "gab": null
+  "gab": "Tomba primeiro: tombamento para $\\omega^2>\\dfrac{gD}{hL}$ e deslizamento para $\\omega^2>\\dfrac{\\mu g}{L}$; como $\\mu>D/h$, o limite de tombamento é menor",
+  "res": "No referencial do disco, o cilindro sofre a força centrífuga $m\\omega^2L$, aplicada no centro de massa (altura $h/2$), equilibrada pelo atrito na base.\n\n**Deslizamento:** o atrito necessário excede o máximo quando\n\n$$m\\omega^2L>\\mu mg\\ \\Rightarrow\\ \\omega_d^2=\\frac{\\mu g}{L}.$$\n\n**Tombamento** (em torno da borda externa da base): o momento da força centrífuga supera o do peso quando\n\n$$m\\omega^2L\\cdot\\frac h2>mg\\cdot\\frac D2\\ \\Rightarrow\\ \\omega_t^2=\\frac{gD}{hL}.$$\n\nComparando,\n\n$$\\frac{\\omega_t^2}{\\omega_d^2}=\\frac{D}{\\mu h}<1,\\quad\\text{pois }\\mu>\\frac Dh.$$\n\n$$\\boxed{\\text{O cilindro tomba antes de deslizar, quando }\\omega^2>\\dfrac{gD}{hL}}$$"
  },
  {
   "id": "ita08-d27",
@@ -531,7 +537,8 @@
   ],
   "fig": null,
   "st": "Durante a realização de um teste, colocou-se 1 litro de água a $20\\ {}^\\circ\\mathrm C$ no interior de um forno de micro-ondas. Após permanecer ligado por 20 minutos, restou meio litro de água. Considere a tensão da rede de $127\\ \\mathrm V$ e de $12\\ \\mathrm A$ a corrente consumida pelo forno. Calcule o fator de rendimento do forno.\n\n**Dados:** calor de vaporização da água $L_v=540\\ \\mathrm{cal/g}$; calor específico da água $C=1\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm C$; $1$ caloria $=4{,}2$ joules.",
-  "gab": null
+  "gab": "$\\eta\\approx0{,}80$ (80%)",
+  "res": "**Energia útil** (1 litro = $1000\\ \\mathrm g$): aquecer a água de $20$ a $100\\ ^\\circ\\mathrm C$ e vaporizar $500\\ \\mathrm g$.\n\n$$Q=1000\\cdot1\\cdot80+500\\cdot540=350\\,000\\ \\mathrm{cal}=1{,}47\\times10^6\\ \\mathrm J.$$\n\n**Energia consumida** em $20\\ \\mathrm{min}=1200\\ \\mathrm s$:\n\n$$E=UIt=127\\cdot12\\cdot1200\\approx1{,}83\\times10^6\\ \\mathrm J.$$\n\n$$\\boxed{\\eta=\\frac{1{,}47\\times10^6}{1{,}83\\times10^6}\\approx0{,}80=80\\%}$$"
  },
  {
   "id": "ita08-d28",
@@ -545,7 +552,8 @@
   ],
   "fig": "figuras/ita-2008/ita08-d28.png",
   "st": "Considere o transformador da figura, onde $V_p$ é a tensão no primário, $V_s$ é a tensão no secundário, $R$ um resistor, $N_1$ e $N_2$ são o número de espiras no primário e secundário, respectivamente, e S uma chave. Quando a chave é fechada, qual deve ser a corrente $I_p$ no primário?\n\n{{fig}}",
-  "gab": null
+  "gab": "$I_p=\\dfrac{N_2^2}{N_1^2}\\,\\dfrac{V_p}{R}$",
+  "res": "Para um transformador ideal:\n\n$$V_s=\\frac{N_2}{N_1}\\,V_p,\\qquad I_s=\\frac{V_s}{R}=\\frac{N_2V_p}{N_1R}.$$\n\nConservação de potência: $V_pI_p=V_sI_s$, ou seja, $I_p=\\dfrac{N_2}{N_1}\\,I_s$:\n\n$$\\boxed{I_p=\\frac{N_2^2}{N_1^2}\\,\\frac{V_p}{R}}$$\n\n(desprezando a corrente de magnetização, que existe mesmo com a chave aberta)."
  },
  {
   "id": "ita08-d29",
@@ -559,7 +567,8 @@
   ],
   "fig": null,
   "st": "De acordo com a Lei de Stefan-Boltzmann, o equilíbrio da atmosfera terrestre é obtido pelo balanço energético entre a energia de radiação do Sol absorvida pela Terra e a reemitida pela mesma. Considere que a energia fornecida por unidade de tempo pela radiação solar é dada por $P=Ae\\sigma T^4$, em que $\\sigma=5{,}67\\times10^{-8}\\ \\mathrm{W\\,m^{-2}K^{-4}}$; $A$ é a área da superfície do corpo; $T$ a temperatura absoluta, e o parâmetro $e$ é a emissividade que representa a razão entre a taxa de radiação de uma superfície particular e a taxa de radiação de uma superfície de um corpo ideal, com a mesma área e mesma temperatura. Considere a temperatura média da Terra $\\overline T=287\\ \\mathrm K$ e, nesta situação, $e=1$. Sabendo que a emissão de gases responsáveis pelo aquecimento global reduz a emissividade, faça uma estimativa de quanto aumentará a temperatura média da Terra devido à emissão de gases responsáveis pelo aquecimento global, se a emissividade diminuir 8%.\n\nConsidere $(1-x)^{1/4}\\cong1-\\frac x4$.",
-  "gab": null
+  "gab": "$\\Delta T\\approx6\\ \\mathrm K$ ($\\approx5{,}9\\ \\mathrm K$ com a aproximação dada)",
+  "res": "A potência absorvida do Sol não muda; no equilíbrio, a potência reemitida também não:\n\n$$Ae\\sigma T^4=Ae'\\sigma T'^4\\ \\Rightarrow\\ T'=T\\left(\\frac{e}{e'}\\right)^{1/4}=\\frac{T}{(1-0{,}08)^{1/4}}.$$\n\nCom $(1-x)^{1/4}\\cong1-\\dfrac x4$:\n\n$$T'\\cong\\frac{287}{1-0{,}02}=\\frac{287}{0{,}98}\\approx292{,}9\\ \\mathrm K$$\n\n$$\\boxed{\\Delta T\\approx6\\ \\mathrm K}$$\n\n(cerca de 2% de $287\\ \\mathrm K$)."
  },
  {
   "id": "ita08-d30",
@@ -574,6 +583,7 @@
   ],
   "fig": "figuras/ita-2008/ita08-d30.png",
   "st": "Foi René Descartes em 1637 o primeiro a discutir claramente a formação do arco-íris. Ele escreveu: \"*Considerando que esse arco-íris aparece não apenas no céu, mas também no ar perto de nós, sempre que haja gotas de água iluminadas pelo sol, como podemos ver em certas fontes, eu imediatamente entendi que isso acontece devido apenas ao caminho que os raios de luz traçam nessas gotas e atingem nossos olhos. Ainda mais, sabendo que as gotas são redondas, como fora anteriormente provado e, mesmo que sejam grandes ou pequenas, a aparência do arco-íris não muda de forma nenhuma, tive a ideia de considerar uma bem grande, para que pudesse examinar melhor...*\"\n\nEle então apresentou a figura onde estão representadas as trajetórias para os arco-íris primário e secundário. Determinar o ângulo entre o raio incidente na gota, AB, e o incidente no olho do observador, DE, no caso do arco-íris primário, em termos do ângulo de incidência, e do índice de refração da água $n_a$. Considere o índice de refração do ar $n=1$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\beta=4\\arcsin\\left(\\dfrac{\\sin i}{n_a}\\right)-2i$",
+  "res": "Seja $i$ o ângulo de incidência em B e $r$ o de refração:\n\n$$\\sin i=n_a\\sin r.$$\n\nNo arco-íris primário o raio sofre:\n\n- em B, refração: desvio $i-r$;\n- em C, uma reflexão interna (o ângulo de incidência é $r$, pois o triângulo BOC é isósceles): desvio $180^\\circ-2r$;\n- em D, refração de saída: desvio $i-r$.\n\nDesvio total:\n\n$$\\delta=180^\\circ+2i-4r.$$\n\nO ângulo entre o raio incidente AB e o raio emergente DE é o suplemento do desvio:\n\n$$\\beta=180^\\circ-\\delta=4r-2i$$\n\n$$\\boxed{\\beta=4\\arcsin\\left(\\frac{\\sin i}{n_a}\\right)-2i}$$\n\n(para a água, $n_a\\approx1{,}33$, o máximo de $\\beta$ é cerca de $42^\\circ$: o raio do arco primário)."
  }
 ]
