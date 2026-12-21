@@ -447,7 +447,8 @@
   ],
   "fig": null,
   "st": "Em queda livre a partir do repouso, um ímã atravessa longitudinalmente o interior de um tubo de plástico, sem tocar-lhe as paredes, durante um intervalo de tempo $\\Delta t$. Caso este tubo fosse de metal, o tempo para essa travessia seria maior, igual ou menor que $\\Delta t$? Justifique sua resposta.",
-  "gab": null
+  "gab": "Maior que $\\Delta t$: no tubo metálico surgem correntes induzidas (de Foucault) que, pela lei de Lenz, freiam o ímã",
+  "res": "No tubo de plástico (isolante) não há correntes induzidas, e o ímã cai em queda livre.\n\nNo tubo de metal, a variação do fluxo magnético causada pelo ímã em movimento induz correntes parasitas (de Foucault) nas paredes. Pela lei de Lenz, essas correntes criam campos que se opõem à variação do fluxo, o que equivale a uma força magnética contrária ao movimento do ímã (repulsão à frente, atração atrás). A aceleração fica menor que $g$, e o ímã pode até atingir uma velocidade terminal. Além disso, a energia dissipada por efeito Joule vem da energia mecânica do ímã.\n\n$$\\boxed{\\text{O tempo de travessia é maior que }\\Delta t}$$"
  },
  {
   "id": "ita17-d22",
@@ -462,7 +463,8 @@
   ],
   "fig": null,
   "st": "Suponha que a atmosfera de Vênus seja composta dos gases $\\mathrm{CO_2}$, $\\mathrm{N_2}$, Ar, Ne e He, em equilíbrio térmico a uma temperatura $T=735\\ \\mathrm{K}$.\n\na) Determine a razão entre a velocidade quadrática média das moléculas de cada gás e a velocidade de escape nesse planeta.\n\nb) Que conclusão pode ser obtida sobre a provável concentração desses gases nessa atmosfera?\n\nObs.: Considere Vênus com o raio igual ao da Terra e a massa igual a 0,810 vezes a desta.",
-  "gab": null
+  "gab": "a) $v_{qm}/v_{esc}$: $\\mathrm{CO_2}\\approx0{,}064$; $\\mathrm{N_2}\\approx0{,}080$; Ar $\\approx0{,}067$; Ne $\\approx0{,}095$; He $\\approx0{,}21$ ($v_{esc}\\approx10{,}1\\ \\mathrm{km/s}$); b) os gases pesados (CO₂, Ar, N₂) ficam retidos; o He (e, em menor grau, o Ne) escapa ao longo do tempo e deve ter concentração muito baixa",
+  "res": "**a)** Velocidade de escape de Vênus, com $v_{esc,Terra}\\approx11{,}2\\ \\mathrm{km/s}$, mesmo raio e $0{,}810$ da massa:\n\n$$v_{esc}=\\sqrt{\\frac{2GM}{R}}=\\sqrt{0{,}810}\\cdot11{,}2\\approx10{,}1\\ \\mathrm{km/s}.$$\n\nVelocidade quadrática média a $735\\ \\mathrm K$: $v_{qm}=\\sqrt{\\dfrac{3RT}{M}}$.\n\n| gás | $M$ (g/mol) | $v_{qm}$ (m/s) | $v_{qm}/v_{esc}$ |\n|---|---|---|---|\n| CO₂ | 44 | 645 | 0,064 |\n| N₂ | 28 | 809 | 0,080 |\n| Ar | 40 | 677 | 0,067 |\n| Ne | 20 | 957 | 0,095 |\n| He | 4 | 2140 | 0,21 |\n\n**b)** Mesmo com $v_{qm}<v_{esc}$, uma fração das moléculas (a cauda da distribuição de Maxwell) supera a velocidade de escape. Na prática, um gás é retido por bilhões de anos se $v_{qm}\\lesssim v_{esc}/6\\approx0{,}17\\,v_{esc}$. O hélio ultrapassa esse limite e escapa continuamente; o neônio fica perto. Logo, a atmosfera deve ser rica nos gases pesados (CO₂ predominante, seguido de N₂ e Ar) e muito pobre em He e Ne."
  },
  {
   "id": "ita17-d23",
@@ -477,7 +479,8 @@
   ],
   "fig": null,
   "st": "De uma planície horizontal, duas partículas são lançadas de posições opostas perfazendo trajetórias num mesmo plano vertical e se chocando elasticamente no ponto de sua altitude máxima, a mesma para ambas. A primeira partícula é lançada a $30^\\circ$ e aterriza a $90^\\circ$, também em relação ao solo, a uma distância $L$ de seu lançamento. A segunda é lançada a $60^\\circ$ em relação ao solo. Desprezando a resistência do ar, determine:\n\na) a relação entre as massas das partículas,\n\nb) a distância entre os pontos de lançamento e\n\nc) a distância horizontal percorrida pela segunda partícula.",
-  "gab": null
+  "gab": "a) $\\dfrac{m_1}{m_2}=\\dfrac53$; b) $\\dfrac{4L}{3}$; c) $\\dfrac{5L}{3}$ percorridos na horizontal (L/3 até o choque e 4L/3 depois), aterrissando a $L$ do seu ponto de lançamento, do lado oposto ao da partícula 1",
+  "res": "Como a altura máxima é a mesma, as componentes verticais iniciais são iguais: $v_1\\sin30^\\circ=v_2\\sin60^\\circ=w$. As componentes horizontais são $u_1=\\sqrt3\\,w$ e $u_2=\\dfrac{w}{\\sqrt3}$, opostas. Ambas chegam ao topo em $t=w/g$, e o choque elástico é horizontal.\n\n**a)** A partícula 1 aterriza a $90^\\circ$: após o choque sua velocidade horizontal é nula. No choque elástico unidimensional:\n\n$$u_1'=\\frac{(m_1-m_2)u_1-2m_2u_2}{m_1+m_2}=0\\quad\\Rightarrow\\quad(m_1-m_2)\\sqrt3\\,w=\\frac{2m_2w}{\\sqrt3}\\quad\\Rightarrow\\quad\\boxed{\\frac{m_1}{m_2}=\\frac53}$$\n\n**b)** A partícula 1 cai na vertical do ponto de choque, então $L=u_1\\dfrac wg=\\dfrac{\\sqrt3\\,w^2}{g}$. A partícula 2 percorreu até o choque $u_2\\dfrac wg=\\dfrac{w^2}{\\sqrt3g}=\\dfrac L3$. A distância entre os lançamentos é\n\n$$\\boxed{L+\\frac L3=\\frac{4L}{3}}$$\n\n**c)** Após o choque (com $m_1=5$, $m_2=3$), a partícula 2 volta com\n\n$$m_1u_1-m_2u_2=m_2u_2'\\quad\\Rightarrow\\quad5\\sqrt3\\,w-3\\frac{w}{\\sqrt3}=3u_2'\\quad\\Rightarrow\\quad u_2'=\\frac{4w}{\\sqrt3},$$\n\nno sentido do movimento original da partícula 1. Na descida (tempo $w/g$), anda $\\dfrac{4w^2}{\\sqrt3g}=\\dfrac{4L}{3}$. A distância horizontal percorrida pela segunda partícula é\n\n$$\\boxed{\\frac L3+\\frac{4L}3=\\frac{5L}{3}}$$\n\ne ela aterriza a $L$ do seu ponto de lançamento, do lado oposto ao da partícula 1."
  },
  {
   "id": "ita17-d24",
@@ -492,7 +495,8 @@
   ],
   "fig": null,
   "st": "Duas cordas de mesmo comprimento, de densidades lineares $\\mu_1$ e $\\mu_2$, tendo a primeira o dobro da massa da outra, são interconectadas formando uma corda única afixada em anteparos interdistantes de $\\ell$. Dois pulsos propagam-se ao mesmo tempo em sentidos opostos nessa corda. Determine o instante e a posição em que os pulsos se encontram sabendo que a corda está submetida a uma tensão $T$.",
-  "gab": null
+  "gab": "$t=\\dfrac{(2+\\sqrt2)\\,\\ell}{8}\\sqrt{\\dfrac{\\mu_1}{T}}$, a $x=\\dfrac{(2+\\sqrt2)\\,\\ell}{8}\\approx0{,}43\\,\\ell$ do anteparo da corda 1 (mais densa)",
+  "res": "As cordas têm comprimento $\\ell/2$ cada e $\\mu_1=2\\mu_2$. As velocidades são $v_1=\\sqrt{T/\\mu_1}$ e $v_2=\\sqrt{T/\\mu_2}=\\sqrt2\\,v_1$. Admitimos que os pulsos partem dos anteparos (pulso 1 na corda 1, pulso 2 na corda 2).\n\nO pulso 2 chega à junção em $t_1=\\dfrac{\\ell}{2v_2}=\\dfrac{\\ell}{2\\sqrt2\\,v_1}$. Nesse instante, o pulso 1 está a $v_1t_1=\\dfrac{\\ell}{2\\sqrt2}$ do seu anteparo. Daí em diante, os dois estão na corda 1, aproximando-se com $2v_1$:\n\n$$t_2=\\frac{\\frac\\ell2-\\frac{\\ell}{2\\sqrt2}}{2v_1}.$$\n\n$$t=t_1+t_2=\\frac{\\ell}{v_1}\\left(\\frac{1}{2\\sqrt2}+\\frac{\\sqrt2-1}{4\\sqrt2}\\right)\\quad\\Rightarrow\\quad\\boxed{t=\\frac{(2+\\sqrt2)\\,\\ell}{8}\\sqrt{\\frac{\\mu_1}{T}}}$$\n\nA posição de encontro, medida a partir do anteparo da corda 1, é $x=v_1t$:\n\n$$\\boxed{x=\\frac{(2+\\sqrt2)\\,\\ell}{8}\\approx0{,}43\\,\\ell}$$\n\n(dentro da corda mais densa)."
  },
  {
   "id": "ita17-d25",
@@ -507,7 +511,8 @@
   ],
   "fig": "figuras/ita-2017/ita17-d25.png",
   "st": "Dispondo de até 5 resistências $R$, monte um circuito no interior da caixa da figura, tal que\n\na) com uma bateria de tensão $V$ entre os terminais AB, um voltímetro entre os terminais CD mede uma diferença de potencial $V/2$, e\n\nb) com essa bateria entre os terminais CD, um amperímetro entre os terminais AB mede uma corrente igual a $V/3R$.\n\n{{fig}}",
-  "gab": null
+  "gab": "Rede em T com 3 resistores $R$: um entre B e um nó X, outro entre X e C, e o terceiro entre X e o fio que liga A a D",
+  "res": "Uma solução é uma rede em \"T\" com três resistores $R$:\n\n- $R$ entre o terminal B e um nó interno X;\n- $R$ entre X e o terminal C;\n- $R$ entre X e um fio que liga diretamente A a D.\n\n**a)** Bateria em AB e voltímetro ideal em CD (sem corrente no ramo XC): os resistores BX e XA formam um divisor de tensão, e o voltímetro lê a tensão em XA:\n\n$$V_{CD}=V\\frac{R}{R+R}=\\frac V2.$$\n\n**b)** Bateria em CD e amperímetro ideal em AB (curto entre A e B): do nó X, os resistores XB e XA ficam em paralelo ($R/2$), em série com XC. A corrente total é $\\dfrac{V}{R+R/2}=\\dfrac{2V}{3R}$, e metade passa por XB e pelo amperímetro:\n\n$$I_{AB}=\\frac12\\cdot\\frac{2V}{3R}=\\frac{V}{3R}.$$\n\nAmbas as condições são satisfeitas com apenas 3 das 5 resistências disponíveis."
  },
  {
   "id": "ita17-d26",
@@ -523,7 +528,8 @@
   ],
   "fig": "figuras/ita-2017/ita17-d26.png",
   "st": "Mediante um fio inextensível e de peso desprezível, a polia da figura suporta à esquerda uma massa de 60 kg, e à direita, uma massa de 55 kg tendo em cima outra de 5 kg, de formato anelar, estando este conjunto a 1 m acima da massa da esquerda. Num dado instante, por um dispositivo interno, a massa de 5 kg é lançada para cima com velocidade $v=10\\ \\mathrm{m/s}$, após o que, cai e se choca inelasticamente com a de 55 kg. Determine a altura entre a posição do centro de massa de todo o sistema antes do lançamento e a deste centro logo após o choque.\n\n{{fig}}",
-  "gab": null
+  "gab": "Zero: logo após o choque, todo o sistema volta ao repouso na configuração inicial",
+  "res": "Antes do lançamento, $60\\ \\mathrm{kg}$ de cada lado: o sistema está em equilíbrio e em repouso. Use $g=10\\ \\mathrm{m/s^2}$.\n\n**Lançamento.** O dispositivo dá ao anel um impulso de $5\\cdot10=50\\ \\mathrm{N\\,s}$ para cima e ao bloco de $55\\ \\mathrm{kg}$ um impulso igual para baixo, que o fio transmite também à massa de $60\\ \\mathrm{kg}$. Os blocos passam a ter $V_0=\\dfrac{50}{115}\\ \\mathrm{m/s}$ (lado direito descendo).\n\n**Até o choque.** Com $55\\ \\mathrm{kg}$ contra $60\\ \\mathrm{kg}$, os blocos têm aceleração $a=\\dfrac{5g}{115}=\\dfrac{50}{115}\\ \\mathrm{m/s^2}$, que freia o lado direito. Posições (para cima positivo, em relação à posição inicial):\n\n$$y_{anel}=10t-5t^2,\\qquad y_{bloco}=-\\frac{50}{115}t+\\frac{25}{115}t^2.$$\n\nO choque ocorre quando $y_{anel}=y_{bloco}$:\n\n$$t\\left(\\frac{1200}{115}-\\frac{600}{115}t\\right)=0\\quad\\Rightarrow\\quad t=2{,}0\\ \\mathrm s,$$\n\ne nesse instante $y_{bloco}=0$: os blocos voltaram exatamente às posições iniciais, com o bloco direito subindo a $\\dfrac{50}{115}\\ \\mathrm{m/s}$, e o anel descendo a $10\\ \\mathrm{m/s}$.\n\n**Choque inelástico.** Tomando como positivo o sentido em que o lado direito desce, a \"quantidade de movimento\" ao longo do fio é\n\n$$5\\cdot10-55\\cdot\\frac{50}{115}-60\\cdot\\frac{50}{115}=50-50=0.$$\n\nLogo, após o choque, tudo fica em repouso, com todas as massas nas posições iniciais. A diferença de altura entre os centros de massa é\n\n$$\\boxed{\\Delta h=0}$$\n\n(a distância de $1\\ \\mathrm m$ entre os blocos não interfere.)"
  },
  {
   "id": "ita17-d27",
@@ -538,7 +544,8 @@
   ],
   "fig": "figuras/ita-2017/ita17-d27.png",
   "st": "Em equilíbrio, o tubo emborcado da figura contém mercúrio e ar aprisionado. Com a pressão atmosférica de 760 mm de Hg a uma temperatura de $27\\ {}^\\circ\\mathrm{C}$, a altura da coluna de mercúrio é de 750 mm. Se a pressão atmosférica cai a 740 mm de Hg a uma temperatura de $2\\ {}^\\circ\\mathrm{C}$, a coluna de mercúrio é de 735 mm. Determine o comprimento $\\ell$ aparente do tubo.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\ell=768\\ \\mathrm{mm}$",
+  "res": "Seja $\\ell$ o comprimento do tubo acima do nível do mercúrio na cuba. O ar aprisionado ocupa $\\ell-h$ e tem pressão $P_{atm}-h$ (em mmHg).\n\n- Situação 1: $P_1=760-750=10\\ \\mathrm{mmHg}$, $L_1=\\ell-750$, $T_1=300\\ \\mathrm K$.\n- Situação 2: $P_2=740-735=5\\ \\mathrm{mmHg}$, $L_2=\\ell-735$, $T_2=275\\ \\mathrm K$.\n\nPela lei dos gases ($PV/T$ constante, com seção constante):\n\n$$\\frac{10(\\ell-750)}{300}=\\frac{5(\\ell-735)}{275}\\quad\\Rightarrow\\quad55\\ell-41\\,250=30\\ell-22\\,050\\quad\\Rightarrow\\quad\\boxed{\\ell=768\\ \\mathrm{mm}}$$"
  },
  {
   "id": "ita17-d28",
@@ -554,7 +561,8 @@
   ],
   "fig": null,
   "st": "Deseja-se aquecer uma sala usando uma máquina térmica de potência $P$ operando conforme o ciclo de Carnot, tendo como fonte de calor o ambiente externo à temperatura $T_1$. A troca de calor através das paredes se dá a uma taxa $\\kappa(T_2-T_1)$, em que $T_2$ é a temperatura da sala num dado instante e $\\kappa$, uma constante com unidade em J/s.K. Pedem-se:\n\na) A temperatura final de equilíbrio da sala.\n\nb) A nova temperatura de equilíbrio caso se troque a máquina térmica por um resistor dissipando a mesma potência $P$.\n\nc) Entre tais equipamentos, indique qual o mais adequado em termos de consumo de energia. Justifique.",
-  "gab": null
+  "gab": "a) $T_2=T_1+\\dfrac{P+\\sqrt{P^2+4\\kappa PT_1}}{2\\kappa}$; b) $T_2'=T_1+\\dfrac P\\kappa$; c) a bomba de calor (Carnot): atinge temperatura maior com a mesma potência, ou a mesma temperatura com menos energia",
+  "res": "**a)** A máquina de Carnot funciona como bomba de calor: com potência $P$, entrega à sala $\\dot Q=P\\,\\dfrac{T_2}{T_2-T_1}$. No equilíbrio, isso iguala a perda pelas paredes:\n\n$$P\\frac{T_2}{T_2-T_1}=\\kappa(T_2-T_1).$$\n\nCom $x=T_2-T_1$: $\\kappa x^2-Px-PT_1=0$, cuja raiz positiva dá\n\n$$\\boxed{T_2=T_1+\\frac{P+\\sqrt{P^2+4\\kappa PT_1}}{2\\kappa}}$$\n\n**b)** O resistor entrega exatamente $P$:\n\n$$P=\\kappa(T_2'-T_1)\\quad\\Rightarrow\\quad\\boxed{T_2'=T_1+\\frac P\\kappa}$$\n\n**c)** No item a, $\\kappa x^2=P(T_1+x)>Px$, logo $x>P/\\kappa$: com a mesma potência, a bomba de calor aquece mais a sala. Para manter uma dada temperatura, ela consome menos energia, pois retira calor do ambiente externo e entrega à sala mais energia do que consome ($\\mathrm{COP}=T_2/(T_2-T_1)>1$). A máquina térmica (bomba de calor) é a mais adequada."
  },
  {
   "id": "ita17-d29",
@@ -569,7 +577,8 @@
   ],
   "fig": null,
   "st": "Num ponto de coordenadas (0,0,0) atua na direção $x$ um campo de indução magnética com $2\\times10^{-5}\\ \\mathrm{T}$ de intensidade. No espaço em torno deste ponto coloca-se um fio retilíneo, onde flui uma corrente de 5 A, acarretando nesse ponto um campo de indução magnética resultante de $2\\sqrt{3}\\times10^{-5}\\ \\mathrm{T}$ na direção $y$. Determine o lugar geométrico dos pontos de intersecção do fio com o plano $xy$.",
-  "gab": null
+  "gab": "A reta $y=x/\\sqrt3$ do plano $xy$, exceto os pontos a menos de $2{,}5\\ \\mathrm{cm}$ da origem (se o fio for perpendicular ao plano $xy$, só os pontos $\\pm(2{,}17;\\ 1{,}25)\\ \\mathrm{cm}$)",
+  "res": "O campo do fio na origem deve ser\n\n$$\\vec B_f=\\vec B-\\vec B_0=(-2\\times10^{-5},\\ 2\\sqrt3\\times10^{-5},\\ 0)\\ \\mathrm T,\\qquad|\\vec B_f|=4\\times10^{-5}\\ \\mathrm T.$$\n\nA distância da origem ao fio é\n\n$$r=\\frac{\\mu_0I}{2\\pi B_f}=\\frac{2\\times10^{-7}\\cdot5}{4\\times10^{-5}}=2{,}5\\times10^{-2}\\ \\mathrm m.$$\n\nO campo de um fio é perpendicular ao fio e à reta que liga o fio ao ponto. Então o fio e essa perpendicular estão no plano que passa pela origem e é perpendicular a $\\vec B_f$, ou seja, o plano $-x+\\sqrt3y=0$. Esse plano corta o plano $xy$ na reta $y=x/\\sqrt3$. Um fio contido nesse plano, a $2{,}5\\ \\mathrm{cm}$ da origem, corta o plano $xy$ num ponto dessa reta a distância $\\ge2{,}5\\ \\mathrm{cm}$ da origem (o sentido da corrente pode ser escolhido para dar o sentido certo de $\\vec B_f$). O lugar geométrico é\n\n$$\\boxed{\\text{a reta }y=\\frac{x}{\\sqrt3}\\text{ do plano }xy,\\text{ excluídos os pontos a menos de }2{,}5\\ \\mathrm{cm}\\text{ da origem}}$$\n\nSe o fio for perpendicular ao plano $xy$ (caso mais comum), ele fura o plano a exatamente $2{,}5\\ \\mathrm{cm}$ da origem sobre essa reta: em $(-2{,}17;\\ -1{,}25)\\ \\mathrm{cm}$ para corrente no sentido $+z$, ou em $(2{,}17;\\ 1{,}25)\\ \\mathrm{cm}$ para corrente no sentido $-z$."
  },
  {
   "id": "ita17-d30",
@@ -584,6 +593,7 @@
   ],
   "fig": "figuras/ita-2017/ita17-d30.png",
   "st": "A figura mostra uma lente semiesférica no ar de raio $R=\\sqrt{3}/2\\ \\mathrm{m}$ com índice de refração $n=\\sqrt{3}$. Um feixe de luz paralelo incide na superfície plana, formando um ângulo de $60^\\circ$ em relação a $x$.\n\na) Indique se há raio refratado saindo da lente paralelamente aos incidentes.\n\nb) Se houver, ele incide a que distância do centro da lente?\n\nc) Para quais ângulos $\\theta$ será iluminado o anteparo esférico de raio $2R$ de mesmo centro da lente?\n\n{{fig}}",
-  "gab": null
+  "gab": "a) sim; b) entra na face plana a $0{,}5\\ \\mathrm m$ do centro (abaixo dele) e sai pelo ponto $(R,0)$ da face curva; c) $\\arcsin\\dfrac1{\\sqrt3}-30^\\circ\\le\\theta\\le90^\\circ-\\arcsin\\dfrac1{\\sqrt3}$, ou seja, $5{,}3^\\circ\\lesssim\\theta\\lesssim54{,}7^\\circ$",
+  "res": "Na face plana, o ângulo de incidência é $60^\\circ$ (em relação à normal, o eixo $x$):\n\n$$\\sin60^\\circ=\\sqrt3\\sin r\\quad\\Rightarrow\\quad r=30^\\circ.$$\n\nDentro da lente, todos os raios seguem a $30^\\circ$ do eixo $x$, subindo.\n\n**a)** Para sair paralelo ao incidente, o raio deve passar de $30^\\circ$ para $60^\\circ$ na face curva. Num ponto de saída de ângulo polar $\\varphi$ (normal radial), isso exige $\\sqrt3\\sin(30^\\circ-\\varphi)=\\sin(60^\\circ-\\varphi)$, que se reduz a $\\sin\\varphi=0$: $\\varphi=0$. **Sim**, há um raio: o que sai pelo ponto $(R,0)$, onde incide a $30^\\circ$ da normal e sai a $60^\\circ$.\n\n**b)** Esse raio vem do ponto $(0,y_0)$ da face plana, com $y_0=-R\\tan30^\\circ$:\n\n$$\\boxed{|y_0|=\\frac{\\sqrt3}{2}\\cdot\\frac1{\\sqrt3}=0{,}5\\ \\mathrm m}$$\n\nabaixo do centro.\n\n**c)** Um raio que entra em $(0,y_0)$ passa a uma distância $|y_0|\\cos30^\\circ$ do centro, e seu ângulo de incidência na face curva satisfaz $\\sin i=\\dfrac{|y_0|\\cos30^\\circ}{R}$. O ângulo crítico é $\\sin c=\\dfrac1{\\sqrt3}$ ($c\\approx35{,}3^\\circ$), então só saem os raios com $|y_0|\\le\\dfrac{2R}{3}$; os demais sofrem reflexão total.\n\nOs extremos do feixe que sai são os raios rasantes (incidência igual a $c$), que saem tangentes à lente. Um raio tangente à esfera de raio $R$ atinge o anteparo de raio $2R$ num ponto $60^\\circ$ adiante do ponto de saída.\n\n- Raio com $y_0=-\\dfrac{2R}{3}$: sai em $\\varphi=30^\\circ-c$ e atinge o anteparo em $\\theta=90^\\circ-c\\approx54{,}7^\\circ$.\n- Raio com $y_0=+\\dfrac{2R}{3}$: sai em $\\varphi=30^\\circ+c$ e atinge o anteparo em $\\theta=c-30^\\circ\\approx5{,}3^\\circ$.\n\n$$\\boxed{\\arcsin\\frac1{\\sqrt3}-30^\\circ\\le\\theta\\le90^\\circ-\\arcsin\\frac1{\\sqrt3}\\quad(5{,}3^\\circ\\lesssim\\theta\\lesssim54{,}7^\\circ)}$$\n\n(desprezando a luz que sai após reflexões internas.)"
  }
 ]
