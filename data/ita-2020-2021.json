@@ -337,7 +337,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d01.png",
   "st": "{{fig}}\n\nDois aviões de combate, A e B, viajam a uma mesma altitude com velocidades constantes $\\vec{v}_A=(100\\ \\mathrm{m/s})\\hat{\\imath}$ e $\\vec{v}_B=(200\\ \\mathrm{m/s})\\hat{\\jmath}$, respectivamente. A figura ilustra as posições dos aviões no instante $t=0\\ \\mathrm{s}$, que estão separadas por uma distância $D=100\\ \\mathrm{m}$. Devido ao funcionamento de sua turbina, o avião A emite um som de frequência característica de 1000 Hz. A velocidade do som na região onde se encontram os aviões é de 300 m/s. Com base nessas informações, calcule:\n\na) a distância mínima entre os dois aviões ao longo do movimento;\n\nb) a frequência percebida no instante $t=0\\ \\mathrm{s}$, pelo piloto do avião B, devido ao som da turbina do avião A.",
-  "gab": null
+  "gab": "a) $20\\sqrt5\\approx45\\ \\mathrm m$ (em $t=0{,}4\\ \\mathrm s$); b) $f=1125+500\\sqrt2\\approx1{,}83\\times10^3\\ \\mathrm{Hz}$",
+  "res": "Com a origem em B no instante $t=0$: A está em $(100t,\\ 100)$ e B em $(0,\\ 200t)$ (em metros).\n\n**a)** A posição de A em relação a B é $\\vec r=(100t,\\ 100-200t)$:\n\n$$r^2=10^4t^2+(100-200t)^2,\\qquad\\frac{d(r^2)}{dt}=2\\cdot10^4t-400(100-200t)=0\\quad\\Rightarrow\\quad t=0{,}4\\ \\mathrm s.$$\n\nNesse instante, $\\vec r=(40,\\ 20)\\ \\mathrm m$:\n\n$$\\boxed{d_{min}=20\\sqrt5\\approx45\\ \\mathrm m}$$\n\n**b)** O som que B ouve em $t=0$ foi emitido antes, em $t_e<0$, com A em $(100t_e,\\ 100)$. A distância percorrida pelo som é $300|t_e|$:\n\n$$(100t_e)^2+100^2=(300t_e)^2\\quad\\Rightarrow\\quad t_e=-\\frac{1}{2\\sqrt2}\\ \\mathrm s,$$\n\ncom A em $(-25\\sqrt2,\\ 100)$. A direção de A para B é $\\hat u=\\left(\\tfrac13,\\ -\\tfrac{2\\sqrt2}{3}\\right)$. As componentes das velocidades nessa direção são: fonte aproximando-se com $v_A\\cdot\\tfrac13=\\tfrac{100}{3}\\ \\mathrm{m/s}$; observador aproximando-se com $v_B\\cdot\\tfrac{2\\sqrt2}{3}=\\tfrac{400\\sqrt2}{3}\\ \\mathrm{m/s}$. Pelo efeito Doppler:\n\n$$f=1000\\cdot\\frac{300+\\frac{400\\sqrt2}{3}}{300-\\frac{100}{3}}=1000\\cdot\\frac{9+4\\sqrt2}{8}\\quad\\Rightarrow\\quad\\boxed{f=1125+500\\sqrt2\\approx1{,}83\\times10^3\\ \\mathrm{Hz}}$$\n\n(Desprezando o atraso do som e usando as posições em $t=0$, a fonte se move perpendicularmente à linha e só o observador conta: $f=1000\\cdot\\frac{500}{300}\\approx1{,}67\\times10^3\\ \\mathrm{Hz}$.)"
  },
  {
   "id": "ita21-d02",
@@ -353,7 +354,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d02.png",
   "st": "{{fig}}\n\nUma pequena esfera de massa $m$ e carga $+q$ está conectada por um fio inextensível preso num ponto O e se move num círculo de raio $r$ sobre um plano liso de inclinação $\\alpha$ com a horizontal. Na região existe um campo magnético $\\vec{B}$ uniforme e constante, perpendicular ao plano inclinado como ilustra a figura. Se a esfera possui uma velocidade $\\vec{v}$ no ponto mais alto da trajetória, determine a tração no fio quando a esfera passa pelas posições D e E indicadas na figura. Considere o sentido de $\\vec{v}$ indicado na figura.",
-  "gab": null
+  "gab": "$T_D=\\dfrac{mv^2}{r}+2mg\\sin\\alpha+qB\\sqrt{v^2+2gr\\sin\\alpha}$; $T_E=\\dfrac{mv^2}{r}+5mg\\sin\\alpha+qB\\sqrt{v^2+4gr\\sin\\alpha}$",
+  "res": "Pela figura, D está na reta horizontal do plano que passa por O (mesma altura de O) e E é o ponto mais baixo da trajetória. A força magnética não realiza trabalho, então, pela conservação da energia (descidas de $r\\sin\\alpha$ e $2r\\sin\\alpha$):\n\n$$v_D^2=v^2+2gr\\sin\\alpha,\\qquad v_E^2=v^2+4gr\\sin\\alpha.$$\n\nCom $\\vec B$ saindo do plano e a esfera girando no sentido indicado (do ponto mais alto para D), a força $q\\vec v\\times\\vec B$ aponta radialmente **para fora** do centro, com módulo $qvB$.\n\n**Em D**, a componente do peso ao longo do plano ($mg\\sin\\alpha$, rampa abaixo) é perpendicular ao raio:\n\n$$T_D-qv_DB=\\frac{mv_D^2}{r}\\quad\\Rightarrow\\quad\\boxed{T_D=\\frac{mv^2}{r}+2mg\\sin\\alpha+qB\\sqrt{v^2+2gr\\sin\\alpha}}$$\n\n**Em E**, a componente $mg\\sin\\alpha$ aponta para fora do centro:\n\n$$T_E-mg\\sin\\alpha-qv_EB=\\frac{mv_E^2}{r}\\quad\\Rightarrow\\quad\\boxed{T_E=\\frac{mv^2}{r}+5mg\\sin\\alpha+qB\\sqrt{v^2+4gr\\sin\\alpha}}$$"
  },
  {
   "id": "ita21-d03",
@@ -368,7 +370,8 @@
   ],
   "fig": null,
   "st": "Considere dois corpos celestes esféricos e uniformes, de raios $R_1$ e $R_2$, massas $m_1$ e $m_2$, respectivamente, cujos centros encontram-se inicialmente em repouso, a uma distância $r_0$. Devido à interação gravitacional mútua, os corpos iniciam um movimento de aproximação, que dura até o choque entre eles. Determine as velocidades finais dos corpos na iminência da colisão em função de $G$, $r_0$, seus raios e suas massas.",
-  "gab": null
+  "gab": "$v_1=m_2\\sqrt{\\dfrac{2G}{m_1+m_2}\\left(\\dfrac1{R_1+R_2}-\\dfrac1{r_0}\\right)}$, $v_2=m_1\\sqrt{\\dfrac{2G}{m_1+m_2}\\left(\\dfrac1{R_1+R_2}-\\dfrac1{r_0}\\right)}$, um em direção ao outro",
+  "res": "O sistema é isolado e parte do repouso: a quantidade de movimento total é nula, $m_1v_1=m_2v_2$. A colisão ocorre quando a distância entre os centros é $R_1+R_2$. Pela conservação da energia:\n\n$$\\frac12m_1v_1^2+\\frac12m_2v_2^2=Gm_1m_2\\left(\\frac1{R_1+R_2}-\\frac1{r_0}\\right).$$\n\nSubstituindo $v_2=\\dfrac{m_1}{m_2}v_1$:\n\n$$\\frac12m_1v_1^2\\,\\frac{m_1+m_2}{m_2}=Gm_1m_2\\left(\\frac1{R_1+R_2}-\\frac1{r_0}\\right)$$\n\n$$\\boxed{v_1=m_2\\sqrt{\\frac{2G}{m_1+m_2}\\left(\\frac1{R_1+R_2}-\\frac1{r_0}\\right)},\\qquad v_2=m_1\\sqrt{\\frac{2G}{m_1+m_2}\\left(\\frac1{R_1+R_2}-\\frac1{r_0}\\right)}}$$\n\ncom sentidos opostos (um em direção ao outro)."
  },
  {
   "id": "ita21-d04",
@@ -383,7 +386,8 @@
   ],
   "fig": null,
   "st": "Um maratonista de 80 kg corre meia hora, em local protegido do Sol, mantendo velocidade constante de 20 km/h. O trabalho exigido pelo exercício, por unidade de massa e distância, é de 0,60 kcal/(kg.km). Desconsiderando o efeito de ganho ou perda de calor por radiação de corpo negro, faça o que se pede, levando em conta que 1,0 cal = 4,2 J.\n\na) Calcule o trabalho total dispendido, em kJ, no exercício.\n\nb) Define-se a eficiência do exercício como a razão entre o trabalho realizado e o custo metabólico total do exercício, que é a energia total consumida pelo organismo. Considerando que a eficiência da corrida descrita é de 60%, calcule o volume de água que precisa ser evaporado para manter constante a temperatura do corpo do atleta.",
-  "gab": null
+  "gab": "a) $W\\approx2{,}0\\times10^3\\ \\mathrm{kJ}$ ($2016\\ \\mathrm{kJ}$); b) $\\approx0{,}6\\ \\mathrm L$ de água (com $L_v\\approx2{,}26\\times10^6\\ \\mathrm{J/kg}$)",
+  "res": "**a)** Em meia hora a $20\\ \\mathrm{km/h}$, o atleta corre $10\\ \\mathrm{km}$:\n\n$$W=0{,}60\\cdot80\\cdot10=480\\ \\mathrm{kcal}=480\\cdot4{,}2\\ \\mathrm{kJ}\\quad\\Rightarrow\\quad\\boxed{W\\approx2{,}0\\times10^3\\ \\mathrm{kJ}}$$\n\n**b)** Com eficiência de 60%, o custo metabólico é $\\dfrac{2016}{0{,}60}=3360\\ \\mathrm{kJ}$, e o calor que precisa ser eliminado é\n\n$$Q=3360-2016=1344\\ \\mathrm{kJ}.$$\n\nO enunciado não dá o calor latente de vaporização da água; usando $L_v\\approx2{,}26\\times10^6\\ \\mathrm{J/kg}$ (cerca de $540\\ \\mathrm{cal/g}$):\n\n$$m=\\frac{Q}{L_v}=\\frac{1{,}344\\times10^6}{2{,}26\\times10^6}\\approx0{,}59\\ \\mathrm{kg}\\quad\\Rightarrow\\quad\\boxed{V\\approx0{,}6\\ \\mathrm L}$$"
  },
  {
   "id": "ita21-d05",
@@ -397,7 +401,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d05.png",
   "st": "{{fig}}\n\nA figura mostra uma barra AB de comprimento $L$, articulada na extremidade A e presa a uma parede por um cabo BC. Na extremidade B da barra, suspende-se uma massa $m$ por uma corda. O ângulo entre o cabo BC e a barra é dado por $\\theta_1$, e o ângulo entre a barra e a corda que suspende a carga é dado por $\\theta_2$, como mostra a figura. A barra, o cabo e a corda têm massas desprezíveis. Determine, em termos das grandezas físicas envolvidas:\n\na) o ângulo $\\phi$ entre a barra AB e a força $\\vec{F}$, exercida pela articulação sobre a barra;\n\nb) a intensidade da força $\\vec{F}$.",
-  "gab": null
+  "gab": "a) $\\phi=0$ (a força da articulação tem a direção da barra); b) $F=\\dfrac{mg\\sin(\\theta_1+\\theta_2)}{\\sin\\theta_1}$",
+  "res": "**a)** A barra tem massa desprezível e recebe forças só nas extremidades: em A (articulação) e em B (cabo e corda). Para que a resultante e o torque sejam nulos, a força em A e a resultante em B devem ser opostas e ter a mesma linha de ação, que é a própria barra. Logo\n\n$$\\boxed{\\phi=0}$$\n\n(a barra trabalha comprimida, e $\\vec F$ aponta de A para B).\n\n**b)** Em B atuam: a tração $T$ ao longo de BC, o peso $mg$ e a força da barra $F$, ao longo de AB (afastando-se de A). Os ângulos entre essas forças são $180^\\circ-\\theta_1$ (entre $F$ e $T$), $180^\\circ-\\theta_2$ (entre $F$ e o peso) e $\\theta_1+\\theta_2$ (entre $T$ e o peso). Pelo teorema de Lamy:\n\n$$\\frac{F}{\\sin(\\theta_1+\\theta_2)}=\\frac{mg}{\\sin(180^\\circ-\\theta_1)}\\quad\\Rightarrow\\quad\\boxed{F=\\frac{mg\\sin(\\theta_1+\\theta_2)}{\\sin\\theta_1}}$$"
  },
  {
   "id": "ita21-d06",
@@ -412,7 +417,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d06.png",
   "st": "{{fig}}\n\nUm fio tem uma de suas extremidades presa ao teto e suspende um bloco de densidade $\\rho=10\\rho_a$, em que $\\rho_a$ representa a densidade da água. Na configuração descrita, $v_0$ é a velocidade de propagação de ondas mecânicas no fio. Em seguida, o bloco é mergulhado gradativamente em um recipiente contendo água, como mostra a figura, até ficar completamente submerso. Em nenhum momento o bloco toca as laterais e o fundo do recipiente. Denote por $f$ a fração do bloco submersa em água.\n\na) Calcule a expressão da velocidade de propagação $v$ das ondas mecânicas no fio em função de $f$ e $v_0$.\n\nb) Esboce um gráfico que descreva o comportamento de $(v/v_0)^2$ em função de $f$.",
-  "gab": null
+  "gab": "a) $v=v_0\\sqrt{1-\\dfrac f{10}}$; b) $(v/v_0)^2=1-\\dfrac f{10}$: reta decrescente de $1$ (em $f=0$) a $0{,}9$ (em $f=1$)",
+  "res": "**a)** Com o bloco de volume $V_b$ fora d'água, a tração é o peso, $T_0=10\\rho_aV_bg$. Com a fração $f$ submersa, o empuxo é $\\rho_afV_bg$:\n\n$$T=\\rho_aV_bg(10-f).$$\n\nComo $v=\\sqrt{T/\\mu}$, com $\\mu$ a densidade linear do fio:\n\n$$\\frac{v^2}{v_0^2}=\\frac{T}{T_0}=1-\\frac f{10}\\quad\\Rightarrow\\quad\\boxed{v=v_0\\sqrt{1-\\frac{f}{10}}}$$\n\n**b)** $\\left(\\dfrac v{v_0}\\right)^2=1-\\dfrac f{10}$ é uma **reta** decrescente, que vai de $1$ em $f=0$ até $0{,}9$ em $f=1$ (bloco totalmente submerso)."
  },
  {
   "id": "ita21-d07",
@@ -427,7 +433,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d07.png",
   "st": "Dois feixes de comprimento de onda $\\lambda$, paralelos e de intensidade $I_0$, incidem com inclinação $\\theta=60^\\circ$ com a vertical sobre dois espelhos horizontais, conforme ilustra a figura. O espelho superior encontra-se fixo enquanto o inferior, de massa $m$, está ligado a uma mola de constante elástica $k$ e realiza um movimento oscilatório de pequena amplitude. O espelho inferior é liberado para oscilar em $t=0\\ \\mu\\mathrm{s}$, a partir do repouso e da posição na qual a mola está relaxada. Os feixes são refletidos pelos espelhos e analisados em um detector, que registra a intensidade da onda resultante da superposição dos feixes. Os resultados coletados são mostrados no gráfico a seguir. Com base nas informações fornecidas, determine o maior valor possível de $\\lambda$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\lambda_{max}=\\dfrac{gT^2}{2\\pi^2}\\approx8\\times10^{-12}\\ \\mathrm m$, com $T=4\\ \\mu\\mathrm s$",
+  "res": "Se o espelho inferior desce $y$, o feixe refletido nele ganha um caminho extra $2y\\cos\\theta=y$ (pois $\\cos60^\\circ=\\tfrac12$). Com feixes de intensidade $I_0$, a intensidade no detector é $I=4I_0\\cos^2\\left(\\dfrac{\\pi\\Delta}{\\lambda}\\right)$, com $\\Delta$ a diferença de caminho.\n\nSolto do repouso com a mola relaxada, o espelho oscila entre $y=0$ e $y=\\dfrac{2mg}{k}$:\n\n$$y(t)=\\frac{mg}{k}(1-\\cos\\omega t)=\\frac{g}{\\omega^2}(1-\\cos\\omega t).$$\n\nPelo gráfico, a intensidade é máxima e \"achatada\" em $t=0,\\ 2,\\ 4\\ \\mu\\mathrm s$ (pontos de inversão do espelho, onde ele para) e nula em $1,\\ 3,\\ 5\\ \\mu\\mathrm s$ (velocidade máxima). Então o meio período é $2\\ \\mu\\mathrm s$, ou seja, $T=4\\ \\mu\\mathrm s$, e, entre dois pontos de inversão, a diferença de caminho varia de exatamente um comprimento de onda (máximo, mínimo, máximo):\n\n$$\\frac{2g}{\\omega^2}=\\lambda\\quad\\Rightarrow\\quad\\lambda=\\frac{2g}{\\omega^2}=\\frac{gT^2}{2\\pi^2}=\\frac{10\\cdot(4\\times10^{-6})^2}{2\\pi^2}\\quad\\Rightarrow\\quad\\boxed{\\lambda_{max}\\approx8\\times10^{-12}\\ \\mathrm m}$$"
  },
  {
   "id": "ita21-d08",
@@ -442,7 +449,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d08.png",
   "st": "{{fig}}\n\nUm anel circular de raio $R$ e densidade linear de carga elétrica $\\lambda$ está localizado no plano $yz$ com o seu centro na origem do sistema de coordenadas $O$, como mostra a figura. Uma partícula de massa $m$ e carga $q$ é projetada a partir do ponto $P(-\\sqrt{3}R,0,0)$ em direção ao ponto $O$, com velocidade inicial $v$. Qual o menor valor de $v$ para que a partícula não retorne ao ponto P?",
-  "gab": null
+  "gab": "$v_{min}=\\sqrt{\\dfrac{|q\\lambda|}{2\\varepsilon_0m}}$ (vale tanto para $q\\lambda>0$ quanto para $q\\lambda<0$)",
+  "res": "O anel tem carga $Q=2\\pi R\\lambda$ e, no eixo $x$, o potencial é\n\n$$V(x)=\\frac{Q}{4\\pi\\varepsilon_0\\sqrt{R^2+x^2}}=\\frac{\\lambda R}{2\\varepsilon_0\\sqrt{R^2+x^2}}.$$\n\nEm P ($x=-\\sqrt3R$), $V_P=\\dfrac{\\lambda}{4\\varepsilon_0}$; em O, $V_O=\\dfrac{\\lambda}{2\\varepsilon_0}$; no infinito, $V=0$.\n\n- Se $q\\lambda>0$, a partícula é repelida e precisa vencer a barreira em O: $\\tfrac12mv^2\\ge q(V_O-V_P)=\\dfrac{q\\lambda}{4\\varepsilon_0}$.\n- Se $q\\lambda<0$, ela é atraída, atravessa o anel e só não volta se escapar para o infinito: $\\tfrac12mv^2\\ge q(0-V_P)=\\dfrac{|q\\lambda|}{4\\varepsilon_0}$.\n\nNos dois casos:\n\n$$\\boxed{v_{min}=\\sqrt{\\frac{|q\\lambda|}{2\\varepsilon_0m}}}$$\n\n(Na condição exata de igualdade, a partícula tende assintoticamente ao ponto de equilíbrio; qualquer velocidade maior garante que não retorne.)"
  },
  {
   "id": "ita21-d09",
@@ -457,7 +465,8 @@
   ],
   "fig": "figuras/ita-2021/ita21-d09.png",
   "st": "{{fig}}\n\nUma espira circular condutora de raio $R$, feita de um fio fino de resistividade elétrica $\\rho$ e massa específica $\\rho_m$, cuja secção transversal tem diâmetro $d$, está caindo, com velocidade $v$ variável, sob a ação da gravidade, em uma região de campo magnético não uniforme. A componente vertical do campo magnético obedece a relação $B_z=B_0(1+kz)$, em que $B_0$ e $k$ são constantes físicas de unidade adequadas e $z$ é a coordenada vertical. A espira mantém-se sempre paralela ao plano $xy$, como mostra a figura. Desprezando os efeitos da resistência do ar no movimento de queda da espira, faça o que se pede nos itens a seguir.\n\na) Calcule a potência elétrica instantânea dissipada na espira.\n\nb) Calcule a velocidade terminal de queda $v_t$ da espira.",
-  "gab": null
+  "gab": "a) $P=\\dfrac{\\pi^2B_0^2k^2R^3d^2v^2}{8\\rho}$; b) $v_t=\\dfrac{4\\rho\\,\\rho_m\\,g}{B_0^2k^2R^2}$",
+  "res": "**a)** O fluxo pela espira é $\\Phi=B_0(1+kz)\\pi R^2$, então a f.e.m. induzida tem módulo\n\n$$\\varepsilon=\\left|\\frac{d\\Phi}{dt}\\right|=B_0k\\pi R^2v.$$\n\nA resistência do fio (comprimento $2\\pi R$, seção $\\pi d^2/4$) é $R_e=\\dfrac{8\\rho R}{d^2}$. A potência dissipada é\n\n$$P=\\frac{\\varepsilon^2}{R_e}\\quad\\Rightarrow\\quad\\boxed{P=\\frac{\\pi^2B_0^2k^2R^3d^2v^2}{8\\rho}}$$\n\n**b)** Na velocidade terminal, a energia cinética fica constante e toda a potência do peso vira calor: $mgv_t=P$. A massa da espira é $m=\\rho_m\\cdot2\\pi R\\cdot\\dfrac{\\pi d^2}{4}=\\dfrac{\\pi^2Rd^2\\rho_m}{2}$:\n\n$$\\frac{\\pi^2Rd^2\\rho_m}{2}gv_t=\\frac{\\pi^2B_0^2k^2R^3d^2v_t^2}{8\\rho}\\quad\\Rightarrow\\quad\\boxed{v_t=\\frac{4\\rho\\,\\rho_m\\,g}{B_0^2k^2R^2}}$$\n\n(independe do diâmetro $d$ do fio)."
  },
  {
   "id": "ita21-d10",
@@ -472,6 +481,7 @@
   ],
   "fig": null,
   "st": "Elétrons ultraenergéticos podem ser utilizados no estudo da estrutura subatômica da matéria desde que seus comprimentos de onda associados sejam compatíveis com as dimensões de um núcleo atômico. Levando em conta que o raio de um núcleo pesado pode ser aproximado por $R=R_0\\sqrt[3]{A}$, em que $R_0$ é uma distância característica e $A$ o número de massa do núcleo, faça o que se pede nos itens a seguir.\n\na) Estime a quantidade de movimento $P$ de um elétron que possa ser usado para estudar a estrutura de um núcleo de urânio ${}^{235}_{92}\\mathrm{U}$. Deixe sua resposta em termos de $R_0$ e de constantes físicas fundamentais.\n\nb) Considerando efeitos relativísticos, calcule a energia cinética dos elétrons descritos no item anterior. Deixe sua resposta em termos de $R_0$, da massa de repouso do elétron $m_0$ e de constantes físicas fundamentais.",
-  "gab": null
+  "gab": "a) $P\\approx\\dfrac{h}{\\sqrt[3]{235}\\,R_0}\\approx\\dfrac{h}{6{,}2R_0}$; b) $K=\\sqrt{\\dfrac{h^2c^2}{235^{2/3}R_0^2}+m_0^2c^4}-m_0c^2$",
+  "res": "**a)** O comprimento de onda de de Broglie deve ser da ordem do raio do núcleo, $R=R_0\\sqrt[3]{235}\\approx6{,}2R_0$:\n\n$$\\lambda=\\frac hP\\approx R_0\\sqrt[3]{235}\\quad\\Rightarrow\\quad\\boxed{P\\approx\\frac{h}{\\sqrt[3]{235}\\,R_0}\\approx\\frac{h}{6{,}2R_0}}$$\n\n(tomando o diâmetro como escala, $P$ cai à metade.)\n\n**b)** Relativisticamente, $E^2=P^2c^2+m_0^2c^4$ e $K=E-m_0c^2$:\n\n$$\\boxed{K=\\sqrt{\\frac{h^2c^2}{235^{2/3}R_0^2}+m_0^2c^4}-m_0c^2}$$\n\nComo $R_0\\sim10^{-15}\\ \\mathrm m$, $Pc\\sim200\\ \\mathrm{MeV}\\gg m_0c^2$, e $K\\approx Pc$."
  }
 ]
