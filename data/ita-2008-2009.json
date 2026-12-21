@@ -445,7 +445,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d21.png",
   "st": "Um feixe de laser com energia $E$ incide sobre um espelho de massa $m$ dependurado por um fio. Sabendo que o momentum do feixe de luz laser é $E/c$, em que $c$ é a velocidade da luz, calcule a que altura $h$ o espelho subirá.\n\n{{fig}}",
-  "gab": null
+  "gab": "$h=\\dfrac{2E^2}{m^2c^2g}$ (reflexão total)",
+  "res": "Supondo reflexão total, o feixe inverte o seu momento, e o espelho recebe\n\n$$\\Delta p=\\frac Ec-\\left(-\\frac Ec\\right)=\\frac{2E}c\\ \\Rightarrow\\ v=\\frac{2E}{mc}$$\n\n(a energia cedida ao espelho é desprezível frente a $E$). O espelho sobe como um pêndulo; por conservação de energia, $mgh=\\dfrac12mv^2$:\n\n$$\\boxed{h=\\frac{v^2}{2g}=\\frac{2E^2}{m^2c^2g}}$$"
  },
  {
   "id": "ita09-d22",
@@ -460,7 +461,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d22.png",
   "st": "Chapas retangulares rígidas, iguais e homogêneas, são sobrepostas e deslocadas entre si, formando um conjunto que se apoia parcialmente na borda de uma calçada. A figura ilustra esse conjunto com $n$ chapas, bem como a distância $D$ alcançada pela sua parte suspensa. Desenvolva uma fórmula geral da máxima distância $D$ possível de modo que o conjunto ainda se mantenha em equilíbrio. A seguir, calcule essa distância $D$ em função do comprimento $L$ de cada chapa, para $n=6$ unidades.\n\n{{fig}}",
-  "gab": null
+  "gab": "$D=\\dfrac L2\\displaystyle\\sum_{k=1}^{n}\\dfrac1k$; para $n=6$: $D=\\dfrac{49}{40}L\\approx1{,}23\\,L$",
+  "res": "Numeramos as chapas de cima para baixo. Para o máximo avanço, o centro de massa das $k$ chapas de cima deve ficar exatamente sobre a borda da chapa $k+1$; para a última, sobre a borda da calçada.\n\nSe as $k-1$ chapas de cima têm centro de massa sobre a borda da chapa $k$ (posição $0$), o centro de massa da chapa $k$ está em $-L/2$. O centro de massa das $k$ chapas fica em\n\n$$x_k=\\frac{(k-1)\\cdot0+1\\cdot(-L/2)}{k}=-\\frac{L}{2k}.$$\n\nLogo cada chapa $k$ pode avançar $\\dfrac{L}{2k}$ além da chapa de baixo (ou da calçada, para $k=n$). Somando:\n\n$$\\boxed{D=\\frac L2\\sum_{k=1}^{n}\\frac1k}$$\n\nPara $n=6$:\n\n$$D=\\frac L2\\left(1+\\frac12+\\frac13+\\frac14+\\frac15+\\frac16\\right)=\\frac L2\\cdot\\frac{49}{20}$$\n\n$$\\boxed{D=\\frac{49}{40}\\,L\\approx1{,}23\\,L}$$\n\nA chapa de cima fica inteiramente além da borda da calçada."
  },
  {
   "id": "ita09-d23",
@@ -475,7 +477,8 @@
   ],
   "fig": null,
   "st": "Em 1998, a hidrelétrica de Itaipu forneceu aproximadamente $87600\\ \\mathrm{GWh}$ de energia elétrica. Imagine então um painel fotovoltaico gigante que possa converter em energia elétrica, com rendimento de 20%, a energia solar incidente na superfície da Terra, aqui considerada com valor médio diurno (24 h) aproximado de $170\\ \\mathrm{W/m^2}$. Calcule:\n\na) a área horizontal (em $\\mathrm{km^2}$) ocupada pelos coletores solares para que o painel possa gerar, durante um ano, energia equivalente àquela de Itaipu, e,\n\nb) o percentual médio com que a usina operou em 1998 em relação à sua potência instalada de $14000\\ \\mathrm{MW}$.",
-  "gab": null
+  "gab": "a) $A\\approx2{,}9\\times10^2\\ \\mathrm{km^2}$; b) $\\approx71\\%$",
+  "res": "**a)** Potência média de Itaipu em 1998 (um ano tem $8760\\ \\mathrm h$):\n\n$$\\bar P=\\frac{87600\\ \\mathrm{GWh}}{8760\\ \\mathrm h}=10\\ \\mathrm{GW}=1{,}0\\times10^{10}\\ \\mathrm W.$$\n\nO painel converte 20% de $170\\ \\mathrm{W/m^2}$:\n\n$$0{,}2\\cdot170\\cdot A=1{,}0\\times10^{10}\\ \\Rightarrow\\ A=\\frac{10^{10}}{34}\\approx2{,}9\\times10^{8}\\ \\mathrm{m^2}$$\n\n$$\\boxed{A\\approx2{,}9\\times10^2\\ \\mathrm{km^2}}$$\n\n**b)**\n\n$$\\frac{10\\,000\\ \\mathrm{MW}}{14\\,000\\ \\mathrm{MW}}\\approx\\boxed{71\\%}$$"
  },
  {
   "id": "ita09-d24",
@@ -490,7 +493,8 @@
   ],
   "fig": null,
   "st": "Num filme de ficção, um foguete de massa $m$ segue uma estação espacial, dela aproximando-se com aceleração relativa $a$. Para reduzir o impacto do acoplamento, na estação existe uma mola de comprimento $L$ e constante $k$. Calcule a deformação máxima sofrida pela mola durante o acoplamento sabendo-se que o foguete alcançou a mesma velocidade da estação quando dela se aproximou de uma certa distância $d>L$, por hipótese em sua mesma órbita.",
-  "gab": null
+  "gab": "$x_{max}=\\dfrac{ma+\\sqrt{m^2a^2+2kma\\,(d-L)}}{k}$",
+  "res": "No referencial da estação (suposta de massa muito maior que a do foguete), o foguete parte do repouso relativo a uma distância $d$ e se aproxima com aceleração constante $a$, ou seja, sob uma força efetiva $ma$ (o empuxo dos motores) que se mantém durante a compressão.\n\nEle percorre $d-L$ até tocar a mola e depois comprime a mola de $x$. A compressão é máxima quando a velocidade relativa volta a zero. Pelo teorema da energia cinética:\n\n$$ma\\,(d-L+x)-\\frac12kx^2=0$$\n\n$$\\frac12kx^2-ma\\,x-ma\\,(d-L)=0$$\n\n$$\\boxed{x_{max}=\\frac{ma+\\sqrt{m^2a^2+2kma\\,(d-L)}}{k}}$$"
  },
  {
   "id": "ita09-d25",
@@ -504,7 +508,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d25.png",
   "st": "Lua e Sol são os principais responsáveis pelas forças de maré. Estas são produzidas devido às diferenças na aceleração gravitacional sofrida por massas distribuídas na Terra em razão das respectivas diferenças de suas distâncias em relação a esses astros. A figura mostra duas massas iguais, $m_1=m_2=m$, dispostas sobre a superfície da Terra em posições diametralmente opostas e alinhadas em relação à Lua, bem como uma massa $m_0=m$ situada no centro da Terra. Considere $G$ a constante de gravitação universal, $M$ a massa da Lua, $r$ o raio da Terra e $R$ a distância entre os centros da Terra e da Lua. Considere, também, $f_{0z}$, $f_{1z}$ e $f_{2z}$ as forças produzidas pela Lua respectivamente sobre as massas $m_0$, $m_1$ e $m_2$. Determine as diferenças $(f_{1z}-f_{0z})$ e $(f_{2z}-f_{0z})$ sabendo que deverá usar a aproximação $\\frac{1}{(1+x)^\\alpha}=1-\\alpha x$, quando $x\\ll1$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$f_{1z}-f_{0z}\\approx-\\dfrac{2GMmr}{R^3}$; $f_{2z}-f_{0z}\\approx+\\dfrac{2GMmr}{R^3}$",
+  "res": "O eixo $z$ aponta para a Lua. As distâncias à Lua são: $m_0$ a $R$; $m_1$ (lado oposto) a $R+r$; $m_2$ (lado da Lua) a $R-r$.\n\n$$f_{0z}=\\frac{GMm}{R^2}$$\n\n$$f_{1z}=\\frac{GMm}{R^2}\\left(1+\\frac rR\\right)^{-2}\\approx\\frac{GMm}{R^2}\\left(1-\\frac{2r}R\\right)$$\n\n$$f_{2z}=\\frac{GMm}{R^2}\\left(1-\\frac rR\\right)^{-2}\\approx\\frac{GMm}{R^2}\\left(1+\\frac{2r}R\\right)$$\n\nLogo\n\n$$\\boxed{f_{1z}-f_{0z}\\approx-\\frac{2GMmr}{R^3}}\\qquad\\boxed{f_{2z}-f_{0z}\\approx+\\frac{2GMmr}{R^3}}$$\n\nEm relação ao centro da Terra, as duas massas são \"puxadas\" para fora, em sentidos opostos ao longo do eixo Terra–Lua: daí as duas marés altas diametralmente opostas."
  },
  {
   "id": "ita09-d26",
@@ -520,7 +525,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d26.png",
   "st": "Para ilustrar os princípios de Arquimedes e de Pascal, Descartes emborcou na água um tubo de ensaio de massa $m$, comprimento $L$ e área da seção transversal $A$. Sendo $g$ a aceleração da gravidade, $\\rho$ a massa específica da água, e desprezando variações de temperatura no processo, calcule:\n\na) o comprimento da coluna de ar no tubo, estando o tanque aberto sob pressão atmosférica $P_a$, e\n\nb) o comprimento da coluna de ar no tubo, de modo que a pressão no interior do tanque fechado possibilite uma posição de equilíbrio em que o topo do tubo se situe no nível da água (ver figura).\n\n{{fig}}",
-  "gab": null
+  "gab": "a) $\\ell=\\dfrac{P_aAL}{P_aA+mg}$; b) $\\ell=\\dfrac{m}{\\rho A}$ (com pressão no tanque $P=\\dfrac{P_a\\rho AL}{m}-\\dfrac{mg}A$)",
+  "res": "Desprezamos o volume do vidro. O ar estava inicialmente à pressão $P_a$ ocupando todo o tubo (comprimento $L$), e a temperatura é constante (Boyle).\n\n**a)** No equilíbrio do tubo, a diferença de pressão sobre o fundo fechado sustenta o peso:\n\n$$(P_{ar}-P_a)\\,A=mg\\ \\Rightarrow\\ P_{ar}=P_a+\\frac{mg}A.$$\n\nPela lei de Boyle, $P_aL=P_{ar}\\,\\ell$:\n\n$$\\boxed{\\ell=\\frac{P_aAL}{P_aA+mg}}$$\n\n**b)** Com o topo do tubo no nível da água, sobre ele atua a pressão $P$ do tanque, e o ar interno está à pressão $P+\\rho g\\ell$ (a água interna está $\\ell$ abaixo da superfície). O equilíbrio do tubo dá\n\n$$\\rho g\\ell A=mg\\ \\Rightarrow\\ \\boxed{\\ell=\\frac{m}{\\rho A}}$$\n\nA pressão do tanque que leva a essa situação vem de Boyle, $P_aL=\\left(P+\\dfrac{mg}A\\right)\\ell$:\n\n$$P=\\frac{P_a\\rho AL}{m}-\\frac{mg}{A}.$$"
  },
  {
   "id": "ita09-d27",
@@ -535,7 +541,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d27.png",
   "st": "Três processos compõem o ciclo termodinâmico ABCA mostrado no diagrama $P\\times V$ da figura. O processo AB ocorre a temperatura constante. O processo BC ocorre a volume constante com decréscimo de $40\\ \\mathrm J$ de energia interna e, no processo CA, adiabático, um trabalho de $40\\ \\mathrm J$ é efetuado sobre o sistema. Sabendo-se também que em um ciclo completo o trabalho total realizado pelo sistema é de $30\\ \\mathrm J$, calcule a quantidade de calor trocado durante o processo AB.\n\n{{fig}}",
-  "gab": null
+  "gab": "$Q_{AB}=70\\ \\mathrm J$ (recebido)",
+  "res": "Trabalho em cada etapa:\n\n- BC (isovolumétrica): $W_{BC}=0$.\n- CA (adiabática, compressão): $W_{CA}=-40\\ \\mathrm J$.\n- Ciclo: $W_{AB}+W_{BC}+W_{CA}=30\\ \\mathrm J\\ \\Rightarrow\\ W_{AB}=70\\ \\mathrm J$.\n\nAB é isotérmica (gás ideal): $\\Delta U_{AB}=0$. Pela 1ª lei:\n\n$$\\boxed{Q_{AB}=W_{AB}=70\\ \\mathrm J}$$\n\ncalor **recebido** pelo gás. Confere: $\\Delta U_{BC}=-40\\ \\mathrm J$ e $\\Delta U_{CA}=+40\\ \\mathrm J$ fecham o ciclo com $\\Delta U=0$."
  },
  {
   "id": "ita09-d28",
@@ -550,7 +557,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d28.png",
   "st": "Três esferas condutoras, de raio $a$ e carga $Q$, ocupam os vértices de um triângulo equilátero de lado $b\\gg a$, conforme mostra a figura (1). Considere as figuras (2), (3) e (4), em que, respectivamente, cada uma das esferas se liga e desliga da Terra, uma de cada vez. Determine, nas situações (2), (3) e (4), a carga das esferas $Q_1$, $Q_2$ e $Q_3$, respectivamente, em função de $a$, $b$ e $Q$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$Q_1=-\\dfrac{2a}{b}Q$; $Q_2=-\\dfrac ab\\left(1-\\dfrac{2a}b\\right)Q$; $Q_3=\\dfrac{a^2}{b^2}\\left(3-\\dfrac{2a}b\\right)Q\\approx\\dfrac{3a^2}{b^2}Q$",
+  "res": "Como $b\\gg a$, cada esfera vê as outras como cargas pontuais. Ao ser ligada à Terra, o potencial da esfera se anula:\n\n$$\\frac{kQ_i}{a}+\\sum_{j\\ne i}\\frac{kQ_j}{b}=0\\ \\Rightarrow\\ Q_i=-\\frac ab\\sum_{j\\ne i}Q_j.$$\n\n**(2)** Esfera 1 aterrada (as outras com $Q$):\n\n$$\\boxed{Q_1=-\\frac ab\\,(Q+Q)=-\\frac{2a}{b}\\,Q}$$\n\n**(3)** Esfera 2 aterrada (esfera 1 com $Q_1$, esfera 3 com $Q$):\n\n$$\\boxed{Q_2=-\\frac ab\\,(Q_1+Q)=-\\frac ab\\left(1-\\frac{2a}b\\right)Q}$$\n\n**(4)** Esfera 3 aterrada:\n\n$$\\boxed{Q_3=-\\frac ab\\,(Q_1+Q_2)=\\frac{a^2}{b^2}\\left(3-\\frac{2a}b\\right)Q\\approx\\frac{3a^2}{b^2}\\,Q}$$"
  },
  {
   "id": "ita09-d29",
@@ -565,7 +573,8 @@
   ],
   "fig": "figuras/ita-2009/ita09-d29.png",
   "st": "Um longo solenoide de comprimento $L$, raio $a$ e com $n$ espiras por unidade de comprimento, possui ao seu redor um anel de resistência $R$. O solenoide está ligado a uma fonte de corrente $I$, de acordo com a figura. Se a fonte variar conforme mostra o gráfico, calcule a expressão da corrente que flui pelo anel durante esse mesmo intervalo de tempo e apresente esse resultado em um novo gráfico.\n\n{{fig}}",
-  "gab": null
+  "gab": "$i=\\dfrac{\\mu_0n\\pi a^2}{R}\\dfrac{dI}{dt}$: $\\dfrac{2\\mu_0n\\pi a^2}{R}$ de 0 a 1 s; zero de 1 a 2 s; $-\\dfrac{\\mu_0n\\pi a^2}{R}$ (sentido oposto) de 2 a 4 s",
+  "res": "Dentro do solenoide longo, $B=\\mu_0nI$, e fora dele o campo é praticamente nulo. O fluxo pelo anel (que envolve o solenoide) é\n\n$$\\Phi=\\mu_0nI\\,\\pi a^2.$$\n\nPela lei de Faraday, a corrente induzida no anel é\n\n$$i=\\frac{|\\varepsilon|}R=\\frac{\\mu_0n\\pi a^2}{R}\\,\\frac{dI}{dt}.$$\n\nDo gráfico: $\\dfrac{dI}{dt}=2\\ \\mathrm{A/s}$ de $0$ a $1\\ \\mathrm s$; $0$ de $1$ a $2\\ \\mathrm s$; $-1\\ \\mathrm{A/s}$ de $2$ a $4\\ \\mathrm s$.\n\n| intervalo | $i$ no anel |\n|---|---|\n| $0<t<1\\ \\mathrm s$ | $\\dfrac{2\\mu_0n\\pi a^2}{R}$ |\n| $1<t<2\\ \\mathrm s$ | $0$ |\n| $2<t<4\\ \\mathrm s$ | $-\\dfrac{\\mu_0n\\pi a^2}{R}$ |\n\n$$\\boxed{i(t)=\\frac{\\mu_0n\\pi a^2}{R}\\,\\frac{dI}{dt}}$$\n\n**Gráfico:** degraus. Um patamar de altura $\\dfrac{2\\mu_0n\\pi a^2}{R}$ de 0 a 1 s, zero de 1 a 2 s e um patamar negativo, de metade do módulo, de 2 a 4 s. O sinal negativo indica corrente no sentido oposto (lei de Lenz: no 1º trecho ela se opõe ao aumento do fluxo, no último, à diminuição)."
  },
  {
   "id": "ita09-d30",
@@ -580,6 +589,7 @@
   ],
   "fig": "figuras/ita-2009/ita09-d30.png",
   "st": "Considere um circuito constituído por um gerador de tensão $E=122{,}4\\ \\mathrm V$, pelo qual passa uma corrente $I=12\\ \\mathrm A$, ligado a uma linha de transmissão com condutores de resistência $r=0{,}1\\ \\Omega$. Nessa linha encontram-se um motor e uma carga de 5 lâmpadas idênticas, cada qual com resistência $R=99\\ \\Omega$, ligadas em paralelo, de acordo com a figura. Determinar a potência absorvida pelo motor, $P_M$, pelas lâmpadas, $P_L$, e a dissipada na rede, $P_r$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$P_M=720\\ \\mathrm W$; $P_L=712{,}8\\ \\mathrm W$; $P_r=36\\ \\mathrm W$",
+  "res": "Entre o gerador e o motor há dois trechos de linha ($2r=0{,}2\\ \\Omega$), e entre o motor e as lâmpadas, outros dois.\n\n**Tensão no motor:**\n\n$$U_M=E-2rI=122{,}4-0{,}2\\cdot12=120\\ \\mathrm V.$$\n\n**Ramo das lâmpadas:** $\\dfrac{99}{5}=19{,}8\\ \\Omega$ em série com $0{,}2\\ \\Omega$, total $20\\ \\Omega$:\n\n$$I_L=\\frac{120}{20}=6\\ \\mathrm A,\\qquad I_M=12-6=6\\ \\mathrm A.$$\n\n**Potências:**\n\n$$\\boxed{P_M=U_MI_M=120\\cdot6=720\\ \\mathrm W}$$\n\n$$\\boxed{P_L=19{,}8\\cdot6^2=712{,}8\\ \\mathrm W}$$\n\n$$\\boxed{P_r=0{,}2\\cdot12^2+0{,}2\\cdot6^2=36\\ \\mathrm W}$$\n\nConfere: $720+712{,}8+36=1468{,}8\\ \\mathrm W=E\\,I$."
  }
 ]
