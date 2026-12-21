@@ -444,7 +444,8 @@
   ],
   "fig": "figuras/ita-2015/ita15-d21.png",
   "st": "A figura mostra um tubo cilíndrico de raio $R$ apoiado numa superfície horizontal, em cujo interior encontram-se em repouso duas bolas idênticas, de raio $r=3R/4$ e peso $P$ cada uma. Determine o peso mínimo $P_c$ do cilindro para que o sistema permaneça em equilíbrio.\n\n{{fig}}",
-  "gab": null
+  "gab": "$P_c=\\dfrac P2$",
+  "res": "Os centros das bolas distam $R-r=\\dfrac R4$ do eixo, em lados opostos: separação horizontal $\\dfrac R2$; a distância entre os centros é $2r=\\dfrac{3R}2$. O ângulo $\\varphi$ da linha dos centros com a horizontal satisfaz\n\n$$\\cos\\varphi=\\frac{R/2}{3R/2}=\\frac13,\\qquad\\sin\\varphi=\\frac{2\\sqrt2}{3}.$$\n\n**Bola de cima:** a força de contato $F$ entre as bolas (na linha dos centros) e a normal $N$ da parede a equilibram:\n\n$$F\\sin\\varphi=P,\\qquad N=F\\cos\\varphi=\\frac{P}{\\tan\\varphi}=\\frac{P}{2\\sqrt2}.$$\n\n**Cilindro:** as bolas empurram as paredes com forças horizontais $N$ opostas, em alturas que diferem de $2r\\sin\\varphi=\\sqrt2R$, formando um binário de momento $N\\sqrt2R=\\dfrac{PR}{2}$ que tende a tombar o cilindro em torno da borda inferior. O peso do cilindro, com braço $R$, deve compensar esse binário (o chão sustenta as bolas diretamente):\n\n$$P_cR\\ge\\frac{PR}{2}\\quad\\Rightarrow\\quad\\boxed{P_c=\\frac P2}$$\n\n(Em geral, $P_c=2P\\left(1-\\dfrac rR\\right)$.)"
  },
  {
   "id": "ita15-d22",
@@ -459,7 +460,8 @@
   ],
   "fig": "figuras/ita-2015/ita15-d22.png",
   "st": "Uma nave espacial segue inicialmente uma trajetória circular de raio $r_A$ em torno da Terra. Para que a nave percorra uma nova órbita também circular, de raio $r_B>r_A$, é necessário por razões de economia fazer com que ela percorra antes uma trajetória semielíptica, denominada órbita de transferência de Hohmann, mostrada na figura. Para tanto, são fornecidos à nave dois impulsos, a saber: no ponto $A$, ao iniciar sua órbita de transferência, e no ponto $B$, ao iniciar sua outra órbita circular. Sendo $M$ a massa da Terra; $G$, a constante da gravitação universal; $m$ e $v$, respectivamente, a massa e a velocidade da nave; e constante a grandeza $mrv$ na órbita elíptica, pede-se a energia necessária para a transferência de órbita da nave no ponto $B$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\Delta E=\\dfrac{GMm}{2r_B}\\cdot\\dfrac{r_B-r_A}{r_A+r_B}$",
+  "res": "Na órbita de transferência (elipse com $2a=r_A+r_B$), a conservação de $mrv$ e da energia dá a velocidade no apogeu $B$:\n\n$$v_Ar_A=v_Br_B,\\qquad\\frac12v_A^2-\\frac{GM}{r_A}=\\frac12v_B^2-\\frac{GM}{r_B}\\quad\\Rightarrow\\quad v_B^2=\\frac{2GM\\,r_A}{r_B(r_A+r_B)}.$$\n\nNa órbita circular final, $v_c^2=\\dfrac{GM}{r_B}$. A energia fornecida em $B$ é o aumento de energia cinética (a posição não muda):\n\n$$\\Delta E=\\frac12m\\left(v_c^2-v_B^2\\right)=\\frac{GMm}{2r_B}\\left(1-\\frac{2r_A}{r_A+r_B}\\right)$$\n\n$$\\boxed{\\Delta E=\\frac{GMm}{2r_B}\\cdot\\frac{r_B-r_A}{r_A+r_B}}$$"
  },
  {
   "id": "ita15-d23",
@@ -474,7 +476,8 @@
   ],
   "fig": null,
   "st": "Num copo de guaraná, observa-se a formação de bolhas de $\\mathrm{CO_2}$ que sobem à superfície. Desenvolva um modelo físico simples para descrever este movimento e, com base em grandezas intervenientes, estime numericamente o valor da aceleração inicial de uma bolha formada no fundo do copo.",
-  "gab": null
+  "gab": "Modelo simples (empuxo − peso = massa da bolha × $a$, sem arrasto em $v=0$): $a=\\left(\\dfrac{\\rho_l}{\\rho_{CO_2}}-1\\right)g\\approx5\\times10^3\\ \\mathrm{m/s^2}$; considerando a massa de líquido arrastada (massa aparente), $a\\approx2g\\approx20\\ \\mathrm{m/s^2}$",
+  "res": "**Modelo.** A bolha é uma pequena esfera de $\\mathrm{CO_2}$ de volume $V$ que parte do repouso. Atuam o empuxo $\\rho_lVg$, o peso $\\rho_gVg$ e o arrasto viscoso, que no instante inicial é nulo ($v=0$). Logo depois, o arrasto cresce com $v$ e a bolha atinge rapidamente uma velocidade terminal (e cresce ao subir, pois a pressão diminui e mais gás se difunde para ela).\n\n**Aceleração inicial, no modelo mais simples** (inércia só do gás):\n\n$$\\rho_gVa=(\\rho_l-\\rho_g)Vg\\quad\\Rightarrow\\quad a=\\left(\\frac{\\rho_l}{\\rho_g}-1\\right)g.$$\n\nCom $\\rho_l\\approx1{,}0\\times10^3\\ \\mathrm{kg/m^3}$ (guaraná $\\approx$ água) e $\\rho_{CO_2}\\approx1{,}8\\ \\mathrm{kg/m^3}$ (pressão próxima da atmosférica):\n\n$$\\boxed{a\\approx\\frac{1000}{1{,}8}\\cdot10\\approx5\\times10^3\\ \\mathrm{m/s^2}}$$\n\n**Refinamento.** Para acelerar, a bolha precisa empurrar o líquido ao redor, que se comporta como uma massa adicional de $\\tfrac12\\rho_lV$ (massa aparente de uma esfera). Com isso,\n\n$$a=\\frac{(\\rho_l-\\rho_g)g}{\\rho_g+\\frac12\\rho_l}\\approx2g\\approx20\\ \\mathrm{m/s^2},$$\n\nvalor mais realista."
  },
  {
   "id": "ita15-d24",
@@ -488,7 +491,8 @@
   ],
   "fig": null,
   "st": "Uma carga $q$ ocupa o centro de um hexágono regular de lado $d$ tendo em cada vértice uma carga idêntica $q$. Estando todas as sete cargas interligadas por fios inextensíveis, determine as tensões em cada um deles.",
-  "gab": null
+  "gab": "Em cada vértice, $T_r+T_\\ell=\\dfrac{kq^2}{d^2}\\left(\\dfrac94+\\dfrac{\\sqrt3}{3}\\right)\\approx2{,}83\\,\\dfrac{kq^2}{d^2}$ ($T_r$: fio radial, $T_\\ell$: fio do lado); se só houver fios radiais (ou só nos lados), cada um tem essa tensão",
+  "res": "Por simetria, a força elétrica resultante em cada carga dos vértices é radial, para fora. Com $k=\\dfrac1{4\\pi\\varepsilon_0}$, somando as componentes radiais:\n\n- carga central (distância $d$): $\\dfrac{kq^2}{d^2}$;\n- dois vizinhos (distância $d$, componente $\\tfrac12$ cada): $\\dfrac{kq^2}{d^2}$;\n- dois segundos vizinhos (distância $\\sqrt3d$, componente $\\tfrac{\\sqrt3}2$ cada): $\\dfrac{kq^2}{\\sqrt3\\,d^2}$;\n- vértice oposto (distância $2d$): $\\dfrac{kq^2}{4d^2}$.\n\n$$F=\\frac{kq^2}{d^2}\\left(\\frac94+\\frac{\\sqrt3}{3}\\right)\\approx2{,}83\\,\\frac{kq^2}{d^2}.$$\n\nA carga central fica em equilíbrio pela simetria. Num vértice, o fio radial puxa para dentro com $T_r$ e os dois fios dos lados puxam com $T_\\ell$ cada, a $60^\\circ$ do raio (componente radial total $2T_\\ell\\cos60^\\circ=T_\\ell$):\n\n$$\\boxed{T_r+T_\\ell=\\frac{kq^2}{d^2}\\left(\\frac94+\\frac{\\sqrt3}{3}\\right)}$$\n\nCom fios radiais e laterais ao mesmo tempo, a divisão entre $T_r$ e $T_\\ell$ não é determinada pela estática (sistema hiperestático). Se as cargas estiverem ligadas só pelos fios radiais (à carga central), $T_r=F$; se só pelos lados do hexágono, $T_\\ell=F$."
  },
  {
   "id": "ita15-d25",
@@ -502,7 +506,8 @@
   ],
   "fig": null,
   "st": "Nêutrons podem atravessar uma fina camada de chumbo, mas têm sua energia cinética absorvida com alta eficiência na água ou em materiais com elevada concentração de hidrogênio. Explique este efeito considerando um nêutron de massa $m$ e velocidade $v_0$ que efetua uma colisão elástica e central com um átomo qualquer de massa $M$ inicialmente em repouso.",
-  "gab": null
+  "gab": "Na colisão elástica central, o nêutron sai com $v=\\dfrac{m-M}{m+M}v_0$ e conserva a fração $\\left(\\dfrac{M-m}{M+m}\\right)^2$ da energia: quase toda com chumbo ($M\\approx207m$, perde $\\approx2\\%$) e nada com hidrogênio ($M\\approx m$, perde tudo)",
+  "res": "Numa colisão elástica e central, conservando quantidade de movimento e energia cinética:\n\n$$v=\\frac{m-M}{m+M}\\,v_0,\\qquad V=\\frac{2m}{m+M}\\,v_0.$$\n\nA fração da energia cinética que o nêutron conserva é\n\n$$\\frac{K}{K_0}=\\left(\\frac{M-m}{M+m}\\right)^2.$$\n\n- **Chumbo** ($M\\approx207m$): $\\dfrac K{K_0}=\\left(\\dfrac{206}{208}\\right)^2\\approx0{,}98$. O nêutron \"quica\" e perde só cerca de 2% da energia por colisão: atravessa a camada fina quase sem frear.\n- **Hidrogênio** ($M\\approx m$, o próton): $\\dfrac K{K_0}\\approx0$. Numa colisão central, o nêutron transfere praticamente toda a energia ao próton (como bolas de bilhar iguais).\n\nPor isso água e materiais ricos em hidrogênio são ótimos moderadores: poucas colisões bastam para absorver a energia cinética dos nêutrons."
  },
  {
   "id": "ita15-d26",
@@ -517,7 +522,8 @@
   ],
   "fig": "figuras/ita-2015/ita15-d26.png",
   "st": "A base horizontal de um prisma de vidro encontra-se em contato com a superfície da água de um recipiente. A figura mostra a seção reta triangular deste prisma, com dois de seus ângulos, $\\alpha$ e $\\beta$. Um raio de luz propaga-se no ar paralelamente à superfície da água e perpendicular ao eixo do prisma, nele incidindo do lado do ângulo $\\beta$, cujo valor é tal que o raio sofre reflexão total na interface da superfície vidro-água. Determine o ângulo $\\alpha$ tal que o raio emerja horizontalmente do prisma. O índice de refração da água é $4/3$ e, o do vidro, $\\sqrt{19}/3$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\alpha=\\beta$ (simetria da reflexão na base); a reflexão total exige $\\beta\\ge30^\\circ$, e no caso-limite $\\alpha=\\beta=30^\\circ$",
+  "res": "Na face do lado de $\\beta$, a normal faz $\\beta$ com a vertical, então o raio horizontal incide com ângulo $90^\\circ-\\beta$:\n\n$$\\cos\\beta=\\frac{\\sqrt{19}}{3}\\sin r,$$\n\ne o raio refratado desce com inclinação $\\delta=(90^\\circ-\\beta)-r$ abaixo da horizontal, incidindo na base com ângulo $90^\\circ-\\delta$.\n\n**Reflexão total na base** (vidro–água): $\\dfrac{\\sqrt{19}}3\\cos\\delta\\ge\\dfrac43$, ou seja, $\\cos\\delta\\ge\\dfrac4{\\sqrt{19}}$. No limite ($\\cos\\delta=\\frac4{\\sqrt{19}}$, $\\sin\\delta=\\frac{\\sqrt3}{\\sqrt{19}}$), com $u=90^\\circ-\\beta$ e $r=u-\\delta$:\n\n$$\\sin u=\\frac{\\sqrt{19}}{3}\\sin(u-\\delta)=\\frac{4\\sin u-\\sqrt3\\cos u}{3}\\quad\\Rightarrow\\quad\\tan u=\\sqrt3\\quad\\Rightarrow\\quad\\beta=30^\\circ.$$\n\nComo $\\delta$ cresce quando $\\beta$ diminui, a reflexão total ocorre para $\\beta\\ge30^\\circ$.\n\n**Saída horizontal.** A reflexão na base horizontal inverte a componente vertical do raio: ele sobe com a mesma inclinação $\\delta$ com que desceu. Para que saia horizontalmente pela outra face, o caminho deve ser o espelho do de entrada, o que exige a mesma inclinação da face:\n\n$$\\boxed{\\alpha=\\beta}$$\n\nNo caso-limite da reflexão total, $\\alpha=\\beta=30^\\circ$."
  },
  {
   "id": "ita15-d27",
@@ -532,7 +538,8 @@
   ],
   "fig": null,
   "st": "Morando em quartos separados e visando economizar energia, dois estudantes combinam de interligar em série cada uma de suas lâmpadas de $100\\ \\mathrm W$. Porém, verificando a redução da claridade em cada quarto, um estudante troca a sua lâmpada de $100\\ \\mathrm W$ para uma de $200\\ \\mathrm W$, enquanto o outro também troca a sua de $100\\ \\mathrm W$ para uma de $50\\ \\mathrm W$. Em termos de claridade, houve vantagem para algum deles? Por quê? Justifique quantitativamente.",
-  "gab": null
+  "gab": "Sim: o que trocou para a de $50\\ \\mathrm W$. Antes, cada lâmpada dissipava $25\\ \\mathrm W$; depois, a de $50\\ \\mathrm W$ dissipa $32\\ \\mathrm W$ e a de $200\\ \\mathrm W$ só $8\\ \\mathrm W$",
+  "res": "Todas as lâmpadas são para a mesma tensão $U$ da rede, e $R=\\dfrac{U^2}{P_{nom}}$. Seja $R_0$ a resistência da de $100\\ \\mathrm W$ (com $\\dfrac{U^2}{R_0}=100\\ \\mathrm W$); a de $200\\ \\mathrm W$ tem $\\dfrac{R_0}2$ e a de $50\\ \\mathrm W$ tem $2R_0$ (desprezando a variação da resistência com a temperatura).\n\n**Antes:** duas de $R_0$ em série; cada uma recebe $U/2$:\n\n$$P=\\frac{(U/2)^2}{R_0}=\\frac{100}{4}=25\\ \\mathrm W.$$\n\n**Depois:** $\\dfrac{R_0}{2}+2R_0=\\dfrac52R_0$ em série, corrente $I=\\dfrac{2U}{5R_0}$:\n\n$$P_{200}=I^2\\frac{R_0}{2}=\\frac{4U^2}{25R_0^2}\\cdot\\frac{R_0}2=0{,}08\\cdot100=8\\ \\mathrm W,\\qquad P_{50}=I^2\\,2R_0=0{,}32\\cdot100=32\\ \\mathrm W.$$\n\n$$\\boxed{\\text{Vantagem para quem colocou a de }50\\ \\mathrm W\\ (32\\ \\mathrm W>25\\ \\mathrm W);\\ \\text{o outro ficou com }8\\ \\mathrm W}$$\n\nEm série, a corrente é a mesma, e brilha mais a lâmpada de maior resistência (a de menor potência nominal)."
  },
  {
   "id": "ita15-d28",
@@ -547,7 +554,8 @@
   ],
   "fig": "figuras/ita-2015/ita15-d28.png",
   "st": "Uma massa $m$ suspensa por uma mola elástica hipotética, de constante de mola $k$ e comprimento $d$, descreve um movimento oscilatório de frequência angular $w=\\sqrt{k/m}$ quando ela é deslocada para uma posição $z_0=2z_e$, abaixo de sua posição de equilíbrio em $z=z_e$, e solta em seguida. Considerando nula a força da mola para $z<0$, determine o período de oscilação da massa e os valores de $z$ entre os quais a mesma oscila.\n\n{{fig}}",
-  "gab": null
+  "gab": "Oscila entre $z=-\\dfrac32z_e$ e $z=3z_e$; $T=\\left(\\dfrac{4\\pi}3+2\\sqrt3\\right)\\dfrac1w\\approx\\dfrac{7{,}66}{w}$",
+  "res": "Pela figura, $z_0=2z_e$ é o deslocamento a partir do equilíbrio: a massa é solta do repouso em $z=3z_e$ e, enquanto $z\\ge0$, faz MHS em torno de $z_e$ com amplitude $2z_e$. Note que $z_e=\\dfrac{mg}{k}$, ou seja, $g=w^2z_e$.\n\n**Trecho com a mola ($0\\le z\\le3z_e$):** $z-z_e=2z_e\\cos wt$. A massa chega a $z=0$ quando $\\cos wt=-\\tfrac12$, isto é, após $wt=\\dfrac{2\\pi}3$, com velocidade\n\n$$v^2=w^2\\left[(2z_e)^2-z_e^2\\right]\\quad\\Rightarrow\\quad v=\\sqrt3\\,wz_e\\ \\ (\\text{para cima}).$$\n\n**Trecho sem força da mola ($z<0$):** lançamento vertical, subindo $\\dfrac{v^2}{2g}=\\dfrac{3w^2z_e^2}{2w^2z_e}=\\dfrac32z_e$ acima de $z=0$, durante $\\dfrac{2v}{g}=\\dfrac{2\\sqrt3}{w}$ (subida e descida).\n\nA massa oscila entre\n\n$$\\boxed{z_{min}=-\\frac32z_e\\quad\\text{e}\\quad z_{max}=3z_e}$$\n\ncom período (duas vezes o arco de MHS mais o voo livre)\n\n$$\\boxed{T=\\frac{4\\pi}{3w}+\\frac{2\\sqrt3}{w}=\\left(\\frac{4\\pi}3+2\\sqrt3\\right)\\frac1w\\approx\\frac{7{,}66}{w}}$$"
  },
  {
   "id": "ita15-d29",
@@ -561,7 +569,8 @@
   ],
   "fig": "figuras/ita-2015/ita15-d29.png",
   "st": "Um próton com uma velocidade $\\vec v=0{,}80\\times10^7\\,\\vec e_x\\ \\mathrm{m/s}$ move-se ao longo do eixo $x$ de um referencial, entrando numa região em que atuam campos de indução magnéticos. Para $x$ de $0$ a $L$, em que $L=0{,}85\\ \\mathrm m$, atua um campo de intensidade $B=50\\ \\mathrm{mT}$ na direção negativa do eixo $z$. Para $x>L$, um outro campo de mesma intensidade atua na direção positiva do eixo $z$. Sendo a massa do próton de $1{,}7\\times10^{-27}\\ \\mathrm{kg}$ e sua carga elétrica de $1{,}6\\times10^{-19}\\ \\mathrm C$, descreva a trajetória do próton e determine os pontos onde ele cruza a reta $x=0{,}85\\ \\mathrm m$ e a reta $y=0\\ \\mathrm m$.\n\n{{fig}}",
-  "gab": null
+  "gab": "Raio $r=1{,}7\\ \\mathrm m$. Cruza $x=0{,}85\\ \\mathrm m$ em $y=0{,}85(2-\\sqrt3)\\approx0{,}23\\ \\mathrm m$ e em $y\\approx-2{,}72\\ \\mathrm m$; cruza $y=0$ em $x=0$ (entrada) e em $x=1{,}7\\left(1+\\sqrt{2\\sqrt3-3}\\right)\\approx2{,}86\\ \\mathrm m$; sai da região em $(0;\\ -2{,}49\\ \\mathrm m)$ movendo-se no sentido $-x$",
+  "res": "Raio das trajetórias circulares:\n\n$$r=\\frac{mv}{qB}=\\frac{1{,}7\\times10^{-27}\\cdot0{,}80\\times10^7}{1{,}6\\times10^{-19}\\cdot5{,}0\\times10^{-2}}=1{,}7\\ \\mathrm m.$$\n\n**Região $0<x<L$** ($\\vec B$ em $-z$): $q\\vec v\\times\\vec B$ aponta para $+y$. O próton descreve um arco anti-horário de centro $(0;\\ 1{,}7)$. Como $\\sin\\theta=\\dfrac{L}{r}=\\dfrac12$, ele gira $30^\\circ$ até $x=L$, onde\n\n$$y_1=r(1-\\cos30^\\circ)=0{,}85(2-\\sqrt3)\\approx0{,}23\\ \\mathrm m,$$\n\ncom velocidade a $30^\\circ$ acima do eixo $x$.\n\n**Região $x>L$** ($\\vec B$ em $+z$): a curvatura se inverte (sentido horário), com centro em $(1{,}7;\\ 1{,}7(1-\\sqrt3))\\approx(1{,}7;\\ -1{,}24)\\ \\mathrm m$. Ele sobe até $y\\approx0{,}46\\ \\mathrm m$, desce cruzando $y=0$ em\n\n$$x=1{,}7\\left(1+\\sqrt{2\\sqrt3-3}\\right)\\approx2{,}86\\ \\mathrm m,$$\n\ne, após girar $240^\\circ$, volta a $x=L$ em $y\\approx-2{,}72\\ \\mathrm m$, movendo-se a $150^\\circ$ (para a esquerda e para cima).\n\n**De volta à região $0<x<L$:** arco anti-horário de centro $(0;\\ -4{,}19)$; após $30^\\circ$ chega a $x=0$ em $y\\approx-2{,}49\\ \\mathrm m$, movendo-se no sentido $-x$, e sai em linha reta (não há campo em $x<0$).\n\n$$\\boxed{x=0{,}85\\ \\mathrm m:\\ y\\approx0{,}23\\ \\mathrm m\\ \\text{e}\\ y\\approx-2{,}72\\ \\mathrm m;\\qquad y=0:\\ x=0\\ \\text{e}\\ x\\approx2{,}86\\ \\mathrm m}$$"
  },
  {
   "id": "ita15-d30",
@@ -576,6 +585,7 @@
   ],
   "fig": "figuras/ita-2015/ita15-d30.png",
   "st": "Uma partícula eletricamente carregada move-se num meio de índice de refração $n$ com uma velocidade $v=\\beta c$, em que $\\beta>1$ e $c$ é a velocidade da luz. A cada instante, a posição da partícula se constitui no vértice de uma frente de onda cônica de luz por ela produzida que se propaga numa direção $\\alpha$ em relação à da trajetória da partícula, incidindo em um espelho esférico de raio $R$, como mostra a figura. Após se refletirem no espelho, as ondas convergem para um mesmo anel no plano focal do espelho em $F$. Calcule o ângulo $\\alpha$ e a velocidade $v$ da partícula em função de $c$, $r$, $R$ e $n$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\alpha=\\arctan\\dfrac{2r}{R}$; $v=\\dfrac{c}{n\\cos\\alpha}=\\dfrac{c\\sqrt{R^2+4r^2}}{nR}$",
+  "res": "Raios paralelos que chegam ao espelho com inclinação $\\alpha$ em relação ao eixo convergem num ponto do plano focal a uma distância $f\\tan\\alpha$ do eixo, com $f=R/2$. Como a frente de onda é cônica (simetria em torno do eixo), os pontos formam um anel de raio\n\n$$r=\\frac R2\\tan\\alpha\\quad\\Rightarrow\\quad\\boxed{\\alpha=\\arctan\\frac{2r}{R}}$$\n\nNa radiação Cherenkov, a luz emitida forma com a trajetória o ângulo dado por\n\n$$\\cos\\alpha=\\frac{c/n}{v}\\quad\\Rightarrow\\quad v=\\frac{c}{n\\cos\\alpha}\\quad\\Rightarrow\\quad\\boxed{v=\\frac{c\\sqrt{R^2+4r^2}}{nR}}$$\n\n(Observação: a condição física para haver essa radiação é $v>c/n$, ou seja, $\\beta>1/n$; o enunciado escreve $\\beta>1$, o que seria impossível.)"
  }
 ]
