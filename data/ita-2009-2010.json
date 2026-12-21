@@ -444,7 +444,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d21.png",
   "st": "Um disco, com o eixo de rotação inclinado de um ângulo $\\alpha$ em relação à vertical, gira com velocidade angular $\\omega$ constante. O disco encontra-se imerso numa região do espaço onde existe um campo magnético $\\vec B$ uniforme e constante, orientado paralelamente ao eixo de rotação do disco. Uma partícula de massa $m$ e carga $q>0$ encontra-se no plano do disco, em repouso em relação a este, e situada a uma distância $R$ do centro, conforme a figura. Sendo $\\mu$ o coeficiente de atrito da partícula com o disco e $g$ a aceleração da gravidade, determine até que valor de $\\omega$ o disco pode girar de modo que a partícula permaneça em repouso.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\omega_{max}=\\dfrac{-qBR+\\sqrt{q^2B^2R^2+4m^2gR\\,(\\mu\\cos\\alpha-\\sin\\alpha)}}{2mR}$ (força magnética radial para fora; se a rotação for no sentido oposto, trocar $-qBR$ por $+qBR$); exige $\\mu>\\tan\\alpha$",
+  "res": "A velocidade da partícula está no plano do disco e $\\vec B$ é perpendicular a ele, logo a força magnética $F_m=q\\,\\omega R\\,B$ é **radial** e está no plano do disco. A normal só equilibra a componente do peso perpendicular ao disco:\n\n$$N=mg\\cos\\alpha.$$\n\nNo plano do disco atuam: a componente do peso $mg\\sin\\alpha$ (sempre \"ladeira abaixo\"), a força magnética radial e o atrito. Para o movimento circular uniforme, a resultante no plano deve ser $m\\omega^2R$ para o centro.\n\n**Sentido da força magnética.** Com a rotação no mesmo sentido de $\\vec B$ (anti-horária vista de onde aponta $\\vec B$), $\\vec v\\times\\vec B$ aponta para fora do centro. Então o atrito precisa fornecer $m\\omega^2R+qBR\\omega$ para dentro, mais o que equilibra a componente do peso.\n\n**Pior posição:** o ponto mais baixo da trajetória, onde a componente do peso também aponta para fora. Ali:\n\n$$m\\omega^2R+qBR\\,\\omega+mg\\sin\\alpha\\le\\mu\\,mg\\cos\\alpha$$\n\n$$mR\\,\\omega^2+qBR\\,\\omega-mg\\,(\\mu\\cos\\alpha-\\sin\\alpha)\\le0$$\n\n$$\\boxed{\\omega_{max}=\\frac{-qBR+\\sqrt{q^2B^2R^2+4m^2gR\\,(\\mu\\cos\\alpha-\\sin\\alpha)}}{2mR}}$$\n\nIsso exige $\\mu>\\tan\\alpha$; caso contrário a partícula escorrega mesmo com o disco parado.\n\nSe o disco girar no sentido oposto, a força magnética aponta para o centro e ajuda. A condição fica $|m\\omega^2R-qBR\\omega|+mg\\sin\\alpha\\le\\mu mg\\cos\\alpha$, cujo limite superior é a mesma expressão com $+qBR$ no lugar de $-qBR$."
  },
  {
   "id": "ita10-d22",
@@ -460,7 +461,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d22.png",
   "st": "Um pequeno bloco desliza sobre uma rampa e logo em seguida por um \"loop\" circular de raio $R$, onde há um rasgo de comprimento de arco $2R\\varphi$, como ilustrado na figura. Sendo $g$ a aceleração da gravidade e desconsiderando qualquer atrito, obtenha a expressão para a altura inicial em que o bloco deve ser solto de forma a vencer o rasgo e continuar em contato com o restante da pista.\n\n{{fig}}",
-  "gab": null
+  "gab": "$h=R\\left(1+\\cos\\varphi+\\dfrac1{2\\cos\\varphi}\\right)$",
+  "res": "O bloco deixa a pista na borda do rasgo, a um ângulo $\\varphi$ da vertical, com velocidade $v$ tangente à pista, ou seja, inclinada de $\\varphi$ acima da horizontal. Para cair exatamente na outra borda, simétrica, o alcance do lançamento oblíquo deve ser a corda $2R\\sin\\varphi$:\n\n$$\\frac{v^2\\sin2\\varphi}{g}=2R\\sin\\varphi\\ \\Rightarrow\\ v^2=\\frac{gR}{\\cos\\varphi}.$$\n\nNesse ponto o bloco ainda está em contato ($N\\ge0$), pois $\\dfrac{v^2}{R}=\\dfrac{g}{\\cos\\varphi}\\ge g\\cos\\varphi$.\n\nA borda está a uma altura $R(1+\\cos\\varphi)$ acima do ponto mais baixo. Por conservação de energia:\n\n$$gh=gR\\,(1+\\cos\\varphi)+\\frac{v^2}2$$\n\n$$\\boxed{h=R\\left(1+\\cos\\varphi+\\frac1{2\\cos\\varphi}\\right)}$$"
  },
  {
   "id": "ita10-d23",
@@ -475,7 +477,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d23.png",
   "st": "Uma massa $m_1$ com velocidade inicial $V_0$ colide com um sistema massa-mola $m_2$ e constante elástica $k$, inicialmente em repouso sobre uma superfície sem atrito, conforme ilustra a figura. Determine o máximo comprimento de compressão da mola, considerando desprezível a sua massa.\n\n{{fig}}",
-  "gab": null
+  "gab": "$x_{max}=V_0\\sqrt{\\dfrac{m_1m_2}{k\\,(m_1+m_2)}}$",
+  "res": "A compressão é máxima quando as duas massas têm a mesma velocidade:\n\n$$m_1V_0=(m_1+m_2)\\,u\\ \\Rightarrow\\ u=\\frac{m_1V_0}{m_1+m_2}.$$\n\nSem atrito, a energia mecânica se conserva:\n\n$$\\frac12m_1V_0^2=\\frac12(m_1+m_2)\\,u^2+\\frac12kx^2\\ \\Rightarrow\\ \\frac12kx^2=\\frac12\\,\\frac{m_1m_2}{m_1+m_2}\\,V_0^2$$\n\n$$\\boxed{x_{max}=V_0\\sqrt{\\frac{m_1m_2}{k\\,(m_1+m_2)}}}$$"
  },
  {
   "id": "ita10-d24",
@@ -490,7 +493,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d24.png",
   "st": "Uma esfera maciça de massa específica $\\rho$ e volume $V$ está imersa entre dois líquidos, cujas massas específicas são $\\rho_1$ e $\\rho_2$, respectivamente, estando suspensa por uma corda e uma mola de constante elástica $k$, conforme mostra a figura. No equilíbrio, 70% do volume da esfera está no líquido 1 e 30% no líquido 2. Sendo $g$ a aceleração da gravidade, determine a força de tração na corda.\n\n{{fig}}",
-  "gab": null
+  "gab": "Corda presa ao teto: $T=\\dfrac{\\sqrt3}2\\,(\\rho-0{,}7\\rho_1-0{,}3\\rho_2)\\,Vg$ (no fio que segura a esfera: $(\\rho-0{,}7\\rho_1-0{,}3\\rho_2)\\,Vg$; na mola: metade disso)",
+  "res": "**Esfera.** O fio vertical sustenta o peso menos os empuxos dos dois líquidos:\n\n$$T_0=\\rho Vg-\\rho_1(0{,}7V)g-\\rho_2(0{,}3V)g=(\\rho-0{,}7\\rho_1-0{,}3\\rho_2)\\,Vg.$$\n\n**Nó.** A corda faz $60^\\circ$ com o teto, isto é, $30^\\circ$ com a vertical; a mola é perpendicular à corda e faz $60^\\circ$ com a vertical. Como corda e mola são perpendiculares, cada uma equilibra a projeção de $T_0$ na sua direção:\n\n$$T=T_0\\cos30^\\circ,\\qquad F_{mola}=T_0\\cos60^\\circ.$$\n\n$$\\boxed{T=\\frac{\\sqrt3}2\\,(\\rho-0{,}7\\rho_1-0{,}3\\rho_2)\\,Vg}$$\n\nA força na mola é $\\dfrac12\\,(\\rho-0{,}7\\rho_1-0{,}3\\rho_2)\\,Vg$, e sua deformação, essa força dividida por $k$."
  },
  {
   "id": "ita10-d25",
@@ -505,7 +509,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d25.png",
   "st": "Uma parte de um cilindro está preenchida com um mol de um gás ideal monoatômico a uma pressão $P_0$ e temperatura $T_0$. Um êmbolo de massa desprezível separa o gás da outra seção do cilindro, na qual há vácuo e uma mola em seu comprimento natural presa ao êmbolo e à parede oposta do cilindro, como mostra a figura (a). O sistema está termicamente isolado e o êmbolo, inicialmente fixo, é então solto, deslocando-se vagarosamente até passar pela posição de equilíbrio, em que a sua aceleração é nula e o volume ocupado pelo gás é o dobro do original, conforme mostra a figura (b). Desprezando os atritos, determine a temperatura do gás na posição de equilíbrio em função da sua temperatura inicial.\n\n{{fig}}",
-  "gab": null
+  "gab": "$T=\\dfrac{6}{7}\\,T_0$",
+  "res": "O sistema é isolado ($Q=0$) e do outro lado há vácuo: todo o trabalho do gás vai para a energia elástica da mola,\n\n$$\\Delta U=-W=-\\frac12kx^2.$$\n\n**Equilíbrio final:** $PA=kx$, com $Ax=\\Delta V=V_0$. Então\n\n$$\\frac12kx^2=\\frac12\\,(kx)\\,x=\\frac12\\,PA\\,x=\\frac12\\,PV_0.$$\n\nCom $P=\\dfrac{RT}{2V_0}$ (um mol, volume $2V_0$): $\\dfrac12PV_0=\\dfrac{RT}4$.\n\n**Gás monoatômico:** $\\Delta U=\\dfrac32R\\,(T-T_0)$. Logo\n\n$$\\frac32R\\,(T-T_0)=-\\frac{RT}4\\ \\Rightarrow\\ 6T-6T_0=-T$$\n\n$$\\boxed{T=\\frac67\\,T_0}$$"
  },
  {
   "id": "ita10-d26",
@@ -519,7 +524,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d26.png",
   "st": "A figura mostra uma barra LM de $10\\sqrt2\\ \\mathrm{cm}$ de comprimento, formando um ângulo de $45^\\circ$ com a horizontal, tendo o seu centro situado a $x=30{,}0\\ \\mathrm{cm}$ de uma lente divergente, com distância focal igual a $20{,}0\\ \\mathrm{cm}$, e a $y=10{,}0\\ \\mathrm{cm}$ acima do eixo ótico da mesma. Determine o comprimento da imagem da barra e faça um desenho esquemático para mostrar a orientação da imagem.\n\n{{fig}}",
-  "gab": null
+  "gab": "Imagem virtual e direita, de comprimento $\\dfrac{160\\sqrt{10}}{99}\\approx5{,}1\\ \\mathrm{cm}$, inclinada cerca de $72^\\circ$ com o eixo ($\\tan=3$), entre $11{,}1$ e $12{,}7\\ \\mathrm{cm}$ da lente, do lado do objeto",
+  "res": "Lente divergente: $f=-20\\ \\mathrm{cm}$. As extremidades da barra são M (a $25\\ \\mathrm{cm}$ da lente e $15\\ \\mathrm{cm}$ acima do eixo) e L (a $35\\ \\mathrm{cm}$ e $5\\ \\mathrm{cm}$ acima do eixo).\n\n**Imagem de M** ($p=25$):\n\n$$p'=\\frac{fp}{p-f}=\\frac{-20\\cdot25}{45}=-\\frac{100}9\\approx-11{,}1\\ \\mathrm{cm},\\qquad y'=-\\frac{p'}{p}\\,y=\\frac49\\cdot15\\approx6{,}67\\ \\mathrm{cm}.$$\n\n**Imagem de L** ($p=35$):\n\n$$p'=\\frac{-20\\cdot35}{55}=-\\frac{140}{11}\\approx-12{,}7\\ \\mathrm{cm},\\qquad y'=\\frac4{11}\\cdot5\\approx1{,}82\\ \\mathrm{cm}.$$\n\nAs duas imagens são virtuais (do mesmo lado do objeto) e direitas. A imagem de um segmento por uma lente delgada é um segmento, com\n\n$$\\Delta x=\\frac{140}{11}-\\frac{100}9=\\frac{160}{99}\\ \\mathrm{cm},\\qquad\\Delta y=\\frac{20}3-\\frac{20}{11}=\\frac{160}{33}\\ \\mathrm{cm}.$$\n\n$$\\boxed{\\ell'=\\frac{160}{99}\\sqrt{1+3^2}=\\frac{160\\sqrt{10}}{99}\\approx5{,}1\\ \\mathrm{cm}}$$\n\n**Esboço da orientação:** a imagem L'M' fica entre $11{,}1$ e $12{,}7\\ \\mathrm{cm}$ à esquerda da lente, acima do eixo. M' está mais perto da lente e mais alto ($6{,}7\\ \\mathrm{cm}$), L' mais longe e mais baixo ($1{,}8\\ \\mathrm{cm}$). A imagem tem a mesma orientação da barra (sobe para a direita), mas mais \"em pé\": inclinação com $\\tan=3$, cerca de $72^\\circ$ com o eixo, em vez de $45^\\circ$."
  },
  {
   "id": "ita10-d27",
@@ -533,7 +539,8 @@
   ],
   "fig": null,
   "st": "Derive a 3ª Lei de Kepler do movimento planetário a partir da Lei da Gravitação Universal de Newton considerando órbitas circulares.",
-  "gab": null
+  "gab": "$\\dfrac{T^2}{r^3}=\\dfrac{4\\pi^2}{GM}$ (constante para todos os planetas)",
+  "res": "Num planeta de massa $m$ em órbita circular de raio $r$ em torno do Sol (massa $M$), a gravitação é a resultante centrípeta:\n\n$$\\frac{GMm}{r^2}=m\\,\\omega^2r=m\\,\\frac{4\\pi^2}{T^2}\\,r.$$\n\nDaí\n\n$$\\boxed{\\frac{T^2}{r^3}=\\frac{4\\pi^2}{GM}}$$\n\nO lado direito depende só da massa do Sol, e não do planeta: o quadrado do período é proporcional ao cubo do raio da órbita, que é a 3ª Lei de Kepler."
  },
  {
   "id": "ita10-d28",
@@ -548,7 +555,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d28.png",
   "st": "Considere uma espira retangular de lados $\\sqrt3\\,a$ e $a$, respectivamente, em que circula uma corrente $I$, de acordo com a figura. A espira pode girar livremente em torno do eixo $z$. Nas proximidades da espira há um fio infinito, paralelo ao eixo $z$, que corta o plano $xy$ no ponto $x=a/2$ e $y=0$. Se pelo fio passa uma corrente de mesma magnitude $I$, calcule o momento resultante da força magnética sobre a espira em relação ao eixo $z$, quando esta encontra-se no plano $yz$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$|\\tau_z|=\\dfrac{\\sqrt3\\,\\mu_0I^2a}{4\\pi}$ (no sentido $-z$, horário visto de cima)",
+  "res": "A espira está no plano $yz$, com os lados verticais em $y=\\pm\\tfrac{a\\sqrt3}2$ (comprimento $a$) e os horizontais ao longo de $y$. O fio está em $(a/2,\\,0)$, com corrente em $+z$.\n\n**Lados horizontais:** corrente ao longo de $y$ e campo do fio no plano $xy$, logo a força é paralela a $z$. Ela não dá momento em relação ao eixo $z$.\n\n**Lados verticais:** paralelos ao fio, ambos a uma distância\n\n$$d=\\sqrt{\\left(\\tfrac a2\\right)^2+\\left(\\tfrac{a\\sqrt3}2\\right)^2}=a,$$\n\ncom força de módulo\n\n$$F=\\frac{\\mu_0I^2}{2\\pi a}\\cdot a=\\frac{\\mu_0I^2}{2\\pi}.$$\n\n- Lado em $y=+\\tfrac{a\\sqrt3}2$ (corrente $+z$, atração): direção $\\left(\\tfrac12,\\,-\\tfrac{\\sqrt3}2\\right)$, $\\tau_z=xF_y-yF_x=-\\tfrac{a\\sqrt3}2\\cdot\\tfrac F2$.\n- Lado em $y=-\\tfrac{a\\sqrt3}2$ (corrente $-z$, repulsão): direção $\\left(-\\tfrac12,\\,-\\tfrac{\\sqrt3}2\\right)$, $\\tau_z=-\\left(-\\tfrac{a\\sqrt3}2\\right)\\left(-\\tfrac F2\\right)=-\\tfrac{a\\sqrt3}2\\cdot\\tfrac F2$.\n\n**Momento resultante:**\n\n$$\\tau_z=-\\frac{\\sqrt3\\,a}{2}\\,F$$\n\n$$\\boxed{|\\tau_z|=\\frac{\\sqrt3\\,\\mu_0I^2a}{4\\pi}}$$\n\nno sentido $-z$ (horário visto de cima)."
  },
  {
   "id": "ita10-d29",
@@ -563,7 +571,8 @@
   ],
   "fig": "figuras/ita-2010/ita10-d29.png",
   "st": "O olho humano é uma câmara com um pequeno diafragma de entrada (pupila), uma lente (cristalino) e uma superfície fotossensível (retina). Chegando à retina, os fótons produzem impulsos elétricos que são conduzidos pelo nervo ótico até o cérebro, onde são decodificados. Quando devidamente acostumada à obscuridade, a pupila se dilata até um raio de $3\\ \\mathrm{mm}$ e o olho pode ser sensibilizado por apenas 400 fótons por segundo. Numa noite muito escura, duas fontes monocromáticas, ambas com potência de $6\\times10^{-5}\\ \\mathrm W$, emitem, respectivamente, luz azul ($\\lambda=475\\ \\mathrm{nm}$) e vermelha ($\\lambda=650\\ \\mathrm{nm}$) isotropicamente, isto é, em todas as direções. Desprezando a absorção de luz pelo ar e considerando a área da pupila circular, qual das duas fontes pode ser vista a uma maior distância? Justifique com cálculos.\n\n**Dados:** $h=6{,}62\\times10^{-34}\\ \\mathrm{m^2kg/s}$; $c=3\\times10^8\\ \\mathrm{m/s}$.\n\n{{fig}}",
-  "gab": null
+  "gab": "A vermelha: alcance $\\approx1{,}05\\times10^3\\ \\mathrm m$, contra $\\approx9{,}0\\times10^2\\ \\mathrm m$ da azul ($d\\propto\\sqrt\\lambda$)",
+  "res": "Uma fonte de potência $P$ emite $\\dfrac{P\\lambda}{hc}$ fótons por segundo, espalhados numa esfera de área $4\\pi d^2$. Na pupila (área $\\pi r^2$) chegam\n\n$$n=\\frac{P\\lambda}{hc}\\cdot\\frac{\\pi r^2}{4\\pi d^2}=\\frac{P\\lambda r^2}{4hc\\,d^2}.$$\n\nA fonte é vista enquanto $n\\ge400\\ \\text{fótons/s}$:\n\n$$d_{max}=\\sqrt{\\frac{P\\lambda r^2}{1600\\,hc}}.$$\n\nCom mesma potência, $d_{max}\\propto\\sqrt\\lambda$: a luz vermelha tem fótons menos energéticos e, portanto, mais fótons por segundo.\n\n$$d_{azul}=\\sqrt{\\frac{6\\times10^{-5}\\cdot475\\times10^{-9}\\cdot(3\\times10^{-3})^2}{1600\\cdot6{,}62\\times10^{-34}\\cdot3\\times10^8}}\\approx9{,}0\\times10^2\\ \\mathrm m$$\n\n$$d_{verm}=d_{azul}\\sqrt{\\frac{650}{475}}\\approx1{,}05\\times10^3\\ \\mathrm m$$\n\n$$\\boxed{\\text{A fonte vermelha pode ser vista a maior distância}}$$"
  },
  {
   "id": "ita10-d30",
@@ -577,6 +586,7 @@
   ],
   "fig": "figuras/ita-2010/ita10-d30.png",
   "st": "No gráfico da figura estão representadas as características de um gerador, de força eletromotriz igual a $\\varepsilon$ e resistência interna $r$, e um receptor ativo de força contraeletromotriz $\\varepsilon'$ e resistência interna $r'$. Sabendo que os dois estão interligados, determine a resistência interna e o rendimento para o gerador e para o receptor.\n\n{{fig}}",
-  "gab": null
+  "gab": "Gerador: $r=20\\ \\Omega$, $\\eta=60\\%$; receptor: $r'=10\\ \\Omega$, $\\eta'\\approx67\\%$",
+  "res": "**Gerador** (reta decrescente, $U=\\varepsilon-rI$): $\\varepsilon=100\\ \\mathrm V$ e\n\n$$r=\\frac{100-20}{4}=20\\ \\Omega.$$\n\n**Receptor** (reta crescente, $U=\\varepsilon'+r'I$): $\\varepsilon'=40\\ \\mathrm V$ e\n\n$$r'=\\frac{80-40}4=10\\ \\Omega.$$\n\n**Ponto de operação** (interseção das retas): $I=2\\ \\mathrm A$, $U=60\\ \\mathrm V$. Confere: $I=\\dfrac{\\varepsilon-\\varepsilon'}{r+r'}=\\dfrac{60}{30}=2\\ \\mathrm A$.\n\n**Rendimentos:**\n\n$$\\boxed{\\eta_{ger}=\\frac{U}{\\varepsilon}=\\frac{60}{100}=60\\%}\\qquad\\boxed{\\eta_{rec}=\\frac{\\varepsilon'}{U}=\\frac{40}{60}\\approx67\\%}$$"
  }
 ]
