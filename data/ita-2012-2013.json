@@ -447,7 +447,8 @@
   ],
   "fig": null,
   "st": "Considere as seguintes relações fundamentais da dinâmica relativística de uma partícula: a massa relativística $m=m_0\\gamma$, o momentum relativístico $p=m_0\\gamma v$ e a energia relativística $E=m_0\\gamma c^2$, em que $m_0$ é a massa de repouso da partícula e $\\gamma=1/\\sqrt{1-v^2/c^2}$ é o fator de Lorentz. Demonstre que $E^2-p^2c^2=\\left(m_0c^2\\right)^2$ e, com base nessa relação, discuta a afirmação: \"Toda partícula com massa de repouso nula viaja com a velocidade da luz $c$\".",
-  "gab": null
+  "gab": "$E^2-p^2c^2=m_0^2\\gamma^2c^4\\left(1-\\dfrac{v^2}{c^2}\\right)=(m_0c^2)^2$; com $m_0=0$, $E=pc$ e $v=\\dfrac{pc^2}{E}=c$: a afirmação é verdadeira",
+  "res": "**Demonstração.**\n\n$$E^2-p^2c^2=m_0^2\\gamma^2c^4-m_0^2\\gamma^2v^2c^2=m_0^2\\gamma^2c^4\\left(1-\\frac{v^2}{c^2}\\right)=m_0^2c^4,$$\n\npois $\\gamma^2\\left(1-\\dfrac{v^2}{c^2}\\right)=1$. Logo\n\n$$\\boxed{E^2-p^2c^2=(m_0c^2)^2}$$\n\n**Discussão.** Das definições, $\\dfrac pE=\\dfrac{v}{c^2}$, ou seja, $v=\\dfrac{pc^2}{E}$, relação que vale também no limite $m_0\\to0$. Para uma partícula com $m_0=0$ e energia não nula, a relação demonstrada dá $E=pc$, e então\n\n$$v=\\frac{pc^2}{pc}=c.$$\n\nAssim, a afirmação é **verdadeira**: uma partícula sem massa de repouso (como o fóton) só pode existir viajando a $c$. Se tivesse $v<c$, $\\gamma$ seria finito e $E=m_0\\gamma c^2$ seria nula: ela não carregaria energia nem momento."
  },
  {
   "id": "ita13-d22",
@@ -462,7 +463,8 @@
   ],
   "fig": "figuras/ita-2013/ita13-d22.png",
   "st": "Um recipiente é inicialmente aberto para a atmosfera a temperatura de $0\\ {}^\\circ\\mathrm C$. A seguir, o recipiente é fechado e imerso num banho térmico com água em ebulição. Ao atingir o novo equilíbrio, observa-se o desnível do mercúrio indicado na escala das colunas do manômetro. Construa um gráfico $P\\times T$ para os dois estados do ar no interior do recipiente e o extrapole para encontrar a temperatura $T_0$ quando a pressão $P=0$, interpretando fisicamente este novo estado à luz da teoria cinética dos gases.\n\n{{fig}}",
-  "gab": null
+  "gab": "Estados: $(0\\ ^\\circ\\mathrm C;\\ 76\\ \\mathrm{cmHg})$ e $(100\\ ^\\circ\\mathrm C;\\ 104\\ \\mathrm{cmHg})$; a reta extrapolada dá $P=0$ em $T_0\\approx-271\\ ^\\circ\\mathrm C$ ($\\approx2\\ \\mathrm K$), próximo do zero absoluto, em que cessaria a agitação térmica das moléculas",
+  "res": "**Estado 1:** o recipiente foi fechado aberto à atmosfera, a $0\\ ^\\circ\\mathrm C$; as colunas estão niveladas: $P_1=P_{atm}=76\\ \\mathrm{cmHg}$, $T_1=0\\ ^\\circ\\mathrm C$.\n\n**Estado 2:** pela escala, o mercúrio desceu até $-14\\ \\mathrm{cm}$ do lado do recipiente e subiu até $+14\\ \\mathrm{cm}$ do lado aberto: desnível de $28\\ \\mathrm{cm}$. Então $P_2=76+28=104\\ \\mathrm{cmHg}$, a $T_2=100\\ ^\\circ\\mathrm C$ (desprezando a pequena variação de volume do ar).\n\n**Gráfico $P\\times T$:** reta pelos pontos $(0;\\ 76)$ e $(100;\\ 104)$, com inclinação $0{,}28\\ \\mathrm{cmHg/^\\circ C}$:\n\n$$P=76+0{,}28\\,T\\quad(T\\ \\text{em}\\ ^\\circ\\mathrm C).$$\n\nExtrapolando até $P=0$:\n\n$$\\boxed{T_0=-\\frac{76}{0{,}28}\\approx-271\\ ^\\circ\\mathrm C\\approx2\\ \\mathrm K}$$\n\nvalor próximo do zero absoluto ($-273\\ ^\\circ\\mathrm C$), dentro da precisão da leitura.\n\n**Interpretação.** Pela teoria cinética, $P=\\dfrac13\\rho\\overline{v^2}$ e a energia cinética média das moléculas é proporcional à temperatura absoluta. Pressão nula corresponde a moléculas sem movimento de translação (sem choques com as paredes): é o **zero absoluto**. Na prática, o gás se liquefaz antes e o modelo de gás ideal deixa de valer."
  },
  {
   "id": "ita13-d23",
@@ -477,7 +479,8 @@
   ],
   "fig": "figuras/ita-2013/ita13-d23.png",
   "st": "Num plano horizontal $x\\times y$, um projétil de massa $m$ é lançado com velocidade $\\vec v$, na direção $\\theta$ com o eixo $x$, contra o centro de massa de uma barra rígida, homogênea, de comprimento $L$ e massa $M$, que se encontra inicialmente em repouso a uma distância $D$ de uma parede, conforme a figura. Após uma primeira colisão elástica com a barra, o projétil retrocede e colide elasticamente com a parede. Desprezando qualquer atrito, determine o intervalo de valores de $\\theta$ para que ocorra uma segunda colisão com a barra, e também o tempo decorrido entre esta e a anterior na parede.\n\n{{fig}}",
-  "gab": null
+  "gab": "Segunda colisão se $M>3m$ e $0\\le\\tan\\theta\\le\\dfrac{L(M-3m)}{4D(M+m)}$; tempo entre a parede e a segunda colisão: $\\Delta t=\\dfrac{D(M+m)^2}{v\\cos\\theta\\,(M-m)(M-3m)}$",
+  "res": "O projétil atinge o centro de massa da barra; sem atrito, o impulso é perpendicular à barra (direção $x$) e passa pelo centro de massa: a barra só translada em $x$, e a componente $y$ da velocidade do projétil, $v\\sin\\theta$, não muda.\n\n**Primeira colisão** (elástica, unidimensional em $x$, com $u=v\\cos\\theta$):\n\n$$u_1=\\frac{m-M}{m+M}u\\ \\ (\\text{volta se }M>m),\\qquad V=\\frac{2m}{m+M}u.$$\n\nSeja $w=|u_1|=\\dfrac{M-m}{M+m}u$. O projétil vai até a parede (distância $D$), volta com $w$ e precisa alcançar a barra, que se afasta com $V$.\n\n**Condição de alcance:** $w>V\\Rightarrow M-m>2m\\Rightarrow M>3m$.\n\n**Instante da segunda colisão** (contado da primeira): o projétil, em $x=w(t-D/w)$, alcança a barra, em $x=D+Vt$:\n\n$$t_2=\\frac{2D}{w-V},\\qquad w-V=\\frac{M-3m}{M+m}\\,v\\cos\\theta.$$\n\n**Condição geométrica:** nesse tempo, o projétil se desloca $v\\sin\\theta\\,t_2$ em $y$, e deve ainda atingir a barra ($|y|\\le L/2$):\n\n$$v\\sin\\theta\\cdot\\frac{2D(M+m)}{(M-3m)v\\cos\\theta}\\le\\frac L2\\quad\\Rightarrow\\quad\\boxed{0\\le\\tan\\theta\\le\\frac{L(M-3m)}{4D(M+m)}\\quad(M>3m)}$$\n\n**Tempo entre a parede e a segunda colisão:** com $w+V=v\\cos\\theta$,\n\n$$\\Delta t=t_2-\\frac Dw=\\frac{D(w+V)}{w(w-V)}\\quad\\Rightarrow\\quad\\boxed{\\Delta t=\\frac{D(M+m)^2}{v\\cos\\theta\\,(M-m)(M-3m)}}$$"
  },
  {
   "id": "ita13-d24",
@@ -491,7 +494,8 @@
   ],
   "fig": "figuras/ita-2013/ita13-d24.png",
   "st": "Dois radiotelescópios num mesmo plano com duas estrelas operam como um interferômetro na frequência de $2{,}1\\ \\mathrm{GHz}$. As estrelas são interdistantes de $L=5{,}0$ anos-luz e situam-se a uma distância $D=2{,}5\\times10^7$ anos-luz da Terra. Ver figura. Calcule a separação mínima, $d$, entre os dois radiotelescópios necessária para distinguir as estrelas. Sendo $\\theta\\ll1$ em radianos, use a aproximação $\\theta\\simeq\\tan\\theta\\simeq\\mathrm{sen}\\,\\theta$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$d=\\dfrac{\\lambda D}{2L}\\approx3{,}6\\times10^5\\ \\mathrm m$ (critério: franjas de uma estrela sobre os mínimos da outra; com $\\lambda/d=L/D$, $d\\approx7{,}1\\times10^5\\ \\mathrm m$)",
+  "res": "Comprimento de onda e separação angular das estrelas:\n\n$$\\lambda=\\frac cf=\\frac{3{,}0\\times10^8}{2{,}1\\times10^9}\\approx0{,}143\\ \\mathrm m,\\qquad\\Delta\\theta=\\frac LD=\\frac{5{,}0}{2{,}5\\times10^7}=2{,}0\\times10^{-7}\\ \\mathrm{rad}.$$\n\nPara cada estrela, a diferença de caminho entre as antenas é $d\\sin\\theta\\approx d\\theta$, que fixa a fase do sinal combinado no detector. As estrelas são distinguidas quando seus padrões de franjas ficam defasados de meia franja (máximo de uma sobre o mínimo da outra):\n\n$$d\\,\\Delta\\theta=\\frac\\lambda2\\quad\\Rightarrow\\quad d=\\frac{\\lambda D}{2L}=\\frac{0{,}143}{2\\cdot2{,}0\\times10^{-7}}\\quad\\Rightarrow\\quad\\boxed{d\\approx3{,}6\\times10^5\\ \\mathrm m}$$\n\n(Com o critério de resolução $\\lambda/d=\\Delta\\theta$, análogo ao de Rayleigh, obtém-se o dobro: $d\\approx7{,}1\\times10^5\\ \\mathrm m$.)"
  },
  {
   "id": "ita13-d25",
@@ -505,7 +509,8 @@
   ],
   "fig": null,
   "st": "Em atmosfera de ar calmo e densidade uniforme $d_a$, um balão aerostático, inicialmente de densidade $d$, desce verticalmente com aceleração constante de módulo $a$. A seguir, devido a uma variação de massa e de volume, o balão passa a subir verticalmente com aceleração de mesmo módulo $a$. Determine a variação relativa do volume em função da variação relativa da massa e das densidades $d_a$ e $d$.",
-  "gab": null
+  "gab": "$\\dfrac{\\Delta V}{V}=\\dfrac{2d-d_a}{d_a}\\left(1+\\dfrac{\\Delta m}{m}\\right)-1=\\dfrac{2(d-d_a)+(2d-d_a)\\frac{\\Delta m}{m}}{d_a}$",
+  "res": "Desprezando a resistência do ar, com $m=dV$:\n\n**Descida** (aceleração $a$ para baixo):\n\n$$mg-d_aVg=ma\\quad\\Rightarrow\\quad a=g\\left(1-\\frac{d_a}{d}\\right).$$\n\n**Subida** (nova densidade $d'=m'/V'$, aceleração $a$ para cima):\n\n$$d_aV'g-m'g=m'a\\quad\\Rightarrow\\quad a=g\\left(\\frac{d_a}{d'}-1\\right).$$\n\nIgualando: $\\dfrac{d_a}{d'}=2-\\dfrac{d_a}{d}$, ou seja, $d'=\\dfrac{d\\,d_a}{2d-d_a}$. Como $d'=\\dfrac{m(1+\\Delta m/m)}{V(1+\\Delta V/V)}=d\\,\\dfrac{1+\\Delta m/m}{1+\\Delta V/V}$:\n\n$$1+\\frac{\\Delta V}{V}=\\frac{2d-d_a}{d_a}\\left(1+\\frac{\\Delta m}{m}\\right)$$\n\n$$\\boxed{\\frac{\\Delta V}{V}=\\frac{2(d-d_a)+(2d-d_a)\\dfrac{\\Delta m}{m}}{d_a}}$$"
  },
  {
   "id": "ita13-d26",
@@ -520,7 +525,8 @@
   ],
   "fig": null,
   "st": "Um mol de um gás ideal sofre uma expansão adiabática reversível de um estado inicial cuja pressão é $P_i$ e o volume é $V_i$ para um estado final em que a pressão é $P_f$ e o volume é $V_f$. Sabe-se que $\\gamma=C_p/C_v$ é o expoente de Poisson, em que $C_p$ e $C_v$ são os respectivos calores molares a pressão e a volume constantes. Obtenha a expressão do trabalho realizado pelo gás em função de $P_i$, $V_i$, $P_f$, $V_f$ e $\\gamma$.",
-  "gab": null
+  "gab": "$W=\\dfrac{P_iV_i-P_fV_f}{\\gamma-1}$",
+  "res": "Na expansão adiabática, $Q=0$, e pela primeira lei o trabalho do gás é a perda de energia interna: $W=-\\Delta U=C_v(T_i-T_f)$ (um mol).\n\nCom $PV=RT$ e $C_p-C_v=R$, $C_v=\\dfrac{R}{\\gamma-1}$. Assim,\n\n$$W=\\frac{R(T_i-T_f)}{\\gamma-1}\\quad\\Rightarrow\\quad\\boxed{W=\\frac{P_iV_i-P_fV_f}{\\gamma-1}}$$\n\n(O mesmo resultado sai de $\\int P\\,dV$ com $PV^\\gamma$ constante.)"
  },
  {
   "id": "ita13-d27",
@@ -535,7 +541,8 @@
   ],
   "fig": "figuras/ita-2013/ita13-d27.png",
   "st": "Um dispositivo é usado para determinar a distribuição de velocidades de um gás. Em $t=0$, com os orifícios $O'$ e $O$ alinhados no eixo $z$, moléculas ejetadas de $O'$, após passar por um colimador, penetram no orifício $O$ do tambor de raio interno $R$, que gira com velocidade angular constante $\\omega$. Considere, por simplificação, que neste instante inicial ($t=0$) as moléculas em movimento encontram-se agrupadas em torno do centro do orifício $O$. Enquanto o tambor gira, conforme mostra a figura, tais moléculas movem-se horizontalmente no interior deste ao longo da direção do eixo $z$, cada qual com sua própria velocidade, sendo paulatinamente depositadas na superfície interna do tambor no final de seus percursos. Nestas condições, obtenha em função do ângulo $\\theta$ a expressão para $v-v_{\\min}$, em que $v$ é a velocidade da molécula depositada correspondente ao giro $\\theta$ do tambor e $v_{\\min}$ é a menor velocidade possível para que as moléculas sejam depositadas durante a primeira volta deste.\n\n{{fig}}",
-  "gab": null
+  "gab": "$v-v_{min}=\\dfrac{R\\omega(2\\pi-\\theta)}{\\pi\\theta}$, com $v=\\dfrac{2R\\omega}{\\theta}$ e $v_{min}=\\dfrac{R\\omega}{\\pi}$",
+  "res": "A molécula atravessa o diâmetro do tambor ($2R$) com velocidade $v$, enquanto o tambor gira com $\\omega$. Ela se deposita no ponto da superfície que, nesse instante, está na posição diametralmente oposta à entrada; o tambor girou\n\n$$\\theta=\\omega\\frac{2R}{v}\\quad\\Rightarrow\\quad v=\\frac{2R\\omega}{\\theta}.$$\n\nPara depositar ainda na primeira volta, $\\theta\\le2\\pi$, então $v_{min}=\\dfrac{2R\\omega}{2\\pi}=\\dfrac{R\\omega}{\\pi}$. Logo\n\n$$\\boxed{v-v_{min}=\\frac{2R\\omega}{\\theta}-\\frac{R\\omega}{\\pi}=\\frac{R\\omega(2\\pi-\\theta)}{\\pi\\theta}}$$"
  },
  {
   "id": "ita13-d28",
@@ -550,7 +557,8 @@
   ],
   "fig": "figuras/ita-2013/ita13-d28.png",
   "st": "O experimento mostrado na figura foi montado para elevar a temperatura de certo líquido no menor tempo possível, dispendendo uma quantidade de calor $Q$. Na figura, $G$ é um gerador de força eletromotriz $\\varepsilon$, com resistência elétrica interna $r$, e $R$ é a resistência externa submersa no líquido. Desconsiderando trocas de calor entre o líquido e o meio externo,\n\na) Determine o valor de $R$ e da corrente $i$ em função de $\\varepsilon$ e da potência elétrica $P$ fornecida pelo gerador nas condições impostas.\n\nb) Represente graficamente a equação característica do gerador, ou seja, a diferença de potencial $U$ em função da intensidade da corrente elétrica $i$.\n\nc) Determine o intervalo de tempo transcorrido durante o aquecimento em função de $Q$, $i$ e $\\varepsilon$.\n\n{{fig}}",
-  "gab": null
+  "gab": "a) $R=r=\\dfrac{\\varepsilon^2}{4P}$, $i=\\dfrac{2P}{\\varepsilon}$; b) reta $U=\\varepsilon-ri$, de $(0;\\varepsilon)$ a $(\\varepsilon/r;\\ 0)$, com ponto de operação $(\\varepsilon/2r;\\ \\varepsilon/2)$; c) $\\Delta t=\\dfrac{2Q}{\\varepsilon i}$",
+  "res": "**a)** Aquecer no menor tempo exige a máxima potência transferida ao resistor externo, o que ocorre quando $R=r$. Então $i=\\dfrac{\\varepsilon}{2r}$ e a potência fornecida pelo gerador ao circuito externo é\n\n$$P=Ri^2=\\frac{\\varepsilon^2}{4r}.$$\n\n$$\\boxed{R=r=\\frac{\\varepsilon^2}{4P},\\qquad i=\\frac{2P}{\\varepsilon}}$$\n\n**b)** A equação característica é $U=\\varepsilon-ri$: uma reta decrescente que corta o eixo $U$ em $\\varepsilon$ (circuito aberto) e o eixo $i$ em $i_{cc}=\\varepsilon/r$ (curto-circuito). O ponto de operação fica no meio da reta: $\\left(\\dfrac{\\varepsilon}{2r};\\ \\dfrac\\varepsilon2\\right)$.\n\n**c)** O líquido recebe $P=Ui=\\dfrac{\\varepsilon}{2}i$:\n\n$$\\Delta t=\\frac QP\\quad\\Rightarrow\\quad\\boxed{\\Delta t=\\frac{2Q}{\\varepsilon i}}$$"
  },
  {
   "id": "ita13-d29",
@@ -565,7 +573,8 @@
   ],
   "fig": null,
   "st": "Duas placas condutoras de raio $R$ e separadas por uma distância $d\\ll R$ são polarizadas com uma diferença de potencial $V$ por meio de uma bateria. Suponha sejam uniformes a densidade superficial de carga nas placas e o campo elétrico gerado no vácuo entre elas. Um pequeno disco fino, condutor, de massa $m$ e raio $r$, é colocado no centro da placa inferior. Com o sistema sob a ação da gravidade $g$, determine, em função dos parâmetros dados, a diferença de potencial mínima fornecida pela bateria para que o disco se desloque ao longo do campo elétrico na direção da placa superior.",
-  "gab": null
+  "gab": "$V_{min}=\\dfrac dr\\sqrt{\\dfrac{2mg}{\\pi\\varepsilon_0}}$",
+  "res": "O disco condutor, em contato com a placa inferior, passa a fazer parte dela: sua face superior adquire a mesma densidade de carga da placa,\n\n$$\\sigma=\\varepsilon_0E=\\frac{\\varepsilon_0V}{d}.$$\n\nA força elétrica sobre uma superfície condutora carregada é a pressão eletrostática $\\dfrac{\\sigma^2}{2\\varepsilon_0}$ vezes a área (o campo que atua na carga da superfície é a média $E/2$ entre o campo interno, nulo, e o externo):\n\n$$F=\\frac{\\sigma^2}{2\\varepsilon_0}\\pi r^2=\\frac{\\varepsilon_0V^2\\pi r^2}{2d^2}.$$\n\nO disco começa a subir quando $F=mg$:\n\n$$\\boxed{V_{min}=\\frac dr\\sqrt{\\frac{2mg}{\\pi\\varepsilon_0}}}$$\n\n(supondo o disco fino, que não perturba o campo uniforme.)"
  },
  {
   "id": "ita13-d30",
@@ -580,6 +589,7 @@
   ],
   "fig": "figuras/ita-2013/ita13-d30.png",
   "st": "Um próton em repouso é abandonado do eletrodo positivo de um capacitor de placas paralelas submetidas a uma diferença de potencial $\\varepsilon=1000\\ \\mathrm V$ e espaçadas entre si de $d=1\\ \\mathrm{mm}$, conforme a figura. A seguir, ele passa através de um pequeno orifício no segundo eletrodo para uma região de campo magnético uniforme de módulo $B=1{,}0\\ \\mathrm T$. Faça um gráfico da energia cinética do próton em função do comprimento de sua trajetória até o instante em que a sua velocidade torna-se paralela às placas do capacitor. Apresente detalhadamente seus cálculos.\n\n{{fig}}",
-  "gab": null
+  "gab": "$K$ cresce linearmente de $0$ a $1{,}0\\ \\mathrm{keV}$ ($1{,}6\\times10^{-16}\\ \\mathrm J$) nos primeiros $1{,}0\\ \\mathrm{mm}$; depois fica constante por um quarto de circunferência de raio $\\approx4{,}6\\ \\mathrm{mm}$ (arco de $\\approx7{,}2\\ \\mathrm{mm}$), até $s\\approx8{,}2\\ \\mathrm{mm}$",
+  "res": "**No capacitor** ($0\\le s\\le d$): o campo é uniforme, $E=\\varepsilon/d=10^6\\ \\mathrm{V/m}$, e a força $eE$ é constante. Pelo teorema da energia cinética,\n\n$$K(s)=eEs=\\frac{e\\varepsilon}{d}\\,s\\quad\\Rightarrow\\quad K=1{,}0\\ \\mathrm{keV}\\ \\text{por mm}.$$\n\nAo sair, $K=e\\varepsilon=1{,}0\\ \\mathrm{keV}=1{,}6\\times10^{-16}\\ \\mathrm J$ e\n\n$$v=\\sqrt{\\frac{2K}{m_p}}=\\sqrt{\\frac{2\\cdot1{,}6\\times10^{-16}}{1{,}67\\times10^{-27}}}\\approx4{,}4\\times10^5\\ \\mathrm{m/s}.$$\n\n**No campo magnético:** a força magnética não realiza trabalho, então $K$ fica constante. A trajetória é circular, de raio\n\n$$r=\\frac{m_pv}{eB}=\\frac{1{,}67\\times10^{-27}\\cdot4{,}4\\times10^5}{1{,}6\\times10^{-19}\\cdot1{,}0}\\approx4{,}6\\ \\mathrm{mm}.$$\n\nO próton entra perpendicular às placas e sua velocidade fica paralela a elas após um quarto de volta, um arco de $\\dfrac{\\pi r}{2}\\approx7{,}2\\ \\mathrm{mm}$.\n\n**Gráfico $K\\times s$:**\n\n- de $s=0$ a $s=1{,}0\\ \\mathrm{mm}$: reta crescente de $0$ a $1{,}0\\ \\mathrm{keV}$;\n- de $s=1{,}0\\ \\mathrm{mm}$ a $s\\approx8{,}2\\ \\mathrm{mm}$: patamar constante em $1{,}0\\ \\mathrm{keV}$."
  }
 ]
