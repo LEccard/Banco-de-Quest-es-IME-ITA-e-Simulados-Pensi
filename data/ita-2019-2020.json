@@ -342,7 +342,8 @@
   ],
   "fig": "figuras/ita-2020/ita20-d01.png",
   "st": "{{fig}}\n\nNa figura, o anel de raio $R$ gira com velocidade angular $\\omega$ constante e dispõe de um alvo pontual $A$ que cruza o eixo $x$ no mesmo instante em que, do centro do anel, é disparado em sua direção um projétil puntiforme com velocidade $\\vec{v}_0$. Desconsiderando a resistência do ar,\n\na) determine o ângulo $\\theta$, em relação ao eixo $x$, em que o projétil acerta o alvo;\n\nb) determine o intervalo de tempo $\\Delta t$ dispendido pelo projétil para acertar o alvo;\n\nc) a velocidade angular $\\omega$ é determinada apenas por $\\theta$ e $\\Delta t$? Justifique.",
-  "gab": null
+  "gab": "a) $\\cos\\theta=\\dfrac{v_0\\,\\Delta t}{R}$, ou $\\tan\\theta=\\dfrac{g\\,\\Delta t}{2v_0}$ (abaixo do eixo $x$); b) $\\Delta t=\\dfrac{\\sqrt{2\\left(\\sqrt{v_0^4+g^2R^2}-v_0^2\\right)}}{g}$; c) não: $\\omega=\\dfrac{\\theta+2\\pi n}{\\Delta t}$, com $n=0,1,2,\\ldots$",
+  "res": "O projétil sai do centro na horizontal: $x=v_0t$ e $y=-\\dfrac{gt^2}{2}$. Ele atinge o anel quando $x^2+y^2=R^2$.\n\n**a)** Com $\\Delta t$ do item b, o ponto de impacto fica abaixo do eixo $x$, com\n\n$$\\boxed{\\cos\\theta=\\frac{v_0\\,\\Delta t}{R}}\\qquad\\text{ou}\\qquad\\tan\\theta=\\frac{g\\,\\Delta t/2}{v_0}=\\frac{g\\,\\Delta t}{2v_0}.$$\n\n**b)** Resolvendo a equação acima:\n\n$$v_0^2t^2+\\frac{g^2t^4}{4}=R^2\\quad\\Rightarrow\\quad t^2=\\frac{2\\left(\\sqrt{v_0^4+g^2R^2}-v_0^2\\right)}{g^2}$$\n\n$$\\boxed{\\Delta t=\\frac{\\sqrt{2\\left(\\sqrt{v_0^4+g^2R^2}-v_0^2\\right)}}{g}}$$\n\n**c)** Não. O alvo precisa estar no ponto de impacto no instante $\\Delta t$, mas pode ter dado voltas completas antes:\n\n$$\\omega\\,\\Delta t=\\theta+2\\pi n\\quad\\Rightarrow\\quad\\boxed{\\omega=\\frac{\\theta+2\\pi n}{\\Delta t},\\quad n=0,1,2,\\ldots}$$\n\nSó $\\theta$ e $\\Delta t$ não fixam $n$; há infinitos valores possíveis de $\\omega$."
  },
  {
   "id": "ita20-d02",
@@ -358,7 +359,8 @@
   ],
   "fig": "figuras/ita-2020/ita20-d02.png",
   "st": "{{fig}}\n\nUma prancha retangular de espessura uniforme, 5,0 m de comprimento, $1{,}5\\ \\mathrm{g/cm^3}$ de densidade e 10 kg de massa homogeneamente distribuída, é parcialmente submersa na piscina ilustrada na figura, em cuja parede (lisa) se apoia, formando um ângulo de $30^\\circ$ com o piso horizontal, cujo coeficiente de atrito com a prancha é $0{,}6\\sqrt{3}$. Determine para quais alturas $y$ do nível de água a prancha permanece em equilíbrio estático nessa posição.",
-  "gab": null
+  "gab": "$0\\le y\\le\\dfrac32-\\dfrac{\\sqrt6}{4}\\approx0{,}89\\ \\mathrm m$ ou $y\\ge\\dfrac32+\\dfrac{\\sqrt6}{4}\\approx2{,}11\\ \\mathrm m$",
+  "res": "Dados: $m=10\\ \\mathrm{kg}$, volume $V=\\dfrac{10}{1500}=\\dfrac1{150}\\ \\mathrm{m^3}$, comprimento $5{,}0\\ \\mathrm m$; o topo da prancha fica a $5\\sin30^\\circ=2{,}5\\ \\mathrm m$. Com o nível $y$, o trecho submerso tem comprimento $s=\\dfrac{y}{\\sin30^\\circ}=2y$ (até $s=5\\ \\mathrm m$), e o empuxo, aplicado no meio desse trecho, é\n\n$$E=\\frac s5\\,V\\rho_ag=\\frac{4s}{3}g\\quad(\\text{em N, com }s\\text{ em m}).$$\n\nForças: peso $10g$ no centro, empuxo $E$, normal do piso $N$ e atrito $f$ (horizontal, para a parede) no pé, e normal da parede lisa $N_p$ (horizontal) no topo.\n\n- Vertical: $N=10g-\\dfrac{4s}{3}g$.\n- Horizontal: $f=N_p$.\n- Torques em relação ao pé: $N_p\\cdot2{,}5=\\cos30^\\circ\\left(10g\\cdot2{,}5-E\\dfrac s2\\right)\\Rightarrow N_p=\\dfrac{\\sqrt3}{2}g\\left(10-\\dfrac{8s^2}{15}\\right)$.\n\nEquilíbrio sem escorregar, $f\\le\\mu N$ com $\\mu=0{,}6\\sqrt3$:\n\n$$\\frac{\\sqrt3}{2}\\left(10-\\frac{8s^2}{15}\\right)\\le0{,}6\\sqrt3\\left(10-\\frac{4s}{3}\\right)\\quad\\Rightarrow\\quad2s^2-12s+15\\ge0.$$\n\nAs raízes são $s=3\\pm\\dfrac{\\sqrt6}{2}$, ou seja, $s\\le1{,}78\\ \\mathrm m$ ou $s\\ge4{,}22\\ \\mathrm m$. Com $y=s/2$ (e, para $y\\ge2{,}5\\ \\mathrm m$, prancha totalmente submersa, caso $s=5$, que satisfaz a condição):\n\n$$\\boxed{0\\le y\\le\\frac32-\\frac{\\sqrt6}{4}\\approx0{,}89\\ \\mathrm m\\quad\\text{ou}\\quad y\\ge\\frac32+\\frac{\\sqrt6}{4}\\approx2{,}11\\ \\mathrm m}$$"
  },
  {
   "id": "ita20-d03",
@@ -374,7 +376,8 @@
   ],
   "fig": "figuras/ita-2020/ita20-d03.png",
   "st": "{{fig}}\n\nUma mola de constante elástica $k$ é presa a um bloco de massa $m$ sobre um plano inclinado de um ângulo $\\alpha$ em relação à horizontal, onde interage entre superfícies um atrito de coeficiente $\\mu$. Com o bloco deslocado forçadamente para baixo, a mola é distendida até um comprimento $x=D$ da sua posição $x=0$, quando livre em seu comprimento natural. A partir do repouso, o bloco é então liberado e se inicia um movimento oscilatório. Pedem-se:\n\na) As possíveis posições finais $x_f$ de parada do bloco após cessar o movimento oscilatório, em função das grandezas intervenientes.\n\nb) O gráfico da quantidade de movimento $p$ do bloco em função da coordenada $x$, considerando o intervalo de tempo compreendido entre o início do movimento e o instante de sua primeira parada.",
-  "gab": null
+  "gab": "a) qualquer $x_f$ com $\\dfrac{mg}{k}(\\sin\\alpha-\\mu\\cos\\alpha)\\le x_f\\le\\dfrac{mg}{k}(\\sin\\alpha+\\mu\\cos\\alpha)$; b) meia elipse: $\\dfrac{(x-x_c)^2}{A^2}+\\dfrac{p^2}{mkA^2}=1$, com $p<0$, $x_c=\\dfrac{mg}{k}(\\sin\\alpha+\\mu\\cos\\alpha)$ e $A=D-x_c$, de $x=D$ até $x=2x_c-D$",
+  "res": "Tomamos $x$ ao longo do plano, positivo para baixo, com $x=0$ no comprimento natural da mola. A posição de equilíbrio sem atrito é $x_0=\\dfrac{mg\\sin\\alpha}{k}$ e definimos $\\delta=\\dfrac{\\mu mg\\cos\\alpha}{k}$.\n\n**a)** Cada meia oscilação é um MHS em torno de $x_0+\\delta$ (subindo, atrito para baixo) ou de $x_0-\\delta$ (descendo, atrito para cima), e a amplitude diminui de $2\\delta$ a cada meia oscilação. O bloco para definitivamente quando, numa parada momentânea, a força resultante da mola e do peso não supera o atrito estático máximo, isto é, $|kx_f-mg\\sin\\alpha|\\le\\mu mg\\cos\\alpha$:\n\n$$\\boxed{\\frac{mg}{k}(\\sin\\alpha-\\mu\\cos\\alpha)\\le x_f\\le\\frac{mg}{k}(\\sin\\alpha+\\mu\\cos\\alpha)}$$\n\nO ponto exato dentro dessa faixa depende de $D$ (é a primeira parada que cai dentro dela).\n\n**b)** Na primeira meia oscilação o bloco sobe (de $x=D$ até a primeira parada), com o atrito apontando para baixo. É um MHS de centro $x_c=x_0+\\delta=\\dfrac{mg}{k}(\\sin\\alpha+\\mu\\cos\\alpha)$, amplitude $A=D-x_c$ e $\\omega=\\sqrt{k/m}$:\n\n$$p=-m\\omega\\sqrt{A^2-(x-x_c)^2}\\quad\\Rightarrow\\quad\\boxed{\\frac{(x-x_c)^2}{A^2}+\\frac{p^2}{mkA^2}=1,\\quad p\\le0}$$\n\nO gráfico é a metade inferior de uma elipse, de $x=D$ (onde $p=0$) até $x=2x_c-D$ (primeira parada), com $p$ mínimo igual a $-A\\sqrt{mk}$ em $x=x_c$. (O bloco só se move se $D>x_c$.)"
  },
  {
   "id": "ita20-d04",
@@ -389,7 +392,8 @@
   ],
   "fig": null,
   "st": "Um planeta esférico de massa $M$ e raio $R$ gira com velocidade angular constante ao redor de seu eixo norte-sul. De um ponto de sua linha equatorial é lançado um satélite artificial de massa $m\\ll M$ sob ação de seus propulsores, que realizam um trabalho $W$. Em consequência, o satélite passa a descrever uma órbita elíptica em torno do planeta, com semieixo maior $2R$. Calcule:\n\na) A excentricidade máxima da órbita do satélite para que este complete uma volta ao redor do planeta.\n\nb) O período de rotação do planeta, levando em conta as grandezas intervenientes, inclusive a constante universal da gravitação $G$.",
-  "gab": null
+  "gab": "a) $e_{max}=\\dfrac12$; b) $T=\\dfrac{2\\pi}{\\sqrt{\\dfrac{3GM}{2R^3}-\\dfrac{2W}{mR^2}}}$",
+  "res": "**a)** Para completar uma volta sem tocar o planeta, o periélio deve ficar fora dele: $a(1-e)\\ge R$, com $a=2R$:\n\n$$2R(1-e)\\ge R\\quad\\Rightarrow\\quad\\boxed{e_{max}=\\frac12}$$\n\n**b)** O satélite parte da superfície, no equador, já com a velocidade de rotação $\\omega R$. A energia da órbita elíptica depende só do semieixo maior: $E=-\\dfrac{GMm}{2a}=-\\dfrac{GMm}{4R}$. Somando o trabalho dos propulsores:\n\n$$\\frac12m\\omega^2R^2-\\frac{GMm}{R}+W=-\\frac{GMm}{4R}\\quad\\Rightarrow\\quad\\omega^2=\\frac{3GM}{2R^3}-\\frac{2W}{mR^2}.$$\n\n$$\\boxed{T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{\\sqrt{\\dfrac{3GM}{2R^3}-\\dfrac{2W}{mR^2}}}}$$"
  },
  {
   "id": "ita20-d05",
@@ -403,7 +407,8 @@
   ],
   "fig": "figuras/ita-2020/ita20-d05.png",
   "st": "{{fig}}\n\nFrentes de ondas planas de luz, de comprimento de onda $\\lambda$, incidem num conjunto de três fendas, com a do centro situando-se a uma distância $d$ das demais, conforme ilustra a figura. A uma distância $D\\gg d$, um anteparo registra o padrão de interferência gerado pela difração da onda devido às fendas. Calcule:\n\na) A razão entre a intensidade da franja clara central e a das franjas claras vizinhas.\n\nb) Os ângulos $\\theta_n$ para os quais ocorrem franjas escuras.",
-  "gab": null
+  "gab": "a) $9$ (máximo central $9I_1$; máximos secundários vizinhos $I_1$); b) $d\\sin\\theta_n=\\dfrac{n\\lambda}{3}$, com $n$ inteiro não múltiplo de 3",
+  "res": "Com fendas igualmente espaçadas, a fenda do centro fica defasada de $\\varphi=\\dfrac{2\\pi d\\sin\\theta}{\\lambda}$ em relação a cada vizinha, uma para cada lado. A amplitude resultante é proporcional a $1+2\\cos\\varphi$ e\n\n$$I=I_1(1+2\\cos\\varphi)^2,$$\n\ncom $I_1$ a intensidade de uma só fenda.\n\n**a)** No máximo central, $\\varphi=0$ e $I=9I_1$. As franjas claras vizinhas (máximos secundários) ocorrem em $\\varphi=\\pi$, com $I=I_1$:\n\n$$\\boxed{\\frac{I_{central}}{I_{vizinha}}=9}$$\n\n(Os máximos principais seguintes, em $\\varphi=2\\pi$, têm a mesma intensidade $9I_1$, desprezando a difração de cada fenda.)\n\n**b)** Franjas escuras: $1+2\\cos\\varphi=0$, ou seja, $\\varphi=\\dfrac{2\\pi}{3}+2\\pi k$ ou $\\dfrac{4\\pi}{3}+2\\pi k$:\n\n$$\\boxed{\\sin\\theta_n=\\frac{n\\lambda}{3d},\\quad n=\\pm1,\\pm2,\\pm4,\\pm5,\\ldots\\ (n\\ \\text{não múltiplo de }3)}$$"
  },
  {
   "id": "ita20-d06",
@@ -419,7 +424,8 @@
   ],
   "fig": "figuras/ita-2020/ita20-d06.png",
   "st": "Considere um dispositivo desenvolvido para simular condições de voo em que operam tubos de Pitot para a medição da velocidade de aeronaves. A pressão de estagnação $P_A$ dá-se na entrada $A$ do Pitot, onde se acopla um tubo contendo água cuja superfície livre encontra-se a $h=60\\ \\mathrm{cm}$ de altura no interior de um recipiente fechado sujeito a um vácuo parcial de $9{,}0\\times10^4\\ \\mathrm{Pa}$. Por sua vez, a pressão estática $P_B$ dá-se na entrada $B$ do corpo do tubo de Pitot, imerso numa câmara fechada contendo $\\frac{75}{16}$ mols de gás ideal a $T=27\\ {}^\\circ\\mathrm{C}$ que ocupa um volume total de $125\\ \\ell$. Sendo $\\rho=1{,}2\\ \\mathrm{kg/m^3}$ a densidade do ar atmosférico, calcule, em km/h, o valor a ser registrado por um velocímetro de aeronave que se baseia na leitura dos manômetros acoplados ao sistema ilustrado abaixo.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\approx2{,}3\\times10^2\\ \\mathrm{km/h}$ ($\\approx65\\ \\mathrm{m/s}$)",
+  "res": "**Pressão de estagnação (A):** o recipiente está a $9{,}0\\times10^4\\ \\mathrm{Pa}$ e a coluna de água tem $60\\ \\mathrm{cm}$ ($g=10\\ \\mathrm{m/s^2}$):\n\n$$P_A=9{,}0\\times10^4+1000\\cdot10\\cdot0{,}60=9{,}6\\times10^4\\ \\mathrm{Pa}.$$\n\n**Pressão estática (B):** pela equação de Clapeyron, com $R=8{,}31\\ \\mathrm{J/(mol\\,K)}$:\n\n$$P_B=\\frac{nRT}{V}=\\frac{\\frac{75}{16}\\cdot8{,}31\\cdot300}{0{,}125}\\approx9{,}35\\times10^4\\ \\mathrm{Pa}.$$\n\n**Velocidade:** pelo princípio do tubo de Pitot, $P_A-P_B=\\tfrac12\\rho v^2$:\n\n$$v=\\sqrt{\\frac{2\\cdot2{,}5\\times10^3}{1{,}2}}\\approx65\\ \\mathrm{m/s}\\quad\\Rightarrow\\quad\\boxed{v\\approx2{,}3\\times10^2\\ \\mathrm{km/h}}$$\n\n(O resultado é sensível ao valor de $R$: entre $231$ e $238\\ \\mathrm{km/h}$ para $R$ entre $8{,}314$ e $8{,}30$.)"
  },
  {
   "id": "ita20-d07",
@@ -435,7 +441,8 @@
   ],
   "fig": null,
   "st": "De uma altura de 52,5 m é solto um frasco indeformável contendo um gás monoatômico formado de partículas com massa de $4{,}20\\times10^{-24}\\ \\mathrm{g}$, e de calor específico a volume constante igual a $1{,}25\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm{C}$. Ao atingir o solo, a energia cinética do sistema é dissipada na forma de calor no próprio gás. Para uma temperatura inicial do gás de $16\\ {}^\\circ\\mathrm{C}$, determine a variação da velocidade quadrática média das partículas do gás devida à queda. Se necessário, use a aproximação binomial $(1+x)^n\\approx1+nx$, para $|x|\\ll1$. Desconsidere a massa do frasco.",
-  "gab": null
+  "gab": "$\\Delta v_{qm}\\approx0{,}29\\ \\mathrm{m/s}$ ($\\Delta T\\approx0{,}10\\ \\mathrm K$)",
+  "res": "A energia potencial da queda vira energia interna do gás (frasco indeformável, volume constante). Por unidade de massa, com $g=10\\ \\mathrm{m/s^2}$ e $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm J$:\n\n$$gh=c_V\\,\\Delta T\\quad\\Rightarrow\\quad\\Delta T=\\frac{10\\cdot52{,}5}{1{,}25\\cdot4200}=0{,}10\\ \\mathrm K.$$\n\nA velocidade quadrática média antes da queda ($T=289\\ \\mathrm K$, $m=4{,}20\\times10^{-27}\\ \\mathrm{kg}$):\n\n$$v_{qm}=\\sqrt{\\frac{3kT}{m}}=\\sqrt{\\frac{3\\cdot1{,}38\\times10^{-23}\\cdot289}{4{,}20\\times10^{-27}}}\\approx1{,}69\\times10^3\\ \\mathrm{m/s}.$$\n\nComo $v_{qm}\\propto\\sqrt T$, pela aproximação binomial:\n\n$$\\Delta v_{qm}\\approx\\frac{v_{qm}}{2}\\cdot\\frac{\\Delta T}{T}=\\frac{1{,}69\\times10^3}{2}\\cdot\\frac{0{,}10}{289}\\quad\\Rightarrow\\quad\\boxed{\\Delta v_{qm}\\approx0{,}29\\ \\mathrm{m/s}}$$"
  },
  {
   "id": "ita20-d08",
@@ -450,7 +457,8 @@
   ],
   "fig": "figuras/ita-2020/ita20-d08.png",
   "st": "{{fig}}\n\nUm capacitor 1 de placas paralelas está submetido a uma d.d.p. $V_1=12\\ \\mathrm{V}$, e um capacitor 2, idêntico ao primeiro, a uma d.d.p. $V_2$. Um elétron em repouso parte do ponto $P$, atravessa um orifício no primeiro capacitor e adentra o segundo através de outro orifício, a $60^\\circ$ em relação à placa, conforme indica a figura. Desconsiderando a ação da gravidade, determine a d.d.p. $V_2$ para que o elétron tangencie a placa superior do capacitor 2.",
-  "gab": null
+  "gab": "$V_2=9{,}0\\ \\mathrm V$",
+  "res": "Ao atravessar o capacitor 1, o elétron ganha $K=eV_1=12\\ \\mathrm{eV}$. Ele entra no capacitor 2 a $60^\\circ$ da placa, então a parte da energia cinética associada à componente perpendicular às placas é\n\n$$K_\\perp=K\\sin^2 60^\\circ=12\\cdot\\frac34=9\\ \\mathrm{eV}.$$\n\nO campo do capacitor 2 freia só essa componente; a paralela às placas fica constante. Para que o elétron chegue à placa superior com velocidade perpendicular nula (tangenciando-a):\n\n$$eV_2=K_\\perp\\quad\\Rightarrow\\quad\\boxed{V_2=9{,}0\\ \\mathrm V}$$\n\ncom a placa superior a um potencial menor que a de entrada."
  },
  {
   "id": "ita20-d09",
@@ -464,7 +472,8 @@
   ],
   "fig": null,
   "st": "Um sinal luminoso propaga-se no interior de uma fibra óptica retilínea de comprimento $L=3{,}00\\ \\mathrm{km}$, feita de um material com índice de refração igual a 1,50. Considere que a luz no interior da fibra é guiada por meio de sucessivas reflexões internas totais. Sendo a velocidade da luz no vácuo igual a $3{,}00\\times10^5\\ \\mathrm{km/s}$, calcule o tempo de propagação do sinal de ponta a ponta\n\na) se a fibra estiver envolta de ar;\n\nb) se o núcleo da fibra estiver envolvido por um revestimento feito de material com índice de refração de 1,45.",
-  "gab": null
+  "gab": "a) entre $1{,}50\\times10^{-5}\\ \\mathrm s$ (raio axial) e $2{,}25\\times10^{-5}\\ \\mathrm s$ (raio no ângulo crítico); b) entre $1{,}50\\times10^{-5}\\ \\mathrm s$ e $\\approx1{,}55\\times10^{-5}\\ \\mathrm s$",
+  "res": "Na fibra, a luz anda a $v=c/n=2{,}00\\times10^5\\ \\mathrm{km/s}$. Um raio que faz ângulo $\\phi$ com a normal à parede percorre $L/\\sin\\phi$, então $t=\\dfrac{nL}{c\\sin\\phi}$. O tempo mínimo é o do raio axial ($\\sin\\phi=1$) e o máximo é o do raio no ângulo crítico, $\\sin\\phi_c=\\dfrac{n_{ext}}{n}$:\n\n$$t_{min}=\\frac{nL}{c}=\\frac{1{,}50\\cdot3{,}00}{3{,}00\\times10^5}=1{,}50\\times10^{-5}\\ \\mathrm s,\\qquad t_{max}=\\frac{n^2L}{c\\,n_{ext}}.$$\n\n**a)** Com ar ($n_{ext}=1$):\n\n$$\\boxed{1{,}50\\times10^{-5}\\ \\mathrm s\\le t\\le\\frac{1{,}50^2\\cdot3{,}00}{3{,}00\\times10^5}=2{,}25\\times10^{-5}\\ \\mathrm s}$$\n\n**b)** Com revestimento de índice $1{,}45$:\n\n$$\\boxed{1{,}50\\times10^{-5}\\ \\mathrm s\\le t\\le\\frac{1{,}50^2\\cdot3{,}00}{3{,}00\\times10^5\\cdot1{,}45}\\approx1{,}55\\times10^{-5}\\ \\mathrm s}$$\n\nO revestimento reduz a dispersão entre os tempos dos diferentes raios."
  },
  {
   "id": "ita20-d10",
@@ -478,6 +487,7 @@
   ],
   "fig": null,
   "st": "Raios cósmicos interagem com átomos da atmosfera e produzem partículas instáveis $X$. Por meio de experimentos, constata-se que $X$ decai em uma partícula $Y$ e em um neutrino $\\nu$, conforme a equação de decaimento $X\\rightarrow Y+\\nu$. Considerando desprezível a massa de repouso do neutrino e $X$ inicialmente em repouso, determine a velocidade da partícula $Y$ em termos de $c$ e das massas de $X$ e de $Y$.",
-  "gab": null
+  "gab": "$v_Y=c\\,\\dfrac{M_X^2-M_Y^2}{M_X^2+M_Y^2}$",
+  "res": "Com $X$ em repouso, $Y$ e o neutrino saem com momentos opostos de mesmo módulo $p$; o neutrino, sem massa, tem energia $pc$. Conservação da energia:\n\n$$M_Xc^2=\\sqrt{p^2c^2+M_Y^2c^4}+pc\\quad\\Rightarrow\\quad pc=\\frac{(M_X^2-M_Y^2)c^2}{2M_X},\\qquad E_Y=M_Xc^2-pc=\\frac{(M_X^2+M_Y^2)c^2}{2M_X}.$$\n\nA velocidade de $Y$ é $v=\\dfrac{pc^2}{E_Y}$:\n\n$$\\boxed{v_Y=c\\,\\frac{M_X^2-M_Y^2}{M_X^2+M_Y^2}}$$"
  }
 ]
