@@ -444,7 +444,8 @@
   ],
   "fig": "figuras/ita-2016/ita16-d21.png",
   "st": "No circuito abaixo os medidores de corrente e tensão elétrica são reais, ou seja, possuem resistência interna. Sabendo-se que o voltímetro acusa $3{,}0\\ \\mathrm V$ e o amperímetro, $0{,}8\\ \\mathrm A$, calcule o valor da resistência interna do voltímetro.\n\n{{fig}}",
-  "gab": null
+  "gab": "$R_V=15\\ \\Omega$",
+  "res": "O voltímetro está em paralelo com $R_2$ e $R_3$ e mede $3{,}0\\ \\mathrm V$; o amperímetro mede a corrente total, $0{,}8\\ \\mathrm A$.\n\nCorrente em $R_2\\parallel R_3=5\\ \\Omega$:\n\n$$i=\\frac{3{,}0}{5}=0{,}6\\ \\mathrm A.$$\n\nO restante passa pelo voltímetro:\n\n$$i_V=0{,}8-0{,}6=0{,}2\\ \\mathrm A\\quad\\Rightarrow\\quad R_V=\\frac{3{,}0}{0{,}2}\\quad\\Rightarrow\\quad\\boxed{R_V=15\\ \\Omega}$$\n\n(A queda de $12-0{,}8\\cdot5-3{,}0=5{,}0\\ \\mathrm V$ fica no amperímetro, cuja resistência interna é $6{,}25\\ \\Omega$.)"
  },
  {
   "id": "ita16-d22",
@@ -459,7 +460,8 @@
   ],
   "fig": null,
   "st": "No tráfego, um veículo deve se manter a uma distância segura do que vai logo à frente. Há países que adotam a \"regra dos três segundos\", vale dizer: ao observar que o veículo da frente passa por uma dada referência ao lado da pista, que se encontra a uma distância $d$, o motorista deverá passar por essa mesma referência somente após pelo menos três segundos, mantida constante sua velocidade $v_0$. Nessas condições,\n\n1. supondo que o veículo da frente pare instantaneamente, estando o de trás a uma distância ainda segura de acordo com a \"regra dos três segundos\", calcule o tempo $T$ da frenagem deste para que ele possa percorrer essa distância $d$, mantida constante a aceleração.\n\n2. para situações com diferentes valores da velocidade inicial $v_0$, esboce um gráfico do módulo da aceleração do veículo de trás em função dessa velocidade, com o veículo parando completamente no intervalo de tempo $T$ determinado no item anterior.\n\n3. considerando que a aceleração $a$ depende principalmente do coeficiente de atrito $\\mu$ entre os pneus e o asfalto, explique como utilizar o gráfico para obter o valor máximo da velocidade $v_M$ para o qual a \"regra dos três segundos\" permanece válida. Sendo $\\mu=0{,}6$ obtenha este valor.",
-  "gab": null
+  "gab": "1) $T=6\\ \\mathrm s$; 2) reta pela origem: $a=v_0/6$ (inclinação $1/6\\ \\mathrm{s^{-1}}$); 3) $v_M$ é a abscissa em que a reta atinge $a_{max}=\\mu g$: $v_M=6\\mu g\\approx36\\ \\mathrm{m/s}\\approx130\\ \\mathrm{km/h}$",
+  "res": "**1.** Pela regra, a distância é $d=3v_0$. Com aceleração constante até parar, a distância de frenagem é $d=\\dfrac{v_0T}{2}$:\n\n$$\\frac{v_0T}{2}=3v_0\\quad\\Rightarrow\\quad\\boxed{T=6\\ \\mathrm s}$$\n\n**2.** Para parar em $T=6\\ \\mathrm s$:\n\n$$\\boxed{a=\\frac{v_0}{6}}$$\n\nO gráfico de $a\\times v_0$ é uma reta pela origem com inclinação $\\dfrac16\\ \\mathrm{s^{-1}}$.\n\n**3.** A desaceleração máxima que o atrito permite é $a_{max}=\\mu g$. Traça-se no gráfico a reta horizontal $a=\\mu g$; a abscissa do ponto em que ela corta a reta $a=v_0/6$ é $v_M$. Acima dela, o carro não consegue parar em $6\\ \\mathrm s$. Com $\\mu=0{,}6$ e $g=10\\ \\mathrm{m/s^2}$:\n\n$$v_M=6\\mu g=36\\ \\mathrm{m/s}\\quad\\Rightarrow\\quad\\boxed{v_M\\approx130\\ \\mathrm{km/h}}$$"
  },
  {
   "id": "ita16-d23",
@@ -474,7 +476,8 @@
   ],
   "fig": null,
   "st": "Um cilindro vertical de seção reta de área $A_1$, fechado, contendo gás e água é posto sobre um carrinho que pode se movimentar horizontalmente sem atrito. A uma profundidade $h$ do cilindro, há um pequeno orifício de área $A_2$ por onde escoa a água. Num certo instante a pressão do gás é $p$, a massa da água, $M_a$ e a massa restante do sistema, $M$. Determine a aceleração do carrinho nesse instante mencionado em função dos parâmetros dados. Justifique as aproximações eventualmente realizadas.",
-  "gab": null
+  "gab": "$a=\\dfrac{2A_2\\left[(p-p_{atm})+\\rho gh\\right]}{(M+M_a)\\left(1-A_2^2/A_1^2\\right)}\\approx\\dfrac{2A_2\\left[(p-p_{atm})+\\rho gh\\right]}{M+M_a}$, no sentido oposto ao do jato",
+  "res": "Admitimos que o jato sai horizontalmente pelo orifício, que $p$ é a pressão do gás sobre a superfície da água e que, fora, a pressão é a atmosférica $p_{atm}$ ($\\rho$ é a densidade da água).\n\n**Velocidade do jato.** Por Bernoulli entre a superfície (velocidade $v_1$) e o orifício (velocidade $v_2$), com continuidade $A_1v_1=A_2v_2$:\n\n$$p+\\rho gh+\\frac12\\rho v_1^2=p_{atm}+\\frac12\\rho v_2^2\\quad\\Rightarrow\\quad v_2^2=\\frac{2\\left[(p-p_{atm})+\\rho gh\\right]}{\\rho\\left(1-A_2^2/A_1^2\\right)}.$$\n\n**Força no carrinho.** A água sai com vazão em massa $\\rho A_2v_2$ e velocidade $v_2$ em relação ao cilindro; a reação do jato sobre o sistema é $F=\\rho A_2v_2^2$ (as forças verticais não afetam o movimento horizontal). Com a massa total $M+M_a$ naquele instante:\n\n$$\\boxed{a=\\frac{\\rho A_2v_2^2}{M+M_a}=\\frac{2A_2\\left[(p-p_{atm})+\\rho gh\\right]}{(M+M_a)\\left(1-A_2^2/A_1^2\\right)}}$$\n\nno sentido oposto ao do jato. Como o orifício é pequeno ($A_2\\ll A_1$), o fator $1-A_2^2/A_1^2\\approx1$; também se despreza a variação da massa e da pressão durante o intervalo considerado (regime quase estacionário)."
  },
  {
   "id": "ita16-d24",
@@ -489,7 +492,8 @@
   ],
   "fig": null,
   "st": "Um dado instrumento, emitindo um único som de frequência $f_0$, é solto no instante $t=0$ de uma altura $h$ em relação ao chão onde você, imóvel, mede a frequência $f$ que a cada instante chega aos seus ouvidos. O gráfico resultante de $\\dfrac1f\\times t$ mostra uma reta de coeficiente angular $-3{,}00\\times10^{-5}$. Desprezando a resistência do ar, determine o valor da frequência $f_0$.",
-  "gab": null
+  "gab": "$f_0=\\dfrac{g}{v_s\\cdot3{,}00\\times10^{-5}}\\approx9{,}8\\times10^2\\ \\mathrm{Hz}$ (com $g=10\\ \\mathrm{m/s^2}$ e $v_s=340\\ \\mathrm{m/s}$)",
+  "res": "Com você logo abaixo do ponto de queda, a fonte se aproxima com velocidade $v=gt$. Pelo efeito Doppler (fonte em movimento, observador parado):\n\n$$f=f_0\\frac{v_s}{v_s-gt}\\quad\\Rightarrow\\quad\\frac1f=\\frac1{f_0}-\\frac{g}{f_0v_s}\\,t.$$\n\nO gráfico de $1/f\\times t$ é uma reta de coeficiente angular $-\\dfrac{g}{f_0v_s}$ (desprezando o pequeno atraso de propagação do som, já que $v\\ll v_s$). Logo\n\n$$\\frac{g}{f_0v_s}=3{,}00\\times10^{-5}\\quad\\Rightarrow\\quad f_0=\\frac{10}{340\\cdot3{,}00\\times10^{-5}}\\quad\\Rightarrow\\quad\\boxed{f_0\\approx9{,}8\\times10^2\\ \\mathrm{Hz}}$$"
  },
  {
   "id": "ita16-d25",
@@ -504,7 +508,8 @@
   ],
   "fig": null,
   "st": "Dois garotos com patins de rodinhas idênticos encontram-se numa superfície horizontal com atrito e, graças a uma interação, conseguem obter a razão entre seus respectivos pesos valendo-se apenas de uma fita métrica. Como é resolvida essa questão e quais os conceitos físicos envolvidos?",
-  "gab": null
+  "gab": "Um empurra o outro; medem-se com a fita as distâncias $d_1$ e $d_2$ que cada um percorre até parar: $\\dfrac{P_1}{P_2}=\\sqrt{\\dfrac{d_2}{d_1}}$ (conservação da quantidade de movimento + desaceleração por atrito independente da massa)",
+  "res": "**Procedimento.** Os garotos ficam parados, frente a frente, e se empurram. Cada um desliza em sentido oposto até parar, e mede-se com a fita a distância $d_1$ e $d_2$ percorrida por cada um.\n\n**Conceitos.**\n\n- **Conservação da quantidade de movimento:** o empurrão é uma interação interna rápida (o impulso do atrito durante ela é desprezível), então $m_1v_1=m_2v_2$.\n- **Atrito e frenagem:** com patins idênticos, o coeficiente de atrito (de rolamento) é o mesmo, e a desaceleração $a=\\mu g$ não depende da massa. Pela equação de Torricelli (ou pelo teorema da energia cinética), $d=\\dfrac{v^2}{2\\mu g}$, ou seja, $v\\propto\\sqrt d$.\n\nJuntando:\n\n$$\\frac{m_1}{m_2}=\\frac{v_2}{v_1}\\quad\\Rightarrow\\quad\\boxed{\\frac{P_1}{P_2}=\\sqrt{\\frac{d_2}{d_1}}}$$\n\nO mais pesado anda menos."
  },
  {
   "id": "ita16-d26",
@@ -519,7 +524,8 @@
   ],
   "fig": null,
   "st": "Considere uma garrafa térmica fechada contendo uma certa quantidade de água inicialmente a $20\\ {}^\\circ\\mathrm C$. Elevando-se a garrafa a uma certa altura e baixando-a em seguida, suponha que toda a água sofra uma queda livre de $42\\ \\mathrm{cm}$ em seu interior. Este processo se repete 100 vezes por minuto. Supondo que toda a energia cinética se transforme em calor a cada movimento, determine o tempo necessário para ferver toda a água.",
-  "gab": null
+  "gab": "$\\approx800\\ \\mathrm{min}\\approx13\\ \\mathrm h$ para a água chegar a $100\\ ^\\circ\\mathrm C$ ($\\Delta T=10^{-3}\\ ^\\circ\\mathrm C$ por queda)",
+  "res": "Em cada queda, a energia cinética por unidade de massa é $gh=10\\cdot0{,}42=4{,}2\\ \\mathrm{J/kg}$, que vira calor na própria água ($c=4200\\ \\mathrm{J/(kg\\,{}^\\circ C)}$):\n\n$$\\Delta T=\\frac{gh}{c}=\\frac{4{,}2}{4200}=1{,}0\\times10^{-3}\\ ^\\circ\\mathrm C\\ \\text{por queda}.$$\n\nPara ir de $20\\ ^\\circ\\mathrm C$ a $100\\ ^\\circ\\mathrm C$ são necessárias $\\dfrac{80}{10^{-3}}=8{,}0\\times10^4$ quedas; a $100$ por minuto:\n\n$$\\boxed{t=800\\ \\mathrm{min}\\approx13\\ \\mathrm h}$$\n\n(Admitindo que a garrafa seja ideal, sem perdas, e que \"ferver\" seja atingir $100\\ ^\\circ\\mathrm C$. Para vaporizar toda a água seriam necessárias mais $\\dfrac{2{,}26\\times10^6}{4{,}2}\\approx5{,}4\\times10^5$ quedas, cerca de $90\\ \\mathrm h$ a mais.)"
  },
  {
   "id": "ita16-d27",
@@ -534,7 +540,8 @@
   ],
   "fig": "figuras/ita-2016/ita16-d27.png",
   "st": "Considere superpostas três barras idênticas de grafite com resistividade $\\rho=1{,}0\\times10^{-4}\\ \\Omega\\mathrm m$, $15\\ \\mathrm{cm}$ de comprimento e seção quadrada com $2{,}0\\ \\mathrm{cm}$ de lado. Inicialmente as três barras têm as suas extremidades em contato com a chapa ligada ao contato $A$. Em seguida, a barra do meio desliza sem atrito com velocidade constante $v=1{,}0\\ \\mathrm{cm/s}$, movimentando igualmente o contato $B$, conforme a figura. Obtenha a expressão da resistência $R$ medida entre $A$ e $B$ como função do tempo e esboce o seu gráfico.\n\n{{fig}}",
-  "gab": null
+  "gab": "$R(t)=\\dfrac{\\rho}{S}\\left(\\dfrac L3+\\dfrac{7vt}{6}\\right)\\approx(1{,}25+0{,}29\\,t)\\times10^{-2}\\ \\Omega$ ($t$ em s), para $0\\le t\\le15\\ \\mathrm s$: reta crescente de $0{,}0125\\ \\Omega$ a $\\approx0{,}056\\ \\Omega$; depois o contato se perde",
+  "res": "Dados: $\\dfrac\\rho S=\\dfrac{1{,}0\\times10^{-4}}{(0{,}02)^2}=0{,}25\\ \\Omega/\\mathrm m$ e $L=0{,}15\\ \\mathrm m$.\n\nNo instante $t$, a barra do meio ocupa de $x=vt$ a $x=L+vt$ (o contato B está na sua extremidade direita), e as barras de cima e de baixo vão de $0$ a $L$. Admitindo bom contato entre as barras e seções transversais equipotenciais, a corrente percorre três trechos em série:\n\n- de $0$ a $vt$: só as barras externas, em paralelo: $\\dfrac{\\rho\\,vt}{2S}$;\n- de $vt$ a $L$ (sobreposição): as três barras em paralelo: $\\dfrac{\\rho(L-vt)}{3S}$;\n- de $L$ a $L+vt$: só a barra do meio: $\\dfrac{\\rho\\,vt}{S}$.\n\n$$R(t)=\\frac\\rho S\\left[\\frac{vt}2+\\frac{L-vt}3+vt\\right]\\quad\\Rightarrow\\quad\\boxed{R(t)=\\frac{\\rho}{S}\\left(\\frac L3+\\frac{7vt}{6}\\right)}$$\n\nNumericamente ($v=0{,}01\\ \\mathrm{m/s}$):\n\n$$R(t)\\approx0{,}0125+0{,}0029\\,t\\ \\ (\\Omega,\\ t\\ \\text{em s}),\\qquad0\\le t\\le15\\ \\mathrm s.$$\n\nO gráfico é uma reta crescente, de $12{,}5\\ \\mathrm{m\\Omega}$ em $t=0$ até cerca de $56\\ \\mathrm{m\\Omega}$ em $t=15\\ \\mathrm s$. A partir daí as barras deixam de se sobrepor, o circuito se abre e a resistência se torna infinita."
  },
  {
   "id": "ita16-d28",
@@ -549,7 +556,8 @@
   ],
   "fig": null,
   "st": "Na ausência da gravidade e no vácuo, encontram-se três esferas condutoras alinhadas, $A$, $B$ e $C$, de mesmo raio e de massas respectivamente iguais a $m$, $m$ e $2m$. Inicialmente $B$ e $C$ encontram-se descarregadas e em repouso, e a esfera $A$, com carga elétrica $Q$, é lançada contra a intermediária $B$ com uma certa velocidade $v$. Supondo que todos movimentos ocorram ao longo de uma mesma reta, que as massas sejam grandes o suficiente para se desprezar as forças coulombianas e ainda que todas as colisões sejam elásticas, determine a carga elétrica de cada esfera após todas as colisões possíveis.",
-  "gab": null
+  "gab": "$q_A=\\dfrac{3Q}{8}$, $q_B=\\dfrac{3Q}{8}$, $q_C=\\dfrac{Q}{4}$",
+  "res": "Esferas condutoras idênticas em contato dividem a carga total igualmente. Colisões elásticas em linha:\n\n1. **A ($m$, $v$) contra B ($m$, repouso):** massas iguais trocam de velocidade: A para e B segue com $v$. Cargas: $q_A=q_B=\\dfrac Q2$.\n2. **B ($m$, $v$) contra C ($2m$, repouso):**\n\n$$v_B'=\\frac{m-2m}{3m}v=-\\frac v3,\\qquad v_C'=\\frac{2m}{3m}v=\\frac{2v}3.$$\n\nCargas: $q_B=q_C=\\dfrac Q4$.\n\n3. **B ($-v/3$) volta e atinge A (parado):** trocam de velocidade; A sai com $-v/3$ e B para. Cargas: $q_A=q_B=\\dfrac12\\left(\\dfrac Q2+\\dfrac Q4\\right)=\\dfrac{3Q}8$.\n\nAgora A se afasta para trás, B está parada e C se afasta para a frente: não há mais colisões.\n\n$$\\boxed{q_A=\\frac{3Q}{8},\\qquad q_B=\\frac{3Q}{8},\\qquad q_C=\\frac{Q}{4}}$$"
  },
  {
   "id": "ita16-d29",
@@ -564,7 +572,8 @@
   ],
   "fig": "figuras/ita-2016/ita16-d29.png",
   "st": "Um sistema mecânico é formado por duas partículas de massas $m$ conectadas por uma mola, de constante elástica $k$ e comprimento natural $2\\ell_0$, e duas barras formando um ângulo fixo de $2\\alpha$, conforme a figura. As partículas podem se mover em movimento oscilatório, sem atrito, ao longo das barras, com a mola subindo e descendo sempre na horizontal. Determine a frequência angular da oscilação e a variação $\\Delta\\ell=\\ell_0-\\ell_1$, em que $\\ell_1$ é o comprimento da mola em sua posição de equilíbrio.\n\n{{fig}}",
-  "gab": null
+  "gab": "$\\omega=\\sin\\alpha\\sqrt{\\dfrac{2k}{m}}$; $\\Delta\\ell=\\dfrac{mg}{2k\\tan\\alpha}$ (semicomprimentos; a mola encurta $mg/(k\\tan\\alpha)$ no total)",
+  "res": "Seja $s$ a distância de cada partícula ao vértice, ao longo da barra. A meia-distância horizontal entre elas é $\\ell=s\\sin\\alpha$ (a mola mede $2\\ell$, e seu comprimento natural é $2\\ell_0$). O movimento é simétrico.\n\n**Equilíbrio.** Ao longo da barra atuam a componente do peso $mg\\cos\\alpha$ (para o vértice) e a componente da força da mola. Se a mola está comprimida de $2(\\ell_0-\\ell)$, ela empurra a partícula para fora com $2k(\\ell_0-\\ell)$, cuja componente ao longo da barra é $2k(\\ell_0-\\ell)\\sin\\alpha$:\n\n$$2k(\\ell_0-\\ell_1)\\sin\\alpha=mg\\cos\\alpha\\quad\\Rightarrow\\quad\\boxed{\\Delta\\ell=\\ell_0-\\ell_1=\\frac{mg}{2k\\tan\\alpha}}$$\n\n**Oscilação.** Um deslocamento $\\delta s$ ao longo da barra muda $\\ell$ de $\\delta s\\sin\\alpha$ e a força da mola de $2k\\,\\delta s\\sin\\alpha$, cuja componente ao longo da barra é $2k\\sin^2\\alpha\\,\\delta s$:\n\n$$m\\,\\ddot{\\delta s}=-2k\\sin^2\\alpha\\,\\delta s\\quad\\Rightarrow\\quad\\boxed{\\omega=\\sin\\alpha\\sqrt{\\frac{2k}{m}}}$$"
  },
  {
   "id": "ita16-d30",
@@ -579,6 +588,7 @@
   ],
   "fig": "figuras/ita-2016/ita16-d30.png",
   "st": "No circuito da figura o capacitor encontra-se descarregado com a chave $A$ aberta que, a seguir, é fechada no instante $t_1$, sendo que o capacitor estará totalmente carregado no instante $t_2$. Desprezando a resistência da bateria $V$, determine a corrente no circuito nos instantes $t_1$ e $t_2$.\n\n{{fig}}",
-  "gab": null
+  "gab": "$t_1$: $I=\\dfrac VR$; $t_2$: $I=\\dfrac{V}{2R}$",
+  "res": "**Em $t_1$** (logo após fechar a chave), o capacitor está descarregado: a tensão nele é nula e ele se comporta como um curto-circuito, curto-circuitando o resistor em paralelo. Só o resistor em série limita a corrente:\n\n$$\\boxed{I(t_1)=\\frac VR}$$\n\n(toda ela passa pelo capacitor; o resistor em paralelo não tem corrente.)\n\n**Em $t_2$** (capacitor totalmente carregado), a corrente no capacitor é nula e ele se comporta como um circuito aberto. Os dois resistores ficam em série:\n\n$$\\boxed{I(t_2)=\\frac{V}{2R}}$$\n\ne o capacitor fica com tensão $V/2$."
  }
 ]
