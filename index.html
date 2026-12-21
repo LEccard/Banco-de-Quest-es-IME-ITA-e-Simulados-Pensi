@@ -98,6 +98,7 @@ button.tag:hover{border-color:var(--pen);color:var(--pen-ink)}
 .res{margin-top:14px;border:1.5px solid var(--line);border-left:4px solid var(--pen);border-radius:6px;padding:14px 16px;background:var(--panel)}
 .res h4{font:700 16px/1.3 "IBM Plex Sans",sans-serif;margin:14px 0 6px}
 .res h4:first-child{margin-top:0}
+.res .katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0}
 .btn.on{background:var(--pen);border-color:var(--pen);color:#15171a}
 .btn.pri{background:var(--ink);color:var(--bg)}
 .empty{border:1.5px dashed var(--line);border-radius:8px;padding:32px;text-align:center;color:var(--mute)}
@@ -201,7 +202,8 @@ const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clea
 const FIGW='{width=33%}';
 const absU=f=>new URL(f,location.href).href;
 const stMd=q=>{const fs=figs(q),md=i=>fs[i]?'![]('+absU(fs[i])+')'+FIGW:'';let o=q.st.replace(FIGRE,(x,m)=>md(figIdx(m)));if(fs.length&&!hasMk(q))o+='\n\n'+fs.map((f,i)=>md(i)).join('\n\n');return o.replace(/\n{3,}/g,'\n\n').trim()};
-const toMd=q=>{let o=stMd(q)+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';return o.trim()+'\n'};
+// Copiar Texto: enunciado e, se houver gabarito comentado (res), uma linha --- e o gabarito comentado
+const toMd=q=>{let o=stMd(q)+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';o=o.trim()+'\n';if(q.res)o+='\n---\n\n'+resMd(q);return o};
 const resMd=q=>q.res.trim()+'\n';
 const OPEN=new Set();
 let LISTA=[];try{LISTA=JSON.parse(localStorage.getItem('bq-lista')||'[]')}catch(e){}
@@ -213,7 +215,7 @@ const listMd=()=>LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return ''
  b=b.replace(/(^|\n)([a-h])\) /g,'$1**$2)** ').replace(/\n{3,}/g,'\n\n').trim();
  if(q.alts)b+='\n\n'+q.alts.map((a,j)=>'- ['+(j===q.g?'x':' ')+'] '+a).join('\n');
  return '# Questão '+(i+1)+' { fonte="'+attr(fonteOf(q))+'"'+(disc?' answer="'+attr(q.gab)+'"':'')+' }\n\n'+b+'\n'}).filter(Boolean).join('\n');
-const SHOW_RES=false; // resolução comentada: desligada por ora
+const SHOW_RES=true; // gabarito comentado (campo res), aberto pelo botão "Ver gabarito comentado"
 const tipoOf=q=>q.fase||'Objetiva';
 const pre=q=>has('prova',q.prova)&&has('tipo',tipoOf(q))&&has('ano',q.ano)&&(q.prova!=='Pensi'||!S.prova.includes('Pensi')||has('ciclo',q.ciclo));
 const topsOf=q=>[...new Set(q.ass.map(a=>a.split('|')[0]))];
@@ -222,8 +224,8 @@ const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const on=
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const addBtn=q=>{const k=LISTA.indexOf(q.id);return k<0?'<button class="btn" type="button" data-a="ladd" data-id="'+esc(q.id)+'">+ Adicionar à lista</button>':'<button class="btn inl" type="button" data-a="ldel" data-id="'+esc(q.id)+'" title="Tirar da lista">✓ Questão '+(k+1)+' da lista · Tirar</button>'};
 const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
- +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar resolução':'Ver resolução')+'</button>':'')+'</div>'
- +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar resolução</button><button class="btn" type="button" data-a="all" data-id="'+esc(q.id)+'">Copiar questão + resolução</button></div></div>':'')+'</div></article>';
+ +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar gabarito comentado':'Ver gabarito comentado')+'</button>':'')+'</div>'
+ +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar só o gabarito comentado</button></div></div>':'')+'</div></article>';
 function render(){
  seg('#f-prova','prova',ORD.filter(p=>Q.some(q=>q.prova===p)),PN);seg('#f-tipo','tipo',['Objetiva','Discursiva']);seg('#f-ano','ano',[...new Set(Q.filter(q=>has('prova',q.prova)).map(q=>q.ano))].sort().reverse());
  const pen=S.prova.includes('Pensi'),cic=pen?[...new Set(Q.filter(q=>q.prova==='Pensi'&&q.ciclo&&has('ano',q.ano)).map(q=>q.ciclo))].sort((a,b)=>cicloN(a)-cicloN(b)):[];
@@ -283,8 +285,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(a==='lclr2'){setL([]);const d=$('#dlg');d.close?d.close():d.removeAttribute('open');toast('Lista limpa')}
  else if(a==='md')copyText(toMd(q),'Texto da questão copiado');
  else if(a==='res'){OPEN.has(q.id)?OPEN.delete(q.id):OPEN.add(q.id);render()}
- else if(a==='rmd')copyText(resMd(q),'Resolução copiada');
- else if(a==='all')copyText(toMd(q)+'\n---\n\n'+resMd(q),'Questão e resolução copiadas');
+ else if(a==='rmd')copyText(resMd(q),'Gabarito comentado copiado');
+ else if(a==='all')copyText(toMd(q),'Texto da questão copiado');
 });
 document.addEventListener('change',e=>{const c=e.target;if(c.dataset.t){const t=c.dataset.t;S.tops=c.checked?[...S.tops,t]:S.tops.filter(x=>x!==t);render()}else if(c.dataset.all){const F=TAX.find(F=>F.frente===c.dataset.all),ts=F.topicos.map(T=>T.nome);S.tops=c.checked?[...new Set([...S.tops,...ts])]:S.tops.filter(x=>!ts.includes(x));render()}});
 $('#reset').onclick=reset;
