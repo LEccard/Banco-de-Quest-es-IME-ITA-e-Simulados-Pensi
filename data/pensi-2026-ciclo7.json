@@ -153,8 +153,8 @@
   ],
   "fig": "figuras/pensi-2026/pensi26-c7-d09.png",
   "st": "{{fig}}\n\nUma fenda é iluminada com luz monocromática cujo comprimento de onda é igual a $510\\ \\mathrm{nm}$. Em um grande anteparo, capaz de refletir toda a luz que atravessa a fenda, são observados apenas cinco mínimos de intensidade de cada lado do máximo central. Sabendo que um dos mínimos encontra-se em $\\theta$, tal que $\\mathrm{sen}(\\theta) = \\dfrac{3}{4}$ e $\\cos(\\theta) = \\dfrac{\\sqrt{7}}{4}$, sendo assim:\n\na) Determine a largura da fenda.\n\nb) Sabendo que a interferência no anteparo é causada pela diferença de caminhos entre dois raios de mesma intensidade, calcule a razão $I_1/I_2$ entre as intensidades luminosas medidas em dois pontos do anteparo, cujas posições angulares, medidas em relação ao eixo do máximo central, satisfazem: $\\mathrm{sen}\\,\\theta_1 = \\dfrac{1}{16}$ e $\\mathrm{sen}\\,\\theta_2 = \\dfrac{1}{8}$.\n\nConsidere a fenda uniformemente iluminada e adote a aproximação de anteparo distante, desprezando as variações dos fatores geométricos de propagação entre esses pontos.",
-  "gab": "a) $a=\\dfrac{16\\lambda}{3}=2720\\ \\mathrm{nm}$; b) $\\dfrac{I_1}{I_2}=4$",
-  "res": "**a)** Seja $a$ a largura da fenda. Os mínimos de difração ocorrem em $a\\,\\mathrm{sen}\\,\\theta=m\\lambda$. Havendo exatamente cinco de cada lado (com $\\mathrm{sen}\\,\\theta<1$):\n\n$$5\\le\\frac a\\lambda<6$$\n\nO mínimo em $\\mathrm{sen}\\,\\theta=\\frac34$ tem alguma ordem $m$:\n\n$$a\\cdot\\frac34=m\\lambda\\quad\\Rightarrow\\quad\\frac a\\lambda=\\frac{4m}{3}$$\n\nA única ordem compatível é $m=4$ ($\\frac a\\lambda=\\frac{16}{3}\\approx5{,}33$):\n\n$$\\boxed{a=\\frac{16}{3}\\cdot510=2720\\ \\mathrm{nm}=2{,}72\\ \\mu\\mathrm m}$$\n\n**b)** Dividindo a fenda iluminada uniformemente em muitas fontes iguais, a diferença de fase entre os raios das duas bordas é\n\n$$\\varphi=\\frac{2\\pi}{\\lambda}\\,a\\,\\mathrm{sen}\\,\\theta$$\n\nOs fasores dessas fontes formam um arco de comprimento fixo $E_0$ e ângulo central $\\varphi$. A amplitude resultante é a corda desse arco:\n\n$$E=E_0\\,\\frac{\\mathrm{sen}(\\varphi/2)}{\\varphi/2}\\quad\\Rightarrow\\quad I=I_0\\left[\\frac{\\mathrm{sen}(\\varphi/2)}{\\varphi/2}\\right]^2$$\n\nCom $\\dfrac a\\lambda=\\dfrac{16}{3}$:\n\n$$\\frac{\\varphi_1}{2}=\\pi\\cdot\\frac{16}{3}\\cdot\\frac{1}{16}=\\frac\\pi3,\\qquad\\frac{\\varphi_2}{2}=\\pi\\cdot\\frac{16}{3}\\cdot\\frac18=\\frac{2\\pi}{3}$$\n\nComo $\\mathrm{sen}\\dfrac\\pi3=\\mathrm{sen}\\dfrac{2\\pi}{3}$, a razão depende só dos denominadores:\n\n$$\\frac{I_1}{I_2}=\\left(\\frac{2\\pi/3}{\\pi/3}\\right)^2\\quad\\Rightarrow\\quad\\boxed{\\frac{I_1}{I_2}=4}$$"
+  "gab": "a) $a=\\dfrac{16\\lambda}3=2720\\ \\mathrm{nm}$; b) $\\dfrac{I_1}{I_2}=1$",
+  "res": "**a)** Os mínimos de difração de fenda única ocorrem em\n\n$$a\\,\\mathrm{sen}\\,\\theta_m=m\\lambda,\\qquad m=1,\\ 2,\\ 3,\\ \\ldots$$\n\nHá exatamente cinco mínimos de cada lado, então $m=5$ existe e $m=6$ não:\n\n$$5\\lambda\\le a<6\\lambda$$\n\nUm dos mínimos está em $\\mathrm{sen}\\,\\theta=\\dfrac34$, logo $a=\\dfrac{4m\\lambda}3$. O único valor de $m$ que satisfaz a condição é $m=4$:\n\n$$\\boxed{a=\\frac{16\\lambda}3=\\frac{16\\cdot510}3=2720\\ \\mathrm{nm}=2{,}72\\ \\mu\\mathrm m}$$\n\n**b)** O enunciado manda tratar a interferência como a superposição de dois raios de mesma intensidade $I_0$, vindos das bordas da fenda:\n\n$$I=I_0+I_0+2I_0\\cos\\varphi=2I_0(1+\\cos\\varphi)$$\n\nA diferença de fase vem da diferença de caminhos $a\\,\\mathrm{sen}\\,\\theta$:\n\n$$\\varphi=\\frac{2\\pi}\\lambda\\,a\\,\\mathrm{sen}\\,\\theta=\\frac{32\\pi}3\\,\\mathrm{sen}\\,\\theta$$\n\nNos dois pontos:\n\n$$\\varphi_1=\\frac{32\\pi}3\\cdot\\frac1{16}=\\frac{2\\pi}3,\\qquad\\varphi_2=\\frac{32\\pi}3\\cdot\\frac18=\\frac{4\\pi}3$$\n\n$$\\cos\\varphi_1=\\cos\\varphi_2=-\\frac12\\quad\\Rightarrow\\quad I_1=I_2=2I_0\\left(1-\\frac12\\right)=I_0$$\n\n$$\\boxed{\\frac{I_1}{I_2}=1}$$"
  },
  {
   "id": "pensi26-c7-d10",
@@ -173,5 +173,184 @@
   "st": "A figura abaixo ilustra uma lente convexo-côncava posicionada de frente para um anteparo vertical.\n\n{{fig}}\n\nÀ esquerda da lente, é posicionado um laser horizontalmente a uma altura $h$ do solo. No instante $t = 0$ a lente é solta a partir do repouso para cair sob a ação da gravidade.\n\n| Dado | Valor |\n|---|---|\n| Altura do laser | $h = 10\\ \\mathrm{m}$ |\n| Altura inicial da base da lente | $H = 11{,}25\\ \\mathrm{m}$ |\n| Largura da lente | $L = 10\\ \\mathrm{m}$ |\n| Distância da lente ao anteparo | $D = 4\\ \\mathrm{m}$ |\n| Raio da face esquerda da lente | $R_1 = 100\\ \\mathrm{m}$ |\n| Raio da face direita da lente | $R_2 = 20\\ \\mathrm{m}$ |\n| Índice de refração do material da lente | $n = 1{,}5$ |\n| Gravidade local | $g = 10\\ \\mathrm{m/s^2}$ |\n\nA partir desse instante, até o momento que a lente atinge o solo, determine:\n\na) O foco da lente.\n\nb) A altura em relação ao solo do ponto iluminado na parede.\n\nc) A velocidade do ponto iluminado na parede.",
   "gab": "a) $f=-50\\ \\mathrm m$ (divergente); b) $y=10\\ \\mathrm m$ para $t<0{,}5\\ \\mathrm s$ e $y=9{,}5+0{,}4\\,t^2$ (SI) para $0{,}5\\ \\mathrm s\\le t\\le1{,}5\\ \\mathrm s$; c) $v=0$ para $t<0{,}5\\ \\mathrm s$ e $v=0{,}8\\,t$ (SI), para cima, para $0{,}5\\ \\mathrm s<t\\le1{,}5\\ \\mathrm s$",
   "res": "**a)** A face esquerda é convexa ($R_1=+100\\ \\mathrm m$) e a direita é côncava ($R_2=-20\\ \\mathrm m$). Pela equação dos fabricantes de lentes, no ar:\n\n$$\\frac1f=(n-1)\\left(\\frac{1}{R_1}+\\frac{1}{R_2}\\right)=0{,}5\\left(\\frac{1}{100}-\\frac{1}{20}\\right)=-\\frac{1}{50}$$\n\n$$\\boxed{f=-50\\ \\mathrm m}$$\n\nA lente é divergente.\n\n**b)** A base da lente está à altura $11{,}25-5t^2$. Então:\n\n- a base atinge a altura do laser ($10\\ \\mathrm m$) quando $5t^2=1{,}25$, em $t=0{,}5\\ \\mathrm s$;\n- a base atinge o solo quando $5t^2=11{,}25$, em $t=1{,}5\\ \\mathrm s$. Nesse instante o topo da lente está a $10\\ \\mathrm m$, na altura do laser.\n\nAssim, o feixe atravessa a lente de $0{,}5\\ \\mathrm s$ a $1{,}5\\ \\mathrm s$. Antes disso, segue reto e ilumina a parede a $10\\ \\mathrm m$.\n\nO centro óptico está $\\dfrac L2=5\\ \\mathrm m$ acima da base, à altura $16{,}25-5t^2$. O feixe incide paralelo ao eixo principal, a uma distância (positiva se acima do eixo)\n\n$$s=10-(16{,}25-5t^2)=5t^2-6{,}25$$\n\nO raio emergente se afasta do eixo como se viesse do foco, a $50\\ \\mathrm m$ da lente. Por semelhança de triângulos, até a parede ele se desvia de\n\n$$\\Delta y=s\\,\\frac{D}{|f|}=\\frac{4}{50}\\,(5t^2-6{,}25)=0{,}4\\,t^2-0{,}5$$\n\nPortanto, no SI:\n\n$$\\boxed{y=\\begin{cases}10,&0\\le t<0{,}5\\ \\mathrm s\\\\9{,}5+0{,}4\\,t^2,&0{,}5\\ \\mathrm s\\le t\\le1{,}5\\ \\mathrm s\\end{cases}}$$\n\nO ponto salta para $9{,}6\\ \\mathrm m$ quando a lente alcança o feixe e sobe até $10{,}4\\ \\mathrm m$.\n\n**c)** Derivando a posição, no SI:\n\n$$\\boxed{v=\\begin{cases}0,&0\\le t<0{,}5\\ \\mathrm s\\\\0{,}8\\,t,&0{,}5\\ \\mathrm s<t\\le1{,}5\\ \\mathrm s\\end{cases}}$$\n\npara cima, crescendo de $0{,}4\\ \\mathrm{m/s}$ a $1{,}2\\ \\mathrm{m/s}$."
+ },
+ {
+  "id": "pensi26-c7ita-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": null,
+  "st": "Uma bolinha de massa $m$ é presa a uma corda de comprimento $L$ e posta a girar em um movimento circular ao longo de um plano vertical em uma região sob ação da gravidade $g$. Sabendo que este fio suporta uma tensão máxima $T$, determine:\n\na) A velocidade máxima da bolinha no ponto mais alto de sua trajetória, de modo que o fio não se rompa ao longo de uma volta completa.\n\nb) Um agente externo age nesta bolinha, e agora ela gira em um movimento circular no plano horizontal. Qual será a velocidade máxima que esta pode adquirir sem romper o fio?",
+  "gab": "a) $v=\\sqrt{\\dfrac{L(T-5mg)}m}$; b) $v=\\sqrt{\\dfrac{L(T^2-m^2g^2)}{mT}}$",
+  "res": "**a)** O ponto crítico é o mais baixo da trajetória. Nele, a tração equilibra o peso e ainda fornece a resultante centrípeta, e a velocidade é máxima.\n\n**Energia** entre o ponto mais alto ($v_t$) e o mais baixo ($v_b$):\n\n$$\\frac{mv_b^2}2=\\frac{mv_t^2}2+mg\\cdot2L\\quad\\Rightarrow\\quad v_b^2=v_t^2+4gL$$\n\n**Resultante centrípeta** no ponto mais baixo:\n\n$$T_b-mg=\\frac{mv_b^2}L\\quad\\Rightarrow\\quad T_b=\\frac{mv_t^2}L+5mg$$\n\nImpondo $T_b\\le T$:\n\n$$\\boxed{v_{t,max}=\\sqrt{\\frac{L(T-5mg)}m}}$$\n\n**b)** Agora o movimento é o de um pêndulo cônico. O fio forma um ângulo $\\alpha$ com a vertical, e o raio da trajetória é $r=L\\,\\mathrm{sen}\\,\\alpha$:\n\n$$T\\cos\\alpha=mg,\\qquad T\\,\\mathrm{sen}\\,\\alpha=\\frac{mv^2}{L\\,\\mathrm{sen}\\,\\alpha}$$\n\nUsando $\\cos\\alpha=\\dfrac{mg}T$:\n\n$$v^2=\\frac{TL\\,\\mathrm{sen}^2\\alpha}m=\\frac{TL}m\\left(1-\\frac{m^2g^2}{T^2}\\right)$$\n\n$$\\boxed{v_{max}=\\sqrt{\\frac{L(T^2-m^2g^2)}{mT}}}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d02.png",
+  "st": "Uma barra leve e rígida de comprimento $L$ é apoiada em uma superfície circular de raio $R=\\dfrac{L\\sqrt3}3$, com sua extremidade direita apoiada na mesma horizontal que o centro da superfície. A uma distância de $x$ da extremidade inferior, um pequeno bloco de massa $m$ é apoiado na barra, mantendo-se em repouso em relação a esta na região do 4º quadrante (quando considerado o referencial padrão no centro da circunferência). Verificou-se que a razão entre as forças de atrito na extremidade inferior e superior da barra é $k$.\n\n{{fig}}\n\nDetermine:\n\na) O coeficiente de atrito mínimo entre o bloco e a barra, de modo que este se mantenha em repouso.\n\nb) As forças de atrito atuando em cada extremidade da barra.\n\nc) As forças de reação da superfície que atuam em cada extremidade da barra.",
+  "gab": "a) $\\mu_{min}=\\dfrac{\\sqrt3}3$; b) superior: $\\dfrac{mg(3x-L)}{2L(1+k)}$, inferior: $\\dfrac{k\\,mg(3x-L)}{2L(1+k)}$; c) com $F=\\dfrac{mg(3x-L)}{2L(1+k)}$, inferior: $\\dfrac{\\sqrt3}3\\left[2mg+(k-2)F\\right]$, superior: $\\dfrac{\\sqrt3}3\\left[mg+(2k-1)F\\right]$",
+  "res": "**Geometria.** A barra é uma corda da circunferência. O ângulo central $\\Delta$ que ela subentende satisfaz\n\n$$L=2R\\,\\mathrm{sen}\\frac\\Delta2\\quad\\Rightarrow\\quad\\mathrm{sen}\\frac\\Delta2=\\frac{\\sqrt3}2\\quad\\Rightarrow\\quad\\Delta=120^\\circ$$\n\nCom a origem no centro $O$, a extremidade superior é $B=(R,\\ 0)$ e a inferior é $A=\\left(-\\dfrac R2,\\ -\\dfrac{R\\sqrt3}2\\right)$. A inclinação da barra é $30^\\circ$, e o bloco está na abscissa\n\n$$x_b=-\\frac R2+x\\cos30^\\circ$$\n\nComo ele está no 4º quadrante, $x_b>0$, ou seja, $x>\\dfrac L3$.\n\n**a)** No limite do escorregamento sobre a barra inclinada de $30^\\circ$:\n\n$$\\mu_{min}\\,mg\\cos30^\\circ=mg\\,\\mathrm{sen}\\,30^\\circ\\quad\\Rightarrow\\quad\\boxed{\\mu_{min}=\\mathrm{tg}\\,30^\\circ=\\frac{\\sqrt3}3}$$\n\n**b)** O bloco exerce sobre a barra uma força total $mg$ para baixo, em $x_b$. As normais da superfície circular são radiais e não têm momento em relação a $O$. Os atritos são tangentes, com braço $R$. Em $B$ o atrito aponta para cima, e em $A$, para baixo e para a direita. Os momentos em relação a $O$ dão\n\n$$(f_A+f_B)R=mg\\,x_b\\quad\\Rightarrow\\quad f_A+f_B=mg\\,\\frac{3x-L}{2L}$$\n\nCom $f_A=kf_B$:\n\n$$\\boxed{f_B=\\frac{mg(3x-L)}{2L(1+k)}\\ \\text{(superior)},\\qquad f_A=\\frac{k\\,mg(3x-L)}{2L(1+k)}\\ \\text{(inferior)}}$$\n\n**c)** Seja $F=f_B$. As direções das forças são:\n\n- $N_A$: de $A$ para $O$, $\\left(\\dfrac12,\\ \\dfrac{\\sqrt3}2\\right)$\n- $f_A=kF$: $\\left(\\dfrac{\\sqrt3}2,\\ -\\dfrac12\\right)$\n- $N_B$: de $B$ para $O$, $(-1,\\ 0)$\n- $f_B=F$: $(0,\\ 1)$\n\n**Equilíbrio na vertical:**\n\n$$\\frac{\\sqrt3}2N_A-\\frac{kF}2+F-mg=0\\quad\\Rightarrow\\quad\\boxed{N_A=\\frac{\\sqrt3}3\\left[2mg+(k-2)F\\right]}$$\n\n**Equilíbrio na horizontal:**\n\n$$\\frac{N_A}2+\\frac{\\sqrt3}2kF-N_B=0\\quad\\Rightarrow\\quad\\boxed{N_B=\\frac{\\sqrt3}3\\left[mg+(2k-1)F\\right]}$$\n\ncom $F=\\dfrac{mg(3x-L)}{2L(1+k)}$."
+ },
+ {
+  "id": "pensi26-c7ita-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Gravitação Universal|Energia Mecânica",
+   "Gravitação Universal|Momento Angular",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d03.png",
+  "st": "Uma missão de exploração pretende liberar uma cápsula instrumentada nas proximidades de um asteroide sem atmosfera. Para reduzir o consumo de propelente, estuda-se um mecanismo de separação por mola, capaz de alterar simultaneamente as trajetórias da cápsula e da sonda que a transporta.\n\nModele o asteroide como uma esfera homogênea de massa $M$ e raio $R$, com $M\\gg3m$. Inicialmente, a sonda, de massa $2m$, e a cápsula, de massa $m$, encontram-se acopladas e descrevem uma órbita circular de raio $7R$ em torno do centro do asteroide.\n\n{{fig}}\n\nAo passar pelo ponto $P$, o mecanismo é acionado e imediatamente impulsiona a cápsula para trás, na direção tangente à órbita. Seja $u$ o módulo da velocidade da cápsula em relação à sonda imediatamente após a separação.\n\na) Determine o menor valor de $u$ para que a cápsula alcance a superfície do asteroide. Identifique se $P$ corresponde ao ponto de maior ou de menor distância ao asteroide na nova órbita da cápsula.\n\nb) Determine a energia elástica liberada pelo mecanismo e a maior distância entre a sonda e o centro do asteroide após a separação. Considere a separação realizada com esse valor mínimo de $u$.\n\nExpresse suas respostas em termos de $G$, $M$, $m$ e $R$, conforme necessário.",
+  "gab": "a) $u_{min}=\\dfrac34\\sqrt{\\dfrac{GM}{7R}}$, e $P$ é o ponto de maior distância; b) $E_{el}=\\dfrac{3GMm}{112R}$ e $r_{max}=25R$",
+  "res": "**Velocidade orbital inicial:**\n\n$$v_0=\\sqrt{\\frac{GM}{7R}}$$\n\n**Separação.** O impulso gravitacional durante o acionamento é desprezível. Conservando a quantidade de movimento, com $u=v_S-v_C$:\n\n$$3mv_0=mv_C+2mv_S\\quad\\Rightarrow\\quad v_C=v_0-\\frac{2u}3,\\qquad v_S=v_0+\\frac u3$$\n\n**a)** A menor ejeção corresponde à órbita que apenas tangencia a superfície, à distância $R$ do centro. A cápsula perde velocidade tangencial, então $P$ passa a ser o apocentro, o **ponto de maior distância** ($7R$).\n\nPela conservação do momento angular, sendo $v_p$ a velocidade no ponto de tangência:\n\n$$7Rv_C=Rv_p\\quad\\Rightarrow\\quad v_p=7v_C$$\n\nPela conservação da energia:\n\n$$\\frac{v_C^2}2-\\frac{GM}{7R}=\\frac{49v_C^2}2-\\frac{GM}R\\quad\\Rightarrow\\quad v_C^2=\\frac{GM}{28R}\\quad\\Rightarrow\\quad v_C=\\frac{v_0}2$$\n\nEntão $\\dfrac{2u}3=\\dfrac{v_0}2$:\n\n$$\\boxed{u_{min}=\\frac{3v_0}4=\\frac34\\sqrt{\\frac{GM}{7R}}}$$\n\n**b)** A velocidade da sonda é $v_S=v_0+\\dfrac{v_0}4=\\dfrac{5v_0}4$.\n\n**Energia elástica.** É igual ao aumento da energia cinética:\n\n$$E_{el}=\\frac m2\\left(\\frac{v_0}2\\right)^2+\\frac{2m}2\\left(\\frac{5v_0}4\\right)^2-\\frac{3m}2v_0^2=\\frac3{16}mv_0^2$$\n\n$$\\boxed{E_{el}=\\frac{3GMm}{112R}}$$\n\n**Órbita da sonda.** Energia mecânica por unidade de massa:\n\n$$\\frac12\\cdot\\frac{25}{16}\\cdot\\frac{GM}{7R}-\\frac{GM}{7R}=-\\frac{GM}{32R}=-\\frac{GM}{2a_S}\\quad\\Rightarrow\\quad a_S=16R$$\n\nA sonda fica mais rápida que na órbita circular, então $P$ é o pericentro, com $r_{min}=7R$:\n\n$$r_{max}=2a_S-r_{min}=32R-7R\\quad\\Rightarrow\\quad\\boxed{r_{max}=25R}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d04.png",
+  "st": "Durante uma trilha na selva, dois estudantes de Física precisam cruzar um riacho usando uma corda presa ao alto de uma árvore. O desafio é decidir quando soltar a corda para alcançar a maior distância horizontal na outra margem. Eles modelam a situação como um pêndulo simples: fio ideal de comprimento $L$, inextensível e de massa desprezível, com uma pequena esfera de massa $m$ na extremidade (ver figura). Considere o ponto mais baixo da trajetória como nível $y=0$ (mesmo nível da margem de chegada).\n\n{{fig}}\n\nNo instante $t_0$ a esfera é solta do repouso a partir de $y=L$ (fio horizontal). No instante $t_1$ o fio está vertical e a esfera passa por $x=0$ (sobre o meio do riacho). No instante $t_2$, quando o fio faz um ângulo $\\theta_2$ com a vertical, a esfera é liberada. No instante $t_3$ ela atinge a outra margem na coordenada horizontal $x_3$.\n\na) Determine a função $x_3(\\theta_2)$ (alcance horizontal $x_3$ para dado ângulo de liberação $\\theta_2$), que é contínua no domínio $0\\le\\theta_2<90^\\circ$.\n\nb) Determine a coordenada $x_3(45^\\circ)$ alcançada quando a esfera é liberada em $\\theta_2=45^\\circ$.",
+  "gab": "a) $x_3(\\theta_2)=L\\left[\\mathrm{sen}\\,\\theta_2(1+2\\cos^2\\theta_2)+2\\sqrt{\\cos^3\\theta_2(1-\\cos^3\\theta_2)}\\right]$; b) $x_3(45^\\circ)=L\\left(\\sqrt2+\\sqrt{\\dfrac{2\\sqrt2-1}2}\\right)\\approx2{,}37L$",
+  "res": "Para simplificar, escrevemos $\\theta$ no lugar de $\\theta_2$.\n\n**a)** **Posição e velocidade na liberação:**\n\n$$x_2=L\\,\\mathrm{sen}\\,\\theta,\\qquad y_2=L(1-\\cos\\theta)$$\n\nPela conservação da energia desde $y=L$:\n\n$$v^2=2g(L-y_2)=2gL\\cos\\theta$$\n\nA velocidade é perpendicular ao fio, com componentes $v_x=v\\cos\\theta$ e $v_y=v\\,\\mathrm{sen}\\,\\theta$.\n\n**Tempo até $y=0$:**\n\n$$0=L(1-\\cos\\theta)+v\\,\\mathrm{sen}\\,\\theta\\,t-\\frac{gt^2}2$$\n\n$$t=\\frac{v\\,\\mathrm{sen}\\,\\theta+\\sqrt{v^2\\mathrm{sen}^2\\theta+2gL(1-\\cos\\theta)}}g$$\n\nO radicando se simplifica:\n\n$$v^2\\mathrm{sen}^2\\theta+2gL(1-\\cos\\theta)=2gL(\\cos\\theta-\\cos^3\\theta+1-\\cos\\theta)=2gL(1-\\cos^3\\theta)$$\n\n$$t=\\sqrt{\\frac{2L}g}\\left(\\mathrm{sen}\\,\\theta\\sqrt{\\cos\\theta}+\\sqrt{1-\\cos^3\\theta}\\right)$$\n\n**Alcance:** $x_3=x_2+v_xt$, com $v_x=\\sqrt{2gL\\cos\\theta}\\,\\cos\\theta$:\n\n$$\\boxed{x_3(\\theta)=L\\left[\\mathrm{sen}\\,\\theta\\,(1+2\\cos^2\\theta)+2\\sqrt{\\cos^3\\theta\\,(1-\\cos^3\\theta)}\\right]}$$\n\n**b)** Para $\\theta=45^\\circ$, $\\cos^2\\theta=\\dfrac12$ e $\\cos^3\\theta=\\dfrac{\\sqrt2}4$:\n\n$$\\mathrm{sen}\\,\\theta(1+2\\cos^2\\theta)=\\frac{\\sqrt2}2\\cdot2=\\sqrt2$$\n\n$$2\\sqrt{\\frac{\\sqrt2}4\\left(1-\\frac{\\sqrt2}4\\right)}=2\\sqrt{\\frac{2\\sqrt2-1}8}=\\sqrt{\\frac{2\\sqrt2-1}2}$$\n\n$$\\boxed{x_3(45^\\circ)=L\\left(\\sqrt2+\\sqrt{\\frac{2\\sqrt2-1}2}\\right)\\approx2{,}37L}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": null,
+  "st": "Uma universidade pretende aproveitar o calor liberado por seu centro de computação para aquecer a água utilizada nos vestiários do campus.\n\nOs computadores dissipam continuamente uma potência de $126\\ \\mathrm{kW}$ no interior de uma sala mantida a $27\\ ^\\circ\\mathrm{C}$. As paredes são termicamente isolantes, e toda a energia dissipada pelos computadores deve ser retirada por um sistema de refrigeração.\n\nEm um modelo idealizado, esse sistema é um refrigerador reversível, de Carnot, que retira calor da sala e o transfere para um circuito térmico mantido a $77\\ ^\\circ\\mathrm{C}$. Todo o calor recebido por esse circuito é utilizado, em um trocador de calor, para aquecer uma corrente de água de $20\\ ^\\circ\\mathrm{C}$ a $55\\ ^\\circ\\mathrm{C}$.\n\nDespreze perdas térmicas para o ambiente e perdas nos acionamentos. Considere o calor específico da água igual a $4{,}2\\ \\mathrm{kJ/(kg\\cdot K)}$.\n\na) Determine a potência elétrica consumida pelo refrigerador para manter a temperatura da sala.\n\nb) Determine a massa de água que pode ser aquecida por segundo nas condições descritas.",
+  "gab": "a) $21\\ \\mathrm{kW}$; b) $1{,}0\\ \\mathrm{kg/s}$",
+  "res": "**a)** Em regime estacionário, o refrigerador retira da sala toda a potência dissipada pelos computadores:\n\n$$\\dot Q_f=126\\ \\mathrm{kW}$$\n\nAs temperaturas das fontes são $T_f=300\\ \\mathrm K$ e $T_q=350\\ \\mathrm K$. Para o refrigerador reversível, o coeficiente de desempenho é\n\n$$e=\\frac{\\dot Q_f}{P}=\\frac{T_f}{T_q-T_f}=\\frac{300}{50}=6$$\n\n$$P=\\frac{126}6\\quad\\Rightarrow\\quad\\boxed{P=21\\ \\mathrm{kW}}$$\n\n**b)** Pela primeira lei, o circuito quente recebe o calor retirado da sala mais o trabalho do refrigerador:\n\n$$\\dot Q_q=126+21=147\\ \\mathrm{kW}$$\n\nSe $\\dot m$ é a massa de água aquecida por segundo, $\\dot Q_q=\\dot m\\,c\\,\\Delta T$:\n\n$$\\dot m=\\frac{147}{4{,}2\\cdot(55-20)}\\quad\\Rightarrow\\quad\\boxed{\\dot m=1{,}0\\ \\mathrm{kg/s}}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "MHS|Massa Mola",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d06.png",
+  "st": "A figura abaixo mostra uma fonte luminosa e uma lente convergente, de massa $10\\ \\mathrm g$ e distância focal $f=26{,}25\\ \\mathrm{cm}$, presas a molas idênticas, de massas desprezíveis e relaxadas, de constante elástica $k=20\\ \\mathrm{g/s^2}$. A fonte e a lente são colocadas em contato, provocando a mesma elongação de $10\\ \\mathrm{cm}$ nas três molas. Em seguida são soltas e movimentam-se sem atrito. Considere a massa do conjunto fonte luminosa + suporte igual a $20\\ \\mathrm g$.\n\n{{fig}}\n\nDo instante inicial até o instante em que a fonte e a lente se encontram novamente, determine o tempo total em que a imagem formada é virtual.",
+  "gab": "$\\Delta t=2\\left[\\arccos\\dfrac14+\\arccos\\dfrac34\\right]\\approx4{,}1\\ \\mathrm s$",
+  "res": "A fonte e a lente realizam dois MHS independentes. A imagem é virtual quando a distância $p$ entre elas é menor que $f$.\n\n**Frequências angulares.** A fonte está presa a uma mola, e a lente a duas em paralelo ($2k$):\n\n$$\\omega_F=\\sqrt{\\frac{20}{20}}=1\\ \\mathrm{rad/s},\\qquad\\omega_L=\\sqrt{\\frac{40}{10}}=2\\ \\mathrm{rad/s}$$\n\n**Posições.** Com a origem no ponto de contato inicial, o equilíbrio da fonte está $10\\ \\mathrm{cm}$ à esquerda e o da lente, $10\\ \\mathrm{cm}$ à direita. As duas partem do repouso (em $\\mathrm{cm}$):\n\n$$x_F=-10+10\\cos t,\\qquad x_L=10-10\\cos2t$$\n\n$$p(t)=x_L-x_F=20-10\\cos t-10\\cos2t$$\n\n**Reencontro.** $p=0$ exige $\\cos t=\\cos2t=1$. O primeiro instante depois de $t=0$ é $t=2\\pi\\ \\mathrm s$.\n\n**Imagem virtual.** Fazendo $p<f$ e usando $\\cos2t=2\\cos^2t-1$:\n\n$$30-10\\cos t-20\\cos^2t<26{,}25\\quad\\Rightarrow\\quad2\\cos^2t+\\cos t-0{,}375>0$$\n\nAs raízes são $\\cos t=\\dfrac14$ e $\\cos t=-\\dfrac34$. A imagem é virtual quando\n\n$$\\cos t>\\frac14\\quad\\text{ou}\\quad\\cos t<-\\frac34$$\n\n**Tempo total** entre $0$ e $2\\pi$:\n\n- $\\cos t>\\dfrac14$: no início e no fim do intervalo, com duração total $2\\arccos\\dfrac14$;\n- $\\cos t<-\\dfrac34$: em torno de $t=\\pi$, com duração total $2\\arccos\\dfrac34$.\n\n$$\\boxed{\\Delta t=2\\left[\\arccos\\frac14+\\arccos\\frac34\\right]\\approx4{,}1\\ \\mathrm s}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente",
+   "Ondas 2|Fenda Múltipla",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d07.png",
+  "st": "Um laboratório utiliza interferência luminosa para fabricar uma máscara óptica com faixas transparentes regularmente espaçadas. Veja a montagem abaixo.\n\n{{fig}}\n\nNa montagem da figura (a), uma fonte laser $S$, considerada pontual, emite luz monocromática de comprimento de onda $\\lambda=450\\ \\mathrm{nm}$. A fonte está a uma altura $h=1{,}5\\ \\mathrm{cm}$ acima de um espelho plano horizontal. Uma placa fotossensível é colocada perpendicularmente ao espelho, a uma distância horizontal $L=1{,}0\\ \\mathrm m$ da fonte.\n\nUm ponto $P$ da placa recebe luz diretamente da fonte $S$, e também recebe luz de um raio que reflete no espelho uma vez antes de atingir o ponto $P$. Considere que o espelho plano, ao refletir o raio de luz, divide por 4 a intensidade do mesmo.\n\nA placa é exposta durante um intervalo $T$. Após o processamento, tornam-se perfeitamente transparentes as regiões que receberam energia por unidade de área maior ou igual a $E_c$; as demais tornam-se opacas. O tempo de exposição é escolhido de modo que\n\n$$E_c=7I_0T$$\n\nA máscara produzida contém um grande número de faixas transparentes, de largura $a$ e período espacial $d$. Para testá-la, o laboratório faz incidir perpendicularmente um feixe paralelo de comprimento de onda $\\lambda_p=600\\ \\mathrm{nm}$, conforme a figura (b). O padrão é observado no regime de difração de Fraunhofer.\n\na) Obtenha a intensidade $I(y)$ em função da distância $y$ do ponto no anteparo até o espelho plano, na placa durante a gravação. Considere $L\\gg h,\\ y$ para as devidas aproximações.\n\nb) Determine a largura $a$ e o período espacial $d$ de cada faixa transparente da máscara produzida.",
+  "gab": "a) $I(y)=I_0\\left[5-4\\cos\\left(\\dfrac{4\\pi hy}{\\lambda L}\\right)\\right]$; b) $a=5\\ \\mu\\mathrm m$ e $d=15\\ \\mu\\mathrm m$",
+  "res": "**a)** O raio refletido equivale a um raio vindo da imagem $S'$ da fonte, à distância $h$ abaixo do espelho. Os caminhos são\n\n$$\\ell_{dir}=\\sqrt{L^2+(y-h)^2},\\qquad\\ell_{ref}=\\sqrt{L^2+(y+h)^2}$$\n\nPara $L\\gg h,\\ y$, a diferença é\n\n$$\\Delta\\ell\\approx\\frac{(y+h)^2-(y-h)^2}{2L}=\\frac{2hy}L$$\n\nA reflexão no espelho inverte a fase, então a diferença de fase total é\n\n$$\\varphi=\\frac{2\\pi}\\lambda\\Delta\\ell+\\pi=\\frac{4\\pi hy}{\\lambda L}+\\pi$$\n\nAs intensidades dos raios direto e refletido são $4I_0$ e $I_0$, como indica a figura:\n\n$$I(y)=4I_0+I_0+2\\sqrt{4I_0^2}\\,\\cos\\varphi$$\n\n$$\\boxed{I(y)=I_0\\left[5-4\\cos\\left(\\frac{4\\pi hy}{\\lambda L}\\right)\\right]}$$\n\n**b)** **Período espacial.** É a distância entre dois máximos consecutivos:\n\n$$\\frac{4\\pi hd}{\\lambda L}=2\\pi\\quad\\Rightarrow\\quad d=\\frac{\\lambda L}{2h}=\\frac{450\\cdot10^{-9}\\cdot1{,}0}{2\\cdot1{,}5\\cdot10^{-2}}$$\n\n$$\\boxed{d=15\\ \\mu\\mathrm m}$$\n\n**Largura das faixas.** Uma região fica transparente quando $I(y)\\,T\\ge7I_0T$:\n\n$$5-4\\cos\\frac{2\\pi y}d\\ge7\\quad\\Rightarrow\\quad\\cos\\frac{2\\pi y}d\\le-\\frac12$$\n\nEm um período, isso ocorre para $\\dfrac d3\\le y\\le\\dfrac{2d}3$:\n\n$$\\boxed{a=\\frac d3=5\\ \\mu\\mathrm m}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Potência Elétrica",
+   "Geradores e Receptores|Leis de Kirchoff"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d08.png",
+  "st": "A Figura 1a apresenta um circuito composto por uma fonte de tensão alimentando um elemento desconhecido, denominado CAIXA PRETA, em paralelo com uma resistência de $0{,}5\\ \\Omega$. As formas de onda da tensão fornecida pela fonte e da potência solicitada pelo circuito são apresentadas nas figuras 1b e 1c, respectivamente.\n\n{{fig}}\n\nPede-se:\n\na) o esboço dos gráficos das correntes $i_T(t)$, $i_1(t)$ e $i_2(t)$;\n\nb) o esboço do gráfico da potência dissipada no resistor de $0{,}5\\ \\Omega$;\n\nc) a energia consumida pelo circuito no intervalo de tempo entre $0$ e $5\\ \\mathrm s$.",
+  "gab": "a) $i_T$: $1+t$, $2$, $4-t$, $1$ e $1$; $i_2$: $4$, $6-2t$, $2$, $8-2t$ e $16-4t$; $i_1$: $t-3$, $2t-4$, $2-t$, $2t-7$ e $4t-15$ (em $\\mathrm A$, para cada intervalo de $1\\ \\mathrm s$ entre $0$ e $5\\ \\mathrm s$); b) $P$: $8$, $2(3-t)^2$, $2$, $2(4-t)^2$ e $2(8-2t)^2$ (em $\\mathrm W$, nos mesmos intervalos); c) $7\\ \\mathrm J$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c7ita-d08-r1.png",
+   "figuras/pensi-2026/pensi26-c7ita-d08-r2.png",
+   "figuras/pensi-2026/pensi26-c7ita-d08-r3.png",
+   "figuras/pensi-2026/pensi26-c7ita-d08-r4.png"
+  ],
+  "res": "**a)** **Corrente total.** É a potência solicitada dividida pela tensão, $i_T=\\dfrac{P(t)}{e(t)}$. Lendo as funções nos gráficos (SI):\n\n| Intervalo | $P(t)$ | $e(t)$ | $i_T(t)$ |\n|---|---|---|---|\n| $0$ a $1\\ \\mathrm s$ | $2+2t$ | $2$ | $1+t$ |\n| $1$ a $2\\ \\mathrm s$ | $6-2t$ | $3-t$ | $2$ |\n| $2$ a $3\\ \\mathrm s$ | $4-t$ | $1$ | $4-t$ |\n| $3$ a $4\\ \\mathrm s$ | $4-t$ | $4-t$ | $1$ |\n| $4$ a $5\\ \\mathrm s$ | $8-2t$ | $8-2t$ | $1$ |\n\nEm $t=4\\ \\mathrm s$, $i_T$ não está definida, pois $e=0$. A partir desse instante, a tensão é negativa e a corrente continua positiva: a fonte funciona como receptor.\n\n{{figr}}\n\n**Corrente no resistor.** $i_2=\\dfrac{e(t)}{0{,}5}=2e(t)$, formada por segmentos de reta:\n\n{{figr2}}\n\n**Corrente na caixa preta.** Pela lei dos nós, $i_1=i_T-i_2$, também formada por segmentos de reta:\n\n{{figr3}}\n\n**b)** A potência dissipada no resistor é $P_{0{,}5}=\\dfrac{e^2}{0{,}5}=2e^2$:\n\n- $0$ a $1\\ \\mathrm s$: $P=2\\cdot2^2=8\\ \\mathrm W$\n- $1$ a $2\\ \\mathrm s$: $P=2(3-t)^2$\n- $2$ a $3\\ \\mathrm s$: $P=2\\cdot1^2=2\\ \\mathrm W$\n- $3$ a $4\\ \\mathrm s$: $P=2(4-t)^2$\n- $4$ a $5\\ \\mathrm s$: $P=2(8-2t)^2$\n\n{{figr4}}\n\n**c)** A energia é a área algébrica do gráfico de $P(t)$: dois trapézios entre $0$ e $2\\ \\mathrm s$, um triângulo entre $2$ e $4\\ \\mathrm s$ e um triângulo negativo entre $4$ e $5\\ \\mathrm s$:\n\n$$E=2\\cdot\\frac{(4+2)\\cdot1}2+\\frac{2\\cdot2}2-\\frac{1\\cdot2}2\\quad\\Rightarrow\\quad\\boxed{E=7\\ \\mathrm J}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Solenoide",
+   "Eletromagnetismo 1|Raio e Período"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c7ita-d09.png",
+  "st": "A figura abaixo ilustra a vista de cima de um solenoide de comprimento $L=2\\ \\mathrm m$ com $8000$ voltas de raio $R=\\sqrt3\\ \\mathrm m$, disposto com seu eixo na vertical a uma distância $D=3\\sqrt3\\ \\mathrm m$ de três paredes.\n\n{{fig}}\n\nA partir da parede mais baixa na figura, uma partícula de carga $-5\\ \\mu\\mathrm C$ e massa $1\\ \\mathrm{mg}$ é lançada com velocidade $v=36\\ \\mathrm{cm/s}$ em direção ao solenoide, adentrando e saindo da região de campo magnético $B$ sem colidir com os fios deste. Considere $\\pi\\approx3$.\n\nDetermine:\n\na) O campo magnético gerado pelo solenoide, quando este é percorrido por uma corrente uniforme de $5\\ \\mathrm A$.\n\nb) O tempo total que a partícula permanece no interior da região de campo magnético.",
+  "gab": "a) $B=2{,}4\\cdot10^{-2}\\ \\mathrm T$; b) $t=\\dfrac{25}3\\ \\mathrm s$",
+  "res": "**a)** Para o solenoide ideal, o campo no interior é uniforme:\n\n$$B=\\mu_0\\frac NLI=4\\pi\\cdot10^{-7}\\cdot\\frac{8000}2\\cdot5$$\n\nCom $\\pi\\approx3$:\n\n$$\\boxed{B=2{,}4\\cdot10^{-2}\\ \\mathrm T}$$\n\n**b)** **Raio da trajetória.** Dentro do solenoide, a força magnética é centrípeta:\n\n$$|q|vB=\\frac{mv^2}r\\quad\\Rightarrow\\quad r=\\frac{mv}{|q|B}=\\frac{10^{-6}\\cdot0{,}36}{5\\cdot10^{-6}\\cdot2{,}4\\cdot10^{-2}}=3\\ \\mathrm m$$\n\n**Centro da trajetória.** A carga é negativa, a velocidade inicial aponta para cima e o campo entra no plano da figura. A força aponta para a direita, e o centro $C$ fica a $3\\ \\mathrm m$ à direita do ponto de entrada $P$.\n\n**Ângulo percorrido.** Seja $O$ o centro do solenoide. O ângulo $C\\hat PO$ é reto, com $PC=3\\ \\mathrm m$ e $PO=\\sqrt3\\ \\mathrm m$. Sendo $\\alpha$ o ângulo $P\\hat CO$:\n\n$$\\mathrm{tg}\\,\\alpha=\\frac{\\sqrt3}3\\quad\\Rightarrow\\quad\\alpha=30^\\circ$$\n\nOs pontos de entrada e de saída são simétricos em relação à reta $OC$, então a partícula percorre um ângulo\n\n$$\\Delta\\theta=2\\alpha=60^\\circ=\\frac\\pi3$$\n\n**Tempo.** O arco percorrido é $s=r\\Delta\\theta=3\\cdot\\dfrac\\pi3=\\pi\\approx3\\ \\mathrm m$. A força magnética não realiza trabalho, e a velocidade permanece constante:\n\n$$t=\\frac sv=\\frac3{0{,}36}\\quad\\Rightarrow\\quad\\boxed{t=\\frac{25}3\\ \\mathrm s\\approx8{,}3\\ \\mathrm s}$$"
+ },
+ {
+  "id": "pensi26-c7ita-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 7",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Física Quântica|Efeito Fotoelétrico",
+   "Física Quântica|Modelo de Bohr"
+  ],
+  "fig": null,
+  "st": "Um renomado físico observou que fotoelétrons, quando expostos a partículas $\\alpha$, produzem uma luz de comprimento de onda diferente em relação à que originou estes elétrons. Para realizar este experimento, o físico decide aplicar sobre uma placa de sódio ($\\phi=2{,}3\\ \\mathrm{eV}$) fótons de diferentes energias. Desse modo, ele incidiu na placa fótons de comprimento de onda $\\lambda=400\\ \\mathrm{nm}$. Como forma de garantir uma maior incidência dos fotoelétrons nas partículas $\\alpha$, o cientista conectou o polo negativo de uma bateria à placa de sódio, colocando o outro polo, de ddp $3{,}8\\ \\mathrm V$, na região que contém as partículas.\n\nPara a situação proposta, determine o menor comprimento de onda emitido pelas partículas $\\alpha$ atingidas.",
+  "gab": "$\\lambda_{min}\\approx2{,}1\\cdot10^{-8}\\ \\mathrm m=21\\ \\mathrm{nm}$",
+  "res": "A partícula $\\alpha$ é um núcleo de hélio ($\\mathrm{He^{2+}}$, $Z=2$). Ao capturar um fotoelétron, ela forma o íon hidrogenoide $\\mathrm{He^+}$, e a energia liberada sai na forma de um fóton. O menor comprimento de onda corresponde à maior energia: um elétron com energia cinética máxima capturado no estado fundamental ($n=1$).\n\n**Energia do fóton incidente.** Com $h=6{,}6\\cdot10^{-34}\\ \\mathrm{J\\cdot s}$:\n\n$$E_f=\\frac{hc}\\lambda=\\frac{6{,}6\\cdot10^{-34}\\cdot3\\cdot10^8}{400\\cdot10^{-9}}=4{,}95\\cdot10^{-19}\\ \\mathrm J\\approx3{,}09\\ \\mathrm{eV}$$\n\n**Energia cinética máxima dos fotoelétrons:**\n\n$$K_0=E_f-\\phi=3{,}09-2{,}3=0{,}79\\ \\mathrm{eV}$$\n\n**Aceleração pela bateria.** Com o polo negativo na placa, os elétrons ganham $3{,}8\\ \\mathrm{eV}$:\n\n$$K=0{,}79+3{,}8=4{,}59\\ \\mathrm{eV}$$\n\n**Captura.** Pelo modelo de Bohr, a energia do estado fundamental do $\\mathrm{He^+}$ é\n\n$$E_1=-13{,}6\\cdot\\frac{Z^2}{1^2}=-54{,}4\\ \\mathrm{eV}$$\n\n$$E_{max}=K-E_1=4{,}59+54{,}4\\approx59{,}0\\ \\mathrm{eV}$$\n\n**Comprimento de onda mínimo:**\n\n$$\\lambda_{min}=\\frac{hc}{E_{max}}=\\frac{6{,}6\\cdot10^{-34}\\cdot3\\cdot10^8}{59{,}0\\cdot1{,}6\\cdot10^{-19}}$$\n\n$$\\boxed{\\lambda_{min}\\approx2{,}1\\cdot10^{-8}\\ \\mathrm m=21\\ \\mathrm{nm}}$$"
  }
 ]

@@ -82,6 +82,7 @@ button.tag:hover{border-color:var(--pen);color:var(--pen-ink)}
 .st{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.6}
 .st p{margin:0 0 10px}
 .alts{list-style:none;padding:0;margin:6px 0 0;font-family:"Source Serif 4",Georgia,serif;font-size:17px;display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:4px 18px}
+.alts.uma{grid-template-columns:1fr}
 .alts b{color:var(--mute);margin-right:6px;font-family:"IBM Plex Sans",sans-serif}
 .alts li.ok b{color:var(--pen-ink)}
 .fig{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:12px 0;max-width:560px}
@@ -187,8 +188,12 @@ const FIGRE=/\{\{fig(\d*)\}\}/g;
 const figIdx=m=>(parseInt(m)||1)-1;
 const hasMk=q=>/\{\{fig\d*\}\}/.test(q.st);
 const fig1=(q,i)=>{const f=figs(q)[i];return f?'<div class="fig"><img src="'+esc(f)+'" alt="Figura '+(i+1)+' da questão '+esc(q.n)+'" loading="lazy"></div>':''};
+// "figres" é a lista de figuras do gabarito comentado (res), usadas lá como {{figr}}, {{figr2}}...
+const FIGRRE=/\{\{figr(\d*)\}\}/g;
+const figr1=(q,i)=>{const f=(q.figres||[])[i];return f?'<div class="fig"><img src="'+esc(f)+'" alt="Figura '+(i+1)+' do gabarito da questão '+esc(q.n)+'" loading="lazy"></div>':''};
 const figHtml=q=>figs(q).map((f,i)=>fig1(q,i)).join('');
 const md2html=(s,q)=>s.split(/\n{2,}/).map(p=>{p=p.trim();if(!p)return '';const fm=p.match(/^\{\{fig(\d*)\}\}$/);if(fm)return q?fig1(q,figIdx(fm[1])):'';
+ const fr=p.match(/^\{\{figr(\d*)\}\}$/);if(fr)return q?figr1(q,figIdx(fr[1])):'';
  const h=p.match(/^###\s+(.*)$/);if(h)return '<h4>'+inl(h[1])+'</h4>';
  const ls=p.split('\n');if(ls.length>1&&ls.every(l=>/^\|/.test(l))){const cells=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());const body=ls.filter((l,i)=>i!==1);return '<div class="tw"><table>'+body.map((l,i)=>'<tr>'+cells(l).map(c=>i?'<td>'+inl(c)+'</td>':'<th>'+inl(c)+'</th>').join('')+'</tr>').join('')+'</table></div>'}
  if(ls.every(l=>/^- /.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
@@ -204,7 +209,7 @@ const absU=f=>new URL(f,location.href).href;
 const stMd=q=>{const fs=figs(q),md=i=>fs[i]?'![]('+absU(fs[i])+')'+FIGW:'';let o=q.st.replace(FIGRE,(x,m)=>md(figIdx(m)));if(fs.length&&!hasMk(q))o+='\n\n'+fs.map((f,i)=>md(i)).join('\n\n');return o.replace(/\n{3,}/g,'\n\n').trim()};
 // Copiar Texto: enunciado e, se houver gabarito comentado (res), uma linha --- e o gabarito comentado
 const toMd=q=>{let o=stMd(q)+'\n\n';if(q.alts)o+=q.alts.map((a,i)=>'- ['+(i===q.g?'x':' ')+'] '+a).join('\n')+'\n';o=o.trim()+'\n';if(q.res)o+='\n---\n\n'+resMd(q);return o};
-const resMd=q=>q.res.trim()+'\n';
+const resMd=q=>q.res.replace(FIGRRE,(x,m)=>{const f=(q.figres||[])[figIdx(m)];return f?'![]('+absU(f)+')'+FIGW:''}).replace(/\n{3,}/g,'\n\n').trim()+'\n';
 const OPEN=new Set();
 let LISTA=[];try{LISTA=JSON.parse(localStorage.getItem('bq-lista')||'[]')}catch(e){}
 const saveL=()=>{try{localStorage.setItem('bq-lista',JSON.stringify(LISTA))}catch(e){}};
@@ -221,9 +226,11 @@ const pre=q=>has('prova',q.prova)&&has('tipo',tipoOf(q))&&has('ano',q.ano)&&(q.p
 const topsOf=q=>[...new Set(q.ass.map(a=>a.split('|')[0]))];
 const match=q=>pre(q)&&(!S.tops.length||(S.modo==='e'?S.tops.every(t=>topsOf(q).includes(t)):topsOf(q).some(t=>S.tops.includes(t))))&&(!S.q||norm([q.ass.join(' ').replace(/\|/g,' '),q.st,srcName(q),tipoOf(q)].join(' ')).includes(norm(S.q)));
 const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const on=v==='Todas'?!S[key].length:S[key].includes(v);return '<button type="button" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+on+'">'+esc((lb&&lb[v])||v)+'</button>'}).join('')};
+// alternativas com fórmulas longas ficam uma por linha, para não se sobreporem
+const altsCls=q=>q.alts.some(a=>a.length>44&&/^\$[^$]*\$$/.test(a))?' uma':'';
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const addBtn=q=>{const k=LISTA.indexOf(q.id);return k<0?'<button class="btn" type="button" data-a="ladd" data-id="'+esc(q.id)+'">+ Adicionar à lista</button>':'<button class="btn inl" type="button" data-a="ldel" data-id="'+esc(q.id)+'" title="Tirar da lista">✓ Questão '+(k+1)+' da lista · Tirar</button>'};
-const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
+const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts'+altsCls(q)+'">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
  +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar gabarito comentado':'Ver gabarito comentado')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar só o gabarito comentado</button></div></div>':'')+'</div></article>';
 function render(){
@@ -245,7 +252,7 @@ function render(){
  save();
 }
 function renderL(){const n=LISTA.length;$('#lcount').textContent=n;$('#fcount').textContent=n;$('#fab').hidden=!n||!$('#lv').hidden;if($('#lv').hidden)return;
- const it=LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';return '<article class="q"><div class="num">'+(i+1)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+' · questão '+esc(q.n)+'</span></div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts">'+q.alts.map((a,j)=>'<li'+(j===q.g?' class="ok"':'')+'><b>'+L[j]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
+ const it=LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';return '<article class="q"><div class="num">'+(i+1)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+' · questão '+esc(q.n)+'</span></div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts'+altsCls(q)+'">'+q.alts.map((a,j)=>'<li'+(j===q.g?' class="ok"':'')+'><b>'+L[j]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
   +'<div class="acts"><button class="btn" type="button" data-a="lup" data-id="'+esc(id)+'"'+(i?'':' disabled')+'>↑ Subir</button><button class="btn" type="button" data-a="ldown" data-id="'+esc(id)+'"'+(i<n-1?'':' disabled')+'>↓ Descer</button><button class="btn dng" type="button" data-a="lrm" data-id="'+esc(id)+'">Excluir questão</button></div></div></article>'}).join('');
  $('#lv').innerHTML='<div class="bar"><h2>Lista de questões</h2><div class="acts" style="margin:0"><button class="btn" type="button" data-a="voltar">← Voltar ao banco</button><button class="btn pri" type="button" data-a="lcopy"'+(n?'':' disabled')+'>Copiar lista</button></div></div><p class="note" style="margin:0 0 14px">'+n+(n===1?' questão':' questões')+'. "Copiar lista" copia tudo em ordem no formato do Dastra (Questão 1, 2, 3…, com fonte e, nas discursivas, answer).</p>'
   +(n?it:'<div class="empty">A lista está vazia. Volte ao banco e use "+ Adicionar à lista" nas questões.</div>')

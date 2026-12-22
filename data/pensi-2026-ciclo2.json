@@ -1,0 +1,553 @@
+[
+ {
+  "id": "pensi26-c2-f16",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Considere duas estações $A$ e $B$ de uma estrada de ferro de linha dupla. Num dado instante, passa pela estação $A$ um trem $T_1$, que se dirige para $B$ com velocidade de $54\\ \\mathrm{km/h}$. Decorrido um certo intervalo de tempo $\\Delta t$, outro trem $T_2$, que se move a $72\\ \\mathrm{km/h}$, passa por $A$ rumo à estação $B$. O intervalo de tempo $\\Delta t$ entre as passagens de $T_1$ e $T_2$ pela estação $A$ é tal que dessa forma ambos passariam simultaneamente pela estação $B$. Acontece, entretanto, que após ter percorrido $\\dfrac23$ da distância que separa as duas estações, o trem $T_1$ reduziu sua velocidade à metade, e em consequência é ultrapassado por $T_2$ em um ponto situado $10\\ \\mathrm{km}$ antes da estação $B$. Determine a distância entre as duas estações, em quilômetros.",
+  "alts": [
+   "$22{,}5$",
+   "$37{,}5$",
+   "$45$",
+   "$67{,}5$",
+   "$75$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Atraso $\\Delta t$.** Se os trens passariam juntos por $B$ com velocidades constantes, o atraso é a diferença entre os tempos totais de percurso. Sendo $D$ a distância entre as estações:\n\n$$\\Delta t=\\frac{D}{54}-\\frac{D}{72}=\\frac{D}{216}$$\n\n**Instante em que $T_1$ reduz a velocidade.** Ele percorreu $\\dfrac{2D}{3}$ a $54\\ \\mathrm{km/h}$:\n\n$$t=\\frac{2D/3}{54}=\\frac{D}{81}$$\n\n**Posição de $T_2$ nesse instante.** Ele está em movimento há\n\n$$t_2'=\\frac{D}{81}-\\frac{D}{216}=\\frac{5D}{648}\\quad\\Rightarrow\\quad s_2=72\\cdot\\frac{5D}{648}=\\frac{5D}{9}$$\n\nA distância entre os trens é\n\n$$\\Delta s=\\frac{6D}{9}-\\frac{5D}{9}=\\frac D9$$\n\n**Tempo até a ultrapassagem.** A partir daí $T_1$ tem $27\\ \\mathrm{km/h}$ e a velocidade relativa é $72-27=45\\ \\mathrm{km/h}$:\n\n$$t_c=\\frac{D/9}{45}=\\frac{D}{405}$$\n\n**Posição do encontro.** Nesse intervalo $T_1$ percorre $27\\cdot\\dfrac{D}{405}=\\dfrac{D}{15}$, logo a ultrapassagem ocorre em\n\n$$s=\\frac{2D}{3}+\\frac{D}{15}=\\frac{11D}{15}$$\n\nComo esse ponto está a $10\\ \\mathrm{km}$ de $B$:\n\n$$\\frac{11D}{15}=D-10\\quad\\Rightarrow\\quad\\boxed{D=37{,}5\\ \\mathrm{km}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c2-f17",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": null,
+  "st": "Quatro partículas de mesma massa $m$ e com cargas idênticas $+q$ são penduradas por fios de mesmo comprimento $l$ cada, fixados ao teto em um mesmo ponto. As partículas estão também sob ação do campo gravitacional do local.\n\nDados:\n\n- carga das partículas: $q=1\\ \\mathrm{\\mu C}$;\n- comprimento dos fios: $l=1\\ \\mathrm{m}$;\n- constante eletrostática do meio: $k=9\\cdot10^9\\ \\mathrm{N\\,m^2/C^2}$.\n\nSabendo que no equilíbrio do sistema as partículas estão em um mesmo plano horizontal e que cada um dos fios faz um ângulo de $30^\\circ$ com a vertical, determine o valor da massa $m$.",
+  "alts": [
+   "$9\\sqrt3\\cdot(2\\sqrt2+1)\\cdot10^{-4}\\ \\mathrm{kg}$",
+   "$9\\sqrt3\\cdot(2\\sqrt2+2)\\cdot10^{-4}\\ \\mathrm{kg}$",
+   "$9\\sqrt3\\cdot(3\\sqrt2+1)\\cdot10^{-4}\\ \\mathrm{kg}$",
+   "$9\\sqrt3\\cdot(3\\sqrt2+3)\\cdot10^{-3}\\ \\mathrm{kg}$",
+   "$9\\sqrt3\\cdot(3\\sqrt2+2)\\cdot10^{-3}\\ \\mathrm{kg}$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "**Geometria.** Por simetria, as cargas ocupam os vértices de um quadrado horizontal. O raio da circunferência circunscrita é\n\n$$r=l\\,\\mathrm{sen}\\,30^\\circ=\\frac12\\ \\mathrm{m}$$\n\nO lado do quadrado é $a=r\\sqrt2=\\dfrac{\\sqrt2}{2}\\ \\mathrm{m}$ e a diagonal é $d_q=2r=1\\ \\mathrm{m}$.\n\n**Força elétrica sobre uma carga.** Cada carga vizinha exerce\n\n$$F_v=\\frac{kq^2}{a^2}=\\frac{9\\cdot10^{-3}}{1/2}=18\\cdot10^{-3}\\ \\mathrm N$$\n\nAs forças das duas vizinhas são perpendiculares, com resultante $\\sqrt2F_v=18\\sqrt2\\cdot10^{-3}\\ \\mathrm N$. A carga oposta exerce\n\n$$F_o=\\frac{kq^2}{d_q^2}=9\\cdot10^{-3}\\ \\mathrm N$$\n\nTodas apontam na mesma direção radial:\n\n$$F_e=18\\sqrt2\\cdot10^{-3}+9\\cdot10^{-3}=9\\,(2\\sqrt2+1)\\cdot10^{-3}\\ \\mathrm N$$\n\n**Equilíbrio.** Atuam o peso, a tração e a força elétrica horizontal:\n\n$$T\\cos30^\\circ=mg,\\qquad T\\,\\mathrm{sen}\\,30^\\circ=F_e\\quad\\Rightarrow\\quad\\tan30^\\circ=\\frac{F_e}{mg}\\quad\\Rightarrow\\quad mg=\\sqrt3\\,F_e$$\n\nCom $g=10\\ \\mathrm{m/s^2}$:\n\n$$\\boxed{m=9\\sqrt3\\,(2\\sqrt2+1)\\cdot10^{-4}\\ \\mathrm{kg}}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c2-f18",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f18.png",
+  "st": "Duas placas planas e paralelas, de comprimento $L'$, estão carregadas e servem como controladoras em um tubo de raios catódicos. A distância das placas até a tela do tubo é $L$. Um feixe de elétrons de massa $m$ penetra entre as placas com uma velocidade $V_0$, como mostra a figura. Qual é o campo elétrico entre as placas se o deslocamento do feixe na tela é igual a $d$?\n\n{{fig}}",
+  "alts": [
+   "$E=\\dfrac{mV_0^2d}{eL'(L-L'/2)}$",
+   "$E=\\dfrac{mV_0^2}{eL'(L+L'/2)}$",
+   "$E=\\dfrac{mV_0^2d}{eL'(L+L'/2)}$",
+   "$E=\\dfrac{mV_0^2d}{eL'(mL+L'/2)}$",
+   "$E=\\dfrac{mV_0^2d}{eL'(mL-L'/2)}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Entre as placas.** O movimento é uniforme na horizontal e uniformemente acelerado na vertical, com aceleração\n\n$$a=\\frac{eE}{m}$$\n\nO tempo entre as placas é $t_1=\\dfrac{L'}{V_0}$. O desvio vertical e a velocidade vertical na saída são\n\n$$y_1=\\frac{at_1^2}{2}=\\frac{eEL'^2}{2mV_0^2},\\qquad v_y=at_1=\\frac{eEL'}{mV_0}$$\n\n**Das placas até a tela.** Não há mais campo, e o elétron segue em movimento uniforme durante $t_2=\\dfrac{L}{V_0}$:\n\n$$y_2=v_yt_2=\\frac{eEL'L}{mV_0^2}$$\n\n**Deslocamento total na tela.**\n\n$$d=y_1+y_2=\\frac{eEL'}{mV_0^2}\\left(L+\\frac{L'}{2}\\right)$$\n\nIsolando $E$:\n\n$$\\boxed{E=\\frac{mV_0^2d}{eL'\\left(L+\\dfrac{L'}{2}\\right)}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c2-f19",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f19.png",
+  "st": "O engenheiro químico Marins decide realizar um experimento com dois líquidos desconhecidos, tendo $1\\ \\mathrm{kg}$ do líquido $X$ e $1\\ \\mathrm{kg}$ do líquido $Y$. Ao misturar os dois líquidos em um recipiente fechado, inicialmente a $20\\ ^\\circ\\mathrm{C}$, o engenheiro consegue afirmar que ambos formam uma mistura eutética, isto é, a sua temperatura varia em um intervalo definido ao longo do processo de ebulição, e ele tem a informação de que esta faixa de intervalo de temperatura durante a ebulição é de $80\\ ^\\circ\\mathrm{C}$ até $100\\ ^\\circ\\mathrm{C}$. Para encontrar os calores específico e latente da mistura, o engenheiro decidiu aquecer a mistura em duas etapas, com uma quantidade de calor sabida para cada etapa, e tomou medições ao final. A figura abaixo indica as medições do engenheiro.\n\n{{fig}}\n\nDessa forma, o engenheiro conseguiu calcular o calor específico da mistura e o calor latente de vaporização da mesma. Assinale a alternativa que indica corretamente os valores encontrados. Considere que o calor específico da mistura é constante durante todo o processo.",
+  "alts": [
+   "$c=20\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$ e $L_v=2400\\ \\mathrm{J/kg}$",
+   "$c=20\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$ e $L_v=2000\\ \\mathrm{J/kg}$",
+   "$c=20\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$ e $L_v=1800\\ \\mathrm{J/kg}$",
+   "$c=10\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$ e $L_v=2400\\ \\mathrm{J/kg}$",
+   "$c=10\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$ e $L_v=2000\\ \\mathrm{J/kg}$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "**Calor específico.** Na 1ª etapa, o sistema recebe $Q=2400\\ \\mathrm J$ e vai de $20\\ ^\\circ\\mathrm{C}$ até $80\\ ^\\circ\\mathrm{C}$ sem vaporização, pois a massa final de líquido continua sendo $2\\ \\mathrm{kg}$. Todo o calor serviu para aquecer a mistura:\n\n$$Q=mc\\Delta T\\quad\\Rightarrow\\quad2400=2\\cdot c\\cdot(80-20)\\quad\\Rightarrow\\quad c=20\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}$$\n\n**Calor latente.** Na 2ª etapa, o sistema recebe $Q=5600\\ \\mathrm J$ e vai de $80\\ ^\\circ\\mathrm{C}$ até $100\\ ^\\circ\\mathrm{C}$. A massa líquida final é zero, ou seja, os $2\\ \\mathrm{kg}$ foram totalmente vaporizados. O calor aqueceu a mistura e vaporizou toda a massa:\n\n$$Q=mc\\Delta T+mL_v$$\n\n$$5600=2\\cdot20\\cdot(100-80)+2L_v\\quad\\Rightarrow\\quad L_v=2400\\ \\mathrm{J/kg}$$\n\n$$\\boxed{c=20\\ \\mathrm{J/(kg}\\cdot{}^\\circ\\mathrm{C)}\\quad\\text{e}\\quad L_v=2400\\ \\mathrm{J/kg}}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c2-f20",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um recipiente contém $n$ mols de $\\mathrm{N_2}$ a uma temperatura inicial $T_0=300\\ \\mathrm K$. O recipiente é isolado por um êmbolo de massa desprezível. Inicialmente, o êmbolo é pressionado para baixo rapidamente, somente pela ação de uma força externa $F$, até reduzir seu volume pela metade. Em seguida, o êmbolo foi mantido fixo, fornecendo calor ao gás até que fosse duplicada a força $F$ realizada para manter o êmbolo imóvel. Para essa situação, determine a temperatura final do gás.\n\nDados: $\\log_2(2{,}5)=4/3$; $\\log_2(3{,}2)=5/3$; $\\log_2(2{,}6)=7/5$.",
+  "alts": [
+   "$450\\ \\mathrm K$",
+   "$600\\ \\mathrm K$",
+   "$630\\ \\mathrm K$",
+   "$810\\ \\mathrm K$",
+   "$930\\ \\mathrm K$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Compressão.** Por ser rápida, é considerada adiabática. Para o $\\mathrm{N_2}$, $\\gamma=\\dfrac75$. Com o volume reduzido à metade:\n\n$$T_1=T_0\\left(\\frac{V_0}{V_1}\\right)^{\\gamma-1}=300\\cdot2^{2/5}$$\n\nDos dados, $2^{7/5}=2{,}6$, então $2^{2/5}=\\dfrac{2{,}6}{2}=1{,}3$:\n\n$$T_1=300\\cdot1{,}3=390\\ \\mathrm K$$\n\n**Pressão ao final da compressão.** Sendo $P$ a pressão atmosférica, que é a pressão inicial do gás:\n\n$$P_1=P\\left(\\frac{V_0}{V_1}\\right)^{\\gamma}=2^{7/5}P=2{,}6P$$\n\nO êmbolo tem massa desprezível, logo\n\n$$P_1=P+\\frac FA=2{,}6P\\quad\\Rightarrow\\quad\\frac FA=1{,}6P$$\n\nEsse é o ponto essencial: a pressão associada a $F$ é apenas o acréscimo sobre a pressão atmosférica, e não a pressão total.\n\n**Aquecimento a volume constante.** Com a força duplicada:\n\n$$P_2=P+\\frac{2F}{A}=P+3{,}2P=4{,}2P$$\n\n$$\\frac{P_1}{T_1}=\\frac{P_2}{T_f}\\quad\\Rightarrow\\quad T_f=390\\cdot\\frac{4{,}2}{2{,}6}$$\n\n$$\\boxed{T_f=630\\ \\mathrm K}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c2-f21",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": null,
+  "st": "Uma barra metálica homogênea se encontra inicialmente na horizontal e a sua extremidade esquerda está presa a uma articulação, fixada numa parede vertical. A barra pode girar livremente em torno da articulação. A extremidade direita da barra é presa a um trilho que a permite se mover apenas na vertical. Se inicialmente a extremidade direita estava no ponto $A$ e após um aquecimento $\\Delta T$ se encontra no ponto $B$, determine o deslocamento $AB$ sofrido.\n\nDados:\n\n- $\\alpha$ = coeficiente de dilatação linear da barra.\n- $L$ = comprimento inicial da barra.",
+  "alts": [
+   "$L\\cdot\\sqrt{\\alpha\\cdot\\Delta T}$",
+   "$2\\cdot L\\cdot\\sqrt{\\alpha\\cdot\\Delta T}$",
+   "$L\\cdot\\sqrt{1+2\\cdot\\alpha\\cdot\\Delta T}$",
+   "$L\\cdot\\sqrt{2\\cdot\\alpha\\cdot\\Delta T}$",
+   "$2\\cdot L^2\\cdot\\sqrt{1+\\alpha\\Delta T}$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "Após o aquecimento, o comprimento da barra é\n\n$$L'=L(1+\\alpha\\Delta T)$$\n\nA extremidade direita continua no trilho vertical, a uma distância horizontal $L$ da articulação. A nova posição da barra forma um triângulo retângulo com cateto horizontal $L$, cateto vertical $AB$ e hipotenusa $L'$:\n\n$$L^2(1+\\alpha\\Delta T)^2=L^2+AB^2$$\n\n$$AB^2=L^2\\left(2\\alpha\\Delta T+\\alpha^2\\Delta T^2\\right)$$\n\nComo $\\alpha\\Delta T\\ll1$, desprezamos o termo de segunda ordem:\n\n$$\\boxed{AB=L\\sqrt{2\\alpha\\Delta T}}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c2-f22",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Trabalho Energia e Potência|Conservação de Energia"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f22.png",
+  "st": "Duas partículas $A$ e $B$ estão ligadas através de um fio isolante, são fixadas por suportes isolantes e dispostas espacialmente como ilustrado na figura abaixo:\n\n{{fig}}\n\nUma outra partícula $C$ possui dois orifícios ao longo de seu diâmetro horizontal que permitem a passagem do fio, fazendo com que ela possa deslizar livremente sem atrito ao longo do fio.\n\nDados:\n\n- carga da partícula $A$: $+9q$;\n- carga da partícula $B$: $+q$;\n- carga da partícula $C$: $+q$;\n- massa da partícula $C$: $m$;\n- constante eletrostática do meio: $k$.\n\nConsiderando que a partícula $C$ foi solta inicialmente na posição mostrada na figura, determine a velocidade máxima atingida por ela.",
+  "alts": [
+   "$\\sqrt{\\dfrac{2kq^2}{3md}}$",
+   "$\\sqrt{\\dfrac{2kq^2}{md}}$",
+   "$\\sqrt{\\dfrac{3kq^2}{2md}}$",
+   "$\\sqrt{\\dfrac{4kq^2}{3md}}$",
+   "$\\sqrt{\\dfrac{5kq^2}{2md}}$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Sentido do movimento.** $C$ começa no ponto médio, a $2d$ de $A$ e de $B$. As duas forças são repulsivas:\n\n$$F_A=\\frac{k(9q)q}{(2d)^2}=\\frac{9kq^2}{4d^2},\\qquad F_B=\\frac{kq^2}{4d^2}$$\n\nComo $F_A>F_B$, $C$ acelera em direção a $B$.\n\n**Posição de velocidade máxima.** Ao se deslocar, $C$ se afasta de $A$ e se aproxima de $B$, e a resultante diminui. A velocidade é máxima quando a resultante se anula. Sendo $x$ a distância de $C$ até $A$:\n\n$$\\frac{9kq^2}{x^2}=\\frac{kq^2}{(4d-x)^2}\\quad\\Rightarrow\\quad\\frac3x=\\frac{1}{4d-x}\\quad\\Rightarrow\\quad x=3d$$\n\n**Conservação da energia.** Entre a posição inicial (repouso) e o ponto $x=3d$:\n\n$$\\frac{9kq^2}{2d}+\\frac{kq^2}{2d}=\\frac{9kq^2}{3d}+\\frac{kq^2}{d}+\\frac{mv^2}{2}$$\n\n$$\\frac{5kq^2}{d}=\\frac{4kq^2}{d}+\\frac{mv^2}{2}$$\n\n$$\\boxed{v_{max}=\\sqrt{\\frac{2kq^2}{md}}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c2-f23",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lâminas de Faces Paralelas",
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f23.png",
+  "st": "Uma sequência de $k$ lâminas de faces paralelas são postas em contato, cada uma com uma espessura $e$. Os índices de refração de cada lâmina seguem uma progressão geométrica de razão $q$, onde $n_i=n_{i-1}\\cdot q$, para $i\\geq1$ e com $q>1$. O primeiro raio de luz incide na primeira lâmina a partir de um meio de índice $n_0$ e sob um pequeno ângulo de incidência $\\theta_0$, conforme a figura abaixo.\n\n{{fig}}\n\nQual será o deslocamento horizontal $D$ do feixe de luz no momento que ele atinge o anteparo?",
+  "alts": [
+   "$e\\,\\mathrm{sen}(\\theta_0)\\left(\\dfrac{1-q^k}{1-q}\\right)$",
+   "$e\\,\\mathrm{sen}(\\theta_0)\\left(\\dfrac{1-1/q^k}{1-1/q}\\right)$",
+   "$e\\,\\mathrm{sen}(\\theta_0)\\left(\\dfrac{1-q^{k+1}}{1-q}\\right)$",
+   "$e\\,\\mathrm{sen}^2(\\theta_0)\\left(\\dfrac{1-q^k}{1-q}\\right)$",
+   "$e\\,\\mathrm{sen}(\\theta_0)\\left(\\dfrac{1-1/q^{k+1}}{1-1/q}\\right)$"
+  ],
+  "g": 4,
+  "gab": null,
+  "res": "Pela lei de Snell, em lâminas de faces paralelas o produto $n_i\\,\\mathrm{sen}\\,\\theta_i$ é constante:\n\n$$n_0\\,\\mathrm{sen}\\,\\theta_0=n_1\\,\\mathrm{sen}\\,\\theta_1=n_2\\,\\mathrm{sen}\\,\\theta_2=\\dots\\quad\\Rightarrow\\quad\\mathrm{sen}\\,\\theta_i=\\frac{n_0\\,\\mathrm{sen}\\,\\theta_0}{n_i}$$\n\nEm cada camada de espessura $e$, o raio se desloca $e\\tan\\theta_i$ na horizontal. Somando a camada do meio $n_0$ e as $k$ lâminas:\n\n$$D=e\\tan\\theta_0+e\\tan\\theta_1+\\dots+e\\tan\\theta_k$$\n\nO ângulo $\\theta_0$ é pequeno e, como os demais índices são maiores que $n_0$, os outros ângulos também são. Então $\\tan\\theta_i\\approx\\mathrm{sen}\\,\\theta_i$:\n\n$$D=e\\,n_0\\,\\mathrm{sen}\\,\\theta_0\\left(\\frac1{n_0}+\\frac1{n_1}+\\dots+\\frac1{n_k}\\right)$$\n\nCom $n_i=n_0q^i$:\n\n$$D=e\\,\\mathrm{sen}\\,\\theta_0\\left(1+\\frac1q+\\frac1{q^2}+\\dots+\\frac1{q^k}\\right)$$\n\nÉ a soma de uma PG de $k+1$ termos e razão $1/q$:\n\n$$\\boxed{D=e\\,\\mathrm{sen}\\,\\theta_0\\left(\\frac{1-1/q^{k+1}}{1-1/q}\\right)}$$\n\n**Alternativa E.**"
+ },
+ {
+  "id": "pensi26-c2-f24",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Dinâmica Curvilínea|Cálculo de Raio de Curvatura (Analogia ao lançamento oblíquo)",
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "Uma partícula realiza um movimento no plano $xy$, de forma que seu vetor posição pode ser escrito como:\n\n$$\\vec S(t)=\\left(3\\cos(\\omega t);\\ \\frac{3t}{\\pi}-5\\right)$$\n\nAssinale a alternativa que indica qual o valor do raio da trajetória da partícula no instante $t=(\\pi/\\omega)\\ \\mathrm s$.",
+  "alts": [
+   "$R=\\dfrac{3}{(\\omega\\pi)}$",
+   "$R=\\dfrac{9}{(\\omega\\pi)}$",
+   "$R=\\dfrac{9}{(\\omega\\pi)^2}$",
+   "$R=\\dfrac{3}{(\\omega\\pi)^2}$",
+   "$R=\\dfrac{1}{(\\omega\\pi)^2}$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "Derivando a posição obtemos a velocidade e, derivando de novo, a aceleração:\n\n$$\\vec V(t)=\\left(-3\\omega\\,\\mathrm{sen}(\\omega t);\\ \\frac3\\pi\\right),\\qquad\\vec a(t)=\\left(-3\\omega^2\\cos(\\omega t);\\ 0\\right)$$\n\nEm $t=\\pi/\\omega$:\n\n$$\\vec V=\\left(0;\\ \\frac3\\pi\\right),\\qquad\\vec a=\\left(3\\omega^2;\\ 0\\right)$$\n\nA velocidade só tem componente em $y$ e a aceleração só em $x$. Elas são perpendiculares, logo toda a aceleração é centrípeta:\n\n$$a_{cp}=\\frac{V^2}{R}\\quad\\Rightarrow\\quad3\\omega^2=\\frac{(3/\\pi)^2}{R}$$\n\n$$\\boxed{R=\\frac{3}{(\\omega\\pi)^2}}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c2-f25",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 25,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": null,
+  "st": "Em um experimento de Millikan (determinação da carga do elétron com gotas de óleo), sabe-se que cada gota utilizada tem uma massa de $1{,}60\\ \\mathrm{pg}$ e possui uma carga excedente de quatro elétrons. Suponha que as gotas são mantidas em repouso entre duas placas horizontais separadas por $1{,}8\\ \\mathrm{cm}$.\n\nDado:\n\n- $1\\ \\mathrm{pg}=10^{-12}\\ \\mathrm g$\n\nA diferença de potencial entre as placas deve ser, em volts, igual a:",
+  "alts": [
+   "$45{,}0$",
+   "$90{,}0$",
+   "$250$",
+   "$450$",
+   "$600$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "**Equilíbrio da gota.** A força elétrica equilibra o peso:\n\n$$|q|E=mg$$\n\n**Dados no SI.** A massa é $m=1{,}60\\cdot10^{-12}\\ \\mathrm g=1{,}60\\cdot10^{-15}\\ \\mathrm{kg}$. A carga excedente de quatro elétrons vale\n\n$$|q|=4e=4\\cdot1{,}6\\cdot10^{-19}=6{,}4\\cdot10^{-19}\\ \\mathrm C$$\n\n**Campo necessário.** Com $g=10\\ \\mathrm{m/s^2}$:\n\n$$E=\\frac{mg}{|q|}=\\frac{1{,}60\\cdot10^{-14}}{6{,}4\\cdot10^{-19}}=2{,}5\\cdot10^4\\ \\mathrm{V/m}$$\n\n**Diferença de potencial.** Entre placas paralelas, $\\Delta V=Ed$:\n\n$$\\Delta V=2{,}5\\cdot10^4\\cdot1{,}8\\cdot10^{-2}\\quad\\Rightarrow\\quad\\boxed{\\Delta V=450\\ \\mathrm V}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c2-f26",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 26,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f26.png",
+  "st": "A figura abaixo representa uma calota esférica de raio $R=30\\ \\mathrm{cm}$, composta por vidro ($n_0=1{,}6$), e de altura $H=12\\ \\mathrm{cm}$.\n\n{{fig}}\n\nAo incidir um raio de luz horizontalmente a uma altura $h=6\\ \\mathrm{cm}$ da mesa, verificou-se que parte da luz é refletida, enquanto outra parte refrata para o interior da calota. Determine qual o ângulo entre os raios de luz refletido e refratado pela superfície:",
+  "alts": [
+   "$67^\\circ$",
+   "$113^\\circ$",
+   "$83^\\circ$",
+   "$97^\\circ$",
+   "$82^\\circ$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "A normal à superfície passa pelo centro da esfera, que está a uma distância $R-H$ abaixo da mesa. O ponto de incidência está a uma altura $R-H+h$ do centro:\n\n$$R-H+h=30-12+6=24\\ \\mathrm{cm}$$\n\nO raio incidente é horizontal, então o ângulo de incidência $\\theta_1$ é o ângulo entre a normal e a horizontal:\n\n$$\\mathrm{sen}\\,\\theta_1=\\frac{24}{30}=\\frac45\\quad\\Rightarrow\\quad\\theta_1\\approx53^\\circ$$\n\nPela lei de Snell:\n\n$$1\\cdot\\mathrm{sen}\\,53^\\circ=1{,}6\\,\\mathrm{sen}\\,\\theta_2\\quad\\Rightarrow\\quad\\mathrm{sen}\\,\\theta_2=\\frac12\\quad\\Rightarrow\\quad\\theta_2=30^\\circ$$\n\nO raio refletido faz $\\theta_1$ com a normal do lado de fora, e o refratado faz $\\theta_2$ com a normal do lado de dentro. O ângulo entre eles é\n\n$$180^\\circ-\\theta_1-\\theta_2=180^\\circ-53^\\circ-30^\\circ$$\n\n$$\\boxed{97^\\circ}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c2-f27",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 27,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": null,
+  "st": "Dois primos, Lucas Rocha e João Paulo, decidem realizar um experimento para determinar a equação de uma reta a partir do movimento de dois foguetes. No instante $t=0$, João Paulo lança o foguete $A$ a partir da origem $O$, no solo, com velocidade inicial de módulo $50\\ \\mathrm{m/s}$, formando um ângulo de $53^\\circ$ com a horizontal. Para este foguete, despreze a resistência do ar e considere a aceleração da gravidade constante de módulo $g=10\\ \\mathrm{m/s^2}$. Simultaneamente, Lucas Rocha lança o foguete $B$ a partir de um ponto do solo situado a $200\\ \\mathrm m$ da origem, movendo-se com velocidade constante, sem sofrer alteração pela gravidade, ao longo de uma reta. Durante o experimento, observa-se que os dois foguetes se encontram exatamente no ponto de altura máxima da trajetória do foguete $A$.\n\nSabendo que todo o movimento ocorreu à direita da origem (região positiva do eixo $x$), determine o vetor velocidade do foguete $B$.",
+  "alts": [
+   "$\\vec V_B=(20;\\ 20)\\ \\mathrm{m/s}$",
+   "$\\vec V_B=(-20;\\ 20)\\ \\mathrm{m/s}$",
+   "$\\vec V_B=(10;\\ 10)\\ \\mathrm{m/s}$",
+   "$\\vec V_B=(-10;\\ 10)\\ \\mathrm{m/s}$",
+   "$\\vec V_B=(20;\\ -20)\\ \\mathrm{m/s}$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "Determinamos o ponto de altura máxima do foguete $A$:\n\n$$H_{max}=\\frac{v_0^2\\,\\mathrm{sen}^2\\theta}{2g}=\\frac{50^2\\cdot0{,}8^2}{2\\cdot10}=80\\ \\mathrm m$$\n\nPela simetria do lançamento oblíquo, esse ponto está na metade do alcance:\n\n$$x=\\frac12\\cdot\\frac{v_0^2\\,\\mathrm{sen}(2\\theta)}{g}=\\frac{50^2\\cdot2\\cdot0{,}6\\cdot0{,}8}{2\\cdot10}=120\\ \\mathrm m$$\n\nO encontro ocorre em $(120;\\ 80)$. O foguete $B$ partiu de $(200;\\ 0)$, logo seu deslocamento é\n\n$$\\Delta\\vec S=(-80;\\ 80)\\ \\mathrm m$$\n\nO tempo é o de subida de $A$:\n\n$$t=\\frac{v_0\\,\\mathrm{sen}\\,53^\\circ}{g}=\\frac{50\\cdot0{,}8}{10}=4\\ \\mathrm s$$\n\nComo a velocidade de $B$ é constante:\n\n$$\\boxed{\\vec V_B=\\frac{(-80;\\ 80)}{4}=(-20;\\ 20)\\ \\mathrm{m/s}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c2-f28",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 28,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f28.png",
+  "st": "A figura abaixo mostra um recipiente cilíndrico completamente fechado, com um êmbolo de massa $m=10\\ \\mathrm{kg}$ e área $A=0{,}02\\ \\mathrm{m^2}$ em sua parte superior contendo um gás diatômico.\n\n{{fig}}\n\nO êmbolo é preso ao teto pela ação de duas molas de mesma constante elástica $k=500\\ \\mathrm{N/m}$ na configuração mostrada. Na parte inferior do recipiente há a presença de um resistor, capaz de fornecer calor a todo o gás uniformemente. Sendo conhecida a pressão atmosférica $P_{atm}=10^5\\ \\mathrm{Pa}$, o volume inicial do gás $V_0=0{,}02\\ \\mathrm{m^3}$ e sua temperatura inicial $T_0=300\\ \\mathrm K$, determine quanto de calor deve ser fornecido ao gás para que o êmbolo suba uma distância $\\Delta x=0{,}1\\ \\mathrm m$:",
+  "alts": [
+   "$980\\ \\mathrm J$",
+   "$840\\ \\mathrm J$",
+   "$775\\ \\mathrm J$",
+   "$700\\ \\mathrm J$",
+   "$670\\ \\mathrm J$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "**Equilíbrio inicial.** As molas estão distendidas de $x_0=0{,}1\\ \\mathrm m$ e puxam o êmbolo para cima:\n\n$$P_0A+2kx_0=P_{atm}A+mg$$\n\n$$P_0\\cdot0{,}02+2\\cdot500\\cdot0{,}1=10^5\\cdot0{,}02+10\\cdot10\\quad\\Rightarrow\\quad P_0=10^5\\ \\mathrm{Pa}$$\n\n**Equilíbrio final.** O êmbolo sobe $0{,}1\\ \\mathrm m$ e a deformação das molas passa a ser zero:\n\n$$P_f\\cdot0{,}02=10^5\\cdot0{,}02+10\\cdot10\\quad\\Rightarrow\\quad P_f=1{,}05\\cdot10^5\\ \\mathrm{Pa}$$\n\n$$V_f=V_0+A\\,\\Delta x=0{,}022\\ \\mathrm{m^3}$$\n\n**Trabalho.** O trabalho das forças externas (atmosfera, molas e peso) sobre o êmbolo é\n\n$$W_{ext}=-P_{atm}\\Delta V+\\frac{2kx_0^2}{2}-mg\\,\\Delta x=-200+5-10=-205\\ \\mathrm J$$\n\nO êmbolo parte do repouso e termina em repouso, então o trabalho do gás é $W=205\\ \\mathrm J$.\n\n**Energia interna.** Para um gás diatômico:\n\n$$\\Delta U=\\frac52(P_fV_f-P_0V_0)=\\frac52(2310-2000)=775\\ \\mathrm J$$\n\n**Calor.** Pela primeira lei:\n\n$$Q=W+\\Delta U=205+775\\quad\\Rightarrow\\quad\\boxed{Q=980\\ \\mathrm J}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c2-f29",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 29,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Velocidade Imagem Esférico"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f29.png",
+  "st": "Uma partícula move-se ao longo do plano $xy$, em frente a um espelho esférico gaussiano, conforme a seguinte equação de movimento:\n\n$$x=9t-33$$\n\n$$y=-21t+33$$\n\nA figura abaixo representa as configurações dos eixos cartesianos e da posição do espelho:\n\n{{fig}}\n\nSabendo que a distância focal do espelho é de $f=12\\ \\mathrm{cm}$, determine o módulo da velocidade vetorial média da imagem da partícula entre os instantes $1\\ \\mathrm s$ e $3\\ \\mathrm s$:",
+  "alts": [
+   "$18\\ \\mathrm{cm/s}$",
+   "$24\\ \\mathrm{cm/s}$",
+   "$30\\ \\mathrm{cm/s}$",
+   "$36\\ \\mathrm{cm/s}$",
+   "$45\\ \\mathrm{cm/s}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Posição da partícula.** Para $t=1\\ \\mathrm s$ e $t=3\\ \\mathrm s$:\n\n$$P_1=(-24;\\ 12)\\ \\mathrm{cm},\\qquad P_3=(-6;\\ -30)\\ \\mathrm{cm}$$\n\n**Imagem em $t=1\\ \\mathrm s$.** A distância ao espelho é $p_1=24\\ \\mathrm{cm}$:\n\n$$\\frac1{12}=\\frac1{24}+\\frac1{p_1'}\\quad\\Rightarrow\\quad p_1'=24\\ \\mathrm{cm},\\qquad A_1=-\\frac{24}{24}=-1$$\n\n$$y_1'=-1\\cdot12=-12\\ \\mathrm{cm}$$\n\nA imagem é real e fica à frente do espelho, do mesmo lado do objeto: $I_1=(-24;\\ -12)$.\n\n**Imagem em $t=3\\ \\mathrm s$.** Agora $p_3=6\\ \\mathrm{cm}$:\n\n$$\\frac1{12}=\\frac16+\\frac1{p_3'}\\quad\\Rightarrow\\quad p_3'=-12\\ \\mathrm{cm},\\qquad A_3=-\\frac{-12}{6}=2$$\n\n$$y_3'=2\\cdot(-30)=-60\\ \\mathrm{cm}$$\n\nA imagem é virtual e fica atrás do espelho ($x>0$): $I_3=(12;\\ -60)$.\n\n**Velocidade vetorial média.**\n\n$$\\Delta x=36\\ \\mathrm{cm},\\qquad\\Delta y=-48\\ \\mathrm{cm}\\quad\\Rightarrow\\quad|\\Delta\\vec S|=\\sqrt{36^2+48^2}=60\\ \\mathrm{cm}$$\n\n$$\\boxed{v_m=\\frac{60}{3-1}=30\\ \\mathrm{cm/s}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c2-f30",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 30,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-f30.png",
+  "st": "Quatro cargas pontuais de mesma massa $m=7\\ \\mathrm g$ e cargas $\\pm7\\ \\mathrm{\\mu C}$ formam um quadrado de lado $L=1\\ \\mathrm m$, sendo as cargas nos vértices opostos de mesmo sinal. Tais cargas movem-se perpendicularmente ao plano do quadrado com uma velocidade $v=3\\ \\mathrm{m/s}$, além de realizarem um movimento de rotação de modo a manterem sempre formando o mesmo quadrado, conforme a figura abaixo:\n\n{{fig}}\n\nConsiderando $K=9\\cdot10^9\\ \\mathrm{N\\,m^2/C^2}$ e as aproximações $\\sqrt2\\approx1{,}4$ e $\\pi\\approx3$, determine o passo (deslocamento da partícula após uma revolução completa) do movimento helicoidal realizado pelas cargas:",
+  "alts": [
+   "$1\\ \\mathrm m$",
+   "$2\\ \\mathrm m$",
+   "$3\\ \\mathrm m$",
+   "$4\\ \\mathrm m$",
+   "$9\\ \\mathrm m$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "O sistema é simétrico, então basta analisar uma das cargas. Seja $F_1$ a repulsão da carga oposta (à distância $D=L\\sqrt2$) e $F_2$ a atração de cada carga adjacente:\n\n$$F_1=\\frac{Kq^2}{D^2}=\\frac{Kq^2}{2L^2},\\qquad F_2=\\frac{Kq^2}{L^2}$$\n\nA carga descreve um movimento circular em torno do centro do quadrado. As componentes tangenciais das duas forças $F_2$ se anulam e sobram as radiais:\n\n$$F_r=2F_2\\cos45^\\circ-F_1=\\frac{Kq^2(2\\sqrt2-1)}{2L^2}$$\n\nEssa é a força centrípeta, com raio $R=\\dfrac D2=\\dfrac{L\\sqrt2}{2}$:\n\n$$m\\cdot\\frac{4\\pi^2}{T^2}\\cdot\\frac{L\\sqrt2}{2}=\\frac{Kq^2(2\\sqrt2-1)}{2L^2}$$\n\nSubstituindo os valores:\n\n$$\\frac{7\\cdot10^{-3}\\cdot36\\cdot0{,}7}{T^2}=\\frac{0{,}441\\cdot1{,}8}{2}\\quad\\Rightarrow\\quad T=\\frac23\\ \\mathrm s$$\n\nO passo é o deslocamento perpendicular ao plano em um período:\n\n$$p=vT=3\\cdot\\frac23\\quad\\Rightarrow\\quad\\boxed{p=2\\ \\mathrm m}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c2-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d01.png",
+  "st": "Um bloco de massa $m$ e carga $-q$ se encontra em cima de um plano inclinado de ângulo $\\theta$, fixo no chão. Os coeficientes de atrito estático e cinético entre o bloco e o plano são $\\mu_E$ e $\\mu_C$, respectivamente. Sabe-se que na região do problema têm-se tanto o campo gravitacional quanto um campo elétrico $\\vec E$. A figura abaixo ilustra a situação descrita:\n\n{{fig}}\n\nDados:\n\n- Massa e carga do bloco: $m=2\\ \\mathrm{kg}$ e $-q=-0{,}5\\ \\mathrm C$;\n- Dados do plano inclinado: $\\theta=37^\\circ$ e $L=4\\ \\mathrm m$;\n- Aceleração da gravidade: $g=10\\ \\mathrm{m/s^2}$;\n- Módulo do campo elétrico: $E=10\\ \\mathrm{N/C}$;\n- Coeficientes de atrito: $\\mu_E=0{,}25$ e $\\mu_C=0{,}2$.\n\nCom base nos dados acima, calcule:\n\na) O tempo que o bloco leva para percorrer toda a extensão do plano inclinado.\n\nb) Um valor novo para o campo elétrico de forma que o corpo fique na iminência de cair.",
+  "gab": "a) $t=\\dfrac{10}{\\sqrt{21}}\\ \\mathrm{s}\\approx2{,}2\\ \\mathrm{s}$; b) $E=\\dfrac{320}{19}\\ \\mathrm{N/C}\\approx16{,}8\\ \\mathrm{N/C}$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c2-d01-r1.png"
+  ],
+  "res": "Seria preciso verificar primeiro se o atrito estático segura o bloco. Como o item b analisa justamente a iminência de movimento, essa verificação é feita no final. No item a assumimos que o bloco desliza.\n\n**a)** Diagrama de corpo livre do bloco:\n\n{{figr}}\n\nNa direção normal ao plano:\n\n$$N=mg\\cos\\theta+Eq\\,\\mathrm{sen}\\,\\theta$$\n\nNa direção do plano:\n\n$$mg\\,\\mathrm{sen}\\,\\theta-Eq\\cos\\theta-\\mu_CN=ma$$\n\nEliminando $N$:\n\n$$a=g(\\mathrm{sen}\\,\\theta-\\mu_C\\cos\\theta)-\\frac{Eq}{m}(\\cos\\theta+\\mu_C\\,\\mathrm{sen}\\,\\theta)$$\n\n$$a=10\\,(0{,}6-0{,}2\\cdot0{,}8)-\\frac{10\\cdot0{,}5}{2}(0{,}8+0{,}2\\cdot0{,}6)=2{,}1\\ \\mathrm{m/s^2}$$\n\nO bloco parte do repouso e percorre $\\dfrac{L}{\\cos\\theta}$:\n\n$$\\frac{L}{\\cos\\theta}=\\frac{at^2}{2}\\quad\\Rightarrow\\quad t=\\sqrt{\\frac{2L}{a\\cos\\theta}}=\\sqrt{\\frac{8}{2{,}1\\cdot0{,}8}}$$\n\n$$\\boxed{t=\\frac{10}{\\sqrt{21}}\\ \\mathrm s\\approx2{,}2\\ \\mathrm s}$$\n\n**b)** Na iminência de cair, a aceleração é nula e o coeficiente de atrito é o estático. Na expressão da aceleração:\n\n$$0=g(\\mathrm{sen}\\,\\theta-\\mu_E\\cos\\theta)-\\frac{Eq}{m}(\\cos\\theta+\\mu_E\\,\\mathrm{sen}\\,\\theta)$$\n\n$$E=\\frac{mg(\\mathrm{sen}\\,\\theta-\\mu_E\\cos\\theta)}{q(\\cos\\theta+\\mu_E\\,\\mathrm{sen}\\,\\theta)}=\\frac{20\\,(0{,}6-0{,}25\\cdot0{,}8)}{0{,}5\\,(0{,}8+0{,}25\\cdot0{,}6)}$$\n\n$$\\boxed{E=\\frac{320}{19}\\ \\mathrm{N/C}\\approx16{,}8\\ \\mathrm{N/C}}$$\n\nA força elétrica ajuda a segurar o bloco. O campo dado ($10\\ \\mathrm{N/C}$) é menor que o necessário, então no item a o bloco de fato desce."
+ },
+ {
+  "id": "pensi26-c2-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d02.png",
+  "st": "No interior de um recipiente cilíndrico encontram-se $n$ mols de $\\mathrm{CO_2}$, inicialmente à temperatura de $27\\ ^\\circ\\mathrm{C}$, ocupando um volume de $200\\ \\mathrm{mL}$. O recipiente é selado por um êmbolo de massa desprezível e com livre movimento, além disso, dentro do recipiente está um resistor de resistência $R$, conectado a um circuito externo, composto por uma chave $S$ e uma bateria de voltagem $V$. Inicialmente, a chave $S$ do circuito está aberta. Certo engenheiro do IME decide fechar a chave $S$ do circuito, e após certo intervalo de tempo, verificou que o volume do gás dobrou, e instantaneamente ele abre a chave $S$ novamente, ficando o sistema em equilíbrio nesta posição. Em seguida, com a chave $S$ aberta, o gás foi rapidamente comprimido até retornar ao volume original.\n\n{{fig}}\n\nDados:\n\n- Pressão atmosférica: $P=10^5\\ \\mathrm{Pa}$\n- Resistência $R=3{,}5\\ \\Omega$\n- Voltagem da bateria $V=7\\ \\mathrm V$\n\nDetermine:\n\na) O intervalo de tempo $\\Delta t$ até o volume do gás dobrar.\n\nb) A temperatura final $T_f$ do gás depois de ser comprimido rapidamente.",
+  "gab": "a) $\\Delta t=5\\ \\mathrm s$; b) $T_f=600\\cdot2^{2/5}\\ \\mathrm K\\approx792\\ \\mathrm K$",
+  "res": "**a)** O êmbolo tem massa desprezível e se move livremente, então o aquecimento é isobárico, a $P=10^5\\ \\mathrm{Pa}$. Se o volume dobra, a temperatura absoluta também dobra:\n\n$$T_0=300\\ \\mathrm K\\quad\\Rightarrow\\quad T_1=600\\ \\mathrm K$$\n\nTratando o $\\mathrm{CO_2}$ como gás de molécula linear, $C_p=\\dfrac72R_g$ ($R_g$ é a constante dos gases). Com $PV_0=nR_gT_0$:\n\n$$Q=nC_p\\Delta T=\\frac{PV_0}{R_gT_0}\\cdot\\frac72R_g\\cdot300=\\frac72PV_0=\\frac72\\cdot10^5\\cdot2\\cdot10^{-4}=70\\ \\mathrm J$$\n\nEsse calor é fornecido pelo resistor, com potência constante:\n\n$$Q=\\frac{V^2}{R}\\Delta t\\quad\\Rightarrow\\quad70=\\frac{49}{3{,}5}\\Delta t=14\\,\\Delta t$$\n\n$$\\boxed{\\Delta t=5\\ \\mathrm s}$$\n\n**b)** A compressão rápida é adiabática, de $V_1=2V_0$ até $V_f=V_0$. Para o gás de molécula linear:\n\n$$\\gamma=\\frac{C_p}{C_v}=\\frac{7/2}{5/2}=\\frac75$$\n\n$$T_1V_1^{\\gamma-1}=T_fV_f^{\\gamma-1}\\quad\\Rightarrow\\quad T_f=600\\left(\\frac{2V_0}{V_0}\\right)^{2/5}$$\n\n$$\\boxed{T_f=600\\cdot2^{2/5}\\ \\mathrm K\\approx792\\ \\mathrm K}$$"
+ },
+ {
+  "id": "pensi26-c2-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d03.png",
+  "st": "Um certo objeto encontra-se inicialmente a $360\\ \\mathrm{cm}$ de uma lente, sobre o eixo óptico desta. Nesse instante, observa-se a formação de uma imagem com a metade do tamanho do objeto. Em seguida, o objeto foi lançado obliquamente com uma velocidade $v_0$, e durante seu movimento sofre apenas o efeito da gravidade. A situação descrita pode ser vista na figura abaixo:\n\n{{fig}}\n\nAo retornar ao eixo óptico, $0{,}5$ segundos depois, verificou-se que a imagem formada pela lente era virtual e possuía o dobro do tamanho do objeto. Sendo assim, determine:\n\na) A velocidade inicial $v_0$ do objeto.\n\nb) O ângulo de lançamento do objeto $\\theta$ com o eixo óptico horizontal.",
+  "gab": "a) $v_0=6{,}5\\ \\mathrm{m/s}$; b) $\\theta=\\arctan\\left(\\dfrac{5}{12}\\right)\\approx22{,}6^\\circ$",
+  "res": "Ao final do lançamento a imagem é virtual e maior que o objeto. Lentes divergentes só formam imagens menores que o objeto, portanto a lente é convergente. Logo, a imagem inicial (menor) é real e invertida.\n\n**Situação inicial.** Com $p=360\\ \\mathrm{cm}$ e aumento $-\\dfrac12$:\n\n$$-\\frac{p'}{p}=-\\frac12\\quad\\Rightarrow\\quad p'=180\\ \\mathrm{cm}$$\n\n$$\\frac1f=\\frac1{360}+\\frac1{180}\\quad\\Rightarrow\\quad f=120\\ \\mathrm{cm}$$\n\n**Situação final.** A imagem é virtual e direita, com aumento $+2$:\n\n$$-\\frac{p'}{p}=2\\quad\\Rightarrow\\quad\\frac1{120}=\\frac1p-\\frac1{2p}\\quad\\Rightarrow\\quad p=60\\ \\mathrm{cm}$$\n\nO alcance do lançamento é\n\n$$A=360-60=300\\ \\mathrm{cm}=3\\ \\mathrm m$$\n\n**Lançamento.** Com $g=10\\ \\mathrm{m/s^2}$ e tempo de voo de $0{,}5\\ \\mathrm s$:\n\n$$\\frac{2v_0\\,\\mathrm{sen}\\,\\theta}{g}=0{,}5\\quad\\Rightarrow\\quad v_0\\,\\mathrm{sen}\\,\\theta=2{,}5\\ \\mathrm{m/s}$$\n\n$$v_0\\cos\\theta\\cdot0{,}5=3\\quad\\Rightarrow\\quad v_0\\cos\\theta=6\\ \\mathrm{m/s}$$\n\nDividindo, $\\tan\\theta=\\dfrac5{12}$, que corresponde ao triângulo pitagórico $5$, $12$, $13$, com $\\mathrm{sen}\\,\\theta=\\dfrac5{13}$.\n\n**a)**\n\n$$v_0=2{,}5\\cdot\\frac{13}{5}\\quad\\Rightarrow\\quad\\boxed{v_0=6{,}5\\ \\mathrm{m/s}}$$\n\n**b)**\n\n$$\\boxed{\\theta=\\arctan\\left(\\frac5{12}\\right)\\approx22{,}6^\\circ}$$"
+ },
+ {
+  "id": "pensi26-c2-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "Potencial elétrico|Equilíbrio de Condutores"
+  ],
+  "fig": [
+   "figuras/pensi-2026/pensi26-c2-d04.png",
+   "figuras/pensi-2026/pensi26-c2-d04-2.png"
+  ],
+  "st": "Em um arranjo experimental, um engenheiro do IME posiciona duas esferas condutoras previamente carregadas com cargas $+Q_1$ e $+Q_2$, de raios $R_1$ e $R_2$, respectivamente. Ambas as esferas estão conectadas até a terra por fios, que possuem uma chave $S$, inicialmente aberta. O engenheiro coloca um aparelho medidor de campo elétrico em um ponto $P$ do espaço, espaçado dos condutores com distâncias $D_1$ e $D_2$. A figura abaixo ilustra a situação:\n\n{{fig}}\n\nEm certo momento, o engenheiro fecha a chave $S$ de ambos os fios, e consegue gerar um gráfico para a corrente que atravessa cada fio por tempo:\n\n{{fig2}}\n\nObs: Desconsidere a indução elétrica entre as esferas.\n\nDados:\n\n- Cargas iniciais dos condutores: $Q_1=1{,}35\\ \\mathrm{mC}$ e $Q_2=0{,}62\\ \\mathrm{mC}$;\n- Raios dos condutores esféricos: $R_1=2\\ \\mathrm m$ e $R_2=\\sqrt2\\ \\mathrm m$;\n- Distâncias do ponto $P$ aos condutores: $D_1=4\\ \\mathrm m$ e $D_2=2\\sqrt2\\ \\mathrm m$.\n\nCom base nos dados acima, calcule:\n\na) O módulo do campo elétrico no ponto $P$ enquanto a chave $S$ estava aberta.\n\nb) Depois que fecharmos a chave $S$, quanto tempo levará para o aparelho marcar o valor de 0 (campo elétrico nulo) pela primeira vez?",
+  "gab": "a) $E=2{,}75\\cdot10^4\\ \\mathrm{N/C}$; b) $t=2\\ \\mathrm s$",
+  "res": "**a)** As distâncias de $P$ aos centros das esferas são\n\n$$r_1=R_1+D_1=6\\ \\mathrm m,\\qquad r_2=R_2+D_2=3\\sqrt2\\ \\mathrm m$$\n\nEm $P$, o campo da esfera 1 aponta para a direita e o da esfera 2, para a esquerda:\n\n$$E_1=\\frac{kQ_1}{r_1^2}=\\frac{9\\cdot10^9\\cdot1{,}35\\cdot10^{-3}}{36}=3{,}375\\cdot10^5\\ \\mathrm{N/C}$$\n\n$$E_2=\\frac{kQ_2}{r_2^2}=\\frac{9\\cdot10^9\\cdot0{,}62\\cdot10^{-3}}{18}=3{,}1\\cdot10^5\\ \\mathrm{N/C}$$\n\n$$\\boxed{E=E_1-E_2=2{,}75\\cdot10^4\\ \\mathrm{N/C}}$$\n\n**b)** A carga que escoa até o instante $t$ é a área sob o gráfico $i\\times t$. Com cargas em $\\mathrm{mC}$ e tempo em segundos:\n\n$$i_1=0{,}5-0{,}125t\\quad\\Rightarrow\\quad Q_1(t)=1{,}35-0{,}5t+0{,}0625t^2$$\n\n$$i_2=0{,}2-0{,}04t\\quad\\Rightarrow\\quad Q_2(t)=0{,}62-0{,}2t+0{,}02t^2$$\n\nO campo em $P$ se anula quando os módulos se igualam:\n\n$$\\frac{kQ_1(t)}{36}=\\frac{kQ_2(t)}{18}\\quad\\Rightarrow\\quad Q_1(t)=2Q_2(t)$$\n\n$$1{,}35-0{,}5t+0{,}0625t^2=1{,}24-0{,}4t+0{,}04t^2$$\n\n$$0{,}0225t^2-0{,}1t+0{,}11=0\\quad\\Rightarrow\\quad9t^2-40t+44=0$$\n\n$$t=\\frac{40\\pm4}{18}\\quad\\Rightarrow\\quad t=2\\ \\mathrm s\\ \\text{ ou }\\ t=\\frac{22}{9}\\ \\mathrm s$$\n\nA primeira vez em que o campo se anula é\n\n$$\\boxed{t=2\\ \\mathrm s}$$"
+ },
+ {
+  "id": "pensi26-c2-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Máquinas Térmicas|Refrigerador"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d05.png",
+  "st": "Um engenheiro do IME quer diminuir a temperatura em seu escritório. Das paredes de seu escritório, apenas 4 paredes trocam calor com o meio externo, e todas são quadradas de lado $l_1$, com material de condutividade térmica $k_1$, e espessura $e$. No seu estoque de materiais úteis, o engenheiro possuía 2 revestimentos quadrados de lado $l_2$, menor que o lado da parede, que possuem coeficiente de condutividade térmica $k_2$, e espessura $e/2$. O engenheiro decide colocar os revestimentos em duas das quatro paredes, conforme mostra a figura abaixo.\n\n{{fig}}\n\nSabe-se que o ambiente externo ao escritório possui temperatura fixa em $T_e$, e que dentro do escritório têm-se um ar condicionado de eficiência $\\varepsilon$, que gasta energia a uma taxa $P$. Calcule a variação de temperatura que pode-se perceber dentro do escritório após o engenheiro colocar seus revestimentos nas paredes. Para o cálculo da variação de temperatura, considere a temperatura interna do escritório como a temperatura de equilíbrio.\n\nDados:\n\n- Medidas de comprimento: $l_1=4\\ \\mathrm m$, $l_2=3\\ \\mathrm m$ e $e=0{,}2\\ \\mathrm m$;\n- Coeficientes de condutividade térmica: $k_1=1\\ \\mathrm{W/(m\\cdot K)}$ e $k_2=0{,}04\\ \\mathrm{W/(m\\cdot K)}$;\n- Temperatura do meio externo: $T_e=35\\ ^\\circ\\mathrm{C}$;\n- Parâmetros do ar condicionado: $\\varepsilon=3$ e $P=1000\\ \\mathrm W$.",
+  "gab": "redução de $\\Delta T\\approx3{,}3\\ ^\\circ\\mathrm{C}$ (de $25{,}6\\ ^\\circ\\mathrm{C}$ para $22{,}3\\ ^\\circ\\mathrm{C}$)",
+  "res": "**Potência retirada pelo ar-condicionado.**\n\n$$\\dot Q=\\varepsilon P=3\\cdot1000=3000\\ \\mathrm W$$\n\nNo equilíbrio, essa é a taxa de calor que entra pelas paredes.\n\n**Sem revestimento.** São 4 paredes de área $A_1=l_1^2=16\\ \\mathrm{m^2}$:\n\n$$3000=4\\cdot\\frac{k_1A_1(T_e-T_i)}{e}=320\\,(35-T_i)\\quad\\Rightarrow\\quad T_i=25{,}625\\ ^\\circ\\mathrm{C}$$\n\n**Com revestimento em duas paredes.** O revestimento tem área $A_2=l_2^2=9\\ \\mathrm{m^2}$ e sobra $A_1-A_2=7\\ \\mathrm{m^2}$ de parede livre em cada parede revestida. A entrada de calor tem três contribuições.\n\nDuas paredes sem revestimento:\n\n$$\\dot Q_1=2\\cdot\\frac{1\\cdot16\\,(35-T_f)}{0{,}2}=160\\,(35-T_f)$$\n\nParte livre das duas paredes revestidas:\n\n$$\\dot Q_2=2\\cdot\\frac{1\\cdot7\\,(35-T_f)}{0{,}2}=70\\,(35-T_f)$$\n\nParte revestida: o calor atravessa a parede e o revestimento em série. Para cada parede,\n\n$$35-T_f=\\dot Q_p\\left(\\frac{e}{k_1A_2}+\\frac{e/2}{k_2A_2}\\right)=\\dot Q_p\\left(\\frac{0{,}2}{9}+\\frac{0{,}1}{0{,}36}\\right)=0{,}3\\,\\dot Q_p$$\n\n$$\\dot Q_3=2\\dot Q_p=\\frac{20}{3}(35-T_f)$$\n\n**Novo equilíbrio.**\n\n$$3000=\\left(160+70+\\frac{20}{3}\\right)(35-T_f)=\\frac{710}{3}(35-T_f)$$\n\n$$T_f=35-\\frac{900}{71}\\approx22{,}32\\ ^\\circ\\mathrm{C}$$\n\n**Variação de temperatura.**\n\n$$\\Delta T=T_i-T_f=25{,}625-22{,}324\\quad\\Rightarrow\\quad\\boxed{\\Delta T\\approx3{,}3\\ ^\\circ\\mathrm{C}}$$\n\nA temperatura do escritório diminui cerca de $3{,}3\\ ^\\circ\\mathrm{C}$."
+ },
+ {
+  "id": "pensi26-c2-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Cinemática escalar|Derivada",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Suponha um corpo se movimentando pelo espaço preso a um carrinho. Considere que esse corpo é regido pelas seguintes equações de posições, sendo $k_1$ e $k_2$ constantes.\n\n$$x(t)=\\frac1{k_1}\\mathrm{sen}(k_1t)+\\frac1{k_2}\\cos(k_2t)$$\n\n$$y(t)=\\frac1{k_1}\\cos(k_1t)-\\frac1{k_2}\\mathrm{sen}(k_2t)$$\n\n$$z(t)=t+1$$\n\nDetermine:\n\na) A relação entre $k_1$ e $k_2$ para que o módulo da velocidade desse corpo seja constante.\n\nb) A partir dos resultados do item a), os vetores velocidade e aceleração em um instante qualquer $t$.\n\nc) A partir dos resultados do item a), os vetores aceleração normal e tangencial do corpo num instante qualquer $t$.\n\nd) A partir dos resultados do item a), determine os valores de $k_1$ e $k_2$ para que no instante de tempo $t_x=\\dfrac{2\\pi}{3k}$ a aceleração normal do corpo seja igual a $\\dfrac{\\sqrt2}{2}$.",
+  "gab": "a) $k_1=k_2$; b) $\\vec v=(\\cos kt-\\mathrm{sen}\\,kt;\\ -\\mathrm{sen}\\,kt-\\cos kt;\\ 1)$ e $\\vec a=(-k(\\mathrm{sen}\\,kt+\\cos kt);\\ k(\\mathrm{sen}\\,kt-\\cos kt);\\ 0)$; c) $\\vec a_{tg}=\\vec0$ e $\\vec a_n=\\vec a$; d) $k_1=k_2=\\dfrac12$",
+  "res": "**a)** Derivando cada coordenada:\n\n$$\\vec v(t)=(\\cos k_1t-\\mathrm{sen}\\,k_2t;\\ -\\mathrm{sen}\\,k_1t-\\cos k_2t;\\ 1)$$\n\nO quadrado do módulo é\n\n$$v^2=(\\cos k_1t-\\mathrm{sen}\\,k_2t)^2+(\\mathrm{sen}\\,k_1t+\\cos k_2t)^2+1=3+2\\,\\mathrm{sen}[(k_1-k_2)t]$$\n\nPara ser constante em qualquer instante:\n\n$$k_1-k_2=0\\quad\\Rightarrow\\quad\\boxed{k_1=k_2}$$\n\n**b)** Fazendo $k_1=k_2=k$:\n\n$$\\boxed{\\vec v(t)=(\\cos kt-\\mathrm{sen}\\,kt;\\ -\\mathrm{sen}\\,kt-\\cos kt;\\ 1)}$$\n\nDerivando novamente:\n\n$$\\boxed{\\vec a(t)=(-k(\\mathrm{sen}\\,kt+\\cos kt);\\ k(\\mathrm{sen}\\,kt-\\cos kt);\\ 0)}$$\n\n**c)** O módulo da velocidade é constante, $|\\vec v|=\\sqrt3$, portanto a aceleração tangencial é nula e toda a aceleração é normal (centrípeta):\n\n$$\\boxed{\\vec a_{tg}=(0;\\ 0;\\ 0),\\qquad\\vec a_n=(-k(\\mathrm{sen}\\,kt+\\cos kt);\\ k(\\mathrm{sen}\\,kt-\\cos kt);\\ 0)}$$\n\n**d)** O módulo da aceleração normal é\n\n$$|\\vec a_n|=k\\sqrt{(\\mathrm{sen}\\,kt+\\cos kt)^2+(\\mathrm{sen}\\,kt-\\cos kt)^2}=k\\sqrt2$$\n\nEle não depende do instante. Igualando a $\\dfrac{\\sqrt2}{2}$:\n\n$$k\\sqrt2=\\frac{\\sqrt2}{2}\\quad\\Rightarrow\\quad\\boxed{k_1=k_2=\\frac12}$$"
+ },
+ {
+  "id": "pensi26-c2-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Potencial elétrico|Equilíbrio de Condutores",
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d07.png",
+  "st": "A figura abaixo representa um sistema formado por três condutores maciços de formato circular e dispostos de forma concêntrica. O condutor mais interno possui raio $R_1=2\\ \\mathrm m$ e carga $Q_A=+4\\ \\mathrm{\\mu C}$, a casca intermediária possui raio interno $R_2=3\\ \\mathrm m$, raio externo $R_3=6\\ \\mathrm m$ e carregada com carga $Q_B=-1\\ \\mathrm{\\mu C}$, por fim, o terceiro corpo possui raio interno $R_4=9\\ \\mathrm m$, raio externo $R_5=10\\ \\mathrm m$ e carga $Q_C=7\\ \\mathrm{\\mu C}$. Considere a constante elétrica do meio sendo $k=9\\cdot10^9\\ \\mathrm{N\\cdot m^2/C^2}$.\n\n{{fig}}\n\nDiante disso, responda os itens abaixo.\n\na) Calcule as expressões do potencial elétrico e do campo elétrico em uma distância $d$ do centro do corpo, para isso utilize todos os intervalos que forem necessários.\n\nb) Esboce o gráfico do potencial elétrico pela distância ($V\\times d$).",
+  "gab": "a) com $d$ em metros: $d<2$: $E=0$, $V=16{,}5\\ \\mathrm{kV}$; $2<d<3$: $E=\\dfrac{36}{d^2}\\ \\mathrm{kV/m}$, $V=-1{,}5+\\dfrac{36}{d}\\ \\mathrm{kV}$; $3<d<6$: $E=0$, $V=10{,}5\\ \\mathrm{kV}$; $6<d<9$: $E=\\dfrac{27}{d^2}\\ \\mathrm{kV/m}$, $V=6+\\dfrac{27}{d}\\ \\mathrm{kV}$; $9<d<10$: $E=0$, $V=9\\ \\mathrm{kV}$; $d>10$: $E=\\dfrac{90}{d^2}\\ \\mathrm{kV/m}$, $V=\\dfrac{90}{d}\\ \\mathrm{kV}$; b) gráfico contínuo, constante dentro dos condutores e decrescente entre eles",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c2-d07-r1.png",
+   "figuras/pensi-2026/pensi26-c2-d07-r2.png",
+   "figuras/pensi-2026/pensi26-c2-d07-r3.png"
+  ],
+  "res": "**a)** Os corpos são condutores em equilíbrio eletrostático, então o campo é nulo no interior de cada um. As cargas se distribuem nas superfícies assim:\n\n{{figr}}\n\n- A superfície interna de cada casca recebe carga de mesmo módulo e sinal contrário à carga total envolvida por ela.\n- A carga total de cada condutor se conserva.\n\nAs cargas nas superfícies são $+4\\ \\mathrm{\\mu C}$ em $R_1$, $-4\\ \\mathrm{\\mu C}$ em $R_2$, $+3\\ \\mathrm{\\mu C}$ em $R_3$, $-3\\ \\mathrm{\\mu C}$ em $R_4$ e $+10\\ \\mathrm{\\mu C}$ em $R_5$.\n\nO campo em cada região sai da lei de Gauss, $E=\\dfrac{kQ_{int}}{d^2}$. O potencial é a soma dos potenciais das cascas: uma casca de raio $R$ contribui com $\\dfrac{kQ}{R}$ em pontos internos e com $\\dfrac{kQ}{d}$ em pontos externos.\n\n**$d<2\\ \\mathrm m$:** interior do condutor $A$.\n\n$$E=0,\\qquad V=9\\cdot10^3\\left(\\frac42-\\frac43+\\frac36-\\frac39+\\frac{10}{10}\\right)=16{,}5\\ \\mathrm{kV}$$\n\n**$2\\ \\mathrm m<d<3\\ \\mathrm m$:** carga interna de $4\\ \\mathrm{\\mu C}$.\n\n$$E=\\frac{36000}{d^2}\\ \\mathrm{V/m},\\qquad V=9\\cdot10^3\\left(\\frac4d-\\frac43+\\frac36-\\frac39+\\frac{10}{10}\\right)=-1{,}5+\\frac{36}{d}\\ \\mathrm{kV}$$\n\n**$3\\ \\mathrm m<d<6\\ \\mathrm m$:** interior do condutor $B$. As contribuições de $+4$ e $-4\\ \\mathrm{\\mu C}$ se cancelam.\n\n$$E=0,\\qquad V=9\\cdot10^3\\left(\\frac36-\\frac39+\\frac{10}{10}\\right)=10{,}5\\ \\mathrm{kV}$$\n\n**$6\\ \\mathrm m<d<9\\ \\mathrm m$:** carga interna de $3\\ \\mathrm{\\mu C}$.\n\n$$E=\\frac{27000}{d^2}\\ \\mathrm{V/m},\\qquad V=9\\cdot10^3\\left(\\frac3d-\\frac39+\\frac{10}{10}\\right)=6+\\frac{27}{d}\\ \\mathrm{kV}$$\n\n**$9\\ \\mathrm m<d<10\\ \\mathrm m$:** interior do condutor $C$.\n\n$$E=0,\\qquad V=9\\cdot10^3\\cdot\\frac{10}{10}=9\\ \\mathrm{kV}$$\n\n**$d>10\\ \\mathrm m$:** carga interna de $10\\ \\mathrm{\\mu C}$.\n\n$$E=\\frac{90000}{d^2}\\ \\mathrm{V/m},\\qquad V=\\frac{90}{d}\\ \\mathrm{kV}$$\n\n**b)** Com as expressões do item a, o gráfico de $V$ é\n\n{{figr2}}\n\n**Curiosidade: comparação com o gráfico do campo.** O gráfico $E\\times d$ das mesmas regiões é\n\n{{figr3}}\n\nO gráfico do campo é descontínuo nas superfícies carregadas, enquanto o do potencial é contínuo. Isso vem da relação\n\n$$E=-\\frac{dV}{ds}$$\n\nUm salto no potencial exigiria um campo infinito, que realizaria trabalho infinito sobre uma carga, o que é impossível. Por isso a curva $V\\times d$ é sempre contínua."
+ },
+ {
+  "id": "pensi26-c2-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d08.png",
+  "st": "A Figura 1 ilustra um tanque industrial contendo duas entradas e uma saída. A temperatura do líquido no interior do tanque deve ser controlada através de uma fonte de calor, a fim de alimentar o processo industrial conectado na saída do tanque. Considere desprezível a perda de calor da água dentro do tanque para o exterior.\n\n{{fig}}\n\nDados:\n\n- Vazão das válvulas de entrada: $Z_A=1{,}2\\ \\mathrm{L/min}$ e $Z_B=1{,}2\\ \\mathrm{L/min}$;\n- Temperatura das válvulas de entrada: $T_A=20\\ ^\\circ\\mathrm{C}$ e $T_B=30\\ ^\\circ\\mathrm{C}$;\n- Densidade e calor específico da água: $\\rho=1\\ \\mathrm{kg/L}$ e $c=4200\\ \\mathrm{J/kg}\\,{}^\\circ\\mathrm{C}$\n\nConsidere o tanque inicialmente vazio, com a válvula de saída fechada e o sistema de aquecimento desligado. Em $t=0$, as válvulas de entrada A e B são abertas. Considerando que as válvulas A e B não se fecham em nenhum momento, determine:\n\na) A temperatura da água no interior do tanque em $t=50\\ \\mathrm{min}$;\n\nb) Em que momento a temperatura da água no interior do tanque atinge $32\\ ^\\circ\\mathrm{C}$, se a fonte de aquecimento é ligada em $t=50\\ \\mathrm{min}$, e a potência gerada pela fonte varia de acordo com o gráfico da Figura 2;\n\nc) A temperatura da água no interior do tanque em $t=120\\ \\mathrm{min}$.",
+  "gab": "a) $25\\ ^\\circ\\mathrm{C}$; b) $t=(132-8\\sqrt{41})\\ \\mathrm{min}\\approx80{,}8\\ \\mathrm{min}$; c) $35\\ ^\\circ\\mathrm{C}$",
+  "res": "**a)** As duas entradas têm a mesma vazão, então a mistura que entra tem temperatura igual à média:\n\n$$T_{entrada}=\\frac{20+30}{2}=25\\ ^\\circ\\mathrm{C}$$\n\nAté $t=50\\ \\mathrm{min}$ a fonte está desligada e a água do tanque fica nessa temperatura:\n\n$$\\boxed{T(50)=25\\ ^\\circ\\mathrm{C}}$$\n\n**b)** A saída está fechada, então a massa cresce com o tempo: $m(t)=2{,}4t$ (kg, com $t$ em minutos). A água entra sempre a $25\\ ^\\circ\\mathrm{C}$. O calor fornecido desde $50\\ \\mathrm{min}$ deve elevar toda a massa presente em $\\Delta T=7\\ ^\\circ\\mathrm{C}$:\n\n$$Q=2{,}4t\\cdot4200\\cdot7=70560\\,t$$\n\n*Entre 50 e 70 min:* o calor fornecido é a área do gráfico.\n\n$$Q_{50\\to70}=\\frac{1890+3780}{2}\\cdot20\\cdot60=3402000\\ \\mathrm J$$\n\nPara atingir $32\\ ^\\circ\\mathrm{C}$ em $70\\ \\mathrm{min}$ seriam necessários $70560\\cdot70=4939200\\ \\mathrm J$. Como $3402000<4939200$, a temperatura ainda é menor que $32\\ ^\\circ\\mathrm{C}$.\n\n*Entre 70 e 100 min:* a potência decresce linearmente, $P(t)=3780-42(t-70)$. O calor desde $70\\ \\mathrm{min}$ é a área do trapézio:\n\n$$Q_{70\\to t}=\\frac{3780+3780-42(t-70)}{2}(t-70)\\cdot60=(-21t^2+6720t-367500)\\cdot60$$\n\nIgualando o calor total ao necessário:\n\n$$70560\\,t=3402000+(-21t^2+6720t-367500)\\cdot60$$\n\n$$t^2-264t+14800=0$$\n\nA única raiz no intervalo é\n\n$$\\boxed{t=(132-8\\sqrt{41})\\ \\mathrm{min}\\approx80{,}8\\ \\mathrm{min}}$$\n\n**c)** Em $t=120\\ \\mathrm{min}$ a massa é $m=2{,}4\\cdot120=288\\ \\mathrm{kg}$. O calor fornecido entre $50$ e $120\\ \\mathrm{min}$ é a área total do gráfico:\n\n$$Q_1=3402000\\ \\mathrm J,\\qquad Q_2=\\frac{3780+2520}{2}\\cdot30\\cdot60=5670000\\ \\mathrm J,\\qquad Q_3=2520\\cdot20\\cdot60=3024000\\ \\mathrm J$$\n\n$$Q=Q_1+Q_2+Q_3=12096000\\ \\mathrm J$$\n\nSem aquecimento, toda a água estaria a $25\\ ^\\circ\\mathrm{C}$. Assim:\n\n$$12096000=288\\cdot4200\\cdot\\Delta T\\quad\\Rightarrow\\quad\\Delta T=10\\ ^\\circ\\mathrm{C}$$\n\n$$\\boxed{T(120)=35\\ ^\\circ\\mathrm{C}}$$"
+ },
+ {
+  "id": "pensi26-c2-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d09.png",
+  "st": "O atirador de flechas André está em uma competição, e precisa acertar um alvo circular que está $40\\ \\mathrm m$ à frente, com seu centro $75\\ \\mathrm m$ acima do chão, como na figura abaixo.\n\n{{fig}}\n\nPor ter ido muito mal nas outras tentativas, agora André precisa acertar a pontuação máxima. Sabe-se que o alvo é composto de três circunferências concêntricas de raios $80\\ \\mathrm{cm}$, $90\\ \\mathrm{cm}$ e $100\\ \\mathrm{cm}$, com a pontuação de 10 pontos, 5 pontos e 1 ponto, respectivamente. Determine a faixa de valores do ângulo $\\theta$ com a horizontal em que o atirador poderá mirar o seu arco, de modo a atingir a pontuação máxima, sabendo que a velocidade inicial da flecha é de $40\\ \\mathrm{m/s}$ e que a altura inicial do tiro em relação ao chão é de $1{,}00\\ \\mathrm m$.",
+  "gab": "$\\arctan(3{,}4)\\leq\\theta\\leq\\arctan(3{,}8)$ ou $\\arctan(4{,}2)\\leq\\theta\\leq\\arctan(4{,}6)$",
+  "res": "**Trajetória.** Com $g=10\\ \\mathrm{m/s^2}$, $v_0=40\\ \\mathrm{m/s}$ e $y_0=1\\ \\mathrm m$, a flecha chega ao plano do alvo ($x=40\\ \\mathrm m$) em\n\n$$40=40\\cos\\theta\\cdot t\\quad\\Rightarrow\\quad t=\\sec\\theta$$\n\nA altura nesse instante é\n\n$$y=1+40\\tan\\theta-5\\sec^2\\theta$$\n\nFazendo $u=\\tan\\theta$ e usando $\\sec^2\\theta=1+u^2$:\n\n$$y=-4+40u-5u^2$$\n\n**Condição para 10 pontos.** A flecha deve atingir o círculo central, de raio $0{,}8\\ \\mathrm m$:\n\n$$74{,}2\\leq y\\leq75{,}8$$\n\n**Borda inferior,** $y=74{,}2$:\n\n$$5u^2-40u+78{,}2=0\\quad\\Rightarrow\\quad u=\\frac{40\\pm\\sqrt{36}}{10}\\quad\\Rightarrow\\quad u=3{,}4\\ \\text{ ou }\\ u=4{,}6$$\n\n**Borda superior,** $y=75{,}8$:\n\n$$5u^2-40u+79{,}8=0\\quad\\Rightarrow\\quad u=\\frac{40\\pm\\sqrt4}{10}\\quad\\Rightarrow\\quad u=3{,}8\\ \\text{ ou }\\ u=4{,}2$$\n\nComo $y(u)$ é uma parábola com concavidade para baixo, a altura fica entre os dois limites para $3{,}4\\leq u\\leq3{,}8$ ou $4{,}2\\leq u\\leq4{,}6$. Portanto:\n\n$$\\boxed{\\arctan(3{,}4)\\leq\\theta\\leq\\arctan(3{,}8)\\quad\\text{ou}\\quad\\arctan(4{,}2)\\leq\\theta\\leq\\arctan(4{,}6)}$$"
+ },
+ {
+  "id": "pensi26-c2-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 2",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Refração, Dioptros e Prismas|Lei de Snell"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c2-d10.png",
+  "st": "Uma lanterna posicionada no teto ilumina uma piscina imediatamente abaixo desta ao emitir um feixe luminoso cônico de abertura $\\theta$, simétrico em relação ao eixo da lanterna, conforme mostrado na figura:\n\n{{fig}}\n\nDados:\n\n- $h=4\\ \\mathrm m$\n- $H=12\\ \\mathrm m$\n- $\\theta=74^\\circ$\n- $n_{ar}=1$\n- $n_{agua}=1{,}56$\n\nAo incidir na superfície da água, parte dos raios luminosos são refletidos na superfície, iluminando o teto. Determine:\n\na) A razão entre as áreas iluminadas no fundo da piscina e no teto.\n\nb) A razão entre essas áreas, caso a lanterna fosse colocada no fundo da piscina, emitindo um feixe luminoso de mesma abertura para cima.",
+  "gab": "a) $\\dfrac{16}{9}$; b) $\\dfrac{121}{144}$",
+  "res": "**a)** O semiângulo do cone é $\\dfrac\\theta2=37^\\circ$, que é o ângulo de incidência dos raios extremos na água. Pela lei de Snell:\n\n$$\\mathrm{sen}\\,r=\\frac{\\mathrm{sen}\\,37^\\circ}{1{,}56}=\\frac{0{,}6}{1{,}56}=\\frac5{13}\\quad\\Rightarrow\\quad\\tan r=\\frac5{12}$$\n\nNa superfície da água, o raio do círculo iluminado é\n\n$$R_s=h\\tan37^\\circ=4\\cdot\\frac34=3\\ \\mathrm m$$\n\n*Fundo da piscina:* os raios refratados avançam mais $H\\tan r=12\\cdot\\dfrac5{12}=5\\ \\mathrm m$, então $R_f=3+5=8\\ \\mathrm m$.\n\n*Teto:* os raios refletidos continuam a $37^\\circ$ com a vertical e avançam mais $h\\tan37^\\circ=3\\ \\mathrm m$, então $R_t=3+3=6\\ \\mathrm m$.\n\n$$\\frac{A_f}{A_t}=\\frac{\\pi\\cdot8^2}{\\pi\\cdot6^2}\\quad\\Rightarrow\\quad\\boxed{\\frac{A_f}{A_t}=\\frac{16}{9}}$$\n\n**b)** Com a lanterna no fundo, o raio do círculo na superfície é\n\n$$R_s'=H\\tan37^\\circ=12\\cdot\\frac34=9\\ \\mathrm m$$\n\n*Teto:* pela lei de Snell, da água para o ar,\n\n$$\\mathrm{sen}\\,r'=1{,}56\\cdot0{,}6=0{,}936=\\frac{117}{125}\\quad\\Rightarrow\\quad\\tan r'=\\frac{117}{44}$$\n\n$$R_t'=9+4\\cdot\\frac{117}{44}=9+\\frac{117}{11}=\\frac{216}{11}\\ \\mathrm m$$\n\n*Fundo:* os raios refletidos na superfície voltam a $37^\\circ$ com a vertical e avançam mais $H\\tan37^\\circ=9\\ \\mathrm m$ até o fundo:\n\n$$R_f'=9+9=18\\ \\mathrm m$$\n\nA razão entre as áreas é\n\n$$\\frac{A_f'}{A_t'}=\\left(\\frac{18}{216/11}\\right)^2=\\left(\\frac{11}{12}\\right)^2\\quad\\Rightarrow\\quad\\boxed{\\frac{A_f'}{A_t'}=\\frac{121}{144}}$$"
+ }
+]

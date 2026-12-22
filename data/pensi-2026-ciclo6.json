@@ -1,0 +1,305 @@
+[
+ {
+  "id": "pensi26-c6-f13",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional"
+  ],
+  "fig": null,
+  "st": "Em 1931, o físico Paul Dirac propôs que a existência de monopolos magnéticos poderia explicar a quantização da carga elétrica. Considere a existência de uma partícula com carga magnética $q_m$, que sofre a ação de uma força magnética $\\vec F$ quando imersa em um campo magnético $\\vec B$, dada pela relação estendida de Lorentz: $\\vec F=q_m\\vec B$. Por analogia à eletrodinâmica clássica, um monopolo magnético acelerado irradiaria energia sob a forma de ondas eletromagnéticas. Suponha que a potência irradiada $P$ por este monopolo dependa exclusivamente da sua carga magnética $q_m$, da sua aceleração $a$, da velocidade da luz no vácuo $c$ e da permeabilidade magnética do vácuo $\\mu_0$, de acordo com a relação:\n\n$$P=K\\cdot\\mu_0^\\alpha\\cdot c^\\beta\\cdot a^\\gamma\\cdot q_m^\\delta$$\n\nSendo $K$ uma constante real adimensional, determine o valor algébrico da soma $\\alpha+\\beta+\\gamma+\\delta$.",
+  "alts": [
+   "$-1$",
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Dimensões das grandezas:**\n\n$$[P]=ML^2T^{-3},\\qquad[\\mu_0]=\\frac{\\mathrm N}{\\mathrm{A^2}}=MLT^{-2}I^{-2},\\qquad[c]=LT^{-1},\\qquad[a]=LT^{-2}$$\n\nPela relação $F=q_mB$, com $[B]=MT^{-2}I^{-1}$:\n\n$$[q_m]=\\frac{MLT^{-2}}{MT^{-2}I^{-1}}=IL$$\n\n**Equação dimensional:**\n\n$$ML^2T^{-3}=(MLT^{-2}I^{-2})^\\alpha\\,(LT^{-1})^\\beta\\,(LT^{-2})^\\gamma\\,(IL)^\\delta$$\n\n**Comparando os expoentes:**\n\n- $M$: $\\alpha=1$\n- $I$: $-2\\alpha+\\delta=0$, logo $\\delta=2$\n- $L$: $\\alpha+\\beta+\\gamma+\\delta=2$\n- $T$: $-2\\alpha-\\beta-2\\gamma=-3$, logo $\\beta+2\\gamma=1$\n\nA equação de $L$ já fornece a soma pedida:\n\n$$\\boxed{\\alpha+\\beta+\\gamma+\\delta=2}$$\n\nResolvendo o sistema completo, $\\alpha=1$, $\\beta=-3$, $\\gamma=2$ e $\\delta=2$, o que confirma a soma. **Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c6-f14",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f14.png",
+  "st": "Em uma brincadeira de aventura, o garoto (de massa $M$) lança-se por uma corda amarrada em um galho de árvore num ponto de altura $L$ acima do gatinho (de massa $M/10$) da figura, que pretende resgatar. Considere $g$ a aceleração da gravidade e $H=L/5$ a altura da plataforma de onde se lança, e considere que, devido a força de resistência do ar, 20% da energia mecânica do garoto foi perdida até o ponto imediatamente antes dele pegar o gato. Sendo assim, indique o valor de tensão na corda imediatamente após o garoto apanhar o gatinho para aterrissá-lo na outra margem do lago.\n\n{{fig}}",
+  "alts": [
+   "$T=\\dfrac{15}{11}Mg$",
+   "$T=\\dfrac32Mg$",
+   "$T=\\dfrac{153}{110}Mg$",
+   "$T=\\dfrac{128}{105}Mg$",
+   "$T=\\dfrac{117}{110}Mg$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Velocidade antes de pegar o gato.** Apenas 80% da energia potencial inicial vira energia cinética:\n\n$$\\frac{Mv^2}2=0{,}8\\,MgH\\quad\\Rightarrow\\quad v^2=1{,}6\\,g\\cdot\\frac L5=\\frac{8}{25}gL$$\n\n**Velocidade depois de pegar o gato.** É uma colisão perfeitamente inelástica, com conservação da quantidade de movimento na direção tangencial:\n\n$$Mv=\\left(M+\\frac M{10}\\right)V\\quad\\Rightarrow\\quad V=\\frac{10}{11}v$$\n\n$$V^2=\\frac{100}{121}\\cdot\\frac8{25}gL=\\frac{32}{121}gL$$\n\n**Tensão na corda.** No ponto mais baixo, a resultante das forças é centrípeta, com massa total $\\dfrac{11M}{10}$:\n\n$$T-\\frac{11M}{10}g=\\frac{11M}{10}\\cdot\\frac{V^2}L$$\n\n$$T=\\frac{11}{10}Mg\\left(1+\\frac{32}{121}\\right)=\\frac{11}{10}\\cdot\\frac{153}{121}Mg$$\n\n$$\\boxed{T=\\frac{153}{110}Mg}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c6-f15",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Hidrostática|Empuxo",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f15.png",
+  "st": "{{fig}}\n\nUma chapa triangular, cujo material constituinte tem 3 vezes a densidade específica da água, está parcialmente imersa na água, podendo girar sem atrito em torno do ponto $P$, situado na superfície da água. Na parte superior da chapa, há uma carga positiva que interage com uma carga negativa presa no teto. Sabe-se que, se colocadas a uma distância $L$, essas cargas de massas desprezíveis provocam uma força de atração igual ao peso da chapa. Para manter o equilíbrio mostrado na figura, a razão $d/L$, em que $d$ é a distância entre as cargas, deve ser igual a:",
+  "alts": [
+   "$\\dfrac{\\sqrt{10}}6$",
+   "$\\dfrac{3\\sqrt{10}}5$",
+   "$\\dfrac{\\sqrt{14}}6$",
+   "$\\dfrac{\\sqrt{14}}4$",
+   "$\\dfrac{\\sqrt{30}}6$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Geometria.** Tomamos a origem no vértice superior esquerdo, onde está a carga $+Q$, com o eixo $x$ para a direita. O triângulo é retângulo, com catetos iguais a $L$. A superfície da água passa na metade da altura, então $P$ está em $x=\\dfrac L2$.\n\n**Peso da chapa.** Com área $\\dfrac{L^2}2$, espessura $t$ e densidade $3\\rho$:\n\n$$W=3\\rho g\\cdot\\frac{L^2}2\\,t$$\n\nEle atua no baricentro, em $x=\\dfrac L3$.\n\n**Empuxo.** A parte submersa é um triângulo semelhante, com metade das dimensões e área $\\dfrac{L^2}8$:\n\n$$E=\\rho g\\cdot\\frac{L^2}8\\,t=\\frac W{12}$$\n\nEle atua em $x=\\dfrac L6$.\n\n**Força elétrica.** À distância $L$, ela vale $W$. À distância $d$:\n\n$$F=W\\,\\frac{L^2}{d^2}$$\n\nEla atua em $x=0$, para cima.\n\n**Momentos em relação a $P$.** Os braços são $\\dfrac L2$ para $F$, $\\dfrac L2-\\dfrac L6=\\dfrac L3$ para $E$ e $\\dfrac L2-\\dfrac L3=\\dfrac L6$ para $W$:\n\n$$F\\cdot\\frac L2+\\frac W{12}\\cdot\\frac L3=W\\cdot\\frac L6\\quad\\Rightarrow\\quad F=\\frac{5W}{18}$$\n\n**Razão $d/L$:**\n\n$$\\frac{L^2}{d^2}=\\frac5{18}\\quad\\Rightarrow\\quad\\frac dL=\\sqrt{\\frac{18}5}$$\n\n$$\\boxed{\\frac dL=\\frac{3\\sqrt{10}}5}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c6-f16",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "MHS|Massa Mola",
+   "Impulso e Quantidade de Movimento|Colisão Unidimensional"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f16.png",
+  "st": "Um bloco de massa $m$ está em equilíbrio preso verticalmente a uma mola, de constante elástica $k$, que está fixa ao teto. No chão, e verticalmente abaixo do bloco de uma distância $H$, uma esfera de massa $m/5$ encontra-se em repouso. Em um certo instante, é dada para a esfera uma velocidade $v$ para cima. Sabendo que a colisão entre o bloco e a esfera é perfeitamente elástica, assinale a alternativa que indica a amplitude do movimento oscilatório do bloco após o choque.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac12\\sqrt{\\dfrac mk}\\sqrt{v^2-2gH}$",
+   "$\\dfrac13\\sqrt{\\dfrac mk}\\sqrt{v^2-2gH}$",
+   "$\\dfrac23\\sqrt{\\dfrac mk}\\sqrt{v^2-2gH}$",
+   "$\\dfrac14\\sqrt{\\dfrac mk}\\sqrt{v^2-2gH}$",
+   "$\\dfrac34\\sqrt{\\dfrac mk}\\sqrt{v^2-2gH}$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Velocidade da esfera antes da colisão.** Ela sobe uma altura $H$:\n\n$$u=\\sqrt{v^2-2gH}$$\n\n**Velocidade do bloco depois da colisão.** Em uma colisão elástica unidimensional com o bloco inicialmente em repouso:\n\n$$V=\\frac{2m_e}{m_e+m_b}\\,u=\\frac{2\\cdot\\frac m5}{\\frac m5+m}\\,u=\\frac u3$$\n\n**Amplitude.** O bloco estava em equilíbrio, então $V$ é a velocidade máxima do MHS, com $\\omega=\\sqrt{\\dfrac km}$:\n\n$$V=\\omega A\\quad\\Rightarrow\\quad A=\\frac{u}{3\\omega}$$\n\n$$\\boxed{A=\\frac13\\sqrt{\\frac mk}\\sqrt{v^2-2gH}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c6-f17",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Acústica|Decibéis"
+  ],
+  "fig": null,
+  "st": "Um detalhe muito negligenciado no projeto e manutenção de oficinas e fábricas é a preocupação com o nível de intensidade sonora do ambiente e com o uso de EPIs. A legislação prevê que o limite máximo permitido sem o uso de proteção é de 85 decibéis (dB) em uma jornada de 8 horas. Em uma unidade fabril da aeronáutica há a presença de 30 máquinas idênticas em um de seus galpões, as quais devem funcionar simultaneamente. Sendo o ponto crítico do galpão equidistante de todas as máquinas, a $10\\ \\mathrm m$ de cada uma, determine, aproximadamente, qual a intensidade máxima que cada máquina pode ter no ponto crítico, de modo que não seja necessário o uso de protetor auricular em nenhum local do galpão. Considere $I_0=10^{-12}\\ \\mathrm{W/m^2}$ e $\\sqrt{10}\\approx3{,}16$.",
+  "alts": [
+   "$1{,}1\\cdot10^{-4}\\ \\mathrm{W/m^2}$",
+   "$1{,}5\\cdot10^{-5}\\ \\mathrm{W/m^2}$",
+   "$1{,}1\\cdot10^{-5}\\ \\mathrm{W/m^2}$",
+   "$1{,}5\\cdot10^{-4}\\ \\mathrm{W/m^2}$",
+   "$1{,}1\\cdot10^{-3}\\ \\mathrm{W/m^2}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Intensidade total máxima.** Para $\\beta=85\\ \\mathrm{dB}$:\n\n$$85=10\\log\\frac I{I_0}\\quad\\Rightarrow\\quad\\frac I{I_0}=10^{8{,}5}=10^8\\sqrt{10}\\approx3{,}16\\cdot10^8$$\n\n$$I=3{,}16\\cdot10^{-4}\\ \\mathrm{W/m^2}$$\n\n**Intensidade de cada máquina.** As intensidades das 30 máquinas se somam no ponto crítico:\n\n$$I_{máq}=\\frac{3{,}16\\cdot10^{-4}}{30}\\quad\\Rightarrow\\quad\\boxed{I_{máq}\\approx1{,}1\\cdot10^{-5}\\ \\mathrm{W/m^2}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c6-f18",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Gravitação Universal|Terceira Lei de Kepler",
+   "Gravitação Universal|Energia Mecânica"
+  ],
+  "fig": null,
+  "st": "A uma distância de $d$ de um corpo de carga $+Q$, uma carga pontual de carga $-q$ é lançada com uma velocidade inicial $v_0$ na direção perpendicular à força elétrica. Sendo $k$ a constante eletrostática do meio e considerando que a carga positiva está fixa em relação ao solo, qual será o tempo para a carga $-q$, de massa $m$, dar uma volta completa ao redor da carga fixa?",
+  "alts": [
+   "$\\dfrac{2\\pi d}{v_0}$",
+   "$2\\pi d\\sqrt{\\dfrac{md}{kQq}}$",
+   "$2k\\pi Qqd\\sqrt{\\dfrac{md}{(2kQq-mdv_0^2)^3}}$",
+   "$2k\\pi Qqd\\sqrt{\\dfrac{md}{(kQq-mdv_0^2)^3}}$",
+   "$k\\pi Qqd\\sqrt{\\dfrac{md}{(2kQq-mdv_0^2)^3}}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "Não se pode supor que a órbita seja circular. Resolvemos para uma órbita elíptica qualquer.\n\n**Analogia com a gravitação.** A força $\\dfrac{kQq}{r^2}$ tem a mesma dependência com a distância que $\\dfrac{GMm}{r^2}$. Os resultados da gravitação valem com a troca\n\n$$GM\\ \\to\\ \\frac{kQq}m$$\n\n**Semieixo maior.** A energia mecânica da órbita é $E=-\\dfrac{kQq}{2a}$. No lançamento:\n\n$$\\frac{mv_0^2}2-\\frac{kQq}d=-\\frac{kQq}{2a}\\quad\\Rightarrow\\quad a=\\frac{kQqd}{2kQq-mdv_0^2}$$\n\n**Período.** Pela 3ª lei de Kepler:\n\n$$T=2\\pi\\sqrt{\\frac{a^3m}{kQq}}=2\\pi\\sqrt{\\frac m{kQq}\\cdot\\frac{(kQq)^3d^3}{(2kQq-mdv_0^2)^3}}$$\n\n$$\\boxed{T=2k\\pi Qqd\\sqrt{\\frac{md}{(2kQq-mdv_0^2)^3}}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c6-f19",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Hidrodinâmica|Bernoulli",
+   "Cinemática vetorial|Lançamento Horizontal"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f19.png",
+  "st": "No topo de um recipiente cilíndrico de área $A=0{,}1\\ \\mathrm{m^2}$ e altura $H=2\\ \\mathrm m$ é colocado um pistão em contato com água, sobre o qual é colocado um bloco de massa $m=50\\ \\mathrm{kg}$. A uma distância $h=0{,}5\\ \\mathrm m$ do solo é realizado um furo no recipiente, permitindo o vazamento do líquido horizontalmente, conforme a figura.\n\n{{fig}}\n\nColocando o referencial $Ox$ na extremidade do recipiente, assinale a posição no eixo $x$, em metros, que o fluido atinge o solo.",
+  "alts": [
+   "$2{,}0$",
+   "$1{,}5$",
+   "$1{,}0$",
+   "$0{,}5$",
+   "$2{,}5$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "**Velocidade de saída.** Aplicamos Bernoulli entre a água logo abaixo do pistão e o furo. No topo, a pressão é $P_{atm}+\\dfrac{mg}A$ e a velocidade é desprezível, pois a área do recipiente é muito maior que a do furo:\n\n$$P_{atm}+\\frac{mg}A+\\rho gH=P_{atm}+\\frac{\\rho v^2}2+\\rho gh$$\n\n$$v=\\sqrt{\\frac2\\rho\\left[\\frac{mg}A+\\rho g(H-h)\\right]}=\\sqrt{\\frac2{1000}\\left(5000+15000\\right)}=2\\sqrt{10}\\ \\mathrm{m/s}$$\n\n**Lançamento horizontal.** O jato sai da altura $h=0{,}5\\ \\mathrm m$:\n\n$$t=\\sqrt{\\frac{2h}g}=\\sqrt{0{,}1}\\ \\mathrm s$$\n\n$$x=vt=2\\sqrt{10}\\cdot\\sqrt{0{,}1}\\quad\\Rightarrow\\quad\\boxed{x=2{,}0\\ \\mathrm m}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c6-f20",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f20.png",
+  "st": "Um recipiente é dividido ao meio por um êmbolo de área $A$. O lado esquerdo do êmbolo é conectado ao recipiente por uma mola ideal de constante elástica $k$, em uma região onde há vácuo. No lado direito do êmbolo, há $n$ mols de um gás ideal monoatômico a uma pressão inicial $P_0$ e temperatura inicial $T_0$. Então, uma quantidade $Q$ de calor é transferida a esse gás. Assinale a alternativa que indica o valor de $Q$ para que na situação final a força elástica da mola seja o dobro da força elástica na situação inicial.\n\n{{fig}}",
+  "alts": [
+   "$Q=\\dfrac32nRT_0+\\dfrac{3P_0^2A^2}{2k}$",
+   "$Q=\\dfrac32nRT_0+\\dfrac{5P_0^2A^2}{2k}$",
+   "$Q=\\dfrac32nRT_0+\\dfrac{7P_0^2A^2}{2k}$",
+   "$Q=\\dfrac32nRT_0+\\dfrac{9P_0^2A^2}{2k}$",
+   "$Q=\\dfrac32nRT_0+\\dfrac{P_0^2A^2}{2k}$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "**Estado inicial.** Do lado esquerdo há vácuo, então a mola equilibra sozinha a força do gás:\n\n$$kx_0=P_0A\\quad\\Rightarrow\\quad x_0=\\frac{P_0A}k,\\qquad V_0=\\frac{nRT_0}{P_0}$$\n\n**Estado final.** Se a força elástica dobra, $x_f=2x_0$ e $P_f=2P_0$. O volume aumenta de\n\n$$\\Delta V=Ax_0=\\frac{P_0A^2}k$$\n\n**Variação da energia interna.** Para o gás monoatômico, $\\Delta U=\\dfrac32\\Delta(PV)$:\n\n$$\\Delta U=\\frac32\\left[2P_0\\left(V_0+\\frac{P_0A^2}k\\right)-P_0V_0\\right]=\\frac32nRT_0+\\frac{3P_0^2A^2}k$$\n\n**Trabalho do gás.** É a variação da energia elástica da mola:\n\n$$W=\\frac k2\\left[(2x_0)^2-x_0^2\\right]=\\frac32kx_0^2=\\frac{3P_0^2A^2}{2k}$$\n\n**Calor fornecido:**\n\n$$Q=\\Delta U+W\\quad\\Rightarrow\\quad\\boxed{Q=\\frac32nRT_0+\\frac{9P_0^2A^2}{2k}}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c6-f21",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Eletromagnetismo 1|Força Magnética",
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f21.png",
+  "st": "As placas de um capacitor carregado com $10\\ \\mu\\mathrm C$ de carga se atraem com uma força de intensidade de $0{,}1\\ \\mathrm N$. De repente, uma carga pontual atravessa o capacitor paralelamente às placas, como indica a figura a seguir.\n\n{{fig}}\n\nSabendo que na região entre as placas há um campo magnético de $2\\ \\mathrm T$, determine a velocidade com a qual a carga deve atravessar o capacitor para que não haja desvio. Desconsidere qualquer interação gravitacional.",
+  "alts": [
+   "$5{,}0\\cdot10^4\\ \\mathrm{m/s}$",
+   "$2{,}0\\cdot10^4\\ \\mathrm{m/s}$",
+   "$1{,}0\\cdot10^4\\ \\mathrm{m/s}$",
+   "$5{,}0\\cdot10^3\\ \\mathrm{m/s}$",
+   "$1{,}0\\cdot10^3\\ \\mathrm{m/s}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Campo de cada placa.** A força sobre uma placa é causada apenas pelo campo $E$ da outra:\n\n$$F=QE\\quad\\Rightarrow\\quad0{,}1=10\\cdot10^{-6}\\cdot E\\quad\\Rightarrow\\quad E=10^4\\ \\mathrm{N/C}$$\n\n**Campo entre as placas.** Os campos das duas placas se somam:\n\n$$E_{res}=2E=2\\cdot10^4\\ \\mathrm{N/C}$$\n\n**Condição para não haver desvio.** As forças elétrica e magnética se equilibram:\n\n$$qE_{res}=qvB\\quad\\Rightarrow\\quad v=\\frac{2\\cdot10^4}2$$\n\n$$\\boxed{v=1{,}0\\cdot10^4\\ \\mathrm{m/s}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c6-f22",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Bobina"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f22.png",
+  "st": "A figura mostra uma bobina com 80 espiras de $0{,}5\\ \\mathrm{m^2}$ de área e $40\\ \\Omega$ de resistência. Uma indução magnética de $4$ teslas é inicialmente aplicada ao longo do plano da bobina. Esta é então girada de modo que seu plano perfaça um ângulo de $30^\\circ$ em relação à posição inicial, conforme a figura abaixo.\n\n{{fig}}\n\nNesse caso, qual o valor da carga elétrica que deve fluir pela bobina?",
+  "alts": [
+   "$0{,}025\\ \\mathrm C$",
+   "$2{,}0\\ \\mathrm C$",
+   "$0{,}25\\ \\mathrm C$",
+   "$3{,}5\\ \\mathrm C$",
+   "$0{,}5\\ \\mathrm C$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Carga e fluxo.** Como $i=\\dfrac{\\varepsilon}R$ e $\\varepsilon=\\dfrac{\\Delta\\Phi}{\\Delta t}$ em módulo, a carga depende apenas da variação do fluxo:\n\n$$q=i\\,\\Delta t=\\frac{\\Delta\\Phi}R$$\n\n**Fluxo inicial.** O campo está ao longo do plano da bobina, a $90^\\circ$ da normal:\n\n$$\\Phi_i=NBA\\cos90^\\circ=0$$\n\n**Fluxo final.** O plano gira $30^\\circ$ e a normal passa a fazer $60^\\circ$ com o campo:\n\n$$\\Phi_f=NBA\\cos60^\\circ=80\\cdot4\\cdot0{,}5\\cdot\\frac12=80\\ \\mathrm{Wb}$$\n\n**Carga:**\n\n$$q=\\frac{80}{40}\\quad\\Rightarrow\\quad\\boxed{q=2{,}0\\ \\mathrm C}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c6-f23",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Ondas 2|Polarização"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c6-f23.png",
+  "st": "Um feixe de luz polarizada e um de luz não polarizada incidem sobre uma placa polarizadora. Essa placa gira continuamente em torno do eixo de simetria, e a intensidade de luz resultante, ao passar pela placa, é detectada por um medidor de intensidade, que mede a soma das intensidades de cada feixe. Sabendo que a intensidade máxima medida pelo equipamento é o triplo da mínima medida, determine a razão entre as intensidades da luz polarizada e da não polarizada, respectivamente.\n\n{{fig}}",
+  "alts": [
+   "$1$",
+   "$1/2$",
+   "$2$",
+   "$1/4$",
+   "$4$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "Ao atravessar a placa, a luz não polarizada sai sempre com metade da intensidade, $\\dfrac{I_{NP}}2$. A luz polarizada sai com $I_P\\cos^2\\theta$ (lei de Malus), em que $\\theta$ varia com o giro da placa.\n\n**Intensidade máxima** ($\\cos^2\\theta=1$):\n\n$$I_{max}=\\frac{I_{NP}}2+I_P$$\n\n**Intensidade mínima** ($\\cos^2\\theta=0$):\n\n$$I_{min}=\\frac{I_{NP}}2$$\n\n**Razão:**\n\n$$\\frac{I_{max}}{I_{min}}=1+\\frac{2I_P}{I_{NP}}=3\\quad\\Rightarrow\\quad\\boxed{\\frac{I_P}{I_{NP}}=1}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c6-f24",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 6",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Relatividade Restrita|Contração do Comprimento"
+  ],
+  "fig": null,
+  "st": "Devido à velocidade da luz ser finita, o comprimento aparente de um objeto pode ser diferente do seu verdadeiro comprimento quando consideramos os efeitos relativísticos e do deslocamento da luz. Considere uma barra de comprimento $L$ em repouso, muito distante do observador. Caso esta barra inicie um deslocamento com velocidade $v=0{,}8c$ paralelamente ao seu comprimento, alinhada com os olhos do observador, qual seria o comprimento aparente da barra, quando observado por ele?",
+  "alts": [
+   "$0{,}8L$",
+   "$L$",
+   "$0{,}5L$",
+   "$2L$",
+   "$3L$"
+  ],
+  "g": 4,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c6-f24-r1.png"
+  ],
+  "res": "O observador vê, em cada instante, a luz que chega aos seus olhos ao mesmo tempo. A luz da parte de trás da barra precisa percorrer um caminho maior, então ela foi emitida antes da luz da frente que chega junto com ela. Nesse intervalo $\\Delta t$ a barra se deslocou, e por isso parece esticada.\n\n{{figr}}\n\n**Relação entre os comprimentos.** A luz emitida pela traseira percorre $c\\Delta t$ até alcançar a frente da barra. Nesse tempo, a barra avança $v\\Delta t$. O comprimento da barra em movimento é contraído, $\\dfrac L\\gamma$:\n\n$$c\\Delta t=v\\Delta t+\\frac L\\gamma\\quad\\Rightarrow\\quad(c-v)\\Delta t=L\\sqrt{1-\\frac{v^2}{c^2}}$$\n\n**Comprimento aparente:**\n\n$$L_{ap}=c\\Delta t=L\\sqrt{\\frac{c+v}{c-v}}=L\\sqrt{\\frac{1+0{,}8}{1-0{,}8}}$$\n\n$$\\boxed{L_{ap}=3L}$$\n\n**Alternativa E.**"
+ }
+]

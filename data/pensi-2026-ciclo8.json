@@ -1,0 +1,173 @@
+[
+ {
+  "id": "pensi26-c8-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Dinâmica Curvilínea|Força Centrípeta",
+   "Dinâmica Retilínea|Atrito",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": null,
+  "st": "Uma bancada experimental é utilizada para investigar a aderência de pequenas peças transportadas por plataformas giratórias. O equipamento consiste em um disco horizontal que gira em torno de um eixo vertical fixo, passando pelo centro $O$, com velocidade angular controlada por um motor.\n\nUm pequeno bloco de massa $m=0{,}40\\ \\mathrm{kg}$ está apoiado sobre o disco e ligado a $O$ por uma mola ideal, horizontal, de massa desprezível, comprimento natural $\\ell_0=0{,}40\\ \\mathrm m$ e constante elástica $k$ desconhecida. O coeficiente de atrito estático entre o bloco e o disco é $\\mu_e$.\n\nEm cada ensaio, o bloco é inicialmente colocado a uma distância $R=0{,}50\\ \\mathrm m$ do eixo, em repouso em relação ao disco. Mantendo a velocidade angular constante, verifica-se que o bloco permanece nessa posição somente quando:\n\n$$2{,}0\\ \\mathrm{rad/s}\\le\\omega\\le4{,}0\\ \\mathrm{rad/s}$$\n\nSendo assim:\n\na) Determine o valor de $k$.\n\nb) Determine o valor de $\\mu_e$.\n\nc) Em um novo ensaio, a partir do repouso, o motor aumenta a velocidade angular do disco de maneira uniforme. No instante em que $\\omega=\\sqrt7\\ \\mathrm{rad/s}$, o bloco ainda permanece a uma distância $R$ do eixo, sem deslizar. Determine a máxima aceleração angular positiva $\\alpha$ do motor admissível nesse instante.",
+  "gab": "a) $k=20\\ \\mathrm{N/m}$; b) $\\mu_e=0{,}30$; c) $\\alpha=3\\sqrt3\\ \\mathrm{rad/s^2}$",
+  "res": "Enquanto o bloco permanece à distância $R$, a força elástica $F_e=k(R-\\ell_0)$ é constante e aponta para o centro. A normal é $N=mg$.\n\nNa menor velocidade angular, a força elástica supera a centrípeta necessária e o atrito aponta para fora. Na maior, o atrito aponta para o centro. Nos dois limites, o atrito vale $f_{max}=\\mu_emg$:\n\n$$F_e-f_{max}=mR\\omega_{min}^2,\\qquad F_e+f_{max}=mR\\omega_{max}^2$$\n\n**a)** Somando as equações:\n\n$$F_e=\\frac{mR}2(\\omega_{max}^2+\\omega_{min}^2)=\\frac{0{,}40\\cdot0{,}50}2(16+4)=2{,}0\\ \\mathrm N$$\n\n$$k=\\frac{2{,}0}{0{,}50-0{,}40}\\quad\\Rightarrow\\quad\\boxed{k=20\\ \\mathrm{N/m}}$$\n\n**b)** Subtraindo as equações:\n\n$$f_{max}=\\frac{mR}2(\\omega_{max}^2-\\omega_{min}^2)=0{,}10\\cdot(16-4)=1{,}2\\ \\mathrm N$$\n\n$$\\mu_e=\\frac{1{,}2}{0{,}40\\cdot10}\\quad\\Rightarrow\\quad\\boxed{\\mu_e=0{,}30}$$\n\n**c)** Durante a aceleração, o atrito tem componentes radial e tangencial.\n\n**Radial** (positiva para o centro), com $\\omega^2=7$:\n\n$$f_r=mR\\omega^2-F_e=0{,}20\\cdot7-2{,}0=-0{,}60\\ \\mathrm N$$\n\nO sinal negativo indica que ela aponta para fora.\n\n**Tangencial.** A mola é radial, então só o atrito fornece a aceleração tangencial:\n\n$$f_t=mR\\alpha=0{,}20\\,\\alpha$$\n\n**Limite de aderência.** O módulo da resultante do atrito não pode passar de $1{,}2\\ \\mathrm N$:\n\n$$(0{,}60)^2+(0{,}20\\,\\alpha)^2=(1{,}20)^2\\quad\\Rightarrow\\quad\\alpha^2=27$$\n\n$$\\boxed{\\alpha_{max}=3\\sqrt3\\ \\mathrm{rad/s^2}\\approx5{,}2\\ \\mathrm{rad/s^2}}$$"
+ },
+ {
+  "id": "pensi26-c8-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c8-d02.png",
+  "st": "Duas barras rígidas e homogêneas, $AC$ e $BC$, possuem o mesmo comprimento $L$ e massas $m$ e $M$, respectivamente, com $M>m$. As barras estão ligadas por uma articulação ideal em $C$, que permite sua rotação relativa sem atrito. As extremidades $A$ e $B$ apoiam-se, sem atrito, em duas superfícies horizontais à mesma altura. Um fio ideal de comprimento $2a$ liga essas extremidades e mantém o conjunto em equilíbrio no plano vertical da figura, com $0<a<L$.\n\n{{fig}}\n\nSendo $g$ o módulo da aceleração da gravidade, determine:\n\na) Os módulos das forças normais exercidas pelas superfícies sobre as extremidades $A$ e $B$.\n\nb) A tração no fio, em função de $m$, $M$, $g$, $a$ e $L$.",
+  "gab": "a) $N_A=\\dfrac{(3m+M)g}4$ e $N_B=\\dfrac{(m+3M)g}4$; b) $T=\\dfrac{(m+M)ga}{4\\sqrt{L^2-a^2}}$",
+  "res": "As barras têm o mesmo comprimento, então $C$ está na vertical do ponto médio de $AB$, a uma altura\n\n$$h=\\sqrt{L^2-a^2}$$\n\n**a)** Para o conjunto das barras e do fio, a tração e as forças na articulação são internas. O equilíbrio vertical dá\n\n$$N_A+N_B=(m+M)g$$\n\nOs centros de massa das barras estão a $\\dfrac a2$ e $\\dfrac{3a}2$ de $A$, na horizontal. Momentos em relação a $A$:\n\n$$N_B\\cdot2a=mg\\cdot\\frac a2+Mg\\cdot\\frac{3a}2$$\n\n$$\\boxed{N_B=\\frac{(m+3M)g}4,\\qquad N_A=\\frac{(3m+M)g}4}$$\n\n**b)** Isolamos a barra $AC$ e tomamos momentos em relação a $C$, o que elimina a força da articulação. A tração atua em $A$, na horizontal, com braço $h$:\n\n$$Th+mg\\cdot\\frac a2=N_A\\cdot a$$\n\n$$Th=a\\left[\\frac{(3m+M)g}4-\\frac{mg}2\\right]=\\frac{(m+M)ga}4$$\n\n$$\\boxed{T=\\frac{(m+M)ga}{4\\sqrt{L^2-a^2}}}$$"
+ },
+ {
+  "id": "pensi26-c8-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "MHS|Massa Mola",
+   "MHS|Energia MHS",
+   "Impulso e Quantidade de Movimento|Conservação Quantidade de Movimento"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c8-d03.png",
+  "st": "Um laboratório estuda um receptor para cápsulas de amostras liberadas verticalmente. O equipamento não utiliza garras de fixação: após a chegada, a cápsula deve permanecer apoiada sobre uma plataforma móvel durante as oscilações, sem descolar dela.\n\n{{fig}}\n\nA plataforma, de massa $M$, movimenta-se verticalmente por guias sem atrito e está presa à extremidade superior de uma mola ideal de constante elástica $k$, cuja extremidade inferior está fixada à base. A mola pode atuar tanto comprimida quanto tracionada.\n\nInicialmente, a plataforma encontra-se em repouso. Uma cápsula de massa $m$, tratada como uma partícula, é abandonada de uma altura $h$ acima da plataforma e a atinge verticalmente. Sabe-se que, imediatamente após o impacto, a velocidade da plataforma e da cápsula são iguais em módulo, apesar de não ficarem coladas uma na outra (choque não é inelástico).\n\nDetermine:\n\na) A velocidade do conjunto imediatamente após o impacto e a energia mecânica dissipada na colisão.\n\nb) O período e a amplitude das oscilações posteriores, admitindo que a cápsula permaneça em contato com a plataforma.\n\nc) A maior altura de soltura $h_{max}$ para que a cápsula permaneça em contato com a plataforma durante todo o movimento. Identifique em que posição da oscilação a condição de contato é mais restritiva.",
+  "gab": "a) $V=\\dfrac m{M+m}\\sqrt{2gh}$ e $\\Delta E=\\dfrac{mM}{M+m}gh$; b) $T=2\\pi\\sqrt{\\dfrac{M+m}k}$ e $A=\\dfrac{mg}k\\sqrt{1+\\dfrac{2kh}{(M+m)g}}$; c) $h_{max}=\\dfrac{M(M+m)(M+2m)g}{2km^2}$, no ponto mais alto da oscilação",
+  "res": "**a)** A cápsula atinge a plataforma com velocidade $u=\\sqrt{2gh}$. Durante o impacto, os impulsos do peso e da força elástica são desprezíveis, e a quantidade de movimento se conserva:\n\n$$mu=(M+m)V\\quad\\Rightarrow\\quad\\boxed{V=\\frac m{M+m}\\sqrt{2gh}\\ \\text{(para baixo)}}$$\n\nA energia dissipada é a redução da energia cinética:\n\n$$\\Delta E=\\frac{mu^2}2-\\frac{(M+m)V^2}2\\quad\\Rightarrow\\quad\\boxed{\\Delta E=\\frac{mM}{M+m}\\,gh}$$\n\n**b)** **Período.** O conjunto oscila com massa $M+m$:\n\n$$\\boxed{T=2\\pi\\sqrt{\\frac{M+m}k}}$$\n\n**Amplitude.** A massa adicional desloca o equilíbrio para baixo de $\\delta=\\dfrac{mg}k$. Logo depois do impacto, o conjunto está a uma distância $\\delta$ acima do novo equilíbrio, com velocidade $V$. Pela energia da oscilação:\n\n$$\\frac{kA^2}2=\\frac{k\\delta^2}2+\\frac{(M+m)V^2}2\\quad\\Rightarrow\\quad A^2=\\left(\\frac{mg}k\\right)^2+\\frac{2m^2gh}{k(M+m)}$$\n\n$$\\boxed{A=\\frac{mg}k\\sqrt{1+\\frac{2kh}{(M+m)g}}}$$\n\n**c)** Para a cápsula, com $x$ medido do equilíbrio e positivo para baixo, a aceleração é $-\\omega^2x$:\n\n$$mg-N=-m\\omega^2x\\quad\\Rightarrow\\quad N=m(g+\\omega^2x)$$\n\nA normal é mínima em $x=-A$, o **ponto mais alto da oscilação**, onde a condição de contato é mais restritiva. Impondo $N\\ge0$:\n\n$$A\\le\\frac g{\\omega^2}=\\frac{(M+m)g}k$$\n\nSubstituindo a amplitude:\n\n$$\\frac{mg}k\\sqrt{1+\\frac{2kh}{(M+m)g}}\\le\\frac{(M+m)g}k\\quad\\Rightarrow\\quad h\\le\\frac{(M+m)g}{2k}\\left[\\frac{(M+m)^2}{m^2}-1\\right]$$\n\n$$\\boxed{h_{max}=\\frac{M(M+m)(M+2m)g}{2km^2}}$$\n\nNo caso limite, a normal se anula no ponto mais alto. Nesse instante, a mola está em seu comprimento natural e a aceleração do conjunto é $g$, para baixo."
+ },
+ {
+  "id": "pensi26-c8-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Gravitação Universal|Momento Angular",
+   "Gravitação Universal|Energia Mecânica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c8-d04.png",
+  "st": "Uma equipe estuda o risco de impactos em um planeta esférico e homogêneo, de massa $M$ e raio $R$, sem atmosfera. No modelo adotado, o planeta permanece fixo e os asteroides são tratados como partículas de massa $m\\ll M$, sujeitas apenas à atração gravitacional do planeta.\n\nMuito distante do planeta, um asteroide possui velocidade de módulo $v_\\infty$. Sua trajetória aproxima-se de uma reta cuja distância ao centro $O$ do planeta é $b$, denominado parâmetro de impacto. A atração gravitacional desvia progressivamente o asteroide dessa reta, chamada de assíntota de aproximação, conforme ilustra a figura para uma trajetória sem colisão.\n\n{{fig}}\n\na) Determine a menor distância $r_{min}$ entre o asteroide e o centro do planeta, em função de $b$, $v_\\infty$, $G$ e $M$, para uma trajetória que não atinja a superfície.\n\nb) Determine o maior parâmetro de impacto $b_{max}$ para que o asteroide atinja a superfície do planeta.",
+  "gab": "a) $r_{min}=\\sqrt{b^2+\\left(\\dfrac{GM}{v_\\infty^2}\\right)^2}-\\dfrac{GM}{v_\\infty^2}$; b) $b_{max}=R\\sqrt{1+\\dfrac{2GM}{Rv_\\infty^2}}$",
+  "res": "**a)** A força gravitacional é central, então o momento angular em relação a $O$ se conserva. No ponto $P$ de maior aproximação, a velocidade é perpendicular a $OP$:\n\n$$mbv_\\infty=mr_{min}v_P\\quad\\Rightarrow\\quad v_P=\\frac{bv_\\infty}{r_{min}}$$\n\nPela conservação da energia, com potencial nulo no infinito:\n\n$$\\frac{mv_\\infty^2}2=\\frac{mv_P^2}2-\\frac{GMm}{r_{min}}$$\n\nEliminando $v_P$:\n\n$$v_\\infty^2r_{min}^2+2GMr_{min}-b^2v_\\infty^2=0$$\n\nA raiz positiva é\n\n$$\\boxed{r_{min}=\\sqrt{b^2+\\left(\\frac{GM}{v_\\infty^2}\\right)^2}-\\frac{GM}{v_\\infty^2}}$$\n\n**b)** A trajetória limite tangencia a superfície. Substituindo $r_{min}=R$ na equação anterior:\n\n$$v_\\infty^2R^2+2GMR-b_{max}^2v_\\infty^2=0$$\n\n$$\\boxed{b_{max}=R\\sqrt{1+\\frac{2GM}{Rv_\\infty^2}}}$$\n\nOs asteroides com $b\\le b_{max}$ atingem a superfície. Como $b_{max}>R$, a gravidade permite impactos de corpos cujas retas de aproximação passariam fora do planeta."
+ },
+ {
+  "id": "pensi26-c8-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Termodinâmica|Primeira Lei",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": null,
+  "st": "Um dispositivo consiste em um cilindro horizontal rígido, de paredes adiabáticas e de comprimento interno $2L$, com seção transversal uniforme de área $S$. Um pistão adiabático, que desliza sem atrito, divide o cilindro em duas câmaras: $A$, à esquerda, e $B$, à direita.\n\nInicialmente, o pistão encontra-se no centro do cilindro. As câmaras contêm quantidades iguais do mesmo gás ideal monoatômico, ambas à pressão $p_0$ e à temperatura $T_0$.\n\nUma resistência instalada na câmara $A$ fornece energia lentamente, de modo que o processo possa ser considerado quase estático. O aquecimento é interrompido quando o pistão se desloca uma distância $x$ em direção à câmara $B$, com $0<x<L$.\n\na) Determine a pressão dos gases e as temperaturas $T_A$ e $T_B$ no instante em que o aquecimento é interrompido.\n\nb) Determine a energia elétrica fornecida pela resistência, em função de $p_0$, $S$, $L$ e $x$.",
+  "gab": "a) $p=p_0\\left(\\dfrac L{L-x}\\right)^{5/3}$, $T_A=T_0\\,\\dfrac{L+x}L\\left(\\dfrac L{L-x}\\right)^{5/3}$ e $T_B=T_0\\left(\\dfrac L{L-x}\\right)^{2/3}$; b) $E=3p_0SL\\left[\\left(\\dfrac L{L-x}\\right)^{5/3}-1\\right]$",
+  "res": "**a)** O processo é quase estático e o pistão não tem atrito, então os dois gases têm sempre a mesma pressão $p$. Os volumes finais são\n\n$$V_A=S(L+x),\\qquad V_B=S(L-x)$$\n\n**Gás $B$.** Ele sofre compressão adiabática reversível, com $\\gamma=\\dfrac53$:\n\n$$p\\left[S(L-x)\\right]^{5/3}=p_0(SL)^{5/3}\\quad\\Rightarrow\\quad\\boxed{p=p_0\\left(\\frac L{L-x}\\right)^{5/3}}$$\n\nPela equação de estado:\n\n$$\\frac{T_B}{T_0}=\\frac{pS(L-x)}{p_0SL}\\quad\\Rightarrow\\quad\\boxed{T_B=T_0\\left(\\frac L{L-x}\\right)^{2/3}}$$\n\nO gás $B$ também aquece, embora não receba calor, por causa do trabalho de compressão.\n\n**Gás $A$:**\n\n$$\\frac{T_A}{T_0}=\\frac{pS(L+x)}{p_0SL}\\quad\\Rightarrow\\quad\\boxed{T_A=T_0\\,\\frac{L+x}L\\left(\\frac L{L-x}\\right)^{5/3}}$$\n\n**b)** Consideramos os dois gases como um único sistema. O cilindro é rígido, então não há trabalho sobre o exterior, e toda a energia elétrica aumenta a energia interna:\n\n$$U=\\frac32p(V_A+V_B)=\\frac32p\\cdot2SL=3pSL$$\n\n$$E=\\Delta U=3SL(p-p_0)$$\n\n$$\\boxed{E=3p_0SL\\left[\\left(\\frac L{L-x}\\right)^{5/3}-1\\right]}$$"
+ },
+ {
+  "id": "pensi26-c8-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Lentes|Associação de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um equipamento de inspeção observa pequenas marcas em uma peça por meio de duas lentes delgadas convergentes, $L_1$ e $L_2$, com $L_1$ à esquerda e $L_2$ à direita. As lentes são coaxiais, têm a mesma distância focal $f$ e estão separadas por $3f$. Um detector plano, perpendicular ao eixo óptico, pode ser deslocado ao longo desse eixo. Inicialmente, ele se encontra a $3f$ à direita de $L_2$.\n\nA marca é tratada como um objeto perpendicular ao eixo, situado à esquerda de $L_1$ a uma distância $u>f$. Considere a aproximação paraxial.\n\na) Ajusta-se a posição do objeto até obter uma imagem nítida no detector em sua posição inicial. Determine $u$ para essa situação.\n\nb) A partir da configuração do item (a), o objeto é deslocado de $f/2$ em direção a $L_1$, sem mover as lentes. Determine o deslocamento necessário do detector para recuperar a nitidez.",
+  "gab": "a) $u=3f$; b) $f$ para a direita",
+  "res": "Usamos $\\dfrac1f=\\dfrac1p+\\dfrac1{p'}$ em cada lente, com $p'>0$ para imagem real à direita.\n\n**a)** **Lente $L_2$.** A imagem final está a $p_2'=3f$:\n\n$$\\frac1f=\\frac1{p_2}+\\frac1{3f}\\quad\\Rightarrow\\quad p_2=\\frac{3f}2$$\n\n**Lente $L_1$.** A imagem dela está a $p_1'=3f-\\dfrac{3f}2=\\dfrac{3f}2$:\n\n$$\\frac1f=\\frac1u+\\frac2{3f}\\quad\\Rightarrow\\quad\\boxed{u=3f}$$\n\nOs aumentos são $m_1=-\\dfrac12$ e $m_2=-2$, e o total é $+1$: a imagem final é direita e do mesmo tamanho que o objeto.\n\n**b)** A nova distância do objeto é $u=3f-\\dfrac f2=\\dfrac{5f}2$.\n\n**Lente $L_1$:**\n\n$$p_1'=\\frac{fu}{u-f}=\\frac{5f}3\\quad\\Rightarrow\\quad p_2=3f-\\frac{5f}3=\\frac{4f}3$$\n\n**Lente $L_2$:**\n\n$$p_2'=\\frac{fp_2}{p_2-f}=4f$$\n\nO detector passa de $3f$ para $4f$ de $L_2$:\n\n$$\\boxed{\\text{deslocamento de }f\\text{ para a direita}}$$\n\nO aumento total passa a ser $\\left(-\\dfrac23\\right)(-3)=+2$: a imagem continua direita, com o dobro da altura do objeto."
+ },
+ {
+  "id": "pensi26-c8-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Ondas 2|Polarização"
+  ],
+  "fig": null,
+  "st": "Em uma linha de produção, um dispositivo verifica a instalação de um filtro giratório por meio de um feixe de luz. Um LED fornece um feixe colimado e não polarizado, de intensidade $I_0$, que atravessa três polarizadores ideais antes de atingir um detector. O detector é acionado quando a intensidade que chega a ele é maior ou igual a $I_0/32$.\n\nOs polarizadores fixos $P_1$ e $P_3$ possuem eixos de transmissão, respectivamente, vertical e horizontal. O polarizador $P_2$ está inicialmente com seu eixo de transmissão vertical e gira com velocidade angular constante $\\omega=\\pi/3\\ \\mathrm{rad/s}$. Denote por $\\theta$ o ângulo girado a partir dessa posição inicial.\n\na) Determine os intervalos de valores de $\\theta$, ao longo de uma volta completa, para os quais o detector é acionado.\n\nb) Determine o tempo total durante o qual o detector permanece acionado nos primeiros 10 minutos de funcionamento.",
+  "gab": "a) $[15^\\circ,\\ 75^\\circ]$, $[105^\\circ,\\ 165^\\circ]$, $[195^\\circ,\\ 255^\\circ]$ e $[285^\\circ,\\ 345^\\circ]$; b) $400\\ \\mathrm s$ (6 min 40 s)",
+  "res": "**a)** Depois de $P_1$, a luz está polarizada na vertical, com intensidade $\\dfrac{I_0}2$. Aplicando a lei de Malus em $P_2$ (ângulo $\\theta$) e em $P_3$ (ângulo $90^\\circ-\\theta$):\n\n$$I=\\frac{I_0}2\\cos^2\\theta\\,\\mathrm{sen}^2\\theta=\\frac{I_0}8\\,\\mathrm{sen}^2(2\\theta)$$\n\nO detector é acionado quando\n\n$$I\\ge\\frac{I_0}{32}\\quad\\Rightarrow\\quad\\mathrm{sen}^2(2\\theta)\\ge\\frac14$$\n\n$$\\frac\\pi{12}+n\\frac\\pi2\\le\\theta\\le\\frac{5\\pi}{12}+n\\frac\\pi2$$\n\nEm uma volta completa, $n=0,\\ 1,\\ 2,\\ 3$:\n\n$$\\boxed{[15^\\circ,\\ 75^\\circ],\\quad[105^\\circ,\\ 165^\\circ],\\quad[195^\\circ,\\ 255^\\circ],\\quad[285^\\circ,\\ 345^\\circ]}$$\n\n**b)** Em cada volta, o detector fica acionado em quatro intervalos de $\\dfrac\\pi3$. A velocidade angular é constante, então a fração do tempo é\n\n$$\\frac{4\\cdot\\frac\\pi3}{2\\pi}=\\frac23$$\n\nO período é $T=\\dfrac{2\\pi}\\omega=6\\ \\mathrm s$, e 10 minutos correspondem a exatamente 100 voltas:\n\n$$\\boxed{t=\\frac23\\cdot600=400\\ \\mathrm s=6\\ \\mathrm{min}\\ 40\\ \\mathrm s}$$"
+ },
+ {
+  "id": "pensi26-c8-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Tipos de Equilíbrio"
+  ],
+  "fig": null,
+  "st": "Um posicionador eletrostático experimental contém duas cargas puntiformes positivas, ambas de valor $Q=3\\sqrt2\\,q$, fixas nos pontos $(-a,\\ 0)$ e $(a,\\ 0)$ de um plano horizontal. Uma terceira carga, de valor $-q$, está fixa na origem $O$, sendo $q>0$.\n\nUma pequena esfera de carga positiva $q$ pode deslizar sem atrito ao longo de um trilho retilíneo isolante situado no semieixo $y>0$. A esfera está ligada a $O$ por uma mola ideal de constante elástica $K$ e comprimento natural considerado nulo. Assim, a força elástica ao longo do trilho é $F_{el}=-Ky$.\n\nConsidere a esfera puntiforme e despreze efeitos de polarização dos componentes do dispositivo. Denote por $k_e$ a constante eletrostática.\n\na) Determine a constante elástica $K$ necessária para que a esfera esteja em equilíbrio na posição $y=a$.\n\nb) Classifique a estabilidade desse equilíbrio em relação a pequenos deslocamentos ao longo do trilho.",
+  "gab": "a) $K=\\dfrac{2k_eq^2}{a^3}$; b) equilíbrio estável",
+  "res": "**a)** As componentes transversais das forças das duas cargas $Q$ se cancelam. As componentes ao longo do trilho se somam e apontam para $+y$:\n\n$$F_Q=2\\cdot\\frac{k_eQq}{a^2+y^2}\\cdot\\frac y{\\sqrt{a^2+y^2}}=\\frac{2k_eQqy}{(a^2+y^2)^{3/2}}$$\n\nA carga $-q$ em $O$ e a mola puxam a esfera para a origem. A força resultante é\n\n$$F_y=\\frac{2k_eQqy}{(a^2+y^2)^{3/2}}-\\frac{k_eq^2}{y^2}-Ky$$\n\nEm $y=a$, com $Q=3\\sqrt2\\,q$, impondo $F_y=0$:\n\n$$\\frac{3k_eq^2}{a^2}-\\frac{k_eq^2}{a^2}-Ka=0\\quad\\Rightarrow\\quad\\boxed{K=\\frac{2k_eq^2}{a^3}}$$\n\n**b)** Examinamos como a força resultante varia perto do equilíbrio:\n\n$$\\frac{dF_y}{dy}=\\frac{2k_eQq(a^2-2y^2)}{(a^2+y^2)^{5/2}}+\\frac{2k_eq^2}{y^3}-K$$\n\nEm $y=a$:\n\n$$\\frac{dF_y}{dy}=-\\frac{3k_eq^2}{2a^3}+\\frac{2k_eq^2}{a^3}-\\frac{2k_eq^2}{a^3}=-\\frac{3k_eq^2}{2a^3}<0$$\n\nUm pequeno deslocamento para $+y$ produz uma força para $-y$, e vice-versa. A força é restauradora:\n\n$$\\boxed{\\text{o equilíbrio é estável}}$$"
+ },
+ {
+  "id": "pensi26-c8-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Eletromagnetismo 2|Fem Induzida",
+   "Eletromagnetismo 2|Bobina"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c8-d09.png",
+  "st": "Para medir a largura $D$ da região útil de um eletroímã, um laboratório utiliza uma bobina-sonda encapsulada, formada por $N=50$ espiras quadradas de mesmo lado $a$. A bobina está fixada a um carrinho que se desloca com velocidade constante $v$ sobre um trilho horizontal. Uma das diagonais da bobina é paralela à direção do movimento.\n\nO campo magnético é perpendicular ao plano da bobina e tem intensidade uniforme $B=0{,}20\\ \\mathrm T$ dentro de uma faixa delimitada por duas fronteiras perpendiculares ao trilho. Fora dessa faixa, o campo é nulo. A largura $D$ é maior que a diagonal da bobina.\n\nO lado $a$ e a velocidade $v$ não são conhecidos. Um osciloscópio de alta impedância registra a força eletromotriz durante a passagem, conforme a figura. A corrente na bobina é desprezível. Considere desprezíveis os efeitos de borda do campo e o espaçamento entre as espiras.\n\n{{fig}}\n\nDetermine a largura $D$ da região magnética a partir dos dados do registro.",
+  "gab": "$D=8{,}0\\ \\mathrm{cm}$",
+  "res": "**Lado da espira.** Durante o primeiro pulso, o fluxo em cada espira varia de zero até $Ba^2$. A área do pulso triangular é a variação do fluxo concatenado pelas $N$ espiras:\n\n$$NBa^2=\\frac{\\varepsilon_{max}\\Delta t}2\\quad\\Rightarrow\\quad a^2=\\frac{0{,}20\\cdot20\\cdot10^{-3}}{2\\cdot50\\cdot0{,}20}=2{,}0\\cdot10^{-4}\\ \\mathrm{m^2}$$\n\n**Velocidade.** Do início ao fim da entrada, a bobina avança uma distância igual à sua diagonal, $a\\sqrt2$:\n\n$$v=\\frac{a\\sqrt2}{\\Delta t}=\\frac{\\sqrt{2\\cdot2{,}0\\cdot10^{-4}}}{20\\cdot10^{-3}}=1{,}0\\ \\mathrm{m/s}$$\n\n**Largura da região.** O primeiro pulso começa quando o vértice dianteiro cruza a primeira fronteira. O segundo começa, $80\\ \\mathrm{ms}$ depois, quando o mesmo vértice cruza a segunda:\n\n$$D=v\\cdot80\\cdot10^{-3}\\quad\\Rightarrow\\quad\\boxed{D=0{,}080\\ \\mathrm m=8{,}0\\ \\mathrm{cm}}$$"
+ },
+ {
+  "id": "pensi26-c8-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 8",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo",
+   "Relatividade Restrita|Relatividade da Simultaneidade",
+   "Relatividade Restrita|Equações de Lorentz"
+  ],
+  "fig": null,
+  "st": "Uma cápsula experimental atravessa uma estação de controle com velocidade constante $v=3c/5$, seguindo uma trajetória retilínea. A estação está em repouso em um referencial inercial $S$. No instante em que a cápsula passa pela estação, os relógios de ambas são ajustados para zero.\n\nApós transcorrer um intervalo $\\tau$ no relógio de bordo, a cápsula emite um pulso luminoso. Para testar seu sistema de sincronização, a estação também emite um pulso, previamente programado para ocorrer simultaneamente à emissão da cápsula no referencial $S$.\n\nConsidere o referencial inercial $S'$ da cápsula, com seu eixo espacial orientado no sentido do movimento. Despreze efeitos gravitacionais.\n\na) Determine a distância entre a cápsula e a estação no momento da emissão feita pela cápsula, medida no referencial $S$.\n\nb) Determine o intervalo temporal entre as duas emissões no referencial $S'$, indicando qual delas ocorre primeiro.",
+  "gab": "a) $d=\\dfrac{3c\\tau}4$; b) $\\Delta t'=\\dfrac{9\\tau}{16}$, com a emissão da cápsula ocorrendo primeiro",
+  "res": "**a)** As duas leituras do relógio de bordo ocorrem no mesmo local no referencial da cápsula, então $\\tau$ é um intervalo de tempo próprio. No referencial da estação:\n\n$$\\gamma=\\frac1{\\sqrt{1-v^2/c^2}}=\\frac54\\quad\\Rightarrow\\quad\\Delta t=\\gamma\\tau=\\frac{5\\tau}4$$\n\n$$d=v\\Delta t=\\frac{3c}5\\cdot\\frac{5\\tau}4\\quad\\Rightarrow\\quad\\boxed{d=\\frac{3c\\tau}4}$$\n\n**b)** Tomamos as diferenças na ordem estação menos cápsula. No referencial $S$, as emissões são simultâneas e a estação está atrás da cápsula:\n\n$$\\Delta t=0,\\qquad\\Delta x=-d$$\n\nPela transformação de Lorentz:\n\n$$\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)=\\frac{\\gamma vd}{c^2}=\\frac54\\cdot\\frac{3}{5c}\\cdot\\frac{3c\\tau}4$$\n\n$$\\boxed{\\Delta t'=\\frac{9\\tau}{16}}$$\n\nComo $\\Delta t'>0$, no referencial da cápsula **a emissão da própria cápsula ocorre primeiro**, e a estação emite seu pulso $\\dfrac{9\\tau}{16}$ depois."
+ }
+]
