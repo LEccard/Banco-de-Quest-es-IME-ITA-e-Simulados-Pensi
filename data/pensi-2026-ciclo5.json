@@ -1,5 +1,313 @@
 [
  {
+  "id": "pensi26-c5-f13",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 13,
+  "ass": [
+   "Dinâmica Retilínea|Resistência do Ar"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f13.png",
+  "st": "A força da resistência do ar, também denominada como arrasto, é uma força dissipativa causada principalmente pelas colisões com as partículas de ar. Esta força pode ser descrita pela expressão: $F=\\dfrac12\\rho c_dAv^2$, onde $\\rho$ é a densidade do ar, $A$ é a área transversal da superfície de contato, $v$, a velocidade e $c_d$ é uma constante dependente do formato do objeto e das condições do escoamento. Suponha que seja amarrada uma corda de densidade uniforme a um helicóptero, e que este realize um movimento uniforme para a direita. Qual será o formato desenvolvido pela corda durante o movimento? Despreze o efeito do vento gerado pelas pás do helicóptero.\n\n{{fig}}",
+  "alts": [
+   "desenho (A) da figura",
+   "desenho (B) da figura",
+   "desenho (C) da figura",
+   "desenho (D) da figura",
+   "desenho (E) da figura"
+  ],
+  "g": 1,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c5-f13-r1.png"
+  ],
+  "res": "Em regime permanente, a corda está em repouso em relação ao helicóptero e se move com velocidade constante. A força resultante sobre qualquer pedaço dela é nula.\n\n**Forças sobre um pedaço de comprimento $L$, a partir da ponta livre:**\n\n- peso $\\mu Lg$, proporcional ao comprimento;\n- arrasto $F$, também proporcional ao comprimento, pois o diâmetro da corda é uniforme e $c_d$, $v$ e $\\rho$ são constantes;\n- trações nas extremidades do pedaço.\n\n{{figr}}\n\n**Direção da corda.** Como $F$ e $\\mu Lg$ são ambos proporcionais a $L$, a razão $\\dfrac{F}{\\mu Lg}$ é a mesma em toda a corda. A tração equilibra a resultante dessas duas forças e tem, portanto, a mesma direção em todos os pontos:\n\n$$\\mathrm{tg}\\,\\theta=\\frac{F}{\\mu Lg}=\\text{constante}$$\n\nA corda forma uma linha reta inclinada para trás. **Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c5-f14",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 14,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Atrito"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f14.png",
+  "st": "Uma pequena esfera de massa $m$ é abandonada do topo de uma rampa rugosa, fixa no solo, que possui coeficiente de atrito cinético $\\mu$ com a esfera.\n\n{{fig}}\n\nNo mesmo instante em que a esfera inicia seu movimento, um canhão, situado a uma distância horizontal $D$ do ponto mais baixo da rampa, e a uma altura $h$ relativa ao solo, dispara obliquamente um projétil com velocidade $v$, inclinada de $\\theta$ com a horizontal. Sabendo que o projétil atingiu a esfera no exato instante em que esta entra em contato com o solo, assinale a alternativa que corresponde à magnitude da velocidade $v$.",
+  "alts": [
+   "$v=\\dfrac12\\sqrt{\\dfrac{\\mu g}L}\\cdot\\sqrt{D^2+\\left(\\dfrac{2L}{1-\\mu}+h\\right)^2}$",
+   "$v=\\sqrt{\\dfrac{g(1+\\mu)}L}\\cdot\\sqrt{(L+D)^2+\\left(\\dfrac{2L}{1-\\mu}-h\\right)^2}$",
+   "$v=\\dfrac12\\sqrt{\\dfrac{g(1-\\mu)}L}\\cdot\\sqrt{D^2+\\left(\\dfrac{2L}{1-\\mu}-h\\right)^2}$",
+   "$v=\\dfrac12\\sqrt{\\dfrac gL}\\cdot\\sqrt{(L+D)^2+\\left(\\dfrac{2L}{1+\\mu}-h\\right)^2}$",
+   "$v=\\sqrt{\\dfrac{g(1+\\mu)}L}\\cdot\\sqrt{D^2+\\left(\\dfrac{2L}{1+\\mu}+h\\right)^2}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Descida da esfera.** A aceleração ao longo da rampa é\n\n$$a=g\\,\\mathrm{sen}\\,45^\\circ-\\mu g\\cos45^\\circ=\\frac g{\\sqrt2}(1-\\mu)$$\n\nA esfera parte do repouso e percorre $L\\sqrt2$:\n\n$$L\\sqrt2=\\frac{at^2}2\\quad\\Rightarrow\\quad t=2\\sqrt{\\frac{L}{g(1-\\mu)}}$$\n\n**Movimento do projétil.** Com a origem no ponto mais baixo da rampa:\n\n$$x=-D+v\\cos\\theta\\,t,\\qquad y=h+v\\,\\mathrm{sen}\\,\\theta\\,t-\\frac{gt^2}2$$\n\nNo encontro, $x=0$ e $y=0$:\n\n$$v\\cos\\theta\\,t=D,\\qquad v\\,\\mathrm{sen}\\,\\theta\\,t=\\frac{gt^2}2-h$$\n\nSomando os quadrados:\n\n$$v=\\frac1t\\sqrt{D^2+\\left(\\frac{gt^2}2-h\\right)^2}$$\n\n**Substituindo $t$.** Como $\\dfrac{gt^2}2=\\dfrac{2L}{1-\\mu}$:\n\n$$\\boxed{v=\\frac12\\sqrt{\\frac{g(1-\\mu)}L}\\cdot\\sqrt{D^2+\\left(\\frac{2L}{1-\\mu}-h\\right)^2}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c5-f15",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 15,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Estática dos sólidos|Centro de Massa"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f15.png",
+  "st": "Um gaveteiro cúbico de lado $L$ e massa $M$ tem 3 gavetas de comprimento $L$ também, e cada uma possui massa $m$ uniformemente distribuída. O gaveteiro está apoiado no chão em seus dois pés, que ficam nas extremidades laterais do mesmo, e está com suas gavetas semi-abertas. Determine a soma das aberturas das gavetas $(a+b+c)$, sabendo que na situação da figura o gaveteiro está na iminência de tombamento, com $a>\\dfrac L2$, $b>\\dfrac L2$ e $c<\\dfrac L2$.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{L(2M+3m)}{2m}$",
+   "$\\dfrac{L(M+3m)}{2m}$",
+   "$\\dfrac{L(M+m)}{2m}$",
+   "$\\dfrac{L(M-3m)}{2m}$",
+   "$\\dfrac{L(2M-3m)}m$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "Na iminência de tombamento, o gaveteiro gira em torno do pé direito e a normal no pé esquerdo é nula. Tomamos os momentos em relação ao pé direito.\n\n**Corpo do gaveteiro.** O centro de massa está a $\\dfrac L2$ à esquerda do pivô, com momento restaurador\n\n$$\\tau_M=\\frac{MgL}2$$\n\n**Gavetas.** Uma gaveta aberta de $x$ tem o centro de massa a $x-\\dfrac L2$ à direita do pivô. Para $a$ e $b$ essa distância é positiva e a gaveta ajuda a tombar. Para $c$ ela é negativa e a gaveta ajuda a restaurar.\n\n**Equilíbrio:**\n\n$$mg\\left(a-\\frac L2\\right)+mg\\left(b-\\frac L2\\right)+mg\\left(c-\\frac L2\\right)=\\frac{MgL}2$$\n\n$$m(a+b+c)=\\frac{ML}2+\\frac{3mL}2$$\n\n$$\\boxed{a+b+c=\\frac{L(M+3m)}{2m}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c5-f16",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 16,
+  "ass": [
+   "MHS|Fração de MHS",
+   "MHS|Massa Mola"
+  ],
+  "fig": null,
+  "st": "Uma partícula de massa $m$ é presa a uma mola ideal de constante elástica $k$, de ordem de grandeza aproximadamente igual à da massa $m$, em um plano horizontal. O outro extremo da mola é preso em uma parede. No tempo $t=0$, a partícula começa a se movimentar horizontalmente a partir de sua posição de equilíbrio no sentido de distender a mola, com velocidade inicial $v_0$. Quando a velocidade da partícula se torna $0{,}5v_0$, ela colide elasticamente com uma parede rígida. Sabendo que não existe outro obstáculo para alterar o movimento da partícula, e que a interação entre a partícula e a parede rígida durante o choque ocorre por um tempo muito pequeno, considere as seguintes afirmativas sobre o corpo após o início do movimento:\n\n(I) A maior aceleração sofrida pela partícula ocorre no ponto de compressão máxima da mola.\n\n(II) O tempo até a partícula passar novamente pela posição de equilíbrio é $t=\\pi\\sqrt{\\dfrac mk}$.\n\n(III) O tempo que a partícula leva até chegar na compressão máxima é $t=\\dfrac{7\\pi}6\\sqrt{\\dfrac mk}$.\n\n(IV) O tempo que a partícula leva até passar pelo ponto de equilíbrio pela segunda vez é $t=\\dfrac{5\\pi}3\\sqrt{\\dfrac mk}$.\n\nEstão corretas:",
+  "alts": [
+   "I, III e IV.",
+   "III e IV.",
+   "I, II e IV.",
+   "Todas as afirmativas.",
+   "Nenhuma afirmativa."
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Posição da parede.** Pela conservação da energia:\n\n$$\\frac{kA^2}2=\\frac{kx^2}2+\\frac{m(v_0/2)^2}2=\\frac{kx^2}2+\\frac{kA^2}8\\quad\\Rightarrow\\quad x=\\frac{A\\sqrt3}2$$\n\n**Analogia com o MCU.** O movimento equivale a um MCU em que o arco além da parede é pulado. Do equilíbrio até a parede, o ângulo percorrido é $\\alpha$, com\n\n$$\\mathrm{sen}\\,\\alpha=\\frac{\\sqrt3}2\\quad\\Rightarrow\\quad\\alpha=60^\\circ$$\n\nA volta da parede até o equilíbrio percorre outros $60^\\circ$, pois o choque elástico apenas inverte a velocidade. O tempo é $\\Delta t=\\dfrac{\\Delta\\varphi}{\\omega}=\\Delta\\varphi\\sqrt{\\dfrac mk}$.\n\n**(I) Incorreta.** No choque com a parede, a velocidade varia de $v_0$ em um tempo quase nulo. A aceleração média $\\dfrac{v_0}{t_{choque}}$ é muito maior que a da compressão máxima, $v_0\\sqrt{k/m}$, já que $k$ e $m$ têm a mesma ordem de grandeza.\n\n**(II) Incorreta.** Até voltar ao equilíbrio, o ângulo é $120^\\circ$:\n\n$$\\Delta t=\\frac{2\\pi}3\\sqrt{\\frac mk}$$\n\n**(III) Correta.** Até a compressão máxima, o ângulo é $120^\\circ+90^\\circ=210^\\circ$:\n\n$$\\Delta t=\\frac{7\\pi}6\\sqrt{\\frac mk}$$\n\n**(IV) Correta.** Até a segunda passagem pelo equilíbrio, o ângulo é $120^\\circ+180^\\circ=300^\\circ$:\n\n$$\\Delta t=\\frac{5\\pi}3\\sqrt{\\frac mk}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c5-f17",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 17,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f17.png",
+  "st": "Seis partículas idênticas carregadas negativamente, com módulo de carga $q$, de massas $m$, orbitam circularmente em torno de uma esfera de carga positiva $Q$, com módulo $Q=5q$. A cada instante, a posição relativa entre as partículas forma um hexágono regular de lado $a$. Sendo $k$ a constante eletrostática da região, e sabendo que não há atuação da gravidade, calcule a velocidade angular da órbita das partículas.\n\n{{fig}}",
+  "alts": [
+   "$\\omega=\\sqrt{\\dfrac{kq^2}{ma^3}\\left(\\dfrac{15}2-\\dfrac2{\\sqrt3}\\right)}$",
+   "$\\omega=\\sqrt{\\dfrac{kq^2}{ma^3}\\left(\\dfrac{15}4-\\dfrac1{\\sqrt3}\\right)}$",
+   "$\\omega=\\sqrt{\\dfrac{kq^2}{ma^3}\\left(\\dfrac{15}4+\\dfrac2{\\sqrt3}\\right)}$",
+   "$\\omega=\\sqrt{\\dfrac{kq^2}{ma^3}\\left(\\dfrac{15}4-\\dfrac2{\\sqrt3}\\right)}$",
+   "$\\omega=\\sqrt{\\dfrac{kq^2}{ma^3}\\left(\\dfrac54+\\dfrac1{\\sqrt3}\\right)}$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "Em um hexágono regular de lado $a$, a distância de cada vértice ao centro também é $a$. Analisamos as forças radiais sobre uma das partículas; as componentes tangenciais se cancelam por simetria.\n\n**Atração da carga central**, para dentro:\n\n$$F_Q=\\frac{kQq}{a^2}=\\frac{5kq^2}{a^2}$$\n\n**Repulsão das duas vizinhas**, à distância $a$:\n\n$$2\\cdot\\frac{kq^2}{a^2}\\cos60^\\circ=\\frac{kq^2}{a^2}$$\n\n**Repulsão das duas seguintes**, à distância $a\\sqrt3$:\n\n$$2\\cdot\\frac{kq^2}{3a^2}\\cos30^\\circ=\\frac1{\\sqrt3}\\cdot\\frac{kq^2}{a^2}$$\n\n**Repulsão da oposta**, à distância $2a$:\n\n$$\\frac{kq^2}{4a^2}$$\n\n**Resultante centrípeta:**\n\n$$m\\omega^2a=\\frac{kq^2}{a^2}\\left(5-1-\\frac1{\\sqrt3}-\\frac14\\right)=\\frac{kq^2}{a^2}\\left(\\frac{15}4-\\frac1{\\sqrt3}\\right)$$\n\n$$\\boxed{\\omega=\\sqrt{\\frac{kq^2}{ma^3}\\left(\\frac{15}4-\\frac1{\\sqrt3}\\right)}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c5-f18",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 18,
+  "ass": [
+   "Máquinas Térmicas|Refrigerador",
+   "Termodinâmica|Transformações no PxV",
+   "Termodinâmica|Primeira Lei"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f18.png",
+  "st": "Um engenheiro mecânico do ITA, com o objetivo de desenvolver um produto competitivo para o mercado, desenvolveu um ciclo termodinâmico para um refrigerador, utilizando como fluido de trabalho gás Amônia, conforme mostrado abaixo.\n\n{{fig}}\n\nAo apresentar seu produto em uma feira, o engenheiro deve anunciar corretamente qual valor para a eficiência de seu produto?",
+  "alts": [
+   "$\\dfrac{79}{19}$",
+   "$3$",
+   "$\\dfrac{71}{11}$",
+   "$\\dfrac{60}{11}$",
+   "$\\dfrac{90}{19}$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "O ciclo é de refrigerador, então é percorrido no sentido anti-horário: $A\\to E\\to D\\to C\\to B\\to A$. A amônia ($\\mathrm{NH_3}$) é um gás poliatômico, com $C_V=3R$, logo $\\Delta U=3\\,\\Delta(pV)$.\n\n**Calor em cada trecho**, com $Q=\\Delta U+W$:\n\n| Trecho | $W$ | $\\Delta U$ | $Q$ |\n|---|---|---|---|\n| $A\\to E$ | $3PV$ | $9PV$ | $12PV$ |\n| $E\\to D$ | $0$ | $48PV$ | $48PV$ |\n| $D\\to C$ | $-10PV$ | $-30PV$ | $-40PV$ |\n| $C\\to B$ | $-4PV$ | $-21PV$ | $-25PV$ |\n| $B\\to A$ | $0$ | $-6PV$ | $-6PV$ |\n\n**Trabalho recebido no ciclo:**\n\n$$|W|=|3-10-4|\\,PV=11PV$$\n\n**Calor retirado da fonte fria** (trechos com $Q>0$):\n\n$$Q_f=12PV+48PV=60PV$$\n\n**Eficiência do refrigerador:**\n\n$$e=\\frac{Q_f}{|W|}\\quad\\Rightarrow\\quad\\boxed{e=\\frac{60}{11}}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c5-f19",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 19,
+  "ass": [
+   "Lentes|Associação de Lentes",
+   "Lentes|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um telescópio astronômico é composto por duas lentes convergentes delgadas. Ao retirar a lente ocular, e colocando um objeto real a $4{,}0\\ \\mathrm{cm}$ desta lente, percebe-se que é formada uma imagem direita a $20\\ \\mathrm{cm}$ da mesma. Sabendo que o telescópio produz um aumento angular igual a 5, qual o comprimento mínimo do telescópio?",
+  "alts": [
+   "$20\\ \\mathrm{cm}$",
+   "$5\\ \\mathrm{cm}$",
+   "$25\\ \\mathrm{cm}$",
+   "$15\\ \\mathrm{cm}$",
+   "$30\\ \\mathrm{cm}$"
+  ],
+  "g": 4,
+  "gab": null,
+  "res": "**Distância focal da ocular.** A imagem é direita, e a lente é convergente com objeto real. Logo a imagem é virtual, com $p'=-20\\ \\mathrm{cm}$ e $p=4\\ \\mathrm{cm}$:\n\n$$\\frac1{f_{oc}}=\\frac14-\\frac1{20}=\\frac15\\quad\\Rightarrow\\quad f_{oc}=5\\ \\mathrm{cm}$$\n\n**Distância focal da objetiva.** Com a imagem final no infinito, o aumento angular é\n\n$$G=\\frac{f_{ob}}{f_{oc}}=5\\quad\\Rightarrow\\quad f_{ob}=25\\ \\mathrm{cm}$$\n\n**Comprimento do telescópio.** A objetiva forma a imagem do astro em seu foco imagem, que deve coincidir com o foco objeto da ocular:\n\n$$L=f_{ob}+f_{oc}\\quad\\Rightarrow\\quad\\boxed{L=30\\ \\mathrm{cm}}$$\n\n**Alternativa E.**"
+ },
+ {
+  "id": "pensi26-c5-f20",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 20,
+  "ass": [
+   "Hidrostática|Stevin",
+   "Hidrostática|Tubo em U"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f20.png",
+  "st": "Observe o esquema de vasos comunicantes a seguir, fora de escala, em repouso, onde têm-se água (densidade $\\rho_1=1\\ \\mathrm{g/cm^3}$), óleo (densidade $\\rho_2=0{,}8\\ \\mathrm{g/cm^3}$) e uma câmara de gás fechada. Considere que todo o aparato se encontra em uma região de pressão atmosférica igual a $10^5\\ \\mathrm{Pa}$.\n\n{{fig}}\n\nInicialmente, a altura $h_0$ do desenho vale $0{,}25\\ \\mathrm m$, e o gás está a uma pressão de $103\\cdot10^3\\ \\mathrm{Pa}$. Neste instante, calcule a diferença de altura $d$ esquematizada na figura.",
+  "alts": [
+   "$0{,}1\\ \\mathrm m$",
+   "$0{,}15\\ \\mathrm m$",
+   "$0{,}2\\ \\mathrm m$",
+   "$0{,}25\\ \\mathrm m$",
+   "$0{,}3\\ \\mathrm m$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "A interface entre a água e o óleo está a uma profundidade $h_0+d$ abaixo da superfície livre da água, e a uma profundidade $d$ abaixo da superfície do óleo em contato com o gás. Calculamos a pressão na interface pelos dois lados.\n\n**Pelo lado da água:**\n\n$$P=P_{atm}+\\rho_1g(h_0+d)$$\n\n**Pelo lado do óleo:**\n\n$$P=P_{gás}+\\rho_2gd$$\n\n**Igualando:**\n\n$$10^5+1000\\cdot10\\,(0{,}25+d)=103\\cdot10^3+800\\cdot10\\,d$$\n\n$$2000d=500\\quad\\Rightarrow\\quad\\boxed{d=0{,}25\\ \\mathrm m}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c5-f21",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 21,
+  "ass": [
+   "Capacitores|Carga e Descarga de Capacitores",
+   "Capacitores|Energia Armazenada",
+   "Capacitores|Carga Armazenada"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f21.png",
+  "st": "No circuito ideal da figura 1, inicialmente aberto, o capacitor de capacitância $C_X=C$ encontra-se carregado e armazena uma energia potencial elétrica $E$. O capacitor de capacitância $C_Y=2C_X$ está inicialmente descarregado. O circuito é então fechado, e é imediatamente colocado um equipamento no capacitor $C_Y$ que mede sua carga em função do tempo, de forma que após um tempo muito longo, ele gera o gráfico representado pela figura 2. Sendo assim, encontre o valor de $x$ do gráfico.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac{\\sqrt{2CE}}3$",
+   "$\\dfrac{\\sqrt{CE}}2$",
+   "$\\dfrac{\\sqrt{8CE}}3$",
+   "$\\dfrac{\\sqrt{3CE}}2$",
+   "$\\dfrac{\\sqrt{CE}}3$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Carga inicial de $C_X$:**\n\n$$E=\\frac{Q_0^2}{2C}\\quad\\Rightarrow\\quad Q_0=\\sqrt{2CE}$$\n\n**Regime permanente.** Depois de muito tempo, a corrente é nula e não há queda de tensão em $R$. Os dois capacitores ficam com a mesma tensão:\n\n$$\\frac{Q_X}C=\\frac{Q_Y}{2C}\\quad\\Rightarrow\\quad Q_X=\\frac{Q_Y}2$$\n\n**Conservação da carga:**\n\n$$\\frac{Q_Y}2+Q_Y=Q_0\\quad\\Rightarrow\\quad Q_Y=\\frac23\\sqrt{2CE}$$\n\n$$\\boxed{x=\\frac{\\sqrt{8CE}}3}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c5-f22",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 22,
+  "ass": [
+   "Ondas 2|Percurso óptico diferente"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f22.png",
+  "st": "Uma fonte luminosa $A$ emite uma luz com comprimento de onda $\\lambda$, no vácuo, na direção de um anteparo localizado em $C$. Em frente ao espelho localizado em $B$, encontra-se a película $P_1$ com índice de refração $n_1$ e espessura $d_1$, e em frente ao espelho localizado em $D$, encontra-se a película $P_2$ com índice de refração $n_2$ e espessura $d_2$.\n\n{{fig}}\n\nObservações:\n\n- os espelhos equidistam do centro do anteparo $C$;\n- após ser emitido do ponto $A$, parte do feixe de luz reflete em direção a $B$ e parte refrata em direção a $D$;\n- após refletir em $B$, o feixe refrata diretamente em direção a $E$;\n- após refletir em $D$, o feixe volta a refletir totalmente em $C$ em direção a $E$.\n\nAssinale a opção que indica um valor para o índice de refração $n_2$ em que ocorre interferência totalmente destrutiva para um observador localizado em $E$.",
+  "alts": [
+   "$n_2=1+\\dfrac{(n_1-1)d_1+\\lambda/4}{d_2}$",
+   "$n_2=1+\\dfrac{(n_1-1)d_1+\\lambda/2}{d_2}$",
+   "$n_2=1+\\dfrac{(n_1-1)d_1+\\lambda}{d_2}$",
+   "$n_2=\\dfrac{n_1d_1+\\lambda/2}{d_2}$",
+   "$n_2=\\dfrac{n_1d_1+\\lambda}{d_2}$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "Os espelhos são equidistantes de $C$, então a diferença de caminho óptico vem apenas das películas. Cada feixe atravessa sua película duas vezes, na ida e na volta.\n\n**Acréscimo de caminho óptico em relação ao vácuo:**\n\n$$\\Delta S_1=2(n_1-1)d_1,\\qquad\\Delta S_2=2(n_2-1)d_2$$\n\n**Interferência destrutiva.** A diferença deve ser um múltiplo ímpar de meio comprimento de onda:\n\n$$2(n_2-1)d_2-2(n_1-1)d_1=\\frac{k\\lambda}2,\\qquad k=1,\\ 3,\\ 5,\\ \\ldots$$\n\n$$n_2=1+\\frac{(n_1-1)d_1+k\\lambda/4}{d_2}$$\n\nPara $k=1$:\n\n$$\\boxed{n_2=1+\\frac{(n_1-1)d_1+\\lambda/4}{d_2}}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c5-f23",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 23,
+  "ass": [
+   "Eletromagnetismo 1|Raio e Período",
+   "Eletromagnetismo 1|Força Magnética",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c5-f23.png",
+  "st": "Uma partícula de massa $m=2\\ \\mathrm g$ e carga $q=2\\ \\mathrm{mC}$ positiva é lançada, no instante $t=0$, a partir da origem de um sistema de coordenadas com velocidade $v_0=20\\ \\mathrm{m/s}$ e ângulo $\\alpha=37^\\circ$ com a horizontal, conforme a figura. No instante $t_1=0{,}9\\ \\mathrm s$, a partícula é submetida a um campo magnético de intensidade $B=\\pi\\ \\mathrm T$, na direção vertical. Considerando $g=10\\ \\mathrm{m/s^2}$ a aceleração da gravidade local, determine as coordenadas $(x;\\ z)$ do ponto em que a partícula encontra o solo $(y=0)$, no SI. Caso necessário, adote $\\pi=3{,}14$.\n\n{{fig}}",
+  "alts": [
+   "$(x;\\ z)=(9{,}3\\ ;\\ -5{,}1)$",
+   "$(x;\\ z)=(14{,}4\\ ;\\ 0)$",
+   "$(x;\\ z)=(19{,}5\\ ;\\ 5{,}1)$",
+   "$(x;\\ z)=(14{,}4\\ ;\\ 10{,}2)$",
+   "$(x;\\ z)=(9{,}3\\ ;\\ 5{,}1)$"
+  ],
+  "g": 4,
+  "gab": null,
+  "res": "**Antes do campo** ($0\\le t\\le0{,}9\\ \\mathrm s$). As componentes iniciais são $v_x=20\\cdot0{,}8=16\\ \\mathrm{m/s}$ e $v_y=20\\cdot0{,}6=12\\ \\mathrm{m/s}$. Em $t_1=0{,}9\\ \\mathrm s$:\n\n$$x_1=16\\cdot0{,}9=14{,}4\\ \\mathrm m,\\qquad y_1=12\\cdot0{,}9-5\\cdot0{,}9^2=6{,}75\\ \\mathrm m$$\n\n$$v_y=12-10\\cdot0{,}9=3\\ \\mathrm{m/s}$$\n\n**Efeito do campo vertical.** A componente $v_y$ é paralela a $\\vec B$ e não sofre força magnética, então o movimento vertical continua sendo de queda livre. A componente horizontal descreve um MCU no plano $xz$:\n\n$$\\omega=\\frac{qB}m=\\pi\\ \\mathrm{rad/s},\\qquad R=\\frac{v_x}\\omega=\\frac{16}\\pi\\approx5{,}1\\ \\mathrm m$$\n\n**Tempo de queda depois de $t_1$:**\n\n$$6{,}75+3\\tau-5\\tau^2=0\\quad\\Rightarrow\\quad\\tau=1{,}5\\ \\mathrm s$$\n\n**Ângulo girado:** $\\omega\\tau=\\dfrac{3\\pi}2$, ou seja, três quartos de volta.\n\n**Posição final.** A força inicial é $\\vec F=q\\,\\vec v\\times\\vec B$. Como $\\hat x\\times\\hat y=\\hat z$, a partícula se desvia para $+z$:\n\n$$x=x_1+R\\,\\mathrm{sen}\\,\\omega\\tau=14{,}4-5{,}1=9{,}3\\ \\mathrm m$$\n\n$$z=R(1-\\cos\\omega\\tau)=5{,}1\\ \\mathrm m$$\n\n$$\\boxed{(x;\\ z)=(9{,}3\\ ;\\ 5{,}1)}$$\n\n**Alternativa E.**"
+ },
+ {
+  "id": "pensi26-c5-f24",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 5",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 24,
+  "ass": [
+   "Física Quântica|Gráfico i x V",
+   "Física Quântica|Efeito Fotoelétrico"
+  ],
+  "fig": [
+   "figuras/pensi-2026/pensi26-c5-f24.png",
+   "figuras/pensi-2026/pensi26-c5-f24-2.png"
+  ],
+  "st": "Em 1905, Einstein publicou seu artigo sobre o Efeito Fotoelétrico, revolucionando o conceito sobre luz e sua transferência de energia, através de pequenos pacotes de energia. Suponha que seja realizado um experimento de efeito fotoelétrico, onde é determinado para um primeiro caso a corrente elétrica em função da força eletromotriz associada às placas de metal.\n\n{{fig}}\n\nPara um 2º caso, o feixe incidente é substituído por um de maior intensidade luminosa, além de possuir fótons de maior frequência. Determine quais das figuras abaixo podem representar o novo gráfico $i\\times V$ da corrente elétrica em função da força eletromotriz associada:\n\n{{fig2}}",
+  "alts": [
+   "Somente III",
+   "Somente I e II",
+   "Somente II e III",
+   "Somente I e III",
+   "I, II e III"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "**Efeito da frequência.** Com fótons de maior frequência, a energia cinética máxima dos elétrons aumenta, e o potencial de corte cresce em módulo:\n\n$$eV_{corte}=hf-\\Phi$$\n\nNa Figura II, o potencial de corte não muda, então ela não é compatível com o 2º caso.\n\n**Efeito da intensidade.** A corrente de saturação depende do número de fótons que chegam por segundo, que é proporcional a $\\dfrac I{hf}$. Como $I$ e $f$ aumentam, há duas possibilidades:\n\n- se a intensidade cresce mais que a frequência, chegam mais fótons e a corrente máxima aumenta (Figura I);\n- se a frequência cresce mais que a intensidade, chegam menos fótons e a corrente máxima diminui (Figura III).\n\nPor exemplo, se a intensidade dobra e a energia de cada fóton triplica, o número de fótons cai para $\\dfrac23$ do inicial.\n\nAs figuras I e III são possíveis. **Alternativa D.**"
+ },
+ {
   "id": "pensi26-c5-d01",
   "prova": "Pensi",
   "ano": "2026",
@@ -47,8 +355,8 @@
   ],
   "fig": "figuras/pensi-2026/pensi26-c5-d03.png",
   "st": "Uma fonte pontual monocromática de luz encontra-se inicialmente na mediatriz formada pelo par de fendas dispostas em frente a um anteparo, as quais estão posicionadas a uma distância de $a = 2\\ \\mu\\mathrm{m}$ uma da outra.\n\n{{fig}}\n\nObservou-se que, após deslocar a fonte verticalmente, de modo que esta fique alinhada com uma das fendas, o máximo central foi deslocado em $4\\ \\mathrm{mm}$ no anteparo posicionado a uma distância $D = 10\\ \\mathrm{m}$. Para a situação proposta, determine:\n\na) A distância $L$ da fonte à fenda superior.\n\nb) O número de pontos escuros visualizados no anteparo, considerando que este possui um comprimento de $15\\ \\mathrm{m}$ centrado na mediatriz das fendas.",
-  "gab": "a) $L=2{,}5\\ \\mathrm{mm}$; b) $N=2\\left\\lfloor\\dfrac{1{,}2\\ \\mu\\mathrm m}{\\lambda}+\\dfrac12\\right\\rfloor$ (o enunciado não informa $\\lambda$)",
-  "res": "**a)** Com a fonte alinhada com a fenda superior, a luz que vai à fenda inferior percorre, antes das fendas, um caminho maior em\n\n$$\\delta=\\sqrt{L^2+a^2}-L\\approx\\frac{a^2}{2L}$$\n\nusando $(1+\\alpha)^n\\approx1+n\\alpha$ para $a\\ll L$. O máximo central é o ponto em que essa diferença é compensada depois das fendas. Ele se desloca de $y=4\\ \\mathrm{mm}$ para baixo, com\n\n$$\\delta=a\\,\\mathrm{sen}\\,\\theta\\approx\\frac{a\\,y}{D}=\\frac{2\\cdot10^{-6}\\cdot4\\cdot10^{-3}}{10}=8\\cdot10^{-10}\\ \\mathrm m$$\n\nIgualando:\n\n$$\\frac{a^2}{2L}=\\frac{ay}{D}\\quad\\Rightarrow\\quad L=\\frac{aD}{2y}=\\frac{2\\cdot10^{-6}\\cdot10}{2\\cdot4\\cdot10^{-3}}$$\n\n$$\\boxed{L=2{,}5\\cdot10^{-3}\\ \\mathrm m=2{,}5\\ \\mathrm{mm}}$$\n\nO resultado confirma que $a\\ll L$.\n\n**b)** As bordas do anteparo estão a $7{,}5\\ \\mathrm m$ da mediatriz, onde o ângulo não é pequeno:\n\n$$\\mathrm{sen}\\,\\theta_{max}=\\frac{7{,}5}{\\sqrt{7{,}5^2+10^2}}=0{,}6\\quad\\Rightarrow\\quad a\\,\\mathrm{sen}\\,\\theta_{max}=1{,}2\\ \\mu\\mathrm m$$\n\nO deslocamento $\\delta=0{,}0008\\ \\mu\\mathrm m$ é desprezível diante desse valor. Os pontos escuros satisfazem\n\n$$a\\,\\mathrm{sen}\\,\\theta=\\left(k+\\frac12\\right)\\lambda\\le1{,}2\\ \\mu\\mathrm m,\\qquad k=0,1,2,\\ldots$$\n\nde cada lado do centro. O número deles depende do comprimento de onda $\\lambda$, que o enunciado não informa. Em função de $\\lambda$, sendo $\\lfloor\\ \\rfloor$ a parte inteira:\n\n$$\\boxed{N=2\\left\\lfloor\\frac{1{,}2\\ \\mu\\mathrm m}{\\lambda}+\\frac12\\right\\rfloor}$$\n\nPor exemplo, para $\\lambda=500\\ \\mathrm{nm}$, $N=2\\lfloor2{,}9\\rfloor=4$ pontos escuros."
+  "gab": "a) $L=2{,}5\\ \\mathrm{mm}$; b) número de inteiros $m$ com $-1199{,}2\\le\\left(m+\\dfrac12\\right)\\lambda\\le1200{,}8$, sendo $\\lambda$ em $\\mathrm{nm}$ (o enunciado não informa $\\lambda$)",
+  "res": "**a)** Com a fonte alinhada com a fenda superior, a luz que vai à fenda inferior percorre, antes das fendas, um caminho maior em\n\n$$\\Delta S_{in}=\\sqrt{L^2+a^2}-L\\approx\\frac{a^2}{2L}$$\n\nusando $\\sqrt{1+x}\\approx1+\\dfrac x2$, pois $a\\ll L$.\n\nDepois das fendas, para um ponto do anteparo a uma distância $y\\ll D$ do centro:\n\n$$\\Delta S_{out}=\\frac{ay}D$$\n\nO máximo central está onde a diferença de caminho total é nula, ou seja, onde $\\Delta S_{out}$ compensa $\\Delta S_{in}$:\n\n$$\\frac{a^2}{2L}=\\frac{ay}D\\quad\\Rightarrow\\quad L=\\frac{aD}{2y}=\\frac{2\\cdot10^{-6}\\cdot10}{2\\cdot4\\cdot10^{-3}}$$\n\n$$\\boxed{L=2{,}5\\cdot10^{-3}\\ \\mathrm m=2{,}5\\ \\mathrm{mm}}$$\n\n**b)** Os pontos escuros ocorrem quando a diferença de caminho total é\n\n$$\\Delta S=\\Delta S_{in}\\pm\\Delta S_{out}=\\left(m+\\frac12\\right)\\lambda,\\qquad m\\ \\text{inteiro}$$\n\n**Diferença na entrada:**\n\n$$\\Delta S_{in}=\\frac{a^2}{2L}=\\frac{4\\cdot10^{-12}}{5\\cdot10^{-3}}=0{,}8\\ \\mathrm{nm}$$\n\n**Diferença máxima na saída.** As bordas do anteparo estão a $7{,}5\\ \\mathrm m$ da mediatriz, onde o ângulo não é pequeno:\n\n$$\\mathrm{tg}\\,\\theta_{max}=\\frac{7{,}5}{10}=\\frac34\\quad\\Rightarrow\\quad\\mathrm{sen}\\,\\theta_{max}=0{,}6$$\n\n$$\\Delta S_{out,max}=a\\,\\mathrm{sen}\\,\\theta_{max}=2\\ \\mu\\mathrm m\\cdot0{,}6=1200\\ \\mathrm{nm}$$\n\nAo longo do anteparo, $\\Delta S$ varia de $0{,}8-1200=-1199{,}2\\ \\mathrm{nm}$ até $0{,}8+1200=1200{,}8\\ \\mathrm{nm}$.\n\nO enunciado não fornece $\\lambda$, então o número de pontos escuros fica em função dele. Ele é a quantidade de inteiros $m$ que satisfazem (com $\\lambda$ em $\\mathrm{nm}$)\n\n$$\\boxed{\\frac{-1199{,}2}\\lambda-\\frac12\\le m\\le\\frac{1200{,}8}\\lambda-\\frac12}$$\n\nPor exemplo, para $\\lambda=500\\ \\mathrm{nm}$, $m=-2,\\ -1,\\ 0,\\ 1$, ou seja, 4 pontos escuros."
  },
  {
   "id": "pensi26-c5-d04",
@@ -99,8 +407,8 @@
   ],
   "fig": "figuras/pensi-2026/pensi26-c5-d06.png",
   "st": "Um engenheiro do ITA, com o objetivo de gerar uma máquina para o aquecimento de água de massa $M$, produziu o esquema a seguir.\n\n{{fig}}\n\nA figura acima ilustra uma espira circular de raio $r$, massa $m$ e material de resistência desprezível submetida a um campo magnético uniforme $B$ em toda sua área. Um pedaço desta espira está submersa na água, o qual contém uma resistência $R$ constante com a temperatura. Em determinado momento é fornecida uma potência constante $P$ durante um tempo $t_1$ à espira, de modo que esta sofre dilatação térmica, ocasionando em uma corrente elétrica fluindo nela e no resistor, aquecendo a água. Em seguida, é desligada a fonte de calor, e retirada a espira da água, sendo esta resfriada até a temperatura original para, em seguida, repetir o ciclo. Considerando que o corpo da espira não troca calor com a água, e sendo o coeficiente de dilatação linear do material da espira igual a $\\alpha$, e seu calor específico $c$, determine:\n\na) O rendimento da máquina térmica.\n\nb) O aumento na temperatura da massa $M$ de água (calor específico $c_{água}$), após $n$ ciclos.",
-  "gab": "a) $\\eta=\\dfrac{4\\pi^2\\alpha^2B^2r^4P}{m^2c^2R}$; b) $\\Delta T=\\dfrac{4\\pi^2n\\,\\alpha^2B^2r^4P^2t_1}{m^2c^2R\\,M\\,c_{\\text{água}}}$",
-  "res": "Supõe-se que praticamente toda a potência $P$ aquece a espira (a energia elétrica gerada é pequena diante de $Pt_1$) e que a dilatação é pequena.\n\n**Fem induzida.** A temperatura da espira cresce à taxa\n\n$$P=mc\\,\\frac{\\Delta T_e}{\\Delta t}\\quad\\Rightarrow\\quad\\frac{\\Delta T_e}{\\Delta t}=\\frac{P}{mc}$$\n\nO coeficiente de dilatação superficial é $2\\alpha$, então a área $\\pi r^2$ cresce à taxa\n\n$$\\frac{\\Delta S}{\\Delta t}=\\pi r^2\\cdot2\\alpha\\cdot\\frac{P}{mc}$$\n\ne a fem é constante durante o aquecimento:\n\n$$\\varepsilon=B\\,\\frac{\\Delta S}{\\Delta t}=\\frac{2\\pi\\alpha Br^2P}{mc}$$\n\n**a)** Em cada ciclo, a energia útil é a dissipada no resistor durante $t_1$, e a energia fornecida é $Pt_1$. No resfriamento a espira está fora da água, e a energia dissipada não é aproveitada.\n\n$$E_R=\\frac{\\varepsilon^2}{R}\\,t_1=\\frac{4\\pi^2\\alpha^2B^2r^4P^2}{m^2c^2R}\\,t_1$$\n\n$$\\eta=\\frac{E_R}{Pt_1}\\quad\\Rightarrow\\quad\\boxed{\\eta=\\frac{4\\pi^2\\alpha^2B^2r^4P}{m^2c^2R}}$$\n\n**b)** Após $n$ ciclos, a água recebeu $nE_R$:\n\n$$nE_R=M\\,c_{\\text{água}}\\,\\Delta T\\quad\\Rightarrow\\quad\\boxed{\\Delta T=\\frac{4\\pi^2n\\,\\alpha^2B^2r^4P^2\\,t_1}{m^2c^2R\\,M\\,c_{\\text{água}}}}$$"
+  "gab": "a) $\\eta=\\dfrac{\\left(\\sqrt{m^2c^2+4\\gamma P}-mc\\right)^2}{4\\gamma P}$; b) $\\Delta T=\\dfrac{nPt_1}{Mc_{água}}\\,\\eta$, com $\\gamma=\\dfrac{4\\pi^2r^4\\alpha^2B^2}R$",
+  "res": "**Fem induzida.** A área da espira aumenta com a dilatação. Como o coeficiente superficial é $\\beta=2\\alpha$:\n\n$$\\Delta A=\\pi r^2\\cdot2\\alpha\\,\\Delta T\\quad\\Rightarrow\\quad\\varepsilon=\\frac{d\\Phi}{dt}=2\\pi\\alpha r^2B\\,\\frac{dT}{dt}$$\n\n**Potência dissipada no resistor**, que aquece a água:\n\n$$P_u=\\frac{\\varepsilon^2}R=\\gamma\\left(\\frac{dT}{dt}\\right)^2,\\qquad\\gamma=\\frac{4\\pi^2r^4\\alpha^2B^2}R$$\n\n**Balanço de energia.** Parte da potência $P$ aquece a espira e parte é dissipada no resistor:\n\n$$P=mc\\,\\frac{dT}{dt}+\\gamma\\left(\\frac{dT}{dt}\\right)^2$$\n\nÉ uma equação do segundo grau em $\\dfrac{dT}{dt}$. A temperatura aumenta, então usamos a raiz positiva:\n\n$$\\frac{dT}{dt}=\\frac{-mc+\\sqrt{m^2c^2+4\\gamma P}}{2\\gamma}$$\n\n**a)** No resfriamento, a espira está fora da água e não há energia aproveitada. O rendimento é a razão entre a potência útil e a fornecida durante $t_1$:\n\n$$\\eta=\\frac{P_u}P=\\frac\\gamma P\\left(\\frac{\\sqrt{m^2c^2+4\\gamma P}-mc}{2\\gamma}\\right)^2=\\frac{\\left(\\sqrt{m^2c^2+4\\gamma P}-mc\\right)^2}{4\\gamma P}$$\n\nSubstituindo $\\gamma$:\n\n$$\\boxed{\\eta=\\frac{\\left(\\sqrt{m^2c^2+\\dfrac{16\\pi^2r^4\\alpha^2B^2P}R}-mc\\right)^2}{\\dfrac{16\\pi^2r^4\\alpha^2B^2P}R}}$$\n\n**b)** Em cada ciclo, a energia fornecida é $Pt_1$ e a aproveitada é $\\eta Pt_1$. Após $n$ ciclos:\n\n$$Mc_{água}\\,\\Delta T=nPt_1\\eta\\quad\\Rightarrow\\quad\\boxed{\\Delta T=\\frac{nPt_1}{Mc_{água}}\\,\\eta}$$\n\ncom $\\eta$ obtido no item a."
  },
  {
   "id": "pensi26-c5-d07",

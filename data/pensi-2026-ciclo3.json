@@ -1,0 +1,510 @@
+[
+ {
+  "id": "pensi26-c3-f01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Gravitação Universal|Primeira Lei de Kepler",
+   "Gravitação Universal|Energia Mecânica",
+   "Potencial elétrico|Potencial e Equipotenciais"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f01.png",
+  "st": "Ao estudar o movimento de uma partícula de massa $m$ e carga negativa $-q$ que orbita um núcleo fixo de carga positiva $+Q$ no vácuo, podemos analisar a trajetória da partícula através do princípio da conservação da energia. Para simplificar a visualização desse movimento, utiliza-se o conceito de Energia Potencial Efetiva ($U_{efetivo}$). Dessa forma, a energia mecânica total ($E_{mec}$) do sistema pode ser escrita como:\n\n$$E_{mec}=\\frac{mv_r^2}{2}+U_{efetivo}(r)\\quad\\text{aonde}\\quad U_{efetivo}(r)=\\frac{L^2}{2mr^2}-\\frac{kQq}{r}$$\n\nCom $L$ sendo o momento angular da partícula em relação ao núcleo fixo.\n\nO gráfico abaixo mostra como a energia potencial efetiva varia em função da distância $r$ entre a partícula e o núcleo. As linhas horizontais numeradas (1, 2, 3 e 4) representam possíveis valores constantes para a energia mecânica total do sistema.\n\n{{fig}}\n\nConsidere que o sistema em questão possui uma energia mecânica negativa, correspondendo exatamente à linha horizontal 2 do gráfico. Com base nessas informações a trajetória descrita por essa carga no espaço será uma:",
+  "alts": [
+   "Circunferência.",
+   "Elipse.",
+   "Hipérbole.",
+   "Parábola.",
+   "Espiral."
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Energia cinética radial.** Isolando o termo da velocidade radial:\n\n$$\\frac{mv_r^2}{2}=E_{mec}-U_{efetivo}(r)\\geq0$$\n\nA partícula só pode estar em regiões onde $E_2\\geq U_{efetivo}$.\n\n**Pontos de retorno.** No nível 2, a linha horizontal corta a curva em exatamente dois pontos, nos quais $E_2=U_{efetivo}$ e $v_r=0$:\n\n- $r_{min}$: a distância mínima de aproximação;\n- $r_{max}$: a distância máxima de afastamento.\n\n**Estado ligado.** Como $E_2<0$, a partícula não tem energia para chegar ao infinito, onde o potencial tende a zero. Ela oscila entre os raios mínimo e máximo.\n\n**Conclusão.** Para forças centrais proporcionais ao inverso do quadrado da distância, como a de Coulomb, as órbitas fechadas em que o raio varia entre dois extremos são **elipses**.\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c3-f02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Potencial elétrico|Potencial e Equipotenciais",
+   "Eletrização, Força e Campo elétrico|Placa Infinita",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": null,
+  "st": "Uma placa plana infinita com densidade superficial de carga $+\\sigma$ está fixa no plano $yz$ em $x=0$ e uma carga $+Q$ está fixa em $(L, 0, 0)$. Sobre o eixo $x$, em um ponto muito próximo à placa, uma carga puntiforme $+q$ é solta do repouso. Inicialmente a carga $+q$ acelera se aproximando de $+Q$ e, em $x=x_1$ sua aceleração se anula, e em $x=x_2$ sua velocidade volta a se anular. Assinale a alternativa com a relação entre $x_1$, $x_2$ e $L$",
+  "alts": [
+   "$\\left(\\dfrac{x_2}{L}\\right)^2=1-\\dfrac{x_1}{L}$",
+   "$\\dfrac{x_2}{L}=1-\\sqrt{\\dfrac{x_1}{L}}$",
+   "$\\dfrac{x_2}{L}=1-\\left(1-\\dfrac{x_1}{L}\\right)^2$",
+   "$x_1+x_2=L$",
+   "$\\dfrac{x_2}{L}=\\left(\\dfrac{x_1}{L}\\right)^2$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Forças sobre $+q$.** A placa gera um campo uniforme de módulo $\\dfrac{\\sigma}{2\\varepsilon_0}$, que empurra $+q$ para a direita. A carga $+Q$ a repele para a esquerda com força $\\dfrac{kQq}{(L-x)^2}$.\n\n**Aceleração nula em $x_1$.**\n\n$$\\frac{q\\sigma}{2\\varepsilon_0}=\\frac{kQq}{(L-x_1)^2}\\quad\\Rightarrow\\quad\\frac{\\sigma}{2\\varepsilon_0}=\\frac{kQ}{(L-x_1)^2}\\qquad(\\text{i})$$\n\n**Conservação da energia.** Tomando o potencial da placa como nulo em $x=0$, a energia potencial de $+q$ é\n\n$$U(x)=-\\frac{q\\sigma}{2\\varepsilon_0}x+\\frac{kQq}{L-x}$$\n\nA velocidade é nula em $x\\approx0$ e em $x=x_2$, logo $U(x_2)=U(0)$:\n\n$$-\\frac{\\sigma}{2\\varepsilon_0}x_2+\\frac{kQ}{L-x_2}=\\frac{kQ}{L}$$\n\nSubstituindo (i) e cancelando $kQ$:\n\n$$\\frac{1}{L-x_2}-\\frac1L=\\frac{x_2}{(L-x_1)^2}\\quad\\Rightarrow\\quad\\frac{x_2}{L(L-x_2)}=\\frac{x_2}{(L-x_1)^2}$$\n\nComo $x_2\\neq0$:\n\n$$L(L-x_2)=(L-x_1)^2$$\n\nDividindo por $L^2$:\n\n$$\\boxed{\\frac{x_2}{L}=1-\\left(1-\\frac{x_1}{L}\\right)^2}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c3-f03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Retilínea|Plano Inclinado"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f03.png",
+  "st": "Um bloco, de massa $10\\ \\mathrm{kg}$, que possui uma depressão semicircular, é inicialmente mantido fixo em uma superfície inclinada de um ângulo $\\alpha=37^\\circ$. Dentro da concavidade hemisférica do bloco, existe uma bolinha de massa desprezível, que inicialmente também é mantida fixa na posição mais baixa da concavidade. Em um certo instante, uma força $F=20\\ \\mathrm N$ começa a ser aplicada no bloco na direção da superfície, ao mesmo tempo em que tanto a bolinha quanto o bloco são liberados para se movimentar. Esse instante pode ser visto na Figura 1. Dessa forma, assinale a alternativa que indica o valor do ângulo $\\theta$ representado na Figura 2, sabendo que no instante desta figura a velocidade da bolinha em relação ao bloco é máxima.\n\n{{fig}}",
+  "alts": [
+   "$\\theta=\\arctan(4)$",
+   "$\\theta=\\arctan(1/4)$",
+   "$\\theta=\\arctan(2)$",
+   "$\\theta=\\arctan(1/2)$",
+   "$\\theta=\\arctan(3)$"
+  ],
+  "g": 1,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-f03-r1.png"
+  ],
+  "res": "A massa da bolinha é desprezível, então a força de contato entre ela e o bloco não altera a aceleração do bloco. Ao longo do plano:\n\n$$F_{res}=Mg\\,\\mathrm{sen}\\,37^\\circ+F=100\\cdot\\frac35+20=80\\ \\mathrm N\\quad\\Rightarrow\\quad a=\\frac{80}{10}=8\\ \\mathrm{m/s^2}$$\n\nA velocidade da bolinha em relação ao bloco é máxima na posição de equilíbrio relativo, em que ela tem a mesma aceleração do bloco ao longo do plano. As forças sobre a bolinha são a normal e o peso:\n\n{{figr}}\n\nPerpendicularmente ao plano há equilíbrio:\n\n$$N\\cos\\theta=mg\\cos37^\\circ=8m$$\n\nParalelamente ao plano:\n\n$$N\\,\\mathrm{sen}\\,\\theta+mg\\,\\mathrm{sen}\\,37^\\circ=ma$$\n\nA mesma equação aparece no referencial do bloco, somando à bolinha a força de inércia $F_i=-ma$. Da primeira, $N=\\dfrac{8m}{\\cos\\theta}$. Substituindo:\n\n$$8m\\tan\\theta+6m=8m\\quad\\Rightarrow\\quad\\tan\\theta=\\frac14$$\n\n$$\\boxed{\\theta=\\arctan\\left(\\frac14\\right)}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c3-f04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "MHS|MHS Genérico",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f04.png",
+  "st": "Na base de um plano inclinado de ângulo de $30^\\circ$ encontra-se uma carga elétrica positiva, fixa, de módulo $10\\ \\mathrm{\\mu C}$. Ao longo de um plano inclinado sem atrito é posicionada uma carga elétrica $+16\\ \\mathrm{\\mu C}$, de massa $1{,}8\\ \\mathrm{kg}$, de modo que esta permaneça em equilíbrio.\n\n{{fig}}\n\nSuponha que em determinado momento seja realizado um pequeno impulso nesta carga, de modo que ela adquira uma pequena velocidade $v=0{,}1\\ \\mathrm{m/s}$ subindo o plano inclinado. Determine, a partir desse instante, a equação do movimento dessa partícula:",
+  "alts": [
+   "$0{,}4+0{,}02\\cdot\\mathrm{sen}(5t)$",
+   "$0{,}4+0{,}01\\cdot\\mathrm{sen}(10t)$",
+   "$0{,}4+0{,}04\\cdot\\mathrm{sen}(2{,}5t)$",
+   "$0{,}4+0{,}01\\cdot\\cos(10t)$",
+   "$0{,}4+0{,}025\\cdot\\cos(4t)$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "**Posição de equilíbrio.** Seja $x_0$ a distância entre as cargas ao longo do plano. A repulsão elétrica equilibra a componente do peso:\n\n$$\\frac{kq_1q_2}{x_0^2}=mg\\,\\mathrm{sen}\\,30^\\circ\\quad\\Rightarrow\\quad\\frac{1{,}44}{x_0^2}=9\\quad\\Rightarrow\\quad x_0=0{,}4\\ \\mathrm m$$\n\n**Constante do MHS.** Para um pequeno deslocamento $x\\ll x_0$, a força restauradora é\n\n$$F=mg\\,\\mathrm{sen}\\,30^\\circ-\\frac{kq_1q_2}{(x_0+x)^2}=mg\\,\\mathrm{sen}\\,30^\\circ-\\frac{kq_1q_2}{x_0^2}\\left(1+\\frac{x}{x_0}\\right)^{-2}$$\n\nPela aproximação de Bernoulli, $\\left(1+\\dfrac x{x_0}\\right)^{-2}\\approx1-\\dfrac{2x}{x_0}$. Usando a condição de equilíbrio:\n\n$$F=\\frac{2kq_1q_2}{x_0^3}\\,x\\quad\\Rightarrow\\quad K_{MHS}=\\frac{2kq_1q_2}{x_0^3}$$\n\nA frequência angular é\n\n$$\\omega=\\sqrt{\\frac{K_{MHS}}{m}}=\\sqrt{\\frac{2\\cdot9\\cdot10^9\\cdot16\\cdot10^{-6}\\cdot10\\cdot10^{-6}}{0{,}4^3\\cdot1{,}8}}=5\\ \\mathrm{rad/s}$$\n\n**Amplitude.** A velocidade de $0{,}1\\ \\mathrm{m/s}$ é a da posição de equilíbrio, ou seja, a velocidade máxima:\n\n$$v_{max}=\\omega A\\quad\\Rightarrow\\quad A=\\frac{0{,}1}{5}=0{,}02\\ \\mathrm m$$\n\nA carga parte da posição de equilíbrio subindo o plano, logo:\n\n$$\\boxed{x=0{,}4+0{,}02\\,\\mathrm{sen}(5t)}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c3-f05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f05.png",
+  "st": "O engenheiro do ITA Breno decide lançar uma bolinha de dentro de um espaço circular de raio $R$, como se fosse um globo da morte. Sabe-se que o engenheiro lança a bolinha com velocidade inicial $V_0=\\sqrt{\\dfrac{5gR}{2}}$, fazendo um ângulo $\\theta=45^\\circ$ com a horizontal, e, quando a lança, esta se encontra a uma altura inicial $R/4$ do solo. Sabendo que no instante inicial de lançamento o centro do círculo está na mesma vertical que a bolinha, e que no ambiente atua apenas o campo gravitacional terrestre, determine a que altura do solo a bolinha irá colidir pela primeira vez com a parede circular.\n\n{{fig}}",
+  "alts": [
+   "$\\dfrac R8$",
+   "$\\dfrac{\\sqrt5}{2}\\cdot R$",
+   "$\\dfrac{\\sqrt{10}}{2}\\cdot R$",
+   "$\\dfrac{\\sqrt{10}}{4}\\cdot R$",
+   "$\\dfrac{\\sqrt5}{4}\\cdot R$"
+  ],
+  "g": null,
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** a condição de colisão leva a uma equação do 4º grau que só pode ser resolvida numericamente, e o resultado não está nas alternativas.\n\nCom a origem no centro da circunferência:\n\n$$x(t)=V_0\\cos\\theta\\cdot t,\\qquad y(t)=-\\frac{3R}{4}+V_0\\,\\mathrm{sen}\\,\\theta\\cdot t-\\frac{gt^2}{2}$$\n\nUm ponto da circunferência tem coordenadas $(R\\cos\\alpha;\\ R\\,\\mathrm{sen}\\,\\alpha)$. Da primeira equação, $t=\\dfrac{R\\cos\\alpha}{V_0\\cos\\theta}$. Substituindo na segunda:\n\n$$-\\frac{3R}{4}+R\\cos\\alpha\\tan\\theta-\\frac{gR^2\\cos^2\\alpha}{2V_0^2\\cos^2\\theta}=R\\,\\mathrm{sen}\\,\\alpha$$\n\nCom $\\theta=45^\\circ$ e $V_0^2=\\dfrac{5gR}{2}$:\n\n$$\\cos\\alpha-\\frac{2\\cos^2\\alpha}{5}-\\frac34=\\mathrm{sen}\\,\\alpha$$\n\nElevando ao quadrado e fazendo $\\cos\\alpha=x$:\n\n$$1-x^2=\\left(x-\\frac{2x^2}{5}-\\frac34\\right)^2\\quad\\Rightarrow\\quad64x^4-320x^3+1040x^2-600x-175=0$$\n\nA solução numérica viável é $x\\approx0{,}988$, que dá $\\mathrm{sen}\\,\\alpha\\approx-0{,}15$. Voltando ao referencial do solo:\n\n$$\\boxed{H=R+R\\,\\mathrm{sen}\\,\\alpha\\approx0{,}85R}$$"
+ },
+ {
+  "id": "pensi26-c3-f06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Máquinas Térmicas|Motor",
+   "Termodinâmica|Transformações no PxV"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f06.png",
+  "st": "Um motor térmico opera segundo o ciclo termodinâmico $a\\to b\\to c\\to a$ representado no diagrama $p\\times T$ a seguir, utilizando certa quantidade de gás oxigênio como fluido de trabalho. Assinale a alternativa que expressa corretamente o rendimento ($\\eta$) dessa máquina:\n\n{{fig}}",
+  "alts": [
+   "$\\eta=\\dfrac{3\\ln3+3}{3\\ln3+5}$",
+   "$\\eta=\\dfrac{\\ln3-2}{3\\ln3+3}$",
+   "$\\eta=\\dfrac{3\\ln3-2}{3\\ln3+3}$",
+   "$\\eta=\\dfrac{3\\ln3-2}{3\\ln3+5}$",
+   "$\\eta=\\dfrac{\\ln3-3}{3\\ln3+5}$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "**Transformações.** Como $pV=nRT$, no diagrama $p\\times T$:\n\n- $a\\to b$ está sobre uma reta que passa pela origem ($p/T$ constante): isocórica;\n- $b\\to c$ é vertical: isotérmica;\n- $c\\to a$ é horizontal: isobárica.\n\n**Temperaturas.** Em $a\\to b$ a pressão triplica a volume constante. Sendo $T_a=T$:\n\n$$T_b=T_c=3T$$\n\nO oxigênio é diatômico: $C_V=\\dfrac52R$ e $C_P=\\dfrac72R$.\n\n**Trecho $a\\to b$:**\n\n$$W_{ab}=0,\\qquad Q_{ab}=n\\cdot\\frac52R\\,(3T-T)=5nRT$$\n\n**Trecho $b\\to c$:** a pressão cai de $3p$ para $p$, então $\\dfrac{V_c}{V_b}=3$:\n\n$$Q_{bc}=W_{bc}=n(3T)R\\ln\\frac{V_c}{V_b}=3nRT\\ln3$$\n\n**Trecho $c\\to a$:**\n\n$$W_{ca}=nR(T-3T)=-2nRT,\\qquad Q_{ca}=n\\cdot\\frac72R\\,(T-3T)=-7nRT$$\n\n**Rendimento.** O trabalho líquido e o calor absorvido são\n\n$$W=nRT(3\\ln3-2),\\qquad Q_{ent}=Q_{ab}+Q_{bc}=nRT(3\\ln3+5)$$\n\n$$\\boxed{\\eta=\\frac{W}{Q_{ent}}=\\frac{3\\ln3-2}{3\\ln3+5}}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c3-f07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um objeto pontual encontra-se localizado no ponto focal de um espelho côncavo de raio $4\\ \\mathrm m$. Caso o espelho seja deslocado paralelamente ao seu eixo óptico, qual é, aproximadamente, o menor deslocamento a ser realizado de modo que a imagem do objeto fique localizada na posição onde inicialmente se encontra o vértice do espelho?",
+  "alts": [
+   "$1{,}6\\ \\mathrm m$",
+   "$3{,}2\\ \\mathrm m$",
+   "$0{,}6\\ \\mathrm m$",
+   "$2{,}4\\ \\mathrm m$",
+   "$1{,}2\\ \\mathrm m$"
+  ],
+  "g": 4,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-f07-r1.png"
+  ],
+  "res": "Seja $x$ o deslocamento do espelho, positivo quando ele se afasta do objeto:\n\n{{figr}}\n\nO objeto estava no foco, então passa a estar a $p=f+x$ do espelho. A imagem deve se formar onde estava o vértice, logo $p'=x$. Com $f=\\dfrac R2=2\\ \\mathrm m$:\n\n$$\\frac12=\\frac1{2+x}+\\frac1x\\quad\\Rightarrow\\quad2x+x^2=4x+4$$\n\n$$x^2-2x-4=0\\quad\\Rightarrow\\quad x=1\\pm\\sqrt5$$\n\n$$x\\approx3{,}2\\ \\mathrm m\\quad\\text{ou}\\quad x\\approx-1{,}2\\ \\mathrm m$$\n\nO valor negativo é válido: o espelho se move em direção ao objeto, que fica entre o foco e o vértice, e a imagem é virtual, atrás do espelho. Esse é o menor deslocamento:\n\n$$\\boxed{|x|\\approx1{,}2\\ \\mathrm m}$$\n\n**Alternativa E.**"
+ },
+ {
+  "id": "pensi26-c3-f08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Máquinas Térmicas|Ciclo de Carnot",
+   "Eletrodinâmica e associação de resistores|Ponte de Wheatstone",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f08.png",
+  "st": "Uma máquina térmica de Carnot opera entre $27$ e $267\\ ^\\circ\\mathrm{C}$, rejeitando $450\\ \\mathrm W$ para a fonte fria. Este ciclo funciona como um gerador, criando uma fem $V$ que alimenta o circuito abaixo:\n\n{{fig}}\n\nSabendo que há uma perda de 30% de energia na conversão em energia elétrica, determine a corrente total presente no circuito.",
+  "alts": [
+   "$7\\ \\mathrm A$",
+   "$9\\ \\mathrm A$",
+   "$3\\ \\mathrm A$",
+   "$6\\ \\mathrm A$",
+   "$5\\ \\mathrm A$"
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "**Potência da máquina.** As temperaturas são $T_q=540\\ \\mathrm K$ e $T_f=300\\ \\mathrm K$. O rendimento de Carnot é\n\n$$\\eta=1-\\frac{300}{540}=\\frac49$$\n\nA fração rejeitada é $\\dfrac59$ do calor recebido:\n\n$$450=\\frac59\\,\\dot Q_q\\quad\\Rightarrow\\quad\\dot Q_q=810\\ \\mathrm W\\quad\\Rightarrow\\quad P_{mec}=\\frac49\\cdot810=360\\ \\mathrm W$$\n\nCom 30% de perda na conversão:\n\n$$P_{el}=0{,}7\\cdot360=252\\ \\mathrm W$$\n\n**Resistência equivalente.** O resistor de $10\\ \\Omega$ está em uma ponte de Wheatstone. Os ramos têm $8\\ \\Omega$ e $3+1=4\\ \\Omega$ em cima, e $6\\ \\Omega$ e $3\\ \\Omega$ embaixo. A ponte está equilibrada:\n\n$$8\\cdot3=6\\cdot4$$\n\nNão passa corrente pelo resistor de $10\\ \\Omega$. Ficam $8+4=12\\ \\Omega$ em paralelo com $6+3=9\\ \\Omega$, em série com $\\dfrac{13}{7}\\ \\Omega$:\n\n$$R_{eq}=\\frac{12\\cdot9}{12+9}+\\frac{13}{7}=\\frac{36}{7}+\\frac{13}{7}=7\\ \\Omega$$\n\n**Corrente total.**\n\n$$P_{el}=R_{eq}I^2\\quad\\Rightarrow\\quad252=7I^2\\quad\\Rightarrow\\quad\\boxed{I=6\\ \\mathrm A}$$\n\n**Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c3-f09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Dinâmica Retilínea|Força Elástica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f09.png",
+  "st": "A figura a seguir mostra dois êmbolos de área $100\\ \\mathrm{cm^2}$ e massa $20\\ \\mathrm{kg}$ restringindo, na vertical, $0{,}75$ mols de gás Hélio à temperatura de $27\\ ^\\circ\\mathrm{C}$.\n\n{{fig}}\n\nSob o êmbolo de baixo, uma mola de constante elástica $k=1000\\ \\mathrm{N/m}$ sustenta o sistema em equilíbrio. Em seguida, é colocado um bloco de massa $M=30\\ \\mathrm{kg}$ sobre o êmbolo de cima, o qual desloca-se lentamente até atingir uma nova posição de equilíbrio. Determine o deslocamento vertical do êmbolo de cima entre os dois estados de equilíbrio. Considere a pressão atmosférica $P_0=10^5\\ \\mathrm{Pa}$ e $R=8\\ \\mathrm{J/mol\\cdot K}$.",
+  "alts": [
+   "$30\\ \\mathrm{cm}$",
+   "$45\\ \\mathrm{cm}$",
+   "$60\\ \\mathrm{cm}$",
+   "$120\\ \\mathrm{cm}$",
+   "$570\\ \\mathrm{cm}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "**Estado inicial do gás.** Equilíbrio do êmbolo de cima, com $A=10^{-2}\\ \\mathrm{m^2}$ e $g=10\\ \\mathrm{m/s^2}$:\n\n$$P_1=P_0+\\frac{mg}{A}=10^5+\\frac{200}{10^{-2}}=1{,}2\\cdot10^5\\ \\mathrm{Pa}$$\n\n$$V_1=\\frac{nRT}{P_1}=\\frac{0{,}75\\cdot8\\cdot300}{1{,}2\\cdot10^5}=1{,}5\\cdot10^{-2}\\ \\mathrm{m^3}$$\n\n**Estado final do gás.** Com o bloco:\n\n$$P_2=P_0+\\frac{(m+M)g}{A}=10^5+\\frac{500}{10^{-2}}=1{,}5\\cdot10^5\\ \\mathrm{Pa}$$\n\nO deslocamento é lento, então consideramos a transformação isotérmica:\n\n$$V_2=\\frac{P_1V_1}{P_2}=1{,}2\\cdot10^{-2}\\ \\mathrm{m^3}$$\n\nA distância entre os êmbolos diminui\n\n$$\\frac{|\\Delta V|}{A}=\\frac{3\\cdot10^{-3}}{10^{-2}}=0{,}30\\ \\mathrm m$$\n\n**Êmbolo de baixo.** A mola sustenta o peso de todo o conjunto. Antes, $F_1=2mg=400\\ \\mathrm N$. Depois, $F_2=(2m+M)g=700\\ \\mathrm N$. A compressão adicional da mola é\n\n$$\\Delta x=\\frac{700-400}{1000}=0{,}30\\ \\mathrm m$$\n\n**Êmbolo de cima.** Ele desce o que o êmbolo de baixo desceu mais a redução da distância entre os dois:\n\n$$\\Delta h=0{,}30+0{,}30\\quad\\Rightarrow\\quad\\boxed{\\Delta h=60\\ \\mathrm{cm}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c3-f10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Cinemática vetorial|Lançamento Horizontal",
+   "Espelhos Planos e Esféricos|Sombra e Eclipses"
+  ],
+  "fig": null,
+  "st": "Do topo de um prédio de $70\\ \\mathrm m$ de altura, Eccard realiza um lançamento horizontal de uma fonte de luz puntiforme com velocidade inicial $v_1=10\\ \\mathrm{m/s}$. Simultaneamente, de uma janela localizada $15\\ \\mathrm m$ verticalmente abaixo do topo, Marins lança um objeto opaco também horizontalmente, na mesma direção e sentido, com uma velocidade $v_2=4\\ \\mathrm{m/s}$. A partir desse instante, a luz incide sobre o objeto, projetando uma sombra pontual que se move ao longo da parede do prédio. Considerando a aceleração da gravidade $g=10\\ \\mathrm{m/s^2}$ e desprezando a resistência do ar, determine a velocidade máxima da sombra na parede do prédio.",
+  "alts": [
+   "$30\\ \\mathrm{m/s}$",
+   "$25\\ \\mathrm{m/s}$",
+   "$33\\ \\mathrm{m/s}$",
+   "$22\\ \\mathrm{m/s}$",
+   "$10\\ \\mathrm{m/s}$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "Com a parede em $x=0$ e $y$ medido a partir do solo, as posições da fonte de luz e do objeto são\n\n$$(10t;\\ 70-5t^2)\\qquad\\text{e}\\qquad(4t;\\ 55-5t^2)$$\n\n**Posição da sombra.** A sombra $(0;\\ y_s)$ está na reta que passa pela fonte e pelo objeto. Igualando as inclinações:\n\n$$\\frac{(55-5t^2)-(70-5t^2)}{4t-10t}=\\frac{5}{2t}=\\frac{(55-5t^2)-y_s}{4t}$$\n\n$$55-5t^2-y_s=10\\quad\\Rightarrow\\quad y_s=45-5t^2$$\n\n**Velocidade da sombra.**\n\n$$v_s=\\left|\\frac{dy_s}{dt}\\right|=10t$$\n\nA velocidade cresce até a sombra atingir o solo:\n\n$$45-5t^2=0\\quad\\Rightarrow\\quad t=3\\ \\mathrm s$$\n\n$$\\boxed{v_{s,max}=10\\cdot3=30\\ \\mathrm{m/s}}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c3-f11",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Eletrodinâmica e associação de resistores|Associação de Resistores"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-f11.png",
+  "st": "Um engenheiro do ITA, dispondo apenas de resistores iguais com resistência $R$, e de uma bateria de potencial $V=32\\ \\mathrm V$, decidiu montar o seguinte circuito:\n\n{{fig}}\n\nO engenheiro desafia seu amigo André, do IME, a calcular a diferença de potencial $V_{BA}$ entre os pontos $B$ e $A$.\n\nSabendo que um engenheiro do IME não erra, assinale a alternativa que contém o valor de $V_{BA}$ encontrado por André.",
+  "alts": [
+   "$V_{BA}=1\\ \\mathrm V$",
+   "$V_{BA}=-1\\ \\mathrm V$",
+   "$V_{BA}=2\\ \\mathrm V$",
+   "$V_{BA}=-2\\ \\mathrm V$",
+   "$V_{BA}=0{,}5\\ \\mathrm V$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "**Ramos em paralelo.** Entre os trilhos verticais superiores há três ramos:\n\n- de cima: $R$ até $B$ e, depois, dois resistores em paralelo, $R+\\dfrac R2=\\dfrac{3R}{2}$;\n- do meio: $R$;\n- de baixo: $2R$, com o ponto $A$ no meio.\n\n$$\\frac1{R_p}=\\frac{2}{3R}+\\frac1R+\\frac1{2R}=\\frac{13}{6R}\\quad\\Rightarrow\\quad R_p=\\frac{6R}{13}$$\n\n**Corrente total.** Há ainda um resistor $R$ em cada trilho, em série com o conjunto:\n\n$$R_{eq}=2R+\\frac{6R}{13}=\\frac{32R}{13}\\quad\\Rightarrow\\quad I=\\frac{13V}{32R}$$\n\n**Tensão no bloco em paralelo.**\n\n$$U=IR_p=\\frac{13V}{32R}\\cdot\\frac{6R}{13}=\\frac{3V}{16}=6\\ \\mathrm V$$\n\n**Potenciais de $A$ e $B$.** Tomando o trilho direito superior como zero, o esquerdo está a $6\\ \\mathrm V$. O ponto $A$ está no meio do ramo de baixo:\n\n$$V_A=\\frac U2=3\\ \\mathrm V$$\n\nNo ramo de cima, $B$ está sobre a associação de resistência $\\dfrac R2$, de um total de $\\dfrac{3R}{2}$:\n\n$$V_B=U\\cdot\\frac{R/2}{3R/2}=\\frac U3=2\\ \\mathrm V$$\n\nPortanto:\n\n$$\\boxed{V_{BA}=V_B-V_A=-1\\ \\mathrm V}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c3-f12",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Lentes|Associação de Lentes"
+  ],
+  "fig": null,
+  "st": "Um objeto é posto à uma distância de $45\\ \\mathrm{cm}$ de uma lente convergente, de distância focal $f=30\\ \\mathrm{cm}$. Do lado oposto do objeto em relação à lente é posicionado um espelho plano, ortogonal ao eixo óptico da lente, a uma distância de $75\\ \\mathrm{cm}$ desta. Determine a distância entre a imagem gerada pela lente e o objeto. Considere o observador posicionado ao lado do objeto.",
+  "alts": [
+   "$60\\ \\mathrm{cm}$",
+   "$0$",
+   "$15\\ \\mathrm{cm}$",
+   "$135\\ \\mathrm{cm}$",
+   "$75\\ \\mathrm{cm}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "O observador está ao lado do objeto, então vê a luz que atravessa a lente, reflete no espelho e atravessa a lente de novo.\n\n**Primeira passagem pela lente.**\n\n$$\\frac1{30}=\\frac1{45}+\\frac1{p_1'}\\quad\\Rightarrow\\quad p_1'=90\\ \\mathrm{cm}$$\n\n**Reflexão no espelho.** O espelho está a $75\\ \\mathrm{cm}$ da lente, logo a imagem se formaria $15\\ \\mathrm{cm}$ atrás dele. Ela funciona como objeto virtual, e o espelho plano forma uma imagem real $15\\ \\mathrm{cm}$ à sua frente, a uma distância da lente de\n\n$$75-15=60\\ \\mathrm{cm}$$\n\n**Segunda passagem pela lente.** Essa imagem é um objeto real a $60\\ \\mathrm{cm}$ da lente:\n\n$$\\frac1{30}=\\frac1{60}+\\frac1{p_2'}\\quad\\Rightarrow\\quad p_2'=60\\ \\mathrm{cm}$$\n\nA imagem final se forma a $60\\ \\mathrm{cm}$ da lente, do lado do objeto, que está a $45\\ \\mathrm{cm}$ dela. A distância entre os dois é\n\n$$\\boxed{60-45=15\\ \\mathrm{cm}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c3-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|MCU e MCUV",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d01.png",
+  "st": "Em um sistema de coordenadas, em metros, onde o eixo $y$ representa a vertical (direção da gravidade), uma barra retilínea, de comprimento $30\\ \\mathrm m$ e de seção transversal circular de raio desprezível, se encontra fixa no plano $xy$, de forma que sua extensão faz um ângulo de $30^\\circ$ com a horizontal (eixo $x$), e sua extremidade inferior se encontra no ponto $(6, 5, 0)$.\n\nCentrado na origem, e com suas pás perpendiculares entre si contidas no plano $xz$, um ventilador está posicionado, inicialmente conforme apresenta a figura abaixo, representando a vista de cima do ventilador e suas pás:\n\n{{fig}}\n\nNo instante $t=0\\ \\mathrm s$ a barra é solta, e começa a cair em queda livre. Neste mesmo instante, o ventilador começa a girar com aceleração angular $\\alpha=2\\pi\\ \\mathrm{rad/s^2}$ no sentido horário da figura. Desta forma, determine:\n\na) Depois de quanto tempo a barra irá colidir com uma pá do ventilador?\n\nb) Qual a coordenada do ponto do espaço em que ocorre a colisão?\n\nConsidere que as pás do ventilador são compridas o suficiente para atingir a barra, e que a espessura das pás é desprezível, isto é, são tão finas quanto uma reta.",
+  "gab": "a) $t=\\dfrac{2}{\\sqrt3}\\ \\mathrm s\\approx1{,}15\\ \\mathrm s$; b) $\\left(6+\\dfrac{5\\sqrt3}{3};\\ 0;\\ 0\\right)\\ \\mathrm m$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d01-r1.png",
+   "figuras/pensi-2026/pensi26-c3-d01-r2.png"
+  ],
+  "res": "O ventilador está no plano $xz$, então a colisão só pode ocorrer em $y=0$. Como a barra está no plano $xy$, a colisão também ocorre em $z=0$, na parte positiva do eixo $x$:\n\n{{figr}}\n\n**a)** Duas condições são necessárias: a barra ter caído pelo menos $5\\ \\mathrm m$ e uma pá passar pelo eixo $x$. A barra chega ao plano do ventilador em\n\n$$5=\\frac{gt_q^2}{2}\\quad\\Rightarrow\\quad t_q=1\\ \\mathrm s$$\n\nA primeira pá passa pelo eixo $x$ depois de o ventilador girar $60^\\circ$, a segunda depois de $60^\\circ+90^\\circ$, e assim por diante. Com $\\theta=\\dfrac{\\alpha t^2}{2}=\\pi t^2$:\n\n$$\\frac\\pi3=\\pi t_1^2\\ \\Rightarrow\\ t_1=\\sqrt{\\frac13}\\ \\mathrm s$$\n\n$$\\frac\\pi3+\\frac\\pi2=\\pi t_2^2\\ \\Rightarrow\\ t_2=\\sqrt{\\frac56}\\ \\mathrm s$$\n\n$$\\frac\\pi3+\\pi=\\pi t_3^2\\ \\Rightarrow\\ t_3=\\sqrt{\\frac43}\\ \\mathrm s$$\n\nComo $t_1$ e $t_2$ são menores que $t_q$, as duas primeiras pás passam antes de a barra chegar. A terceira pá é a que colide:\n\n$$\\boxed{t=\\sqrt{\\frac43}\\ \\mathrm s=\\frac{2}{\\sqrt3}\\ \\mathrm s\\approx1{,}15\\ \\mathrm s}$$\n\n**b)** Falta a coordenada $x$. Seja $\\Delta y$ o quanto a barra caiu:\n\n{{figr2}}\n\n$$\\Delta y=\\frac{gt^2}{2}=5\\cdot\\frac43=\\frac{20}{3}\\ \\mathrm m$$\n\n$$x=6+\\frac{\\Delta y-5}{\\tan30^\\circ}=6+\\left(\\frac{20}{3}-5\\right)\\sqrt3=6+\\frac{5\\sqrt3}{3}$$\n\nO ponto de colisão é\n\n$$\\boxed{\\left(6+\\frac{5\\sqrt3}{3};\\ 0;\\ 0\\right)\\ \\mathrm m}$$"
+ },
+ {
+  "id": "pensi26-c3-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Dinâmica Retilínea|Vínculo Geométrico",
+   "Dinâmica Retilínea|Plano Inclinado",
+   "Dinâmica Retilínea|Polias"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d02.png",
+  "st": "O Engenheiro Mecânico Muniz dispõe de três blocos, $A$, $B$ e $C$, de massas $5\\ \\mathrm{kg}$, $1\\ \\mathrm{kg}$ e $10\\ \\mathrm{kg}$, respectivamente. Fixando uma polia ideal no bloco $C$, e conectando os blocos $A$ e $B$ por um fio ideal, ele consegue montar o seguinte sistema:\n\n{{fig}}\n\nSabendo que $\\theta=37^\\circ$, e que não existe atrito em nenhuma superfície, determine:\n\na) O valor em módulo da aceleração do bloco $C$, além de indicar sua direção e sentido.\n\nb) O valor em módulo da aceleração do bloco $A$, além de indicar sua direção e sentido.\n\nc) O valor em módulo da aceleração do bloco $B$, além de indicar sua direção e sentido.",
+  "gab": "a) $1\\ \\mathrm{m/s^2}$, horizontal para a direita; b) $\\sqrt{\\dfrac{53}{5}}\\approx3{,}3\\ \\mathrm{m/s^2}$, para a esquerda e para baixo, a $\\arctan\\left(\\dfrac{12}{11}\\right)$ abaixo da horizontal; c) $\\sqrt{17}\\approx4{,}1\\ \\mathrm{m/s^2}$, para a direita e para cima, a $\\arctan(4)$ acima da horizontal",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d02-r1.png",
+   "figuras/pensi-2026/pensi26-c3-d02-r2.png",
+   "figuras/pensi-2026/pensi26-c3-d02-r3.png"
+  ],
+  "res": "**Bloco $C$.** A polia faz parte dele, então as trações na polia entram no diagrama. A aceleração $a_c$ é horizontal, e supomos que seja para a direita:\n\n{{figr}}\n\n$$F_{c1}\\,\\mathrm{sen}\\,\\theta-F_{c2}-T\\cos\\theta=10a_c\\qquad(\\text{i})$$\n\nPara os outros blocos, usamos o referencial de $C$ e somamos a cada corpo a força de inércia, para a esquerda. Nesse referencial, $A$ desce o plano e $B$ sobe, ambos com aceleração $a$.\n\n**Bloco $A$:**\n\n{{figr2}}\n\n$$50\\,\\mathrm{sen}\\,\\theta+5a_c\\cos\\theta-T=5a\\qquad(\\text{ii})$$\n\n$$F_{c1}+5a_c\\,\\mathrm{sen}\\,\\theta=50\\cos\\theta\\qquad(\\text{iii})$$\n\n**Bloco $B$:**\n\n{{figr3}}\n\n$$T-10=a\\qquad(\\text{iv}),\\qquad F_{c2}=a_c\\qquad(\\text{v})$$\n\n**Sistema.** De (iii), (iv) e (v): $F_{c1}=40-3a_c$, $T=10+a$ e $F_{c2}=a_c$. Substituindo $T$ em (ii):\n\n$$30+4a_c-(10+a)=5a\\quad\\Rightarrow\\quad a=\\frac{10}{3}+\\frac{2a_c}{3}$$\n\nSubstituindo tudo em (i):\n\n$$(40-3a_c)\\cdot\\frac35-a_c-\\left(\\frac{40}{3}+\\frac{2a_c}{3}\\right)\\cdot\\frac45=10a_c\\quad\\Rightarrow\\quad a_c=1\\ \\mathrm{m/s^2},\\quad a=4\\ \\mathrm{m/s^2}$$\n\nAs duas são positivas, portanto os sentidos supostos estão corretos.\n\n**a)**\n\n$$\\boxed{a_C=1\\ \\mathrm{m/s^2},\\ \\text{horizontal, para a direita}}$$\n\n**b)** Em relação à Terra, $\\vec a_A=\\vec a_c+\\vec a$. O vetor $\\vec a$ aponta plano abaixo (para a esquerda) e $\\vec a_c$, para a direita. Pela lei dos cossenos:\n\n$$a_A^2=a_c^2+a^2-2a\\,a_c\\cos\\theta=1+16-2\\cdot4\\cdot\\frac45=\\frac{53}{5}$$\n\n$$\\boxed{a_A=\\sqrt{\\frac{53}{5}}\\approx3{,}3\\ \\mathrm{m/s^2}}$$\n\nAs componentes são $4\\cdot0{,}8-1=2{,}2\\ \\mathrm{m/s^2}$ para a esquerda e $4\\cdot0{,}6=2{,}4\\ \\mathrm{m/s^2}$ para baixo. A aceleração aponta para a esquerda e para baixo, formando $\\arctan\\left(\\dfrac{12}{11}\\right)\\approx47^\\circ$ com a horizontal.\n\n**c)** $\\vec a_B=\\vec a_c+\\vec a$, agora com $\\vec a$ vertical para cima, perpendicular a $\\vec a_c$:\n\n$$a_B^2=a^2+a_c^2=16+1\\quad\\Rightarrow\\quad\\boxed{a_B=\\sqrt{17}\\approx4{,}1\\ \\mathrm{m/s^2}}$$\n\nA aceleração aponta para a direita e para cima, formando $\\arctan(4)\\approx76^\\circ$ com a horizontal."
+ },
+ {
+  "id": "pensi26-c3-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Dinâmica Curvilínea|Globo da Morte",
+   "Trabalho Energia e Potência|Conservação de Energia",
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d03.png",
+  "st": "Um aluno do ITA, durante suas aulas de modelagem dinâmica, projetou uma pista de brinquedo que, após descer de uma rampa, um carrinho realiza um looping. Inicialmente, devido à ansiedade, o aluno fez o projeto sem realizar as medidas prévias, e percebeu que o carrinho, que possui massa $m=0{,}1\\ \\mathrm{kg}$ e carga $q=+16\\ \\mathrm{\\mu C}$, não conseguiu realizar o looping em uma circunferência de raio $R=4\\ \\mathrm m$, e perdeu contato com o loop no ponto mostrado na figura, em que $\\theta=60^\\circ$.\n\n{{fig}}\n\nCom preguiça de projetar uma nova pista, o aluno teve a seguinte ideia: Colocar uma carga elétrica positiva $Q$ no centro do looping a fim de auxiliar que o carrinho eletrizado não caia ao longo do movimento.\n\nObservação:\n\n- No alto da rampa, as cargas estão muito afastadas.\n- Constante eletrostática do meio: $K=9\\cdot10^9\\ \\mathrm{N\\,m^2/C^2}$\n\nA partir disso, responda as seguintes perguntas.\n\na) Calcule o valor da altura da rampa de lançamento $H$.\n\nb) Mostre que a ideia do aluno não irá funcionar.",
+  "gab": "a) $H=7\\ \\mathrm m$; b) $N(\\theta)=\\dfrac32-3\\cos\\theta-9\\cdot10^3Q$; no topo $N=-\\dfrac32-9\\cdot10^3Q<0$, logo o carrinho cai",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d03-r1.png",
+   "figuras/pensi-2026/pensi26-c3-d03-r2.png"
+  ],
+  "res": "**a)** O carrinho perde contato no ângulo $\\theta=60^\\circ$:\n\n{{figr}}\n\nPela conservação da energia:\n\n$$mgH=mgR(1+\\cos\\theta)+\\frac{mv^2}{2}\\quad\\Rightarrow\\quad mv^2=2mgH-2mgR(1+\\cos\\theta)$$\n\nNo ponto em que perde o contato, a normal é nula e só o peso faz o papel de força centrípeta:\n\n$$\\frac{mv^2}{R}=mg\\cos\\theta\\quad\\Rightarrow\\quad mv^2=mgR\\cos\\theta$$\n\nIgualando:\n\n$$H=R\\left(1+\\frac32\\cos\\theta\\right)=4\\left(1+\\frac32\\cdot\\frac12\\right)\\quad\\Rightarrow\\quad\\boxed{H=7\\ \\mathrm m}$$\n\n**b)** A carga $Q$ no centro empurra o carrinho contra a pista, mas parte da energia gravitacional passa a ser armazenada como energia potencial elétrica. O carrinho chega ao looping mais lento. Calculamos a normal em um ângulo $\\theta$ genérico:\n\n{{figr2}}\n\nConservação da energia:\n\n$$mgH=mgR(1+\\cos\\theta)+\\frac{KQq}{R}+\\frac{mv^2}{2}$$\n\n$$mv^2=2mgH-2mgR(1+\\cos\\theta)-\\frac{2KQq}{R}$$\n\nResultante centrípeta:\n\n$$\\frac{mv^2}{R}=N+mg\\cos\\theta-\\frac{KQq}{R^2}$$\n\nIgualando as duas expressões de $mv^2$:\n\n$$N(\\theta)=2mg\\left(\\frac HR-1-\\frac32\\cos\\theta-\\frac{KQq}{2mgR^2}\\right)$$\n\nCom os dados do enunciado:\n\n$$N(\\theta)=\\frac32-3\\cos\\theta-9\\cdot10^3\\,Q$$\n\nO menor valor ocorre em $\\theta=0^\\circ$, o ponto mais alto do looping, que é o mais crítico:\n\n$$\\boxed{N_{min}=N(0^\\circ)=-\\frac32-9\\cdot10^3\\,Q}$$\n\nComo $Q>0$, temos $N_{min}<0$. Isso é impossível para uma superfície de apoio, portanto o carrinho perde o contato antes do topo e a ideia do aluno não funciona."
+ },
+ {
+  "id": "pensi26-c3-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Estática dos sólidos|Equilíbrio de Torque",
+   "Ondas 1|Velocidade da Onda"
+  ],
+  "fig": null,
+  "st": "Uma barra rígida e homogênea $AB$, de comprimento $L=1{,}5\\ \\mathrm m$ e massa $M=6{,}0\\ \\mathrm{kg}$, está presa por uma dobradiça (sem atrito) na sua extremidade $A$, fixada em uma parede vertical. Para mantê-la na horizontal, é colocado um fio na extremidade $B$, preso em sua outra ponta a um ponto da parede acima de $A$, de forma que o fio faz um ângulo $\\theta=37^\\circ$ com a barra.\n\nNa extremidade $B$ está pendurada, na vertical, uma corda homogênea, de comprimento $\\ell=1{,}8\\ \\mathrm m$ e densidade linear $\\mu=5{,}0\\times10^{-2}\\ \\mathrm{kg/m}$. A ponta de baixo da corda está solta.\n\nEm certo instante, é realizada uma excitação na lateral da ponta inferior da corda, gerando um pulso que sobe pela mesma em direção ao ponto $B$.\n\nSabe-se que, ao chegar na extremidade $B$ da corda, o pulso imediatamente passa a percorrer o fio que prende a barra, mantendo essa velocidade constante ao longo de todo este fio, até o pulso encontrar a parede.\n\nDessa forma, faça o que se pede:\n\na) Determine as componentes horizontal e vertical da força que a dobradiça em $A$ exerce sobre a barra.\n\nb) Considere uma seção qualquer da corda, situada a uma altura $y$ acima da ponta inferior. Obtenha a expressão da velocidade $v(y)$ do pulso em função da altura $y$.\n\nc) Utilizando o resultado do item anterior, calcule o tempo total que o pulso leva para subir desde a ponta inferior da corda até o ponto aonde o fio é preso na parede.",
+  "gab": "a) $H_x=41{,}2\\ \\mathrm N$ e $H_y=30\\ \\mathrm N$; b) $v(y)=\\sqrt{gy}=\\sqrt{10y}$; c) $t=\\dfrac{73\\sqrt2}{80}\\ \\mathrm s\\approx1{,}29\\ \\mathrm s$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d04-r1.png"
+  ],
+  "res": "Diagrama de forças:\n\n{{figr}}\n\nA corda pendurada tem massa, e a força que ela exerce em $B$ é igual ao seu peso, $P_c=\\mu\\ell g=0{,}9\\ \\mathrm N$.\n\n**a)** *Equilíbrio de rotação* em torno de $A$:\n\n$$T\\,\\mathrm{sen}\\,\\theta\\cdot L=Mg\\cdot\\frac L2+P_c\\cdot L\\quad\\Rightarrow\\quad\\frac35T=30+0{,}9\\quad\\Rightarrow\\quad T=51{,}5\\ \\mathrm N$$\n\n*Equilíbrio de translação:*\n\n$$H_x=T\\cos\\theta=51{,}5\\cdot\\frac45=41{,}2\\ \\mathrm N$$\n\n$$H_y+T\\,\\mathrm{sen}\\,\\theta=Mg+P_c\\quad\\Rightarrow\\quad H_y=60{,}9-30{,}9=30\\ \\mathrm N$$\n\n$$\\boxed{H_x=41{,}2\\ \\mathrm N\\quad\\text{e}\\quad H_y=30\\ \\mathrm N}$$\n\n**b)** A tração a uma altura $y$ é o peso do segmento de corda abaixo desse ponto, $T_y=\\mu yg$:\n\n$$v=\\sqrt{\\frac{T_y}{\\mu}}=\\sqrt{\\frac{\\mu yg}{\\mu}}\\quad\\Rightarrow\\quad\\boxed{v(y)=\\sqrt{gy}=\\sqrt{10y}}$$\n\n**c)** Elevando ao quadrado, $v^2=10y$. É a equação de Torricelli para um corpo que parte do repouso com $2a=10$, ou seja, o pulso sobe a corda em MUV com $a=5\\ \\mathrm{m/s^2}$:\n\n$$1{,}8=\\frac{5t_1^2}{2}\\quad\\Rightarrow\\quad t_1=\\frac{3\\sqrt2}{5}\\ \\mathrm s$$\n\nEle chega em $B$ com $v=\\sqrt{10\\cdot1{,}8}=3\\sqrt2\\ \\mathrm{m/s}$ e mantém essa velocidade no fio, de comprimento\n\n$$D=\\frac{L}{\\cos\\theta}=\\frac{1{,}5}{0{,}8}=\\frac{15}{8}\\ \\mathrm m\\quad\\Rightarrow\\quad t_2=\\frac{15/8}{3\\sqrt2}=\\frac{5\\sqrt2}{16}\\ \\mathrm s$$\n\nO tempo total é\n\n$$t=\\frac{3\\sqrt2}{5}+\\frac{5\\sqrt2}{16}\\quad\\Rightarrow\\quad\\boxed{t=\\frac{73\\sqrt2}{80}\\ \\mathrm s\\approx1{,}29\\ \\mathrm s}$$"
+ },
+ {
+  "id": "pensi26-c3-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "MHS|MHS Genérico",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d05.png",
+  "st": "Um desatento aluno do ITA, durante um experimento, acabou esquecendo de anotar uma constante importante, o campo elétrico residual em um material isolante, $\\vec E_0$, que iria utilizar para resolver uma lista de exercícios. Na véspera da entrega da lista, ainda sem conseguir descobrir o valor dessa constante, ele se lembra das suas aulas de Movimentos Oscilatórios do PENSI e elabora o criativo experimento mostrado abaixo.\n\n{{fig}}\n\nNesse experimento, o aluno coloca o material isolante (uniformemente carregado com densidade de carga $+\\rho$) de formato cilíndrico (comprimento igual a $L$) na frente de um dispositivo capaz de produzir um feixe de elétrons. O feixe de elétrons é direcionado para que os mesmos percorram o comprimento do cilindro. Dessa maneira, ele percebeu que, ao sair do material isolante, todos os elétrons do feixe convergiam para um ponto a uma distância $d$ atrás do material isolante.\n\nConsideração:\n\n- A velocidade inicial do feixe de elétrons é desprezível;\n- As velocidades trabalhadas não são relativísticas;\n- Massa e carga do elétron: $m_e$ e $-e$;\n- O campo elétrico residual é igual em todo o material isolante.\n\nA partir disso, responda os seguintes itens sobre esse experimento.\n\na) Calcule a frequência angular do movimento de um elétron ao longo do material isolante.\n\nb) Indique em que pontos dentro do isolante há maior concentração de elétrons, em função de $E_0$.\n\nc) Encontre uma expressão para determinar o valor de $E_0$.",
+  "gab": "a) $\\omega=\\sqrt{\\dfrac{\\rho e}{2\\varepsilon_0m_e}}$; b) no eixo do cilindro, em $x_n=\\dfrac{\\pi^2\\varepsilon_0E_0}{4\\rho}(2n+1)^2\\leq L$, com $n=0, 1, 2, \\dots$; c) $E_0=\\dfrac{\\rho d^2}{4\\varepsilon_0L}\\tan^2\\left(\\sqrt{\\dfrac{\\rho L}{\\varepsilon_0E_0}}\\right)$ (equação transcendental)",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d05-r1.png",
+   "figuras/pensi-2026/pensi26-c3-d05-r2.png",
+   "figuras/pensi-2026/pensi26-c3-d05-r3.png"
+  ],
+  "res": "**a)** Analisamos um elétron a uma distância $y$ do eixo do cilindro. Pela lei de Gauss em um cilindro de raio $y$ e comprimento $\\ell$:\n\n{{figr}}\n\n$$E(y)\\cdot2\\pi y\\ell=\\frac{\\rho\\,\\pi y^2\\ell}{\\varepsilon_0}\\quad\\Rightarrow\\quad E(y)=\\frac{\\rho}{2\\varepsilon_0}\\,y$$\n\nA força sobre o elétron é restauradora e proporcional ao deslocamento em relação ao eixo, onde o campo é nulo:\n\n$$F=-eE(y)=-\\frac{\\rho e}{2\\varepsilon_0}\\,y\\quad\\Rightarrow\\quad K=\\frac{\\rho e}{2\\varepsilon_0}$$\n\nO movimento radial é um MHS com\n\n$$\\boxed{\\omega=\\sqrt{\\frac{K}{m_e}}=\\sqrt{\\frac{\\rho e}{2\\varepsilon_0m_e}}}$$\n\n**b)** Na direção do eixo, o campo $\\vec E_0$ causa um MUV. O elétron parte da posição $y=r$ com velocidade desprezível:\n\n{{figr2}}\n\n$$y(t)=r\\cos(\\omega t),\\qquad x(t)=\\frac{eE_0}{2m_e}\\,t^2$$\n\nA concentração é maior onde todos os elétrons cruzam o eixo do cilindro, $y=0$, qualquer que seja $r$:\n\n$$\\cos(\\omega t)=0\\quad\\Rightarrow\\quad t=\\frac{(2n+1)\\pi}{2\\omega}=\\frac{(2n+1)\\pi}{2}\\sqrt{\\frac{2\\varepsilon_0m_e}{\\rho e}}$$\n\nSubstituindo em $x(t)$:\n\n$$x_n=\\frac{eE_0}{2m_e}\\cdot\\frac{(2n+1)^2\\pi^2}{4}\\cdot\\frac{2\\varepsilon_0m_e}{\\rho e}$$\n\n$$\\boxed{x_n=\\frac{\\pi^2\\varepsilon_0E_0}{4\\rho}\\,(2n+1)^2,\\qquad n=0, 1, 2, \\dots}$$\n\nSó valem os pontos no interior do cilindro, $x_n\\leq L$, isto é,\n\n$$n\\leq\\sqrt{\\frac{\\rho L}{\\pi^2\\varepsilon_0E_0}}-\\frac12$$\n\n**c)** Fora do isolante não há forças, e cada elétron segue em linha reta até o ponto de convergência. Seja $T$ o tempo dentro do isolante:\n\n{{figr3}}\n\n$$d=y(T)\\cdot\\frac{v_x}{v_y(T)}$$\n\nPelo MHS, $y(T)=r\\cos(\\omega T)$ e $v_y(T)=\\omega r\\,\\mathrm{sen}(\\omega T)$, em módulo. Então\n\n$$d=\\frac{v_x}{\\omega\\tan(\\omega T)}\\quad\\Rightarrow\\quad v_x=d\\,\\omega\\tan(\\omega T)$$\n\nPelo MUV no eixo $x$:\n\n$$L=\\frac{eE_0}{2m_e}T^2\\ \\Rightarrow\\ T=\\sqrt{\\frac{2m_eL}{eE_0}},\\qquad v_x^2=\\frac{2eE_0L}{m_e}$$\n\nSubstituindo $v_x$, $T$ e $\\omega$:\n\n$$\\frac{2eE_0L}{m_e}=d^2\\cdot\\frac{\\rho e}{2\\varepsilon_0m_e}\\tan^2(\\omega T)$$\n\n$$\\boxed{E_0=\\frac{\\rho d^2}{4\\varepsilon_0L}\\,\\tan^2\\left(\\sqrt{\\frac{\\rho L}{\\varepsilon_0E_0}}\\right)}$$\n\nNão é possível isolar $E_0$, pois ele também aparece dentro da tangente. O valor é obtido numericamente a partir dessa equação."
+ },
+ {
+  "id": "pensi26-c3-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Termodinâmica|Transformações no PxV",
+   "Hidrostática|Stevin"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d06.png",
+  "st": "A figura abaixo representa um recipiente em formato de um anel circular, com $R=4\\ \\mathrm m$, que em seu interior possui dois êmbolos de massa $m=10\\ \\mathrm{kg}$ e área $A=10\\ \\mathrm{cm^2}$, que podem mover-se livremente. Entre os êmbolos, há um gás diatômico e ideal. Inicialmente, o sistema encontra-se em equilíbrio à temperatura ambiente de $27\\ ^\\circ\\mathrm{C}$, e posição indicada conforme mostra a figura abaixo.\n\n{{fig}}\n\nEm seguida, é realizada uma força $F$ sobre o êmbolo da esquerda, sempre perpendicular ao êmbolo, que aumenta gradualmente, sempre permitindo o movimento lento dos êmbolos. Considere, para os cálculos, $P_{atm}=10^5\\ \\mathrm{Pa}$ e $\\pi\\approx3$. Para a situação descrita, determine:\n\na) A pressão inicial do gás.\n\nb) A força final necessária para que o êmbolo da direita atinja o final do curso, ficando paralelo ao solo.",
+  "gab": "a) $P=1{,}5\\cdot10^5\\ \\mathrm{Pa}$; b) $F=(100+50\\sqrt2)\\ \\mathrm N\\approx170\\ \\mathrm N$",
+  "res": "**a)** O gás exerce a mesma força nos dois êmbolos, e ambos se movem livremente. Então eles ficam em posições simétricas, cada um a $30^\\circ$ da vertical. O equilíbrio na direção do movimento dá\n\n$$P_{gas}A=P_{atm}A+mg\\,\\mathrm{sen}\\,30^\\circ$$\n\n$$P_{gas}=10^5+\\frac{10\\cdot10}{10\\cdot10^{-4}}\\cdot\\frac12\\quad\\Rightarrow\\quad\\boxed{P_{gas}=1{,}5\\cdot10^5\\ \\mathrm{Pa}}$$\n\n**b)** O movimento é lento, então o gás troca calor e se mantém à temperatura ambiente: a transformação é isotérmica.\n\nNo final, o êmbolo da direita está na horizontal e sustenta todo o seu peso:\n\n$$P_fA=P_{atm}A+mg\\quad\\Rightarrow\\quad P_f=10^5+\\frac{100}{10^{-3}}=2\\cdot10^5\\ \\mathrm{Pa}$$\n\nO volume do gás é proporcional ao ângulo central $\\alpha$ entre os êmbolos, que era de $60^\\circ$:\n\n$$1{,}5\\cdot10^5\\cdot60^\\circ=2\\cdot10^5\\cdot\\alpha_f\\quad\\Rightarrow\\quad\\alpha_f=45^\\circ$$\n\nO êmbolo da direita está a $90^\\circ$ da vertical, portanto o da esquerda está a $45^\\circ$. O equilíbrio desse êmbolo é\n\n$$F+P_{atm}A=P_fA+mg\\,\\mathrm{sen}\\,45^\\circ$$\n\n$$F=200+50\\sqrt2-100\\quad\\Rightarrow\\quad\\boxed{F=(100+50\\sqrt2)\\ \\mathrm N\\approx170\\ \\mathrm N}$$"
+ },
+ {
+  "id": "pensi26-c3-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Lentes|Posição e Aumento Imagem",
+   "Lentes|Associação de Lentes"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d07.png",
+  "st": "Quando um objeto é colocado em frente a uma lente, podemos medir a altura $i$ da sua imagem formada. Variando a distância $p$ do objeto até a lente, é possível montarmos um gráfico de como a altura da imagem varia conforme o valor de $p$. A figura abaixo mostra dois gráficos. Um gerado ao variarmos a posição de um objeto em relação à uma lente $A$, e outro gerado ao variarmos a posição do mesmo objeto em relação à uma lente $B$.\n\n{{fig}}\n\nColocando ambas as lentes muito próximas, com seus eixos ópticos coincidentes, qual o valor do tamanho da imagem formada, além da distância da mesma até as lentes, quando o objeto é posto a $15\\ \\mathrm{cm}$ do conjunto?",
+  "gab": "imagem virtual e direita, com $16\\ \\mathrm{cm}$ de altura, a $24\\ \\mathrm{cm}$ das lentes",
+  "res": "Uma das lentes gera imagens maiores que o objeto (convergente) e a outra só gera imagens menores (divergente).\n\n**Relação entre $i$ e $p$.** Da equação de Gauss, $p'=\\dfrac{fp}{p-f}$. No aumento linear:\n\n$$\\frac io=-\\frac{p'}{p}=-\\frac{f}{p-f}\\quad\\Rightarrow\\quad i(p)=o\\cdot\\frac{f}{f-p}$$\n\nPara $p=0$, a imagem tem o tamanho do objeto. Pelo gráfico, $o=10\\ \\mathrm{cm}$.\n\n**Lente divergente.** A imagem é direita, com $i=2{,}5\\ \\mathrm{cm}$ em $p=40\\ \\mathrm{cm}$:\n\n$$\\frac{2{,}5}{10}=-\\frac{p'}{40}\\quad\\Rightarrow\\quad p'=-10\\ \\mathrm{cm}$$\n\n$$\\frac1{f_1}=\\frac1{40}-\\frac1{10}\\quad\\Rightarrow\\quad f_1=-\\frac{40}{3}\\ \\mathrm{cm}$$\n\n**Lente convergente.** A assíntota do gráfico está em $p=f$. O ponto $p=15\\ \\mathrm{cm}$ está depois do foco, então a imagem é invertida e $i=-20\\ \\mathrm{cm}$:\n\n$$\\frac{-20}{10}=-\\frac{p'}{15}\\quad\\Rightarrow\\quad p'=30\\ \\mathrm{cm}$$\n\n$$\\frac1{f_2}=\\frac1{15}+\\frac1{30}\\quad\\Rightarrow\\quad f_2=10\\ \\mathrm{cm}$$\n\n**Lentes justapostas.**\n\n$$\\frac1{f_{eq}}=\\frac1{10}-\\frac3{40}=\\frac1{40}\\quad\\Rightarrow\\quad f_{eq}=40\\ \\mathrm{cm}$$\n\nCom o objeto a $15\\ \\mathrm{cm}$:\n\n$$\\frac1{40}=\\frac1{15}+\\frac1{p'}\\quad\\Rightarrow\\quad\\boxed{p'=-24\\ \\mathrm{cm}}$$\n\n$$\\frac i{10}=-\\frac{-24}{15}\\quad\\Rightarrow\\quad\\boxed{i=16\\ \\mathrm{cm}}$$\n\nA imagem é virtual e direita, tem $16\\ \\mathrm{cm}$ de altura e está a $24\\ \\mathrm{cm}$ das lentes."
+ },
+ {
+  "id": "pensi26-c3-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Espelhos Planos e Esféricos|Imagens Múltiplas",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d08.png",
+  "st": "O sinuquista Muniz foi desafiado a encaçapar a bola 8 de uma sinuca, de forma que a bola colida 5 vezes com as paredes da sinuca. Sabe-se que a sinuca é um retângulo de lados $H$ e $L$, com 4 caçapas, uma em cada vértice do retângulo. Considere que a bola 8 está inicialmente na posição $(x, y)$ do plano cartesiano em que a origem é a caçapa inferior esquerda, o eixo $x$ cresce para a direita, e o eixo $y$ cresce para cima. Sabe-se que Muniz acertou a caçapa inferior direita, e que a trajetória da bola 8 até cair na caçapa está representada na figura abaixo.\n\n{{fig}}\n\nDessa forma, determine o ângulo $\\theta$ que Muniz direcionou o taco para realizar a jogada.",
+  "gab": "$\\theta=\\arctan\\left(\\dfrac{4H-y}{3L-x}\\right)$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d08-r1.png",
+   "figuras/pensi-2026/pensi26-c3-d08-r2.png",
+   "figuras/pensi-2026/pensi26-c3-d08-r3.png",
+   "figuras/pensi-2026/pensi26-c3-d08-r4.png",
+   "figuras/pensi-2026/pensi26-c3-d08-r5.png"
+  ],
+  "res": "A questão pode ser resolvida de duas formas.\n\n### 1. Pela Óptica\n\nTratamos a bola como um raio de luz, refletido com ângulo de reflexão igual ao de incidência. A direção de partida é a da reta que liga a bola à imagem final da caçapa, depois das 5 reflexões. Para uma única reflexão, na parede de cima, basta ligar a bola à imagem da caçapa nessa parede:\n\n{{figr}}\n\nPara duas reflexões, primeiro na parede da esquerda e depois na de cima, refletimos a caçapa na parede de cima e usamos essa imagem como objeto para a parede da esquerda:\n\n{{figr2}}\n\nPara três reflexões, refletimos essa última imagem também na parede de baixo:\n\n{{figr3}}\n\nOu seja, as reflexões da caçapa são feitas na ordem contrária à seguida pela bola. Para as 5 reflexões da figura:\n\n{{figr4}}\n\nOlhando só para a bola e a imagem final:\n\n{{figr5}}\n\n$$\\tan\\theta=\\frac{4H-y}{3L-x}$$\n\n### 2. Pela Cinemática\n\nSeguindo a trajetória da bola:\n\n- na vertical, ela sobe $H-y$, desce $H$, sobe $H$ e desce $H$ até a caçapa, com total de $4H-y$;\n- na horizontal, ela anda $L-x$ para a direita, $L$ para a esquerda e $L$ para a direita, com total de $3L-x$.\n\nOs módulos de $v_x$ e $v_y$ não mudam nas colisões, então\n\n$$\\tan\\theta=\\frac{v_y}{v_x}=\\frac{4H-y}{3L-x}$$\n\nPelas duas formas:\n\n$$\\boxed{\\theta=\\arctan\\left(\\frac{4H-y}{3L-x}\\right)}$$"
+ },
+ {
+  "id": "pensi26-c3-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Geradores e Receptores|Leis de Kirchoff",
+   "Eletrodinâmica e associação de resistores|Potência Elétrica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c3-d09.png",
+  "st": "Um engenheiro do ITA decide realizar um experimento com um circuito elétrico. Para isso, ele comprou um gerador e um resistor não ôhmico, em que sua resistência aumenta conforme a corrente aumenta. Sabe-se que o gerador possui força eletromotriz igual a $10\\ \\mathrm V$ e resistência interna igual a $2\\ \\Omega$. O engenheiro conecta o resistor entre os dois extremos do gerador. A curva $U\\times i$ do resistor comprado está representada na figura abaixo:\n\n{{fig}}\n\nDessa maneira, indicando qual foi o método utilizado para resolver, determine:\n\na) O valor da corrente total que percorre o circuito.\n\nb) O valor da corrente total que percorreria o circuito caso o gerador fosse trocado por um de mesma resistência interna, porém com o dobro de força eletromotriz.\n\nc) A razão entre a potência dissipada no resistor no caso da letra \"a\" e a potência dissipada no resistor no caso da letra \"b\".",
+  "gab": "a) $i\\approx3{,}4\\ \\mathrm A$; b) $i=5\\ \\mathrm A$; c) $\\dfrac{P_1}{P_2}\\approx0{,}26$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c3-d09-r1.png"
+  ],
+  "res": "**Método.** O resistor não é ôhmico, então não dá para usar $U=Ri$ com $R$ constante. A tensão e a corrente no resistor são iguais às fornecidas pelo gerador. Por isso, o ponto de funcionamento é a interseção da curva do resistor com a curva característica do gerador, no mesmo gráfico $U\\times i$.\n\n**a)** A curva do gerador é a reta\n\n$$U=10-2i$$\n\nque passa por $(0;\\ 10)$ e $(5;\\ 0)$. Sobrepondo os gráficos:\n\n{{figr}}\n\nAs curvas se cortam aproximadamente em $i=3{,}4\\ \\mathrm A$ e $U=3{,}8\\ \\mathrm V$:\n\n$$\\boxed{i\\approx3{,}4\\ \\mathrm A}$$\n\n**b)** Com força eletromotriz de $20\\ \\mathrm V$, a reta passa a ser $U=20-2i$. Ela contém o ponto $i=5\\ \\mathrm A$, $U=10\\ \\mathrm V$, que também pertence à curva do resistor:\n\n$$\\boxed{i=5\\ \\mathrm A}$$\n\n**c)** A potência dissipada no resistor é $P=Ui$:\n\n$$\\frac{P_1}{P_2}=\\frac{3{,}8\\cdot3{,}4}{10\\cdot5}\\quad\\Rightarrow\\quad\\boxed{\\frac{P_1}{P_2}\\approx0{,}26}$$"
+ },
+ {
+  "id": "pensi26-c3-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 3",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Relatividade Restrita|Dilatação do Tempo",
+   "Relatividade Restrita|Composição de Velocidades"
+  ],
+  "fig": null,
+  "st": "Como forma emergencial de livrar-se de lixo radioativo, a Organização Mundial de Saúde, no ano de 2200 teve como recurso final a exportação de material radiológico para Andrômeda, a galáxia mais próxima da nossa, localizada a 2,5 milhões de anos-luz de distância. Para isso, foram reunidas 10 mil toneladas de um isótopo cujo tempo de meia vida é de 203 mil anos, e foram lançadas ao espaço com 80% da velocidade da luz. Ao atingir a metade do percurso, a nave estava programada para impulsionar o material radioativo novamente, de modo que este se mova com uma velocidade de 80% da velocidade da luz em relação à nave. Considerando que a massa de material radioativo é desprezível em relação à massa da nave, determine:\n\na) O tempo total de viagem, no referencial da Terra.\n\nb) O tempo total de viagem no referencial do isótopo.\n\nc) A massa aproximada do isótopo que chega em Andrômeda.",
+  "gab": "a) $\\approx2{,}84$ milhões de anos; b) $\\approx1{,}22$ milhão de anos; c) $\\approx156\\ \\mathrm{ton}$",
+  "res": "**a)** Cada metade do percurso tem $1{,}25$ milhão de anos-luz. Na primeira, o material viaja a $0{,}8c$:\n\n$$\\Delta t_1=\\frac{1{,}25}{0{,}8}=1{,}5625\\ \\text{milhão de anos}$$\n\nNa segunda metade, ele tem $0{,}8c$ em relação à nave, que já se move a $0{,}8c$. Pela composição relativística:\n\n$$V_2=\\frac{0{,}8c+0{,}8c}{1+0{,}8^2}=\\frac{1{,}6c}{1{,}64}=\\frac{40c}{41}$$\n\n$$\\Delta t_2=\\frac{1{,}25\\cdot41}{40}=1{,}28125\\ \\text{milhão de anos}$$\n\n$$\\boxed{\\Delta t_{Terra}=1{,}5625+1{,}28125\\approx2{,}84\\ \\text{milhões de anos}}$$\n\n**b)** O referencial do isótopo é o referencial próprio, pois nele a partida e a chegada de cada trecho ocorrem na mesma posição. Em cada trecho, $\\Delta t_{Terra}=\\gamma\\,\\Delta t_{isótopo}$, com\n\n$$\\gamma_1=\\frac1{\\sqrt{1-0{,}8^2}}=\\frac53,\\qquad\\gamma_2=\\frac1{\\sqrt{1-(40/41)^2}}=\\frac{41}{9}$$\n\n$$\\Delta t_{isótopo}=1{,}5625\\cdot\\frac35+1{,}28125\\cdot\\frac9{41}=0{,}9375+0{,}28125$$\n\n$$\\boxed{\\Delta t_{isótopo}\\approx1{,}22\\ \\text{milhão de anos}}$$\n\n**c)** O número de meias-vidas no referencial do isótopo é\n\n$$n=\\frac{1218{,}75}{203}\\approx6$$\n\n$$m=\\frac{10000}{2^6}\\quad\\Rightarrow\\quad\\boxed{m\\approx156\\ \\mathrm{ton}}$$"
+ }
+]

@@ -1,0 +1,492 @@
+[
+ {
+  "id": "pensi26-c1-f01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Do topo de um prédio de 50 andares, duas bolinhas são soltas em sequência, a partir do repouso. 3 segundos após liberar a primeira, a segunda é liberada. Ao colidir com o solo, a primeira bolinha inverte sua velocidade, movendo-se verticalmente para cima com a mesma intensidade. Sabendo que cada andar possui $2{,}5\\ \\mathrm{m}$ de altura, determine o andar em que ocorreu o encontro das duas bolinhas. Considere o Térreo como o 1º Andar e a aceleração da gravidade como $g=10\\ \\mathrm{m/s^2}$.",
+  "alts": [
+   "22º",
+   "26º",
+   "23º",
+   "24º",
+   "25º"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "O prédio possui 50 andares de $2{,}5\\ \\mathrm{m}$, logo sua altura é $125\\ \\mathrm{m}$. Para a queda livre da primeira bolinha até o solo:\n\n$$125-\\frac{gt^2}{2}=0\\quad\\Rightarrow\\quad t=\\sqrt{25}=5\\ \\mathrm{s},\\qquad v=gt=50\\ \\mathrm{m/s}$$\n\nA subida da primeira bolinha equivale a um lançamento vertical a partir do solo no instante $t=5\\ \\mathrm{s}$, por isso o tempo é trocado por $(t-5)$:\n\n$$h_1=50(t-5)-5(t-5)^2=-5t^2+100t-375$$\n\nPara a queda da segunda bolinha, solta em $t=3\\ \\mathrm{s}$:\n\n$$h_2=125-5(t-3)^2=-5t^2+30t+80$$\n\nIgualando as duas posições:\n\n$$-5t^2+100t-375=-5t^2+30t+80\\quad\\Rightarrow\\quad 70t=455\\quad\\Rightarrow\\quad t=6{,}5\\ \\mathrm{s}$$\n\nSubstituindo em $h_1$:\n\n$$h_1=-5\\cdot6{,}5^2+100\\cdot6{,}5-375=63{,}75\\ \\mathrm{m}$$\n\nComo o térreo (de 0 a $2{,}5\\ \\mathrm{m}$) é o 1º andar, o andar $n$ é o intervalo de $2{,}5(n-1)$ a $2{,}5n$. A altura $63{,}75\\ \\mathrm{m}$ está no intervalo de $62{,}5\\ \\mathrm{m}$ a $65\\ \\mathrm{m}$:\n\n$$65=2{,}5n\\quad\\Rightarrow\\quad\\boxed{n=26}$$\n\nO encontro foi no 26º andar. **Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c1-f02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Termometria e Dilatação|Dilatação Aparente",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": null,
+  "st": "Um bulbo de vidro cujo coeficiente de dilatação linear é $3\\cdot10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$ está ligado a um capilar do mesmo material. À temperatura de $-10{,}0\\ ^\\circ\\mathrm{C}$ a área da seção do capilar é $3{,}0\\cdot10^{-4}\\ \\mathrm{cm^2}$ e todo o mercúrio, cujo coeficiente de dilatação volumétrico é $180\\cdot10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$, ocupa o volume total do bulbo, que a esta temperatura é $0{,}500\\ \\mathrm{cm^3}$. O comprimento da coluna de mercúrio, a $90{,}0\\ ^\\circ\\mathrm{C}$ será:",
+  "alts": [
+   "$200\\ \\mathrm{mm}$",
+   "$540\\ \\mathrm{mm}$",
+   "$285\\ \\mathrm{mm}$",
+   "$300\\ \\mathrm{mm}$",
+   "$350\\ \\mathrm{mm}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "O volume final do mercúrio é\n\n$$V_{Hg}=V_0(1+\\gamma_{Hg}\\Delta T)=0{,}5\\,(1+180\\cdot10^{-6}\\cdot100)=0{,}509\\ \\mathrm{cm^3}$$\n\nO mercúrio dilata mais que o vidro, então ocupa todo o bulbo dilatado (volume $V_1$) e o restante sobe pelo capilar até uma altura $h$ (volume $V_2$):\n\n$$0{,}509=V_1+V_2=0{,}5\\,(1+\\gamma_{vidro}\\Delta T)+A_{capilar}\\,h$$\n\nCom $\\gamma_{vidro}=3\\alpha$ e $\\beta_{vidro}=2\\alpha$:\n\n$$0{,}509=0{,}5\\,(1+3\\cdot3\\cdot10^{-6}\\cdot100)+3\\cdot10^{-4}(1+2\\cdot3\\cdot10^{-6}\\cdot100)\\,h$$\n\n$$h=\\frac{8{,}55\\cdot10^{-3}}{3\\cdot10^{-4}(1+6\\cdot10^{-4})}\\approx28{,}5\\ \\mathrm{cm}$$\n\n$$\\boxed{h\\approx285\\ \\mathrm{mm}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c1-f03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Conservação de Cargas",
+   "Cinemática escalar|MRU e MUV"
+  ],
+  "fig": null,
+  "st": "Três partículas idênticas, $A$, $B$ e $C$ se movimentam ao longo de uma reta. A partícula $A$ possui carga $+q$ inicialmente, e as partículas $B$ e $C$ estavam descarregadas. Considere que as posições na reta seguem um referencial já definido, que cresce para a direita. Sabe-se que a partícula $A$ fica fixada na origem do referencial. A partícula $B$ parte da posição $x=3\\ \\mathrm{m}$, com velocidade de $-4\\ \\mathrm{m/s}$ e com aceleração de $2\\ \\mathrm{m/s^2}$. Por fim, a partícula $C$ se movimenta de forma que sua posição em função do tempo é dada por $x(t)=t^2-6t+8$. Toda vez que as partículas passam pela mesma posição, elas entram em contato sem atrapalhar o movimento.\n\nAo final de muito tempo, assinale a opção que representa qual será o valor da carga de cada partícula:",
+  "alts": [
+   "$q_A=\\dfrac{5q}{16},\\ q_B=\\dfrac{3q}{8},\\ q_C=\\dfrac{5q}{16}$",
+   "$q_A=\\dfrac{5q}{16},\\ q_B=\\dfrac{5q}{16},\\ q_C=\\dfrac{5q}{16}$",
+   "$q_A=\\dfrac{3q}{8},\\ q_B=\\dfrac{3q}{8},\\ q_C=\\dfrac{q}{4}$",
+   "$q_A=\\dfrac{3q}{8},\\ q_B=\\dfrac{q}{16},\\ q_C=\\dfrac{9q}{16}$",
+   "$q_A=\\dfrac{5q}{16},\\ q_B=\\dfrac{5q}{16},\\ q_C=\\dfrac{3q}{8}$"
+  ],
+  "g": null,
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** nenhuma alternativa corresponde ao resultado.\n\nPrimeiro, encontramos os instantes dos encontros. As posições são\n\n$$S_A=0,\\qquad S_B=3-4t+t^2,\\qquad S_C=t^2-6t+8$$\n\n- $A$ e $B$: $t^2-4t+3=0\\Rightarrow t=1\\ \\mathrm{s}$ e $t=3\\ \\mathrm{s}$\n- $A$ e $C$: $t^2-6t+8=0\\Rightarrow t=2\\ \\mathrm{s}$ e $t=4\\ \\mathrm{s}$\n- $B$ e $C$: $t^2-6t+8=t^2-4t+3\\Rightarrow t=2{,}5\\ \\mathrm{s}$\n\nEm cada contato, as cargas das duas partículas idênticas se igualam. Na ordem em que ocorrem:\n\n| Instante | Contato | $Q_A$ | $Q_B$ | $Q_C$ |\n|---|---|---|---|---|\n| $1\\ \\mathrm{s}$ | $A$ e $B$ | $q/2$ | $q/2$ | $0$ |\n| $2\\ \\mathrm{s}$ | $A$ e $C$ | $q/4$ | $q/2$ | $q/4$ |\n| $2{,}5\\ \\mathrm{s}$ | $B$ e $C$ | $q/4$ | $3q/8$ | $3q/8$ |\n| $3\\ \\mathrm{s}$ | $A$ e $B$ | $5q/16$ | $5q/16$ | $3q/8$ |\n| $4\\ \\mathrm{s}$ | $A$ e $C$ | $11q/32$ | $5q/16$ | $11q/32$ |\n\n$$\\boxed{q_A=\\frac{11q}{32},\\quad q_B=\\frac{5q}{16},\\quad q_C=\\frac{11q}{32}}$$"
+ },
+ {
+  "id": "pensi26-c1-f04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "Espelhos Planos e Esféricos|Sombra e Eclipses"
+  ],
+  "fig": null,
+  "st": "Tomando como base os fundamentos da Óptica Geométrica, julgue as afirmativas a seguir:\n\nI) Sempre é possível posicionar um tronco de cone diante de um espelho côncavo gaussiano de modo que sua imagem seja um cilindro;\n\nII) Ao mover um objeto para a esquerda, afastando-se de um espelho côncavo, sua imagem sempre se moverá para a direita (enquanto existir), independente da posição do objeto; e\n\nIII) O eclipse solar anular ocorre quando a Lua se posiciona entre a Terra e o Sol, mas a Lua encontra-se próxima ao seu apogeu (ponto de maior afastamento da Terra).\n\nSão verdadeiras:",
+  "alts": [
+   "Apenas II",
+   "Apenas III",
+   "Apenas II e III",
+   "Apenas I e II",
+   "I, II e III"
+  ],
+  "g": 4,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-f04-r1.png"
+  ],
+  "res": "**Afirmativa I: verdadeira.** Observe primeiro como se forma a imagem de um cilindro diante de um espelho côncavo:\n\n{{figr}}\n\nCom as geratrizes paralelas ao eixo óptico, todos os raios do contorno do cilindro se refletem passando pelo foco. Assim, todo o contorno da imagem está contido no cone cujo vértice é o foco, isto é, a imagem é um tronco de cone. Pelo princípio da reversibilidade, se posicionarmos um tronco de cone com seu \"vértice\" no foco, sua imagem será um cilindro. Isso vale para qualquer tronco de cone, circular ou não, inclusive se não for simétrico.\n\n**Afirmativa II: verdadeira.** Da equação de Gauss,\n\n$$\\frac1f=\\frac1p+\\frac1{p'}$$\n\nAfastar o objeto significa aumentar $p$. Como a soma dos inversos é constante, $p'$ deve diminuir. A orientação positiva de $p'$ é para a esquerda (a mesma de $p$), então a imagem se move para a direita. Com o objeto entre o vértice e o foco, a imagem virtual se move para a direita até o infinito. Quando o objeto passa do foco, a imagem parte do infinito à esquerda, movendo-se sempre para a direita.\n\n**Afirmativa III: verdadeira.** A razão entre os diâmetros do Sol e da Lua é aproximadamente igual à razão entre as distâncias da Terra ao Sol e da Terra à Lua. No ponto de maior afastamento da órbita, a Lua não consegue cobrir completamente o Sol, e sobra um contorno em forma de anel: é o eclipse solar anular.\n\nAs três afirmativas são verdadeiras. **Alternativa E.**"
+ },
+ {
+  "id": "pensi26-c1-f05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Termometria e Dilatação|Lâmina bimetálica"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-f05.png",
+  "st": "Uma das grandes dificuldades da impressão 3D é o controle de Temperatura, uma vez que materiais como a Acrilonitrila Butadieno Estireno (ABS), por serem trabalhados em temperaturas mais altas, são mais suscetíveis a empenar. Para evitar isso, utiliza-se uma cola na mesa de impressão, evitando que a peça se entorte:\n\n{{fig}}\n\nAo imprimir uma haste de $200\\ \\mathrm{mm}$ de comprimento e $10\\ \\mathrm{mm}$ de altura, Marins viu que a haste havia empenado.\n\nDados:\n\n- Temperatura da Mesa de Impressão: $100\\ ^\\circ\\mathrm{C}$\n- Temperatura Ambiente: $20\\ ^\\circ\\mathrm{C}$\n- Deformação máxima suportada pela cola: $\\Delta x=1\\ \\mathrm{mm}$\n- Coeficiente de Dilatação da ABS: $5\\cdot10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$\n- Considere que a haste pode ser aproximada para duas partes de mesma altura, com temperaturas constantes.\n\nDessa forma, assinale a temperatura mínima da face superior da haste para que este evento ocorra:",
+  "alts": [
+   "$60\\ ^\\circ\\mathrm{C}$",
+   "$50\\ ^\\circ\\mathrm{C}$",
+   "$80\\ ^\\circ\\mathrm{C}$",
+   "$40\\ ^\\circ\\mathrm{C}$",
+   "$30\\ ^\\circ\\mathrm{C}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-f05-r1.png"
+  ],
+  "res": "As duas metades da haste têm temperaturas diferentes, então uma dilata mais que a outra, como em uma lâmina bimetálica. O valor máximo de $\\Delta x$ suportado pela cola é $1\\ \\mathrm{mm}$, o que determina o ângulo $\\theta$ do setor circular formado pela haste:\n\n{{figr}}\n\nO ângulo entre a tangente no ponto médio e a corda até a extremidade é metade do ângulo central $\\theta/2$, ou seja, $\\theta/4$. Aproximando o comprimento horizontal para $100\\ \\mathrm{mm}$ e usando $\\tan x\\approx x$:\n\n$$\\frac{\\Delta x}{100}=\\tan\\frac\\theta4\\approx\\frac\\theta4\\quad\\Rightarrow\\quad\\theta=\\frac{4\\cdot1}{100}=0{,}04\\ \\mathrm{rad}$$\n\nCada metade tem espessura $e=5\\ \\mathrm{mm}$. Para as linhas médias das duas partes:\n\n$$\\left(R-\\frac e2\\right)\\theta=L_0(1+\\alpha\\Delta T_1),\\qquad\\left(R+\\frac e2\\right)\\theta=L_0(1+\\alpha\\Delta T_2)$$\n\ncom $\\Delta T_2=100-20=80\\ ^\\circ\\mathrm{C}$ e $\\Delta T_1=T_s-20$. Da segunda equação:\n\n$$(R+2{,}5)\\cdot0{,}04=200\\,(1+5\\cdot10^{-5}\\cdot80)\\quad\\Rightarrow\\quad R=5017{,}5\\ \\mathrm{mm}$$\n\nSubstituindo na primeira:\n\n$$(5017{,}5-2{,}5)\\cdot0{,}04=200\\,[1+5\\cdot10^{-5}(T_s-20)]$$\n\n$$5015=5000+0{,}25\\,(T_s-20)\\quad\\Rightarrow\\quad\\boxed{T_s=80\\ ^\\circ\\mathrm{C}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c1-f06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Indução"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-f06.png",
+  "st": "Um objeto metálico carregado positivamente, com carga $+Q$, é aproximado de um eletroscópio de folhas, que foi previamente carregado negativamente com carga igual a $-Q$. Veja as afirmativas:\n\n{{fig}}\n\nI - À medida que o objeto for se aproximando do eletroscópio, as folhas vão se abrindo além do que já estavam.\n\nII - À medida que o objeto for se aproximando, as folhas permanecem como estavam.\n\nIII - Se o objeto tocar o terminal externo do eletroscópio, as folhas devem necessariamente fechar-se.\n\nNeste caso, pode-se afirmar que:",
+  "alts": [
+   "Somente a afirmativa I é correta.",
+   "As afirmativas II e III são corretas.",
+   "Afirmativas I e III são corretas.",
+   "Somente a afirmativa III é correta.",
+   "Nenhuma das afirmativas é correta."
+  ],
+  "g": 3,
+  "gab": null,
+  "res": "**Afirmativa I: incorreta.** Quando o objeto se aproxima, sua carga positiva atrai os elétrons do eletroscópio para o terminal. A quantidade de elétrons nas folhas diminui, a repulsão entre elas também diminui e as folhas se aproximam, em vez de se abrirem mais.\n\n**Afirmativa II: incorreta.** Pelo mesmo motivo, as folhas se aproximam conforme o objeto chega perto.\n\n**Afirmativa III: correta.** No contato, as cargas se redistribuem entre os dois corpos. A carga total é\n\n$$-Q+Q=0$$\n\nO eletroscópio fica neutro, as folhas deixam de se repelir e se fecham.\n\nSomente a afirmativa III é correta. **Alternativa D.**"
+ },
+ {
+  "id": "pensi26-c1-f07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Termometria e Dilatação|Escalas de Temperatura"
+  ],
+  "fig": null,
+  "st": "Sabe-se que a escala hipotética $X$ é definida em função de uma temperatura $T_F$, qualquer da escala Fahrenheit, de acordo com a equação abaixo:\n\n$$T_X=\\frac{25}{(2297)^2}\\,T_F^2+\\frac{15}{2297}\\,T_F+25$$\n\nDetermine o menor valor possível que se pode utilizar na escala $X$:",
+  "alts": [
+   "$22{,}75\\ ^\\circ\\mathrm{X}$",
+   "$23\\ ^\\circ\\mathrm{X}$",
+   "$25\\ ^\\circ\\mathrm{X}$",
+   "$-689{,}1\\ ^\\circ\\mathrm{X}$",
+   "$-754{,}2\\ ^\\circ\\mathrm{X}$"
+  ],
+  "g": 1,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-f07-r1.png"
+  ],
+  "res": "O gráfico de $T_X$ por $T_F$ é uma parábola com concavidade para cima, pois o coeficiente do termo quadrático é positivo. A primeira ideia seria usar o vértice:\n\n$$y_v=-\\frac{\\Delta}{4a}=\\frac{4\\cdot25\\cdot25-15^2}{4\\cdot25}=22{,}75\\ ^\\circ\\mathrm{X}$$\n\nEsse valor está nas opções, mas é uma pegadinha. A temperatura correspondente em Fahrenheit é\n\n$$T_{F,v}=-\\frac{b}{2a}=-\\frac{15\\cdot2297}{50}=-689{,}1\\ ^\\circ\\mathrm{F}$$\n\nEm Celsius:\n\n$$\\frac C5=\\frac{-689{,}1-32}{9}\\quad\\Rightarrow\\quad C\\approx-400{,}6\\ ^\\circ\\mathrm{C}$$\n\nEssa temperatura está abaixo do zero absoluto, portanto o vértice não pode ser atingido. O gráfico começa no zero absoluto, que em Fahrenheit vale\n\n$$\\frac{-273}{5}=\\frac{F-32}{9}\\quad\\Rightarrow\\quad F=-459{,}4\\ ^\\circ\\mathrm{F}$$\n\n{{figr}}\n\nÀ direita do vértice a função é crescente, então o mínimo ocorre em $T_F=-459{,}4=-\\dfrac{2297}{5}$:\n\n$$T_{X,min}=\\frac{25}{2297^2}\\cdot\\frac{2297^2}{25}-\\frac{15}{2297}\\cdot\\frac{2297}{5}+25=1-3+25$$\n\n$$\\boxed{T_{X,min}=23\\ ^\\circ\\mathrm{X}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c1-f08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Lei de Coulomb",
+   "Estática dos sólidos|Equilíbrio de Torque"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-f08.png",
+  "st": "Três corpos possuidores de massa e carga estão em equilíbrio como demonstra a figura abaixo:\n\n{{fig}}\n\nDados:\n\n- $Q=q/3$\n- $h=L\\sqrt3$\n\nDetermine o valor de $M$ em função de $m$ para que esta situação de equilíbrio seja possível:",
+  "alts": [
+   "$2m$",
+   "$4m$",
+   "$m/2$",
+   "$3m$",
+   "$m$"
+  ],
+  "g": 2,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-f08-r1.png",
+   "figuras/pensi-2026/pensi26-c1-f08-r2.png",
+   "figuras/pensi-2026/pensi26-c1-f08-r3.png"
+  ],
+  "res": "Primeiro encontramos os ângulos da figura. A distância $x$ entre as cargas $-q$ e $+Q$ sai da lei dos cossenos:\n\n{{figr}}\n\n$$x=\\sqrt{L^2+(L\\sqrt3)^2-2L\\cdot L\\sqrt3\\cos30^\\circ}=L$$\n\nO triângulo é isósceles, o que permite marcar os demais ângulos:\n\n{{figr2}}\n\nA distância entre as duas cargas $-q$ também é $2L\\,\\mathrm{sen}\\,30^\\circ=L$. Sejam $F_{el2}$ a força entre $-q$ e $+Q$ e $F_{el1}$ a força entre as duas cargas $-q$:\n\n{{figr3}}\n\nEquilíbrio vertical da carga $+Q$:\n\n$$2F_{el2}\\cos30^\\circ=Mg\\quad\\Rightarrow\\quad\\frac{kqQ\\sqrt3}{L^2}=Mg\\qquad(\\text{i})$$\n\nEquilíbrio horizontal e vertical da carga $-q$:\n\n$$\\frac T2+\\frac{kqQ}{2L^2}=\\frac{kq^2}{L^2}\\qquad(\\text{ii})$$\n\n$$\\frac{T\\sqrt3}{2}=mg+\\frac{kqQ\\sqrt3}{2L^2}\\qquad(\\text{iii})$$\n\nMultiplicando (ii) por $\\sqrt3$, eliminando $T$ com (iii) e usando $Q=q/3$:\n\n$$m=\\frac{kq\\sqrt3}{gL^2}(q-Q)=\\frac{2kq^2\\sqrt3}{3gL^2}$$\n\nDe (i):\n\n$$M=\\frac{kqQ\\sqrt3}{gL^2}=\\frac{kq^2\\sqrt3}{3gL^2}$$\n\nDividindo as duas expressões, $\\dfrac mM=2$:\n\n$$\\boxed{M=\\frac m2}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c1-f09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem"
+  ],
+  "fig": null,
+  "st": "Um objeto real é posto em frente de um espelho esférico gaussiano. Inicialmente, observa-se uma imagem 2 vezes maior que o objeto. Em seguida, o objeto foi movimentado $9\\ \\mathrm{cm}$ em direção ao espelho, situação na qual foi observada uma imagem 4 vezes maior que o objeto. Nesse caso, assinale a alternativa que contém o raio desse espelho:",
+  "alts": [
+   "$36\\ \\mathrm{cm}$",
+   "$18\\ \\mathrm{cm}$",
+   "$24\\ \\mathrm{cm}$",
+   "$27\\ \\mathrm{cm}$",
+   "$42\\ \\mathrm{cm}$"
+  ],
+  "g": 2,
+  "gab": null,
+  "res": "Como a imagem é maior que o objeto, o espelho só pode ser côncavo. A imagem ampliada pode ser real ou virtual, então testamos os casos e comparamos com as alternativas. Sejam $p$ e $p'$ as posições iniciais do objeto e da imagem, e $d=p-9$ e $d'$ as finais.\n\nNa posição inicial, com imagem real:\n\n$$\\frac{p'}{p}=2\\quad\\Rightarrow\\quad\\frac1f=\\frac1p+\\frac1{2p}\\quad\\Rightarrow\\quad p=\\frac{3f}{2}$$\n\n**1º caso: a imagem final é real** (objeto ainda entre o centro e o foco).\n\n$$d'=4d\\quad\\Rightarrow\\quad\\frac1f=\\frac1d+\\frac1{4d}\\quad\\Rightarrow\\quad d=\\frac{5f}{4}$$\n\n$$\\frac{5f}{4}=\\frac{3f}{2}-9\\quad\\Rightarrow\\quad f=36\\ \\mathrm{cm}\\quad\\Rightarrow\\quad R=72\\ \\mathrm{cm}$$\n\nEsse valor não está nas alternativas.\n\n**2º caso: a imagem final é virtual** (objeto passa para entre o foco e o vértice, $d'<0$).\n\n$$d'=-4d\\quad\\Rightarrow\\quad\\frac1f=\\frac1d-\\frac1{4d}\\quad\\Rightarrow\\quad d=\\frac{3f}{4}$$\n\n$$\\frac{3f}{4}=\\frac{3f}{2}-9\\quad\\Rightarrow\\quad f=12\\ \\mathrm{cm}$$\n\n$$\\boxed{R=2f=24\\ \\mathrm{cm}}$$\n\n**Alternativa C.**"
+ },
+ {
+  "id": "pensi26-c1-f10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Cinemática escalar|Gráficos",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-f10.png",
+  "st": "Uma partícula carregada negativamente está se movendo na direção $+x$ quando entra em um campo elétrico uniforme atuando nessa mesma direção e sentido. Considerando que sua posição em $t=0\\ \\mathrm{s}$ é $x=0\\ \\mathrm{m}$, assinale a opção que indica qual gráfico representa melhor a posição da partícula como função do tempo durante o primeiro segundo?\n\n{{fig}}",
+  "alts": [
+   "Gráfico I",
+   "Gráfico II",
+   "Gráfico III",
+   "Gráfico IV",
+   "Gráfico V"
+  ],
+  "g": 4,
+  "gab": null,
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-f10-r1.png"
+  ],
+  "res": "O campo elétrico tem a direção e o sentido de $+x$. Como a carga é negativa, a força elétrica aponta no sentido oposto, $-x$, e a aceleração é constante e negativa.\n\n{{figr}}\n\n$$x(t)=v_0t-\\frac{|a|t^2}{2}$$\n\nO gráfico deve ser uma parábola com concavidade para baixo, começando na origem com inclinação positiva. O único que satisfaz isso é o gráfico V.\n\n**Alternativa E.**"
+ },
+ {
+  "id": "pensi26-c1-f11",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 11,
+  "ass": [
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": null,
+  "st": "Um objeto é lançado verticalmente de um ponto alto num local onde a gravidade vale $10\\ \\mathrm{m/s^2}$. Sabendo que a razão das distâncias percorridas no 5º segundo e no 7º segundo de queda é de $\\dfrac{9}{14}$ e que a altura do lançamento é de $360\\ \\mathrm{m}$, determine a velocidade aproximada de impacto com o solo.",
+  "alts": [
+   "$75\\ \\mathrm{m/s}$",
+   "$85\\ \\mathrm{m/s}$",
+   "$90\\ \\mathrm{m/s}$",
+   "$95\\ \\mathrm{m/s}$",
+   "$100\\ \\mathrm{m/s}$"
+  ],
+  "g": 1,
+  "gab": null,
+  "res": "Basta descobrir a velocidade de lançamento $v_0$. Com o sentido positivo para cima, $v=v_0-gt$.\n\nO $n$-ésimo segundo é o intervalo de $t=n-1$ a $t=n$. No MUV, a velocidade média em um trecho é a média das velocidades inicial e final desse trecho:\n\n$$v_n=\\frac{[v_0-g(n-1)]+[v_0-gn]}{2}=v_0+\\frac g2-gn$$\n\nComo o intervalo dura $1\\ \\mathrm{s}$, esse valor é numericamente igual ao deslocamento $\\Delta S_n$. Para $n=5$ e $n=7$:\n\n$$\\frac{v_0+5-50}{v_0+5-70}=\\frac{v_0-45}{v_0-65}=\\frac{9}{14}$$\n\n$$14v_0-630=9v_0-585\\quad\\Rightarrow\\quad v_0=9\\ \\mathrm{m/s}$$\n\nO objeto foi lançado para cima com $9\\ \\mathrm{m/s}$. Por Torricelli:\n\n$$v_f^2=9^2+2\\cdot10\\cdot360=7281\\quad\\Rightarrow\\quad\\boxed{v_f\\approx85{,}3\\ \\mathrm{m/s}}$$\n\n**Alternativa B.**"
+ },
+ {
+  "id": "pensi26-c1-f12",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Objetiva",
+  "disc": "Física",
+  "n": 12,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
+   "Cinemática escalar|Lançamento Vertical e Queda Livre"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-f12.png",
+  "st": "Um objeto é lançado verticalmente para cima a partir do chão. A 5 metros de distância, posicionado em um plano vertical, está um espelho plano, que inicia seu movimento perpendicularmente ao seu plano, afastando-se do objeto. Considere a velocidade de lançamento do objeto como $v_o=25\\ \\mathrm{m/s}$, a aceleração da gravidade como $g=10\\ \\mathrm{m/s^2}$ e a velocidade do espelho constante e igual a $3\\ \\mathrm{m/s}$. Determine a distância final entre a imagem e o objeto, no instante que este atinge o solo.\n\n{{fig}}",
+  "alts": [
+   "$40\\ \\mathrm{m}$",
+   "$50\\ \\mathrm{m}$",
+   "$35\\ \\mathrm{m}$",
+   "$25\\ \\mathrm{m}$",
+   "$60\\ \\mathrm{m}$"
+  ],
+  "g": 0,
+  "gab": null,
+  "res": "Basta descobrir a distância entre o espelho e o objeto no instante em que este atinge o solo. O tempo de voo é\n\n$$h=v_ot-\\frac{gt^2}{2}=0\\quad\\Rightarrow\\quad t=\\frac{2v_o}{g}=\\frac{2\\cdot25}{10}=5\\ \\mathrm{s}$$\n\nNesse tempo, o espelho se desloca\n\n$$\\Delta S=v_e\\,\\Delta t=3\\cdot5=15\\ \\mathrm{m}$$\n\nComo estava inicialmente a $5\\ \\mathrm{m}$ do objeto, o espelho estará a $20\\ \\mathrm{m}$ dele. A imagem fica à mesma distância do espelho, do outro lado, logo a distância entre objeto e imagem é\n\n$$\\boxed{2\\cdot20=40\\ \\mathrm{m}}$$\n\n**Alternativa A.**"
+ },
+ {
+  "id": "pensi26-c1-d01",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 1,
+  "ass": [
+   "Cinemática escalar|Derivada"
+  ],
+  "fig": null,
+  "st": "O engenheiro Muniz projetou um foguete espacial para se alcançar a velocidade de $8000\\ \\mathrm{m/s}$. Sabe-se que o foguete sai do chão com velocidade inicial nula, e com aceleração de aproximadamente $3G$ (três vezes a aceleração da gravidade). A aceleração do seu foguete aumenta ao longo do tempo, uma vez que o combustível vai sendo consumido, e consequentemente a massa do foguete vai diminuindo. Pode-se considerar que a aceleração do foguete aumenta linearmente em uma taxa de $1\\ \\mathrm{m/s^2}$ a cada segundo.\n\nResponda o que se pede:\n\na) Quanto tempo levará para que o foguete alcance a velocidade desejada?\n\nb) Assim que o foguete estiver na velocidade desejada, ele estará a que altura do chão?",
+  "gab": "a) $t=100\\ \\mathrm{s}$; b) $H\\approx316{,}7\\ \\mathrm{km}$",
+  "res": "**a)** A aceleração cresce linearmente com o tempo:\n\n$$a(t)=a_0+kt=30+t$$\n\nem que $k=1\\ \\mathrm{m/s^3}$ é a taxa de crescimento da aceleração. A velocidade é variada por uma aceleração linear da mesma forma que, no MRUV, a posição é variada por uma velocidade linear. Então $V(t)$ tem a forma da função posição do MRUV (é a função cuja derivada é $a(t)$):\n\n$$V(t)=V_0+a_0t+\\frac{kt^2}{2}=30t+\\frac{t^2}{2}$$\n\nIgualando a $8000\\ \\mathrm{m/s}$:\n\n$$t^2+60t-16000=0\\quad\\Rightarrow\\quad\\boxed{t=100\\ \\mathrm{s}}$$\n\n**b)** A função posição é aquela cuja derivada é $V(t)=30t+\\dfrac{t^2}{2}$. Termo a termo:\n\n- o termo $30t$ vem da derivada de $15t^2$;\n- o termo $\\dfrac{t^2}{2}$ vem da derivada de $\\dfrac{t^3}{6}$.\n\nComo o foguete parte do chão:\n\n$$S(t)=\\frac{t^3}{6}+15t^2$$\n\nPara $t=100\\ \\mathrm{s}$:\n\n$$H=\\frac{100^3}{6}+15\\cdot100^2\\approx3{,}167\\cdot10^5\\ \\mathrm{m}$$\n\n$$\\boxed{H\\approx316{,}7\\ \\mathrm{km}}$$"
+ },
+ {
+  "id": "pensi26-c1-d02",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 2,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Campo Elétrico",
+   "MHS|Pêndulo"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d02.png",
+  "st": "André é um aluno muito curioso, e após a aula de eletrostática decidiu calcular o valor do campo elétrico produzido por corpos diferentes daqueles que são apresentados em sala de aula. Diante disso, ajude o André a responder os seguintes itens sobre anéis eletrizados, sabendo que não há atuação da gravidade.\n\n{{fig}}\n\na) Calcule o valor do campo elétrico $\\vec E$ produzido por um anel eletrizado positivamente com carga $+Q$, de raio $R$, a uma distância $d$ do seu centro e sob o seu eixo de simetria. Se baseie na Figura 1.\n\nb) Utilizando o resultado encontrado no item a, calcule o valor do período $T$ de um pêndulo formado por um corpo eletrizado com carga $-q$. Para isso considere que o sistema realize pequenas oscilações ($\\theta$ muito pequeno) e se baseie na Figura 2. Use $T=2\\pi\\sqrt{\\dfrac{L}{g_{ap}}}$.",
+  "gab": "a) $E=\\dfrac{kQd}{(R^2+d^2)^{3/2}}$; b) $T=2\\pi\\sqrt{\\dfrac{m\\ell(R^2+d^2)^{3/2}}{kQqd}}$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-d02-r1.png",
+   "figuras/pensi-2026/pensi26-c1-d02-r2.png"
+  ],
+  "res": "**a)** Uma pequena porção de carga $\\Delta q$ do anel produz, no ponto considerado, um campo semelhante ao de uma carga puntiforme:\n\n{{figr}}\n\n$$\\Delta E=\\frac{k\\,\\Delta q}{\\left(\\sqrt{R^2+d^2}\\right)^2}=\\frac{k\\,\\Delta q}{R^2+d^2}$$\n\nPor simetria, as componentes $\\Delta E\\,\\mathrm{sen}\\,\\alpha$ se cancelam com as dos pontos diametralmente opostos, e o campo resultante está sobre o eixo do anel. Somando as componentes $\\Delta E\\cos\\alpha$, com $\\cos\\alpha=\\dfrac{d}{\\sqrt{R^2+d^2}}$ igual para todas as porções:\n\n$$E=\\frac{k}{R^2+d^2}\\cdot\\frac{d}{\\sqrt{R^2+d^2}}\\,(\\Delta q_1+\\Delta q_2+\\Delta q_3+\\dots)$$\n\nA soma de todas as cargas é $Q$:\n\n$$\\boxed{E=\\frac{kQd}{(R^2+d^2)^{3/2}}}$$\n\n**b)** Não há gravidade. A força elétrica do anel ($+Q$) sobre a carga $-q$ é de atração, para baixo, e faz o papel do peso:\n\n{{figr2}}\n\nA gravidade aparente é a aceleração causada por essa força:\n\n$$g_{ap}=\\frac{F_e}{m}=\\frac{qE}{m}=\\frac{kQqd}{m(R^2+d^2)^{3/2}}$$\n\nPara um pêndulo de comprimento $\\ell$ em pequenas oscilações:\n\n$$T=2\\pi\\sqrt{\\frac{\\ell}{g_{ap}}}\\quad\\Rightarrow\\quad\\boxed{T=2\\pi\\sqrt{\\frac{m\\ell\\,(R^2+d^2)^{3/2}}{kQqd}}}$$"
+ },
+ {
+  "id": "pensi26-c1-d03",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 3,
+  "ass": [
+   "Calorimetria|Fourier",
+   "Calorimetria|Stefan-Boltzmann"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d03.png",
+  "st": "Um engenheiro do ITA está perdido na Antártida, e, para sobreviver ao frio, decide construir um iglu em formato de hemisfério de raio $R$ para se abrigar. O engenheiro, bom entendedor de estruturas mecânicas, decide montar o iglu em três camadas diferentes: A primeira camada possui espessura $2e$, a segunda possui espessura $e$, e a terceira possui espessura $e/2$. Sabe-se que ele dividiu as camadas de forma a todas possuírem mesma altura no iglu, pois isso garante que a área da parede de cada camada na estrutura é igual. Além disso, o engenheiro possui uma lamparina de óleo para iluminar o ambiente.\n\n{{fig}}\n\nO engenheiro sabe que a temperatura externa é $T_e$, e o coeficiente de condutividade térmica do gelo utilizado é $k$. Além disso, tem sabido que o corpo humano irradia calor continuamente em uma taxa de Joules por segundo igual a $P$. Considerando a lamparina como um corpo negro de área superficial $A$ e temperatura $T_l$, calcule a temperatura $T_i$ que o engenheiro terá que sustentar dentro do iglu (considere esta a temperatura quando o sistema atingir o equilíbrio).\n\nObs: Considere o raio do hemisfério muito maior que a espessura da estrutura e considere desprezível as trocas de calor com o chão.",
+  "gab": "$T_i=T_e+\\dfrac{3e}{7\\pi R^2k}\\left(P+\\sigma AT_l^4\\right)$",
+  "res": "No equilíbrio, a taxa de calor fornecida ao interior do iglu é igual à taxa que sai pelas paredes.\n\nA taxa que entra é a soma da irradiação do corpo humano com a da lamparina:\n\n$$\\Phi_{entra}=P+\\sigma AT_l^4\\qquad(\\text{i})$$\n\nA taxa que sai é a condução pelas três camadas, que estão em paralelo entre as temperaturas $T_i$ e $T_e$:\n\n$$\\Phi_{sai}=\\frac{kA_c(T_i-T_e)}{2e}+\\frac{kA_c(T_i-T_e)}{e}+\\frac{kA_c(T_i-T_e)}{e/2}=\\frac{kA_c(T_i-T_e)}{e}\\left(\\frac12+1+2\\right)$$\n\nA área de cada camada é $\\dfrac13$ da área do hemisfério:\n\n$$A_c=\\frac13\\cdot\\frac{4\\pi R^2}{2}=\\frac{2\\pi R^2}{3}$$\n\nPortanto:\n\n$$\\Phi_{sai}=\\frac{7\\pi R^2k\\,(T_i-T_e)}{3e}\\qquad(\\text{ii})$$\n\nIgualando (i) e (ii):\n\n$$\\boxed{T_i=T_e+\\frac{3e}{7\\pi R^2k}\\left(P+\\sigma AT_l^4\\right)}$$"
+ },
+ {
+  "id": "pensi26-c1-d04",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 4,
+  "ass": [
+   "Análise Dimensional|Análise Dimensional",
+   "Acústica|Velocidade do Som"
+  ],
+  "fig": null,
+  "st": "Sejam $T$, $P$, $V$ e $\\rho$, respectivamente, a temperatura, a pressão, o volume e a densidade de massa de um meio gasoso no qual há propagação de ondas sonoras.\n\na) Supondo uma expressão empírica para a velocidade da onda sonora em um gás, $v_s=KT^aP^bV^c\\rho^d$, em que $K$ é um número real, determine os expoentes $a$, $b$, $c$ e $d$.\n\nb) Considere uma onda sonora que se propaga em um sistema composto por dois ambientes contendo, respectivamente, os gases neônio, mantido à temperatura $T_1$, e nitrogênio, à temperatura $T_2=5T_1/3$. Os ambientes estão separados entre si por uma membrana fina, impermeável e termoisolante, que permite a transmissão do som de um para outro ambiente. Considerando a constante do item anterior dada por $K=\\sqrt\\gamma$, em que $\\gamma$ é o coeficiente de Poisson do meio gasoso no qual o som se propaga, determine a razão numérica entre as respectivas velocidades de propagação do som nos gases.",
+  "gab": "a) $a=0,\\ b=\\dfrac12,\\ c=0,\\ d=-\\dfrac12$; b) $\\dfrac{v_{Ne}}{v_{N_2}}=\\sqrt{\\dfrac{5M_{N_2}}{7M_{Ne}}}=1$",
+  "res": "**a)** As unidades no SI são $[v_s]=\\mathrm{m/s}$, $[T]=\\mathrm K$, $[P]=\\mathrm{N/m^2}=\\mathrm{kg\\cdot m^{-1}\\cdot s^{-2}}$, $[V]=\\mathrm{m^3}$ e $[\\rho]=\\mathrm{kg/m^3}$. Substituindo na expressão:\n\n$$\\mathrm{m\\cdot s^{-1}}=\\mathrm K^{a}\\cdot\\mathrm{kg}^{\\,b+d}\\cdot\\mathrm m^{\\,3c-3d-b}\\cdot\\mathrm s^{-2b}$$\n\nComparando os expoentes:\n\n$$a=0,\\qquad-2b=-1,\\qquad b+d=0,\\qquad3c-3d-b=1$$\n\n$$\\boxed{a=0,\\quad b=\\frac12,\\quad c=0,\\quad d=-\\frac12}$$\n\n**b)** Pelo item a, com $K=\\sqrt\\gamma$:\n\n$$v_s=\\sqrt{\\frac{\\gamma P}{\\rho}}$$\n\nA membrana é fina e separa os gases em equilíbrio, então as pressões são iguais. Com $\\rho=\\dfrac{PM}{RT}$:\n\n$$v_s=\\sqrt{\\frac{\\gamma RT}{M}}$$\n\nO neônio é monoatômico ($\\gamma=5/3$) e o nitrogênio é diatômico ($\\gamma=7/5$). Com $\\dfrac{T_1}{T_2}=\\dfrac35$:\n\n$$\\frac{v_{Ne}}{v_{N_2}}=\\sqrt{\\frac{5/3}{7/5}\\cdot\\frac{T_1}{T_2}\\cdot\\frac{M_{N_2}}{M_{Ne}}}=\\sqrt{\\frac{25}{21}\\cdot\\frac35\\cdot\\frac{M_{N_2}}{M_{Ne}}}=\\sqrt{\\frac{5M_{N_2}}{7M_{Ne}}}$$\n\nCom $M_{N_2}=28\\ \\mathrm{g/mol}$ e $M_{Ne}=20\\ \\mathrm{g/mol}$:\n\n$$\\boxed{\\frac{v_{Ne}}{v_{N_2}}=\\sqrt{\\frac{5\\cdot28}{7\\cdot20}}=1}$$"
+ },
+ {
+  "id": "pensi26-c1-d05",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 5,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Plano",
+   "Cinemática vetorial|Lançamento Oblíquo"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d05.png",
+  "st": "Um espelho plano é arremessado a partir do solo com uma velocidade $v_e=20\\ \\mathrm{m/s}$ perpendicular a seu próprio plano. No chão, uma partícula pontual parte da origem de um sistema de coordenadas e se move com velocidade constante igual a $v_o=6\\sqrt3\\ \\mathrm{m/s}$, conforme mostrado na figura abaixo.\n\n{{fig}}\n\nEstando a base do espelho inicialmente a uma distância $20\\sqrt3\\ \\mathrm{m}$ do objeto e considerando a aceleração da gravidade $g=10\\ \\mathrm{m/s^2}$, determine:\n\na) A posição inicial da imagem\n\nb) A velocidade do espelho em função do tempo\n\nc) A posição da imagem em função do tempo $t$, referente ao movimento antes do espelho encostar no solo.",
+  "gab": "a) $P_0=(30\\sqrt3;\\ 30)\\ \\mathrm{m}$; b) $\\vec v=(10\\sqrt3;\\ 10-10t)\\ \\mathrm{m/s}$; c) $S=\\left(30\\sqrt3+17\\sqrt3\\,t-\\dfrac{5\\sqrt3}{2}t^2;\\ 30+11t-\\dfrac52t^2\\right)\\ \\mathrm{m}$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-d05-r1.png"
+  ],
+  "res": "**a)** A distância $d$ do objeto ao plano do espelho é o cateto de um triângulo retângulo de hipotenusa $D=20\\sqrt3\\ \\mathrm{m}$:\n\n$$d=D\\,\\mathrm{sen}\\,60^\\circ=20\\sqrt3\\cdot\\frac{\\sqrt3}{2}=30\\ \\mathrm{m}$$\n\nA imagem está a $30\\ \\mathrm{m}$ do outro lado do espelho, portanto a $60\\ \\mathrm{m}$ do objeto, em uma direção que faz $30^\\circ$ com a horizontal:\n\n{{figr}}\n\n$$P_0=(60\\cos30^\\circ;\\ 60\\,\\mathrm{sen}\\,30^\\circ)\\quad\\Rightarrow\\quad\\boxed{P_0=(30\\sqrt3;\\ 30)\\ \\mathrm{m}}$$\n\n**b)** O espelho faz um lançamento oblíquo: a velocidade em $x$ é constante e a velocidade em $y$ varia com a gravidade.\n\n$$v_x=20\\cos30^\\circ=10\\sqrt3\\ \\mathrm{m/s},\\qquad v_y=20\\,\\mathrm{sen}\\,30^\\circ-10t$$\n\n$$\\boxed{\\vec v_{espelho}=(10\\sqrt3;\\ 10-10t)\\ \\mathrm{m/s}}$$\n\n**c)** Separamos as velocidades nas componentes perpendicular ($\\perp$, a $30^\\circ$ acima da horizontal) e paralela ($\\parallel$) ao espelho. Para a imagem, a componente paralela do objeto se mantém, a perpendicular inverte o sentido, a perpendicular do espelho conta em dobro e a paralela do espelho não influi:\n\n$$\\vec v_i=\\vec v_{o\\parallel}-\\vec v_{o\\perp}+2\\,\\vec v_{e\\perp}$$\n\nAs componentes são\n\n$$v_{o\\perp}=6\\sqrt3\\cos30^\\circ=9\\ \\mathrm{m/s},\\qquad v_{o\\parallel}=6\\sqrt3\\,\\mathrm{sen}\\,30^\\circ=3\\sqrt3\\ \\mathrm{m/s},\\qquad v_{e\\perp}=20-10t\\,\\mathrm{sen}\\,30^\\circ=20-5t$$\n\nAssim, a imagem tem velocidade perpendicular\n\n$$v_{i\\perp}=2(20-5t)-9=31-10t$$\n\nDecompondo nos eixos $x$ e $y$:\n\n$$V_x=(31-10t)\\frac{\\sqrt3}{2}+3\\sqrt3\\cdot\\frac12=17\\sqrt3-5\\sqrt3\\,t$$\n\n$$V_y=(31-10t)\\frac12-3\\sqrt3\\cdot\\frac{\\sqrt3}{2}=11-5t$$\n\nCada componente tem a forma $V=V_0+at$, ou seja, é um MUV. Partindo de $P_0$:\n\n$$\\boxed{S_i=\\left(30\\sqrt3+17\\sqrt3\\,t-\\frac{5\\sqrt3}{2}\\,t^2;\\ \\ 30+11t-\\frac52\\,t^2\\right)\\ \\mathrm{m}}$$"
+ },
+ {
+  "id": "pensi26-c1-d06",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 6,
+  "ass": [
+   "Calorimetria|Calor Sensível e Latente"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d06.png",
+  "st": "Em busca de reproduzir um vídeo viral da internet, os amigos Lucas e Matheus decidiram pegar uma esfera e aquecê-la para, em seguida, jogarem no topo de um bloco cúbico de gelo, de lado $20\\ \\mathrm{cm}$ e $7{,}6\\ \\mathrm{kg}$ de massa. Para esse experimento, foi utilizada uma esfera metálica cujo calor específico, raio e massa são, respectivamente, $0{,}1\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm{C}$, $6\\ \\mathrm{cm}$ e $6{,}4\\ \\mathrm{kg}$. A esfera foi aquecida com o auxílio de maçaricos, alcançando uma temperatura $T$.\n\nAo posicionar a esfera em cima do bloco de gelo, cuja temperatura era de $0\\ ^\\circ\\mathrm{C}$, observou-se que ao mesmo tempo que a esfera derretia o gelo, parte da água sofria vaporização. Após alguns minutos, a esfera atingiu o equilíbrio, alcançando uma profundidade $h=15\\ \\mathrm{cm}$, obtendo a seguinte configuração:\n\n{{fig}}\n\nEm seguida, os amigos decidiram medir o peso da água líquida restante, obtendo $1\\ \\mathrm{kg}$. Dados os calores latentes de fusão e vaporização da água, $80\\ \\mathrm{cal/g}$ e $540\\ \\mathrm{cal/g}$ e seu calor específico $1\\ \\mathrm{cal/g}\\,{}^\\circ\\mathrm{C}$, determine qual a temperatura inicial da esfera metálica.\n\nObs: Considere que nenhum líquido transborda do bloco, e que todo vapor d'água escapa imediatamente do sistema após a vaporização, não sendo aquecido pelos componentes. Considere também $\\pi\\approx3$.",
+  "gab": "$T\\approx500\\ ^\\circ\\mathrm{C}$",
+  "res": "Depois do equilíbrio, a esfera e a água restante estão à temperatura do gelo, $0\\ ^\\circ\\mathrm{C}$. Todo o calor cedido pela esfera serviu para derreter gelo e para aquecer até $100\\ ^\\circ\\mathrm{C}$ e vaporizar parte da água:\n\n$$m_ec_e(0-T)+m_{derr}L_f+m_{vap}\\,c_a\\cdot100+m_{vap}L_v=0$$\n\n$$-6400\\cdot0{,}1\\,T+80\\,m_{derr}+100\\,m_{vap}+540\\,m_{vap}=0$$\n\nA massa derretida é a do gelo que ocupava o volume da cavidade. A densidade do gelo é\n\n$$\\rho=\\frac{7600}{20^3}=0{,}95\\ \\mathrm{g/cm^3}$$\n\nA cavidade é formada por um cilindro de altura $h-R$ e um hemisfério, ambos de raio $R$:\n\n$$V=\\pi R^2(h-R)+\\frac23\\pi R^3=\\pi R^2h-\\frac13\\pi R^3=468\\pi\\approx1404\\ \\mathrm{cm^3}$$\n\nLogo:\n\n$$m_{derr}=1404\\cdot0{,}95=1333{,}8\\ \\mathrm g$$\n\nRestou $1000\\ \\mathrm g$ de água líquida, então $m_{vap}=333{,}8\\ \\mathrm g$. Substituindo:\n\n$$640\\,T=80\\cdot1333{,}8+100\\cdot333{,}8+540\\cdot333{,}8=320336$$\n\n$$\\boxed{T\\approx500\\ ^\\circ\\mathrm{C}}$$"
+ },
+ {
+  "id": "pensi26-c1-d07",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 7,
+  "ass": [
+   "Eletrização, Força e Campo elétrico|Fio Infinito",
+   "Dinâmica Curvilínea|Força Centrípeta"
+  ],
+  "fig": null,
+  "st": "Um fio retilíneo infinito, ao longo do eixo $z$, possui densidade linear de carga constante $\\lambda$. Uma partícula de massa $m$ e carga $q$ move-se no plano perpendicular ao fio, descrevendo uma circunferência de raio $R$ em torno do fio com velocidade constante $v$.\n\nObs: Desconsidere os efeitos gravitacionais.\n\na) Encontre a expressão de $v$ em função de $m$, $q$, $\\lambda$ e $R$.\n\nb) Determine o período $T$ da órbita.\n\nc) Determine quais combinações de sinais de $\\lambda$ e $q$ tornam a órbita possível e estável.",
+  "gab": "a) $v=\\sqrt{\\dfrac{|q\\lambda|}{2\\pi\\varepsilon_0m}}$; b) $T=2\\pi R\\sqrt{\\dfrac{2\\pi\\varepsilon_0m}{|q\\lambda|}}$; c) sinais opostos ($q\\lambda<0$)",
+  "res": "**a)** Aplicamos a lei de Gauss a um cilindro de raio $R$ e comprimento $L$ coaxial com o fio. A carga interna é $Q_{int}=\\lambda L$ e o fluxo atravessa apenas a área lateral, $A=2\\pi RL$:\n\n$$E\\cdot2\\pi RL=\\frac{\\lambda L}{\\varepsilon_0}\\quad\\Rightarrow\\quad E=\\frac{\\lambda}{2\\pi\\varepsilon_0R}$$\n\nA força elétrica é a resultante centrípeta. Em módulo:\n\n$$|q|E=\\frac{mv^2}{R}\\quad\\Rightarrow\\quad\\frac{|q\\lambda|}{2\\pi\\varepsilon_0R}=\\frac{mv^2}{R}$$\n\n$$\\boxed{v=\\sqrt{\\frac{|q\\lambda|}{2\\pi\\varepsilon_0m}}}$$\n\nA velocidade não depende de $R$.\n\n**b)** No movimento circular uniforme, $T=\\dfrac{2\\pi R}{v}$:\n\n$$\\boxed{T=2\\pi R\\sqrt{\\frac{2\\pi\\varepsilon_0m}{|q\\lambda|}}}$$\n\n**c)** Para que a partícula permaneça em órbita circular, a força $\\vec F=q\\vec E$ deve apontar para o fio.\n\n- Se $\\lambda>0$, $\\vec E$ aponta para fora do fio, então é preciso $q<0$.\n- Se $\\lambda<0$, $\\vec E$ aponta para o fio, então é preciso $q>0$.\n\nPortanto, as cargas devem ter sinais opostos:\n\n$$\\boxed{\\lambda\\cdot q<0}$$"
+ },
+ {
+  "id": "pensi26-c1-d08",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 8,
+  "ass": [
+   "Cinemática vetorial|Lançamento Oblíquo",
+   "Eletrização, Força e Campo elétrico|Campo Elétrico"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d08.png",
+  "st": "O Engenheiro André criou um dispositivo para atirar bolinhas de massa $m=1\\ \\mathrm{kg}$ e carga $+Q=1\\ \\mathrm{C}$ com velocidade $v_0=20\\ \\mathrm{m/s}$. O dispositivo possui dois canhões de comprimento $L=5\\ \\mathrm{m}$, inclinados de um ângulo $\\theta=30^\\circ$ e presos em uma estrutura de altura $h=15\\ \\mathrm{m}$. O dispositivo foi pré-configurado para lançar a bolinha da direita $2\\ \\mathrm{s}$ depois de lançar a bolinha da esquerda. Além disso, na região existe um campo elétrico $\\vec E$ de módulo $2\\ \\mathrm{N/C}$, com direção e sentido indicados na figura abaixo, além da gravidade terrestre.\n\n{{fig}}\n\nAndré aciona o dispositivo em $t=0$, instante em que a primeira bolinha é lançada. Sabendo que a distância horizontal entre os canhões é $D=10\\ \\mathrm{m}$, faça o que se pede:\n\na) Calcule quanto tempo levará até que a primeira bolinha atinja o solo.\n\nb) Calcule a distância entre as duas bolinhas no instante em que a primeira atinge o solo.",
+  "gab": "a) $t=\\left(1+\\dfrac{3\\sqrt2}{2}\\right)\\ \\mathrm{s}\\approx3{,}1\\ \\mathrm{s}$; b) $\\sqrt{(30\\sqrt6-6\\sqrt2+5\\sqrt3+10)^2+(30\\sqrt2-20)^2}\\approx87\\ \\mathrm{m}$",
+  "figres": [
+   "figuras/pensi-2026/pensi26-c1-d08-r1.png"
+  ],
+  "res": "**a)** A bolinha sai da ponta do canhão, à altura $h+L\\,\\mathrm{sen}\\,\\theta$. Na vertical só atua a gravidade:\n\n$$S_y(t)=h+L\\,\\mathrm{sen}\\,\\theta+v_0\\,\\mathrm{sen}\\,\\theta\\cdot t-\\frac{gt^2}{2}$$\n\nImpondo $S_y=0$:\n\n$$0=15+2{,}5+10t-5t^2\\quad\\Rightarrow\\quad-t^2+2t+3{,}5=0$$\n\n$$\\boxed{t_1=\\left(1+\\frac{3\\sqrt2}{2}\\right)\\ \\mathrm{s}\\approx3{,}1\\ \\mathrm{s}}$$\n\n**b)** A segunda bolinha é lançada $2\\ \\mathrm{s}$ depois, então no instante $t_1$ ela se moveu durante\n\n$$t_2=t_1-2=\\left(\\frac{3\\sqrt2}{2}-1\\right)\\ \\mathrm{s}$$\n\nSua altura nesse instante é\n\n$$S_{y2}=17{,}5+10t_2-5t_2^2=(30\\sqrt2-20)\\ \\mathrm{m}\\qquad(\\text{i})$$\n\nNa horizontal, a força elétrica dá às duas bolinhas uma aceleração para a direita:\n\n$$a_x=\\frac{QE}{m}=\\frac{1\\cdot2}{1}=2\\ \\mathrm{m/s^2}$$\n\nA segunda bolinha é lançada para a direita, a favor do campo:\n\n$$\\Delta S_{x2}=v_0\\cos\\theta\\cdot t_2+\\frac{a_xt_2^2}{2}=15\\sqrt6-10\\sqrt3-3\\sqrt2+\\frac{11}{2}\\qquad(\\text{ii})$$\n\nA primeira é lançada para a esquerda, contra o campo:\n\n$$\\Delta S_{x1}=v_0\\cos\\theta\\cdot t_1-\\frac{a_xt_1^2}{2}=15\\sqrt6+10\\sqrt3-3\\sqrt2-\\frac{11}{2}\\qquad(\\text{iii})$$\n\nNo instante em que a primeira atinge o solo, temos:\n\n{{figr}}\n\n$$D_h=\\Delta S_{x1}+L\\cos\\theta+D+L\\cos\\theta+\\Delta S_{x2}=30\\sqrt6-6\\sqrt2+5\\sqrt3+10\\approx83{,}7\\ \\mathrm{m}$$\n\n$$D_v=S_{y2}=30\\sqrt2-20\\approx22{,}4\\ \\mathrm{m}$$\n\nPor Pitágoras:\n\n$$\\boxed{d=\\sqrt{\\left(30\\sqrt6-6\\sqrt2+5\\sqrt3+10\\right)^2+\\left(30\\sqrt2-20\\right)^2}\\approx87\\ \\mathrm{m}}$$"
+ },
+ {
+  "id": "pensi26-c1-d09",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 9,
+  "ass": [
+   "Dinâmica Retilínea|Força Elástica",
+   "Termometria e Dilatação|Dilatação"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d09.png",
+  "st": "A Lei de Hooke, a qual relaciona a deformação de um corpo com o esforço realizado sobre ele, não se restringe somente a molas, podendo ser aplicada sobre qualquer corpo. No entanto, no contexto da resistência dos materiais, a equação sofre pequenas alterações, de modo a manter a análise da deformação dos corpos o mais geral possível: A equação $\\sigma=E\\cdot\\varepsilon$ relaciona a Tensão ($\\sigma$), medida de força por área, com a deformação relativa ($\\varepsilon$), sendo essa a relação do quanto o corpo variou de tamanho em relação ao tamanho inicial, ou seja, $\\varepsilon=\\Delta L/L$. Esta relação se dá por meio do Módulo de Young $E$, também conhecido como módulo de elasticidade, o qual representa a resistência do material a sofrer deformação, possuindo a mesma unidade de $\\sigma$, uma vez que $\\varepsilon$ é adimensional.\n\nObserve a figura a seguir:\n\n{{fig}}\n\nNeste exemplo, um pilar de alumínio em formato de prisma de base quadrada, de dimensões $100\\times100\\times3000\\ \\mathrm{mm^3}$, sustenta no seu topo uma carga de massa $m=50\\ \\mathrm{ton}$. Para esta situação, observou-se uma deformação total do pilar de $2\\ \\mathrm{mm}$. Em seguida, elevou-se a temperatura do sistema em $500\\ ^\\circ\\mathrm{C}$ e viu-se que, ao utilizarmos uma carga maior, de valor $M=250\\ \\mathrm{ton}$, o pilar possuía um comprimento $L$. Sabendo que o coeficiente de dilatação linear do alumínio é de $\\alpha=20\\cdot10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$ e desconsiderando os efeitos de flambagem, determine:\n\na) O módulo de elasticidade do alumínio, em $\\mathrm{GPa}$\n\nb) O comprimento final $L$ do pilar",
+  "gab": "a) $E=75\\ \\mathrm{GPa}$; b) $L\\approx3020{,}1\\ \\mathrm{mm}$",
+  "res": "**a)** O esforço da carga $m$ é $F=mg=5\\cdot10^5\\ \\mathrm N$, aplicado em uma área $S=0{,}1^2=0{,}01\\ \\mathrm{m^2}$:\n\n$$\\sigma=\\frac FS=\\frac{5\\cdot10^5}{0{,}01}=5\\cdot10^7\\ \\mathrm{Pa}$$\n\nA deformação relativa é\n\n$$\\varepsilon=\\frac{\\Delta L}{L}=\\frac{2}{3000}=\\frac{1}{1500}$$\n\nPela lei de Hooke:\n\n$$5\\cdot10^7=E\\cdot\\frac{1}{1500}\\quad\\Rightarrow\\quad\\boxed{E=7{,}5\\cdot10^{10}\\ \\mathrm{Pa}=75\\ \\mathrm{GPa}}$$\n\n**b)** Primeiro calculamos o comprimento após a dilatação, que passa a ser a referência para a deformação:\n\n$$L_f=L_0(1+\\alpha\\Delta T)=3000\\,(1+2\\cdot10^{-5}\\cdot500)=3030\\ \\mathrm{mm}$$\n\nA área também dilata, para $S(1+2\\alpha\\Delta T)$. A nova tensão é\n\n$$\\sigma=\\frac{250000\\cdot10}{0{,}01\\,(1+4\\cdot10^{-5}\\cdot500)}=\\frac{25\\cdot10^7}{1{,}02}\\ \\mathrm{Pa}$$\n\nPela lei de Hooke, com o valor de $E$ do item a:\n\n$$\\frac{25\\cdot10^7}{1{,}02}=75\\cdot10^9\\cdot\\frac{\\Delta L}{3030}\\quad\\Rightarrow\\quad\\Delta L=\\frac{3030}{306}\\approx9{,}9\\ \\mathrm{mm}$$\n\nO pilar é comprimido de $9{,}9\\ \\mathrm{mm}$:\n\n$$\\boxed{L=3030-9{,}9=3020{,}1\\ \\mathrm{mm}}$$"
+ },
+ {
+  "id": "pensi26-c1-d10",
+  "prova": "Pensi",
+  "ano": "2026",
+  "ciclo": "Ciclo 1",
+  "fase": "Discursiva",
+  "disc": "Física",
+  "n": 10,
+  "ass": [
+   "Espelhos Planos e Esféricos|Velocidade Imagem Esférico",
+   "Espelhos Planos e Esféricos|Posição e Aumento Imagem",
+   "MHS|Massa Mola"
+  ],
+  "fig": "figuras/pensi-2026/pensi26-c1-d10.png",
+  "st": "Sobre uma mesa fixa, uma bolinha de massa $m=1\\ \\mathrm{kg}$ é posta para oscilar, sob a ação de uma mola de constante elástica $k$, indo de um extremo da mola até outro. Em frente à mesa, foi colocado um espelho esférico gaussiano cujo raio de curvatura mede $R=4\\ \\mathrm{m}$, conforme a figura a seguir:\n\n{{fig}}\n\nSabe-se que o objeto oscila nos eixos $x$ e $y$ seguindo as equações $x=3{,}6+0{,}4\\cos(\\omega t)\\ \\mathrm{m}$ e $y=0{,}2\\ \\mathrm{m}$. Determine:\n\na) a trajetória percorrida pela imagem da bolinha\n\nb) A distância percorrida pela imagem após realizar uma oscilação completa (ir e voltar).",
+  "gab": "a) segmento de reta $y=0{,}2-\\dfrac{x}{10}$, de $(4;\\ -0{,}2)$ a $\\left(\\dfrac{16}{3};\\ -\\dfrac13\\right)$, em metros; b) $d=\\dfrac{4\\sqrt{101}}{15}\\approx2{,}7\\ \\mathrm{m}$",
+  "res": "**a)** A coordenada $x$ do objeto é a sua posição $p$ em relação ao espelho, e $f=\\dfrac R2=2\\ \\mathrm{m}$. Pela equação de Gauss:\n\n$$x_i=p'=\\frac{f\\,p}{p-f}=\\frac{2\\,(3{,}6+0{,}4\\cos\\omega t)}{1{,}6+0{,}4\\cos\\omega t}=\\frac{18+2\\cos\\omega t}{4+\\cos\\omega t}$$\n\nPelo aumento linear:\n\n$$\\frac{y_i}{0{,}2}=-\\frac{f}{p-f}=\\frac{-2}{1{,}6+0{,}4\\cos\\omega t}\\quad\\Rightarrow\\quad y_i=\\frac{-1}{4+\\cos\\omega t}$$\n\nPara obter a trajetória, eliminamos o tempo. Da segunda equação, $\\cos\\omega t=-\\dfrac1{y_i}-4$. Substituindo na primeira:\n\n$$x_i\\left(-\\frac1{y_i}\\right)=18-\\frac2{y_i}-8\\quad\\Rightarrow\\quad-x_i=10y_i-2$$\n\n$$\\boxed{y_i=0{,}2-\\frac{x_i}{10}}$$\n\nÉ a equação de uma reta. Como $x_i$ e $y_i$ têm extremos definidos, a trajetória é um **segmento de reta**.\n\nIsso também sai geometricamente: o objeto se move paralelamente ao eixo óptico, então o raio que incide paralelo ao eixo é sempre o mesmo, e seu raio refletido passa sempre pelo foco. A imagem está sempre sobre essa reta refletida.\n\n**b)** Calculamos as posições extremas. Como $p$ varia de $3{,}2\\ \\mathrm{m}$ a $4\\ \\mathrm{m}$:\n\n$$\\frac12=\\frac14+\\frac1{p_1'}\\Rightarrow p_1'=4\\ \\mathrm{m},\\qquad\\frac12=\\frac1{3{,}2}+\\frac1{p_2'}\\Rightarrow p_2'=\\frac{16}{3}\\ \\mathrm{m}$$\n\nNa equação da reta:\n\n$$y_1=-\\frac{4}{10}+0{,}2=-0{,}2\\ \\mathrm{m},\\qquad y_2=-\\frac{16}{30}+0{,}2=-\\frac13\\ \\mathrm{m}$$\n\nA distância percorrida é o dobro da distância entre os extremos, pois a imagem vai e volta:\n\n$$d=2\\sqrt{\\left(\\frac{16}{3}-4\\right)^2+\\left(\\frac13-\\frac15\\right)^2}=2\\sqrt{\\left(\\frac43\\right)^2+\\left(\\frac{2}{15}\\right)^2}$$\n\n$$\\boxed{d=\\frac{4\\sqrt{101}}{15}\\approx2{,}7\\ \\mathrm{m}}$$"
+ }
+]
