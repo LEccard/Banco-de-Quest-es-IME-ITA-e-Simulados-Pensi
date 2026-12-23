@@ -18,7 +18,8 @@
    "$\\dfrac{\\hbar c}{r^2}$",
    "$\\dfrac{\\hbar}{c^2r}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Procuramos $m=\\hbar^a\\,c^b\\,r^d$.\n\n**Dimensões:** $[\\hbar]=ML^2T^{-1}$, $[c]=LT^{-1}$ e $[r]=L$.\n\n- $M$: $a=1$;\n- $T$: $-a-b=0\\ \\Rightarrow\\ b=-1$;\n- $L$: $2a+b+d=0\\ \\Rightarrow\\ d=-1$.\n\n$$m=\\frac{\\hbar}{cr}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita27-f14",
@@ -40,7 +41,8 @@
    "$10\\dfrac{\\sqrt{2}}{19}mg$",
    "$5\\dfrac{\\sqrt{2}}{9}mg$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Geometria.** A distância entre os centros é $3R$ e o desnível entre eles é $R$. A linha dos centros faz com a horizontal um ângulo $\\varphi$ com $\\mathrm{sen}\\,\\varphi=\\dfrac13$ e $\\cos\\varphi=\\dfrac{2\\sqrt2}{3}$.\n\n**Forças na esfera menor.** Sejam $N_1$ e $f_1$ no piso e $N_2$ e $f_2$ no contato com a esfera maior. A força $\\vec F$, acima do centro, tende a girar a esfera no sentido horário, e os atritos se opõem a esse giro: $f_1$ aponta para a direita e $f_2$ aponta para cima e para a esquerda, ao longo da tangente.\n\n**Momentos em relação ao centro:**\n\n$$F\\cdot\\frac R2=(f_1+f_2)R\\ \\Rightarrow\\ F=2(f_1+f_2)$$\n\n$F$ é máxima quando os dois atritos atingem o limite, $f_1=\\mu N_1$ e $f_2=\\mu N_2$.\n\n**Vertical:**\n\n$$N_1+\\mu N_2\\frac{2\\sqrt2}{3}=mg+\\frac{N_2}{3}\\ \\Rightarrow\\ N_1=mg+\\frac{N_2}{6}$$\n\n**Horizontal:**\n\n$$F+\\mu N_1=\\frac{2\\sqrt2}{3}N_2+\\frac{\\mu N_2}{3}=\\frac{17\\sqrt2}{24}N_2$$\n\n**Resolvendo**, com $F=2\\mu(N_1+N_2)$:\n\n$$3\\mu mg+\\frac52\\mu N_2=\\frac{17\\sqrt2}{24}N_2\\ \\Rightarrow\\ N_2=\\frac{18}{19}mg$$\n\n$$F=\\frac{\\sqrt2}{4}\\left(mg+\\frac76\\cdot\\frac{18}{19}mg\\right)=\\frac{\\sqrt2}{4}\\cdot\\frac{40}{19}mg=10\\,\\frac{\\sqrt2}{19}\\,mg$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita27-f15",
@@ -62,7 +64,8 @@
    "gráficos (D) da figura",
    "gráficos (E) da figura"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Adotamos $g=10\\ \\mathrm{m/s^2}$.\n\n**Antes da rebatida.** A bola tem $10\\ \\mathrm{m/s}$ na horizontal e percorre $5\\ \\mathrm{m}$ em $0{,}5\\ \\mathrm{s}$:\n\n$$y=1{,}75-5\\cdot0{,}5^2=0{,}5\\ \\mathrm{m}\\qquad v_y=-5\\ \\mathrm{m/s}$$\n\n**Rebatida.** A velocidade passa a $12{,}5\\ \\mathrm{m/s}$, com $v_y=12{,}5\\,\\mathrm{sen}\\,30^\\circ=6{,}25\\ \\mathrm{m/s}$.\n\n**Depois da rebatida**, com $\\tau$ contado a partir dela:\n\n$$0{,}5+6{,}25\\tau-5\\tau^2=1{,}75\\ \\Rightarrow\\ \\tau=0{,}25\\ \\mathrm{s}\\ \\text{(subindo)}\\ \\text{ou}\\ \\tau=1\\ \\mathrm{s}\\ \\text{(descendo)}$$\n\nA bola é pega em $t=1{,}5\\ \\mathrm{s}$, com $v_y=6{,}25-10=-3{,}75\\ \\mathrm{m/s}$. A altura máxima é $0{,}5+\\dfrac{6{,}25^2}{20}\\approx2{,}45\\ \\mathrm{m}$.\n\nSó os gráficos (E) têm a rebatida em $0{,}5\\ \\mathrm{s}$, o salto de $-5$ para $6{,}25\\ \\mathrm{m/s}$ e o fim em $1{,}5\\ \\mathrm{s}$ a $1{,}75\\ \\mathrm{m}$. **Alternativa E.**"
  },
  {
   "id": "ita27-f16",
@@ -85,7 +88,8 @@
    "I, II e III.",
    "I, II, III e IV."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**I, correta.** O atrito fornece a força centrípeta:\n\n$$\\mu_emg=m\\omega^2R\\ \\Rightarrow\\ \\omega=\\sqrt{\\frac{0{,}40\\cdot10}{2{,}0}}=\\sqrt2\\ \\mathrm{rad/s}$$\n\n**II, incorreta.** O fio se inclina para fora, e a massa pendular fica à distância $R+\\ell\\,\\mathrm{sen}\\,\\alpha$ do eixo:\n\n$$\\mathrm{tg}\\,\\alpha=\\frac{\\omega^2(R+\\ell\\,\\mathrm{sen}\\,\\alpha)}{g}$$\n\n**III, correta.** No referencial do solo, a massa descreve um movimento circular uniforme, e a resultante da tração e do peso é a força centrípeta.\n\n**IV, incorreta.** O bloco está mesmo em repouso, pois $1{,}0<\\sqrt2$. Mas, pelo mesmo motivo de II, $\\mathrm{tg}\\,\\alpha>\\dfrac{1\\cdot2}{10}=0{,}2$. **Alternativa B.**"
  },
  {
   "id": "ita27-f17",
@@ -107,7 +111,8 @@
    "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}-\\dfrac{10}{9D}\\right)-\\dfrac{1}{81}\\left(\\dfrac{1}{D-R}-\\dfrac{10}{D}\\right)\\right]}$",
    "$\\sqrt{2GM\\left[\\left(\\dfrac{1}{R}+\\dfrac{10}{9D}\\right)-\\dfrac{1}{81}\\left(\\dfrac{1}{D+R}-\\dfrac{10}{D}\\right)\\right]}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A nave precisa atingir o ponto em que as atrações da Terra e da Lua se igualam. A partir dele, a Lua a atrai.\n\n**Ponto de equilíbrio**, à distância $x$ do centro da Terra:\n\n$$\\frac{GM}{x^2}=\\frac{GM}{81(D-x)^2}\\ \\Rightarrow\\ x=9(D-x)\\ \\Rightarrow\\ x=\\frac{9D}{10},\\quad D-x=\\frac{D}{10}$$\n\n**Conservação da energia**, com velocidade nula nesse ponto (caso limite):\n\n$$\\frac{v_0^2}{2}-\\frac{GM}{R}-\\frac{GM}{81(D-R)}=-\\frac{10GM}{9D}-\\frac{10GM}{81D}$$\n\n$$v_0=\\sqrt{2GM\\left[\\left(\\frac1R-\\frac{10}{9D}\\right)+\\frac{1}{81}\\left(\\frac{1}{D-R}-\\frac{10}{D}\\right)\\right]}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita27-f18",
@@ -129,7 +134,8 @@
    "$\\Omega\\in\\left]0,\\sqrt{2g/R}\\right[$",
    "$\\Omega\\in\\left]0,+\\infty\\right[$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Equilíbrio no referencial do aro.** Na direção tangente, a componente da força centrífuga se opõe à do peso:\n\n$$m\\Omega^2R\\,\\mathrm{sen}\\,\\theta_0\\cos\\theta_0=mg\\,\\mathrm{sen}\\,\\theta_0$$\n\nPara $\\theta_0>0^\\circ$:\n\n$$\\cos\\theta_0=\\frac{g}{\\Omega^2R}$$\n\n**Existência.** É preciso $\\cos\\theta_0<1$, ou seja, $\\Omega>\\sqrt{\\dfrac gR}$.\n\n**Estabilidade.** A força tangencial, no sentido de $\\theta$ crescente, é $m\\,\\mathrm{sen}\\,\\theta\\,(\\Omega^2R\\cos\\theta-g)$. Para $\\theta$ um pouco maior que $\\theta_0$ ela é negativa, e para $\\theta$ um pouco menor é positiva. A miçanga volta ao equilíbrio, que é estável sempre que existe.\n\nO intervalo é $\\Omega\\in\\left]\\sqrt{g/R},+\\infty\\right[$. **Alternativa A.**"
  },
  {
   "id": "ita27-f19",
@@ -151,7 +157,8 @@
    "4 horas.",
    "5 horas."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Em noites limpas e sem vento, com o vaso isolado pela palha, a água perde calor principalmente por radiação para o céu. Fazemos uma estimativa por metro quadrado, tomando a água como corpo negro a $273\\ \\mathrm{K}$ e desprezando a radiação que volta do céu.\n\n**Potência irradiada:**\n\n$$\\sigma T^4=5{,}67\\cdot10^{-8}\\cdot273^4\\approx3{,}1\\cdot10^2\\ \\mathrm{W/m^2}$$\n\n**Calor de solidificação** de $1\\ \\mathrm{cm}$ de água ($10\\ \\mathrm{kg/m^2}$):\n\n$$Q=10\\cdot3{,}3\\cdot10^5=3{,}3\\cdot10^6\\ \\mathrm{J/m^2}$$\n\n**Tempo:**\n\n$$t=\\frac{3{,}3\\cdot10^6}{3{,}1\\cdot10^2}\\approx1{,}1\\cdot10^4\\ \\mathrm{s}\\approx3\\ \\mathrm{h}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita27-f20",
@@ -172,7 +179,8 @@
    "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(0{,}8\\,c_0\\Delta t-H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}-\\sqrt{T_1}}\\right)$",
    "$\\sqrt{\\dfrac{T_1T_2}{T_0}}\\left(1{,}25\\,c_0\\Delta t+H\\sqrt{\\dfrac{T_0}{T_2}}\\right)\\left(\\dfrac{1}{\\sqrt{T_2}-\\sqrt{T_1}}\\right)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O som percorre a hipotenusa de um triângulo de catetos $30\\ \\mathrm{m}$ e $40\\ \\mathrm{m}$. A aproximação dada permite desprezar a mudança de direção na refração, e o ângulo com o solo tem $\\mathrm{sen}\\,\\theta=\\dfrac{40}{50}=0{,}8$.\n\n**Velocidade do som:** $c=c_0\\sqrt{\\dfrac{T}{T_0}}$. O tempo da luz é desprezível:\n\n$$\\Delta t=\\frac{h}{0{,}8\\,c_0}\\sqrt{\\frac{T_0}{T_1}}+\\frac{H-h}{0{,}8\\,c_0}\\sqrt{\\frac{T_0}{T_2}}$$\n\n$$0{,}8\\,c_0\\Delta t-H\\sqrt{\\frac{T_0}{T_2}}=h\\sqrt{T_0}\\left(\\frac{1}{\\sqrt{T_1}}-\\frac{1}{\\sqrt{T_2}}\\right)=h\\sqrt{\\frac{T_0}{T_1T_2}}\\left(\\sqrt{T_2}-\\sqrt{T_1}\\right)$$\n\n$$h=\\sqrt{\\frac{T_1T_2}{T_0}}\\left(0{,}8\\,c_0\\Delta t-H\\sqrt{\\frac{T_0}{T_2}}\\right)\\left(\\frac{1}{\\sqrt{T_2}-\\sqrt{T_1}}\\right)$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita27-f21",
@@ -194,7 +202,8 @@
    "trajetos (D) da figura",
    "trajetos (E) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Com $\\varepsilon_r=\\mu_r=-1$, o índice de refração é $n=-1$. Pela lei de Snell:\n\n$$\\mathrm{sen}\\,i=-\\mathrm{sen}\\,r\\ \\Rightarrow\\ r=-i$$\n\nO raio refratado fica do mesmo lado da normal que o incidente, com o mesmo ângulo.\n\n- **Dentro da placa:** os raios oblíquos convergem de volta ao eixo e o cruzam a $\\dfrac{3d}{4}$ da face esquerda.\n- **Até a face direita:** eles divergem ao longo de $\\dfrac d4$.\n- **Na saída:** a refração negativa se repete, e eles voltam a cruzar o eixo a $\\dfrac d4$ da face direita.\n\nO raio axial não desvia. Os trajetos são os da figura (B). **Alternativa B.**"
  },
  {
   "id": "ita27-f22",
@@ -218,7 +227,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Máximos de transmissão.** Em incidência normal, a ida e volta na cavidade deve conter um número inteiro de comprimentos de onda:\n\n$$2nd=m\\lambda_{\\text{vácuo}}$$\n\n**Experimento (I):** $\\dfrac d\\lambda=\\dfrac m2$, com picos a cada $0{,}5$, como no gráfico dado.\n\n**Experimento (II):**\n\n$$2\\cdot\\frac32\\,d=m\\cdot\\frac34\\lambda\\ \\Rightarrow\\ \\frac d\\lambda=\\frac m4$$\n\nOs picos passam a ocorrer a cada $0{,}25$, a partir de $d=0$. A refletividade não muda e não há absorção, então os máximos continuam iguais a 1. É o gráfico (B). **Alternativa B.**"
  },
  {
   "id": "ita27-f23",
@@ -240,7 +250,8 @@
    "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}-\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos(\\beta/2)-\\cos\\alpha}+\\dfrac{mg}{Q}$",
    "$\\dfrac{kQ}{4\\ell^2}\\,\\dfrac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}+\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos(\\beta/2)-\\cos\\alpha}+\\dfrac{mg}{Q}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Usamos a conservação da energia entre a posição inicial (meio ângulo $\\beta/2$) e a de ângulo mínimo (meio ângulo $\\alpha$), ambas com velocidade nula.\n\n**Energia potencial** com meio ângulo $\\theta$. O campo aponta para baixo, no mesmo sentido do peso, e a distância entre as cargas é $2\\ell\\,\\mathrm{sen}\\,\\theta$:\n\n$$U(\\theta)=-2(mg+QE)\\ell\\cos\\theta+\\frac{kQ^2}{2\\ell\\,\\mathrm{sen}\\,\\theta}$$\n\n**Igualando $U(\\alpha)=U(\\beta/2)$:**\n\n$$2(mg+QE)\\ell\\left[\\cos\\alpha-\\cos(\\beta/2)\\right]=\\frac{kQ^2}{2\\ell}\\left[\\frac{1}{\\mathrm{sen}\\,\\alpha}-\\frac{1}{\\mathrm{sen}(\\beta/2)}\\right]$$\n\n$$E=\\frac{kQ}{4\\ell^2}\\,\\frac{\\dfrac{1}{\\mathrm{sen}\\,\\alpha}-\\dfrac{1}{\\mathrm{sen}(\\beta/2)}}{\\cos\\alpha-\\cos(\\beta/2)}-\\frac{mg}{Q}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita27-f24",
@@ -261,7 +272,8 @@
    "220 MeV",
    "1540 MeV"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A energia liberada é o aumento da energia de ligação total, já que o número de núcleons não muda.\n\n**Leitura do gráfico:**\n\n- $A=180$: $\\dfrac BA\\approx8{,}0\\ \\mathrm{MeV}$;\n- $A=90$: $\\dfrac BA\\approx8{,}6\\ \\mathrm{MeV}$.\n\n**Energia:**\n\n$$\\Delta E=180\\cdot(8{,}6-8{,}0)\\approx110\\ \\mathrm{MeV}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita27-d01",
