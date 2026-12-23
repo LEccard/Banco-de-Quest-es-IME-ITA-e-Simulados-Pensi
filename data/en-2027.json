@@ -18,7 +18,8 @@
    "$1/(4\\cdot\\alpha_1)$",
    "$1/(2\\cdot\\alpha_1)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Os raios iniciais são $0{,}8R$ (anel 1) e $R$ (anel 2). No equilíbrio, à temperatura $T$, eles são iguais:\n\n$$0{,}8R\\left[1+\\alpha_1(T-T_{i,1})\\right]=R\\left[1+\\alpha_2(T-T_{i,2})\\right]$$\n\n**Com $\\alpha_2=0{,}8\\alpha_1$:**\n\n$$0{,}8+0{,}8\\alpha_1(T-T_{i,1})=1+0{,}8\\alpha_1(T-T_{i,2})$$\n\n$$0{,}8\\alpha_1(T_{i,2}-T_{i,1})=0{,}2\\ \\Rightarrow\\ T_{i,2}-T_{i,1}=\\frac{1}{4\\alpha_1}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en27-f20",
@@ -40,7 +41,8 @@
    "$\\sqrt{\\dfrac{2H}{g-F/M}}$",
    "$\\sqrt{\\dfrac{2HM}{F}}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Após o rompimento:**\n\n- cabine: $a=\\dfrac{F-Mg}{M}=\\dfrac FM-g$, para cima;\n- corpo: $g$, para baixo.\n\n**Aceleração relativa:**\n\n$$a_{rel}=\\frac FM-g+g=\\frac FM$$\n\nNo instante do rompimento, a velocidade relativa é nula:\n\n$$H=\\frac12\\cdot\\frac FMt^2\\ \\Rightarrow\\ t=\\sqrt{\\frac{2HM}{F}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en27-f21",
@@ -62,7 +64,8 @@
    "Apenas as afirmativas I, III e IV são verdadeiras.",
    "Apenas as afirmativas III e IV são verdadeiras."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Sentidos dos campos em O**, pela regra da mão direita:\n\n- espira de raio $R$, percorrida no sentido horário: $\\dfrac{\\mu_0I}{2R}$, entrando na página;\n- fio retilíneo, à distância $R$: $\\dfrac{\\mu_0I}{2\\pi R}$, entrando na página;\n- espira de raio $r$, no sentido anti-horário: $\\dfrac{\\mu_0I}{2r}$, saindo da página.\n\n**Afirmativas:**\n\n- **I, verdadeira:** o campo se anula quando $\\dfrac1r=\\dfrac1R+\\dfrac{1}{\\pi R}$, isto é, só para $r=\\dfrac{\\pi R}{\\pi+1}$, menor que $R$.\n- **II, verdadeira:** $\\dfrac{\\mu_0I}{2r}$ cresce sem limite quando $r$ diminui.\n- **III, falsa:** a contribuição do trecho retilíneo depende de $I$ e $R$, e não de $r$.\n- **IV, falsa:** as correntes nas espiras têm sentidos opostos, e os campos também.\n\n**Alternativa A.**"
  },
  {
   "id": "en27-f22",
@@ -87,7 +90,8 @@
    "configuração (D) da figura",
    "configuração (E) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Distância percorrida pelas bordas.** Ela é a área sob o gráfico, com $v=3\\pi\\,\\mathrm{tg}\\,30^\\circ=\\sqrt3\\,\\pi$:\n\n$$s=\\frac{3\\pi\\cdot\\sqrt3\\,\\pi}{2}$$\n\n**Ângulos de giro.** Sem deslizamento, $s$ é a mesma para os dois discos:\n\n$$\\Delta\\theta_A=\\frac{s}{\\sqrt3\\,\\pi}=\\frac{3\\pi}{2}\\ \\text{(anti-horário)}\\qquad\\Delta\\theta_B=2\\Delta\\theta_A=3\\pi\\ \\text{(horário)}$$\n\n**Configuração final.** A seta de A, que apontava para a direita, aponta para baixo. O ponto P, que estava à esquerda, fica no topo. A seta de B gira uma volta e meia e passa a apontar para a direita. **Alternativa A.**"
  },
  {
   "id": "en27-f23",
@@ -109,7 +113,8 @@
    "$2{,}0$",
    "$4{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O gráfico mostra a potência máxima de $0{,}025\\ \\mathrm{W}$ em $R=10\\ \\Omega$:\n\n$$P=\\frac{U^2}{R}\\ \\Rightarrow\\ U=\\sqrt{0{,}025\\cdot10}=0{,}50\\ \\mathrm{V}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en27-f24",
@@ -130,7 +135,8 @@
    "Linha 1; $F_{(y)}$ está no sentido positivo de y.",
    "Linha 1; $F_{(y)}$ está no sentido negativo de y."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Seja $\\alpha$ o ângulo da barra com o solo.\n\n**Força da estaca.** Ela é perpendicular à barra. O torque nulo em relação a A dá\n\n$$N\\frac L4=MgL\\cos\\alpha\\ \\Rightarrow\\ N=4Mg\\cos\\alpha$$\n\nAs componentes dela são $-N\\,\\mathrm{sen}\\,\\alpha$ em $x$ e $N\\cos\\alpha$ em $y$.\n\n**Força da articulação:**\n\n$$F_{(x)}=4Mg\\,\\mathrm{sen}\\,\\alpha\\cos\\alpha>0\\qquad F_{(y)}=Mg-4Mg\\cos^2\\alpha$$\n\nNa figura, $\\alpha$ é próximo de $40^\\circ$. Como $\\cos\\alpha>\\dfrac12$, $F_{(y)}<0$. A força aponta para a direita e para baixo, na direção da linha 1. **Alternativa E.**"
  },
  {
   "id": "en27-f25",
@@ -152,7 +158,8 @@
    "No processo A, o trabalho realizado pelo gás é positivo igual a $nR(T_2-T_1)$, independentemente de o gás ser monoatômico, diatômico ou poliatômico.",
    "A energia interna do gás no estado 2 é maior que a energia interna no estado 3."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Para a mesma variação de temperatura, o processo isobárico exige mais calor. Logo, A é isobárico e B é isovolumétrico.\n\n- **A, falsa:** no estado 2 a pressão é a inicial. No estado 3 ela é maior, pois o gás foi aquecido a volume constante.\n- **B, falsa:** no processo A, parte do calor é convertida em trabalho.\n- **C, falsa:** esse valor vale apenas para gás monoatômico.\n- **D, verdadeira:** a pressão constante, $W=P\\Delta V=nR(T_2-T_1)$, para qualquer gás ideal.\n- **E, falsa:** as temperaturas são iguais, e as energias internas também.\n\n**Alternativa D.**"
  },
  {
   "id": "en27-f26",
@@ -175,7 +182,8 @@
    "$0{,}9$",
    "$1{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Calor recebido em AB**, igual ao trabalho isotérmico. Para gás diatômico, $\\gamma-1=0{,}4$:\n\n$$Q_{AB}=\\frac{500nR\\ln(5/4)}{0{,}4}=1250\\,nR\\ln(5/4)$$\n\n**Calor cedido em BC**, a volume constante:\n\n$$|Q_{BC}|=n\\cdot\\frac52R\\cdot100=250\\,nR$$\n\n**Rendimentos:**\n\n$$\\eta_M=1-\\frac{250}{1250\\ln(5/4)}=1-\\frac{1}{5\\ln(5/4)}\\approx0{,}10$$\n\n$$\\eta_{\\text{máx}}=1-\\frac{400}{500}=0{,}20$$\n\n$$\\frac{\\eta_M}{\\eta_{\\text{máx}}}=0{,}5$$\n\n**Alternativa C.**"
  },
  {
   "id": "en27-f27",
@@ -197,7 +205,8 @@
    "$y(x) = 3x - 9/2 + 10^{-3}\\cdot\\mathrm{sen}(x)$",
    "$y(x) = x^2 - 9/2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A força da mola é interna e não afeta o centro de massa, que se move em linha reta com velocidade constante. As massas são iguais:\n\n$$\\vec r_0=\\left(\\frac{0+4}{2},\\ \\frac{3+0}{2}\\right)=(2;\\ 1{,}5)\\ \\mathrm{m}\\qquad\\vec v=\\left(\\frac12,\\ \\frac32\\right)\\ \\mathrm{m/s}$$\n\n**Trajetória**, com coeficiente angular $\\dfrac{3/2}{1/2}=3$:\n\n$$y-\\frac32=3(x-2)\\ \\Rightarrow\\ y=3x-\\frac92$$\n\n**Alternativa A.**"
  },
  {
   "id": "en27-f28",
@@ -220,7 +229,8 @@
    "$-(4\\pi^2Mk^2q^4/T^2)^{1/3}$",
    "$-\\pi^2Mk^2q^4/T^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Distância $d$ entre as partículas.** As massas são iguais, e o raio de cada órbita é $\\dfrac d2$:\n\n$$\\frac{2kq^2}{d^2}=M\\frac{4\\pi^2}{T^2}\\cdot\\frac d2\\ \\Rightarrow\\ d^3=\\frac{kq^2T^2}{\\pi^2M}$$\n\n**Energia mecânica.** Na órbita circular, ela é a metade da energia potencial:\n\n$$E=\\frac12\\left(-\\frac{2kq^2}{d}\\right)=-\\frac{kq^2}{d}$$\n\n**Substituindo $d$:**\n\n$$E=-\\left(k^3q^6\\cdot\\frac{\\pi^2M}{kq^2T^2}\\right)^{1/3}=-\\left(\\frac{\\pi^2Mk^2q^4}{T^2}\\right)^{1/3}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en27-f29",
@@ -242,7 +252,8 @@
    "$\\dfrac{5}{23}\\dfrac{GM^2}{R^2}$",
    "$\\dfrac{10}{23}\\dfrac{GM^2}{R^2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Massa retirada:** $\\dfrac M8$, pois o raio da cavidade é a metade.\n\n**Distâncias até a partícula:** $2R$ para a esfera completa e $2R+\\dfrac R2=\\dfrac{5R}{2}$ para o centro da cavidade.\n\n**Superposição:**\n\n$$F=Gm\\left[\\frac{M}{4R^2}-\\frac{M/8}{25R^2/4}\\right]=\\frac{GMm}{R^2}\\left(\\frac14-\\frac{1}{50}\\right)=\\frac{23}{100}\\cdot\\frac{GMm}{R^2}$$\n\n**Com $m=\\dfrac{10M}{23}$:**\n\n$$F=\\frac{1}{10}\\cdot\\frac{GM^2}{R^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en27-f30",
@@ -263,7 +274,8 @@
    "$6{,}0\\times 10^{-7}$",
    "$1{,}2\\times 10^{-8}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Terceira franja clara:**\n\n$$y_3=\\frac{3\\lambda L}{d}$$\n\n**Gráfico.** A variação $\\Delta L=0{,}5\\cdot1000d=500d$ corresponde a $\\Delta y_3=9{,}0\\cdot10^{-4}\\ \\mathrm{m}$:\n\n$$9{,}0\\cdot10^{-4}=3\\lambda\\cdot500\\ \\Rightarrow\\ \\lambda=6{,}0\\cdot10^{-7}\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en27-f31",
@@ -284,7 +296,8 @@
    "$0{,}25$",
    "$0{,}30$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Fluxo na espira**, em módulo:\n\n$$\\Phi=2{,}0t\\cdot L(0{,}20+vt)$$\n\n**Fem.** Variam o campo e a área:\n\n$$\\varepsilon=\\frac{d\\Phi}{dt}=2L(0{,}20+vt)+2tLv=2L(0{,}20+2vt)$$\n\n**Em $t=2{,}0\\ \\mathrm{s}$**, $\\varepsilon=Ri=4{,}0\\cdot0{,}050=0{,}20\\ \\mathrm{V}$:\n\n$$0{,}20=0{,}20(0{,}20+4v)\\ \\Rightarrow\\ v=0{,}20\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en27-f32",
@@ -306,7 +319,8 @@
    "A razão das frequências das ondas B e C é 2/5.",
    "Sendo $\\mu$ a densidade linear da corda e T a tensão, a razão $T/\\mu$ é igual a $(0{,}60/t')^2$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Leitura do gráfico.** Em um intervalo de $2t'$:\n\n- A completa 1 ciclo, o mesmo período da onda resultante. É o harmônico fundamental, com $f_0=\\dfrac{1}{2t'}$;\n- B completa 3 ciclos ($n=3$);\n- C completa 5 ciclos ($n=5$).\n\nIsso torna falsas A, B, C e D. A razão entre as frequências de B e C é $\\dfrac35$.\n\n**Velocidade na corda**, no modo fundamental:\n\n$$v=2Lf_0=\\frac{2\\cdot0{,}60}{2t'}=\\frac{0{,}60}{t'}$$\n\n$$\\frac T\\mu=v^2=\\left(\\frac{0{,}60}{t'}\\right)^2$$\n\n**Alternativa E.**"
  },
  {
   "id": "en27-f33",
@@ -328,7 +342,8 @@
    "Se $f_1 = f_2 + 40\\ \\mathrm{Hz}$, são percebidos batimentos cuja frequência dos batimentos é $f_2 + 20\\ \\mathrm{Hz}$, mas em apenas algumas posições do ponto O.",
    "Se $f_1 = f_2 + 40\\ \\mathrm{Hz}$, são percebidos batimentos sonoros cuja frequência dos batimentos é $20\\ \\mathrm{Hz}$, mas em apenas algumas posições do ponto O."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Frequências iguais.** Há interferência estacionária, e a intensidade depende da posição de O. O som percebido tem a própria frequência $f_1$. As opções A e B são falsas.\n\n**Frequências diferentes**, $f_1=f_2+40\\ \\mathrm{Hz}$. A soma de duas ondas de mesma amplitude tem:\n\n- frequência do som igual à média: $\\dfrac{f_1+f_2}{2}=f_2+20\\ \\mathrm{Hz}$;\n- frequência dos batimentos igual à diferença: $40\\ \\mathrm{Hz}$.\n\nA posição de O só altera a fase dos batimentos, que ocorrem em qualquer ponto. **Alternativa C.**"
  },
  {
   "id": "en27-f34",
@@ -351,7 +366,8 @@
    "(F)(V)(F)",
    "(F)(V)(V)"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Constante da mola.** No gráfico, $U=0{,}1\\ \\mathrm{J}$ para $d=0{,}1\\ \\mathrm{m}$:\n\n$$k=\\frac{2U}{d^2}=20\\ \\mathrm{N/m}$$\n\n**Deformação máxima.** O bloco 2 é acelerado apenas pelo atrito:\n\n$$a_{\\text{máx}}=\\frac{\\mu_em_1g}{m_2}=\\frac{0{,}40\\cdot1\\cdot10}{2}=2{,}0\\ \\mathrm{m/s^2}$$\n\n$$kd_{\\text{máx}}=(m_1+m_2)a_{\\text{máx}}=6{,}0\\ \\mathrm{N}\\ \\Rightarrow\\ d_{\\text{máx}}=0{,}30\\ \\mathrm{m}=30\\ \\mathrm{cm}$$\n\nAs duas primeiras afirmativas são falsas.\n\n**Período:**\n\n$$T=2\\pi\\sqrt{\\frac{3{,}0}{20}}=0{,}2\\pi\\sqrt{15}\\approx2{,}4\\ \\mathrm{s}$$\n\nO valor da terceira afirmativa é $0{,}4\\pi\\sqrt5\\approx2{,}8\\ \\mathrm{s}$, e ela também é falsa. **Alternativa B.**"
  },
  {
   "id": "en27-f35",
@@ -372,7 +388,8 @@
    "$2{,}0\\ \\mathrm{m}$",
    "$2{,}5\\ \\mathrm{m}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade no tubo.** Entre a superfície livre e a saída C, as duas à pressão atmosférica:\n\n$$\\frac{v^2}{2}=g(H-h)$$\n\n**Pressão em B**, o ponto de menor pressão:\n\n$$p_{atm}=p_B+\\rho ga+\\frac{\\rho v^2}{2}\\ \\Rightarrow\\ p_{atm}-p_B=\\rho g(a+H-h)$$\n\n**Limite de colapso:**\n\n$$25\\,000=10^4(1{,}5+3{,}0-h)\\ \\Rightarrow\\ h=2{,}0\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en27-f36",
@@ -394,7 +411,8 @@
    "$V_1 + V_2$ depende da posição da placa metálica.",
    "$V_1 = V_2 = 0$, pois o campo elétrico é nulo no interior da placa metálica."
   ],
-  "g": 1
+  "g": 1,
+  "res": "As cargas nas faces têm o mesmo módulo, e o campo elétrico $E$ é o mesmo nas duas regiões de ar. Assim:\n\n$$V_1=Ed_1\\qquad V_2=Ed_2$$\n\nSe $d_1>d_2$, então $V_1>V_2$. A soma $V_1+V_2=V$ é fixada pela bateria e não depende da posição da placa metálica. **Alternativa B.**"
  },
  {
   "id": "en27-f37",
@@ -416,7 +434,8 @@
    "$8{,}0\\cdot 10^{-1}$",
    "$12\\cdot 10^{-1}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Normal:** $N=mg\\cos30^\\circ$. A componente horizontal é\n\n$$N_x=mg\\cos30^\\circ\\,\\mathrm{sen}\\,30^\\circ$$\n\n**Deslocamento horizontal:** $\\Delta x=\\dfrac{h}{\\mathrm{tg}\\,30^\\circ}$, no sentido de $N_x$.\n\n**Trabalho:**\n\n$$W=N_x\\Delta x=mgh\\cos^230^\\circ=0{,}40\\cdot10\\cdot0{,}20\\cdot\\frac34=6{,}0\\cdot10^{-1}\\ \\mathrm{J}$$\n\nA componente $y$ realiza trabalho oposto, e o trabalho total da normal é nulo. **Alternativa B.**"
  },
  {
   "id": "en27-f38",
@@ -439,7 +458,8 @@
    "$\\dfrac{13}{5}\\dfrac{mg}{k}$",
    "$3\\dfrac{mg}{k}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Empuxo**, com metade do volume submersa:\n\n$$E=\\rho\\frac V2g=\\frac{\\rho}{2}\\cdot\\frac{m}{8\\rho}g=\\frac{mg}{16}$$\n\n**Tração no fio do cilindro:** $T=mg-\\dfrac{mg}{16}=\\dfrac{15}{16}mg$.\n\n**Torque nulo em relação a O:**\n\n$$kx\\cdot\\frac L3=\\frac{15}{16}mg\\cdot\\frac{2L}{3}\\ \\Rightarrow\\ x=\\frac{15}{8}\\cdot\\frac{mg}{k}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en27-f39",
@@ -461,7 +481,8 @@
    "$C_B\\cdot T_{eq}/[C_A\\cdot|T_{eq}-T_{i,A}|]$",
    "$C_B\\cdot(T_{eq}-T_{i,B})/[C_A\\cdot|T_{eq}-T_{i,A}|]$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Seja $P$ a taxa constante de troca de calor.\n\n**Substância A**, que esfria de $0$ a $t_2$:\n\n$$Pt_2=C_A|T_{eq}-T_{i,A}|$$\n\n**Substância B.** De $0$ a $t_1$ ela muda de estado, e de $t_1$ a $t_2$ ela se aquece:\n\n$$P(t_2-t_1)=C_B(T_{eq}-T_{i,B})$$\n\n**Razão:**\n\n$$\\frac{t_2-t_1}{t_2}=\\frac{C_B(T_{eq}-T_{i,B})}{C_A|T_{eq}-T_{i,A}|}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en27-f40",
@@ -482,6 +503,7 @@
    "$\\dfrac{\\sqrt{6}}{2}$",
    "$\\dfrac{3}{2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A velocidade do vento em relação ao barco é $\\vec v_{vb}=\\vec v_{vm}-\\vec v_{barco}$. O barco se move para o leste, e a componente norte do vento é a mesma nos dois referenciais:\n\n$$v_{vb}\\cos45^\\circ=v_{vm}\\cos30^\\circ$$\n\n$$\\frac{v_{vb}}{v_{vm}}=\\frac{\\sqrt3/2}{\\sqrt2/2}=\\frac{\\sqrt6}{2}$$\n\n**Alternativa D.**"
  }
 ]
