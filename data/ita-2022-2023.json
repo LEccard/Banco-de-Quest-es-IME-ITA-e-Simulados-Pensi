@@ -20,7 +20,8 @@
    "II e IV.",
    "I e III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Com a resistência do ar, em comparação com o vácuo:\n\n- a velocidade horizontal diminui durante a queda, e o alcance é **menor**;\n- parte da energia mecânica é dissipada, e a velocidade ao chegar ao solo é **menor**.\n\n**Curva I:** a velocidade final é igual à do vácuo. Não serve.\n\n**Curva III:** o alcance é igual ao do vácuo. Não serve.\n\n**Curvas II e IV:** têm alcance e velocidade final menores. A II corresponde a uma resistência moderada. A IV corresponde a uma resistência intensa, em que a partícula chega ao solo mais lenta do que partiu. **Alternativa D.**"
  },
  {
   "id": "ita23-f02",
@@ -43,7 +44,8 @@
    "8.",
    "10."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A energia potencial depende da deformação da mola. Em A ela está comprimida em $R$ e, em B, esticada em $R$. As energias são iguais, $\\dfrac{kR^2}{2}$, e são as máximas.\n\n**1, falsa.** A e B são equilíbrios instáveis. Há também duas posições em que a mola tem o comprimento natural $L$ e a energia é mínima, que são equilíbrios estáveis.\n\n**2, verdadeira.** Saindo de A com uma pequena energia cinética, o disco passa por B com a mesma energia cinética, pois as energias potenciais são iguais. Ele continua girando sem parar.\n\n**4, falsa.** Pelo mesmo argumento de energia, a volta se completa para quaisquer valores de massa e de constante elástica.\n\n**8, verdadeira.** No equilíbrio estável, o ponto fixo da mola, O e C formam um triângulo isósceles com dois lados $L$ e base $R$:\n\n$$\\cos(A\\hat OC)=\\frac{R}{2L}<\\frac12\\ \\Rightarrow\\ A\\hat OC>60^\\circ$$\n\nAssim, não há equilíbrio estável com ângulo menor que $30^\\circ$.\n\n**Soma:** $2+8=10$. **Alternativa E.**"
  },
  {
   "id": "ita23-f03",
@@ -66,7 +68,8 @@
    "$\\Delta x=\\dfrac{V_i}{A}\\left(\\dfrac{0{,}1mg}{AP_{atm}+1{,}1mg}\\right)$.",
    "$\\Delta x=\\dfrac{V_i}{A}\\left[1-\\left(\\dfrac{AP_{atm}+mg}{AP_{atm}+1{,}1mg}\\right)^{\\frac{3}{5}}\\right]$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Pressão inicial**, com o êmbolo em equilíbrio:\n\n$$P_i=\\frac{AP_{atm}+mg}{A}$$\n\n**Pressão final.** O êmbolo sobe com aceleração $\\dfrac{g}{10}$:\n\n$$P_fA-P_{atm}A-mg=\\frac{mg}{10}\\ \\Rightarrow\\ P_f=\\frac{AP_{atm}+1{,}1mg}{A}$$\n\n**Transformação isentrópica** (adiabática reversível) de gás monoatômico, com $\\gamma=\\dfrac53$:\n\n$$P_iV_i^{5/3}=P_fV_f^{5/3}\\ \\Rightarrow\\ V_f=V_i\\left(\\frac{P_i}{P_f}\\right)^{3/5}$$\n\n**Deslocamento do êmbolo:**\n\n$$\\Delta x=\\frac{V_i-V_f}{A}=\\frac{V_i}{A}\\left[1-\\left(\\frac{AP_{atm}+mg}{AP_{atm}+1{,}1mg}\\right)^{\\frac35}\\right]$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita23-f04",
@@ -89,7 +92,8 @@
    "$\\dfrac{1}{6}\\left(2h-3R+\\dfrac{FR}{mg}\\right)$.",
    "$\\dfrac{1}{6}\\left(h-2R+\\dfrac{FR}{mg}\\right)$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Entrada na curva.** O corpo está no ponto mais baixo da trajetória circular:\n\n$$F-mg=\\frac{mv_0^2}{R}\\ \\Rightarrow\\ v_0^2=\\frac{FR}{m}-gR$$\n\n**Subida até o fluido.** O corpo sobe $2R$ na meia volta e depois $h$, sem atrito:\n\n$$v^2=v_0^2-2g(2R+h)=\\frac{FR}{m}-5gR-2gh$$\n\n**No fluido.** Um terço da energia cinética é dissipado, e os dois terços restantes viram energia potencial:\n\n$$mg(H-h)=\\frac23\\cdot\\frac{mv^2}{2}\\ \\Rightarrow\\ H=h+\\frac{v^2}{3g}$$\n\n$$H=h+\\frac{FR}{3mg}-\\frac{5R}{3}-\\frac{2h}{3}=\\frac13\\left(h-5R+\\frac{FR}{mg}\\right)$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita23-f05",
@@ -112,7 +116,8 @@
    "$1{,}3\\times10\\ \\mathrm{m}$.",
    "$1{,}8\\times10\\ \\mathrm{m}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Comparamos as pressões nos dois ramos, no nível da linha de separação. A coluna de B não muda de altura.\n\n**Em repouso:** a coluna de B equilibra $80\\ \\mathrm{cm}$ de A, $p_B=\\rho_Ag\\cdot0{,}80$.\n\n**Com aceleração $a$ para a direita:** a pressão no ramo esquerdo supera a do direito em $\\rho_AaL$, para acelerar o líquido A do trecho horizontal:\n\n$$\\rho_Ag\\cdot0{,}80=\\rho_Ag\\cdot0{,}76+\\rho_AaL$$\n\n$$a=\\frac{10\\cdot0{,}04}{0{,}20}=2\\ \\mathrm{m/s^2}$$\n\n**Distância percorrida em $3{,}0\\ \\mathrm{s}$:**\n\n$$d=\\frac{2\\cdot3^2}{2}=9{,}0\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita23-f06",
@@ -135,7 +140,8 @@
    "apenas I e III estão incorretas."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O ciclo é o de Stirling, e o enunciado não informa se o calor liberado no resfriamento isocórico é reaproveitado no aquecimento isocórico. O rendimento depende disso.\n\n**Sem reaproveitamento de calor.** O trabalho vem das isotérmicas, e o calor é recebido na expansão isotérmica e no aquecimento isocórico:\n\n$$\\eta=\\frac{R(T_q-T_f)\\ln r}{RT_q\\ln r+C_v(T_q-T_f)}$$\n\n- **I, correta:** aumentar $r$ aumenta o rendimento.\n- **II, correta:** um gás nobre tem $C_v=\\dfrac32R$, menor que o do ar ($\\dfrac52R$), e o rendimento aumenta.\n- **III, incorreta:** com $\\ln10\\approx2{,}3$,\n\n$$\\eta=\\frac{600\\cdot2{,}3}{900\\cdot2{,}3+2{,}5\\cdot600}\\approx39\\%$$\n\nNesse caso a resposta seria a alternativa D.\n\n**Com reaproveitamento total (regenerador ideal).** O rendimento é o de Carnot, $1-\\dfrac{300}{900}\\approx67\\%$, e não depende de $r$ nem do gás. Só III estaria correta, o que não corresponde a nenhuma alternativa."
  },
  {
   "id": "ita23-f07",
@@ -157,7 +163,8 @@
    "apenas III está correta.",
    "as três estão incorretas."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**I, correta.** Com o dobro de pessoas, a intensidade sonora dobra:\n\n$$\\beta=90+10\\log2\\approx93\\ \\mathrm{dB}$$\n\n**II, incorreta.** Os braços se movem na vertical, e a onda se propaga na horizontal. A onda é transversal.\n\n**III, incorreta.** A perturbação avança uma distância $D$ a cada intervalo proporcional a $\\tau$. A velocidade é diretamente proporcional a $D$ e inversamente proporcional a $\\tau$. **Alternativa B.**"
  },
  {
   "id": "ita23-f08",
@@ -179,7 +186,8 @@
    "imagem (D) da figura.",
    "imagem (E) da figura."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Sem a placa do pêndulo.** A onda é polarizada em $z$, e o filtro em $S$ só deixa passar a componente $x$. Nada chega à chapa.\n\n**Com a placa do pêndulo no ângulo $\\theta$.** O eixo de polarização da placa forma ângulo $\\theta$ com $x$.\n\n- A onda polarizada em $z$ passa pela placa com amplitude proporcional a $\\mathrm{sen}\\,\\theta$.\n- Em seguida, o filtro em $S$ transmite a componente $x$, com fator $\\cos\\theta$.\n\n$$I=I_0\\,\\mathrm{sen}^2\\theta\\cos^2\\theta=\\frac{I_0}{4}\\,\\mathrm{sen}^2(2\\theta)$$\n\nA chapa registra o arco descrito pelo pêndulo. A intensidade é nula no ponto mais baixo ($\\theta=0$) e nos extremos ($\\theta=\\pm90^\\circ$), e é máxima em $\\pm45^\\circ$. A imagem que se apaga no centro e nas pontas é a (C). **Alternativa C.**"
  },
  {
   "id": "ita23-f09",
@@ -201,7 +209,8 @@
    "resistores e capacitores conectados em série.",
    "resistores e capacitores conectados em paralelo."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Camada de lipídeos.** Uma camada isolante fina entre dois meios condutores acumula cargas opostas nas duas faces. Ela funciona como um **capacitor**.\n\n**Canais iônicos.** Os poros permitem a passagem de íons com certa dificuldade. Eles funcionam como **resistores**.\n\n**Associação.** Os canais e a camada de lipídeos ligam os mesmos dois meios, o interior e o exterior, e estão sob a mesma diferença de potencial. A associação é em **paralelo**. **Alternativa E.**"
  },
  {
   "id": "ita23-f10",
@@ -224,7 +233,8 @@
    "$\\dfrac{1}{4}\\dfrac{m^3g^2}{q^2B^2}$.",
    "$\\dfrac{1}{2}\\dfrac{m^3g^2}{q^2B^2}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A força magnética nunca realiza trabalho. Para a energia cinética se manter, o peso também não pode realizar trabalho, e a velocidade deve permanecer horizontal. Isso exige $\\cos\\theta=0$, com $\\vec v=v\\hat\\jmath$.\n\nPara a partícula não sair dessa direção, a força magnética deve equilibrar o peso durante todo o movimento. Como $\\vec v\\perp\\vec B$:\n\n$$qvB=mg\\ \\Rightarrow\\ v=\\frac{mg}{qB}$$\n\n**Energia cinética:**\n\n$$E_c=\\frac{mv^2}{2}=\\frac12\\,\\frac{m^3g^2}{q^2B^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita23-f11",
@@ -245,7 +255,8 @@
    "apenas III.",
    "apenas I."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**I, incorreta.** O ímã se aproxima da espira com o polo sul à frente. Pela lei de Lenz, a face da espira voltada para A se comporta como polo sul, para repelir o ímã. Vista de A, essa corrente é horária, ou seja, positiva.\n\n**II, correta.** Quando o centro do ímã está em P, o fluxo na espira é máximo e sua taxa de variação é nula. A corrente é zero.\n\n**III, correta.** Há um pico de corrente na aproximação e outro, de sentido oposto, no afastamento.\n\n**IV, incorreta.** No percurso inclinado $\\overline{A'B'}$, a componente do campo perpendicular à espira é menor. O fluxo e sua variação são menores, e a corrente máxima também. **Alternativa B.**"
  },
  {
   "id": "ita23-f12",
@@ -267,7 +278,8 @@
    "53 km.",
    "99 km."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Fator de Lorentz:**\n\n$$\\gamma=\\frac{1}{\\sqrt{1-0{,}9999^2}}\\approx\\frac{1}{\\sqrt{2\\cdot10^{-4}}}\\approx70{,}7$$\n\n**Tempo de vida no referencial da Terra:**\n\n$$\\Delta t=70{,}7\\cdot2{,}2\\ \\mu\\mathrm{s}\\approx156\\ \\mu\\mathrm{s}$$\n\n**Distância percorrida:**\n\n$$d\\approx3\\cdot10^8\\cdot1{,}56\\cdot10^{-4}\\approx4{,}7\\cdot10^4\\ \\mathrm{m}=47\\ \\mathrm{km}$$\n\n**Altitude mínima:** $100-47\\approx53\\ \\mathrm{km}$. **Alternativa D.**"
  },
  {
   "id": "ita23-d01",
