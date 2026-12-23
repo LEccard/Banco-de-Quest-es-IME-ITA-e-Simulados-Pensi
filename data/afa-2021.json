@@ -17,7 +17,8 @@
    "$\\dfrac{2v + 4v_0}{3}$",
    "$v + 2v_0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Deslocamento em cada trecho:**\n\n- $0$ a $t$, uniformemente variado: $\\dfrac{v_0+v}{2}t$;\n- $t$ a $2t$, uniforme: $vt$;\n- $2t$ a $4t$, com velocidade de $v$ a $-v$ e aceleração constante: $\\dfrac{v+(-v)}{2}\\cdot2t=0$.\n\n**Velocidade média:**\n\n$$v_m=\\frac{\\frac{v_0+v}{2}t+vt}{4t}=\\frac{3v+v_0}{8}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa21-f18",
@@ -38,7 +39,8 @@
    "$1{,}00$",
    "$1{,}25$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Subida.** A bola chega à fita com velocidade horizontal, no ponto mais alto da trajetória. Em um lançamento a $45^\\circ$, $v_x=v_{0y}$, e a altura é a metade da distância horizontal:\n\n$$h=\\frac x2=1{,}25\\ \\mathrm{m}\\qquad v_{0y}=\\sqrt{2gh}=5\\ \\mathrm{m/s}=v_x$$\n\n**Descida.** O tempo de queda é $\\sqrt{\\dfrac{2h}{g}}=0{,}5\\ \\mathrm{s}$, e $x'=\\dfrac h2=0{,}625\\ \\mathrm{m}$:\n\n$$v'_x=\\frac{0{,}625}{0{,}5}=1{,}25\\ \\mathrm{m/s}$$\n\n**Impulso da fita:**\n\n$$|I|=0{,}200\\cdot(5-1{,}25)=0{,}75\\ \\mathrm{N\\cdot s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa21-f19",
@@ -60,7 +62,8 @@
    "$15$",
    "$24$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Subida do pêndulo.** O fio fica a $30^\\circ$ da horizontal, e a altura atingida é\n\n$$H=1{,}2-1{,}2\\,\\mathrm{sen}\\,30^\\circ=0{,}60\\ \\mathrm{m}$$\n\n$$V=\\sqrt{2gH}=\\sqrt{12}=2\\sqrt3\\ \\mathrm{m/s}$$\n\n**Colisão inelástica.** No ponto mais alto, a partícula tem velocidade $v_0\\cos30^\\circ$:\n\n$$Mv_0\\frac{\\sqrt3}{2}=6M\\cdot2\\sqrt3\\ \\Rightarrow\\ v_0=24\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa21-f20",
@@ -80,7 +83,8 @@
    "$\\dfrac{3}{2}$",
    "$2$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Com B e C descendo.** Os três blocos têm a mesma aceleração:\n\n$$2mg=3ma\\ \\Rightarrow\\ a=\\frac{2g}{3}\\qquad T_B=m(g-a)=\\frac{mg}{3}$$\n\n**Com C apoiado.** Só B puxa A:\n\n$$mg=2ma'\\ \\Rightarrow\\ a'=\\frac g2\\qquad T'_B=m(g-a')=\\frac{mg}{2}$$\n\n**Razão:**\n\n$$\\frac{T'_B}{T_B}=\\frac{1/2}{1/3}=\\frac32$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa21-f21",
@@ -100,7 +104,8 @@
    "$36$",
    "$46$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Encontro:** $2t=4+t$, logo $t=4\\ \\mathrm{s}$ e $x=8\\ \\mathrm{m}$.\n\n**Colisão**, com massas iguais e $e=0{,}5$:\n\n$$v'_A+v'_B=2+1=3\\qquad v'_B-v'_A=0{,}5\\cdot(2-1)=0{,}5$$\n\n$$v'_A=1{,}25\\ \\mathrm{m/s}\\qquad v'_B=1{,}75\\ \\mathrm{m/s}$$\n\n**A em $28\\ \\mathrm{m}$:**\n\n$$\\Delta t=\\frac{28-8}{1{,}25}=16\\ \\mathrm{s}\\ \\Rightarrow\\ x_B=8+1{,}75\\cdot16=36\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa21-f22",
@@ -123,7 +128,8 @@
    "$\\dfrac{2}{3}$",
    "$\\dfrac{4}{3}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A força é vertical nos dois casos, e o braço é a distância horizontal entre O e a linha de ação da força.\n\n- Figura 1: $b_1=x$.\n- Figura 2: $b_2=\\dfrac x2+\\dfrac x4=\\dfrac{3x}{4}$. O trecho vertical não altera o braço.\n\n$$\\frac{M_1}{M_2}=\\frac{Fx}{F\\cdot\\frac{3x}{4}}=\\frac43$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa21-f23",
@@ -144,7 +150,8 @@
    "$\\dfrac{gk}{LV}$",
    "$\\dfrac{Vk}{gL}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Igualamos os períodos do sistema massa-mola, de massa $\\rho V$, e do pêndulo simples:\n\n$$2\\pi\\sqrt{\\frac{\\rho V}{k}}=2\\pi\\sqrt{\\frac Lg}\\ \\Rightarrow\\ \\rho=\\frac{kL}{gV}$$\n\nA massa $m$ do pêndulo não interfere. **Alternativa B.**"
  },
  {
   "id": "afa21-f24",
@@ -165,7 +172,8 @@
    "as quantidades de calor trocadas pelo gás com o meio externo nas transformações I, II e III são iguais.",
    "o trabalho total $\\tau_I$ é positivo enquanto que $\\tau_{III}$ e $\\tau_{II}$ são negativos."
   ],
-  "g": 0
+  "g": 0,
+  "res": "O módulo do trabalho no ciclo é a área do diagrama. O sinal é positivo no sentido horário e negativo no anti-horário.\n\n- **I** (horário): $\\tau_I=3p\\cdot3V=9pV$.\n- **II** (horário): $\\tau_{II}=\\dfrac{9pV}{2}$.\n- **III** (anti-horário): $\\tau_{III}=-\\dfrac{9pV}{2}$.\n\nEm I e II, o gás converte calor em trabalho, e $\\tau_I>\\tau_{II}$.\n\n**Demais opções.** Em III há conversão de trabalho em calor, mas $\\tau_{III}$ é o menor dos três (B falsa). O calor líquido em cada ciclo é igual ao trabalho, e os valores são diferentes (C falsa). $\\tau_{II}$ é positivo (D falsa). **Alternativa A.**"
  },
  {
   "id": "afa21-f25",
@@ -188,7 +196,8 @@
    "opção (c) da figura",
    "opção (d) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Espelho $E_1$.** A imagem é simétrica da placa em relação ao espelho. Como ele está a $45^\\circ$, a palavra aparece na vertical. A simetria também a deixa invertida como em qualquer reflexão (enantiomorfa), com a letra F ao contrário.\n\n**Espelho $E_2$.** Ele forma a imagem da imagem. A segunda reflexão desfaz as duas alterações: a palavra volta à horizontal e com as letras na forma original. O observador lê AFA normalmente.\n\nO par correto é o da opção (d). **Alternativa D.**"
  },
  {
   "id": "afa21-f26",
@@ -208,7 +217,8 @@
    "$\\dfrac{3}{4}$",
    "$\\dfrac{8}{3}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "No dioptro plano, para raios pouco inclinados, a distância aparente é\n\n$$d'=d\\cdot\\frac{n_{observador}}{n_{objeto}}$$\n\n**Imagem de A**, vista do meio 1: $d'=\\dfrac{3d}{4}$. Quando A se desloca $\\dfrac d2$, a imagem se desloca\n\n$$d_A=\\frac34\\cdot\\frac d2=\\frac{3d}{8}$$\n\n**Imagem de B**, vista do meio 2: $d'=\\dfrac{4d}{3}$, e\n\n$$d_B=\\frac43\\cdot\\frac d2=\\frac{2d}{3}$$\n\n**Razão:**\n\n$$\\frac{d_A}{d_B}=\\frac{3/8}{2/3}=\\frac{9}{16}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa21-f27",
@@ -229,7 +239,8 @@
    "$40$",
    "$85$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A força é máxima na menor distância, quando toda a energia cinética se transformou em energia potencial:\n\n$$\\frac{kq^2}{r}=3\\ \\Rightarrow\\ r=\\frac{9\\cdot10^9\\cdot(5\\cdot10^{-6})^2}{3}=0{,}075\\ \\mathrm{m}$$\n\n$$F=\\frac{kq^2}{r^2}=\\frac{3}{0{,}075}=40\\ \\mathrm{N}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa21-f28",
@@ -250,7 +261,8 @@
    "e a potência dissipada por R diminuem.",
    "e a potência dissipada por R aumentam."
   ],
-  "g": 0
+  "g": 0,
+  "res": "De A até B, a resistência do reostato aumenta de $2r$ para $4r$.\n\n**Lâmpada.** A resistência equivalente aumenta, a corrente da bateria diminui e a tensão nos terminais, $U=\\varepsilon-ri$, aumenta. A lâmpada está ligada a essa tensão, e seu brilho aumenta.\n\n**Reostato.** A bateria e a lâmpada equivalem, para R, a um gerador de resistência interna\n\n$$r'=\\frac{r\\cdot2r}{3r}=\\frac{2r}{3}$$\n\nA potência em R é máxima quando $R=\\dfrac{2r}{3}$. Entre $2r$ e $4r$, acima desse valor, ela diminui com o aumento de R.\n\n**Conferindo:** $U_A=\\dfrac\\varepsilon2$ e $P_A=\\dfrac{\\varepsilon^2}{8r}$. Com $4r$, $U_B=\\dfrac{4\\varepsilon}{7}$ e $P_B=\\dfrac{4\\varepsilon^2}{49r}$, que é menor. **Alternativa A.**"
  },
  {
   "id": "afa21-f29",
@@ -271,7 +283,8 @@
    "$15$",
    "$20$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A potência máxima fornecida por um gerador é $\\dfrac{\\varepsilon^2}{4r}$. Aplicamos aos geradores equivalentes.\n\n- **Série:** f.e.m. $2\\varepsilon$ e resistência $2r$, com $P_1=\\dfrac{4\\varepsilon^2}{8r}=\\dfrac{\\varepsilon^2}{2r}$.\n- **Paralelo:** f.e.m. $\\varepsilon$ e resistência $\\dfrac r2$, com $P_2=\\dfrac{\\varepsilon^2}{2r}$.\n\nAs potências são iguais. Com a mesma quantidade de água e o mesmo tempo, a variação de temperatura também é $20\\ {}^\\circ\\mathrm{C}$. **Alternativa D.**"
  },
  {
   "id": "afa21-f30",
@@ -295,7 +308,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A corrente induzida é proporcional a $-\\dfrac{\\Delta B}{\\Delta t}$, isto é, ao oposto da inclinação do gráfico de $B$:\n\n- no início, $B$ cresce: corrente negativa;\n- no máximo de $B$: corrente nula;\n- enquanto $B$ diminui: corrente positiva, com máximo no trecho mais inclinado;\n- no mínimo de $B$: corrente nula;\n- quando $B$ volta a crescer: corrente negativa;\n- com $B$ constante: corrente nula, com queda brusca a zero.\n\nÉ o gráfico (c). Em (d), a corrente não se anula no trecho final. **Alternativa C.**"
  },
  {
   "id": "afa21-f31",
@@ -316,7 +330,8 @@
    "$10^{24}$",
    "$10^{56}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia por reação**, com $m_H\\approx1{,}008\\ \\mathrm{u}$ e $m_{He}\\approx4{,}003\\ \\mathrm{u}$:\n\n$$\\Delta m=4\\cdot1{,}008-4{,}003=0{,}029\\ \\mathrm{u}\\approx4{,}8\\cdot10^{-29}\\ \\mathrm{kg}$$\n\n$$E=\\Delta m\\,c^2\\approx4{,}3\\cdot10^{-12}\\ \\mathrm{J}$$\n\n**Potência do Sol:**\n\n$$P=10^{38}\\cdot4{,}3\\cdot10^{-12}\\approx4\\cdot10^{26}\\ \\mathrm{W}$$\n\n**Número de lâmpadas:**\n\n$$N=\\frac{4\\cdot10^{26}}{100}\\approx4\\cdot10^{24}$$\n\nEntre as alternativas, a ordem de grandeza é $10^{24}$. **Alternativa C.**"
  },
  {
   "id": "afa21-f32",
@@ -336,6 +351,7 @@
    "$150$",
    "$300$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A energia do fóton deve ser igual à energia de ligação:\n\n$$\\frac{hc}{\\lambda}=3{,}75\\ \\mathrm{eV}\\ \\Rightarrow\\ \\lambda=\\frac{hc}{3{,}75\\ \\mathrm{eV}}$$\n\nCom $hc\\approx1240\\ \\mathrm{eV\\cdot nm}$:\n\n$$\\lambda\\approx330\\ \\mathrm{nm}$$\n\nA alternativa mais próxima é $300\\ \\mathrm{nm}$. **Alternativa D.**"
  }
 ]

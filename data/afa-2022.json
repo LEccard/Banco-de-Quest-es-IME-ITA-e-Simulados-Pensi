@@ -21,7 +21,8 @@
    "$2$",
    "$4$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidades.** As partículas ficam sempre alinhadas com C e têm a mesma velocidade angular:\n\n$$\\frac{v_B}{v_A}=\\frac{\\omega R_B}{\\omega R_A}=4$$\n\n**Queda.** As duas partem da mesma altura com velocidade horizontal, e o tempo de queda é o mesmo. Como $X=vt$:\n\n$$\\frac{X_B}{X_A}=\\frac{v_B}{v_A}=4$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa22-f18",
@@ -41,7 +42,8 @@
    "II e III, apenas.",
    "I, II e III."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Gráfico I.** O espaço varia linearmente com o tempo: movimento uniforme, com aceleração nula.\n\n**Gráfico II.** A velocidade cresce linearmente: movimento uniformemente variado, com aceleração constante e positiva.\n\n**Gráfico III.** A aceleração é constante e positiva.\n\nSó II e III podem representar o mesmo movimento. **Alternativa C.**"
  },
  {
   "id": "afa22-f19",
@@ -61,7 +63,8 @@
    "$250$",
    "$400$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Volta completa:** $\\dfrac{2000}{5}=400\\ \\mathrm{m}$. Os trechos semicirculares somam $400-2L$.\n\n**Tempo da volta:**\n\n$$\\frac{400-2L}{v}+\\frac{2L}{\\frac32v}=\\frac{400}{\\frac65v}$$\n\n$$400-2L+\\frac{4L}{3}=\\frac{1000}{3}\\ \\Rightarrow\\ \\frac{2L}{3}=\\frac{200}{3}\\ \\Rightarrow\\ L=100\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa22-f20",
@@ -82,7 +85,8 @@
    "$\\dfrac{\\sqrt{3}}{5}$",
    "$\\dfrac{3}{4}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Distâncias.** No mesmo tempo, A percorre $L$ e B percorre $L+\\dfrac L3=\\dfrac{4L}{3}$. Como partem do repouso, as acelerações são proporcionais às distâncias:\n\n$$\\frac{a_A}{a_B}=\\frac34$$\n\n**Acelerações**, com $\\mu_A=2\\mu_B$:\n\n$$\\frac{\\mathrm{sen}\\,30^\\circ-2\\mu_B\\cos30^\\circ}{\\mathrm{sen}\\,30^\\circ-\\mu_B\\cos30^\\circ}=\\frac34$$\n\n$$4\\left(1-2\\sqrt3\\mu_B\\right)=3\\left(1-\\sqrt3\\mu_B\\right)\\ \\Rightarrow\\ \\mu_B=\\frac{1}{5\\sqrt3}=\\frac{\\sqrt3}{15}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa22-f21",
@@ -105,7 +109,8 @@
    "$50$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o enunciado não informa o peso da viga homogênea, que também produz momento em relação a A. Mesmo desprezando esse peso, o resultado não aparece nas alternativas.\n\n**Mola 2.** A carga desce $2{,}0+0{,}4=2{,}4\\ \\mathrm{m}$ até parar:\n\n$$P\\cdot2{,}4=\\frac{k\\cdot0{,}40^2}{2}\\ \\Rightarrow\\ \\frac Pk=\\frac{1}{30}\\ \\mathrm{m}$$\n\n**Mola 1**, com viga de peso desprezível. Momentos em relação a A:\n\n$$P\\cdot3\\,\\mathrm{sen}\\,\\theta=kx\\cdot2\\cos\\theta\\ \\Rightarrow\\ x=\\frac Pk\\cdot\\frac{1{,}8}{1{,}6}=0{,}0375\\ \\mathrm{m}=3{,}75\\ \\mathrm{cm}$$"
  },
  {
   "id": "afa22-f22",
@@ -125,7 +130,8 @@
    "$\\dfrac{\\rho_A - \\rho}{\\rho_B + \\rho_A}$",
    "$\\dfrac{\\rho - \\rho_B}{\\rho_A - \\rho_B}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Sem tração no fio, o empuxo total equilibra o peso. Seja $f$ a fração do volume no líquido de densidade $\\rho_A$:\n\n$$\\rho Vg=\\rho_AfVg+\\rho_B(1-f)Vg$$\n\n$$\\rho-\\rho_B=f(\\rho_A-\\rho_B)\\ \\Rightarrow\\ f=\\frac{\\rho-\\rho_B}{\\rho_A-\\rho_B}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa22-f23",
@@ -145,7 +151,8 @@
    "$15$",
    "$20$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Vapor presente no ar** a $32\\ {}^\\circ\\mathrm{C}$:\n\n$$0{,}40\\cdot35=14$$\n\nna unidade da tabela.\n\n**Ponto de orvalho.** Pela tabela, essa concentração é a máxima a $15\\ {}^\\circ\\mathrm{C}$. O vapor se condensa em superfícies com essa temperatura ou menos. O copo estava, no máximo, a $15\\ {}^\\circ\\mathrm{C}$.\n\n**Observação:** os valores da tabela correspondem a $\\mathrm{g/m^3}$, e não a $\\mathrm{g/cm^3}$. Isso não altera a resposta.\n\n**Alternativa C.**"
  },
  {
   "id": "afa22-f24",
@@ -165,7 +172,8 @@
    "$3200$",
    "$4800$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O aquecedor deve repor o calor que atravessa a porta. A condutibilidade do vidro não aparece no enunciado, e adotamos $k=0{,}8\\ \\mathrm{W/(m\\cdot K)}$:\n\n$$P=\\frac{kA\\,\\Delta T}{e}=\\frac{0{,}8\\cdot(2{,}0\\cdot1{,}0)\\cdot24}{12\\cdot10^{-3}}=3200\\ \\mathrm{W}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa22-f25",
@@ -185,7 +193,8 @@
    "$80$",
    "$95$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Ar por bombeada.** O volume da bomba é $20\\cdot36=720\\ \\mathrm{cm^3}=0{,}72\\ \\mathrm{L}$, a $1\\ \\mathrm{atm}$.\n\n**Balanço.** À temperatura constante, $pV$ é proporcional à quantidade de gás. Depois de $N$ bombeadas:\n\n$$0{,}3\\cdot2{,}4+N\\cdot1\\cdot0{,}72=6{,}3\\cdot2{,}4$$\n\n$$N=\\frac{6{,}0\\cdot2{,}4}{0{,}72}=20$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa22-f26",
@@ -209,7 +218,8 @@
    "$\\dfrac{3\\pi}{2}\\dfrac{A}{v}$",
    "$\\dfrac{2\\pi A}{v}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Colisão elástica** com o alvo em repouso:\n\n$$v'=\\frac{2\\cdot2m}{2m+m}v=\\frac43v$$\n\n**MHS.** Essa é a velocidade máxima do pêndulo, na posição de equilíbrio:\n\n$$\\omega A=\\frac43v\\ \\Rightarrow\\ T=\\frac{2\\pi}{\\omega}=\\frac{3\\pi}{2}\\frac Av$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa22-f27",
@@ -233,7 +243,8 @@
    "L2, L1, E2, E1 e E3",
    "E3, E1, L1, L2 e E2"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Classificação das imagens:**\n\n- I1: invertida e menor. Imagem real, dada por L1 ou E2.\n- I2 e I3: direitas e menores. São virtuais, dadas pela lente divergente L2 ou pelo espelho convexo E1.\n- I4: direita e do tamanho do objeto. É a do espelho plano E3.\n- I5: invertida e maior. Imagem real, dada por L1 ou E2.\n\nA sequência L1, L2, E1, E3 e E2 é a única compatível. Nas outras opções há associações impossíveis, como L1 com uma imagem direita e menor. **Alternativa A.**"
  },
  {
   "id": "afa22-f28",
@@ -253,7 +264,8 @@
    "I e V",
    "II e IV"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Comparamos com $y=A\\cos(\\omega t-kx)$: $A=\\pi^2\\ \\mathrm{m}$, $\\omega=80\\pi\\ \\mathrm{rad/s}$ e $k=2\\pi\\ \\mathrm{rad/m}$.\n\n**I, incorreta.** $\\lambda=\\dfrac{2\\pi}{k}=1\\ \\mathrm{m}$.\n\n**II, correta.** $v=\\dfrac\\omega k=40\\ \\mathrm{m/s}$.\n\n**III, incorreta.** $f=\\dfrac{\\omega}{2\\pi}=40\\ \\mathrm{Hz}$.\n\n**IV, correta.** $T=\\dfrac{1}{40}=2{,}5\\cdot10^{-2}\\ \\mathrm{s}$.\n\n**V, incorreta.** A onda se propaga para a direita, mas a amplitude é $\\pi^2\\ \\mathrm{m}$. **Alternativa D.**"
  },
  {
   "id": "afa22-f29",
@@ -273,7 +285,8 @@
    "$1{,}50$",
    "$1{,}75$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fontes em fase.** Em P, na mediatriz, a interferência é construtiva. Um ponto do segmento, a uma distância $s$ de O, tem diferença de caminhos $2s$.\n\n**Linhas nodais:**\n\n- primeira (Q): $2s_Q=\\dfrac\\lambda2$, logo $s_Q=\\dfrac\\lambda4$;\n- segunda (C): $2s_C=\\dfrac{3\\lambda}{2}$, logo $s_C=\\dfrac{3\\lambda}{4}$.\n\nA distância entre C e Q é $\\dfrac\\lambda2=0{,}50\\ \\mathrm{m}$, e $\\lambda=1{,}0\\ \\mathrm{m}$. Então $s_Q=0{,}25\\ \\mathrm{m}$.\n\n**Segundo máximo secundário (R)**, do outro lado de O:\n\n$$2s_R=2\\lambda\\ \\Rightarrow\\ s_R=1{,}0\\ \\mathrm{m}$$\n\n$$x=s_Q+s_R=1{,}25\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa22-f30",
@@ -294,7 +307,8 @@
    "$\\dfrac{1}{2}\\dfrac{m_1}{m_2}$",
    "$4\\dfrac{m_2}{m_1}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "As duas partículas têm a mesma velocidade horizontal e percorrem a mesma distância até o anteparo, então levam o mesmo tempo. O desvio vertical é\n\n$$y=\\frac{|q|E}{2m}t^2\\ \\Rightarrow\\ |q|\\propto my$$\n\nCom $y_1=2\\ \\mathrm{m}$ e $y_2=1\\ \\mathrm{m}$:\n\n$$\\frac{|q_1|}{|q_2|}=\\frac{m_1y_1}{m_2y_2}=2\\frac{m_1}{m_2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa22-f31",
@@ -319,7 +333,8 @@
    "$0{,}35$",
    "$0{,}80$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Potência:** $P=20\\cdot2=40\\ \\mathrm{W}$. Em $8\\ \\mathrm{min}$, a energia é $40\\cdot480=19200\\ \\mathrm{J}$. Com $1\\ \\mathrm{cal}=4\\ \\mathrm{J}$, são $4800\\ \\mathrm{cal}$.\n\n**1ª etapa.** A água aquece $10\\ {}^\\circ\\mathrm{C}$:\n\n$$C_{\\text{água}}=\\frac{4800}{10}=480\\ \\mathrm{cal/{}^\\circ C}$$\n\n**2ª etapa.** O conjunto aquece $8\\ {}^\\circ\\mathrm{C}$:\n\n$$C_{total}=\\frac{4800}{8}=600\\ \\mathrm{cal/{}^\\circ C}$$\n\n**Objeto:**\n\n$$c=\\frac{600-480}{600}=0{,}20\\ \\mathrm{cal/(g\\cdot{}^\\circ C)}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa22-f32",
@@ -339,6 +354,7 @@
    "$1$",
    "$0{,}5$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O comprimento de onda é mínimo quando toda a energia cinética do elétron passa para um só fóton:\n\n$$\\frac{hc}{\\lambda_{min}}=eU\\ \\Rightarrow\\ \\lambda_{min}=\\frac{hc}{eU}$$\n\nCom $hc\\approx1{,}24\\cdot10^{-6}\\ \\mathrm{eV\\cdot m}$:\n\n$$\\lambda_{min}=\\frac{1{,}24\\cdot10^{-6}}{25\\cdot10^3}\\approx0{,}5\\cdot10^{-10}\\ \\mathrm{m}=0{,}5\\ \\text{Å}$$\n\n**Alternativa D.**"
  }
 ]
