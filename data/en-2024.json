@@ -375,7 +375,7 @@
    "Dinâmica Retilínea|Polias"
   ],
   "fig": null,
-  "st": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa $m^*$ (tal que $m + m^* > M$) que poderá ser erguida pelo elevador a uma velocidade constante igual a v.",
+  "st": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa $m^{\\ast}$ (tal que $m + m^{\\ast} > M$) que poderá ser erguida pelo elevador a uma velocidade constante igual a v.",
   "alts": [
    "$M + \\dfrac{P}{gv}$",
    "$M - \\dfrac{P}{gv}$",
@@ -384,7 +384,7 @@
    "$\\dfrac{P}{gv} + (M - m)$"
   ],
   "g": 4,
-  "res": "Com velocidade constante, o motor equilibra a diferença entre o peso do elevador carregado e o do contrapeso:\n\n$$F=(m+m^*-M)g$$\n\n**No limite de potência:**\n\n$$P=Fv=(m+m^*-M)gv\\ \\Rightarrow\\ m^*=\\frac{P}{gv}+(M-m)$$\n\n**Alternativa E.**"
+  "res": "Com velocidade constante, o motor equilibra a diferença entre o peso do elevador carregado e o do contrapeso:\n\n$$F=(m+m^{\\ast}-M)g$$\n\n**No limite de potência:**\n\n$$P=Fv=(m+m^{\\ast}-M)gv\\ \\Rightarrow\\ m^{\\ast}=\\frac{P}{gv}+(M-m)$$\n\n**Alternativa E.**"
  },
  {
   "id": "en24-f18",
