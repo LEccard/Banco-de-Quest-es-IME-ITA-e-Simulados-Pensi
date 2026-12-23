@@ -19,7 +19,8 @@
    "$I=C\\dfrac{\\rho v}{A}$",
    "$I=C\\dfrac{\\rho A}{v}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A corrente é a carga que atravessa a seção por unidade de tempo. Em um intervalo $\\Delta t$, passam pela área $A$ os elétrons contidos em um cilindro de comprimento $v\\,\\Delta t$:\n\n$$\\Delta q=\\rho\\,A\\,v\\,\\Delta t\\ \\Rightarrow\\ I=\\frac{\\Delta q}{\\Delta t}=\\rho Av$$\n\n**Conferindo as unidades:** $\\dfrac{\\mathrm{C}}{\\mathrm{m^3}}\\cdot\\mathrm{m^2}\\cdot\\dfrac{\\mathrm{m}}{\\mathrm{s}}=\\dfrac{\\mathrm{C}}{\\mathrm{s}}$. Portanto $I=C\\rho Av$, com $C$ adimensional. **Alternativa B.**"
  },
  {
   "id": "ita26-f14",
@@ -41,7 +42,8 @@
    "$v=\\sqrt{\\dfrac{g}{H}\\left((H-h)^2-D^2\\right)}$",
    "$v=\\sqrt{\\dfrac{2g}{H}\\left((H-h)^2+D^2\\right)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Tempo de queda da esfera até o solo:**\n\n$$t=\\sqrt{\\frac{2H}{g}}$$\n\n**Movimento relativo.** Esfera e projétil têm a mesma aceleração $g$. Visto da esfera, o projétil se move em linha reta com velocidade constante $v$, e precisa percorrer a distância inicial entre os dois:\n\n$$vt=\\sqrt{(H-h)^2+D^2}$$\n\n$$v=\\sqrt{\\frac{g}{2H}\\left((H-h)^2+D^2\\right)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita26-f15",
@@ -64,7 +66,8 @@
    "37,5 m; 355 J.",
    "37,5 m; 765 J."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Adotamos $g=10\\ \\mathrm{m/s^2}$.\n\n**Subida.** A desaceleração é $10+2=12\\ \\mathrm{m/s^2}$:\n\n$$h=\\frac{30^2}{2\\cdot12}=37{,}5\\ \\mathrm{m}$$\n\n**Descida.** A força resultante é $10-2=8\\ \\mathrm{N}$, e a energia cinética ao chegar à plataforma é $8\\cdot37{,}5=300\\ \\mathrm{J}$.\n\n**Compressão máxima $x$ da mola:**\n\n$$300+10x=\\frac{800x^2}{2}+410x\\ \\Rightarrow\\ 4x^2+4x-3=0\\ \\Rightarrow\\ x=0{,}5\\ \\mathrm{m}$$\n\n**Energia dissipada:**\n\n$$2\\cdot(2\\cdot37{,}5)+410\\cdot0{,}5=150+205=355\\ \\mathrm{J}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita26-f16",
@@ -87,7 +90,8 @@
    "$T=\\dfrac{2\\pi a^{3/2}}{\\sqrt{G(3M+m)}}$",
    "$T=\\dfrac{2\\pi a^{3/2}}{\\sqrt{G(9M+\\sqrt{3}m)}}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Raio da órbita.** A distância do centro do triângulo a um vértice é $r=\\dfrac{a}{\\sqrt3}$.\n\n**Força centrípeta sobre um planeta:**\n\n- estrela: $\\dfrac{GMm}{r^2}=\\dfrac{3GMm}{a^2}$;\n- outros dois planetas: $2\\cdot\\dfrac{Gm^2}{a^2}\\cos30^\\circ=\\dfrac{\\sqrt3\\,Gm^2}{a^2}$.\n\n$$\\frac{Gm}{a^2}(3M+\\sqrt3\\,m)=m\\omega^2\\frac{a}{\\sqrt3}\\ \\Rightarrow\\ \\omega^2=\\frac{3G(\\sqrt3\\,M+m)}{a^3}$$\n\n**Período:**\n\n$$T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi a^{3/2}}{\\sqrt{3G(\\sqrt3\\,M+m)}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita26-f17",
@@ -111,7 +115,8 @@
    "$\\mathrm{sen}\\,\\theta=1-\\dfrac{2\\ell^2}{(x_1-x_0)^2}$",
    "$\\cos\\theta=1-\\dfrac{\\ell^2}{(x_1-x_0)^2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Tempos iguais.** Os dois corpos partem do repouso, no extremo da oscilação, e chegam juntos à posição de equilíbrio. Cada um leva um quarto do seu período, logo os períodos são iguais:\n\n$$\\frac km=\\frac g\\ell$$\n\n**Velocidades iguais no encontro:**\n\n- pêndulo: $v^2=2g\\ell(1-\\cos\\theta)$;\n- massa-mola: $v^2=\\dfrac km(x_1-x_0)^2=\\dfrac g\\ell(x_1-x_0)^2$.\n\n$$2g\\ell(1-\\cos\\theta)=\\frac g\\ell(x_1-x_0)^2\\ \\Rightarrow\\ \\cos\\theta=1-\\frac{(x_1-x_0)^2}{2\\ell^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita26-f18",
@@ -134,7 +139,8 @@
    "0,75 cm.",
    "0,60 cm."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Pressões iguais no fundo**, em centímetros de coluna de água:\n\n$$h_1+\\frac{200}{100}=h_2+\\frac{100}{400}\\ \\Rightarrow\\ h_2=h_1+1{,}75\\ \\mathrm{cm}$$\n\n**Volume total.** O tubo de conexão, cheio, contém $A_cL_0=1000\\ \\mathrm{cm^3}$:\n\n$$100h_1+400(h_1+1{,}75)+1000=2000$$\n\n$$500h_1=300\\ \\Rightarrow\\ h_1=0{,}60\\ \\mathrm{cm}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita26-f19",
@@ -157,7 +163,8 @@
    "80,00 reais.",
    "170,00 reais."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Calor retirado em 4 semanas** (20 dias de 8 horas):\n\n$$Q=10\\cdot0{,}1\\ \\mathrm{kW}\\cdot8\\ \\mathrm{h}\\cdot20=160\\ \\mathrm{kWh}$$\n\n**Eficiência máxima** do refrigerador (Carnot), entre $290\\ \\mathrm{K}$ e $310\\ \\mathrm{K}$:\n\n$$e=\\frac{T_f}{T_q-T_f}=\\frac{290}{20}=14{,}5$$\n\n**Energia elétrica e custo:**\n\n$$W=\\frac{160}{14{,}5}\\approx11\\ \\mathrm{kWh}\\ \\Rightarrow\\ 11\\cdot0{,}91\\approx10\\ \\text{reais}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita26-f20",
@@ -179,7 +186,8 @@
    "160 nm.",
    "200 nm."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Inversão de fase.** Na reflexão ar-óleo há inversão, pois o óleo é mais refringente. Na reflexão óleo-água não há. Com uma só inversão, o reforço de menor espessura exige\n\n$$2nd\\cos r=\\frac\\lambda2$$\n\n**Refração no óleo:**\n\n$$\\mathrm{sen}\\,45^\\circ=1{,}5\\,\\mathrm{sen}\\,r\\ \\Rightarrow\\ \\mathrm{sen}\\,r\\approx0{,}471\\ \\Rightarrow\\ \\cos r\\approx0{,}882$$\n\n**Espessura mínima:**\n\n$$d=\\frac{520}{4\\cdot1{,}5\\cdot0{,}882}\\approx98\\ \\mathrm{nm}\\approx100\\ \\mathrm{nm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita26-f21",
@@ -202,7 +210,8 @@
    "os valores da voltagem da curva $V\\times R_1/R_3$ serão menores que os valores de voltagem da curva $V\\times R_1/R_4$ para os mesmos valores de abscissa admissíveis em ambos os casos.",
    "a razão entre as tensões indicadas nos Testes 2 e Teste 1 permanece constante e é exatamente igual à razão **R4**/**R3**, para qualquer posição do cursor do potenciômetro."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O voltímetro mede a tensão em $R_1$, que está em paralelo com o resistor de teste $R$. Esse conjunto está em série com $R_2$:\n\n$$V=12\\cdot\\frac{R_p}{R_p+R_2}\\qquad R_p=\\frac{R_1R}{R_1+R}$$\n\nQuanto maior $R$, maior $V$.\n\n**A, falsa.** No Teste 2 a tensão é maior para todo $R_1/R_2$, logo $R_4>R_3$.\n\n**B, falsa.** A menor resistência $R_3$ conduz a maior corrente para a mesma posição do cursor.\n\n**C, falsa.** Retirar o ramo equivale a $R\\to\\infty$, com curva acima da do Teste 2 e mais próxima dela.\n\n**D, verdadeira.** Fixamos $x=R_1/R$, com o mesmo valor nos dois casos. Então $R_1=xR$ e $R_p=\\dfrac{xR}{1+x}$. Como $R_3<R_4$, com $R_3$ os valores de $R_1$ e $R_p$ são menores. Além disso, $R_1+R_2$ é fixo no potenciômetro, então $R_2$ é maior. Os dois efeitos reduzem $V$.\n\n**E, falsa.** O gráfico mostra que a razão entre as tensões varia e tende a 1 para $R_1/R_2$ grande. **Alternativa D.**"
  },
  {
   "id": "ita26-f22",
@@ -224,7 +233,8 @@
    "I, II, III e IV.",
    "I, III e IV."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A queda do ímã induz correntes no tubo condutor, que freiam o movimento (lei de Lenz). Furos maiores deixam menos caminho para essas correntes e reduzem a frenagem.\n\n**I, correta.** Sem furos, as correntes e a frenagem são máximas, e a aceleração é a menor possível.\n\n**II, incorreta.** Em b os furos são maiores e a frenagem é menor. A aceleração em b é maior que em c.\n\n**III, correta.** Em c, com furos menores, as correntes induzidas são mais intensas e o aquecimento por efeito Joule é maior.\n\n**IV, correta.** Sem corrente na região dielétrica b, o ímã não é freado ali e sai mais rápido.\n\n**V, incorreta.** Em um dielétrico ideal não há correntes, e a aceleração é $g$ em todo o tubo, seja qual for o tamanho dos furos. **Alternativa E.**"
  },
  {
   "id": "ita26-f23",
@@ -246,7 +256,8 @@
    "$\\rho\\left[2v_c^2-\\left(\\dfrac{v\\Delta f}{f}\\right)^2\\right]$",
    "$\\dfrac{1}{2}\\rho\\left[2v_c^2-\\left(\\dfrac{v\\Delta f}{2f}\\right)^2\\right]$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade do sangue na artéria.** O sangue, com velocidade $u$, se aproxima do aparelho. Há um efeito Doppler na recepção pelo sangue e outro na reemissão. Com $u\\ll v$:\n\n$$f'=f\\,\\frac{v+u}{v-u}\\approx f\\left(1+\\frac{2u}{v}\\right)\\ \\Rightarrow\\ u=\\frac{v\\,\\Delta f}{2f}$$\n\n**Equação de Bernoulli**, com artéria e coração na mesma altura:\n\n$$p_a+\\frac{\\rho u^2}{2}=p_c+\\frac{\\rho v_c^2}{2}$$\n\n$$p_a-p_c=\\frac12\\rho\\left[v_c^2-\\left(\\frac{v\\,\\Delta f}{2f}\\right)^2\\right]$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita26-f24",
@@ -268,7 +279,8 @@
    "(4) para (3), mudando apenas $\\lambda$.",
    "(3) para (1), aumentando $\\lambda$ e diminuindo $A$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O detector funciona por efeito fotoelétrico. Em cada gráfico:\n\n- o **potencial de corte** (onde a corrente se anula, com $V<0$) depende só de $\\lambda$: $eV_c=\\dfrac{hc}{\\lambda}-\\phi$;\n- a **corrente de saturação** depende da intensidade da radiação que chega a $M$.\n\n**Comparando os gráficos:**\n\n- (1) e (2) têm o mesmo potencial de corte e, portanto, o mesmo $\\lambda$. A saturação de (1) é menor, com $A$ menor.\n- (3) tem potencial de corte de módulo maior que (2), então seu $\\lambda$ é **menor**.\n- (4) não tem corrente, o que ocorre quando $\\lambda$ está acima do limite para o efeito fotoelétrico, qualquer que seja $A$, ou quando $M$ fica em um mínimo de interferência.\n\nAssim, A, B, D e E descrevem mudanças possíveis. Para ir de (2) para (3) é preciso diminuir $\\lambda$, e não aumentar. A afirmação falsa é a C. **Alternativa C.**"
  },
  {
   "id": "ita26-d01",
