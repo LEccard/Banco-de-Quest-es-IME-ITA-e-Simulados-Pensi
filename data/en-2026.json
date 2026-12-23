@@ -20,7 +20,8 @@
    "somente as afirmativas I e III são verdadeiras.",
    "somente as afirmativas II e III são verdadeiras."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Os capacitores estão em paralelo, com a mesma tensão $V$.\n\n- **I, falsa:** o campo entre as placas é $E=\\dfrac Vd$, igual nos dois capacitores.\n- **II, verdadeira:** $C_1=kC_2$, e portanto $Q_1=kQ_2$. As áreas são iguais, e $\\sigma_1=k\\sigma_2$.\n- **III, verdadeira:** a capacitância equivalente é $C=\\dfrac{\\varepsilon_0A}{d}(1+k)$. A energia é\n\n$$U=\\frac{CV^2}{2}=\\frac{\\varepsilon_0A}{2d}(1+k)V^2$$\n\n**Alternativa E.**"
  },
  {
   "id": "en26-f02",
@@ -41,7 +42,8 @@
    "o elevador tem aceleração negativa e constante entre $t_3$ e $t_4$.",
    "o elevador tem aceleração não nula entre $t_2$ e $t_3$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A balança indica a normal $N=m(g+a)$, com $a$ positivo para cima.\n\n- **Entre $t_0$ e $t_2$:** $N>mg$ e $a>0$. O elevador parte do repouso e sobe.\n- **Entre $t_2$ e $t_3$:** $N=mg$ e $a=0$. A velocidade é constante.\n- **Entre $t_3$ e $t_4$:** $N<mg$ e $a<0$, com módulo variável. O elevador freia até parar.\n\nO trecho de $t_1$ a $t_2$ pertence ao primeiro intervalo, e nele a aceleração é positiva. **Alternativa C.**"
  },
  {
   "id": "en26-f03",
@@ -62,7 +64,8 @@
    "$0$",
    "$\\alpha$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Após $n$ voltas completas, a partícula está na posição inicial, e a velocidade tem a direção da tangente nesse ponto. A velocidade inicial é nula. Assim:\n\n$$|\\Delta\\vec v|=v=\\alpha r\\,\\Delta t$$\n\n$$|\\vec a_{med}|=\\frac{|\\Delta\\vec v|}{\\Delta t}=\\alpha r$$\n\nO resultado não depende de $n$. **Alternativa B.**"
  },
  {
   "id": "en26-f04",
@@ -87,7 +90,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "No elevador que acelera para baixo, a gravidade aparente é $g-a$. A pressão hidrostática na profundidade $h$ é\n\n$$p=\\rho(g-a)h=\\rho gh-\\rho ha$$\n\nEla diminui linearmente com $a$, o que corresponde a uma reta decrescente. **Alternativa C.**"
  },
  {
   "id": "en26-f05",
@@ -109,7 +113,8 @@
    "$0{,}8$",
    "$1{,}8$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**$F=F'$:** o atrito é nulo, e $F'=mg\\,\\mathrm{sen}\\,\\theta$.\n\n**$F=0$:** o bloco está no limite de escorregar, e o atrito estático máximo vale\n\n$$\\mu_eN=mg\\,\\mathrm{sen}\\,\\theta=F'$$\n\n**$F=3F'$:** o bloco sobe com aceleração $\\dfrac{1{,}2F'}{m}$:\n\n$$3F'-F'-\\mu_cN=1{,}2F'\\ \\Rightarrow\\ \\mu_cN=0{,}8F'$$\n\n**Razão:**\n\n$$\\frac{\\mu_c}{\\mu_e}=0{,}8$$\n\n**Alternativa D.**"
  },
  {
   "id": "en26-f06",
@@ -131,7 +136,8 @@
    "$\\sqrt{\\dfrac{5}{2}}$",
    "$\\sqrt{\\dfrac{7}{2}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Gravidade.** De $\\omega^2=\\dfrac gL$, com a frequência angular na Terra igual ao dobro:\n\n$$\\frac{g_T}{g}=4$$\n\n**Raios.** Com $g=\\dfrac{GM}{R^2}$ e $M=0{,}1M_T$:\n\n$$\\frac{g_T}{g}=\\frac{M_T}{M}\\left(\\frac{R}{R_T}\\right)^2=10\\left(\\frac{R}{R_T}\\right)^2=4\\ \\Rightarrow\\ \\frac{R_T}{R}=\\sqrt{\\frac{10}{4}}=\\sqrt{\\frac52}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en26-f07",
@@ -152,7 +158,8 @@
    "$8{,}00$",
    "$10{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Com origem em A, as posições são\n\n$$x_1=Vt\\qquad x_2=900-4t+0{,}01t^2$$\n\n**Encontro:**\n\n$$0{,}01t^2-(4+V)t+900=0$$\n\n**Condição de existência:**\n\n$$(4+V)^2-4\\cdot0{,}01\\cdot900\\ge0\\ \\Rightarrow\\ 4+V\\ge6\\ \\Rightarrow\\ V\\ge2{,}00\\ \\mathrm{m/s}$$\n\n**Verificação.** Para $V=2{,}00\\ \\mathrm{m/s}$, o encontro ocorre em $t=300\\ \\mathrm{s}$, em $x=600\\ \\mathrm{m}$, entre A e B. **Alternativa B.**"
  },
  {
   "id": "en26-f08",
@@ -174,7 +181,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Temperaturas.** $T_f=21\\cdot27=567\\ {}^\\circ\\mathrm{C}=840\\ \\mathrm{K}$ e $T_i=300\\ \\mathrm{K}$:\n\n$$\\frac{T_f}{T_i}=\\frac{840}{300}=\\frac{8{,}4}{3}$$\n\n**Processo adiabático**, com $\\gamma=\\dfrac75$ e $\\gamma-1=\\dfrac25$:\n\n$$T_iV_i^{\\gamma-1}=T_fV_f^{\\gamma-1}\\ \\Rightarrow\\ V_i=\\left(\\frac{8{,}4}{3}\\right)^{5/2}V_f$$\n\nO gás se aquece sem trocar calor, e portanto é comprimido: o estado $f$ tem menor volume e maior pressão. **Alternativa C.**"
  },
  {
   "id": "en26-f09",
@@ -195,7 +203,8 @@
    "$2\\dfrac{Kq}{R^2}$",
    "$\\dfrac{Kq}{R^2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Cargas opostas em relação ao centro.** Cargas iguais em posições diametralmente opostas produzem campos que se cancelam. Isso ocorre com:\n\n- as duas cargas $-2q$ nos vértices;\n- as duas cargas $+q$ nos vértices;\n- as duas cargas $-q$ nos cruzamentos à esquerda e à direita.\n\n**Cargas restantes.** Ficam $-2q$ e $+2q$, em cruzamentos opostos, à distância $r$ do centro. O cruzamento dos lados está a\n\n$$r=\\frac{R}{\\sqrt3}$$\n\nOs campos das duas têm o mesmo sentido, de $+2q$ para $-2q$:\n\n$$E=2\\cdot\\frac{K\\cdot2q}{R^2/3}=12\\frac{Kq}{R^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en26-f10",
@@ -217,7 +226,8 @@
    "$2$",
    "$3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $L$ a distância, ao longo da interface, entre os pontos de duas frentes consecutivas. As frentes formam com a interface o ângulo $\\alpha$ no meio 1 e $\\alpha+\\beta$ no meio 2:\n\n$$d_1=L\\,\\mathrm{sen}\\,\\alpha\\qquad d_2=L\\,\\mathrm{sen}(\\alpha+\\beta)$$\n\n$$\\left(\\frac{d_1}{d_2}\\right)^2=\\left(\\frac{\\mathrm{sen}\\,30^\\circ}{\\mathrm{sen}\\,45^\\circ}\\right)^2=\\frac{1/4}{1/2}=\\frac12$$\n\n**Alternativa B.**"
  },
  {
   "id": "en26-f11",
@@ -239,7 +249,8 @@
    "$2$",
    "$3$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A bola e a parede se movem em sentidos opostos.\n\n**No referencial da parede**, a bola chega com $v+\\dfrac v2=\\dfrac{3v}{2}$ e volta com a mesma velocidade.\n\n**No referencial do solo**, a bola volta com $\\dfrac{3v}{2}+\\dfrac v2=2v$.\n\n**Impulso:**\n\n$$I=m(2v+v)=3mv\\ \\Rightarrow\\ \\frac Ip=3$$\n\n**Alternativa E.**"
  },
  {
   "id": "en26-f12",
@@ -261,7 +272,8 @@
    "$\\dfrac{kx}{2NIa}$, horário",
    "$\\dfrac{kx}{NIa}$, anti-horário"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Intensidade.** As forças nos dois lados verticais se cancelam. A força no lado inferior, de comprimento $a$, aponta para baixo e equilibra o aumento da força da mola:\n\n$$NBIa=Kx\\ \\Rightarrow\\ B=\\frac{Kx}{NIa}$$\n\n**Sentido.** Com o campo saindo da página e a força para baixo, a corrente no lado inferior é para a direita. Na bobina, ela é anti-horária. **Alternativa E.**"
  },
  {
   "id": "en26-f13",
@@ -284,7 +296,8 @@
    "$45$",
    "$83$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Calor a retirar:**\n\n$$Q=6{,}6\\cdot3{,}6\\cdot10^3\\cdot45\\approx1{,}07\\cdot10^6\\ \\mathrm{J}$$\n\n**Desempenho do refrigerador:**\n\n$$e=0{,}20\\cdot\\frac{T_F}{T_Q-T_F}=0{,}20\\cdot\\frac{275}{25}=2{,}2$$\n\n**Taxa de retirada de calor.** A potência do motor é $600\\cdot0{,}3=180\\ \\mathrm{W}$:\n\n$$\\frac{Q}{\\Delta t}=2{,}2\\cdot180=396\\ \\mathrm{W}$$\n\n$$\\Delta t=\\frac{1{,}07\\cdot10^6}{396}\\approx2700\\ \\mathrm{s}=45\\ \\mathrm{min}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en26-f14",
@@ -307,7 +320,8 @@
    "A amplitude da onda refletida é igual à da onda incidente.",
    "A amplitude da onda transmitida é $0{,}25\\,A_I$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidade no meio I, em relação a S:**\n\n$$v_I=10-2=8\\ \\mathrm{m/s}$$\n\n**Meio II.** A tração é a mesma, e $v=\\sqrt{\\dfrac T\\mu}$:\n\n$$v_{II}=v_I\\sqrt{\\frac{\\mu_I}{\\mu_{II}}}=8\\cdot\\sqrt{0{,}25}=4\\ \\mathrm{m/s}$$\n\nO pulso transmitido tem velocidade $4\\ \\mathrm{m/s}\\ \\hat i$. O pulso refletido tem $-8\\ \\mathrm{m/s}\\ \\hat i$ e amplitude menor que a do incidente, pois parte da energia é transmitida. A amplitude transmitida é\n\n$$A_{II}=\\frac{2v_{II}}{v_I+v_{II}}A_I=\\frac23A_I$$\n\n**Alternativa B.**"
  },
  {
   "id": "en26-f15",
@@ -329,7 +343,8 @@
    "$\\dfrac{5}{2}H$",
    "$3H$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Saída do orifício:** $v_0^2=2gH$.\n\n**Continuidade.** Com a área reduzida à metade, a velocidade dobra: $v=2v_0$.\n\n**Queda livre do jorro:**\n\n$$v^2=v_0^2+2gh\\ \\Rightarrow\\ 3v_0^2=2gh\\ \\Rightarrow\\ h=3H$$\n\n**Alternativa E.**"
  },
  {
   "id": "en26-f16",
@@ -351,7 +366,8 @@
    "$4{,}24\\cdot 10^3$",
    "$6{,}74\\cdot 10^3$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**AB.** A reta de $T$ em função de $V$ passa pela origem, e a pressão é constante:\n\n$$W_{AB}=nR(T_B-T_A)=1\\cdot8{,}31\\cdot300\\approx2{,}49\\cdot10^3\\ \\mathrm{J}$$\n\n**BC.** O volume é constante, e $W_{BC}=0$.\n\n**CA.** Na compressão isotérmica, o trabalho é igual ao calor: $W_{CA}\\approx-1{,}75\\cdot10^3\\ \\mathrm{J}$.\n\n**Total:**\n\n$$|W_{tot}|=2493-1750=743\\ \\mathrm{J}=7{,}43\\cdot10^2\\ \\mathrm{J}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en26-f17",
@@ -372,7 +388,8 @@
    "$\\sqrt{\\dfrac{3}{2}gL}$",
    "$\\sqrt{2gL}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A extremidade E chega a P quando toda a corrente está pendente. Não há atrito, e a energia se conserva. Com o nível da mesa como referência:\n\n$$-\\frac M2g\\frac L4=-Mg\\frac L2+\\frac{Mv^2}{2}$$\n\n$$\\frac{v^2}{2}=\\frac{gL}{2}-\\frac{gL}{8}=\\frac{3gL}{8}\\ \\Rightarrow\\ v=\\sqrt{\\frac34gL}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en26-f18",
@@ -386,7 +403,7 @@
    "Calorimetria|Diagrama de Fases"
   ],
   "fig": "figuras/en-2026/en26-f18.png",
-  "st": "Analise a figura e a tabela abaixo.\n\n{{fig}}\n\n| Estado | Temperatura | Energia interna | Fase da matéria |\n|---|---|---|---|\n| 1 | T1 | U1 | 100% vapor |\n| 2 | T2=T1 | U2 | 100% líquido |\n| 3 | T3 | U3 | Líquido-vapor |\n| 4 | T4=T3 | U4 | Líquido-vapor |\n\nA figura acima apresenta o diagrama PV da substância de trabalho de um refrigerador, que passa ciclicamente por 4 estados. Durante as transformações termodinâmicas, a substância apresenta-se nas fases de líquido e/ou vapor. A tabela apresenta informações referentes à temperatura, à energia interna e à fase da matéria em cada um dos estados, 1, 2, 3 e 4, que estão indicados na figura. Dado que os processos 2→3 e 4→1 são adiabáticos, $U_1 > U_2$, $U_4 > U_3$ e $U_2 \neq U_3$, assinale V (verdadeiro) ou F (falso) nas sentenças abaixo e assinale a opção que apresenta a sequência correta.\n\n( ) A substância recebe calor no processo 1→2.\n\n( ) $U_3 < U_2$.\n\n( ) A substância recebe calor no processo 3→4.\n\n( ) $U_4 > U_1$",
+  "st": "Analise a figura e a tabela abaixo.\n\n{{fig}}\n\n| Estado | Temperatura | Energia interna | Fase da matéria |\n|---|---|---|---|\n| 1 | T1 | U1 | 100% vapor |\n| 2 | T2=T1 | U2 | 100% líquido |\n| 3 | T3 | U3 | Líquido-vapor |\n| 4 | T4=T3 | U4 | Líquido-vapor |\n\nA figura acima apresenta o diagrama PV da substância de trabalho de um refrigerador, que passa ciclicamente por 4 estados. Durante as transformações termodinâmicas, a substância apresenta-se nas fases de líquido e/ou vapor. A tabela apresenta informações referentes à temperatura, à energia interna e à fase da matéria em cada um dos estados, 1, 2, 3 e 4, que estão indicados na figura. Dado que os processos 2→3 e 4→1 são adiabáticos, $U_1 > U_2$, $U_4 > U_3$ e $U_2 \\neq U_3$, assinale V (verdadeiro) ou F (falso) nas sentenças abaixo e assinale a opção que apresenta a sequência correta.\n\n( ) A substância recebe calor no processo 1→2.\n\n( ) $U_3 < U_2$.\n\n( ) A substância recebe calor no processo 3→4.\n\n( ) $U_4 > U_1$",
   "alts": [
    "(V)(F)(F)(V)",
    "(F)(F)(V)(V)",
@@ -394,7 +411,8 @@
    "(V)(V)(F)(F)",
    "(V)(F)(F)(F)"
   ],
-  "g": 2
+  "g": 2,
+  "res": "- **(F)** Em 1→2, o vapor se condensa e cede calor.\n- **(V)** Em 2→3, a expansão é adiabática. A substância realiza trabalho, e a energia interna diminui: $U_3<U_2$.\n- **(V)** Em 3→4, parte do líquido se vaporiza e a substância recebe calor da fonte fria.\n- **(F)** Em 4→1, a compressão é adiabática, e a energia interna aumenta: $U_1>U_4$.\n\n**Alternativa C.**"
  },
  {
   "id": "en26-f19",
@@ -416,7 +434,8 @@
    "$44$",
    "$121$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Frequência da fonte.** O detector $D_1$ está em repouso em relação à fonte, e a frequência emitida é $120\\ \\mathrm{Hz}$.\n\n**Velocidade máxima da fonte.** No gráfico, $A=\\dfrac{17}{\\pi}\\ \\mathrm{m}$, e há 2 oscilações em $2{,}2\\ \\mathrm{s}$, isto é, $T=1{,}1\\ \\mathrm{s}$:\n\n$$v_{\\text{máx}}=\\frac{2\\pi}{T}A=\\frac{34}{1{,}1}=\\frac{340}{11}\\ \\mathrm{m/s}$$\n\n**Efeito Doppler em $D_2$**, com a velocidade do som igual a $340\\ \\mathrm{m/s}$, valor não informado no enunciado:\n\n$$f_{\\text{máx}}=\\frac{120}{1-\\frac{1}{11}}=132\\ \\mathrm{Hz}\\qquad f_{\\text{mín}}=\\frac{120}{1+\\frac{1}{11}}=110\\ \\mathrm{Hz}$$\n\n$$f_{\\text{máx}}-f_{\\text{mín}}=22\\ \\mathrm{Hz}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en26-f20",
@@ -438,7 +457,8 @@
    "$\\dfrac{ka^2}{3R},\\ 0,\\ \\dfrac{ka^2}{3R}$",
    "$\\dfrac{ka^2}{3R},\\ \\dfrac{ka^2}{2R},\\ \\dfrac{ka^2}{3R}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Fem em cada malha:** $\\varepsilon=\\dfrac{d\\Phi}{dt}=ka^2$, no mesmo sentido nas duas.\n\n**Segmento central.** Pela simetria, as correntes das duas malhas têm a mesma intensidade e atravessam o segmento central em sentidos opostos. Nele, a corrente é nula.\n\n**Segmentos externos.** Em cada malha, a corrente $i$ passa pelos três lados externos:\n\n$$ka^2=3Ri\\ \\Rightarrow\\ i=\\frac{ka^2}{3R}$$\n\nAs intensidades são $\\dfrac{ka^2}{3R}$, $0$ e $\\dfrac{ka^2}{3R}$. **Alternativa D.**"
  },
  {
   "id": "en26-f21",
@@ -460,7 +480,8 @@
    "$1$",
    "$2$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Barra horizontal.** As molas têm o mesmo comprimento final:\n\n$$L_{0,A}+\\Delta L_A=L_{0,B}+\\Delta L_B\\ \\Rightarrow\\ \\Delta L_B=\\Delta L_A+(L_{0,A}-L_{0,B})=2\\Delta L_A$$\n\n**Torque nulo em relação ao ponto de sustentação do bloco:**\n\n$$k\\,\\Delta L_A\\,x_A=k\\,\\Delta L_B\\,x_B\\ \\Rightarrow\\ \\frac{x_A}{x_B}=\\frac{\\Delta L_B}{\\Delta L_A}=2$$\n\n**Alternativa E.**"
  },
  {
   "id": "en26-f22",
@@ -483,6 +504,7 @@
    "−3C, 6C"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** a resposta correta não está entre as opções.\n\nLigados pelo fio, os condutores A e B têm o mesmo potencial e formam um único condutor. Não há campo elétrico na região entre eles, e a carga de A é nula.\n\nPela lei de Gauss, a superfície interna de B também tem carga nula. Toda a carga fica na superfície externa de B. As cargas pedidas são $0$ e $6\\ \\mathrm{C}$."
  }
 ]
