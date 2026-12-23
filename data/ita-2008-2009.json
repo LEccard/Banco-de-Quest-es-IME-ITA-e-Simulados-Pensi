@@ -18,7 +18,8 @@
    "$L^2MT^{-1}$.",
    "$L^2MT^{-2}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O momento angular é $\\vec L=\\vec r\\times m\\vec v$:\n\n$$[r][m][v]=L\\cdot M\\cdot LT^{-1}=L^2MT^{-1}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita09-f02",
@@ -40,7 +41,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A carga é negativa, e a força elétrica tem sentido contrário ao do campo, isto é, $-x$. A aceleração é constante e oposta à velocidade inicial:\n\n$$x=v_0t-\\frac{at^2}{2}$$\n\nO gráfico é uma parábola com concavidade para baixo, que parte da origem com inclinação positiva. É o gráfico E. **Alternativa E.**"
  },
  {
   "id": "ita09-f03",
@@ -61,7 +63,8 @@
    "10 horas",
    "Não é possível resolver porque não foi dada a distância percorrida pelo barco."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $D$ a distância, $v$ a velocidade do barco em relação à água e $c$ a da correnteza:\n\n$$v-c=\\frac{D}{10}\\qquad v+c=\\frac D4$$\n\nSubtraindo:\n\n$$2c=\\frac D4-\\frac{D}{10}=\\frac{3D}{20}\\ \\Rightarrow\\ c=\\frac{3D}{40}$$\n\nCom os motores desligados, o barco desce com a velocidade da correnteza:\n\n$$t=\\frac Dc=\\frac{40}{3}\\ \\mathrm{h}=13\\ \\mathrm{h}\\ 20\\ \\mathrm{min}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita09-f04",
@@ -83,7 +86,8 @@
    "$v=20{,}00\\ \\mathrm{km/h}$",
    "$v=36{,}0\\ \\mathrm{km/h}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Trecho AB.** O percurso total é $24{,}0\\cdot1{,}00=24{,}0\\ \\mathrm{km}$:\n\n$$2(\\overline{AB}+3{,}00)=24{,}0\\ \\Rightarrow\\ \\overline{AB}=9{,}0\\ \\mathrm{km}$$\n\n**Tempo do percurso ABCB.** A distância é $9{,}0+6{,}00=15{,}0\\ \\mathrm{km}$:\n\n$$\\Delta t=\\frac{15{,}0}{20{,}0}=0{,}750\\ \\mathrm{h}$$\n\n**Vetor velocidade média.** O deslocamento é o vetor de $A$ a $B$:\n\n$$v=\\frac{9{,}0}{0{,}750}=12{,}0\\ \\mathrm{km/h}$$\n\nOs dados têm três algarismos significativos, o que elimina a alternativa B. **Alternativa A.**"
  },
  {
   "id": "ita09-f05",
@@ -106,7 +110,8 @@
    "$R=4(2\\sqrt3-1)\\ \\mathrm m$",
    "$R=40(\\sqrt3-1)/3\\ \\mathrm m$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia dissipada até o loop.** A rampa mede $\\dfrac{20\\sqrt3}{\\mathrm{sen}\\,60^\\circ}=40\\ \\mathrm{m}$:\n\n- rampa: $\\mu mg\\cos60^\\circ\\cdot40=10mg$;\n- trecho horizontal: $\\mu mg\\cdot20=10mg$.\n\n**Ponto mais alto do loop.** Na condição limite, a normal é nula e $v^2=gR$:\n\n$$mgH-20mg=mg\\cdot2R+\\frac{mgR}{2}$$\n\n$$20\\sqrt3-20=\\frac{5R}{2}\\ \\Rightarrow\\ R=8(\\sqrt3-1)\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita09-f06",
@@ -128,7 +133,8 @@
    "$\\vec F$ é repulsiva e a velocidade orbital de $m$ é maior na presença da matéria escura.",
    "$\\vec F$ é repulsiva e a velocidade orbital de $m$ é menor na presença da matéria escura."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A matéria escura uniformemente distribuída tem simetria esférica em torno do centro. A massa dela contida na esfera de raio $r$, $M'=\\dfrac43\\pi r^3\\rho$, atrai a estrela como se estivesse no centro:\n\n$$F=\\frac{G(M+M')m}{r^2}$$\n\nA força é atrativa e maior que na ausência da matéria escura. Na órbita circular:\n\n$$v=\\sqrt{\\frac{G(M+M')}{r}}$$\n\nA velocidade é maior na presença da matéria escura. **Alternativa C.**"
  },
  {
   "id": "ita09-f07",
@@ -149,7 +155,8 @@
    "diagrama (D) da figura",
    "diagrama (E) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Causa e efeito no oscilador:**\n\n- A aceleração faz a velocidade aumentar: $a\\xrightarrow{+}v$.\n- A velocidade faz a posição aumentar: $v\\xrightarrow{+}x$.\n- A força elástica liga a posição à aceleração, $a=-\\dfrac kmx$. Quando $x$ aumenta, $a$ diminui: $x\\xrightarrow{-}a$.\n\nO diagrama com essas três ligações é o B. **Alternativa B.**"
  },
  {
   "id": "ita09-f08",
@@ -170,7 +177,8 @@
    "$P=\\rho gL(h_1^2-h_0^2)\\tan\\theta/2$",
    "$P=\\rho gL(h_1^2-h_0^2)2\\tan\\theta/2$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Volume submerso** a uma profundidade $h$. A seção é um triângulo de altura $h$ e base $2h\\,\\mathrm{tg}\\dfrac\\theta2$:\n\n$$V=h^2L\\,\\mathrm{tg}\\frac\\theta2$$\n\n**Sem carga:** o peso da balsa é $\\rho gLh_0^2\\,\\mathrm{tg}\\dfrac\\theta2$.\n\n**Com a carga $P$:** o empuxo aumenta até a profundidade $h_1$:\n\n$$P=\\rho gL(h_1^2-h_0^2)\\,\\mathrm{tg}\\frac\\theta2$$\n\nNa alternativa D, a expressão $\\tan\\theta/2$ deve ser lida como $\\tan(\\theta/2)$. **Alternativa D.**"
  },
  {
   "id": "ita09-f09",
@@ -192,7 +200,8 @@
    "$d=\\sqrt{19375}\\ \\mathrm m$",
    "$d=\\sqrt{26875}\\ \\mathrm m$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Instante:** a bola 1 chega ao ponto mais alto em $t=\\dfrac{30}{10}=3\\ \\mathrm{s}$, na altura $\\dfrac{30^2}{20}=45\\ \\mathrm{m}$.\n\n**Bola 2 nesse instante:**\n\n$$x=50\\cos30^\\circ\\cdot3=75\\sqrt3\\ \\mathrm{m}\\qquad y=50\\,\\mathrm{sen}\\,30^\\circ\\cdot3-5\\cdot9=30\\ \\mathrm{m}$$\n\n**Distância:**\n\n$$d=\\sqrt{(75\\sqrt3)^2+(45-30)^2}=\\sqrt{16875+225}=\\sqrt{17100}\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita09-f10",
@@ -214,7 +223,8 @@
    "$25\\ \\mathrm m$",
    "$35\\ \\mathrm m$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Velocidade ao chegar ao chão:** $v=\\sqrt{2\\cdot10\\cdot5}=10\\ \\mathrm{m/s}$.\n\nA bola de basquete quica e sobe a $10\\ \\mathrm{m/s}$, encontrando a de tênis, que desce a $10\\ \\mathrm{m/s}$.\n\n**Choque elástico entre elas**, com sentido positivo para cima:\n\n- quantidade de movimento: $600\\cdot10-60\\cdot10=600v_B+60v_T$;\n- velocidades relativas: $v_T-v_B=20$.\n\n$$90=10v_B+v_T\\ \\Rightarrow\\ v_B=\\frac{70}{11}\\ \\mathrm{m/s},\\quad v_T\\approx26{,}4\\ \\mathrm{m/s}$$\n\n**Altura atingida:**\n\n$$h=\\frac{26{,}4^2}{20}\\approx35\\ \\mathrm{m}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita09-f11",
@@ -235,7 +245,8 @@
    "$p_2=15p_1/7$.",
    "$p_2=-15p_1/7$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Para um espelho convexo de distância focal de módulo $F$, o aumento é\n\n$$A=\\frac{F}{F+p}$$\n\n**Primeira situação:**\n\n$$\\frac34=\\frac{F}{F+p_1}\\ \\Rightarrow\\ F=3p_1$$\n\n**Segunda situação:**\n\n$$\\frac14=\\frac{F}{F+p_2}\\ \\Rightarrow\\ p_2=3F=9p_1$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita09-f12",
@@ -256,7 +267,8 @@
    "$\\theta=(2m+1)\\lambda/4nme$",
    "$\\theta=(2m-1)\\lambda/4nme$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Só uma das reflexões inverte a fase, e há franja escura quando $2nt=m\\lambda$. Entre duas franjas escuras consecutivas, a espessura aumenta de\n\n$$\\Delta t=\\frac{\\lambda}{2n}$$\n\nAs franjas estão separadas por $e$, e o ângulo é pequeno:\n\n$$\\theta\\approx\\frac{\\Delta t}{e}=\\frac{\\lambda}{2ne}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita09-f13",
@@ -277,7 +289,8 @@
    "$E=0\\ \\mathrm{V/m}$ e $U=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{qr}{R^2}$",
    "$E=\\dfrac{1}{4\\pi\\epsilon_0}\\dfrac{rq}{R^3}$ e $U=0\\ \\mathrm V$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Em um condutor em equilíbrio, a carga fica na superfície, e o campo no interior é nulo: $E=0$.\n\nSem campo no interior, o potencial é o mesmo em todos os pontos e igual ao da superfície:\n\n$$U=\\frac{1}{4\\pi\\epsilon_0}\\frac qR$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita09-f14",
@@ -299,7 +312,8 @@
    "$10{,}0\\ \\mathrm T$",
    "$5{,}0\\ \\mathrm T$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Com velocidade constante, a força magnética sobre a haste equilibra a componente do peso ao longo do plano.\n\n**Corrente induzida:** $i=\\dfrac{B\\ell v}{R}$.\n\n$$mg\\,\\mathrm{sen}\\,30^\\circ=Bi\\ell=\\frac{B^2\\ell^2v}{R}$$\n\n$$25=\\frac{B^2\\cdot1{,}0^2\\cdot2{,}0}{2{,}0}\\ \\Rightarrow\\ B=5{,}0\\ \\mathrm{T}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita09-f15",
@@ -320,7 +334,8 @@
    "atua para a esquerda e tem magnitude igual à da força no fio da direita.",
    "atua para a esquerda e tem magnitude menor que a da força no fio da direita."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Sentido das correntes.** O ponto em que o campo se anula aparece à esquerda do fio da esquerda, fora da região entre os fios, e não entre eles. Isso acontece quando as correntes têm sentidos opostos e intensidades diferentes, com o ponto nulo ao lado da corrente menor.\n\n**Forças.** Correntes opostas se repelem, e o fio da esquerda é empurrado para a esquerda. Pela terceira lei de Newton, as forças nos dois fios têm o mesmo módulo, mesmo com correntes diferentes. **Alternativa D.**"
  },
  {
   "id": "ita09-f16",
@@ -342,7 +357,8 @@
    "$q=(\\epsilon-\\epsilon_0)SV/d$",
    "$q=(\\epsilon+\\epsilon_0)SV/d$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Carga nas placas:** $Q=CV=\\dfrac{\\epsilon SV}{d}$.\n\n**Campo no dielétrico.** O campo $E=\\dfrac Vd$ é produzido pela carga líquida $Q-q$:\n\n$$\\frac Vd=\\frac{Q-q}{\\epsilon_0S}\\ \\Rightarrow\\ Q-q=\\frac{\\epsilon_0SV}{d}$$\n\n**Carga induzida:**\n\n$$q=\\frac{\\epsilon SV}{d}-\\frac{\\epsilon_0SV}{d}=\\frac{(\\epsilon-\\epsilon_0)SV}{d}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita09-f17",
@@ -363,7 +379,8 @@
    "$12{,}50\\ \\mu\\mathrm m$.",
    "$25{,}00\\ \\mu\\mathrm m$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Os mínimos da difração de uma fenda de largura $a$ satisfazem $a\\,\\mathrm{sen}\\,\\theta=m\\lambda$.\n\n**Primeiro mínimo.** Pela figura, ele está a $1\\ \\mathrm{cm}$ do centro, e o anteparo a $10\\ \\mathrm{cm}$:\n\n$$\\mathrm{sen}\\,\\theta\\approx\\frac{1}{10}=0{,}1$$\n\n$$a=\\frac{\\lambda}{\\mathrm{sen}\\,\\theta}=\\frac{500\\ \\mathrm{nm}}{0{,}1}=5{,}00\\ \\mu\\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita09-f18",
@@ -385,7 +402,8 @@
    "$t=(\\sqrt{v^2+2gh}-v)/g$",
    "$t=(\\sqrt{v^2-2gh}-v)/g$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O elevador e a bola caem com a mesma aceleração $g$. A aceleração relativa é nula, e a bola se move em relação ao elevador com velocidade constante $v$:\n\n$$t=\\frac hv$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita09-f19",
@@ -407,7 +425,8 @@
    "$9/100\\ \\mathrm{rad/s}$.",
    "$81/1000\\ \\mathrm{rad/s}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Ao afundar $x$ a mais, o cubo sofre um acréscimo de empuxo $\\rho gAx$, que age como força restauradora. A constante equivalente é\n\n$$k=\\rho gA=1000\\cdot10\\cdot1{,}00=10^4\\ \\mathrm{N/m}$$\n\n$$\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac{10^4}{81{,}0}}=\\frac{100}{9}\\ \\mathrm{rad/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita09-f20",
@@ -429,7 +448,8 @@
    "$4mg$.",
    "$5mg$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A tração é máxima no ponto mais baixo.\n\n**Velocidade:** $mgL=\\dfrac{mv^2}{2}$, logo $v^2=2gL$.\n\n**Resultante centrípeta:**\n\n$$T-mg=\\frac{mv^2}{L}=2mg\\ \\Rightarrow\\ T=3mg$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita09-d21",

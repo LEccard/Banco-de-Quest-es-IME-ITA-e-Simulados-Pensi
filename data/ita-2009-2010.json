@@ -19,7 +19,8 @@
    "$A=kG^2M^2/c^2$ e $10^{-5}$",
    "$A=kG^2M^2/c^2$ e $10^{-8}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Dimensão de $A$.** O termo $\\dfrac{A}{r^2}$ tem a mesma dimensão de $\\dfrac{GM}{r}$, que é a de velocidade ao quadrado:\n\n$$[A]=\\mathrm{m^4\\,s^{-2}}$$\n\nComo $[GM]=\\mathrm{m^3\\,s^{-2}}$:\n\n$$\\left[\\frac{G^2M^2}{c^2}\\right]=\\frac{\\mathrm{m^6\\,s^{-4}}}{\\mathrm{m^2\\,s^{-2}}}=\\mathrm{m^4\\,s^{-2}}\\ \\Rightarrow\\ A=\\frac{kG^2M^2}{c^2}$$\n\n**Razão entre os termos**, com $k=1$:\n\n$$\\frac{A/r^2}{GM/r}=\\frac{GM}{rc^2}=\\frac{6{,}67\\cdot10^{-11}\\cdot1{,}99\\cdot10^{30}}{1{,}5\\cdot10^{11}\\cdot9\\cdot10^{16}}\\approx10^{-8}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita10-f02",
@@ -40,7 +41,8 @@
    "$mg\\sqrt{1-\\left[2\\omega^2R/g-(\\omega^2R/g)^2\\right]\\cos^2\\lambda}$.",
    "$mg\\sqrt{1-\\left[2\\omega^2R/g-(\\omega^2R/g)^2\\right]\\mathrm{sen}^2\\lambda}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O corpo descreve um círculo de raio $R\\cos\\lambda$. No referencial da Terra, somamos à força gravitacional $mg$ a força centrífuga $F_c=m\\omega^2R\\cos\\lambda$, perpendicular ao eixo.\n\nO ângulo entre a direção de $F_c$ e a vertical do lugar é $\\lambda$, e a lei dos cossenos dá\n\n$$P^2=(mg)^2+F_c^2-2mg\\,F_c\\cos\\lambda$$\n\n$$P^2=(mg)^2\\left[1+\\left(\\frac{\\omega^2R}{g}\\right)^2\\cos^2\\lambda-\\frac{2\\omega^2R}{g}\\cos^2\\lambda\\right]$$\n\n$$P=mg\\sqrt{1-\\left[\\frac{2\\omega^2R}{g}-\\left(\\frac{\\omega^2R}{g}\\right)^2\\right]\\cos^2\\lambda}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita10-f03",
@@ -61,7 +63,8 @@
    "A 2ª Lei de Kepler só é válida quando se considera uma força que depende do inverso do quadrado das distâncias entre os corpos e, portanto, deixaria de ser válida.",
    "O planeta iria se dirigir em direção ao Sol."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A segunda lei de Kepler expressa a conservação do momento angular, que vale sempre que o torque em relação ao Sol é nulo.\n\nSem gravitação, não há força nenhuma sobre o planeta, e o torque continua nulo. O planeta seguiria em linha reta com velocidade constante. A área varrida em um tempo $\\Delta t$ seria a de um triângulo de base $v\\Delta t$ e altura fixa, igual à distância do Sol à reta. Portanto, áreas iguais em tempos iguais. **Alternativa A.**"
  },
  {
   "id": "ita10-f04",
@@ -83,7 +86,8 @@
    "$7{,}2\\times10^4\\ \\mathrm K$.",
    "$8{,}4\\times10^{28}\\ \\mathrm K$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidade de escape:**\n\n$$v_e^2=\\frac{2GM_T}{R}=2gR$$\n\n**Energia cinética média de translação:**\n\n$$\\frac{mv^2}{2}=\\frac32kT\\ \\Rightarrow\\ v^2=\\frac{3R_gT}{M}$$\n\n**Igualando**, com $M=0{,}028\\ \\mathrm{kg/mol}$:\n\n$$T=\\frac{2gRM}{3R_g}=\\frac{2\\cdot9{,}8\\cdot6{,}38\\cdot10^6\\cdot0{,}028}{3\\cdot8{,}31}\\approx1{,}4\\cdot10^5\\ \\mathrm{K}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita10-f05",
@@ -105,7 +109,8 @@
    "$m(g\\,\\mathrm{sen}\\,\\alpha-a)/k$.",
    "$mg\\,\\mathrm{sen}\\,\\alpha/k$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Separação.** Enquanto há contato, o corpo desce com aceleração $a$. A normal do anteparo se anula quando\n\n$$mg\\,\\mathrm{sen}\\,\\alpha-kx_0=ma\\ \\Rightarrow\\ x_0=\\frac{m(g\\,\\mathrm{sen}\\,\\alpha-a)}{k}$$\n\nA velocidade nesse instante é dada por $v^2=2ax_0$.\n\n**Depois da separação.** O corpo executa um MHS em torno de $x_e=\\dfrac{mg\\,\\mathrm{sen}\\,\\alpha}{k}$. No instante da separação, ele está a $x_e-x_0=\\dfrac{ma}{k}$ do equilíbrio:\n\n$$A^2=\\left(\\frac{ma}{k}\\right)^2+\\frac{mv^2}{k}=\\frac{m^2}{k^2}\\left[a^2+2a(g\\,\\mathrm{sen}\\,\\alpha-a)\\right]$$\n\n$$A=\\frac mk\\sqrt{a(2g\\,\\mathrm{sen}\\,\\alpha-a)}$$\n\n**Deformação máxima:**\n\n$$x_e+A=\\frac{mg\\,\\mathrm{sen}\\,\\alpha+m\\sqrt{a(2g\\,\\mathrm{sen}\\,\\alpha-a)}}{k}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita10-f06",
@@ -127,7 +132,8 @@
    "$2\\ell F\\sqrt{1+\\beta\\Delta T}\\big/(2F-mg)$.",
    "$2\\ell F\\sqrt{(1+\\beta\\Delta T)/(4F^2-m^2g^2)}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Lado depois da dilatação.** A área passa a $\\ell^2(1+\\beta\\Delta T)$:\n\n$$\\ell'=\\ell\\sqrt{1+\\beta\\Delta T}$$\n\n**Equilíbrio.** Seja $L$ o comprimento da corda e $\\varphi$ o ângulo de cada metade com a vertical. No limite, a tração é $F$:\n\n$$2F\\cos\\varphi=mg\\qquad\\mathrm{sen}\\,\\varphi=\\frac{\\ell'/2}{L/2}=\\frac{\\ell'}{L}$$\n\n**Comprimento mínimo:**\n\n$$L=\\frac{\\ell'}{\\sqrt{1-\\left(\\dfrac{mg}{2F}\\right)^2}}=2\\ell F\\sqrt{\\frac{1+\\beta\\Delta T}{4F^2-m^2g^2}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita10-f07",
@@ -148,7 +154,8 @@
    "$\\mu=\\mathrm{sen}\\,\\alpha/[\\mathrm{sen}\\,\\alpha+2P(2h/LQ\\cos(\\alpha)-2R/LQ\\cos\\alpha)]$",
    "$\\mu=\\mathrm{sen}\\,\\alpha/[\\cos\\alpha+P(2h/LQ\\,\\mathrm{sen}(\\alpha)-2R/LQ\\cos\\alpha)]$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Barra.** O apoio é liso, e a força $N$ é perpendicular à barra. O ponto de contato está a uma altura $R\\,\\mathrm{sen}\\,\\alpha$ do plano, e sua distância $D$ a O é\n\n$$D=\\frac{h-R\\,\\mathrm{sen}\\,\\alpha}{\\cos\\alpha}$$\n\nMomentos em relação a O:\n\n$$ND=Q\\frac L2\\,\\mathrm{sen}\\,\\alpha\\ \\Rightarrow\\ N=\\frac{QL\\,\\mathrm{sen}\\,\\alpha\\cos\\alpha}{2(h-R\\,\\mathrm{sen}\\,\\alpha)}$$\n\n**Semicilindro.** A força $N$ tem componente horizontal $N\\cos\\alpha$ e vertical $N\\,\\mathrm{sen}\\,\\alpha$:\n\n$$\\mu=\\frac{N\\cos\\alpha}{P+N\\,\\mathrm{sen}\\,\\alpha}=\\frac{\\cos\\alpha}{\\mathrm{sen}\\,\\alpha+P/N}$$\n\n**Termo $P/N$**, com $\\mathrm{sen}\\,\\alpha\\cos\\alpha=\\dfrac{\\mathrm{sen}\\,2\\alpha}{2}$:\n\n$$\\frac PN=\\frac{2P(h-R\\,\\mathrm{sen}\\,\\alpha)}{LQ\\,\\mathrm{sen}\\,\\alpha\\cos\\alpha}=2P\\left(\\frac{2h}{LQ\\,\\mathrm{sen}\\,2\\alpha}-\\frac{R}{LQ\\cos\\alpha}\\right)$$\n\nSubstituindo, obtemos a expressão da alternativa C. **Alternativa C.**"
  },
  {
   "id": "ita10-f08",
@@ -169,7 +176,8 @@
    "$R_P<R_E$ e $T_P=T_E$.",
    "$R_P=R_E$ e $T_P<T_E$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidade adquirida:** $eV=\\dfrac{mv^2}{2}$, logo $mv=\\sqrt{2meV}$.\n\n**Raio:**\n\n$$R=\\frac{mv}{eB}=\\frac1B\\sqrt{\\frac{2mV}{e}}$$\n\n**Período:**\n\n$$T=\\frac{2\\pi m}{eB}$$\n\nO raio e o período crescem com a massa. Como a massa do próton é muito maior, $R_P>R_E$ e $T_P>T_E$. **Alternativa B.**"
  },
  {
   "id": "ita10-f09",
@@ -191,7 +199,8 @@
    "o quadrado da frequência do MHS depende linearmente do quadrado da velocidade angular.",
    "se a partícula tiver carga, um campo magnético na direção do eixo de rotação só poderá aumentar a frequência do MHS."
   ],
-  "g": 3
+  "g": 3,
+  "res": "No referencial que gira com a mola, a equação radial é\n\n$$m\\ddot r=-k(r-R_0)+m\\omega^2r=-(k-m\\omega^2)r+kR_0$$\n\n**Frequência do MHS:**\n\n$$\\Omega^2=\\frac km-\\omega^2$$\n\nO quadrado da frequência depende linearmente de $\\omega^2$.\n\n**Demais opções.** O movimento só é oscilatório se $\\omega^2<\\dfrac km$ (A falsa). O equilíbrio passa a $R=\\dfrac{kR_0}{k-m\\omega^2}>R_0$ (B falsa). A frequência diminui (C falsa). Com carga, a força magnética na direção radial pode apontar para fora ou para dentro, conforme o sinal da carga e o sentido do campo, então a frequência pode aumentar ou diminuir (E falsa). **Alternativa D.**"
  },
  {
   "id": "ita10-f10",
@@ -213,7 +222,8 @@
    "durante o processo LM uma quantidade de calor $Q_{LM}=T_1(S_2-S_1)$ é absorvida pelo sistema.",
    "outra máquina térmica que opere entre $T_2$ e $T_1$ poderia eventualmente possuir um rendimento maior que a desta."
   ],
-  "g": 1
+  "g": 1,
+  "res": "No diagrama $T$-$S$, a área sob a curva é o calor trocado. O ciclo é formado por duas isotermas e duas adiabáticas, como o de Carnot.\n\n$$W=Q_{JK}-|Q_{LM}|=T_2(S_2-S_1)-T_1(S_2-S_1)=(T_2-T_1)(S_2-S_1)$$\n\n**Demais opções.** Em JK, a entropia aumenta, e o gás se expande (A falsa). O rendimento é $1-\\dfrac{T_1}{T_2}$ (C falsa). Em LM, o calor é cedido (D falsa). Nenhuma máquina entre as mesmas temperaturas supera a de Carnot (E falsa). **Alternativa B.**"
  },
  {
   "id": "ita10-f11",
@@ -234,7 +244,8 @@
    "$4{,}0\\ \\mathrm m$.",
    "$8{,}0\\ \\mathrm m$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Condição para anel escuro.** A reflexão na lâmina inverte a fase, e a condição é $2t=m\\lambda$. O centro é escuro ($m=0$), e o menor anel escuro tem $m=1$:\n\n$$t=\\frac\\lambda2$$\n\n**Geometria.** Para um anel de raio $r$ muito menor que o raio $R$ da lente, $t\\approx\\dfrac{r^2}{2R}$:\n\n$$R=\\frac{r^2}{\\lambda}=\\frac{(1\\cdot10^{-3})^2}{500\\cdot10^{-9}}=2{,}0\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita10-f12",
@@ -255,7 +266,8 @@
    "$50\\ \\mathrm{Hz}$ e $100\\ \\mathrm{Hz}$.",
    "$10\\ \\mathrm{Hz}$ e $5\\ \\mathrm{Hz}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A coluna de ar vibra como um tubo aberto entre A e a primeira abertura livre. No modo fundamental, $f=\\dfrac{v}{2L}$.\n\n**(i) Só C fechado.** A primeira abertura é B, com $L=\\overline{AB}=17{,}00\\ \\mathrm{cm}$:\n\n$$f=\\frac{340{,}0}{2\\cdot0{,}1700}=1000\\ \\mathrm{Hz}$$\n\n**(ii) B e C fechados.** A coluna vai até D, com $L=34{,}00\\ \\mathrm{cm}$:\n\n$$f=\\frac{340{,}0}{2\\cdot0{,}3400}=500\\ \\mathrm{Hz}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita10-f13",
@@ -277,7 +289,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A frequência ouvida depende da componente da velocidade da jovem na direção da sirene.\n\n- $t=0$, posição mais próxima: velocidade perpendicular à reta que a une à sirene, $f=f_o$.\n- Entre $0$ e $\\dfrac T2$: ela se afasta, e $f<f_o$.\n- $t=\\dfrac T2$, posição mais distante: $f=f_o$.\n- Entre $\\dfrac T2$ e $T$: ela se aproxima, e $f>f_o$.\n\nO gráfico A mostra esse comportamento. **Alternativa A.**"
  },
  {
   "id": "ita10-f14",
@@ -298,7 +311,8 @@
    "um hiperboloide que corta o eixo $x$ no ponto $x=-4\\ \\mathrm m$.",
    "um plano perpendicular ao eixo $x$ que o corta no ponto $x=-4\\ \\mathrm m$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Condição de potencial nulo:**\n\n$$\\frac{k\\cdot1}{r_1}-\\frac{k\\cdot2}{r_2}=0\\ \\Rightarrow\\ r_2=2r_1$$\n\n**Lugar geométrico**, com $\\rho^2=y^2+z^2$:\n\n$$(x+8)^2+\\rho^2=4\\left[(x+2)^2+\\rho^2\\right]$$\n\n$$x^2+16x+64+\\rho^2=4x^2+16x+16+4\\rho^2\\ \\Rightarrow\\ x^2+\\rho^2=16$$\n\nÉ uma esfera de raio $4\\ \\mathrm{m}$ centrada na origem, que corta o eixo $x$ em $-4\\ \\mathrm{m}$ e $4\\ \\mathrm{m}$. **Alternativa A.**"
  },
  {
   "id": "ita10-f15",
@@ -320,7 +334,8 @@
    "$-2mg\\ell_2d^2/(\\sqrt3k_0Q\\ell_1)$.",
    "$-8mg\\ell_2d^2/(3\\sqrt3k_0Q\\ell_1)$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A carga $Q$ tem massa desprezível, então a força elétrica está na direção do fio, a $30^\\circ$ da vertical. A força deve puxar para baixo, e $q$ tem sinal contrário ao de $Q$.\n\n**Distância entre as cargas:**\n\n$$r=\\frac{d}{\\cos30^\\circ}=\\frac{2d}{\\sqrt3}\\ \\Rightarrow\\ F=\\frac{k_0Q|q|}{r^2}=\\frac{3k_0Q|q|}{4d^2}$$\n\n**Equilíbrio da balança.** Só a componente vertical da tração tem momento:\n\n$$F\\cos30^\\circ\\cdot\\ell_1=mg\\,\\ell_2\\ \\Rightarrow\\ \\frac{3\\sqrt3\\,k_0Q|q|}{8d^2}\\ell_1=mg\\,\\ell_2$$\n\n$$q=-\\frac{8mg\\ell_2d^2}{3\\sqrt3\\,k_0Q\\ell_1}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita10-f16",
@@ -342,7 +357,8 @@
    "$4VA\\sigma_1\\sigma_2/d(3\\sigma_2+\\sigma_1)$.",
    "$AV(6\\sigma_1+4\\sigma_2)/d$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "As camadas estão em série, e cada uma tem resistência $\\dfrac{L}{\\sigma A}$. O material 1 ocupa ao todo $\\dfrac d2+\\dfrac d4=\\dfrac{3d}{4}$:\n\n$$R=\\frac{3d}{4\\sigma_1A}+\\frac{d}{4\\sigma_2A}=\\frac{d(3\\sigma_2+\\sigma_1)}{4A\\sigma_1\\sigma_2}$$\n\n$$I=\\frac VR=\\frac{4VA\\sigma_1\\sigma_2}{d(3\\sigma_2+\\sigma_1)}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita10-f17",
@@ -364,7 +380,8 @@
    "se nas proximidades do condutor houvesse uma terceira carga, $q_c$, esta não sentiria força alguma.",
    "se nas proximidades do condutor houvesse uma terceira carga, $q_c$, a força entre $q_a$ e $q_b$ seria alterada."
   ],
-  "g": 1
+  "g": 1,
+  "res": "O condutor em equilíbrio blinda as cavidades. A carga $q_a$ induz $-q_a$ na parede da própria cavidade, e o campo do conjunto é nulo fora dela. O mesmo vale para $q_b$. Assim, uma cavidade não influencia a outra, e a força elétrica que uma carga sente por causa da outra é nula.\n\n**Demais opções.** Uma carga externa $q_c$ sentiria o campo da carga $q_a+q_b$ que aparece na superfície externa (D falsa), mas não alteraria a situação dentro das cavidades (E falsa). **Alternativa B.**"
  },
  {
   "id": "ita10-f18",
@@ -385,7 +402,8 @@
    "$(0,0,B)$.",
    "$(0,0,0)$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Cubo (a).** As quatro arestas formam uma espira na face esquerda, e o campo no centro é $(0,B,0)$. Cada aresta contribui com $\\dfrac B4$ na direção $y$, além de uma componente que se cancela com a da aresta oposta.\n\n**Cubo (b).** Uma aresta com posição $\\vec r$ em relação ao centro e corrente na direção $\\hat u$ gera um campo proporcional a $\\vec r\\times\\hat u$. Em unidades de $\\dfrac B4$:\n\n- superior esquerda, corrente em $+x$: $(0,1,1)$;\n- superior frontal, corrente em $+y$: $(-1,0,1)$;\n- vertical frontal direita, corrente em $-z$: $(-1,1,0)$;\n- inferior direita, corrente em $-x$: $(0,1,1)$;\n- inferior traseira, corrente em $-y$: $(-1,0,1)$;\n- vertical traseira esquerda, corrente em $+z$: $(-1,1,0)$.\n\nA soma é $(-4,4,4)$, que corresponde a $(-B,B,B)$. **Alternativa B.**"
  },
  {
   "id": "ita10-f19",
@@ -407,7 +425,8 @@
    "$\\mu_0nI^2\\ell+mg$ com a espira dentro do solenoide.",
    "$mg$ e independe da posição da espira com relação ao solenoide."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Pela figura, o plano da espira contém a direção do eixo do solenoide. O campo do solenoide é paralelo ao eixo, portanto paralelo ao plano da espira. O fluxo através dela é sempre nulo.\n\nSem variação de fluxo, não há corrente induzida nem força magnética. Como a velocidade é constante, a força da pessoa equilibra só o peso da espira:\n\n$$F=mg$$\n\nIsso vale para qualquer posição da espira. **Alternativa E.**"
  },
  {
   "id": "ita10-f20",
@@ -428,7 +447,8 @@
    "$120$.",
    "$240$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia de um fóton:**\n\n$$E=\\frac{hc}{\\lambda}=\\frac{6{,}62\\cdot10^{-34}\\cdot3\\cdot10^8}{6{,}80\\cdot10^{-7}}\\approx2{,}92\\cdot10^{-19}\\ \\mathrm{J}$$\n\n**Fótons por molécula de $\\mathrm{CO_2}$:**\n\n$$\\frac{2{,}34\\cdot10^{-18}}{2{,}92\\cdot10^{-19}}\\approx8$$\n\n**Fótons por molécula de glicose.** São 6 moléculas de $\\mathrm{CO_2}$: $6\\cdot8=48$.\n\n**Observação:** o valor 48 é o número de fótons por molécula de glicose. Para 1 mol, são $48\\ \\mathrm{mol}$ de fótons, isto é, $48\\cdot6{,}023\\cdot10^{23}$ fótons. As alternativas consideram a contagem por molécula.\n\n**Alternativa C.**"
  },
  {
   "id": "ita10-d21",
