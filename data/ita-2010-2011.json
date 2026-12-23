@@ -19,7 +19,8 @@
    "$20{,}0\\ \\mathrm s$ e $10{,}0\\ \\mathrm m$",
    "$20{,}0\\ \\mathrm s$ e $40{,}0\\ \\mathrm m$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Por simetria, os objetos sempre formam um hexágono regular, que gira e diminui.\n\n**Velocidade de aproximação** entre vizinhos. O objeto perseguido se move em uma direção que faz $60^\\circ$ com a reta que os une:\n\n$$v_{ap}=v-v\\cos60^\\circ=2{,}00-1{,}00=1{,}00\\ \\mathrm{m/s}$$\n\n**Tempo e distância:**\n\n$$t=\\frac{10{,}0}{1{,}00}=10{,}0\\ \\mathrm{s}\\qquad d=2{,}00\\cdot10{,}0=20{,}0\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita11-f02",
@@ -40,7 +41,8 @@
    "$0{,}80\\ \\mathrm{g/cm^3}$ e $6{,}4\\ \\mathrm g$",
    "$0{,}80\\ \\mathrm{g/cm^3}$ e $8{,}0\\ \\mathrm g$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Altura submersa $h$.** A área total é $6\\cdot16=96\\ \\mathrm{cm^2}$. A parte em contato com a água é a base mais as laterais submersas:\n\n$$16+4\\cdot4h=0{,}70\\cdot96=67{,}2\\ \\Rightarrow\\ h=3{,}2\\ \\mathrm{cm}$$\n\n**Densidade do cubo:**\n\n$$\\rho_c=\\frac{3{,}2}{4{,}0}\\cdot1{,}0=0{,}80\\ \\mathrm{g/cm^3}$$\n\n**Massa da rã**, igual à massa de água deslocada a mais:\n\n$$m=16\\cdot0{,}50\\cdot1{,}0=8{,}0\\ \\mathrm{g}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita11-f03",
@@ -63,7 +65,8 @@
    "$14{,}4\\ \\mathrm m$ e $18{,}4\\ \\mathrm m$",
    "$11{,}4\\ \\mathrm m$, $14{,}4\\ \\mathrm m$ e $18{,}4\\ \\mathrm m$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade para ouvir $225\\ \\mathrm{Hz}$.** A fonte se afasta do observador. Com $v_{som}=340\\ \\mathrm{m/s}$:\n\n$$225=235\\cdot\\frac{340}{340+v}\\ \\Rightarrow\\ v\\approx15{,}1\\ \\mathrm{m/s}$$\n\n**Trecho de queda livre:**\n\n$$y_1=\\frac{v^2}{2g}=\\frac{228}{20}\\approx11{,}4\\ \\mathrm{m}$$\n\nComo $11{,}4<16{,}0$, a corda ainda está frouxa.\n\n**Trecho com a corda esticada.** A pessoa para em $20{,}0\\ \\mathrm{m}$, com a corda esticada de $4{,}0\\ \\mathrm{m}$:\n\n$$800\\cdot20{,}0=\\frac{k\\cdot4{,}0^2}{2}\\ \\Rightarrow\\ k=2000\\ \\mathrm{N/m}$$\n\nA velocidade volta a $15{,}1\\ \\mathrm{m/s}$ quando a corda está esticada de $u$:\n\n$$800(16+u)=\\frac{80\\cdot228}{2}+\\frac{2000u^2}{2}\\ \\Rightarrow\\ 1000u^2-800u-3680=0$$\n\n$$u\\approx2{,}4\\ \\mathrm{m}\\ \\Rightarrow\\ y_2\\approx18{,}4\\ \\mathrm{m}$$\n\nNa subida, a fonte se aproxima e o som percebido é mais agudo que $235\\ \\mathrm{Hz}$. **Alternativa C.**"
  },
  {
   "id": "ita11-f04",
@@ -84,7 +87,8 @@
    "mais longo - aproximadamente a metade do que era antes.",
    "mais longo - aproximadamente um quarto do que era antes."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Ano terrestre.** Pela terceira lei de Kepler, uma órbita mais próxima do Sol tem período menor. O ano fica mais curto.\n\n**Distância Terra-Lua**, com ciclo lunar inicial próximo de 27 a 29 dias:\n\n$$\\frac{r'}{r}=\\left(\\frac{80}{28}\\right)^{2/3}\\approx2{,}0$$\n\nA distância passa a cerca de duas vezes a anterior. **Alternativa B.**"
  },
  {
   "id": "ita11-f05",
@@ -105,7 +109,8 @@
    "$a=-kx^3/2M\\ell_0^2$",
    "$a=-kx^3/M\\ell_0^2$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Deformação de cada mola:**\n\n$$\\Delta=\\sqrt{\\ell_0^2+x^2}-\\ell_0\\approx\\ell_0\\left(1+\\frac{x^2}{2\\ell_0^2}\\right)-\\ell_0=\\frac{x^2}{2\\ell_0}$$\n\n**Força resultante.** As componentes na direção do deslocamento se somam, com $\\mathrm{sen}\\,\\theta\\approx\\dfrac{x}{\\ell_0}$:\n\n$$F=-2k\\cdot\\frac{x^2}{2\\ell_0}\\cdot\\frac{x}{\\ell_0}=-\\frac{kx^3}{\\ell_0^2}$$\n\n$$a=-\\frac{kx^3}{M\\ell_0^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita11-f06",
@@ -127,7 +132,8 @@
    "$\\sqrt{\\dfrac{4nH}{(n-2)g}}$",
    "$\\sqrt{\\dfrac{4nH}{(n-1)g}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O tempo é mínimo quando o corpo sobe primeiro com a tração máxima e depois com tração nula, freado só pela gravidade.\n\n**Acelerações:** $a_1=(n-1)g$ na primeira fase e $g$, de freada, na segunda. Seja $v$ a velocidade máxima.\n\n**Altura total:**\n\n$$H=\\frac{v^2}{2(n-1)g}+\\frac{v^2}{2g}=\\frac{nv^2}{2(n-1)g}\\ \\Rightarrow\\ v=\\sqrt{\\frac{2(n-1)gH}{n}}$$\n\n**Tempo total:**\n\n$$t=\\frac{v}{(n-1)g}+\\frac vg=\\frac{nv}{(n-1)g}=\\sqrt{\\frac{2nH}{(n-1)g}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita11-f07",
@@ -148,7 +154,8 @@
    "$2a^2b/(3a^2-b^2)$",
    "$4a^2/(3a-2b)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A posição é $x=x_0\\cos\\omega t$. Nos instantes $1\\ \\mathrm{s}$ e $2\\ \\mathrm{s}$:\n\n$$x_0-a=x_0\\cos\\omega\\qquad x_0-a-b=x_0\\cos2\\omega$$\n\nUsamos $\\cos2\\omega=2\\cos^2\\omega-1$:\n\n$$x_0-a-b=\\frac{2(x_0-a)^2}{x_0}-x_0$$\n\n$$x_0^2-(a+b)x_0=x_0^2-4ax_0+2a^2\\ \\Rightarrow\\ x_0=\\frac{2a^2}{3a-b}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita11-f08",
@@ -169,7 +176,8 @@
    "$4v_0^2\\,\\mathrm{sen}\\,\\beta/g^2$",
    "$2v_0^2(\\mathrm{sen}\\,\\alpha+\\mathrm{sen}\\,\\beta)/g^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Tempos de subida:** $T_1=\\dfrac{v_0\\,\\mathrm{sen}\\,\\alpha}{g}$ e $T_2=\\dfrac{v_0\\,\\mathrm{sen}\\,\\beta}{g}$.\n\n**Ponto comum $(x,y)$.** Para cada partícula, $x=v_0t\\cos\\theta$ e $y+\\dfrac{gt^2}{2}=v_0t\\,\\mathrm{sen}\\,\\theta$. Elevando ao quadrado e somando:\n\n$$\\frac{g^2}{4}t^4-(v_0^2-gy)t^2+x^2+y^2=0$$\n\nOs valores $t_1^2$ e $t_2^2$ são as raízes dessa equação em $t^2$:\n\n$$t_1^2+t_2^2=\\frac{4(v_0^2-gy)}{g^2}$$\n\n**Expressão pedida.** Como $v_0t\\,\\mathrm{sen}\\,\\theta=y+\\dfrac{gt^2}{2}$:\n\n$$t_1T_1+t_2T_2=\\frac1g\\left[2y+\\frac g2\\left(t_1^2+t_2^2\\right)\\right]=\\frac1g\\left[2y+\\frac{2v_0^2}{g}-2y\\right]=\\frac{2v_0^2}{g^2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita11-f09",
@@ -191,7 +199,8 @@
    "Sim, porque a expressão correta para a velocidade seria $2\\sqrt{a^2\\mu/r}$;",
    "Sim, porque a expressão correta para a velocidade seria $2a\\sqrt{\\mu}$;"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Dimensão de $\\mu$.** O termo entre parênteses tem dimensão de comprimento:\n\n$$[\\mu]\\cdot\\mathrm L=\\mathrm{L\\,T^{-2}}\\ \\Rightarrow\\ [\\mu]=\\mathrm{T^{-2}}$$\n\n**Velocidade do enunciado.** $\\left[\\sqrt{\\mu a}\\right]=\\mathrm{T^{-1}L^{1/2}}$, que não é dimensão de velocidade. Há um erro.\n\n**Expressão correta.** $\\left[a\\sqrt\\mu\\right]=\\mathrm{L\\,T^{-1}}$, então a velocidade poderia ser $2a\\sqrt\\mu$. As demais opções não têm essa dimensão. **Alternativa E.**"
  },
  {
   "id": "ita11-f10",
@@ -213,7 +222,8 @@
    "sobre o segmento $\\overline{RN}$ a $2{,}0\\ \\mathrm m$ de $R$.",
    "sobre o segmento $\\overline{RP}$ a $2{,}5\\ \\mathrm m$ de $R$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O prisma está em equilíbrio sob três forças verticais: o peso, no eixo central, a força de suspensão e a do apoio, na vertical de $R$.\n\n**Direção.** Para o momento resultante ser nulo, as três forças devem estar no mesmo plano. O ponto de aplicação fica sobre a diagonal que passa por $R$ e pelo centro, isto é, $\\overline{RN}$.\n\n**Momentos em relação à vertical de $R$.** O centro está a $2{,}0\\ \\mathrm{m}$ de $R$, distância igual à aresta:\n\n$$10\\cdot d=15\\cdot2{,}0\\ \\Rightarrow\\ d=3{,}0\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita11-f11",
@@ -234,7 +244,8 @@
    "1 rotação à direita",
    "1 e 1/2 rotações à direita."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O relógio atrasa porque o período está grande demais. É preciso encurtar o pêndulo, com rotação à direita.\n\n**Quanto encurtar.** Como $T\\propto\\sqrt L$:\n\n$$\\frac{\\Delta L}{L}\\approx2\\frac{\\Delta T}{T}=\\frac{2\\cdot1}{24\\cdot60}=\\frac{1}{720}$$\n\n$$\\Delta L=\\frac{350\\ \\mathrm{mm}}{720}\\approx0{,}5\\ \\mathrm{mm}$$\n\nIsso corresponde a meia rotação à direita. **Alternativa C.**"
  },
  {
   "id": "ita11-f12",
@@ -255,7 +266,8 @@
    "$\\frac13\\ \\mathrm{cm}$.",
    "$\\frac1{10}\\ \\mathrm{cm}$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Raio na borda do feixe**, a $0{,}5\\ \\mathrm{cm}$ do eixo. O ângulo de incidência é\n\n$$i\\approx\\frac{0{,}5}{10}=0{,}05\\ \\mathrm{rad}$$\n\n**Refração:**\n\n$$r=\\frac in=\\frac{0{,}05}{1{,}5}=\\frac{1}{30}\\ \\mathrm{rad}$$\n\n**Desvio em direção ao eixo:** $i-r=\\dfrac{1}{60}\\ \\mathrm{rad}$.\n\n**Na parede**, a $10\\ \\mathrm{cm}$ da superfície, o raio está a\n\n$$0{,}5-\\frac{10}{60}=\\frac13\\ \\mathrm{cm}$$\n\ndo eixo. O diâmetro do círculo é $\\dfrac23\\ \\mathrm{cm}$. **Alternativa B.**"
  },
  {
   "id": "ita11-f13",
@@ -276,7 +288,8 @@
    "O esfriamento de um objeto quente num banho de água fria",
    "A troca de matéria entre as duas estrelas de um sistema binário"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A inversão temporal só não viola a segunda lei quando o processo é reversível, isto é, sem dissipação de energia.\n\nO movimento de um satélite ao redor da Terra é conservativo. Visto ao contrário, é apenas uma órbita percorrida no outro sentido.\n\nNos demais casos há dissipação ou transferência espontânea de energia ou de matéria: a parada no chão, a freada, o esfriamento e a troca de matéria entre estrelas são irreversíveis. **Alternativa B.**"
  },
  {
   "id": "ita11-f14",
@@ -297,7 +310,8 @@
    "$10\\ \\mathrm{km}$",
    "$100\\ \\mathrm{km}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Ângulo mínimo de resolução:**\n\n$$\\alpha=\\frac{1{,}22\\cdot570\\cdot10^{-9}}{5\\cdot10^{-3}}\\approx1{,}4\\cdot10^{-4}\\ \\mathrm{rad}$$\n\n**Distância máxima**, com $\\alpha\\approx\\dfrac{s}{L}$:\n\n$$L=\\frac{2}{1{,}4\\cdot10^{-4}}\\approx1{,}4\\cdot10^4\\ \\mathrm{m}$$\n\nO valor é da ordem de $10\\ \\mathrm{km}$. **Alternativa D.**"
  },
  {
   "id": "ita11-f15",
@@ -318,7 +332,8 @@
    "$V/5$.",
    "$V/6$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "$M$ e $Q$ são vértices opostos do cubo. Por simetria, os três vizinhos de $M$ têm o mesmo potencial, e os três vizinhos de $Q$ também.\n\n**Associação equivalente.** São três grupos em série:\n\n- de $M$ aos seus vizinhos: $3C$;\n- entre os dois grupos de vizinhos: $6C$;\n- dos vizinhos de $Q$ a $Q$: $3C$.\n\n**Tensões.** Em série, a carga é igual, e a tensão é inversamente proporcional à capacitância, na razão $2:1:2$.\n\nO capacitor entre $N$ (vizinho de $M$) e $P$ (vizinho de $Q$) está no grupo do meio:\n\n$$V_{NP}=\\frac{1}{2+1+2}V=\\frac V5$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita11-f16",
@@ -340,7 +355,8 @@
    "$4\\ \\mathrm A$",
    "$8\\ \\mathrm A$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Potência gerada:** $i^2R=i^2\\dfrac{\\rho L}{\\pi r^2}$.\n\n**Potência perdida pela superfície lateral:** $k\\cdot2\\pi rL$, com o mesmo $k$ para a mesma substância e a mesma temperatura de fusão.\n\n**No limite,** as duas são iguais:\n\n$$i^2\\frac{\\rho L}{\\pi r^2}=2\\pi krL\\ \\Rightarrow\\ i^2\\propto r^3$$\n\nO comprimento não interfere. Com o raio 4 vezes maior:\n\n$$i=1\\cdot4^{3/2}=8\\ \\mathrm{A}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita11-f17",
@@ -361,7 +377,8 @@
    "$2$ e $\\sqrt2$.",
    "$2$ e $2$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "O período do movimento circular em um campo magnético é\n\n$$T=\\frac{2\\pi m}{qB}$$\n\n$$\\frac{T_d}{T_p}=\\frac{2m_p/e}{m_p/e}=2\\qquad\\frac{T_a}{T_p}=\\frac{4m_p/2e}{m_p/e}=2$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita11-f18",
@@ -382,7 +399,8 @@
    "$2{,}8\\times10^{-2}\\ \\mathrm C$",
    "$1{,}4\\ \\mathrm C$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Ao virar a bobina, o fluxo por espira passa de $BA$ para $-BA$, e a variação é $2BA$. A carga é\n\n$$q=\\frac{N\\,\\Delta\\Phi}{R}=\\frac{2NBA}{R}$$\n\n$$q=\\frac{2\\cdot100\\cdot7{,}0\\cdot10^{-4}\\cdot400\\cdot10^{-4}}{20}=2{,}8\\cdot10^{-4}\\ \\mathrm{C}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita11-f19",
@@ -404,7 +422,8 @@
    "$4E/9$.",
    "$E$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A carga total $Q$ se conserva, e no equilíbrio os capacitores têm a mesma tensão, como em uma associação em paralelo.\n\n**Energia inicial:** $E=\\dfrac{Q^2}{2C_X}$.\n\n**Energia final**, com capacitância total $C_X+2C_X=3C_X$:\n\n$$E'=\\frac{Q^2}{2\\cdot3C_X}=\\frac E3$$\n\nO restante é dissipado no resistor. **Alternativa C.**"
  },
  {
   "id": "ita11-f20",
@@ -429,7 +448,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Potencial de corte.** Ele depende só da frequência da luz e do metal. Como são os mesmos nas duas situações, as curvas partem do mesmo $-V_0$.\n\n**Corrente de saturação.** Ela é proporcional ao número de fótons por segundo, isto é, à intensidade: $i_a=2i_b$.\n\nO gráfico C é o único com o mesmo potencial de corte negativo e saturação dobrada em $a$. **Alternativa C.**"
  },
  {
   "id": "ita11-d21",

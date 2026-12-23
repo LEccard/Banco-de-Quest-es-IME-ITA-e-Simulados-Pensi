@@ -18,7 +18,8 @@
    "$\\mathrm{kg{\\cdot}m/s^2}$",
    "$\\mathrm{dyn/cm^3}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Como $a$ é adimensional:\n\n$$v^2=\\frac{Ea}{\\rho}\\ \\Rightarrow\\ [E]=[\\rho][v]^2=\\frac{\\mathrm{kg}}{\\mathrm{m^3}}\\cdot\\frac{\\mathrm{m^2}}{\\mathrm{s^2}}=\\frac{\\mathrm{kg}}{\\mathrm{m\\cdot s^2}}$$\n\nComo $1\\ \\mathrm{N}=1\\ \\mathrm{kg\\cdot m/s^2}$, essa unidade é $\\mathrm{N/m^2}$, a mesma da pressão. **Alternativa B.**"
  },
  {
   "id": "ita12-f02",
@@ -40,7 +41,8 @@
    "$1+\\sqrt{(\\mathrm{sen}\\,\\theta+\\mu)/|\\cos\\theta-\\mu|}$",
    "$1-\\sqrt{(\\tan\\theta+\\mu)/|\\tan\\theta-\\mu|}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Acelerações.** O atrito tem o sentido do movimento contrário em cada trecho:\n\n- subida: $a_s=g(\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta)$;\n- descida: $a_d=g(\\mathrm{sen}\\,\\theta-\\mu\\cos\\theta)$.\n\n**Tempos.** A distância é a mesma, e a velocidade é nula no ponto mais alto:\n\n$$\\frac{a_st_s^2}{2}=\\frac{a_dt_d^2}{2}\\ \\Rightarrow\\ \\frac{t_d}{t_s}=\\sqrt{\\frac{\\mathrm{tg}\\,\\theta+\\mu}{\\mathrm{tg}\\,\\theta-\\mu}}$$\n\n**Tempo total:**\n\n$$\\frac{t}{t_s}=1+\\frac{t_d}{t_s}=1+\\sqrt{\\frac{\\mathrm{tg}\\,\\theta+\\mu}{|\\mathrm{tg}\\,\\theta-\\mu|}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita12-f03",
@@ -62,7 +64,8 @@
    "$[(k_2+k_1)m_2+k_2m_1](g+a)/k_1k_2-2\\ell$.",
    "$[(k_2-k_1)m_2+k_2m_1](g+a)/k_1k_2+2\\ell$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "No referencial do elevador, a gravidade aparente é $g+a$.\n\n**Mola 2**, que sustenta só $m_2$:\n\n$$x=\\frac{m_2(g+a)}{k_2}$$\n\n**Mola 1**, que sustenta as duas massas:\n\n$$y=\\frac{(m_1+m_2)(g+a)}{k_1}$$\n\n**Diferença:**\n\n$$y-x=\\frac{\\left[(k_2-k_1)m_2+k_2m_1\\right](g+a)}{k_1k_2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita12-f04",
@@ -84,7 +87,8 @@
    "$\\dfrac{d(v_s+v)(M-m)}{v\\left(Mv_s-m(v_s-v)\\right)}$",
    "$\\dfrac{d(v_s-v)(M-m)}{v\\left(Mv_s+m(v_s+v)\\right)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Recuo do atirador**, pela conservação da quantidade de movimento:\n\n$$(M-m)V=mv\\ \\Rightarrow\\ V=\\frac{mv}{M-m}$$\n\n**Tempo até o impacto:** $t_1=\\dfrac dv$.\n\n**Volta do som.** No instante $t$ em que o som o alcança, o atirador está a $d+Vt$ do alvo:\n\n$$v_s\\left(t-\\frac dv\\right)=d+Vt\\ \\Rightarrow\\ t\\,(v_s-V)=\\frac{d(v+v_s)}{v}$$\n\n**Substituindo $V$:**\n\n$$t=\\frac{d(v_s+v)(M-m)}{v\\left[Mv_s-m(v_s+v)\\right]}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita12-f05",
@@ -105,7 +109,8 @@
    "$0{,}75$.",
    "$0{,}90$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A potência útil é máxima quando a resistência externa é igual à interna. Como isso ocorre com $50\\ \\Omega$, temos $r=50\\ \\Omega$.\n\n**Rendimento com $R=150\\ \\Omega$:**\n\n$$\\eta=\\frac{R}{R+r}=\\frac{150}{150+50}=0{,}75$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita12-f06",
@@ -126,7 +131,8 @@
    "$2\\pi\\sqrt{2d/g\\,\\mathrm{sen}\\,2\\theta}$.",
    "$2\\pi\\sqrt{d\\cos\\theta/g\\tan\\theta}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A esfera descreve um círculo horizontal de raio $d$. Atuam sobre ela o peso e a normal, que faz o ângulo $\\theta$ com a vertical:\n\n$$N\\cos\\theta=mg\\qquad N\\,\\mathrm{sen}\\,\\theta=m\\omega^2d$$\n\n$$\\mathrm{tg}\\,\\theta=\\frac{\\omega^2d}{g}\\ \\Rightarrow\\ T=\\frac{2\\pi}{\\omega}=2\\pi\\sqrt{\\frac{d}{g\\,\\mathrm{tg}\\,\\theta}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita12-f07",
@@ -148,7 +154,8 @@
    "$kx(M-m)/mM$.",
    "$kx(M+m)/mM$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A mola exerce forças de mesmo módulo $kx$ e sentidos opostos no bloco e no carrinho:\n\n$$a_b=\\frac{kx}{m}\\qquad a_c=\\frac{kx}{M}$$\n\nComo as acelerações têm sentidos opostos, a aceleração relativa é a soma dos módulos:\n\n$$a_{rel}=\\frac{kx}{m}+\\frac{kx}{M}=\\frac{kx(M+m)}{mM}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita12-f08",
@@ -170,7 +177,8 @@
    "a força que atua sobre o corpo é proporcional a $\\sqrt t$.",
    "a taxa de variação temporal da energia cinética não é constante."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Com potência $P$ constante, o trabalho em um tempo $t$ é $Pt$:\n\n$$\\frac{mv^2}{2}=Pt\\ \\Rightarrow\\ v^2=\\frac{2P}{m}t$$\n\nO quadrado da velocidade é proporcional a $t$.\n\n**Demais opções.** A força $F=\\dfrac Pv$ diminui com $\\dfrac{1}{\\sqrt t}$ (A e D falsas). A distância é proporcional a $t^{3/2}$, isto é, a $v^3$ (B falsa). A taxa de variação da energia cinética é a própria potência, constante (E falsa). **Alternativa C.**"
  },
  {
   "id": "ita12-f09",
@@ -192,7 +200,8 @@
    "$50.000$",
    "$1.000.000$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Massa do asteroide**, com raio de $1\\ \\mathrm{km}$:\n\n$$m=8000\\cdot\\frac43\\pi(10^3)^3\\approx3{,}3\\cdot10^{13}\\ \\mathrm{kg}$$\n\n**Energia no impacto.** Partindo do repouso no infinito:\n\n$$E=\\frac{GMm}{R}=mgR=3{,}3\\cdot10^{13}\\cdot10\\cdot6{,}4\\cdot10^6\\approx2{,}1\\cdot10^{21}\\ \\mathrm{J}$$\n\n**Energia de cada bomba:**\n\n$$10^7\\cdot4{,}0\\cdot10^9=4{,}0\\cdot10^{16}\\ \\mathrm{J}$$\n\n**Número de bombas:**\n\n$$N=\\frac{2{,}1\\cdot10^{21}}{4{,}0\\cdot10^{16}}\\approx5\\cdot10^4$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita12-f10",
@@ -214,7 +223,8 @@
    "As afirmações I e II são verdadeiras, mas a II não justifica a I.",
    "As afirmações I e II são verdadeiras e, além disso, a II justifica a I."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**I, verdadeira.** As duas estrelas ficam sempre em lados opostos do CM e têm o mesmo período. Com $R_1=\\dfrac{M_2d}{M_1+M_2}$:\n\n$$\\frac{GM_1M_2}{d^2}=M_1\\frac{4\\pi^2}{T^2}R_1\\ \\Rightarrow\\ T=2\\pi\\sqrt{\\frac{d^3}{G(M_1+M_2)}}$$\n\n**II, falsa.** No mesmo intervalo, os dois raios giram o mesmo ângulo, e as áreas são proporcionais a $R_1^2$ e $R_2^2$. Elas só são iguais se as massas forem iguais. **Alternativa B.**"
  },
  {
   "id": "ita12-f11",
@@ -236,7 +246,8 @@
    "$2{,}5$",
    "$5{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A amplitude é máxima quando a frequência da força externa é igual à frequência natural do pêndulo (ressonância):\n\n$$f=\\frac{1}{2\\pi}\\sqrt{\\frac g\\ell}=\\frac{1}{2\\pi}\\sqrt{\\frac{10}{0{,}40}}=\\frac{5}{2\\pi}\\approx0{,}80\\ \\mathrm{Hz}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita12-f12",
@@ -258,7 +269,8 @@
    "$1{,}1\\ \\mathrm{m/s^2}$.",
    "$2{,}5\\ \\mathrm{m/s^2}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Em repouso.** A pressão do ar no recipiente equilibra a coluna de líquido, pois há vácuo na extremidade fechada:\n\n$$p=\\rho gh$$\n\n**Elevador acelerado.** A gravidade aparente é $g+a$, e a coluna diminui. Cada nível se desloca $1{,}0\\ \\mathrm{cm}$: um desce e o outro sobe. O desnível passa a $h'=10-2=8{,}0\\ \\mathrm{cm}$.\n\nO recipiente é muito maior que o tubo, e a pressão do ar praticamente não muda:\n\n$$\\rho gh=\\rho(g+a)h'\\ \\Rightarrow\\ g+a=\\frac{10\\cdot10}{8{,}0}=12{,}5\\ \\mathrm{m/s^2}$$\n\n$$a=2{,}5\\ \\mathrm{m/s^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita12-f13",
@@ -280,7 +292,8 @@
    "$446\\ \\mathrm s$.",
    "$580\\ \\mathrm s$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Potência no resistor imerso.** Os resistores estão em série:\n\n$$i=\\frac{100}{0{,}50+0{,}50}=100\\ \\mathrm{A}\\qquad P=0{,}50\\cdot100^2=5{,}0\\ \\mathrm{kW}$$\n\n**Calor necessário.** Toda a água é aquecida até $100\\ {}^\\circ\\mathrm{C}$, e depois $1{,}0\\ \\mathrm{kg}$ se vaporiza:\n\n$$Q=2{,}0\\cdot4{,}18\\cdot80+1{,}0\\cdot2230\\approx2899\\ \\mathrm{kJ}$$\n\n**Tempo:**\n\n$$t=\\frac{2899}{5{,}0}\\approx580\\ \\mathrm{s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita12-f14",
@@ -302,7 +315,8 @@
    "nas posições $\\left(y_P^2/((2n+1)\\lambda)-(n+1/2)\\lambda/2,\\ y_P\\right)$ as duas ondas estão em oposição de fase se $n\\in\\mathbb Z$.",
    "na posição $\\left(2y_P^2/\\lambda-\\lambda/8,\\ y_P\\right)$ a diferença de fase entre as ondas é de $45^\\circ$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A diferença de fase entre as ondas em um ponto depende de $\\Delta=r-x$:\n\n$$\\Delta\\varphi=\\frac{2\\pi}{\\lambda}(r-x)$$\n\n**Posição em função de $\\Delta$.** Como $r=x+\\Delta$ e $r^2=x^2+y_P^2$:\n\n$$x=\\frac{y_P^2}{2\\Delta}-\\frac\\Delta2$$\n\n**Oposição de fase**, com $\\Delta=\\left(n+\\dfrac12\\right)\\lambda$:\n\n$$x=\\frac{y_P^2}{(2n+1)\\lambda}-\\left(n+\\frac12\\right)\\frac\\lambda2$$\n\nÉ a expressão da alternativa D.\n\n**Demais opções.** A expressão de B tem $\\Delta=n\\lambda$, que dá ondas em fase. A de E tem $\\Delta=\\dfrac\\lambda4$, que dá diferença de $90^\\circ$. As de A e C não correspondem a um único valor de $\\Delta$. **Alternativa D.**"
  },
  {
   "id": "ita12-f15",
@@ -324,7 +338,8 @@
    "$C_0<C<2C_0$",
    "$2C_0<C<4C_0$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O campo é nulo dentro das placas metálicas, e só os espaços vazios contribuem para a tensão. Eles somam $3h-2h=h$, qualquer que seja a posição das placas.\n\n$$C=\\frac{\\varepsilon_0A}{h}\\qquad C_0=\\frac{\\varepsilon_0A}{3h}\\ \\Rightarrow\\ C=3C_0$$\n\nPortanto, $2C_0<C<4C_0$. **Alternativa E.**"
  },
  {
   "id": "ita12-f16",
@@ -346,7 +361,8 @@
    "apenas a I é incorreta.",
    "apenas a II e III são corretas."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A força elétrica aponta para baixo e vale $QE=80\\ \\mathrm{N}$. A força $\\vec F$ aponta para cima com o mesmo módulo.\n\n- $1\\to2$: deslocamento horizontal, $W=0$.\n- $2\\to3$: subida, $W=+80\\cdot1=80\\ \\mathrm{J}$.\n- $3\\to4$: horizontal, $W=0$.\n- $4\\to1$: descida, $W=-80\\ \\mathrm{J}$.\n\n**I, correta.** O trabalho de 1 para 2 é nulo, igual ao do percurso fechado.\n\n**II, correta.** $80\\ \\mathrm{J}>0$.\n\n**III, correta.** $80-80=0$. **Alternativa A.**"
  },
  {
   "id": "ita12-f17",
@@ -367,7 +383,8 @@
    "$\\sqrt3AH_A/2S$.",
    "$2AH_A/\\sqrt3S$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Área da seção.** Ela forma $30^\\circ$ com a base, e sua projeção é $S$:\n\n$$A'=\\frac{S}{\\cos30^\\circ}=\\frac{2S}{\\sqrt3}$$\n\n**Fluxo.** O fluxo que atravessa a seção é o mesmo que chega à base, $H_AA$:\n\n$$H=\\frac{H_AA}{A'}=\\frac{\\sqrt3\\,AH_A}{2S}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita12-f18",
@@ -388,7 +405,8 @@
    "De $R_{1\\min}=9{,}0\\ \\Omega$ a $R_{1\\max}=23\\ \\Omega$",
    "De $R_{1\\min}=7{,}7\\ \\Omega$ a $R_{1\\max}=9{,}0\\ \\Omega$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Ponte balanceada:**\n\n$$R_1R_x=R_2R_3\\ \\Rightarrow\\ R_1=\\frac{20\\cdot15}{R_x}=\\frac{300}{R_x}$$\n\n**Limites de $R_x$:**\n\n- $p=0{,}10\\ \\mathrm{atm}=10^4\\ \\mathrm{Pa}$: $R_x=2+10=12\\ \\Omega$ e $R_1=25\\ \\Omega$;\n- $p=1{,}0\\ \\mathrm{atm}=10^5\\ \\mathrm{Pa}$: $R_x=20+10=30\\ \\Omega$ e $R_1=10\\ \\Omega$.\n\n$R_1$ varia de $10\\ \\Omega$ a $25\\ \\Omega$. **Alternativa C.**"
  },
  {
   "id": "ita12-f19",
@@ -410,7 +428,8 @@
    "Ao redor de um fio retilíneo percorrido por corrente elétrica.",
    "Na região interna de uma espira circular percorrida por corrente elétrica."
   ],
-  "g": 3
+  "g": 3,
+  "res": "As linhas do campo de um fio retilíneo são circunferências concêntricas com o fio, em planos perpendiculares a ele.\n\n**Demais opções.** Fora de um toroide ideal, o campo é praticamente nulo. Dentro de um solenoide, as linhas são retas paralelas ao eixo. O campo de um ímã esférico é semelhante ao de um dipolo, com linhas que não são circunferências. No interior de uma espira, as linhas atravessam seu plano e se curvam sem formar circunferências. **Alternativa D.**"
  },
  {
   "id": "ita12-f20",
@@ -433,7 +452,8 @@
    "apenas a I é incorreta.",
    "todas são incorretas."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I, correta.** O elétron pode passar do estado fundamental para outro nível ligado, absorvendo menos que $13{,}6\\ \\mathrm{eV}$. Por exemplo, $10{,}2\\ \\mathrm{eV}$ para ir a $n=2$.\n\n**II, incorreta.** Existe um limiar: o fóton precisa ter $hf\\ge\\phi$ para arrancar o elétron.\n\n**III, correta.** O modelo atribui ao elétron uma órbita com raio e velocidade definidos ao mesmo tempo, o que viola o princípio da incerteza. **Alternativa A.**"
  },
  {
   "id": "ita12-d21",
