@@ -19,7 +19,8 @@
    "$\\sqrt{\\dfrac{1}{2}}$",
    "$\\sqrt{\\dfrac{2}{3}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Quantidade de movimento horizontal:**\n\n$$mv_0=\\frac43mV\\ \\Rightarrow\\ V=\\frac34v_0$$\n\n**Energia**, na colisão elástica:\n\n$$\\frac{mv_0^2}{2}=\\frac{mv_1^2}{2}+\\frac12\\cdot\\frac43m\\cdot\\frac{9}{16}v_0^2$$\n\n$$v_1^2=v_0^2-\\frac34v_0^2=\\frac{v_0^2}{4}\\ \\Rightarrow\\ \\frac{v_1}{v_0}=\\frac12$$\n\n**Alternativa B.**"
  },
  {
   "id": "en23-f02",
@@ -40,7 +41,8 @@
    "$\\dfrac{3fd}{2c}$",
    "$\\dfrac{fd}{2c}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "No segundo mínimo, a diferença de caminho é $\\dfrac{3\\lambda}{2}$. Para ângulos pequenos:\n\n$$d\\,\\frac yL=\\frac{3\\lambda}{2}$$\n\n**Com $\\lambda=\\dfrac cf$:**\n\n$$\\frac yL=\\frac{3c}{2fd}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en23-f03",
@@ -62,7 +64,8 @@
    "$\\mathrm{arctg}\\left(\\dfrac{2}{3}\\right)$",
    "$\\mathrm{arctg}\\left(\\dfrac{1}{2}\\right)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A força do vento dá ao projétil uma desaceleração horizontal de $\\dfrac g4$. Seja $\\theta$ o ângulo de lançamento.\n\n**Altura máxima e tempo de voo:**\n\n$$H=\\frac{v^2\\mathrm{sen}^2\\theta}{2g}\\qquad t=\\frac{2v\\,\\mathrm{sen}\\,\\theta}{g}$$\n\n**Alcance:**\n\n$$A=v\\cos\\theta\\,t-\\frac12\\cdot\\frac g4t^2=\\frac{2v^2\\mathrm{sen}\\,\\theta\\cos\\theta}{g}-\\frac{v^2\\mathrm{sen}^2\\theta}{2g}$$\n\n**Condição $A=H$:**\n\n$$2\\,\\mathrm{sen}\\,\\theta\\cos\\theta=\\mathrm{sen}^2\\theta\\ \\Rightarrow\\ \\mathrm{tg}\\,\\theta=2$$\n\n**Alternativa A.**"
  },
  {
   "id": "en23-f04",
@@ -84,7 +87,8 @@
    "$4{,}5\\ \\mathrm{g}$ e $80\\ {}^\\circ\\mathrm{C}$",
    "$6{,}2\\ \\mathrm{g}$ e $80\\ {}^\\circ\\mathrm{C}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Fluxo de calor**, entre $100\\ {}^\\circ\\mathrm{C}$ e $0\\ {}^\\circ\\mathrm{C}$:\n\n$$\\phi=\\frac{0{,}50\\cdot5{,}0\\cdot100}{100}=2{,}5\\ \\mathrm{cal/s}$$\n\n**Gelo fundido em $144\\ \\mathrm{s}$:**\n\n$$m=\\frac{2{,}5\\cdot144}{80}=4{,}5\\ \\mathrm{g}$$\n\n**Temperatura.** Em regime estacionário, ela varia linearmente ao longo da barra. A $80\\ \\mathrm{cm}$ da extremidade fria:\n\n$$\\theta=100\\cdot\\frac{80}{100}=80\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en23-f05",
@@ -106,7 +110,8 @@
    "$84{,}0$",
    "$90{,}0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Rendimento máximo:**\n\n$$\\eta_C=1-\\frac{300}{1200}=0{,}75$$\n\n**Rendimento real:** $\\eta=\\dfrac{0{,}75}{2{,}5}=0{,}30$.\n\n**Potência útil:**\n\n$$P=0{,}30\\cdot100=30{,}0\\ \\mathrm{kW}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en23-f06",
@@ -128,7 +133,8 @@
    "$830\\ \\mathrm{kPa}$",
    "$834\\ \\mathrm{kPa}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidades:**\n\n$$v_1=\\frac{1{,}20}{0{,}600}=2\\ \\mathrm{m/s}\\qquad v_2=\\frac{1{,}20}{0{,}150}=8\\ \\mathrm{m/s}$$\n\n**Bernoulli**, com o ponto de abastecimento $40{,}0\\ \\mathrm{m}$ abaixo do ponto de captação:\n\n$$p_2=p_1+\\rho gh+\\frac\\rho2(v_1^2-v_2^2)=400+400-30=770\\ \\mathrm{kPa}$$\n\nO enunciado não diz qual dos pontos é mais alto. Se o abastecimento estivesse acima, a pressão seria negativa. **Alternativa B.**"
  },
  {
   "id": "en23-f07",
@@ -149,7 +155,8 @@
    "$P_3\\,\\dfrac{3D_2^2-D_1^2}{D_1^2}$",
    "$P_2\\,\\dfrac{D_1^2-D_2^2}{D_1^2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O conjunto dos pistões está em equilíbrio, e os pesos são desprezados. A câmara 1 empurra a área de diâmetro $D_1$. A câmara 2 empurra a de diâmetro $D_2$, e a câmara 3, a coroa restante:\n\n$$P_1D_1^2=P_2D_2^2+P_3(D_1^2-D_2^2)$$\n\n**Com $P_2=2P_3$:**\n\n$$P_1=P_3\\,\\frac{D_1^2+D_2^2}{D_1^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en23-f08",
@@ -171,7 +178,8 @@
    "$4{,}5\\ \\mathrm{m}$",
    "$6{,}5\\ \\mathrm{m}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tempo de queda da pedra:**\n\n$$8{,}75=15t+5t^2\\ \\Rightarrow\\ t=0{,}50\\ \\mathrm{s}$$\n\n**Deslocamento do automóvel:**\n\n$$\\Delta s=12\\cdot0{,}50+\\frac{4{,}0\\cdot0{,}50^2}{2}=6{,}5\\ \\mathrm{m}$$\n\nA traseira percorre $D+L$ até o ponto de impacto:\n\n$$D=6{,}5-3{,}5=3{,}0\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en23-f09",
@@ -193,7 +201,8 @@
    "$v\\cdot\\sqrt{\\dfrac{M^2g}{L_M-L_E}}+L_M$",
    "$v\\cdot\\sqrt{\\dfrac{L_M-L_E}{g}}+L_M$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Equilíbrio:**\n\n$$Mg=k(L_M-L_E)\\ \\Rightarrow\\ \\frac Mk=\\frac{L_M-L_E}{g}$$\n\n**Oscilação.** O objeto está preso à mola e executa um MHS em torno de $L_E$. A velocidade $v$, na posição de equilíbrio, é a máxima:\n\n$$A=\\frac v\\omega=v\\sqrt{\\frac Mk}=v\\sqrt{\\frac{L_M-L_E}{g}}$$\n\n**Altura máxima:**\n\n$$h=L_E+A=v\\sqrt{\\frac{L_M-L_E}{g}}+L_E$$\n\n**Alternativa B.**"
  },
  {
   "id": "en23-f10",
@@ -215,7 +224,8 @@
    "$\\dfrac{gA\\rho}{2B}\\,\\mathrm{tg}\\,\\theta$",
    "$\\dfrac{2gA\\rho}{B}\\,\\mathrm{tg}\\,\\theta$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Seja $l$ o comprimento de cada lado, de massa $\\rho Al$.\n\n**Torque dos pesos em relação ao eixo:**\n\n$$2\\cdot\\rho Alg\\cdot\\frac l2\\,\\mathrm{sen}\\,\\theta+\\rho Alg\\cdot l\\,\\mathrm{sen}\\,\\theta=2\\rho Al^2g\\,\\mathrm{sen}\\,\\theta$$\n\n**Torque magnético.** A força no lado paralelo ao eixo é horizontal, de módulo $BIl$, com braço $l\\cos\\theta$. As forças nos outros dois lados são paralelas ao eixo e não produzem torque:\n\n$$BIl^2\\cos\\theta=2\\rho Al^2g\\,\\mathrm{sen}\\,\\theta\\ \\Rightarrow\\ I=\\frac{2gA\\rho}{B}\\,\\mathrm{tg}\\,\\theta$$\n\n**Alternativa E.**"
  },
  {
   "id": "en23-f11",
@@ -237,7 +247,8 @@
    "$\\dfrac{2\\sqrt{3}\\cdot 10^{-5}}{3}$",
    "$5\\sqrt{3}\\cdot 10^{-5}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Força vertical.** O campo aponta para baixo, e a força elétrica se soma ao peso:\n\n$$mg+qE=1\\cdot10^{-3}+2\\cdot10^{-3}=3\\cdot10^{-3}\\ \\mathrm{N}$$\n\n**Resultante centrípeta:**\n\n$$\\frac{mv^2}{r}=3\\cdot10^{-3}\\,\\mathrm{tg}\\,30^\\circ=\\sqrt3\\cdot10^{-3}\\ \\mathrm{N}$$\n\n**Energia cinética**, com $r=L\\,\\mathrm{sen}\\,30^\\circ=0{,}1\\ \\mathrm{m}$:\n\n$$E_c=\\frac{mv^2}{2}=\\frac{\\sqrt3\\cdot10^{-3}\\cdot0{,}1}{2}=5\\sqrt3\\cdot10^{-5}\\ \\mathrm{J}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en23-f12",
@@ -259,7 +270,8 @@
    "$3\\cdot\\sqrt{\\dfrac{Gm}{2d}}$",
    "$3\\cdot\\sqrt{\\dfrac{3Gm}{2d}}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Quantidade de movimento:** $mv_A=2mv_B$, e $v_B=\\dfrac{v_A}{2}$.\n\n**Energia:**\n\n$$2Gm^2\\left(\\frac{2}{d}-\\frac1d\\right)=\\frac{mv_A^2}{2}+\\frac{2m}{2}\\cdot\\frac{v_A^2}{4}$$\n\n$$\\frac{2Gm^2}{d}=\\frac34mv_A^2\\ \\Rightarrow\\ v_A=\\sqrt{\\frac{8Gm}{3d}}=2\\sqrt{\\frac{2Gm}{3d}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en23-f13",
@@ -281,7 +293,8 @@
    "$2{,}0$",
    "$2{,}5$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Associação.** Os dois resistores da esquerda estão em paralelo, e os dois da direita também: $1{,}0\\ \\Omega$ cada par. Os pares estão em série com o amperímetro, e esse ramo tem $2{,}0\\ \\Omega$. Ele está em paralelo com o quinto resistor, também de $2{,}0\\ \\Omega$:\n\n$$R_{eq}=1{,}0\\ \\Omega$$\n\n**Corrente total:**\n\n$$i=\\frac{4{,}0}{1{,}0+1{,}0}=2{,}0\\ \\mathrm{A}$$\n\nOs dois ramos são iguais, e a corrente se divide ao meio. O amperímetro mede $1{,}0\\ \\mathrm{A}$. **Alternativa B.**"
  },
  {
   "id": "en23-f14",
@@ -303,7 +316,8 @@
    "$1$",
    "$8/5$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Considera-se que a junção dos dois materiais fica em repouso. Assim, a dilatação do material 1 gira o cilindro A, e a do material 2 gira o cilindro B.\n\n**Sem deslizamento:**\n\n$$\\alpha_1L_1\\Delta T=R_A\\frac\\pi4\\qquad\\alpha_2L_2\\Delta T=R_B\\frac\\pi3$$\n\n**Razão:**\n\n$$\\frac{\\alpha_1}{\\alpha_2}\\cdot\\frac{L_1}{L_2}=\\frac34\\cdot\\frac{R_A}{R_B}\\ \\Rightarrow\\ \\frac{\\alpha_1}{\\alpha_2}=\\frac{0{,}75\\cdot1{,}2}{1{,}5}=\\frac35$$\n\n**Alternativa A.**"
  },
  {
   "id": "en23-f15",
@@ -324,7 +338,8 @@
    "$40\\sqrt{3}$",
    "$100\\sqrt{3}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Nó da esquerda**, com $T_B=200\\ \\mathrm{N}$:\n\n$$T_A\\cos60^\\circ=T_C\\cos30^\\circ\\ \\Rightarrow\\ T_A=\\sqrt3\\,T_C$$\n\n$$T_A\\,\\mathrm{sen}\\,60^\\circ=200+T_C\\,\\mathrm{sen}\\,30^\\circ\\ \\Rightarrow\\ \\frac32T_C=200+\\frac12T_C\\ \\Rightarrow\\ T_C=200\\ \\mathrm{N}$$\n\n**Nó da direita:**\n\n$$T_E\\cos45^\\circ=T_C\\cos30^\\circ=100\\sqrt3\\ \\mathrm{N}$$\n\n$$P_2=T_E\\,\\mathrm{sen}\\,45^\\circ+T_C\\,\\mathrm{sen}\\,30^\\circ=100\\sqrt3+100$$\n\n$$m_2=10(\\sqrt3+1)\\ \\mathrm{kg}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en23-f16",
@@ -345,7 +360,8 @@
    "$20$",
    "$100$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "$$\\beta_1-\\beta_2=10\\log\\frac{I_1}{I_2}\\ \\Rightarrow\\ 20=10\\log\\frac{I_1}{I_2}\\ \\Rightarrow\\ \\frac{I_1}{I_2}=10^2=100$$\n\n**Alternativa E.**"
  },
  {
   "id": "en23-f17",
@@ -367,7 +383,8 @@
    "II, III e V",
    "III, IV e V"
   ],
-  "g": 4
+  "g": 4,
+  "res": "- **I, falsa:** AB é uma expansão isobárica com aquecimento. $Q=W+\\Delta U$, com $\\Delta U>0$, e $Q>W$.\n- **II, falsa:** C está na isoterma 2, de temperatura maior que a da isoterma 1, onde está A.\n- **III, verdadeira:** o gás se expande e se aquece, e portanto absorve calor.\n- **IV, verdadeira:** BC está sobre uma isoterma.\n- **V, verdadeira:** em CD o volume é constante, e a temperatura diminui.\n\n**Alternativa E.**"
  },
  {
   "id": "en23-f18",
@@ -389,7 +406,8 @@
    "$65$",
    "$70$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Corrente.** Com velocidade constante, a força magnética na haste é igual ao peso:\n\n$$Bid=P\\ \\Rightarrow\\ i=\\frac{30}{0{,}50\\cdot1{,}0}=60\\ \\mathrm{A}$$\n\n**Fem da fonte.** Ela equilibra a queda na resistência interna e a força contraeletromotriz do movimento:\n\n$$\\varepsilon=ri+Bdv=60+0{,}50\\cdot1{,}0\\cdot10=65\\ \\mathrm{V}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en23-f19",
@@ -412,7 +430,8 @@
    "$2{,}5$ e $5{,}0$",
    "$5{,}0$ e $2{,}5$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O bloco 1 está ligado à polia móvel, puxada por dois ramos do fio. A aceleração do bloco 2 é o dobro da aceleração $a$ do bloco 1.\n\n**Bloco 1:**\n\n$$2T-0{,}40\\cdot200=20a$$\n\n**Bloco 2:**\n\n$$50-T=5{,}0\\cdot2a$$\n\n**Resolvendo:**\n\n$$2(50-10a)-80=20a\\ \\Rightarrow\\ a=0{,}50\\ \\mathrm{m/s^2}$$\n\nAs acelerações são $0{,}50\\ \\mathrm{m/s^2}$ e $1{,}0\\ \\mathrm{m/s^2}$. **Alternativa A.**"
  },
  {
   "id": "en23-f20",
@@ -435,7 +454,8 @@
    "$r|e|mv_0^2/(\\varepsilon L|e|-dmv_0^2)$",
    "$rdmv_0^2/(\\varepsilon L|e|-dmv_0^2)$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Aceleração.** Os capacitores estão sob a mesma tensão $U$ do resistor, e em cada um a aceleração do elétron tem módulo $a=\\dfrac{|e|U}{md}$.\n\n**Capacitor $C_1$.** O elétron percorre $L$ na horizontal e $d$ na vertical, e sai com velocidade vertical $v$:\n\n$$t_1=\\frac{L}{v_0}\\qquad d=\\frac{vt_1}{2}=\\frac{vL}{2v_0}$$\n\n**Capacitor $C_2$.** Ele percorre $L$ na vertical e $d$ na horizontal, e a componente horizontal vai de $v_0$ a zero:\n\n$$t_2=\\frac Lv\\qquad d=\\frac{v_0L}{2v}$$\n\nComparando, $v=v_0$. Assim, em $C_1$:\n\n$$v_0=a\\frac{L}{v_0}\\ \\Rightarrow\\ U=\\frac{mdv_0^2}{|e|L}$$\n\n**Circuito.** Os capacitores estão carregados, e a corrente passa só pelo resistor:\n\n$$U=\\frac{\\varepsilon R}{R+r}\\ \\Rightarrow\\ R=\\frac{rU}{\\varepsilon-U}=\\frac{rdmv_0^2}{\\varepsilon L|e|-dmv_0^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en23-f21",
@@ -457,7 +477,8 @@
    "$\\dfrac{2L(f_2-f_1)}{\\sqrt{\\mu}}$",
    "$2L^2(f_2-f_1)^2\\mu^2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "As frequências de ressonância da corda são múltiplas da fundamental. Duas ressonâncias consecutivas diferem de $\\dfrac{v}{2L}$:\n\n$$f_2-f_1=\\frac{v}{2L}\\ \\Rightarrow\\ v=2L(f_2-f_1)$$\n\n**Tração:**\n\n$$T=\\mu v^2=4L^2(f_2-f_1)^2\\mu$$\n\n**Alternativa A.**"
  },
  {
   "id": "en23-f22",
@@ -478,6 +499,7 @@
    "$\\dfrac{5}{3}\\mu mg$",
    "$\\dfrac{3}{2}\\mu mg$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Bloco A.** Só o atrito o acelera, com valor máximo $\\mu\\dfrac m4g$:\n\n$$a_{\\text{máx}}=\\frac{\\mu g}{4}$$\n\n**Conjunto:**\n\n$$F_{\\text{máx}}=\\left(m+\\frac m4\\right)\\frac{\\mu g}{4}=\\frac{5}{16}\\mu mg$$\n\n**Alternativa A.**"
  }
 ]
