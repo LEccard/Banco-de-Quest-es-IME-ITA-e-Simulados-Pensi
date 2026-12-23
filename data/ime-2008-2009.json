@@ -19,7 +19,8 @@
    "$1{,}000$",
    "$3{,}700$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A frequência não muda de um material para outro. Contamos quantos comprimentos de onda cabem em cada camada de espessura $5\\cdot10^4\\lambda_0$, pois cada um leva um período para passar:\n\n$$N=5\\cdot10^4\\left(\\frac{1}{0{,}2}+\\frac11+\\frac{1}{0{,}8}+\\frac{1}{0{,}5}\\right)=5\\cdot10^4\\cdot9{,}25=4{,}625\\cdot10^5$$\n\n**Tempo total:**\n\n$$t=\\frac Nf=\\frac{4{,}625\\cdot10^5}{5\\cdot10^{14}}=9{,}25\\cdot10^{-10}\\ \\mathrm{s}=0{,}925\\ \\mathrm{ns}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime09-f17",
@@ -41,7 +42,8 @@
    "$5{,}0\\times10^{-5}$",
    "$6{,}0\\times10^{-5}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Nova distância entre as cargas.** Uma das cargas dobrou e a força ficou 32 vezes maior:\n\n$$\\frac{F_2}{F_1}=2\\left(\\frac{20}{d}\\right)^2=32\\ \\Rightarrow\\ \\frac{20}{d}=4\\ \\Rightarrow\\ d=5\\ \\mathrm{cm}$$\n\n**Dilatação da barra.** O bloco avançou $\\Delta L=20-5=15\\ \\mathrm{cm}$:\n\n$$\\alpha=\\frac{\\Delta L}{L\\,\\Delta\\theta}=\\frac{0{,}15}{12\\cdot250}=5{,}0\\cdot10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime09-f18",
@@ -62,7 +64,8 @@
    "$\\dfrac{8\\rho+L\\mu_a}{4(\\mu_a-\\mu_P)}$",
    "$\\dfrac{16\\rho-L\\mu_a}{2(\\mu_a-\\mu_P)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Massa total do conjunto:**\n\n- quatro faces laterais: $4\\rho L^2$;\n- peça sólida: $\\mu_PhL^2$;\n- água interna, 25% do volume do cubo: $\\mu_a\\dfrac{L^3}{4}$.\n\n**Empuxo.** O volume deslocado vai da base da peça até a metade do cubo, $\\left(h+\\dfrac L2\\right)L^2$.\n\n**Equilíbrio**, dividindo tudo por $gL^2$:\n\n$$\\mu_a\\left(h+\\frac L2\\right)=4\\rho+\\mu_Ph+\\frac{\\mu_aL}{4}$$\n\n$$h(\\mu_a-\\mu_P)=4\\rho-\\frac{\\mu_aL}{4}\\ \\Rightarrow\\ h=\\frac{16\\rho-L\\mu_a}{4(\\mu_a-\\mu_P)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime09-f19",
@@ -84,7 +87,8 @@
    "8",
    "10"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Energia dissipada pelo ar:**\n\n$$W=mgH-\\frac{mv^2}{2}=200-50=150\\ \\mathrm{J}$$\n\n**Área do gráfico** de $F$ em função da altura, com um triângulo de $20$ a $h$ e um retângulo de $h$ a $0$:\n\n$$\\frac{12\\,(20-h)}{2}+12h=150\\ \\Rightarrow\\ 120+6h=150\\ \\Rightarrow\\ h=5\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime09-f20",
@@ -106,7 +110,8 @@
    "$\\dfrac32C_2$",
    "$\\dfrac34C_1$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A tensão da fonte é a mesma nos dois casos, então $\\dfrac{Q_1}{Q_2}=\\dfrac{C_1}{C_2}=\\dfrac12$, e $C_1=\\dfrac{C_2}{2}$.\n\nAs placas são verticais. Com o líquido até a metade, há dois capacitores em paralelo, cada um com metade da área:\n\n$$C=\\frac{C_1}{2}+\\frac{C_2}{2}=\\frac{C_2}{4}+\\frac{C_2}{2}=\\frac34C_2$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime09-f21",
@@ -128,7 +133,8 @@
    "$\\dfrac43R$",
    "$2R$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Em cada uma das três colunas, os resistores superior e inferior são iguais ($2R$). Os três nós intermediários ficam no mesmo potencial, metade da tensão entre A e B, e os resistores horizontais $R$ não conduzem.\n\nRestam três ramos de $4R$ em paralelo:\n\n$$R_{AB}=\\frac{4R}{3}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime09-f22",
@@ -149,7 +155,8 @@
    "$2{,}5$",
    "$3{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Supomos o peso do carro igualmente dividido entre os eixos, com centro de gravidade no meio deles, a $1{,}0\\ \\mathrm{m}$ de cada um.\n\n**Momentos em relação ao outro apoio**, sendo $x$ a distância dele ao centro do carro:\n\n$$27{,}5\\cdot8=40\\cdot4+20x\\ \\Rightarrow\\ x=3{,}0\\ \\mathrm{m}$$\n\nOs eixos ficam a $2{,}0\\ \\mathrm{m}$ e a $4{,}0\\ \\mathrm{m}$ desse apoio. **Alternativa C.**"
  },
  {
   "id": "ime09-f23",
@@ -175,7 +182,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $E_0$ a energia cinética inicial, ligada à velocidade horizontal, que não muda em nenhum instante.\n\n- **De $0$ a $t_1$:** energia constante $E_0$.\n- **De $t_1$ a $t_2$:** o bloco cai, e a energia cresce com o quadrado do tempo.\n- **Em $t_2$:** ele não quica, perde a velocidade vertical, e a energia volta bruscamente a $E_0$, valor mantido até $t_3$.\n- **Em $t_3$:** o impulso vertical aumenta bruscamente a energia.\n- **De $t_3$ a $t_4$:** a energia diminui na subida até o mínimo $E_0$, no ponto mais alto, e cresce na descida, em um arco de parábola.\n- **Em $t_4$:** ela volta a cair para $E_0$.\n\nEsse é o gráfico (C). **Alternativa C.**"
  },
  {
   "id": "ime09-f24",
@@ -197,7 +205,8 @@
    "$w=\\sqrt{\\dfrac kR}$ e $M=-\\dfrac{2x}{R}$",
    "$w=\\sqrt{\\dfrac km}$ e $M=-\\dfrac{R+2x}{4x\\left(\\dfrac R2-x\\right)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Frequência.** O carrinho oscila em torno do foco, onde a mola está relaxada, com $w=\\sqrt{\\dfrac km}$. A imagem passa de real a virtual quando o objeto cruza o foco, no ritmo dessa oscilação.\n\n**Aumento.** O espelho tem $f=\\dfrac R2$, e o objeto está a $p=\\dfrac R2+x$:\n\n$$M=\\frac{f}{f-p}=\\frac{R/2}{-x}=-\\frac{R}{2x}$$\n\nCom $x>0$ (além do foco), $M<0$ e a imagem é real e invertida. Com $x<0$, ela é virtual e direita. **Alternativa A.**"
  },
  {
   "id": "ime09-f25",
@@ -220,7 +229,8 @@
    "I, II e IV",
    "II, III e IV"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**I, verdadeira.** Entre as placas a velocidade muda em módulo. Na região do campo magnético, muda em direção.\n\n**II, falsa.** A força magnética é perpendicular à velocidade e não realiza trabalho. Só a força elétrica altera a energia cinética.\n\n**III, verdadeira.** Os elétrons vão do potencial $0$ para o potencial $V$. A energia potencial $-eV$ diminui e se converte em energia cinética.\n\n**IV, falsa.** A força elétrica é constante, mas a força magnética muda de direção ao longo da trajetória. **Alternativa B.**"
  },
  {
   "id": "ime09-f26",
@@ -242,7 +252,8 @@
    "II e IV",
    "III e IV"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Leitura dos gráficos** (em $\\mathrm{kg\\cdot m/s}$):\n\n| | Antes | Depois | Impulso |\n|---|---|---|---|\n| A | $4\\vec i$ | $\\vec i+2\\vec j$ | $-3\\vec i+2\\vec j$ |\n| B | $\\vec 0$ | $3\\vec i-2\\vec j$ | $3\\vec i-2\\vec j$ |\n\n**I, falsa.** Com $E_c=\\dfrac{p^2}{2m}$, a energia antes é $\\dfrac{16}{0{,}2}=80\\ \\mathrm{J}$. Depois é $\\dfrac{5}{0{,}2}+\\dfrac{13}{0{,}4}=57{,}5\\ \\mathrm{J}$.\n\n**II, verdadeira.** O total é $4\\vec i$ antes e depois.\n\n**III, falsa,** e **IV, verdadeira**, pela tabela. **Alternativa D.**"
  },
  {
   "id": "ime09-f27",
@@ -263,7 +274,8 @@
    "$\\dfrac{Lt_2}{t_1+t_2}$",
    "$\\dfrac{Lt_2}{2t_1}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $v$ a velocidade do pulso na estaca e $d$ a profundidade da fissura.\n\n**Primeiro repique**, refletido na fissura: $2d=vt_1$.\n\n**Segundo repique**, refletido na base da estaca, $t_1+t_2$ após a percussão: $2L=v(t_1+t_2)$.\n\nDividindo as equações:\n\n$$\\frac dL=\\frac{t_1}{t_1+t_2}\\ \\Rightarrow\\ d=\\frac{Lt_1}{t_1+t_2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime09-f28",
@@ -285,7 +297,8 @@
    "$\\mathrm{m^2\\cdot s^{-3}\\cdot K}$",
    "$\\mathrm{kg\\cdot m\\cdot s^{-1}\\cdot K^{-1}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O fenômeno é descrito pela lei de Fourier, $\\Phi=\\dfrac{kA\\,\\Delta\\theta}{e}$. A constante é a condutividade térmica:\n\n$$k=\\frac{\\Phi e}{A\\,\\Delta\\theta}\\ \\Rightarrow\\ [k]=\\frac{\\mathrm{W\\cdot m}}{\\mathrm{m^2\\cdot K}}=\\mathrm{W\\cdot m^{-1}\\cdot K^{-1}}$$\n\nComo $\\mathrm{W}=\\mathrm{kg\\cdot m^2\\cdot s^{-3}}$:\n\n$$[k]=\\mathrm{kg\\cdot m\\cdot s^{-3}\\cdot K^{-1}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime09-f29",
@@ -307,7 +320,8 @@
    "$\\dfrac{4\\pi^2rR^2}{T^2G}$ e $\\dfrac{4\\pi^2L^3}{t^2G}$",
    "$\\dfrac{4\\pi^2rR^2}{T^2G}$ e $\\dfrac{4\\pi^2L^2r}{t^2G}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Massa da estrela.** A força gravitacional é a centrípeta da órbita:\n\n$$\\frac{GMm}{R^2}=m\\frac{4\\pi^2}{T^2}R\\ \\Rightarrow\\ M=\\frac{4\\pi^2R^3}{T^2G}$$\n\n**Massa do planeta.** O pêndulo fornece a gravidade na superfície:\n\n$$t=2\\pi\\sqrt{\\frac Lg}\\ \\Rightarrow\\ g=\\frac{4\\pi^2L}{t^2}$$\n\n$$g=\\frac{Gm}{r^2}\\ \\Rightarrow\\ m=\\frac{gr^2}{G}=\\frac{4\\pi^2Lr^2}{t^2G}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime09-f30",
@@ -328,7 +342,8 @@
    "virtual e aumentada.",
    "real e invertida."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A distância focal negativa indica uma lente divergente:\n\n$$\\frac{1}{p'}=\\frac1f-\\frac1p=-\\frac{1}{10}-\\frac{1}{40}=-\\frac18\\ \\Rightarrow\\ p'=-8\\ \\mathrm{cm}$$\n\n$$A=-\\frac{p'}{p}=\\frac{8}{40}=0{,}2$$\n\nA imagem é virtual ($p'<0$), direita ($A>0$) e reduzida. **Alternativa C.**"
  },
  {
   "id": "ime09-d01",

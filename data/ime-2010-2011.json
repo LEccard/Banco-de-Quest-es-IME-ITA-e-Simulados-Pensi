@@ -19,7 +19,8 @@
    "$10{,}8$",
    "$1{,}8$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Choque.** O cilindro se cola a $m_1$, e o fio transmite o impulso a $m_2$, então as três massas passam a se mover com a mesma velocidade $V$:\n\n$$mv=(m+m_1+m_2)V\\ \\Rightarrow\\ V=\\frac{5\\cdot36}{30}=6\\ \\mathrm{m/s}$$\n\nO lado de $m_1$ desce e $m_2$ sobe.\n\n**Aceleração.** De um lado há $10\\ \\mathrm{kg}$ e, do outro, $20\\ \\mathrm{kg}$. O sistema é freado:\n\n$$a=\\frac{(20-10)\\cdot10}{30}=\\frac{10}{3}\\ \\mathrm{m/s^2}$$\n\n**Distância até parar:**\n\n$$h=\\frac{V^2}{2a}=\\frac{36}{20/3}=5{,}4\\ \\mathrm{m}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime11-f17",
@@ -40,7 +41,8 @@
    "$600$",
    "$3600$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O cilindro dá uma volta a cada $0{,}600\\ \\mathrm{m}$ de avanço. Em um segundo ele avança $6\\ \\mathrm{m}$:\n\n$$f=\\frac{6}{0{,}600}=10\\ \\text{voltas/s}=600\\ \\mathrm{rpm}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime11-f18",
@@ -61,7 +63,8 @@
    "variável e mais aguda em $t=\\frac12\\pi$.",
    "variável e mais aguda em $t=\\frac34\\pi$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Posição da fonte em relação ao observador:**\n\n$$X_f-X_o=\\mathrm{sen}(t)\\qquad Y_f-Y_o=-\\cos(t)$$\n\n**Distância entre os dois:**\n\n$$D=\\sqrt{\\mathrm{sen}^2(t)+\\cos^2(t)}=1$$\n\nA distância é constante, então não há aproximação nem afastamento entre fonte e observador. A velocidade da onda é muito maior que as outras, e o efeito Doppler só depende dessa velocidade relativa ao longo da reta que os une, que é nula. A frequência percebida é constante. **Alternativa A.**"
  },
  {
   "id": "ime11-f19",
@@ -82,7 +85,8 @@
    "$16R/29$",
    "$15R/31$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O circuito é simétrico em relação à reta horizontal que passa pelo nó central O. Se A está em $+U$ e B em $-U$, os pontos dessa reta têm potencial zero. Isso vale para O e para o vértice da direita, e o resistor entre eles não conduz.\n\n**Metade superior, de A até o potencial zero:**\n\n- vértice superior direito: dois resistores $R$ até o potencial zero, $\\dfrac R2$;\n- somando o resistor superior: $\\dfrac{3R}{2}$;\n- em paralelo com o resistor do vértice superior esquerdo até O: $\\dfrac{\\frac32\\cdot1}{\\frac52}R=\\dfrac{3R}{5}$;\n- somando o resistor até A: $\\dfrac{8R}{5}$;\n- em paralelo com o resistor de A até O: $\\dfrac{\\frac85\\cdot1}{\\frac{13}{5}}R=\\dfrac{8R}{13}$.\n\n**Circuito todo.** As duas metades em série dão $\\dfrac{16R}{13}$, em paralelo com o resistor entre A e B:\n\n$$R_{AB}=\\frac{\\frac{16}{13}\\cdot1}{\\frac{29}{13}}R=\\frac{16R}{29}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime11-f20",
@@ -103,7 +107,8 @@
    "I, II e III.",
    "III, apenas."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $p$ a distância do objeto à lente, com $p'=L-p$:\n\n$$\\frac1f=\\frac1p+\\frac{1}{L-p}\\ \\Rightarrow\\ p^2-Lp+Lf=0\\ \\Rightarrow\\ p=\\frac{L\\pm\\sqrt{L(L-4f)}}{2}$$\n\n**I, verdadeira.** Se $L>4f$, há duas raízes, e a diferença entre elas é $\\sqrt{L(L-4f)}$.\n\n**II, falsa.** Se $L<4f$, não há raiz real, e nenhuma posição da lente forma a imagem na tela.\n\n**III, verdadeira.** Se $L=4f$, a raiz é única: $p=2f$. **Alternativa B.**"
  },
  {
   "id": "ime11-f21",
@@ -124,7 +129,8 @@
    "$212{,}5$",
    "$210{,}5$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Impomos momento resultante nulo em relação ao pino C.\n\n- Força de $216\\ \\mathrm{N}$ em A: braço $0{,}20\\cos15^\\circ=0{,}194\\ \\mathrm{m}$, sentido anti-horário, $41{,}904\\ \\mathrm{N\\cdot m}$.\n- Força horizontal de $175\\ \\mathrm{N}$ em B: braço $0{,}18\\,\\mathrm{sen}\\,75^\\circ=0{,}1746\\ \\mathrm{m}$, sentido horário, $30{,}555\\ \\mathrm{N\\cdot m}$.\n- Força $F$ em B: braço $0{,}18\\cos75^\\circ=0{,}0468\\ \\mathrm{m}$, sentido horário.\n\n$$0{,}0468F=41{,}904-30{,}555=11{,}349\\ \\Rightarrow\\ F=242{,}5\\ \\mathrm{N}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime11-f22",
@@ -145,7 +151,8 @@
    "aumenta com o tempo.",
    "depende da massa do corpo."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A única força é a gravitacional. Com o corpo à distância $x$ do centro do planeta:\n\n$$a=\\frac{GM}{x^2}$$\n\nA aceleração não depende da massa $m$ do corpo e depende da massa $M$ do planeta.\n\nComo $D\\gg r$, a distância $x$ varia muito durante a queda e não se pode tratar o campo como uniforme. Conforme o corpo cai, $x$ diminui e a aceleração aumenta com o tempo. **Alternativa D.**"
  },
  {
   "id": "ime11-f23",
@@ -168,7 +175,8 @@
    "$160/\\pi$, anti-horário"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** A tensão pode ser calculada, mas o sentido da corrente induzida depende do sentido do enrolamento dos solenoides, que a figura não mostra com clareza.\n\n**Corrente em cada solenoide:**\n\n$$B=\\mu_0\\frac{N}{\\ell}i\\ \\Rightarrow\\ i=\\frac{4\\cdot10^{-3}\\cdot0{,}04}{4\\pi\\cdot10^{-7}\\cdot10}=\\frac{40}{\\pi}\\ \\mathrm{A}$$\n\n**Tensão da bateria.** Cada solenoide, de resistência desprezível, está em série com um resistor de $2\\ \\Omega$, e os dois ramos estão em paralelo com a bateria:\n\n$$V=2\\cdot\\frac{40}{\\pi}=\\frac{80}{\\pi}\\ \\mathrm{V}$$\n\nEsse valor aparece nas alternativas B e C, que diferem apenas pelo sentido da corrente."
  },
  {
   "id": "ime11-f24",
@@ -189,7 +197,8 @@
    "$10$",
    "$11$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "As interfaces são paralelas, então a lei de Snell pode ser aplicada diretamente entre a primeira e a última camada:\n\n$$n_1\\,\\mathrm{sen}\\,\\theta_1=n_N\\,\\mathrm{sen}\\,\\theta_N\\ \\Rightarrow\\ \\frac{n_1}{n_N}=1024$$\n\nA cada camada o índice cai à metade, em $N-1$ passagens:\n\n$$\\frac{n_1}{n_N}=2^{N-1}=1024=2^{10}\\ \\Rightarrow\\ N=11$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime11-f25",
@@ -210,7 +219,8 @@
    "$\\dfrac{1}{r^2}$",
    "$\\dfrac{1}{r^3}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A potência $P$ da fonte se distribui sobre superfícies esféricas:\n\n$$I=\\frac{P}{4\\pi r^2}\\ \\Rightarrow\\ I\\propto\\frac{1}{r^2}$$\n\nA intensidade é proporcional ao quadrado da amplitude:\n\n$$A^2\\propto\\frac{1}{r^2}\\ \\Rightarrow\\ A\\propto\\frac1r$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime11-f26",
@@ -233,7 +243,8 @@
    "$0{,}4$",
    "$0{,}5$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Altura do líquido.** O capacitor está isolado, com carga $Q$ constante:\n\n$$E=\\frac{Q^2}{2C}=\\frac{Q^2d}{2\\varepsilon_0A}$$\n\nA energia é proporcional à distância entre as placas, que passa a ser $0{,}6\\cdot5=3\\ \\mathrm{m}$. A placa $P_1$ subiu $h=2\\ \\mathrm{m}$.\n\n**Refração:**\n\n$$\\mathrm{sen}\\,30^\\circ=2{,}5\\,\\mathrm{sen}\\,r\\ \\Rightarrow\\ \\mathrm{sen}\\,r=0{,}2\\ \\Rightarrow\\ \\mathrm{tg}\\,r=\\frac{0{,}2}{\\sqrt{0{,}96}}\\approx0{,}204$$\n\n$$x=h\\,\\mathrm{tg}\\,r\\approx2\\cdot0{,}204\\approx0{,}4\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime11-f27",
@@ -254,7 +265,8 @@
    "I, II e III.",
    "II, apenas."
   ],
-  "g": 2
+  "g": 2,
+  "res": "As forças na pedra são o peso e a tração.\n\n- Na direção do movimento (tangente): $F_t=mg\\,\\mathrm{sen}\\,\\theta$.\n- Na direção do fio: $F_c=T-mg\\cos\\theta=\\dfrac{mv^2}{\\ell}$.\n\n**I, falsa.** A resultante é $\\sqrt{F_t^2+F_c^2}$. Ela só vale $T\\,\\mathrm{sen}\\,\\theta$ quando a componente vertical da resultante é nula, como em um pêndulo cônico, o que não é o caso.\n\n**II, verdadeira.** $mg\\,\\mathrm{sen}\\,\\theta$ é máximo no maior ângulo, isto é, na altura máxima.\n\n**III, verdadeira.** Na altura máxima $v=0$, logo $F_c=0$. **Alternativa C.**"
  },
  {
   "id": "ime11-f28",
@@ -276,7 +288,8 @@
    "$33$",
    "$39$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Vazão em massa:**\n\n$$\\frac{54000\\ \\mathrm{kg}}{3600\\ \\mathrm{s}}=15\\ \\mathrm{kg/s}$$\n\n**Potência útil**, para elevar a água $10+15=25\\ \\mathrm{m}$:\n\n$$P_u=15\\cdot10\\cdot25=3750\\ \\mathrm{W}$$\n\n**Potência do motor.** O acoplamento transmite 70%:\n\n$$P=\\frac{3750}{0{,}7}\\approx5357\\ \\mathrm{W}\\ \\Rightarrow\\ i=\\frac{5357}{200}\\approx27\\ \\mathrm{A}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime11-f29",
@@ -298,7 +311,8 @@
    "$2R_1$",
    "$\\dfrac{5R_1}{2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A carga está sob tensão $V$, então a potência que cada ramo fornece a ela é $VI_k$. Para $G_2$ atender 40% dessa potência:\n\n$$I_2=0{,}4I\\qquad I_1=0{,}6I$$\n\nOs geradores têm a mesma tensão $V_G$, logo as quedas nos resistores são iguais:\n\n$$R_1\\cdot0{,}6I=R_2\\cdot0{,}4I\\ \\Rightarrow\\ R_2=\\frac{3R_1}{2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime11-f30",
@@ -320,7 +334,8 @@
    "$2{,}5$ e $4$",
    "$25$ e $0{,}4$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Vazão:** $\\dfrac{36\\ \\mathrm{kg}}{1800\\ \\mathrm{s}}=0{,}02\\ \\mathrm{kg/s}$.\n\n**Potência recebida pela água:**\n\n$$P=0{,}02\\cdot4200\\cdot(57-25)=2688\\ \\mathrm{W}$$\n\n**Diâmetro.** A área lateral do tubo é $\\pi DL$, com $\\pi=3{,}2$:\n\n$$\\pi DL=\\frac{2688}{16800}=0{,}16\\ \\mathrm{m^2}\\ \\Rightarrow\\ D=\\frac{0{,}16}{3{,}2\\cdot2}=0{,}025\\ \\mathrm{m}=25\\ \\mathrm{mm}$$\n\n**Velocidade:**\n\n$$v=\\frac{2\\cdot10^{-5}}{0{,}8\\cdot(0{,}025)^2}=0{,}04\\ \\mathrm{m/s}=4\\ \\mathrm{cm/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime11-d01",
