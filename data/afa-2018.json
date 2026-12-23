@@ -20,7 +20,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O deslocamento é a área sob o gráfico $v\\times t$, com sinal. A partir de $S_0=0$:\n\n- $t=1\\ \\mathrm{s}$: $S=-\\dfrac{V}{2}=-0{,}5V$;\n- $t=2\\ \\mathrm{s}$: $S=-0{,}5V+0{,}5V=0$;\n- $t=3\\ \\mathrm{s}$: $S=V$;\n- $t=4\\ \\mathrm{s}$: $S=1{,}5V$;\n- $t=5\\ \\mathrm{s}$: $S=1{,}5V$, pois a partícula está parada.\n\n**Forma da curva.** Parábola com concavidade para cima até $2\\ \\mathrm{s}$, reta crescente até $3\\ \\mathrm{s}$, parábola com concavidade para baixo até $4\\ \\mathrm{s}$ e reta horizontal no fim. É o gráfico (d). **Alternativa D.**"
  },
  {
   "id": "afa18-f50",
@@ -42,7 +43,8 @@
    "$3\\sqrt{3}$",
    "$4\\sqrt{3}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Queda de B até o fundo.** A velocidade em B é $v_B=\\sqrt{2gh}$, e o tempo de queda é $t_1=\\sqrt{\\dfrac{6h}{g}}$:\n\n$$x_1=\\sqrt{2gh}\\cdot\\sqrt{\\frac{6h}{g}}=2\\sqrt3\\,h$$\n\n**Colisão.** A energia mecânica em relação ao fundo é $4mgh$. Restam $2mgh$.\n\n**Trecho CD**, em que o atrito para a partícula:\n\n$$\\frac{mv_C^2}{2}=\\mu mg\\cdot3h=1{,}5mgh\\ \\Rightarrow\\ v_C=\\sqrt{3gh}$$\n\n**Altura de C.** Como C é o ponto mais alto, a velocidade ali é só horizontal:\n\n$$2mgh=1{,}5mgh+mgH_C\\ \\Rightarrow\\ H_C=\\frac h2$$\n\n**Subida até C**, com $t_2=\\sqrt{\\dfrac{2H_C}{g}}=\\sqrt{\\dfrac hg}$:\n\n$$x_2=\\sqrt{3gh}\\cdot\\sqrt{\\frac hg}=\\sqrt3\\,h$$\n\n**Diâmetro:**\n\n$$\\frac xh=2\\sqrt3+\\sqrt3=3\\sqrt3$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa18-f51",
@@ -63,7 +65,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O atrito estático máximo fornece a resultante centrípeta.\n\n**Sem downforce:** $\\mu Mg=\\dfrac{MV^2}{R}$.\n\n**Com downforce**, a normal aumenta para $Mg+D$:\n\n$$\\mu(Mg+D)=\\frac{MV'^2}{R}$$\n\n**Razão:**\n\n$$\\frac{V'}{V}=\\sqrt{1+\\frac{D}{Mg}}$$\n\nA curva começa em 1 e cresce com inclinação cada vez menor, como no gráfico (b). **Alternativa B.**"
  },
  {
   "id": "afa18-f52",
@@ -87,7 +90,8 @@
    "100",
    "200"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Conservação da quantidade de movimento** após $N$ colisões:\n\n$$10V-20N=(10+N)v_f$$\n\n**Velocidade inicial.** Pelo gráfico, $v_f=40\\ \\mathrm{m/s}$ para $N=10$:\n\n$$10V-200=20\\cdot40\\ \\Rightarrow\\ V=100\\ \\mathrm{m/s}$$\n\n**Conjunto em repouso:**\n\n$$1000-20N_0=0\\ \\Rightarrow\\ N_0=50$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa18-f53",
@@ -112,7 +116,8 @@
    "$\\sqrt{\\dfrac{k}{m}\\Delta x + gL\\cos\\theta}$",
    "$\\sqrt{\\dfrac{k}{m}\\Delta x^2 - gL\\,\\mathrm{sen}\\,\\theta}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Não há atrito, e a energia mecânica do sistema se conserva. O garoto começa e termina na altura de A, então a energia potencial gravitacional dele não muda.\n\n**Rampa.** O centro de massa sobe $\\dfrac L2\\mathrm{sen}\\,\\theta$, e ela termina em repouso.\n\n$$\\frac{k\\Delta x^2}{2}=mg\\frac L2\\mathrm{sen}\\,\\theta+\\frac{mv^2}{2}$$\n\n$$v=\\sqrt{\\frac km\\Delta x^2-gL\\,\\mathrm{sen}\\,\\theta}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa18-f54",
@@ -135,7 +140,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Pela terceira lei de Newton, o cilindro aplica à água uma força para baixo igual ao empuxo, $E=\\rho gAh$.\n\n**Balança I.** Toda a água permanece no recipiente:\n\n$$L_I=P_0+\\rho gAh$$\n\nA leitura cresce linearmente com $h$.\n\n**Balança II.** A água está no nível do ladrão, e o volume deslocado $Ah$ escoa para C. O peso perdido é igual ao empuxo:\n\n$$L_{II}=P_0-\\rho gAh+\\rho gAh=P_0$$\n\nA leitura é constante. O gráfico é o (a). **Alternativa A.**"
  },
  {
   "id": "afa18-f55",
@@ -155,7 +161,8 @@
    "$2{,}4\\cdot 10^{-3}$",
    "$3{,}6\\cdot 10^{-3}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Desprezada a dilatação dos tubos, a área da base não muda, e a variação de altura é proporcional à variação de volume.\n\n$$\\Delta h=h_0\\gamma\\Delta\\theta\\ \\Rightarrow\\ \\gamma=\\frac{52{,}1-50{,}0}{50{,}0\\cdot35}=1{,}2\\cdot10^{-3}\\ {}^\\circ\\mathrm{C}^{-1}$$\n\nO tubo 1 dá o mesmo resultado, com $\\Delta h=-2{,}1\\ \\mathrm{cm}$ e $\\Delta\\theta=-35\\ {}^\\circ\\mathrm{C}$. **Alternativa A.**"
  },
  {
   "id": "afa18-f56",
@@ -176,7 +183,8 @@
    "o trabalho realizado no processo 1 será igual ao trabalho realizado no processo 2.",
    "se no processo 1 o trabalho realizado for de $400\\ \\mathrm{J}$ o calor recebido será de $1000\\ \\mathrm{J}$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A energia interna depende só do estado do gás. Entre $x$ e $y$, a variação é a mesma nos dois processos:\n\n$$\\Delta U=Q_2-\\tau_2=500-200=300\\ \\mathrm{J}$$\n\n**Demais opções:**\n\n- A: no retorno a $x$, a energia interna diminui de $300\\ \\mathrm{J}$, e não de $700\\ \\mathrm{J}$.\n- C: a área sob o caminho 1 é maior, pois a expansão ocorre a uma pressão maior.\n- D: com $\\tau_1=400\\ \\mathrm{J}$, o calor seria $Q_1=300+400=700\\ \\mathrm{J}$.\n\n**Alternativa B.**"
  },
  {
   "id": "afa18-f57",
@@ -201,7 +209,8 @@
    "imagem (c) da figura",
    "imagem (d) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Metade superior (ar).** Não há mudança de meio relevante, e a luz não se desvia. O observador vê a fotografia diretamente, com a parte escura à esquerda.\n\n**Metade inferior (água).** Ela funciona como lente convergente no ar. A imagem real observada é invertida, inclusive na horizontal, e a parte escura aparece à direita.\n\nA combinação, com escuro à esquerda em cima e à direita embaixo, é a imagem (b). **Alternativa B.**"
  },
  {
   "id": "afa18-f58",
@@ -223,7 +232,8 @@
    "300",
    "400"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Aumento.** As fases diferem de $\\pi$, então a imagem é invertida:\n\n$$A=-\\frac{0{,}5}{0{,}1}=-5$$\n\n**Lente**, com $f=\\dfrac12\\ \\mathrm{m}=50\\ \\mathrm{cm}$:\n\n$$A=1-\\frac{p'}{f}\\ \\Rightarrow\\ -5=1-\\frac{p'}{50}\\ \\Rightarrow\\ p'=300\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa18-f59",
@@ -248,7 +258,8 @@
    "$\\dfrac{16}{27};\\ \\dfrac{48}{27};\\ \\dfrac{16}{7}$",
    "$\\dfrac{16}{27};\\ \\dfrac{48}{27};\\ \\dfrac{19}{9}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Efeito Doppler**, com o sensor se aproximando da fonte:\n\n$$f'=100\\cdot\\frac{320+80}{320}=125\\ \\mathrm{Hz}$$\n\n**Comprimento de onda nos tubos:**\n\n$$\\lambda=\\frac{320}{125}=\\frac{64}{25}\\ \\mathrm{m}$$\n\n**Tubos fechados.** Pela figura, eles contêm 1, 3 e 5 quartos de onda:\n\n$$L_1=\\frac\\lambda4=\\frac{16}{25}\\ \\mathrm{m}\\qquad L_2=\\frac{3\\lambda}{4}=\\frac{48}{25}\\ \\mathrm{m}\\qquad L_3=\\frac{5\\lambda}{4}=\\frac{16}{5}\\ \\mathrm{m}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa18-f60",
@@ -271,7 +282,8 @@
    "a soma algébrica entre as cargas $q_1$ e $q_2$ é menor do que Q."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** há duas afirmações corretas, B e D.\n\n**Sinal de $q_1$.** O campo de $q_1$ em M é perpendicular ao lado $q_2q_3$. Como $\\vec E$ está inclinado para o lado de $q_1$, essa carga atrai: $q_1<0$.\n\n**Relação entre as cargas.** Seja $L$ o lado do triângulo:\n\n$$\\mathrm{tg}\\,19^\\circ=\\frac{|q_1|/(3L^2/4)}{(Q-q_3)/(L^2/4)}\\ \\Rightarrow\\ |q_1|\\approx Q-q_3$$\n\nA condição $F_{12}<F_{23}$ exige $|q_1|<|q_3|$. Portanto, $q_3$ é positiva e maior que cerca de $\\dfrac Q2$.\n\n**Potencial em M:**\n\n$$V=\\frac kL\\left(2Q+2q_3-\\frac{2|q_1|}{\\sqrt3}\\right)>0$$\n\nA afirmação B é correta, e A é falsa. Em C, a força elétrica já empurra a carga de prova para o infinito, e o trabalho do agente externo é resistente.\n\n**Soma $q_1+q_2$.** Como $q_1<0$, a soma é menor que $Q$, e a afirmação D também é correta."
  },
  {
   "id": "afa18-f61",
@@ -291,7 +303,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O fluxo na bobina do *smartphone* é proporcional à corrente da indutora. Pela lei de Faraday:\n\n$$\\varepsilon=-M\\frac{di}{dt}=-8\\pi M\\cos(4\\pi t)$$\n\n**Período:** $T=\\dfrac{2\\pi}{4\\pi}=0{,}5\\ \\mathrm{s}$.\n\n**Extremos.** A fem é mínima em $t=0;\\ 0{,}5;\\ 1{,}0\\ \\mathrm{s}$ e máxima em $t=0{,}25;\\ 0{,}75\\ \\mathrm{s}$. O gráfico (c) mostra o máximo em $0{,}75\\ \\mathrm{s}$ e o mínimo em $1{,}00\\ \\mathrm{s}$. **Alternativa C.**"
  },
  {
   "id": "afa18-f62",
@@ -312,7 +325,8 @@
    "$2{,}50\\cdot 10^{11}$",
    "$1{,}50\\cdot 10^{15}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Diferença de potencial** entre a nuvem e o solo:\n\n$$U=Ed=5{,}00\\cdot10^6\\cdot500=2{,}5\\cdot10^9\\ \\mathrm{V}$$\n\n**Energia.** A nuvem e o solo formam um capacitor, cuja tensão cai a zero durante a descarga:\n\n$$W=\\frac{QU}{2}=\\frac{2{,}0\\cdot10^2\\cdot2{,}5\\cdot10^9}{2}=2{,}50\\cdot10^{11}\\ \\mathrm{J}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa18-f63",
@@ -334,7 +348,8 @@
    "6",
    "5"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Corrente.** O voltímetro mede a tensão nos terminais da bateria:\n\n$$9=12-1\\cdot i\\ \\Rightarrow\\ i=3\\ \\mathrm{A}$$\n\n**Resistência do trecho do reostato:**\n\n$$2+R_x=\\frac93\\ \\Rightarrow\\ R_x=1\\ \\Omega$$\n\n**Altura da água.** O trecho percorrido vai do extremo inferior B até a boia. O reostato tem $4\\ \\Omega$ em $4\\ \\mathrm{m}$, e a altura é $1\\ \\mathrm{m}$.\n\n**Volume:**\n\n$$V=\\frac14\\cdot20=5\\ \\mathrm{m^3}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa18-f64",
@@ -356,6 +371,7 @@
    "$10^{4}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** nenhuma alternativa corresponde às energias calculadas.\n\nA energia do fóton é $E=\\dfrac{hc}{\\lambda}$, com $hc\\approx1240\\ \\mathrm{eV\\cdot nm}$:\n\n- para $\\lambda=750\\ \\mathrm{nm}$: $E\\approx1{,}7\\ \\mathrm{eV}$;\n- para $\\lambda=1000\\ \\mu\\mathrm{m}=10^6\\ \\mathrm{nm}$: $E\\approx1{,}2\\cdot10^{-3}\\ \\mathrm{eV}$.\n\nO intervalo vai da ordem de $10^{-3}\\ \\mathrm{eV}$ até poucos $\\mathrm{eV}$, enquanto as alternativas começam em $10^1\\ \\mathrm{eV}$ e crescem."
  }
 ]

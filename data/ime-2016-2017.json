@@ -18,7 +18,8 @@
    "$7/4$",
    "$4$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A taxa de evaporação é proporcional à diferença entre a pressão máxima de vapor $p_v$ e a pressão parcial do vapor já presente no ar $p$ (lei de Dalton):\n\n$$\\Phi=K(p_v-p)=Kp_v(1-\\varphi)$$\n\nem que $\\varphi=\\dfrac{p}{p_v}$ é a umidade relativa. A temperatura é a mesma nas duas medidas, então $p_v$ não muda:\n\n$$\\frac{\\Phi_1}{\\Phi_2}=\\frac{1-0{,}40}{1-0{,}70}=\\frac{0{,}60}{0{,}30}=2$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime17-f17",
@@ -40,7 +41,8 @@
    "30",
    "45"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A garrafa é fechada e rígida, então a transformação é isovolumétrica e $W=0$. Todo o calor vira energia interna:\n\n$$Q=\\Delta U=\\frac32nR\\,\\Delta T$$\n\nPelo estado inicial:\n\n$$nR=\\frac{pV}{T}=\\frac{100\\cdot0{,}1}{300}=\\frac{1}{30}\\ \\mathrm{kJ/K}$$\n\n$$Q=\\frac32\\cdot\\frac{1}{30}\\cdot300=15\\ \\mathrm{kJ}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime17-f18",
@@ -63,7 +65,8 @@
    "1/8"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Segue o cálculo com os dados do enunciado.\n\nA força elétrica tem a direção da reta que une B a A. Ela é ortogonal à trajetória quando o vetor $\\overrightarrow{BA}$ é perpendicular à velocidade:\n\n$$\\overrightarrow{BA}=(3\\sqrt2\\,t+2\\sqrt2,\\ t^2+t-12)\\qquad\\vec v=(3\\sqrt2,\\ 2t+1)$$\n\n$$\\overrightarrow{BA}\\cdot\\vec v=18t+12+(t^2+t-12)(2t+1)=0$$\n\n$$2t^3+3t^2-5t=0\\ \\Rightarrow\\ t\\,(2t+5)(t-1)=0$$\n\nA única solução com $t>0$ é $t=1\\ \\mathrm{s}$, valor da alternativa A."
  },
  {
   "id": "ime17-f19",
@@ -85,7 +88,8 @@
    "340,0",
    "345,0"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Condição de máximo.** Os sons refletidos em degraus vizinhos percorrem caminhos que diferem de $2\\ \\mathrm{m}$ (ida e volta em $1\\ \\mathrm{m}$). O reforço ocorre quando essa diferença é um número inteiro de comprimentos de onda. A menor frequência corresponde a $\\lambda=2\\ \\mathrm{m}$, no referencial do solo:\n\n$$f=\\frac{340}{2}=170\\ \\mathrm{Hz}$$\n\n**Efeito Doppler.** O patinador se aproxima da onda refletida com $18\\ \\mathrm{km/h}=5\\ \\mathrm{m/s}$:\n\n$$f'=170\\cdot\\frac{340+5}{340}=172{,}5\\ \\mathrm{Hz}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime17-f20",
@@ -108,7 +112,8 @@
    "$Mg-\\dfrac{MgH-k(HL-Lx-Hx)}{x}+k\\dfrac{H^2+x^2+L^2}{2x}$",
    "$Mg+\\dfrac{MgH-k(HL+Lx-Hx)}{x}-k\\dfrac{H^2+x^2+L^2}{2x}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O corpo parte do repouso e termina em repouso, então o trabalho total é nulo. Ele desce $H+x$, e a corda fica esticada de $H+x-L$:\n\n$$Mg(H+x)-\\frac{k(H+x-L)^2}{2}-Fx=0$$\n\n$$F=Mg+\\frac{MgH}{x}-\\frac{k(H+x-L)^2}{2x}$$\n\n**Desenvolvendo o quadrado:**\n\n$$(H+x-L)^2=H^2+x^2+L^2-2(HL+Lx-Hx)$$\n\n$$F=Mg+\\frac{MgH+k(HL+Lx-Hx)}{x}-k\\,\\frac{H^2+x^2+L^2}{2x}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime17-f21",
@@ -129,7 +134,8 @@
    "400 e 4,5",
    "600 e 3,5"
   ],
-  "g": 1
+  "g": 1,
+  "res": "As barras AC e BD são rotuladas e sem peso, então transmitem apenas forças axiais, verticais.\n\n**Momentos em relação a C.** O peso $P$ da barra CE atua no meio dela, a $2{,}25\\ \\mathrm{m}$:\n\n$$8{,}1\\cdot1{,}5=P\\cdot2{,}25+1{,}8\\cdot4{,}5\\ \\Rightarrow\\ P=\\frac{12{,}15-8{,}1}{2{,}25}=1{,}8\\ \\mathrm{kN}$$\n\n**Densidade linear:**\n\n$$\\mu=\\frac{1800}{10\\cdot4{,}5}=40\\ \\mathrm{kg/m}$$\n\n**Forças verticais em CE:**\n\n$$F_{AC}=8{,}1-1{,}8-1{,}8=4{,}5\\ \\mathrm{kN}$$\n\nA barra AC puxa C para baixo e, portanto, também está tracionada. **Alternativa B.**"
  },
  {
   "id": "ime17-f22",
@@ -152,7 +158,8 @@
    "$2\\dfrac{A_1}{A_2}mg\\cos^2(\\theta)$",
    "$\\dfrac{A_1}{A_2}mg\\,\\mathrm{sen}(2\\theta)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tração no cabo**, pelo equilíbrio do bloco no plano sem atrito:\n\n$$T=mg\\,\\mathrm{sen}\\,\\theta$$\n\n**Força na roldana.** Não há flexão na haste, então a resultante das duas trações é vertical. Os dois ramos do cabo formam o mesmo ângulo $\\theta$ com a horizontal, e a força para baixo é\n\n$$N=2T\\,\\mathrm{sen}\\,\\theta=2mg\\,\\mathrm{sen}^2\\theta$$\n\n**Prensa hidráulica**, com os pistões à mesma altura:\n\n$$\\frac{F}{A_1}=\\frac{N}{A_2}\\ \\Rightarrow\\ F=2\\,\\frac{A_1}{A_2}\\,mg\\,\\mathrm{sen}^2(\\theta)$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime17-f23",
@@ -173,7 +180,8 @@
    "22,22 % da condutividade térmica do material da parede.",
    "33,33 % da condutividade térmica do material da parede."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Para a mesma diferença de temperatura, a taxa é inversamente proporcional à resistência térmica. Por unidade de área:\n\n$$\\frac{e/k}{e/k+0{,}15e/k'}=0{,}4\\ \\Rightarrow\\ \\frac ek+\\frac{0{,}15e}{k'}=2{,}5\\,\\frac ek$$\n\n$$\\frac{0{,}15}{k'}=\\frac{1{,}5}{k}\\ \\Rightarrow\\ k'=0{,}10\\,k$$\n\nA condutividade do refratário é 10% da do material da parede. **Alternativa A.**"
  },
  {
   "id": "ime17-f24",
@@ -195,7 +203,8 @@
    "$\\left|\\dfrac{k_1-k_2}{k_2}\\right|$",
    "$\\left|\\dfrac{k_1-k_2}{k_1+k_2}\\right|$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Em $x=0$, a corda é contínua e não pode ter quina, pois a força transversal resultante em um elemento sem massa seria infinita. Isso impõe duas condições, válidas para todo $t$.\n\n**Continuidade do deslocamento:**\n\n$$A\\,\\mathrm{sen}(\\omega t)+B\\,\\mathrm{sen}(\\omega t)=C\\,\\mathrm{sen}(\\omega t)\\ \\Rightarrow\\ A+B=C$$\n\n**Continuidade da inclinação** (derivada em $x$):\n\n$$-k_1A\\cos(\\omega t)+k_1B\\cos(\\omega t)=-k_2C\\cos(\\omega t)\\ \\Rightarrow\\ k_1(A-B)=k_2C$$\n\nSubstituindo $C$:\n\n$$k_1(A-B)=k_2(A+B)\\ \\Rightarrow\\ \\left|\\frac BA\\right|=\\left|\\frac{k_1-k_2}{k_1+k_2}\\right|$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime17-f25",
@@ -217,7 +226,8 @@
    "$\\mathrm{acos}(0{,}4)-\\mathrm{asen}\\left(\\sqrt{3}/3\\right)$",
    "$\\mathrm{asen}(0{,}4)-\\mathrm{acos}\\left(\\sqrt{3}/3\\right)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Potência necessária.** Com $10\\ \\mathrm{V}$ constantes, o resistor consome $\\dfrac{10^2}{2{,}5}=40\\ \\mathrm{W}$. A potência da placa é proporcional ao cosseno do ângulo $\\phi$ entre a radiação e a normal à placa:\n\n$$100\\cos\\phi=40\\ \\Rightarrow\\ \\phi_{max}=\\mathrm{acos}(0{,}4)$$\n\n**Ângulo inicial.** A placa hexagonal é perpendicular a uma diagonal do cubo, então sua normal é $\\dfrac{(1,1,1)}{\\sqrt3}$, com o terceiro eixo na direção da aresta $\\overline{AB}$. O eixo de rotação é uma diagonal da face inferior. A radiação é perpendicular a ele e a $\\overline{AB}$, ou seja, tem a direção da outra diagonal dessa face, $\\dfrac{(1,1,0)}{\\sqrt2}$.\n\n$$\\cos\\phi_0=\\frac{2}{\\sqrt6}\\ \\Rightarrow\\ \\mathrm{sen}\\,\\phi_0=\\frac{\\sqrt3}{3}\\ \\Rightarrow\\ \\phi_0=\\mathrm{asen}\\left(\\frac{\\sqrt3}{3}\\right)$$\n\n**Rotação.** A normal e a radiação estão no plano perpendicular ao eixo, então a inclinação $\\theta$ se soma ao ângulo inicial:\n\n$$\\phi_0+\\theta=\\mathrm{acos}(0{,}4)\\ \\Rightarrow\\ \\theta=\\mathrm{acos}(0{,}4)-\\mathrm{asen}\\left(\\frac{\\sqrt3}{3}\\right)$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime17-f26",
@@ -240,7 +250,8 @@
    "$\\dfrac{4}{3}$",
    "$\\dfrac{3}{2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "As duas baterias impõem $V_A-V_C=V_B-V_C=U$. Todos os nós A estão ligados entre si, assim como os B e os C. Os $N$ módulos estão em paralelo, e cada um dissipa a mesma potência.\n\n**Em um módulo:**\n\n- o resistor entre A e B não conduz, pois $V_A=V_B$;\n- os dois resistores ligados a A e B ficam em paralelo ($R/2$), em série com o resistor ligado a C ($R$).\n\n$$R_m=\\frac R2+R=\\frac{3R}{2}\\qquad P_m=\\frac{2U^2}{3R}$$\n\n**Condição.** A potência total de $N$ watts corresponde a $1\\ \\mathrm{W}$ por módulo:\n\n$$\\frac{2U^2}{3R}=1\\ \\Rightarrow\\ \\frac{U^2}{R}=\\frac32$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime17-f27",
@@ -262,7 +273,8 @@
    "$\\dfrac{d_2mv}{2QBd_1}$",
    "$\\dfrac{d_1d_2QB}{2mv}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Na região magnetizada, a partícula descreve um arco de raio $R=\\dfrac{mv}{QB}$. Como o campo é fraco, o desvio é pequeno e o arco tem comprimento aproximadamente igual a $d_1$. O ângulo de desvio é\n\n$$\\theta\\approx\\frac{d_1}{R}=\\frac{d_1QB}{mv}$$\n\nDepois, a partícula segue em linha reta por $d_2$. O deslocamento vertical dentro da região magnetizada é desprezível, pois $d_2\\gg d_1$:\n\n$$a\\approx d_2\\,\\mathrm{tg}\\,\\theta\\approx d_2\\theta=\\frac{d_1d_2QB}{mv}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime17-f28",
@@ -284,7 +296,8 @@
    "$\\dfrac{\\pi r_0}{3\\tan\\left(\\mathrm{sen}^{-1}(n)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]^2$",
    "$\\dfrac{\\pi r_0^2}{3\\tan\\left(\\mathrm{sen}^{-1}(n)\\right)}\\left[\\dfrac{1}{2}at^2+r_0\\right]$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Raio da mancha no instante $t$:** $r=r_0+\\dfrac12at^2$.\n\n**Região sem luz.** A luz difusa entra na água por fora da mancha com ângulos de refração de até, no máximo, o ângulo limite $L$, com $\\mathrm{sen}\\,L=\\dfrac1n$. Os raios que entram pela borda, inclinados de $L$ em relação à vertical, delimitam um cone escuro de base $\\pi r^2$ e altura\n\n$$h=\\frac{r}{\\tan L}$$\n\n**Volume do cone:**\n\n$$V=\\frac{\\pi r^2h}{3}=\\frac{\\pi}{3\\tan\\left(\\mathrm{sen}^{-1}\\left(\\frac1n\\right)\\right)}\\left[\\frac12at^2+r_0\\right]^3$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime17-f29",
@@ -307,7 +320,8 @@
    "2500",
    "500"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade de saída**, pelo alcance a $45^\\circ$:\n\n$$1000=\\frac{v^2\\,\\mathrm{sen}\\,90^\\circ}{g}\\ \\Rightarrow\\ v=100\\ \\mathrm{m/s}$$\n\n**Tempo no tubo.** O movimento é uniformemente variado a partir do repouso, com velocidade média $v/2$:\n\n$$t=\\frac{2}{50}=0{,}04\\ \\mathrm{s}$$\n\n**Aceleração angular**, com giro de $1\\ \\mathrm{rad}$ nesse tempo:\n\n$$1=\\frac{\\alpha t^2}{2}\\ \\Rightarrow\\ \\alpha=\\frac{2}{(0{,}04)^2}=1250\\ \\mathrm{rad/s^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime17-f30",
@@ -329,7 +343,8 @@
    "absorvedora em $[0,\\pi/4]$ e refletora em $(\\pi/4,\\pi/2]$.",
    "absorvedora em $[0,\\pi/2]$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Por simetria, só importa a variação da quantidade de movimento na direção do feixe. Comparamos o que um projétil de quantidade de movimento $p$ transmite à esfera em cada tipo de superfície, no ponto de ângulo $\\alpha$.\n\n- **Absorvedora:** o projétil para, e a esfera recebe $p$.\n- **Refletora:** o projétil é desviado de $180^\\circ-2\\alpha$. A componente final na direção do feixe é $-p\\cos2\\alpha$, e a esfera recebe $p(1+\\cos2\\alpha)$.\n\nA superfície refletora transmite mais quando\n\n$$1+\\cos2\\alpha>1\\ \\Rightarrow\\ \\cos2\\alpha>0\\ \\Rightarrow\\ \\alpha<\\frac\\pi4$$\n\nA força é máxima com superfície refletora em $[0,\\pi/4]$ e absorvedora em $(\\pi/4,\\pi/2]$. **Alternativa B.**"
  },
  {
   "id": "ime17-d01",

@@ -18,7 +18,8 @@
    "700",
    "800"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No regime permanente, o fluxo de calor é o mesmo nos dois materiais. Eles têm a mesma área e a mesma espessura:\n\n$$K_A(T_2-T_1)=K_B(T_3-T_2)$$\n\n$$1\\,(T_2-300)=0{,}2\\,(1500-T_2)\\ \\Rightarrow\\ 1{,}2\\,T_2=600\\ \\Rightarrow\\ T_2=500\\ \\mathrm{K}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime10-f17",
@@ -39,7 +40,8 @@
    "$\\dfrac{nf}{|p-nf|}$",
    "$\\dfrac{f}{|np-f|}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Resolução compatível com o gabarito.** Usamos a relação da ampliação em função da distância focal do lado do objeto, com $f$ para essa distância:\n\n$$|A|=\\frac{f}{|p-f|}$$\n\nEla sai da semelhança de triângulos com o raio que passa pelo foco objeto e emerge paralelo ao eixo. A altura em que esse raio cruza a lente é a altura da imagem, e o resultado não depende do meio que está do outro lado.\n\n**Observação:** na figura, $f$ está marcada dentro do material de índice $n$, ou seja, do lado da imagem. Com essa leitura, a equação da lente é $\\dfrac1p+\\dfrac{n}{p'}=\\dfrac nf$, e a ampliação é $\\dfrac{p'}{np}=\\dfrac{f}{|np-f|}$, que é a expressão da alternativa E. O gabarito oficial é A.\n\n**Alternativa A.**"
  },
  {
   "id": "ime10-f18",
@@ -61,7 +63,8 @@
    "$100\\ \\mathrm N\\ (\\uparrow)$, $80\\ \\mathrm N\\ (\\leftarrow)$",
    "$100\\ \\mathrm N\\ (\\downarrow)$, $80\\ \\mathrm N\\ (\\leftarrow)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Fazemos o equilíbrio do nó C.\n\n- **Barra AC, comprimida com $36\\ \\mathrm{N}$:** empurra C para longe de A, com $36\\ \\mathrm{N}$ para a direita.\n- **Barra BC, tracionada com $160\\ \\mathrm{N}$:** puxa C na direção de B, com $160\\cos30^\\circ=80\\cdot1{,}7=136\\ \\mathrm{N}$ para a esquerda e $160\\,\\mathrm{sen}\\,30^\\circ=80\\ \\mathrm{N}$ para cima.\n\nA força $\\vec F$ precisa anular essa soma:\n\n- horizontal: $136-36=100\\ \\mathrm{N}$, para a direita;\n- vertical: $80\\ \\mathrm{N}$, para baixo.\n\n**Alternativa A.**"
  },
  {
   "id": "ime10-f19",
@@ -84,7 +87,8 @@
    "$0{,}30$",
    "$0{,}35$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A energia cinética inicial se divide entre o trabalho do atrito nos $70\\ \\mathrm{cm}$ e a energia da mola:\n\n$$\\frac{mv^2}{2}=\\mu mgd+\\frac{kx^2}{2}$$\n\n$$\\frac{4\\cdot2^2}{2}=\\mu\\cdot40\\cdot0{,}70+\\frac{200\\cdot(0{,}10)^2}{2}$$\n\n$$8=28\\mu+1\\ \\Rightarrow\\ \\mu=0{,}25$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime10-f20",
@@ -105,7 +109,8 @@
    "positiva e de valor $2B/3$.",
    "negativa e de valor $2B/3$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Sinal da carga.** Na região da direita, com campo entrando no papel, uma carga positiva que se move para baixo sofreria força para a direita. A partícula é desviada para a esquerda, na direção da saída, então a carga é **negativa**.\n\n**Primeira região.** O centro da trajetória está à distância $R$ à esquerda da entrada, exatamente sobre a fronteira. Após um quarto de volta, a partícula cruza a fronteira movendo-se horizontalmente para a esquerda.\n\n**Segunda região.** O campo se inverte, e a partícula passa a curvar para baixo, com raio $R'$ e centro também sobre a fronteira. Ela sai para baixo e para a direita, a $30^\\circ$ da horizontal. A velocidade girou $150^\\circ$:\n\n$$L=R'\\,\\mathrm{sen}\\,150^\\circ=\\frac{R'}{2}\\ \\Rightarrow\\ R'=2L=6R$$\n\n**Campo.** Como $R=\\dfrac{mv}{|q|B}$, o raio seis vezes maior corresponde a um campo\n\n$$B'=\\frac B6$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime10-f21",
@@ -126,7 +131,8 @@
    "$R\\left(1+\\sqrt5\\right)/2$",
    "$R\\left(1+\\sqrt6\\right)/2$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Seja $x$ a resistência equivalente. A malha é infinita, então a parte que vem depois do primeiro nó, ligada em paralelo com o resistor inferior, também tem resistência $x$:\n\n$$x=R+\\frac{Rx}{R+x}$$\n\n$$x^2-Rx-R^2=0\\ \\Rightarrow\\ x=\\frac{R(1+\\sqrt5)}{2}$$\n\nA raiz negativa foi descartada. **Alternativa D.**"
  },
  {
   "id": "ime10-f22",
@@ -148,7 +154,8 @@
    "duas vezes o valor na superfície da Terra.",
    "igual ao valor na superfície da Terra."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A aceleração da gravidade cai com o quadrado da distância ao centro da Terra:\n\n$$\\frac{g'}{g}=\\left(\\frac{R}{1{,}05R}\\right)^2=\\frac{1}{1{,}1025}\\approx0{,}91$$\n\nA gravidade na estação vale cerca de 90% da gravidade na superfície. A sensação de imponderabilidade ocorre porque a estação e os ocupantes estão em queda livre em torno da Terra, e não por falta de gravidade. **Alternativa C.**"
  },
  {
   "id": "ime10-f23",
@@ -169,7 +176,8 @@
    "$M\\,L^{-2}t^{-3}$",
    "$M^2L^{-2}t^{-2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Dimensões dos fatores:**\n\n- massa específica: $ML^{-3}$;\n- calor específico vezes diferença de temperatura (energia por massa): $L^2t^{-2}$;\n- área dividida por volume: $L^{-1}$;\n- velocidade: $Lt^{-1}$.\n\n**Produto:**\n\n$$ML^{-3}\\cdot L^2t^{-2}\\cdot L^{-1}\\cdot Lt^{-1}=ML^{-1}t^{-3}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime10-f24",
@@ -191,7 +199,8 @@
    "$gh/\\left[2\\sqrt2\\right]$",
    "$0$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Situação I.** A mola superior está alongada em $\\dfrac{2h}{3}-\\dfrac h2=\\dfrac h6$, e a inferior está comprimida em $\\dfrac h2-\\dfrac h3=\\dfrac h6$. As duas forças apontam para cima:\n\n$$2k\\cdot\\frac h6=Mg\\ \\Rightarrow\\ k=\\frac{3Mg}{h}$$\n\n**Situação II.** A massa parte do repouso em $\\dfrac h3$ e chega ao solo, onde a mola superior tem comprimento $h$ e alongamento $\\dfrac h2$. Pela conservação da energia:\n\n$$Mg\\frac h3=\\frac{Mv^2}{2}+\\frac k2\\left(\\frac{h^2}{4}-\\frac{h^2}{36}\\right)=\\frac{Mv^2}{2}+\\frac{3Mg}{2h}\\cdot\\frac{2h^2}{9}$$\n\n$$Mg\\frac h3=\\frac{Mv^2}{2}+Mg\\frac h3\\ \\Rightarrow\\ v=0$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime10-f25",
@@ -214,7 +223,8 @@
    "$0{,}9$",
    "$1{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tensão da bateria**, com a chave em A:\n\n$$\\frac{16\\cdot10^{-6}E^2}{2}=0{,}08\\ \\Rightarrow\\ E=100\\ \\mathrm{V}$$\n\n**Chave em B.** $R_2$ e $R_3$ em paralelo dão $2\\ \\Omega$, em série com $R_1=8\\ \\Omega$:\n\n$$i=\\frac{100}{10}=10\\ \\mathrm{A}\\qquad Q=R_1i^2t=8\\cdot100\\cdot5=4000\\ \\mathrm{J}\\approx952\\ \\mathrm{cal}$$\n\n**Calor específico**, com $\\Delta\\theta=6\\ {}^\\circ\\mathrm{C}$:\n\n$$c=\\frac{952}{200\\cdot6}\\approx0{,}8\\ \\mathrm{cal\\cdot g^{-1}\\cdot{}^\\circ C^{-1}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime10-f26",
@@ -236,7 +246,8 @@
    "$10{,}0$",
    "$100{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia mecânica do disparo:**\n\n$$W=0{,}05\\cdot100000=5000\\ \\mathrm{J}$$\n\n**Quantidade de movimento.** O sistema parte do repouso, sem atrito: $100V=1\\cdot v$, logo $v=100V$.\n\n**Energia:**\n\n$$\\frac{1\\cdot(100V)^2}{2}+\\frac{100V^2}{2}=5000\\ \\Rightarrow\\ 5050V^2=5000\\ \\Rightarrow\\ V\\approx1{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime10-f27",
@@ -257,7 +268,8 @@
    "$S_1$ e $S_3$ têm períodos de revolução idênticos, menores do que o de $S_2$.",
    "$S_2$ e $S_3$ têm períodos de revolução idênticos, maiores do que o de $S_1$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pela terceira lei de Kepler, o período depende apenas do semieixo maior: $T^2\\propto a^3$. Para a órbita circular, o semieixo maior é o raio.\n\n- $S_1$ e $S_3$: $a_1=r$, logo $T_1=T_3$.\n- $S_2$: $a_2>b_2=r$, logo $T_2>T_3$.\n\n$S_1$ e $S_3$ têm períodos iguais, menores que o de $S_2$. **Alternativa D.**"
  },
  {
   "id": "ime10-f28",
@@ -279,7 +291,8 @@
    "II e III, apenas",
    "I, II e III"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A trajetória é uma elipse de semieixos $a$ (em $x$) e $b$ (em $y$), com $a>b$.\n\n**I, verdadeira.** Em $(a,0)$ e em $(0,b)$ a velocidade é perpendicular à reta que liga a partícula à origem. Não há componente de aproximação ou afastamento, e o som percebido tem a frequência da fonte nos dois casos.\n\n**II, verdadeira.** O raio de curvatura da elipse é máximo nos extremos do eixo menor, onde vale $\\dfrac{a^2}{b}$. Esses pontos são $(0,b)$ e $(0,-b)$.\n\n**III, verdadeira.** O quadrado da velocidade é\n\n$$v^2=w^2\\left[a^2\\,\\mathrm{sen}^2(wt)+b^2\\cos^2(wt)\\right]$$\n\nComo $a>b$, o máximo ocorre com $\\cos(wt)=0$, ou seja, $x=0$, na passagem pelo eixo $Y$. **Alternativa E.**"
  },
  {
   "id": "ime10-f29",
@@ -301,7 +314,8 @@
    "$8\\times10^{-4}$",
    "$8\\times10^{-6}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Constante da mola.** O peso de $2\\ \\mathrm{N}$ a comprime de $50\\ \\mathrm{cm}$ para $25\\ \\mathrm{cm}$:\n\n$$k=\\frac{2}{0{,}25}=8\\ \\mathrm{N/m}$$\n\n**Equilíbrio a $5\\ \\mathrm{cm}$ do fundo.** A compressão é $45\\ \\mathrm{cm}$, e a força da mola é $8\\cdot0{,}45=3{,}6\\ \\mathrm{N}$. A força elétrica completa o peso, para baixo:\n\n$$F_e=3{,}6-2=1{,}6\\ \\mathrm{N}$$\n\n**Carga na extremidade superior**, a $45\\ \\mathrm{cm}$ do corpo e de mesmo sinal (repulsão):\n\n$$1{,}6=\\frac{9\\cdot10^9\\cdot9\\cdot10^{-6}\\cdot Q}{(0{,}45)^2}\\ \\Rightarrow\\ Q=4\\cdot10^{-6}\\ \\mathrm{C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime10-f30",
@@ -322,7 +336,8 @@
    "$1{,}73$",
    "$1{,}33$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O raio entra a $20\\ \\mathrm{cm}$ da parede, reflete no fundo e chega à parede no nível do líquido. Pela simetria da reflexão, ele atinge o fundo na metade do caminho, a $10\\ \\mathrm{cm}$ do ponto de entrada.\n\n**Ângulo de refração**, com profundidade $\\sqrt{143}\\ \\mathrm{cm}$:\n\n$$\\mathrm{sen}\\,r=\\frac{10}{\\sqrt{10^2+143}}=\\frac{10}{\\sqrt{243}}=\\frac{10}{9\\sqrt3}$$\n\n**Lei de Snell:**\n\n$$n=\\frac{\\mathrm{sen}\\,60^\\circ}{\\mathrm{sen}\\,r}=\\frac{\\sqrt3}{2}\\cdot\\frac{9\\sqrt3}{10}=1{,}35$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime10-d01",

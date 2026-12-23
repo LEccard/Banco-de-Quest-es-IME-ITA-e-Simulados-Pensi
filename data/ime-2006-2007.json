@@ -19,7 +19,8 @@
    "$8{,}2$",
    "$12{,}3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Chave na posição 1.** Os dois resistores de $8\\ \\Omega$ equivalem a $4\\ \\Omega$, em paralelo com $R$. Só a fonte de $12\\ \\mathrm{V}$ alimenta o circuito:\n\n$$P_1=\\frac{12^2}{2+\\dfrac{4R}{4+R}}=\\frac{72(4+R)}{4+3R}$$\n\n**Chave na posição 2.** São dois circuitos independentes:\n\n$$P_2=\\frac{12^2}{2+4}+\\frac{10^2}{4+R}=24+\\frac{100}{4+R}$$\n\n**Igualando** e multiplicando por $(4+3R)(4+R)$:\n\n$$72(4+R)^2=24(4+3R)(4+R)+100(4+3R)$$\n\n$$1152+576R+72R^2=784+684R+72R^2\\ \\Rightarrow\\ R=\\frac{368}{108}\\approx3{,}4\\ \\Omega$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime07-f17",
@@ -40,7 +41,8 @@
    "descendo com uma aceleração constante de $1\\ \\mathrm{m/s^2}$.",
    "parado."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A tração equilibra o peso e fornece a aceleração do corpo, tomada como positiva para cima:\n\n$$T-mg=ma\\ \\Rightarrow\\ T=m(g+a)$$\n\n- Com velocidade constante ou parado, $a=0$ e $T=mg$.\n- Descendo com aceleração de $1\\ \\mathrm{m/s^2}$, $T=m(g-1)$.\n- Subindo com aceleração de $1\\ \\mathrm{m/s^2}$, $T=m(g+1)$, o maior valor.\n\n**Alternativa C.**"
  },
  {
   "id": "ime07-f18",
@@ -61,7 +63,8 @@
    "momento linear.",
    "momento angular."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Em qualquer colisão de um sistema isolado conservam-se o momento linear, o momento angular e a energia total.\n\nA energia cinética só se conserva nas colisões elásticas. Nas inelásticas, parte dela se transforma em outras formas, como calor e deformação. **Alternativa A.**"
  },
  {
   "id": "ime07-f19",
@@ -83,7 +86,8 @@
    "(I) aumenta; (II) diminui; (III) aumenta",
    "(I) diminui; (II) diminui; (III) diminui"
   ],
-  "g": 2
+  "g": 2,
+  "res": "- **Velocidade:** a água é mais refringente que o ar, então $v=\\dfrac cn$ diminui.\n- **Frequência:** é determinada pela fonte e permanece constante.\n- **Comprimento de onda:** $\\lambda=\\dfrac vf$ diminui na mesma proporção da velocidade.\n\n**Alternativa C.**"
  },
  {
   "id": "ime07-f20",
@@ -104,7 +108,8 @@
    "$v\\cos\\left(\\dfrac{2vt}{R}\\right)$",
    "$v\\cos\\left(\\dfrac{vt}{2R}\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A partícula entra em $(0,0)$ perpendicularmente à fronteira, na direção $x$, e sai em $(0,2R)$. Ela descreve uma semicircunferência de raio $R$, com velocidade de módulo $v$ e velocidade angular\n\n$$\\omega=\\frac vR$$\n\nNo instante $t$, a velocidade girou $\\omega t$ em relação à direção inicial:\n\n$$v_x=v\\cos\\left(\\frac{vt}{R}\\right)$$\n\n**Conferindo:** no meio do percurso ($\\omega t=\\frac\\pi2$), $v_x=0$. Na saída ($\\omega t=\\pi$), $v_x=-v$. **Alternativa C.**"
  },
  {
   "id": "ime07-f21",
@@ -125,7 +130,8 @@
    "$[L]^{-2}[M]^{-4}[T]^{4}$",
    "$[L]^{-3}[M]^{-1}[T]^{7}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Numerador** (força vezes velocidade):\n\n$$MLT^{-2}\\cdot LT^{-1}=ML^2T^{-3}$$\n\n**Denominador** (peso ao quadrado vezes aceleração ao cubo):\n\n$$(MLT^{-2})^2\\cdot(LT^{-2})^3=M^2L^2T^{-4}\\cdot L^3T^{-6}=M^2L^5T^{-10}$$\n\n**Quociente:**\n\n$$L^{-3}M^{-1}T^{7}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime07-f22",
@@ -149,7 +155,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Pelo princípio fundamental da hidrostática (lei de Stevin), pontos de um mesmo líquido em equilíbrio que estão no mesmo nível têm a mesma pressão:\n\n$$p=p_0+\\rho gh$$\n\nO segmento X-Y é horizontal e fica todo na água. A presença do navio acima e da pedra abaixo não altera a pressão, que é constante ao longo do segmento. É o gráfico (E). **Alternativa E.**"
  },
  {
   "id": "ime07-f23",
@@ -171,7 +178,8 @@
    "$11{,}20$",
    "$12{,}50$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A energia da mola se converte em energia cinética do projétil, com $k=1\\ \\mathrm{N/cm}=100\\ \\mathrm{N/m}$:\n\n$$\\frac{kx^2}{2}=\\frac{mv^2}{2}\\ \\Rightarrow\\ x=v\\sqrt{\\frac mk}=50\\sqrt{\\frac{0{,}5\\cdot10^{-3}}{100}}\\approx0{,}112\\ \\mathrm{m}$$\n\n$$x\\approx11{,}2\\ \\mathrm{cm}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime07-f24",
@@ -192,7 +200,8 @@
    "4",
    "5"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O som é mais agudo quando é máxima a componente da velocidade da fonte na direção do observador, no sentido de aproximação.\n\n- **Ponto 1:** a fonte se move exatamente na direção de P, e toda a velocidade é de aproximação.\n- **Ponto 2:** a fonte já passou do ponto do trecho vertical mais próximo de P e está se afastando.\n- **Ponto 3:** a velocidade é perpendicular à reta que une a fonte a P, e a frequência é a emitida.\n- **Ponto 4:** a fonte se aproxima, mas só com uma componente da velocidade.\n- **Ponto 5:** a fonte se afasta na direção da reta que passa por P.\n\n**Alternativa A.**"
  },
  {
   "id": "ime07-f25",
@@ -213,7 +222,8 @@
    "200 e 179.",
    "146 e 200."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Ângulos com a vertical:**\n\n$$\\mathrm{tg}\\,\\theta_1=\\frac{1{,}732}{1}\\ \\Rightarrow\\ \\theta_1=60^\\circ\\qquad\\mathrm{tg}\\,\\theta_2=1\\ \\Rightarrow\\ \\theta_2=45^\\circ$$\n\n**Equilíbrio horizontal:** $T_1\\,\\mathrm{sen}\\,60^\\circ=T_2\\,\\mathrm{sen}\\,45^\\circ$.\n\n**Equilíbrio vertical:** $T_1\\cos60^\\circ+T_2\\cos45^\\circ=200$.\n\nComo $\\mathrm{sen}\\,45^\\circ=\\cos45^\\circ$, podemos substituir o segundo termo:\n\n$$T_1(0{,}5+0{,}866)=200\\ \\Rightarrow\\ T_1\\approx146\\ \\mathrm{N}$$\n\n$$T_2=\\frac{146{,}4\\cdot0{,}866}{0{,}707}\\approx179\\ \\mathrm{N}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime07-f26",
@@ -235,7 +245,8 @@
    "côncavo e divergente.",
    "não existe combinação que torne as imagens coincidentes."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Para um objeto real, uma imagem direita é também virtual.\n\n**Espelho.** A imagem virtual fica atrás dele, do lado oposto à vela.\n\n**Lente.** A imagem virtual fica do mesmo lado da vela. Para coincidir com a do espelho, ela precisa estar atrás do espelho, ou seja, mais distante da lente que a vela. Na lente divergente, a imagem virtual fica mais próxima que o objeto. Na **convergente**, com o objeto entre o foco e a lente, ela fica mais distante. Essa imagem é ampliada.\n\n**Tamanho.** A imagem do espelho também precisa ser ampliada. O espelho convexo só forma imagem virtual reduzida, então ele deve ser **côncavo**. **Alternativa C.**"
  },
  {
   "id": "ime07-f27",
@@ -257,7 +268,8 @@
    "motor térmico no qual a Primeira Lei é violada, mas a Segunda Lei é atendida.",
    "motor térmico no qual a Primeira Lei é atendida, mas a Segunda Lei é violada."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A máquina recebe calor da fonte quente e produz trabalho, logo é um motor térmico.\n\n**Primeira Lei:** $300=150+150$. A energia se conserva, e a lei é atendida.\n\n**Segunda Lei:** o rendimento não pode superar o de Carnot.\n\n$$\\eta=\\frac{150}{300}=50\\%\\qquad\\eta_{Carnot}=1-\\frac{300}{400}=25\\%$$\n\nO rendimento proposto é maior que o máximo possível, e a Segunda Lei é violada. **Alternativa E.**"
  },
  {
   "id": "ime07-f28",
@@ -279,7 +291,8 @@
    "$\\dfrac16$",
    "$\\dfrac18$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O astronauta salta com a mesma velocidade inicial nos dois planetas:\n\n$$h=\\frac{v^2}{2g}\\ \\Rightarrow\\ \\frac{g_2}{g_1}=\\frac{h_1}{h_2}=\\frac16$$\n\n**Gravidade na superfície** de um planeta homogêneo:\n\n$$g=\\frac{GM}{R^2}=\\frac43\\pi G\\mu R$$\n\n$$\\frac{g_2}{g_1}=\\frac{\\mu_2R_2}{\\mu_1R_1}=\\frac23\\cdot\\frac{R_2}{R_1}=\\frac16\\ \\Rightarrow\\ \\frac{R_2}{R_1}=\\frac14$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime07-f29",
@@ -302,7 +315,8 @@
    "(I) diminui; (II) aumenta; (III) aumenta",
    "(I) diminui; (II) diminui; (III) diminui"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Com um líquido mais denso, o cubo desloca menos volume para equilibrar o peso, sobe, e a distância $d$ entre as placas diminui. A carga $Q$ não muda, pois o capacitor está isolado.\n\n- **Capacitância:** $C=\\dfrac{\\varepsilon A}{d}$ aumenta.\n- **Tensão:** $V=\\dfrac QC$ diminui.\n- **Energia:** $E=\\dfrac{Q^2}{2C}$ diminui.\n\n**Alternativa C.**"
  },
  {
   "id": "ime07-f30",
@@ -324,7 +338,8 @@
    "o módulo da força que age sobre o corpo é nulo, o vetor quantidade de movimento muda com o tempo, o trabalho realizado é nulo e a energia cinética é constante.",
    "o módulo da força que age sobre o corpo é diferente de zero, o vetor quantidade de movimento muda com o tempo, o trabalho realizado é diferente de zero e a energia cinética é diferente de zero."
   ],
-  "g": 1
+  "g": 1,
+  "res": "No movimento circular uniforme:\n\n- existe força resultante centrípeta, de módulo $\\dfrac{mv^2}{R}$, diferente de zero;\n- a velocidade muda de direção, então o vetor quantidade de movimento muda com o tempo;\n- a força é sempre perpendicular à velocidade, e o trabalho é nulo;\n- o módulo da velocidade é constante, e a energia cinética também.\n\n**Alternativa B.**"
  },
  {
   "id": "ime07-d01",

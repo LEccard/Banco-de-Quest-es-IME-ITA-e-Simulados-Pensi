@@ -18,7 +18,8 @@
    "$\\dfrac{L}{\\pi}\\sqrt{\\dfrac{\\mu}{F}}$",
    "$\\dfrac{L}{2\\pi}\\sqrt{\\dfrac{\\mu}{F}}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A velocidade de um pulso em uma corda tracionada é\n\n$$v=\\sqrt{\\frac F\\mu}$$\n\nO tempo para percorrer o comprimento $L$ é\n\n$$t=\\frac Lv=L\\sqrt{\\frac\\mu F}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita15-f02",
@@ -40,7 +41,8 @@
    "$\\dfrac{mv_0^2}{2(qE+mg)}$.",
    "$\\sqrt{\\dfrac{3mEqv_0}{8g}}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O peso e a força elétrica apontam para baixo e são constantes. A desaceleração na subida é\n\n$$a=\\frac{qE+mg}{m}$$\n\n**Altura máxima**, pela equação de Torricelli:\n\n$$0=v_0^2-2ah\\ \\Rightarrow\\ h=\\frac{mv_0^2}{2(qE+mg)}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita15-f03",
@@ -62,7 +64,8 @@
    "$\\theta_{II}>\\theta_I$ e $\\theta_{III}>\\theta_I$.",
    "$\\theta_I=\\theta_{III}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A massa se descola quando a normal se anula, ou seja, quando a componente radial do peso só consegue fornecer a força centrípeta:\n\n$$mg\\cos\\theta=\\frac{mv^2}{R}$$\n\ncom $v$ a velocidade em relação ao hemisfério.\n\n**I.** Sem atrito, $v^2=2gR(1-\\cos\\theta)$, o que leva a $\\cos\\theta_I=\\dfrac23$.\n\n**II.** O atrito dissipa energia, e a massa chega a cada ângulo com velocidade menor. Ela só se descola mais adiante: $\\theta_{II}>\\theta_I$.\n\n**III.** O hemisfério livre recua, e a velocidade da massa em relação a ele, em cada ângulo, é maior que no caso I. No instante do descolamento, a normal é nula e o hemisfério não tem aceleração, então a condição acima continua valendo em relação a ele. Ela é atingida antes: $\\theta_{III}<\\theta_I$. **Alternativa C.**"
  },
  {
   "id": "ita15-f04",
@@ -84,7 +87,8 @@
    "Sim. Não. Sim.",
    "Sim. Sim. Não."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**I. Sim.** Ao longo do tubo, um desvio aproxima a esfera de uma das cargas, que a repele de volta. Na transversal, o tubo impede o afastamento. O equilíbrio é estável.\n\n**II. Não.** Sem o tubo, qualquer desvio transversal cresce, pois as duas repulsões passam a ter componente para fora da reta que une as cargas.\n\n**III. Não.** Uma esfera negativa seria atraída pelas duas cargas. Ao se aproximar de uma delas, essa atração aumenta e a afasta ainda mais da posição de equilíbrio. **Alternativa C.**"
  },
  {
   "id": "ita15-f05",
@@ -106,7 +110,8 @@
    "todas são corretas.",
    "todas são erradas."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**I, incorreta.** O campo de uma carga em movimento depende também da posição dela ao longo da reta em cada instante, e não só da distância de $P$ à reta.\n\n**II, incorreta.** A força magnética sobre cargas em movimento é sempre perpendicular à velocidade, e o campo magnético não realiza trabalho sobre elas. A energia do movimento da limalha vem de outra origem, ligada às forças internas do material e à energia armazenada no campo.\n\n**III, correta.** O campo de um fio exerce sobre o outro uma força de atração quando as correntes têm o mesmo sentido. **Alternativa C.**"
  },
  {
   "id": "ita15-f06",
@@ -127,7 +132,8 @@
    "$(x_c,y_c)=(5{,}00;\\ 6{,}51)\\ \\mathrm{cm}$",
    "$(x_c,y_c)=(5{,}00;\\ 5{,}00)\\ \\mathrm{cm}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O furo está centrado na reta $y=5{,}00\\ \\mathrm{cm}$, que é eixo de simetria da chapa, logo $y_c=5{,}00\\ \\mathrm{cm}$.\n\n**Coordenada $x$.** A chapa inteira tem $100\\ \\mathrm{cm^2}$ e centro em $x=5{,}00\\ \\mathrm{cm}$. O furo tem área $\\pi\\cdot2{,}50^2\\approx19{,}6\\ \\mathrm{cm^2}$ e centro em $x=2{,}50\\ \\mathrm{cm}$:\n\n$$x_c=\\frac{100\\cdot5{,}00-19{,}6\\cdot2{,}50}{100-19{,}6}\\approx5{,}61\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita15-f07",
@@ -149,7 +155,8 @@
    "$3\\ \\mathrm{m/s}$.",
    "$3\\ \\mathrm{dam/s}$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Energia absorvida** por uma placa de massa $m$, para aquecer todo o gelo e fundir 10% dele. Usamos $c=0{,}5\\ \\mathrm{cal/(g\\cdot{}^\\circ C)}$ e $L=80\\ \\mathrm{cal/g}$:\n\n$$\\frac{0{,}01E}{m}=0{,}5\\cdot10+0{,}10\\cdot80=13\\ \\mathrm{cal/g}\\approx5{,}4\\cdot10^4\\ \\mathrm{J/kg}$$\n\n$$\\frac Em\\approx5{,}4\\cdot10^6\\ \\mathrm{J/kg}$$\n\n**Quantidade de movimento.** A luz absorvida transfere $\\dfrac Ec$ e a refletida, o dobro:\n\n$$mv=\\frac{0{,}01E+2\\cdot0{,}99E}{c}=\\frac{1{,}99E}{c}$$\n\n$$v=\\frac{1{,}99\\cdot5{,}4\\cdot10^6}{3\\cdot10^8}\\approx3{,}6\\cdot10^{-2}\\ \\mathrm{m/s}$$\n\nO resultado é da ordem de $3\\ \\mathrm{cm/s}$. **Alternativa B.**"
  },
  {
   "id": "ita15-f08",
@@ -171,7 +178,8 @@
    "$\\dfrac{Mg+F}{F}$.",
    "$\\dfrac{Mg+F}{2Mg}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Na iminência de tombar, a normal atua na borda da base. Igualamos os momentos em relação a esse ponto:\n\n$$F\\cdot h=Mg\\cdot R\\ \\Rightarrow\\ \\frac hR=\\frac{Mg}{F}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita15-f09",
@@ -192,7 +200,8 @@
    "$22{,}9\\ \\mu\\mathrm m$",
    "$32{,}0\\ \\mu\\mathrm m$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Interferência destrutiva na reflexão.** Uma das reflexões inverte a fase e a outra não. A condição para uma espessura $t$ é\n\n$$2nt=m\\lambda$$\n\n**Linhas escuras para as duas cores ao mesmo tempo:**\n\n$$m_1\\cdot480=m_2\\cdot600\\ \\Rightarrow\\ \\frac{m_1}{m_2}=\\frac54$$\n\nEntre duas linhas escuras consecutivas, $2n\\,\\Delta t=5\\cdot480=2400\\ \\mathrm{nm}$:\n\n$$\\Delta t=\\frac{2400}{2\\cdot1{,}50}=800\\ \\mathrm{nm}$$\n\n**Distância entre as linhas**, com $\\mathrm{tg}\\,3{,}00^\\circ\\approx0{,}05$:\n\n$$\\Delta x=\\frac{\\Delta t}{\\mathrm{tg}\\,\\alpha}\\approx\\frac{0{,}800}{0{,}05}=16{,}0\\ \\mu\\mathrm{m}$$\n\n**Observação:** com $\\mathrm{tg}\\,3{,}00^\\circ=0{,}0524$, o valor é $15{,}3\\ \\mu\\mathrm{m}$. A alternativa mais próxima continua sendo a C.\n\n**Alternativa C.**"
  },
  {
   "id": "ita15-f10",
@@ -214,7 +223,8 @@
    "$\\dfrac{2gh}{L}$.",
    "$\\dfrac{zg}{L}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "No trecho horizontal do tubo, a diferença de pressão entre as extremidades acelera o líquido:\n\n$$\\Delta p\\cdot S=(\\rho SL)a\\ \\Rightarrow\\ \\Delta p=\\rho La$$\n\nEssa diferença vem do desnível entre os braços:\n\n$$\\rho gz=\\rho La\\ \\Rightarrow\\ a=\\frac{zg}{L}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita15-f11",
@@ -236,7 +246,8 @@
    "$\\dfrac{10^{12}}{4\\pi}\\ \\mathrm{N/m^2}$.",
    "$\\dfrac{10^{12}}{8\\pi}\\ \\mathrm{N/m^2}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Alongamento do fio.** O ponteiro é 10 vezes maior que o raio da polia, então o deslocamento na borda da polia é um décimo da leitura:\n\n$$\\Delta L=\\frac{10\\ \\mathrm{mm}}{10}=1\\ \\mathrm{mm}\\ \\Rightarrow\\ \\frac{\\Delta L}{L}=10^{-3}$$\n\n**Tensão no fio**, com $F=10\\ \\mathrm{N}$ e raio de $0{,}1\\ \\mathrm{mm}$:\n\n$$\\frac FA=\\frac{10}{\\pi(10^{-4})^2}=\\frac{10^9}{\\pi}\\ \\mathrm{N/m^2}$$\n\n**Módulo de Young:**\n\n$$Y=\\frac{10^9/\\pi}{10^{-3}}=\\frac{10^{12}}{\\pi}\\ \\mathrm{N/m^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita15-f12",
@@ -257,7 +268,8 @@
    "Num toro, há pontos em que o campo gravitacional é não nulo e normal à sua superfície.",
    "Num tetraedro regular, a linha de ação do campo gravitacional em qualquer vértice é normal à face oposta ao mesmo."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**B é a incorreta.** A chapa tem eixos de simetria contidos no próprio plano, como as diagonais e as mediatrizes dos lados. Nos pontos desses eixos fora do centro, o campo gravitacional está no plano da chapa, e não na direção normal a ela. Só no eixo perpendicular que passa pelo centro o campo é normal à chapa.\n\n**As demais são corretas:**\n\n- **A e E:** nos vértices do cubo e do tetraedro regular, a simetria obriga o campo a seguir a diagonal principal e a altura relativa à face oposta.\n- **C:** no eixo de simetria do hemisfério, a linha de ação passa pelo centro da base. Em outros pontos, em geral, não.\n- **D:** por simetria, isso ocorre, por exemplo, nos pontos do toro situados em seu plano equatorial.\n\n**Alternativa B.**"
  },
  {
   "id": "ita15-f13",
@@ -279,7 +291,8 @@
    "$0{,}7\\ \\mathrm m$",
    "$0{,}9\\ \\mathrm m$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Geometria.** Com $M$ a uma altura $z$ acima de O, a distância até X é $2L-z$. O ângulo $\\theta$ das barras com a vertical satisfaz\n\n$$\\cos\\theta=\\frac{2L-z}{2L}=1-\\frac z2$$\n\n**Massa $m$**, com trações $T_1$ na barra de cima e $T_2$ na de baixo:\n\n- horizontal: $(T_1+T_2)\\,\\mathrm{sen}\\,\\theta=m\\omega^2L\\,\\mathrm{sen}\\,\\theta\\ \\Rightarrow\\ T_1+T_2=100\\ \\mathrm{N}$;\n- vertical: $(T_1-T_2)\\cos\\theta=mg=10\\ \\mathrm{N}$.\n\n$$2T_2\\cos\\theta=100\\cos\\theta-10$$\n\n**Massa $M$**, com a mola esticada puxando para baixo:\n\n$$2T_2\\cos\\theta=Mg+kz=20+100z$$\n\n**Igualando:**\n\n$$100\\left(1-\\frac z2\\right)-10=20+100z\\ \\Rightarrow\\ 150z=70\\ \\Rightarrow\\ z\\approx0{,}47\\ \\mathrm{m}\\approx0{,}5\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita15-f14",
@@ -300,7 +313,8 @@
    "todas elas são corretas.",
    "nenhuma delas é correta."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I, correta.** Os dois isótopos têm 8 prótons. O $^{16}\\mathrm{O}$ tem 8 nêutrons, e o $^{18}\\mathrm{O}$ tem 10.\n\n**II, incorreta.** Em $72\\,000$ anos passam três meias-vidas, e restam $\\dfrac{600}{2^3}=75\\ \\mathrm{g}$.\n\n**III, incorreta.** A emissão $\\beta$ não altera o número de massa. O $^{27}\\mathrm{Mg}$ se transforma em $^{27}\\mathrm{Al}$.\n\n**IV, incorreta.** Cada fóton interage com um único elétron. O fóton azul tem mais energia, e o elétron sairia com maior energia cinética, mas continuaria sendo um só. **Alternativa A.**"
  },
  {
   "id": "ita15-f15",
@@ -322,7 +336,8 @@
    "Todas são incorretas.",
    "Não há informações suficientes para análise."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Em um MHS, a aceleração está sempre em oposição à posição, e a velocidade é máxima quando a partícula passa pela posição de equilíbrio.\n\n**Leitura das curvas.** As linhas cheia e pontilhada se anulam juntas e têm sinais opostos. Elas são a posição e a aceleração, em alguma ordem. A tracejada é a velocidade.\n\n**Qual é a posição?** Perto de $t=0{,}6$, a cheia cruza o zero decrescendo, a pontilhada cruza o zero crescendo, e a tracejada está no máximo positivo. A velocidade positiva exige que a posição esteja crescendo. A posição é a **pontilhada**, e a aceleração é a cheia.\n\nAs proposições I (cheia como posição e tracejada como aceleração), II (pontilhada como velocidade) e III (cheia como velocidade) são todas incorretas. **Alternativa D.**"
  },
  {
   "id": "ita15-f16",
@@ -344,7 +359,8 @@
    "$\\dfrac{P_1\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_2/T_1)/\\ln(V_2/V_1)}$",
    "$\\dfrac{P_2\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_1/T_2)/\\ln(V_2/V_1)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Trabalho em função de $PV$.** Como $P_1V_1^\\gamma=P_2V_2^\\gamma$, a expressão dada equivale a\n\n$$W_{12}=\\frac{P_1V_1-P_2V_2}{\\gamma-1}$$\n\n**Pressão final.** Em um processo adiabático, $P^{1-\\gamma}T^\\gamma$ é constante:\n\n$$P_2=P_1\\left(\\frac{T_2}{T_1}\\right)^{\\gamma/(\\gamma-1)}$$\n\n**Expoente.** De $T_1V_1^{\\gamma-1}=T_2V_2^{\\gamma-1}$:\n\n$$\\frac{T_2}{T_1}=\\left(\\frac{V_1}{V_2}\\right)^{\\gamma-1}\\ \\Rightarrow\\ \\gamma-1=\\frac{\\ln(T_2/T_1)}{\\ln(V_1/V_2)}$$\n\n**Substituindo:**\n\n$$W_{12}=\\frac{P_1\\left[V_1-V_2\\left(T_2/T_1\\right)^{\\gamma/(\\gamma-1)}\\right]}{\\ln(T_2/T_1)/\\ln(V_1/V_2)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita15-f17",
@@ -365,7 +381,8 @@
    "$\\dfrac{k(20+3\\sqrt2)q^2}{6a}$",
    "$\\dfrac{k(12+3\\sqrt2)q^2}{2a}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O trabalho é a energia potencial da configuração, soma das energias dos 6 pares.\n\n**Distâncias:** dois lados $a$, dois lados $2\\sqrt2a$ e duas diagonais $\\sqrt{a^2+8a^2}=3a$.\n\n$$W=2kq^2\\left(\\frac1a+\\frac{1}{2\\sqrt2a}+\\frac{1}{3a}\\right)=\\frac{2kq^2}{a}\\left(\\frac43+\\frac{\\sqrt2}{4}\\right)$$\n\n$$W=\\frac{k(16+3\\sqrt2)q^2}{6a}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita15-f18",
@@ -387,7 +404,8 @@
    "girar para $\\alpha>0^\\circ$ se $\\alpha=0^\\circ$ e $\\beta=45^\\circ$.",
    "não girar se $\\alpha=45^\\circ$ e $\\beta=90^\\circ$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A espira só gira se a queda alterar o fluxo magnético e induzir corrente. A componente $B_x$ não depende de $z$, e $B_z=\\dfrac{B_0z}{L}$ diminui durante a queda.\n\n**$\\beta=0^\\circ$ (A e B).** O plano da espira é vertical, e só $B_x$ contribui para o fluxo. Como $B_x$ não varia com $z$, não há corrente induzida, e a espira não gira.\n\n**$\\alpha=0^\\circ$ e $\\beta=90^\\circ$ (C).** A espira está na horizontal. O fluxo de $B_z$ diminui na queda, e a corrente induzida cria um momento magnético $\\vec m$ no sentido $+z$, que se opõe à diminuição. Na região da espira, o campo tem componente horizontal $-x\\,\\vec e_x$. O torque $\\vec m\\times\\vec B$ faz subir o lado mais afastado do eixo $y$. O plano se inclina em direção à vertical, e $\\beta$ fica menor que $90^\\circ$.\n\n**$\\alpha=0^\\circ$ e $\\beta=45^\\circ$ (D).** O torque está na direção $y$ e altera $\\beta$, mas não $\\alpha$.\n\n**$\\alpha=45^\\circ$ e $\\beta=90^\\circ$ (E).** A espira também está na horizontal, e o mesmo efeito a faz girar.\n\n**Alternativa C.**"
  },
  {
   "id": "ita15-f19",
@@ -408,7 +426,8 @@
    "$2{,}0\\times10^8\\ \\mathrm{m/s}$",
    "$2{,}7\\times10^8\\ \\mathrm{m/s}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Para que a probabilidade de chegar ao chão seja de 50%, o percurso deve durar uma meia-vida, medida no referencial do múon. No referencial da Terra, a meia-vida é $\\gamma t_0$:\n\n$$\\gamma vt_0=1000\\ \\mathrm{m}\\ \\Rightarrow\\ \\frac{\\beta}{\\sqrt{1-\\beta^2}}=\\frac{1000}{3\\cdot10^8\\cdot1{,}5\\cdot10^{-6}}=\\frac{20}{9}$$\n\n$$\\beta=\\frac{20}{\\sqrt{20^2+9^2}}\\approx0{,}91\\ \\Rightarrow\\ v\\approx2{,}7\\cdot10^8\\ \\mathrm{m/s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita15-f20",
@@ -430,7 +449,8 @@
    "$\\dfrac{c^2}{2Lf(n^2-1)-cn}$",
    "$\\dfrac{c^2}{2Lf(n^2-1)+cn}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade da luz no líquido em movimento**, pela composição relativística de velocidades:\n\n$$v=\\frac{\\dfrac cn+u}{1+\\dfrac{u}{nc}}=\\frac{c(c+nu)}{nc+u}$$\n\n**Diferença entre os tempos de percurso** nos dois tubos:\n\n$$\\Delta t=\\frac{nL}{c}-\\frac{L(nc+u)}{c(c+nu)}=\\frac{L(n^2-1)u}{c(c+nu)}$$\n\n**Interferência destrutiva** com o menor $u$: a diferença é meio período, $\\Delta t=\\dfrac{1}{2f}$.\n\n$$2Lf(n^2-1)u=c^2+cnu\\ \\Rightarrow\\ u=\\frac{c^2}{2Lf(n^2-1)-cn}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita15-d21",

@@ -19,7 +19,8 @@
    "36 N",
    "47 N"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Vertical.** A esfera cai em queda livre ao longo da parede. Após $1\\ \\mathrm{s}$, $v_y=10\\ \\mathrm{m/s}$.\n\n**Horizontal.** A componente tangencial tem módulo constante:\n\n$$v_h^2=12^2-10^2=44\\ \\mathrm{m^2/s^2}$$\n\n**Normal.** Ela é a resultante centrípeta do movimento circular horizontal:\n\n$$N=\\frac{mv_h^2}{R}=\\frac{0{,}5\\cdot44}{2}=11\\ \\mathrm{N}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm23-f22",
@@ -41,7 +42,8 @@
    "4,1 m/s",
    "4,9 m/s"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Antes da colisão.** O objeto leva $\\dfrac{5}{10}=0{,}5\\ \\mathrm{s}$ até a parede e chega com $5\\ \\mathrm{m/s}$ para baixo.\n\n**Impulso da normal:**\n\n$$I_N=m\\,\\Delta v_x=0{,}1\\cdot(10+8)=1{,}8\\ \\mathrm{N\\cdot s}$$\n\n**Impulso do atrito**, vertical para cima:\n\n$$I_{at}=\\mu I_N=0{,}18\\ \\mathrm{N\\cdot s}\\ \\Rightarrow\\ \\Delta v_y=\\frac{0{,}18}{0{,}1}=1{,}8\\ \\mathrm{m/s}$$\n\nO efeito do peso em $1\\ \\mathrm{ms}$, de $0{,}01\\ \\mathrm{m/s}$, é desprezível.\n\n$$|v_y|=5-1{,}8=3{,}2\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm23-f23",
@@ -62,7 +64,8 @@
    "$\\left(\\dfrac{2}{\\sqrt5}+3\\right)\\dfrac{kq}{d}$",
    "$\\left(\\dfrac{8}{\\sqrt5}+6\\right)\\dfrac{kq}{d}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O ponto P é o ponto médio do lado que une as cargas $2q$ e $q$.\n\n**Distâncias:**\n\n- até $2q$ e $q$ do lado direito: $\\dfrac d2$;\n- até $q$ e $3q$ do lado esquerdo: $\\sqrt{d^2+\\dfrac{d^2}{4}}=\\dfrac{d\\sqrt5}{2}$.\n\n**Potencial:**\n\n$$V=\\frac{k(2q+q)}{d/2}+\\frac{k(q+3q)}{d\\sqrt5/2}=\\left(6+\\frac{8}{\\sqrt5}\\right)\\frac{kq}{d}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm23-f24",
@@ -83,7 +86,8 @@
    "$3x-10y=8$",
    "$5x-3y=-10$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Terceira força.** As forças dadas são $10\\ \\mathrm{N}$ em $+y$, no ponto A, e $6\\ \\mathrm{N}$ em $+x$, no ponto B. Para a resultante ser nula, a terceira é $\\vec F=(-6,-10)\\ \\mathrm{N}$.\n\n**Torques em relação à origem**, com $\\tau=xF_y-yF_x$:\n\n$$\\tau_A=1\\cdot10=10\\qquad\\tau_B=-5\\cdot6=-30$$\n\n$$\\tau_F=-10x+6y$$\n\n**Torque total nulo:**\n\n$$10-30-10x+6y=0\\ \\Rightarrow\\ 5x-3y=-10$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm23-f25",
@@ -104,7 +108,8 @@
    "-15 J",
    "-24 J"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O pêndulo parte do repouso e termina em repouso. O trabalho das forças dissipativas é igual à variação da energia potencial:\n\n$$W=-mgL(1-\\cos60^\\circ)=-2\\cdot10\\cdot1{,}5\\cdot\\frac12=-15\\ \\mathrm{J}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm23-f26",
@@ -126,7 +131,8 @@
    "$\\dfrac{2-\\sqrt3}{7}$",
    "$\\dfrac{-3+\\sqrt{11}}{2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Referencial.** Usa-se o referencial que se move com a velocidade inicial do cosmonauta. Nele, o conjunto está em repouso antes do disparo, e os $50\\,100\\ \\mathrm{J}$ são a energia cinética final.\n\n**Quantidade de movimento**, com $V'$ para o cosmonauta e $w'$ para o projétil:\n\n$$0{,}1w'=50V'\\ \\Rightarrow\\ w'=500V'$$\n\n**Energia:**\n\n$$\\frac{0{,}1\\cdot(500V')^2}{2}+\\frac{50V'^2}{2}=12\\,525V'^2=50\\,100\\ \\Rightarrow\\ V'=2\\ \\mathrm{m/s}$$\n\n**Trajetória até a origem.** Em relação à estação, a velocidade final é $(u,-u)$. No outro referencial, ela é $(u-1,-u)$:\n\n$$(u-1)^2+u^2=4\\ \\Rightarrow\\ u=\\frac{1+\\sqrt7}{2}$$\n\n**Direção do disparo.** Ela é oposta a $\\vec V'$, e o seno do ângulo com a vertical é\n\n$$\\mathrm{sen}\\,\\theta=\\frac{u-1}{2}=\\frac{-1+\\sqrt7}{4}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm23-f27",
@@ -148,7 +154,8 @@
    "$\\sqrt{\\dfrac{\\sqrt3\\,GM}{3R}}$",
    "$\\sqrt{\\dfrac{\\sqrt3\\,GM}{4R}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Os corpos formam um triângulo equilátero inscrito na órbita, de lado $l=R\\sqrt3$.\n\n**Resultante sobre um corpo**, dirigida ao centro:\n\n$$F=2\\cdot\\frac{GM^2}{3R^2}\\cos30^\\circ=\\frac{\\sqrt3\\,GM^2}{3R^2}$$\n\n**Resultante centrípeta:**\n\n$$\\frac{Mv^2}{R}=\\frac{\\sqrt3\\,GM^2}{3R^2}\\ \\Rightarrow\\ v=\\sqrt{\\frac{\\sqrt3\\,GM}{3R}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm23-f28",
@@ -170,7 +177,8 @@
    "300",
    "395"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Energia dissipada:**\n\n$$Q=mgh-\\frac{mv^2}{2}=2\\cdot10\\cdot10-\\frac{2\\cdot11^2}{2}=200-121=79\\ \\mathrm{J}$$\n\n**Calor específico:**\n\n$$c=\\frac{Q}{m\\Delta\\theta}=\\frac{79}{2\\cdot0{,}1}=395\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm23-f29",
@@ -192,7 +200,8 @@
    "$2V_S$",
    "$3V_S/2$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "No elevador acelerado, a gravidade aparente é $g'=g+\\dfrac g2=\\dfrac{3g}{2}$. Ela altera do mesmo modo o peso aparente e o empuxo:\n\n$$\\rho_{cubo}Vg'=\\rho_{agua}V_{sub}g'\\ \\Rightarrow\\ V_{sub}=\\frac{\\rho_{cubo}}{\\rho_{agua}}V=\\frac V3$$\n\nO volume submerso não depende da gravidade e continua igual a $V_S$. **Alternativa C.**"
  },
  {
   "id": "efomm23-f30",
@@ -213,7 +222,8 @@
    "750 kg",
    "1000 kg"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Volume submerso máximo**, em água salgada:\n\n$$V=\\frac{10\\,250}{1025}=10\\ \\mathrm{m^3}$$\n\n**Massa sustentada em água doce** com esse volume:\n\n$$m'=1000\\cdot10=10\\,000\\ \\mathrm{kg}$$\n\n**Massa rejeitada:** $10\\,250-10\\,000=250\\ \\mathrm{kg}$. **Alternativa C.**"
  },
  {
   "id": "efomm23-f31",
@@ -234,7 +244,8 @@
    "$1/3$",
    "$1/4$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A altura do líquido é $h=\\dfrac VA$. Para ela não mudar, o volume do líquido e a área da base do tubo devem crescer na mesma proporção.\n\n- Volume do líquido: fator $1+\\beta\\Delta\\theta$.\n- Área da base: fator $1+2\\alpha\\Delta\\theta$.\n\n$$\\beta=2\\alpha\\ \\Rightarrow\\ \\frac\\alpha\\beta=\\frac12$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm23-f32",
@@ -256,7 +267,8 @@
    "em série de aproximadamente $2{,}8\\ \\Omega$.",
    "em série de aproximadamente $11{,}0\\ \\Omega$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Resistência do chuveiro:**\n\n$$R=\\frac{220^2}{4400}=11\\ \\Omega$$\n\n**Resistência equivalente necessária em $110\\ \\mathrm{V}$:**\n\n$$R_{eq}=\\frac{110^2}{4400}=2{,}75\\ \\Omega$$\n\n**Associação.** Como $R_{eq}<R$, o resistor $r$ deve ser ligado em paralelo:\n\n$$\\frac1r=\\frac{1}{2{,}75}-\\frac{1}{11}=\\frac{3}{11}\\ \\Rightarrow\\ r\\approx3{,}7\\ \\Omega$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm23-f33",
@@ -278,7 +290,8 @@
    "$1/4$",
    "$1/8$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Tração.** Como $v=\\sqrt{\\dfrac T\\mu}$, a velocidade cai à metade quando a tração cai a um quarto.\n\n**Equilíbrio do bloco:**\n\n- fora da água: $T=\\rho_bVg$;\n- com $\\dfrac38$ do volume submerso: $T'=\\rho_bVg-\\rho_a\\dfrac38Vg$.\n\n$$\\rho_b-\\frac38\\rho_a=\\frac{\\rho_b}{4}\\ \\Rightarrow\\ \\frac34\\rho_b=\\frac38\\rho_a\\ \\Rightarrow\\ \\frac{\\rho_b}{\\rho_a}=\\frac12$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm23-f34",
@@ -299,7 +312,8 @@
    "$1/8$",
    "$1/10$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A velocidade da onda na corda não muda.\n\n**Corda inteira**, com 3 ventres:\n\n$$600=\\frac{3v}{2L}\\ \\Rightarrow\\ \\frac{v}{2L}=200\\ \\mathrm{Hz}$$\n\n**Corda encurtada**, com 1 ventre:\n\n$$800=\\frac{v}{2L'}$$\n\n$$\\frac{L'}{L}=\\frac{200}{800}=\\frac14$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm23-f35",
@@ -320,7 +334,8 @@
    "$30\\ {}^\\circ\\mathrm{C}$",
    "$35\\ {}^\\circ\\mathrm{C}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Em regime estacionário, o fluxo de calor é o mesmo nas duas barras:\n\n$$\\frac{k_2A(T_2-T_0)}{l_2}=\\frac{k_1A(T_0-T_1)}{l_1}$$\n\n$$\\frac{200(100-T_0)}{2}=\\frac{300\\,T_0}{1}\\ \\Rightarrow\\ 100-T_0=3T_0\\ \\Rightarrow\\ T_0=25\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm23-f36",
@@ -341,7 +356,8 @@
    "retilíneo uniformemente variado.",
    "espiral."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A força magnética tem módulo $F=qvB\\,\\mathrm{sen}\\,\\theta$. Com a velocidade paralela ao campo, $\\mathrm{sen}\\,\\theta=0$ e a força é nula. A partícula segue em movimento retilíneo e uniforme. **Alternativa C.**"
  },
  {
   "id": "efomm23-f37",
@@ -362,7 +378,8 @@
    "somente III e IV são verdadeiras.",
    "somente I, II e IV são verdadeiras."
   ],
-  "g": 1
+  "g": 1,
+  "res": "- **I, verdadeira:** os polos são inseparáveis, e cada pedaço é um novo ímã com dois polos.\n- **II, falsa:** os polos são regiões próximas às extremidades, e não pontos exatamente nos extremos.\n- **III, falsa:** a força diminui quando a distância aumenta.\n- **IV, verdadeira:** as linhas de campo são fechadas. Elas vão do norte ao sul fora do ímã e do sul ao norte dentro dele.\n\n**Alternativa B.**"
  },
  {
   "id": "efomm23-f38",
@@ -384,7 +401,8 @@
    "$\\left(\\dfrac{2(1+K)}{K}\\right)Q$",
    "$\\left(\\dfrac{2K}{1+K}\\right)Q$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O capacitor passa a equivaler a dois em série, cada um com espessura $\\dfrac d2$. Sendo $C=\\dfrac{\\varepsilon_0A}{d}$ a capacitância inicial, a camada de ar tem $2C$, e a de dielétrico, $2KC$:\n\n$$C'=\\frac{2C\\cdot2KC}{2C+2KC}=\\frac{2K}{1+K}C$$\n\n**Carga**, com a mesma diferença de potencial $V$:\n\n$$Q'=C'V=\\left(\\frac{2K}{1+K}\\right)Q$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm23-f39",
@@ -407,7 +425,8 @@
    "$40\\ \\Omega$"
   ],
   "g": null,
-  "gab": "Sem gabarito: nenhuma alternativa confere (gabarito extraoficial indica possível anulação)"
+  "gab": "Sem gabarito: nenhuma alternativa confere (gabarito extraoficial indica possível anulação)",
+  "res": "**Questão sem alternativa correta:** o valor calculado não está entre as opções.\n\n**Velocidade limite.** A resultante ao longo do plano é nula. A componente do peso equilibra o atrito e a força magnética:\n\n$$mg\\,\\mathrm{sen}\\,60^\\circ=\\mu mg\\cos60^\\circ+Bid$$\n\n**Corrente induzida:** $i=\\dfrac{Bdv}{R}$.\n\n$$\\frac{B^2d^2v}{R}=0{,}32\\cdot10\\left(\\frac{\\sqrt3}{2}-0{,}5\\cdot\\frac12\\right)\\approx1{,}97\\ \\mathrm{N}$$\n\n$$R=\\frac{1^2\\cdot1^2\\cdot2{,}0}{1{,}97}\\approx1{,}0\\ \\Omega$$"
  },
  {
   "id": "efomm23-f40",
@@ -432,6 +451,7 @@
    "$5{,}0\\times10^5\\ \\mathrm{Pa}$",
    "$7{,}5\\times10^5\\ \\mathrm{Pa}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Máquina 1 (Carnot):**\n\n$$\\frac{Q_Q}{Q_F}=\\frac{T_Q}{T_F}\\ \\Rightarrow\\ Q_Q=100\\cdot\\frac{500}{200}=250\\ \\mathrm{kJ}$$\n\n$$W=250-100=150\\ \\mathrm{kJ}$$\n\n**Máquina 2.** Na expansão isobárica, o trabalho é $20\\%$ de $150\\ \\mathrm{kJ}$, isto é, $30\\ \\mathrm{kJ}$:\n\n$$P=\\frac{W_{12}}{\\Delta V}=\\frac{30\\cdot10^3}{(3{,}0-1{,}0)\\cdot10^{-1}}=1{,}5\\cdot10^5\\ \\mathrm{Pa}$$\n\n**Alternativa A.**"
  }
 ]

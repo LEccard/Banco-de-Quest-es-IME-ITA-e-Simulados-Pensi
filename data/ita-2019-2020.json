@@ -18,7 +18,8 @@
    "$L^{1-N}T^2$",
    "$L^{-2}T^{N-1}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Isolando $\\kappa$ e $\\mu$ e multiplicando:**\n\n$$\\kappa\\mu=\\frac{q^2}{F\\,r^{N-1}}\\cdot\\frac{p^2}{F\\,r^{N-1}}=\\frac{q^2p^2}{F^2\\,r^{2N-2}}$$\n\n**Dimensão do polo**, pela terceira força: $p=\\dfrac{F\\,r^{N-2}}{i}$.\n\n**Dimensão da carga:** $q=iT$.\n\n$$[\\kappa\\mu]=\\frac{i^2T^2\\cdot F^2L^{2N-4}\\,i^{-2}}{F^2\\,L^{2N-2}}=L^{-2}T^2$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita20-f02",
@@ -40,7 +41,8 @@
    "F, V e F.",
    "F, V e V."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**I, falsa.** Os dois mísseis têm a mesma velocidade. O míssil 1 vai em linha reta até o ponto de encontro mais próximo possível no tempo. O míssil 2 persegue o alvo por um caminho curvo, mais longo, e demora mais.\n\n**II, verdadeira.** O míssil 1 parte com o mesmo $y$ do alvo. Para encontrá-lo seguindo em linha reta, os dois precisam ter o mesmo $y$ em todos os instantes, logo $v_{1y}=v_a$.\n\n**III, verdadeira.** O míssil 2 parte na direção $-x$ e vai se inclinando para $+y$ à medida que o alvo sobe. A inclinação da trajetória aumenta em módulo quando $x$ diminui, e a curva $y(x)$ tem concavidade para cima.\n\nA sequência é F, V, V. **Alternativa E.**"
  },
  {
   "id": "ita20-f03",
@@ -62,7 +64,8 @@
    "$mg+\\sqrt{4kmv^2}$.",
    "$mg+\\sqrt{kmv^2}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Antes da trava.** O bloco desce com velocidade constante, e a tração é $mg$. A posição é a de equilíbrio do sistema com as duas molas em paralelo, $k_{eq}=2k$.\n\n**Depois da trava.** O bloco passa a oscilar em torno dessa posição, com velocidade máxima $v$. A amplitude é\n\n$$\\frac{2kA^2}{2}=\\frac{mv^2}{2}\\ \\Rightarrow\\ A=v\\sqrt{\\frac{m}{2k}}$$\n\n**Tração máxima**, no ponto mais baixo:\n\n$$T_{max}=mg+2kA=mg+\\sqrt{2kmv^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita20-f04",
@@ -84,7 +87,8 @@
    "$1/2$.",
    "$\\sqrt{2/3}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidade de saída.** O alcance máximo ocorre com inclinação de $45^\\circ$:\n\n$$\\frac{v_2^2}{g}=40\\ \\Rightarrow\\ v_2=20\\ \\mathrm{m/s}$$\n\n**Continuidade**, com $v_1=360\\ \\mathrm{m/min}=6\\ \\mathrm{m/s}$:\n\n$$D_1^2\\,v_1=30\\,D_2^2\\,v_2\\ \\Rightarrow\\ \\left(\\frac{D_2}{D_1}\\right)^2=\\frac{6}{30\\cdot20}=\\frac{1}{100}$$\n\n$$\\frac{D_2}{D_1}=\\frac{1}{10}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita20-f05",
@@ -106,7 +110,8 @@
    "$\\sqrt{1+\\dfrac{d}{2a}}$.",
    "$\\sqrt{1-\\dfrac{d}{a}}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Órbita parabólica.** A energia total é nula:\n\n$$\\frac{v_p^2}{2}=\\frac{GM}{d}\\ \\Rightarrow\\ v_p^2=\\frac{2GM}{d}$$\n\n**Órbita elíptica.** A energia por massa é $-\\dfrac{GM}{2a}$:\n\n$$\\frac{v_e^2}{2}-\\frac{GM}{d}=-\\frac{GM}{2a}\\ \\Rightarrow\\ v_e^2=\\frac{2GM}{d}\\left(1-\\frac{d}{2a}\\right)$$\n\n**Razão:**\n\n$$\\frac{v_e}{v_p}=\\sqrt{1-\\frac{d}{2a}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita20-f06",
@@ -128,7 +133,8 @@
    "$\\dfrac{V_0^2P}{2gF}$.",
    "$\\dfrac{V_0^2P}{gF}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "As reflexões no solo são elásticas, e só a resistência do ar dissipa energia. Após muitas reflexões, a esfera praticamente para no solo, e toda a energia inicial foi dissipada ao longo da distância total $D$:\n\n$$F\\,D=\\frac{mV_0^2}{2}=\\frac{P}{g}\\cdot\\frac{V_0^2}{2}\\ \\Rightarrow\\ D=\\frac{V_0^2P}{2gF}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita20-f07",
@@ -150,7 +156,8 @@
    "Diminuição de $\\lambda$, diminuição de $V_{AB}$, aumento de $v$.",
    "Aumento de $\\lambda$, aumento de $V_{AB}$, aumento de $v$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A fonte F e a placa B têm a mesma posição $x$ na plataforma. O intervalo medido na plataforma é um tempo próprio $\\Delta\\tau$, e o observador externo mede $\\Delta t=\\gamma\\,\\Delta\\tau$.\n\n**O que diminui $\\Delta\\tau$:**\n\n- **diminuir $\\lambda$:** os fótons têm mais energia, e os elétrons saem de A mais rápidos;\n- **diminuir $V_{AB}$:** os elétrons são menos desacelerados.\n\n**O que diminui $\\gamma$:** diminuir $v$.\n\n**Alternativa B.**"
  },
  {
   "id": "ita20-f08",
@@ -172,7 +179,8 @@
    "diminui de 0,05%.",
    "permanece inalterado."
   ],
-  "g": 0
+  "g": 0,
+  "res": "O período é $T=2\\pi\\sqrt{\\dfrac Lg}$, e o fio dilatado mede $L(1+\\alpha\\,\\Delta\\theta)$:\n\n$$\\frac{T'}{T}=(1+\\alpha\\,\\Delta\\theta)^{1/2}\\approx1+\\frac{\\alpha\\,\\Delta\\theta}{2}=1+\\frac{2\\cdot10^{-4}\\cdot10}{2}=1+10^{-3}$$\n\nO período aumenta de 0,1%. **Alternativa A.**"
  },
  {
   "id": "ita20-f09",
@@ -194,7 +202,8 @@
    "$\\dfrac{\\frac{2P_1}{P_0}-1}{\\frac{V_1}{V_0}-1}$",
    "$\\dfrac{\\frac{P_1}{P_0}-1}{\\frac{2V_1}{V_0}-1}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A corrente flui durante o mesmo $\\Delta t$, então o calor fornecido é o mesmo nos dois casos:\n\n$$nC_V\\,\\Delta T_V=nC_P\\,\\Delta T_P$$\n\n**Volume constante:** $\\Delta T_V=T_0\\left(\\dfrac{P_1}{P_0}-1\\right)$.\n\n**Pressão constante:** $\\Delta T_P=T_0\\left(\\dfrac{V_1}{V_0}-1\\right)$.\n\n$$\\frac{C_P}{C_V}=\\frac{\\Delta T_V}{\\Delta T_P}=\\frac{\\frac{P_1}{P_0}-1}{\\frac{V_1}{V_0}-1}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita20-f10",
@@ -216,7 +225,8 @@
    "$\\dfrac{mg}{2aBN}$.",
    "$\\dfrac{mg}{2bBN}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Tomamos os torques em relação à linha de contato do cilindro com o plano, o que elimina a normal e o atrito.\n\n**Torque do peso:** $mg\\,a\\,\\mathrm{sen}\\,\\theta$.\n\n**Torque magnético.** As espiras são retângulos de lados $2a$ e $b$. O plano delas é paralelo ao plano inclinado, e sua normal faz ângulo $\\theta$ com o campo vertical. Um binário tem o mesmo torque em relação a qualquer ponto:\n\n$$\\tau=N\\,i\\,(2ab)\\,B\\,\\mathrm{sen}\\,\\theta$$\n\n**Equilíbrio:**\n\n$$2NiabB\\,\\mathrm{sen}\\,\\theta=mga\\,\\mathrm{sen}\\,\\theta\\ \\Rightarrow\\ i=\\frac{mg}{2bBN}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita20-f11",
@@ -238,7 +248,8 @@
    "$2{,}0\\times10^3\\ \\mathrm{m/s}$",
    "$3{,}4\\times10^2\\ \\mathrm{m/s}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Ao puxar a seção deslizante $0{,}025\\ \\mathrm{m}$, o caminho FYM aumenta nos dois trechos, de ida e de volta:\n\n$$\\Delta L=2\\cdot0{,}025=0{,}05\\ \\mathrm{m}$$\n\nA passagem de um máximo ao mínimo seguinte corresponde a meio comprimento de onda:\n\n$$\\frac\\lambda2=0{,}05\\ \\Rightarrow\\ \\lambda=0{,}10\\ \\mathrm{m}$$\n\n$$v=\\lambda f=0{,}10\\cdot10^4=1{,}0\\cdot10^3\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita20-f12",
@@ -261,7 +272,8 @@
    "$7{,}5\\ \\mu\\mathrm{C}$."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado correto não aparece entre as alternativas.\n\n**Tensão no capacitor.** No regime estacionário não há corrente no ramo do capacitor. Ele fica com a tensão do trecho de comprimento $x$ do reostato, ligado diretamente à fonte. Pelo gráfico, $R=3x$ (em ohms, com $x$ em centímetros), e a resistência total é $60\\ \\Omega$:\n\n$$U_C=1{,}5\\cdot\\frac{3x}{60}=0{,}075x\\ \\mathrm{V/cm}$$\n\n**Carga:**\n\n$$Q=CU_C=10\\ \\mu\\mathrm{F}\\cdot0{,}075x\\ \\mathrm{V/cm}=0{,}75x\\ \\mu\\mathrm{C/cm}$$\n\nA alternativa C traz o mesmo formato, mas com valor cem vezes maior."
  },
  {
   "id": "ita20-f13",
@@ -283,7 +295,8 @@
    "$l\\,\\mathrm{sen}\\,\\theta\\sqrt{\\dfrac{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta}{\\sqrt{3}}}$.",
    "$l\\,\\mathrm{sen}\\,\\theta\\sqrt{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Geometria.** Por simetria, as esferas formam um triângulo equilátero horizontal, inscrito em uma circunferência de raio $l\\,\\mathrm{sen}\\,\\theta$. O lado é $s=\\sqrt3\\,l\\,\\mathrm{sen}\\,\\theta$.\n\n**Força elétrica resultante** em uma esfera, na horizontal:\n\n$$F=\\sqrt3\\,\\frac{Q^2}{4\\pi\\varepsilon_0s^2}=\\frac{\\sqrt3\\,Q^2}{12\\pi\\varepsilon_0\\,l^2\\,\\mathrm{sen}^2\\theta}$$\n\n**Equilíbrio:** $F=mg\\,\\mathrm{tg}\\,\\theta$.\n\n$$Q^2=\\frac{12\\pi\\varepsilon_0}{\\sqrt3}\\,l^2\\,\\mathrm{sen}^2\\theta\\,mg\\,\\mathrm{tg}\\,\\theta\\ \\Rightarrow\\ Q=l\\,\\mathrm{sen}\\,\\theta\\sqrt{4\\pi\\varepsilon_0mg\\,\\mathrm{tg}\\,\\theta\\sqrt3}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita20-f14",
@@ -305,7 +318,8 @@
    "$\\sqrt{3}/3$ mm.",
    "$(1-\\sqrt{3}/3)$ mm."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Depois da lente.** Cada raio está a $1\\ \\mathrm{mm}$ do eixo e se dirige ao foco, a $1\\ \\mathrm{mm}$ da lente. O ângulo com o eixo é $45^\\circ$. Ao chegar ao bloco, o raio está à altura $h=1-L$ (em milímetros).\n\n**Refração no bloco:**\n\n$$\\mathrm{sen}\\,45^\\circ=\\sqrt2\\,\\mathrm{sen}\\,r\\ \\Rightarrow\\ \\mathrm{sen}\\,r=\\frac12\\ \\Rightarrow\\ r=30^\\circ$$\n\n**Encontro no ponto P**, a $1\\ \\mathrm{mm}$ da superfície:\n\n$$h=1\\cdot\\mathrm{tg}\\,30^\\circ=\\frac{\\sqrt3}{3}\\ \\Rightarrow\\ L=\\left(1-\\frac{\\sqrt3}{3}\\right)\\ \\mathrm{mm}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita20-f15",
@@ -327,7 +341,8 @@
    "todas as afirmações estão corretas.",
    "as afirmações I e III estão incorretas."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Balanço de energia em cada ciclo:**\n\n| Máquina | Recebe | Rejeita | Trabalho |\n|---|---|---|---|\n| $M_1$ | 800 kJ | 600 kJ | 200 kJ |\n| $M_2$ | 600 kJ | 450 kJ | 150 kJ |\n| $M_3$ | 450 kJ | 360 kJ | 90 kJ |\n\n**I, incorreta.** O rendimento de $M_1$ é 25% e não pode superar o de Carnot: $0{,}25\\le1-\\dfrac{T}{300}$, logo $T\\le225\\ \\mathrm{K}$. A temperatura pode ser igual a $225\\ \\mathrm{K}$, se a máquina for ideal, e não se pode afirmar que seja inferior.\n\n**II, correta.** $\\eta=\\dfrac{440}{800}=55\\%$.\n\n**III, incorreta.** O rendimento de Carnot entre $300\\ \\mathrm{K}$ e $6\\ \\mathrm{K}$ é $98\\%$. A razão é $\\dfrac{55}{98}\\approx56\\%$. **Alternativa E.**"
  },
  {
   "id": "ita20-d01",

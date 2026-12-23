@@ -18,7 +18,8 @@
    "$3\\sqrt2$",
    "$4\\sqrt2$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Posições**, com $3\\pi t_0=\\dfrac\\pi3$ e $3\\pi t_f=\\dfrac{11\\pi}{6}$:\n\n$$\\vec r_0=(\\sqrt3,\\ 1)\\qquad\\vec r_f=(-1,\\ \\sqrt3)$$\n\n**Deslocamento:**\n\n$$|\\Delta\\vec r|=\\sqrt{(1+\\sqrt3)^2+(\\sqrt3-1)^2}=\\sqrt8=2\\sqrt2\\ \\mathrm{m}$$\n\n**Intervalo de tempo:** $\\Delta t=\\dfrac{11}{18}-\\dfrac{2}{18}=\\dfrac12\\ \\mathrm{s}$.\n\n$$|\\vec v_m|=\\frac{2\\sqrt2}{1/2}=4\\sqrt2\\ \\mathrm{m/s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm27-f22",
@@ -39,7 +40,8 @@
    "$2\\ \\mathrm{m/s^2}$",
    "$3\\ \\mathrm{m/s^2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade do carro:**\n\n$$\\vec v_C=\\vec v_{rel}+\\vec v_{T_0}=(1\\hat\\imath+\\sqrt3\\hat\\jmath)\\ \\mathrm{m/s}$$\n\n**Chegada do carro à linha**, em $y=0$:\n\n$$-\\sqrt3+\\sqrt3t=0\\ \\Rightarrow\\ t=1\\ \\mathrm{s}\\qquad x_C=1+1=2\\ \\mathrm{m}$$\n\n**Condição.** Nesse instante, o trem pode, no máximo, estar chegando a $x=2\\ \\mathrm{m}$:\n\n$$1\\cdot1+\\frac{a\\cdot1^2}{2}\\le2\\ \\Rightarrow\\ a_{max}=2\\ \\mathrm{m/s^2}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm27-f23",
@@ -61,7 +63,8 @@
    "Apenas as afirmativas II e IV são verdadeiras.",
    "Apenas as afirmativas I, III e IV são verdadeiras."
   ],
-  "g": 3
+  "g": 3,
+  "res": "- **I, falsa:** na direção do fio, $T-mg\\cos\\theta=\\dfrac{mv^2}{L}$. A tração varia com $\\theta$ e com $v$.\n- **II, verdadeira:** pela conservação da energia,\n\n$$v_2^2=v_1^2+2gL(\\cos45^\\circ-\\cos60^\\circ)=v_1^2+gL(\\sqrt2-1)$$\n\n- **III, falsa:** a tração é perpendicular ao deslocamento, e o trabalho dela é nulo. A variação da energia cinética vem do trabalho do peso.\n- **IV, verdadeira:** na direção tangente, só atua a componente $mg\\,\\mathrm{sen}\\,\\theta$ do peso.\n\n**Alternativa D.**"
  },
  {
   "id": "efomm27-f24",
@@ -83,7 +86,8 @@
    "$50\\ {}^\\circ\\mathrm C$",
    "$100\\ {}^\\circ\\mathrm C$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Trabalho na compressão isotérmica:**\n\n$$W=100\\cdot1{,}3845\\cdot\\ln\\frac12=-138{,}45\\cdot0{,}7\\approx-96{,}9\\ \\mathrm{kJ}$$\n\n**Calor.** Na isoterma, $\\Delta U=0$ e $Q=W$. O gás cede $96{,}9\\ \\mathrm{kJ}$, todos absorvidos pela água:\n\n$$\\Delta\\theta=\\frac{96{,}9}{0{,}9230\\cdot4{,}2}\\approx25\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm27-f25",
@@ -104,7 +108,8 @@
    "$m_A=200$, $m_B=100$ e $m_C=400$",
    "$m_A=100$, $m_B=200$ e $m_C=400$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A massa final é $4000\\ \\mathrm{ton}$. As três condições, com massas em toneladas, são:\n\n**Massa:** $m_A+m_B+m_C=800$.\n\n**Eixo $z$:**\n\n$$1m_A+1m_B+3m_C=4000\\cdot4-3200\\cdot4{,}5=1600$$\n\nSubtraindo, $2m_C=800$, logo $m_C=400$ e $m_A+m_B=400$.\n\n**Eixo $x$:**\n\n$$30m_A+90m_B+75\\cdot400=4000\\cdot60-3200\\cdot55=64\\,000$$\n\n$$30m_A+90m_B=34\\,000\\ \\Rightarrow\\ m_B\\approx366{,}7\\qquad m_A\\approx33{,}3$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm27-f26",
@@ -126,7 +131,8 @@
    "1000",
    "2000"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O volume do gás aumenta à custa do líquido derramado. A altura da coluna de líquido diminui de\n\n$$\\Delta h=\\frac{\\Delta V}{A}=\\frac{0{,}01}{0{,}004}=2{,}5\\ \\mathrm{m}$$\n\n**Pressão.** A pressão do gás equilibra a atmosférica mais a hidrostática. A queda de $50\\ \\mathrm{kPa}$ vem só da coluna de líquido:\n\n$$\\rho_Lg\\Delta h=5\\cdot10^4\\ \\Rightarrow\\ \\rho_L=\\frac{5\\cdot10^4}{10\\cdot2{,}5}=2000\\ \\mathrm{kg/m^3}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm27-f27",
@@ -147,7 +153,8 @@
    "$2\\sqrt2\\ \\mathrm m$ e $\\dfrac{8}{\\pi}\\ \\mathrm{m/s}$",
    "$4\\sqrt2\\ \\mathrm m$ e $\\dfrac{8}{\\pi}\\ \\mathrm{m/s}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Amplitude.** Em $t=0$, $y=A_0\\,\\mathrm{sen}(kx-\\varphi)$, com $k=\\dfrac\\pi8\\ \\mathrm{rad/m}$:\n\n- ponto A: $-A_0\\,\\mathrm{sen}\\,\\varphi=-2$;\n- ponto B: $A_0\\,\\mathrm{sen}\\left(\\dfrac\\pi2-\\varphi\\right)=A_0\\cos\\varphi=2$.\n\nPortanto, $\\varphi=\\dfrac\\pi4$ e $A_0=2\\sqrt2\\ \\mathrm{m}$.\n\n**Velocidade.** A curva cheia cruza o eixo subindo em $kx=\\dfrac\\pi4$, isto é, em $x=2\\ \\mathrm{m}$. A tracejada faz o mesmo em C, com $x=6\\ \\mathrm{m}$. O deslocamento é $4\\ \\mathrm{m}$ em $\\dfrac\\pi2\\ \\mathrm{s}$:\n\n$$v=\\frac{4}{\\pi/2}=\\frac8\\pi\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm27-f28",
@@ -169,7 +176,8 @@
    "10,5",
    "12,5"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Impulso de cada bolinha.** Na colisão elástica com inversão da velocidade, a variação da quantidade de movimento é\n\n$$\\Delta p=2mv=2\\cdot0{,}04\\cdot10=0{,}8\\ \\mathrm{N\\cdot s}$$\n\n**Força média**, com $n$ bolinhas por segundo: $F=0{,}8\\,n$, vertical e aplicada no centro de massa da barra.\n\n**Equilíbrio.** O peso também é vertical e atua no centro de massa. Os momentos em relação à articulação se anulam quando\n\n$$0{,}8\\,n=1\\cdot10\\ \\Rightarrow\\ n=12{,}5$$\n\nO ângulo de $30^\\circ$ não interfere no resultado. **Alternativa E.**"
  },
  {
   "id": "efomm27-f29",
@@ -191,7 +199,8 @@
    "$d-\\dfrac{mg}{k}$",
    "$2d+\\dfrac{mg}{k}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Equilíbrio.** A mola está comprimida de $\\dfrac{mg}{k}$ em relação ao comprimento natural.\n\n**Perda de contato.** O objeto não está preso, e a mola só pode empurrá-lo. O contato termina quando ela atinge o comprimento natural.\n\n**Distância percorrida**, do ponto mais baixo até lá:\n\n$$d+\\frac{mg}{k}$$\n\nIsso exige $d>\\dfrac{mg}{k}$, para que o objeto chegue a essa posição ainda com velocidade. **Alternativa C.**"
  },
  {
   "id": "efomm27-f30",
@@ -213,7 +222,8 @@
    "$Q_1<Q_2$ e $\\eta_1<\\eta_2$",
    "$Q_1<Q_2$ e $\\eta_1>\\eta_2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Ciclo 1 (duas isotermas e duas isovolumétricas).** Os calores das isovolumétricas se compensam em módulo, e o calor líquido é igual ao trabalho:\n\n$$Q_1=R(T_Q-T_F)\\ln\\frac{V_{max}}{V_{min}}$$\n\n**Ciclo 2 (Carnot).** Parte da expansão entre $V_{min}$ e $V_{max}$ ocorre nas adiabáticas. As isotermas têm uma razão de volumes $r<\\dfrac{V_{max}}{V_{min}}$:\n\n$$Q_2=R(T_Q-T_F)\\ln r<Q_1$$\n\n**Eficiências.** O ciclo de Carnot tem a maior eficiência possível entre $T_Q$ e $T_F$. No ciclo 1, o gás também recebe calor no aquecimento isovolumétrico, a temperaturas menores que $T_Q$, e $\\eta_1<\\eta_2$. **Alternativa A.**"
  },
  {
   "id": "efomm27-f31",
@@ -234,7 +244,8 @@
    "$[5,6)$",
    "$[6,7)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A distância da carga $n$ à origem é $2^{\\theta_n}=2^{n/2}$. O potencial é uma soma escalar:\n\n$$\\frac{V_0}{kQ}=\\sum_{n=1}^{2027}\\frac{1}{2^{n/2}}=\\sum_{n=1}^{2027}\\left(\\frac{1}{\\sqrt2}\\right)^n$$\n\nO último termo é desprezível, e a soma é praticamente a da progressão geométrica infinita:\n\n$$\\frac{1/\\sqrt2}{1-1/\\sqrt2}=\\frac{1}{\\sqrt2-1}=\\sqrt2+1\\approx2{,}41$$\n\nO valor está em $[2,3)$. **Alternativa A.**"
  },
  {
   "id": "efomm27-f32",
@@ -256,7 +267,8 @@
    "12",
    "27"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Antes de fechar.** Não há corrente, e o capacitor está carregado com $36\\ \\mathrm{V}$:\n\n$$Q_0=10\\cdot36=360\\ \\mu\\mathrm{C}$$\n\n**Muito tempo depois.** A corrente passa por $6\\ \\Omega$ e $3\\ \\Omega$ em série:\n\n$$i=\\frac{36}{9}=4\\ \\mathrm{A}\\qquad P_\\infty=3\\cdot4^2=48\\ \\mathrm{W}\\qquad Q_\\infty=10\\cdot12=120\\ \\mu\\mathrm{C}$$\n\n**Logo após fechar.** O gabarito considera que a tensão no resistor de $3\\ \\Omega$ é a do capacitor, $36\\ \\mathrm{V}$:\n\n$$P_0=\\frac{36^2}{3}=432\\ \\mathrm{W}$$\n\n$$\\frac{P_0Q_0}{P_\\infty Q_\\infty}=\\frac{432}{48}\\cdot\\frac{360}{120}=9\\cdot3=27$$\n\n**Observação:** esse valor de $P_0$ despreza a queda de tensão no resistor de $2\\ \\Omega$, em série com o capacitor. Levando-o em conta, a tensão $V$ no resistor de $3\\ \\Omega$ satisfaz\n\n$$\\frac{36-V}{6}+\\frac{36-V}{2}=\\frac V3\\ \\Rightarrow\\ V=24\\ \\mathrm{V}\\ \\Rightarrow\\ P_0=192\\ \\mathrm{W}$$\n\nA razão seria $4\\cdot3=12$, da opção D. Mantém-se aqui o gabarito preliminar da banca. **Alternativa E.**"
  },
  {
   "id": "efomm27-f33",
@@ -277,7 +289,8 @@
    "16 mV",
    "40 mV"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Só a componente da barra perpendicular à velocidade contribui para a fem:\n\n$$\\varepsilon=B\\,(L\\,\\mathrm{sen}\\,30^\\circ)\\,v=0{,}5\\cdot10^{-3}\\cdot0{,}8\\cdot10=4\\cdot10^{-3}\\ \\mathrm{V}=4\\ \\mathrm{mV}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm27-f34",
@@ -299,7 +312,8 @@
    "O cilindro realiza um MHS, e o cone realiza uma oscilação com período maior que o do cilindro.",
    "O período de ambos é igual."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Cilindro.** A área na linha-d'água é constante, e a força restauradora, $\\rho_agAx$, é proporcional ao deslocamento. O movimento é harmônico simples. Com a parte submersa $h_1=0{,}64H$:\n\n$$\\omega_1^2=\\frac{\\rho_agA}{\\rho_aAh_1}=\\frac{g}{0{,}64H}\\approx1{,}6\\,\\frac gH$$\n\n**Cone.** A área na linha-d'água varia com a profundidade, e a força não é exatamente proporcional a $x$. A profundidade submersa é\n\n$$\\left(\\frac{h_2}{H}\\right)^3=0{,}64\\ \\Rightarrow\\ h_2\\approx0{,}86H$$\n\nPara um deslocamento muito pequeno, com área $A_2$ na linha-d'água e massa $\\rho_a\\dfrac{A_2h_2}{3}$:\n\n$$\\omega_2^2\\approx\\frac{3g}{h_2}\\approx3{,}5\\,\\frac gH$$\n\nComo $\\omega_2>\\omega_1$, o período do cone é menor. **Alternativa C.**"
  },
  {
   "id": "efomm27-f35",
@@ -321,7 +335,8 @@
    "$\\dfrac{2d}{\\pi}\\sqrt{g/L}$",
    "$\\dfrac{4d}{\\pi}\\sqrt{g/L}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A velocidade é máxima quando o tempo é mínimo, isto é, na primeira passagem do objeto pelo ponto mais baixo:\n\n$$t=\\frac T4=\\frac\\pi2\\sqrt{\\frac Lg}$$\n\n$$v=\\frac dt=\\frac{2d}{\\pi}\\sqrt{\\frac gL}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm27-f36",
@@ -343,7 +358,8 @@
    "$2q\\sqrt[3]{\\dfrac{k}{mr}}$",
    "$2q\\left(\\dfrac{k}{mr}\\right)^{\\frac23}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "As partículas estão diametralmente opostas, a uma distância $2r$. A força magnética aponta para o centro, e a elétrica, para fora:\n\n$$qvB_0-\\frac{kq^2}{4r^2}=\\frac{mv^2}{r}$$\n\n**Substituindo** $B_0=\\sqrt{\\dfrac{mk}{r^3}}$ e $v=\\alpha q\\sqrt{\\dfrac{k}{mr}}$, todos os termos ficam proporcionais a $\\dfrac{kq^2}{r^2}$:\n\n$$\\alpha-\\frac14=\\alpha^2\\ \\Rightarrow\\ \\left(\\alpha-\\frac12\\right)^2=0\\ \\Rightarrow\\ \\alpha=\\frac12$$\n\n$$v=\\frac q2\\sqrt{\\frac{k}{mr}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm27-f37",
@@ -368,7 +384,8 @@
    "312 kW",
    "624 kW"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidade do som no gás A**, com $\\gamma=\\dfrac53$:\n\n$$v=\\sqrt{\\frac{\\gamma RT}{M}}=\\sqrt{\\frac{5\\cdot8\\cdot300}{3\\cdot0{,}1}}=200\\ \\mathrm{m/s}$$\n\n**Frequência.** No terceiro harmônico do tubo fechado nas duas pontas, $L=\\dfrac{3\\lambda}{2}$:\n\n$$\\lambda=5\\ \\mathrm{m}\\qquad f=\\frac{200}{5}=40\\ \\mathrm{Hz}$$\n\n**Temperaturas do ciclo**, com $TV^{\\gamma-1}$ constante nas adiabáticas e $8^{2/3}=4$:\n\n$$T_2=4\\cdot100=400\\ \\mathrm{K}\\qquad T_4=\\frac{800}{4}=200\\ \\mathrm{K}$$\n\n**Trabalho por ciclo**, com $C_V=\\dfrac32R=12\\ \\mathrm{J/(mol\\cdot K)}$:\n\n$$\\tau=12(800-400)-12(200-100)=3600\\ \\mathrm{J}$$\n\n**Potência:** $P=3600\\cdot40=144\\ \\mathrm{kW}$. **Alternativa B.**"
  },
  {
   "id": "efomm27-f38",
@@ -390,7 +407,8 @@
    "150",
    "200"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidade máxima.** Ela ocorre onde a força da mola equilibra o atrito:\n\n$$kx=\\mu_cmg=0{,}4\\cdot2\\cdot10=8\\ \\mathrm{N}$$\n\n**Energia dissipada** até esse ponto:\n\n$$\\Delta E=\\mu_cmg(x_0-x)=8\\left(0{,}32-\\frac8k\\right)$$\n\n**Observação:** com a perda de $0{,}64\\ \\mathrm{J}$ do enunciado, a conta dá $x=0{,}24\\ \\mathrm{m}$ e $k\\approx33{,}3\\ \\mathrm{N/m}$, valor que não está entre as opções. O gabarito preliminar indica $50\\ \\mathrm{N/m}$, para o qual $x=0{,}16\\ \\mathrm{m}$ e a perda seria de $8\\cdot0{,}16=1{,}28\\ \\mathrm{J}$, o dobro da informada. Mantém-se aqui o gabarito da banca. **Alternativa B.**"
  },
  {
   "id": "efomm27-f39",
@@ -412,7 +430,8 @@
    "14,1",
    "20,0"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Interferência destrutiva.** As fontes emitem em fase, e a distância entre elas deve ser um número ímpar de meios comprimentos de onda. Na condição fundamental:\n\n$$d=\\frac\\lambda2\\ \\Rightarrow\\ \\lambda=2\\cdot5=10\\ \\mathrm{m}$$\n\n**Velocidade:**\n\n$$\\lambda=\\frac{V^2}{g}\\ \\Rightarrow\\ V=\\sqrt{10\\cdot10}=10{,}0\\ \\mathrm{m/s}$$\n\n**Observação:** as ordens superiores, $d=\\dfrac{3\\lambda}{2},\\ \\dfrac{5\\lambda}{2},\\ \\ldots$, dariam velocidades menores ($5{,}8\\ \\mathrm{m/s}$, $4{,}5\\ \\mathrm{m/s}$, etc.), que não aparecem nas opções. A resposta da banca considera só a condição fundamental. **Alternativa C.**"
  },
  {
   "id": "efomm27-f40",
@@ -433,6 +452,7 @@
    "$\\left(1-\\dfrac{1}{k^2}\\right)$",
    "$\\dfrac{k-1}{k+1}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A capacitância e a distância entre as placas não mudam:\n\n$$\\frac{\\varepsilon_0A_0}{d}=\\frac{k\\varepsilon_0A_f}{d}\\ \\Rightarrow\\ A_f=\\frac{A_0}{k}$$\n\n**Variação relativa da área:**\n\n$$\\frac{A_f-A_0}{A_0}=\\frac1k-1=-\\left(1-\\frac1k\\right)$$\n\n**Observação:** a razão pedida é negativa, pois a área diminui. O gabarito traz o módulo dessa variação, $1-\\dfrac1k$. **Alternativa B.**"
  }
 ]

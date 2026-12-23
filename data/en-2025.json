@@ -19,7 +19,8 @@
    "$\\left(\\dfrac{1}{\\kappa-1}\\right)\\rho_0$",
    "$(\\kappa-1)\\rho_0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $V$ o volume de cada esfera, de densidade $\\rho$. A tangente do ângulo do fio com a vertical é a razão entre a força elétrica e o peso aparente.\n\n**Ângulos iguais:**\n\n$$\\frac{F_{AR}/\\kappa}{(\\rho-\\rho_0)Vg}=\\frac{F_{AR}}{\\rho Vg}$$\n\n$$\\rho=\\kappa(\\rho-\\rho_0)\\ \\Rightarrow\\ \\rho=\\left(\\frac{\\kappa}{\\kappa-1}\\right)\\rho_0$$\n\n**Alternativa B.**"
  },
  {
   "id": "en25-f02",
@@ -41,7 +42,8 @@
    "$\\dfrac{5}{2}$",
    "$3$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O empuxo atua na profundidade $d$, e o peso, em todo o percurso $d+h_{max}$. A bola parte do repouso e para no ponto mais alto:\n\n$$\\rho_aVgd=\\rho_bVg(d+h_{max})$$\n\nNo gráfico, a reta forma $45^\\circ$ com o eixo, e $h_{max}=d$:\n\n$$\\frac{\\rho_a}{\\rho_b}=\\frac{2d}{d}=2$$\n\n**Alternativa C.**"
  },
  {
   "id": "en25-f03",
@@ -63,7 +65,8 @@
    "$\\dfrac{3}{2}\\dfrac{\\pi R}{T}$",
    "$2\\dfrac{\\pi R}{T}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Raio da órbita 2**, pela terceira lei de Kepler:\n\n$$\\left(\\frac{R_2}{R}\\right)^3=\\left(\\frac{8T}{T}\\right)^2=64\\ \\Rightarrow\\ R_2=4R$$\n\n**Velocidades:**\n\n$$v_1=\\frac{2\\pi R}{T}\\qquad v_2=\\frac{2\\pi\\cdot4R}{8T}=\\frac{\\pi R}{T}$$\n\nNa menor separação, as velocidades têm a mesma direção e o mesmo sentido:\n\n$$v_{rel}=v_1-v_2=\\frac{\\pi R}{T}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en25-f04",
@@ -85,7 +88,8 @@
    "$\\dfrac{9}{4}g$",
    "$\\dfrac{5}{2}g$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Bloco.** A aceleração ao longo do plano é $g\\,\\mathrm{sen}\\,30^\\circ$, e a componente vertical é\n\n$$a_y=g\\,\\mathrm{sen}^230^\\circ=\\frac g4$$\n\n**Centro de massa.** A cunha está em repouso:\n\n$$a_{CM,y}=\\frac{m\\,a_y}{M+m}=\\frac{m}{10m}\\cdot\\frac g4=\\frac{g}{40}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en25-f05",
@@ -107,7 +111,8 @@
    "$7{,}20\\times 10^{-4}$",
    "$3{,}60\\times 10^{-4}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O campo existe apenas no interior do solenoide, e o fluxo na bobina depende do diâmetro $D$.\n\n**Taxa de variação do campo**, com $\\dfrac{\\Delta I}{\\Delta t}=0{,}5\\ \\mathrm{A/s}$ e $\\pi=3$:\n\n$$\\frac{\\Delta B}{\\Delta t}=\\mu_0n\\frac{\\Delta I}{\\Delta t}=12\\cdot10^{-7}\\cdot10^4\\cdot0{,}5=6\\cdot10^{-3}\\ \\mathrm{T/s}$$\n\n**Área do solenoide:** $\\pi\\cdot(0{,}02)^2=1{,}2\\cdot10^{-3}\\ \\mathrm{m^2}$.\n\n**Fem:**\n\n$$|\\varepsilon|=100\\cdot1{,}2\\cdot10^{-3}\\cdot6\\cdot10^{-3}=7{,}20\\cdot10^{-4}\\ \\mathrm{V}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en25-f06",
@@ -128,7 +133,8 @@
    "$1{,}5$",
    "$2{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Componentes da velocidade:** $v_x=2t$ e $v_y=2(t-1)$.\n\n$$v^2=4t^2+4(t-1)^2=8t^2-8t+4$$\n\nEssa função do segundo grau é mínima em\n\n$$t=\\frac{8}{2\\cdot8}=0{,}5\\ \\mathrm{s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en25-f07",
@@ -151,7 +157,8 @@
    "$\\sqrt{2}/6$",
    "$1$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Antes da colisão**, na posição $\\dfrac A2$:\n\n$$m_1v^2=k\\left(A^2-\\frac{A^2}{4}\\right)=\\frac{3kA^2}{4}$$\n\n**Colisão.** Os blocos ficam com a mesma velocidade:\n\n$$m_1v=(m_1+m_2)v'\\ \\Rightarrow\\ v'=\\frac v3$$\n\n**Nova amplitude.** Os blocos se separam em seguida, pois a mola freia apenas o bloco 1:\n\n$$\\frac{kA'^2}{2}=\\frac k2\\cdot\\frac{A^2}{4}+\\frac{m_1v^2}{2\\cdot9}=\\frac{kA^2}{2}\\left(\\frac14+\\frac{1}{12}\\right)$$\n\n$$\\frac{A'}{A}=\\sqrt{\\frac13}=\\frac{\\sqrt3}{3}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en25-f08",
@@ -173,7 +180,8 @@
    "$\\dfrac{v^2}{g}\\mathrm{cotg}\\,2\\theta$",
    "$\\dfrac{v^2}{2g}\\mathrm{cotg}\\,2\\theta$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Carro em repouso**, na iminência de deslizar para dentro:\n\n$$\\mu=\\mathrm{tg}\\,\\theta$$\n\n**Carro com velocidade $v$**, na iminência de derrapar para fora. O atrito atua para baixo da pista, e a reação total do piso forma com a vertical um ângulo $\\theta+\\mathrm{arctg}\\,\\mu=2\\theta$:\n\n$$\\frac{v^2}{Rg}=\\mathrm{tg}\\,2\\theta\\ \\Rightarrow\\ R=\\frac{v^2}{g}\\,\\mathrm{cotg}\\,2\\theta$$\n\n**Alternativa D.**"
  },
  {
   "id": "en25-f09",
@@ -197,7 +205,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Potencial.** Ele diminui no sentido do campo, a uma taxa de $4{,}0\\ \\mathrm{V/m}$, e vale $60\\ \\mathrm{V}$ em $x=5{,}0\\ \\mathrm{m}$:\n\n$$V(x)=80-4x$$\n\n**Energia potencial:**\n\n$$E_P=qV=-3{,}0\\cdot10^{-6}(80-4x)=(-24+1{,}2x)\\cdot10^{-5}\\ \\mathrm{J}$$\n\nO gráfico é uma reta crescente que corta o eixo vertical em $-24\\cdot10^{-5}\\ \\mathrm{J}$ e o eixo $x$ em $20\\ \\mathrm{m}$. **Alternativa E.**"
  },
  {
   "id": "en25-f10",
@@ -219,7 +228,8 @@
    "$12$",
    "$25$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Bernoulli** na tubulação horizontal, com vazão $Q=A_1v_1=A_2v_2$:\n\n$$p_2-p_1=\\frac{\\rho}{2}(v_1^2-v_2^2)=\\frac{\\rho Q^2}{2}A_1^{-2}-\\frac{\\rho Q^2}{2A_2^2}$$\n\n**Comparando com a expressão dada:**\n\n$$\\frac{\\rho Q^2}{2}=18\\cdot10^3\\ \\Rightarrow\\ Q^2=36\\ \\Rightarrow\\ Q=6{,}0\\ \\mathrm{m^3/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en25-f11",
@@ -240,7 +250,8 @@
    "$y(x,t) = 0{,}4\\,\\mathrm{sen}\\,(2\\pi x + 0{,}2\\pi t)$",
    "$y(x,t) = 0{,}2\\,\\mathrm{sen}\\,(\\pi x + 0{,}1\\pi t + 0{,}5\\pi)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Leitura do gráfico.** A amplitude é $0{,}2\\ \\mathrm{m}$, e o comprimento de onda é $2\\ \\mathrm{m}$:\n\n$$k=\\frac{2\\pi}{2}=\\pi\\ \\mathrm{rad/m}$$\n\nEm $t=0$, $y=0{,}2\\,\\mathrm{sen}(\\pi x)$, sem fase inicial.\n\n**Em $t=5{,}0\\ \\mathrm{s}$**, a curva pontilhada é a inicial deslocada $0{,}5\\ \\mathrm{m}$ para a esquerda, e $y(0)=0{,}2\\ \\mathrm{m}$. Na função com sinal positivo:\n\n$$5\\omega=\\frac\\pi2\\ \\Rightarrow\\ \\omega=0{,}1\\pi\\ \\mathrm{rad/s}$$\n\n$$y=0{,}2\\,\\mathrm{sen}(\\pi x+0{,}1\\pi t)$$\n\nCom o sinal negativo e $\\omega=0{,}1\\pi$, seria $y(0)=-0{,}2\\ \\mathrm{m}$ em $t=5{,}0\\ \\mathrm{s}$, contra o gráfico. **Alternativa A.**"
  },
  {
   "id": "en25-f12",
@@ -261,7 +272,8 @@
    "$3{,}4\\times 10^7$",
    "$5{,}9\\times 10^7$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "As paredes impedem a dilatação $\\Delta L=L\\alpha\\Delta\\theta$ que a barra teria livre. A tensão correspondente é\n\n$$\\frac FA=Y\\frac{\\Delta L}{L}=Y\\alpha\\Delta\\theta=7{,}0\\cdot10^{10}\\cdot2{,}4\\cdot10^{-5}\\cdot20\\approx3{,}4\\cdot10^7\\ \\mathrm{Pa}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en25-f13",
@@ -283,7 +295,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade da maçã no referencial de Beatriz:**\n\n$$v_x=0{,}300-3{,}30=-3{,}00\\ \\mathrm{m/s}\\qquad v_y=0{,}500-10t$$\n\n**Energia cinética**, com $m=0{,}040\\ \\mathrm{kg}$:\n\n$$E_c=0{,}020\\left[9{,}00+(0{,}500-10t)^2\\right]$$\n\n**Em $t=0$:** $E_c=0{,}020\\cdot9{,}25=18{,}5\\cdot10^{-2}\\ \\mathrm{J}$.\n\nA curva é uma parábola com concavidade para cima. Ela passa por um mínimo pouco pronunciado em $t=0{,}05\\ \\mathrm{s}$ e depois cresce. O gráfico (C) é o que parte de $18{,}5$. **Alternativa C.**"
  },
  {
   "id": "en25-f14",
@@ -305,7 +318,8 @@
    "$\\dfrac{24V}{B^2D^2}$",
    "$\\dfrac{32V}{B^2D^2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Raio da trajetória.** Os íons entram e saem perpendicularmente aos lados do setor, e o centro da trajetória é O. O lado do setor forma $30^\\circ$ com a vertical e $60^\\circ$ com OA:\n\n$$R=\\frac D2\\cos60^\\circ=\\frac D4$$\n\n**Aceleração e força magnética:**\n\n$$qV=\\frac{mv^2}{2}\\qquad R=\\frac{mv}{qB}\\ \\Rightarrow\\ \\frac qm=\\frac{2V}{B^2R^2}$$\n\n$$\\frac qm=\\frac{2V\\cdot16}{B^2D^2}=\\frac{32V}{B^2D^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en25-f15",
@@ -328,7 +342,8 @@
    "$1{,}13$",
    "$1{,}20$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Deformação no equilíbrio:**\n\n$$kx_0=mg\\,\\mathrm{sen}\\,30^\\circ\\ \\Rightarrow\\ x_0=\\frac{10}{500}=2{,}00\\ \\mathrm{cm}$$\n\n**Oscilação.** A amplitude é $A=x_2-x_1=5{,}00\\ \\mathrm{cm}$, em torno da posição de equilíbrio. Em $x_3=L$, a mola está sem deformação, e o bloco está a $2{,}00\\ \\mathrm{cm}$ do equilíbrio:\n\n$$E_c=\\frac k2(A^2-x_0^2)=250\\,(25-4)\\cdot10^{-4}=52{,}5\\cdot10^{-2}\\ \\mathrm{J}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en25-f16",
@@ -350,7 +365,8 @@
    "$(Q_{BC}-Q_{DA})/Q_{BC}$",
    "$(Q_{BC}+Q_{DA})/Q_{BC}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Os processos AB e CD são adiabáticos. O gás recebe calor apenas em BC e cede calor apenas em DA.\n\n**Trabalho no ciclo:** $W=Q_{BC}-Q_{DA}$.\n\n**Rendimento:**\n\n$$\\eta=\\frac{W}{Q_{BC}}=\\frac{Q_{BC}-Q_{DA}}{Q_{BC}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en25-f17",
@@ -372,7 +388,8 @@
    "$6{,}7\\times 10^1$",
    "$5{,}0\\times 10^1$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Diferença de temperatura:**\n\n$$\\Delta T=\\frac59(40-4{,}0)=20\\ {}^\\circ\\mathrm{C}$$\n\n**Resistências térmicas em série:**\n\n$$R_1=\\frac{0{,}10}{0{,}10\\cdot3{,}0}=\\frac13\\ {}^\\circ\\mathrm{C/W}\\qquad R_2=\\frac{0{,}040}{0{,}20\\cdot3{,}0}=\\frac{1}{15}\\ {}^\\circ\\mathrm{C/W}$$\n\n$$R=\\frac{6}{15}=0{,}40\\ {}^\\circ\\mathrm{C/W}$$\n\n**Fluxo:**\n\n$$\\phi=\\frac{20}{0{,}40}=5{,}0\\cdot10^1\\ \\mathrm{W}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en25-f18",
@@ -393,7 +410,8 @@
    "(V) (V) (V)",
    "(F) (F) (V)"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**(F)** Com $\\alpha=\\beta$ e $F_1=F_2=F$, os torques das componentes verticais em relação ao centro de massa se cancelam. As componentes horizontais têm sentidos opostos e formam um binário:\n\n$$\\tau=F\\,\\mathrm{sen}\\,\\alpha\\cdot L\\,\\mathrm{sen}\\,\\theta$$\n\nEle só é nulo para $\\alpha=0$.\n\n**(F)** Se os ângulos são diferentes, as componentes horizontais $F\\,\\mathrm{sen}\\,\\alpha$ e $F\\,\\mathrm{sen}\\,\\beta$ não se equilibram. Além disso, a soma das componentes verticais precisa ser igual ao peso.\n\n**(V)** Forças verticais de módulo $\\dfrac{mg}{2}$ nas extremidades equilibram o peso, e seus torques em relação ao centro de massa se cancelam.\n\n**Alternativa E.**"
  },
  {
   "id": "en25-f19",
@@ -415,7 +433,8 @@
    "$\\dfrac{2Qv}{d}$",
    "$\\dfrac{4Qv}{d}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Os capacitores estão em paralelo, com a mesma tensão. As capacitâncias são\n\n$$C_1=\\frac{\\varepsilon_0A}{d+vt}\\qquad C_2=\\frac{\\varepsilon_0A}{d-vt}$$\n\n**Carga em $C_1$:**\n\n$$Q_1=Q\\frac{C_1}{C_1+C_2}=Q\\,\\frac{d-vt}{2d}$$\n\n**Corrente.** É a taxa com que a carga deixa $C_1$:\n\n$$i=\\left|\\frac{\\Delta Q_1}{\\Delta t}\\right|=\\frac{Qv}{2d}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en25-f20",
@@ -437,7 +456,8 @@
    "$1{,}1\\times 10^2$",
    "$2{,}0\\times 10^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A ambulância A se afasta do receptor, e B se aproxima:\n\n$$f_A=\\frac{100}{1+0{,}1}\\approx90{,}9\\ \\mathrm{Hz}\\qquad f_B=\\frac{100}{1-0{,}1}\\approx111{,}1\\ \\mathrm{Hz}$$\n\n$$f_{bat}=f_B-f_A\\approx20\\ \\mathrm{Hz}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en25-f21",
@@ -459,7 +479,8 @@
    "$7{,}5\\times 10^1$",
    "$1{,}3\\times 10^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O processo é isobárico, pois o êmbolo é livre e sobe com velocidade constante.\n\n**Trabalho:**\n\n$$W=P\\Delta V=10^5\\cdot\\pi\\cdot(0{,}05)^2\\cdot\\frac{0{,}05}{\\pi}=12{,}5\\ \\mathrm{J}$$\n\n**Energia interna** do gás diatômico, com $nR\\Delta T=P\\Delta V$:\n\n$$\\Delta U=\\frac52nR\\Delta T=\\frac52\\cdot12{,}5\\approx3{,}1\\cdot10^1\\ \\mathrm{J}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en25-f22",
@@ -481,6 +502,7 @@
    "(F)(V)(F)(V)",
    "(F)(F)(V)(F)"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Índices de refração.** Com a mesma frequência:\n\n$$\\frac{n_2}{n_1}=\\frac{\\lambda_1}{\\lambda_2}=\\frac{\\sqrt2}{2}$$\n\nO meio 1 é o mais refringente, e a primeira e a terceira sentenças são falsas.\n\n**Lei de Snell.** Os ângulos $\\alpha$ e $\\beta$ são medidos entre as frentes de onda e a normal. Os ângulos de incidência e de refração são os complementos deles:\n\n$$n_1\\cos\\alpha=n_2\\cos\\beta\\ \\Rightarrow\\ \\cos\\beta=\\sqrt2\\cos\\alpha$$\n\n**Condição de refração:** $\\cos\\alpha\\le\\dfrac{\\sqrt2}{2}$, isto é, $\\alpha\\ge45^\\circ$. A segunda sentença é verdadeira.\n\n**Quarta sentença.** Para $\\beta=60^\\circ$, $\\cos\\alpha=\\dfrac{\\sqrt2}{4}$ e $\\mathrm{sen}\\,\\alpha=\\dfrac{\\sqrt{14}}{4}$. Ela é falsa.\n\n**Alternativa C.**"
  }
 ]

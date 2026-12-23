@@ -20,7 +20,8 @@
    "Em todo movimento espontâneo de cargas elétricas num campo elétrico, a energia potencial elétrica diminui.",
    "O potencial elétrico é constante em todos os pontos da superfície externa de um condutor em equilíbrio eletroestático."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A opção incorreta é a B. Uma carga abandonada em repouso se desloca espontaneamente para pontos de menor energia potencial, $E_p=qV$. As cargas positivas vão para pontos de menor potencial, e só as negativas vão para pontos de maior potencial.\n\nAs demais estão corretas:\n\n- **A e E:** no condutor em equilíbrio eletrostático, o campo interno é nulo e o potencial é constante.\n- **C:** $C=4\\pi\\varepsilon_0R$.\n- **D:** a força elétrica realiza trabalho positivo, e a energia potencial diminui.\n\n**Alternativa B.**"
  },
  {
   "id": "en22-f02",
@@ -43,7 +44,8 @@
    "$165\\ \\mathrm{N}$",
    "$175\\ \\mathrm{N}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Pressão no nível do êmbolo 1:**\n\n$$p=\\frac{mg}{A_2}+\\rho gh=\\frac{2400}{0{,}02}+800\\cdot10\\cdot0{,}50=124\\,000\\ \\mathrm{N/m^2}$$\n\n**Força no êmbolo 1:**\n\n$$F_1=pA_1=124\\,000\\cdot0{,}01=1240\\ \\mathrm{N}$$\n\n**Haste articulada.** O fio puxa a extremidade, com braço $2b$, e o suporte está a $b$ da articulação:\n\n$$T\\cdot2b=F_1b\\ \\Rightarrow\\ T=620\\ \\mathrm{N}$$\n\n**Roldanas.** Cada uma das duas roldanas móveis reduz a força à metade:\n\n$$F=\\frac{620}{4}=155\\ \\mathrm{N}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en22-f03",
@@ -64,7 +66,8 @@
    "$-24\\ \\mathrm{V}$",
    "$-26\\ \\mathrm{V}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Não há corrente no ramo BC, e o circuito tem uma única malha.\n\n**Corrente**, no sentido horário (E, G, A, B, D):\n\n$$12+16-14=(1{,}0+2{,}0+3{,}0+1{,}0)\\,i\\ \\Rightarrow\\ i=2{,}0\\ \\mathrm{A}$$\n\n**Potenciais em relação a E:**\n\n$$V_G=V_E-14-2{,}0\\cdot2{,}0=V_E-18$$\n\n$$V_B=V_D=V_E-12+1{,}0\\cdot2{,}0=V_E-10$$\n\n$$V_C=V_B+12=V_E+2$$\n\n**Diferença pedida:**\n\n$$V_G-V_C=-18-2=-20\\ \\mathrm{V}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en22-f04",
@@ -85,7 +88,8 @@
    "$8$",
    "$9$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O empuxo adicional equilibra o peso do surfista:\n\n$$\\rho A\\,\\Delta h\\,g=mg\\ \\Rightarrow\\ \\Delta h=\\frac{70}{10^3\\cdot1}=0{,}07\\ \\mathrm{m}=7\\ \\mathrm{cm}$$\n\n**Altura submersa:** $2+7=9\\ \\mathrm{cm}$. **Alternativa E.**"
  },
  {
   "id": "en22-f05",
@@ -108,7 +112,8 @@
    "$14\\ \\mathrm{m}$",
    "$16\\ \\mathrm{m}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Recuo.** Considera-se que os $400\\ \\mathrm{m/s}$ são medidos em relação ao solo. A quantidade de movimento horizontal se conserva:\n\n$$1000V=60\\cdot400\\cdot\\cos60^\\circ\\ \\Rightarrow\\ V=12\\ \\mathrm{m/s}$$\n\n**Região com atrito:**\n\n$$d=\\frac{V^2}{2\\mu_cg}=\\frac{144}{2\\cdot0{,}60\\cdot10}=12\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en22-f06",
@@ -130,7 +135,8 @@
    "$1040\\ \\mathrm{s}$",
    "$1100\\ \\mathrm{s}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Por ciclo.** A eficiência é a razão entre o calor retirado da fonte fria e o trabalho recebido:\n\n$$Q_F=0{,}40W\\qquad Q_F+W=1400\\ \\Rightarrow\\ W=1000\\ \\mathrm{J},\\quad Q_F=400\\ \\mathrm{J}$$\n\n**Taxa de resfriamento:** $5{,}00\\cdot400=2000\\ \\mathrm{W}$.\n\n**Calor a retirar da água:**\n\n$$Q=4{,}00\\cdot4200\\cdot25+4{,}00\\cdot3{,}00\\cdot10^5=1{,}62\\cdot10^6\\ \\mathrm{J}$$\n\n$$t=\\frac{1{,}62\\cdot10^6}{2000}=810\\ \\mathrm{s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en22-f07",
@@ -152,7 +158,8 @@
    "$1{,}46\\times 10^3$",
    "$1{,}51\\times 10^3$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Polias dentadas.** B e C têm a mesma velocidade na borda:\n\n$$v_B=2{,}00\\cdot10{,}0=20{,}0\\ \\mathrm{m/s}\\ \\Rightarrow\\ \\omega_B=\\frac{20{,}0}{0{,}100}=200\\ \\mathrm{rad/s}$$\n\n**Polia A**, solidária a B:\n\n$$v_A=200\\cdot0{,}180=36{,}0\\ \\mathrm{m/s}$$\n\n**Polia M**, ligada a A pela correia:\n\n$$\\omega_M=\\frac{36{,}0}{0{,}250}=144\\ \\mathrm{rad/s}$$\n\n$$n=\\frac{144\\cdot60}{2\\cdot3{,}14}\\approx1{,}38\\cdot10^3\\ \\mathrm{rpm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en22-f08",
@@ -173,7 +180,8 @@
    "$50\\ \\mathrm{kg}$",
    "$55\\ \\mathrm{kg}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O fio, os $4{,}0\\ \\mathrm{m}$ da prateleira e os $3{,}0\\ \\mathrm{m}$ da parede formam um triângulo retângulo de hipotenusa $5{,}0\\ \\mathrm{m}$. Logo, $\\mathrm{sen}\\,\\theta=0{,}60$.\n\n**Torque nulo em relação à parede**, com a tração máxima:\n\n$$1000\\cdot0{,}60\\cdot4{,}0=50\\cdot3{,}0+10m\\cdot5{,}0$$\n\n$$2400=150+50m\\ \\Rightarrow\\ m=45\\ \\mathrm{kg}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en22-f09",
@@ -195,7 +203,8 @@
    "Em uma transformação cíclica de uma dada massa de um gás perfeito, o calor total trocado é igual ao trabalho realizado.",
    "É impossível construir uma máquina, operando em ciclos, cujo único efeito seja retirar calor de uma fonte e convertê-lo integralmente em trabalho."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A opção incorreta é a A. O trabalho é a área sob a curva no diagrama $p\\times V$ e depende do caminho entre os estados.\n\nAs demais estão corretas:\n\n- **B:** a energia interna do gás perfeito depende só da temperatura.\n- **C:** na expansão isobárica, $Q=W+\\Delta U$, com $\\Delta U>0$.\n- **D:** no ciclo, $\\Delta U=0$ e $Q=W$.\n- **E:** é o enunciado de Kelvin-Planck da segunda lei.\n\n**Alternativa A.**"
  },
  {
   "id": "en22-f10",
@@ -218,7 +227,8 @@
    "$6$",
    "$7$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Energia inicial.** O bloco está a $2\\cdot\\mathrm{sen}\\,30^\\circ=1\\ \\mathrm{m}$ de altura:\n\n$$E=\\frac{20\\cdot1^2}{2}+1\\cdot10\\cdot1=20\\ \\mathrm{J}$$\n\n**Energia dissipada no atrito:** $0{,}2\\cdot10\\cdot1=2\\ \\mathrm{J}$.\n\n**No ponto A:**\n\n$$\\frac{1\\cdot v^2}{2}=18\\ \\Rightarrow\\ v=6\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en22-f11",
@@ -240,7 +250,8 @@
    "$\\dfrac{\\sqrt[3]{2}}{2}$",
    "$4$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Raios**, pela terceira lei de Kepler:\n\n$$\\left(\\frac{r_2}{r_1}\\right)^3=\\left(\\frac{T_2}{T_1}\\right)^2=8\\ \\Rightarrow\\ \\frac{r_2}{r_1}=2$$\n\n**Energia cinética** na órbita circular: $E_C=\\dfrac{GMm}{2r}$.\n\n$$\\frac{E_{C1}}{E_{C2}}=\\frac{m_1}{m_2}\\cdot\\frac{r_2}{r_1}=2\\cdot2=4$$\n\n**Alternativa E.**"
  },
  {
   "id": "en22-f12",
@@ -262,7 +273,8 @@
    "$2\\times 10^{-7}\\ \\mathrm{T}$; sentido negativo",
    "$2\\times 10^{-8}\\ \\mathrm{T}$; sentido positivo"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Seletor de velocidades.** Sem desvio, as forças elétrica e magnética têm o mesmo módulo:\n\n$$qE=qvB\\ \\Rightarrow\\ v=\\frac{10}{5\\cdot10^{-2}}=200\\ \\mathrm{m/s}$$\n\n**Região cinza:**\n\n$$B'=\\frac{mv}{qR}=\\frac{1{,}6\\cdot10^{-31}\\cdot200}{1{,}6\\cdot10^{-19}\\cdot10^{-2}}=2\\cdot10^{-8}\\ \\mathrm{T}$$\n\n**Sentido.** A partícula negativa se move em $+y$ e é desviada para $+x$. Para uma carga positiva, a força seria em $-x$, e $\\hat j\\times(-\\hat k)=-\\hat i$. O campo está no sentido negativo de $z$. **Alternativa B.**"
  },
  {
   "id": "en22-f13",
@@ -283,7 +295,8 @@
    "$8{,}0\\ \\mathrm{m/s}$",
    "$10\\ \\mathrm{m/s}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O alvo está $1{,}0\\ \\mathrm{m}$ acima do ponto de lançamento e a $8{,}0\\ \\mathrm{m}$ na horizontal.\n\n**Equação da trajetória:**\n\n$$y=x\\,\\mathrm{tg}\\,37^\\circ-\\frac{gx^2}{2v_0^2\\cos^237^\\circ}$$\n\n$$1{,}0=8{,}0\\cdot0{,}75-\\frac{10\\cdot64}{2v_0^2\\cdot0{,}64}\\ \\Rightarrow\\ \\frac{500}{v_0^2}=5{,}0\\ \\Rightarrow\\ v_0=10\\ \\mathrm{m/s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en22-f14",
@@ -305,7 +318,8 @@
    "$0{,}25\\ \\mathrm{m}$",
    "$0{,}40\\ \\mathrm{m}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Antes de abrir a válvula.** As pressões na interface entre a água e o óleo são iguais:\n\n$$P_{atm}+\\rho_ag(h_0+d)=P_{gas}+\\rho_ogd$$\n\n$$2500+10\\,000d=3000+8000d\\ \\Rightarrow\\ d=0{,}250\\ \\mathrm{m}$$\n\n**Depois de abrir.** O nível da água em $A_1$ desce $x$, e a interface em $A_2$ sobe $x$. Como $A_3$ é a metade de $A_2$, o óleo sobe $2x$ nesse ramo.\n\n- coluna de água acima da interface: $h_0+d-2x=0{,}500-2x$;\n- coluna de óleo acima da interface: $d+2x-x=0{,}250+x$.\n\n**Equilíbrio**, com os dois ramos à pressão atmosférica:\n\n$$1000(0{,}500-2x)=800(0{,}250+x)\\ \\Rightarrow\\ x=\\frac{300}{2800}\\approx0{,}11\\ \\mathrm{m}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en22-f15",
@@ -326,7 +340,8 @@
    "$\\dfrac{12kq^2}{L^2}$",
    "$\\dfrac{4kq^2}{3L^2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Geometria.** As esferas formam um triângulo equilátero inscrito na circunferência de raio $R=L\\,\\mathrm{sen}\\,30^\\circ=\\dfrac L2$. O lado é\n\n$$a=R\\sqrt3=\\frac{L\\sqrt3}{2}$$\n\n**Força entre duas esferas:**\n\n$$F=\\frac{kq^2}{a^2}=\\frac{4kq^2}{3L^2}$$\n\n**Resultante** de duas forças iguais que formam $60^\\circ$:\n\n$$F_R=F\\sqrt3=\\frac{4\\sqrt3\\,kq^2}{3L^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en22-f16",
@@ -348,7 +363,8 @@
    "$26\\ \\mathrm{N}$",
    "$32\\ \\mathrm{N}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Comprimento da corda.** Com a mesma tração, a frequência é inversamente proporcional ao comprimento:\n\n$$392\\,L=440\\,(L-0{,}10)\\ \\Rightarrow\\ L=\\frac{44}{48}\\approx0{,}917\\ \\mathrm{m}$$\n\n**Nova corda**, com todo o comprimento em $440\\ \\mathrm{Hz}$:\n\n$$v=2Lf=2\\cdot0{,}917\\cdot440\\approx807\\ \\mathrm{m/s}$$\n\n$$T=\\mu v^2=4{,}0\\cdot10^{-5}\\cdot807^2\\approx26\\ \\mathrm{N}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en22-f17",
@@ -369,7 +385,8 @@
    "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)+1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)-1\\right]^{-1}$",
    "$v\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)-1\\right]\\cdot\\left[\\left(\\dfrac{f_0}{f_r}\\right)\\left(\\dfrac{v-u_s}{v+u_s}\\right)+1\\right]^{-1}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Seja $u_t$ a velocidade do torpedo, que está à frente do submarino.\n\n**Sinal recebido pelo torpedo:**\n\n$$f'=f_0\\,\\frac{v-u_t}{v-u_s}$$\n\n**Sinal refletido, recebido pelo submarino:**\n\n$$f_r=f'\\,\\frac{v+u_s}{v+u_t}$$\n\n**Combinando:**\n\n$$\\frac{v+u_t}{v-u_t}=\\left(\\frac{f_0}{f_r}\\right)\\left(\\frac{v+u_s}{v-u_s}\\right)=K\\ \\Rightarrow\\ u_t=v\\,\\frac{K-1}{K+1}$$\n\nÉ a expressão da opção A.\n\n**Alternativa A.**"
  },
  {
   "id": "en22-f18",
@@ -391,7 +408,8 @@
    "$850\\ \\mathrm{Hz}$",
    "$910\\ \\mathrm{Hz}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "No tubo com uma extremidade fechada, só há harmônicos ímpares:\n\n$$f=(2n-1)\\frac{v}{4L}=(2n-1)\\cdot\\frac{340}{4\\cdot0{,}500}=(2n-1)\\cdot170\\ \\mathrm{Hz}$$\n\nAs frequências são $170$, $510$, $850$, $1190\\ \\mathrm{Hz}$, etc. Na faixa de $600$ a $1000\\ \\mathrm{Hz}$, só há $850\\ \\mathrm{Hz}$. **Alternativa D.**"
  },
  {
   "id": "en22-f19",
@@ -414,7 +432,8 @@
    "$75\\ \\mathrm{m}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o enunciado chama $1{,}0\\ \\mathrm{cm}$ de raio e também de diâmetro do filete.\n\n**Cálculo com o raio passando de $1{,}0\\ \\mathrm{cm}$ a $0{,}50\\ \\mathrm{cm}$.** A saída está $5{,}0\\ \\mathrm{m}$ abaixo da superfície da água:\n\n$$v_0^2=2\\cdot10\\cdot5{,}0=100\\ \\mathrm{m^2/s^2}$$\n\nA área cai à quarta parte, e $v=4v_0$:\n\n$$16v_0^2=v_0^2+2gh\\ \\Rightarrow\\ h=\\frac{15\\cdot100}{20}=75\\ \\mathrm{m}$$\n\nSe $1{,}0\\ \\mathrm{cm}$ fosse o diâmetro, o raio inicial já seria $0{,}50\\ \\mathrm{cm}$, e não haveria queda a calcular."
  },
  {
   "id": "en22-f20",
@@ -435,7 +454,8 @@
    "$\\sqrt{\\dfrac{4}{3}}$",
    "$\\dfrac{3}{2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O ângulo de refringência do prisma é $90^\\circ$.\n\n**Ângulo de emergência:**\n\n$$\\theta=i_1+i_2-A\\ \\Rightarrow\\ 30^\\circ=60^\\circ+i_2-90^\\circ\\ \\Rightarrow\\ i_2=60^\\circ$$\n\n**Ângulos internos.** Como $i_1=i_2$, os dois são iguais, e a soma deles é $90^\\circ$: $r_1=r_2=45^\\circ$.\n\n**Lei de Snell:**\n\n$$n=\\frac{\\mathrm{sen}\\,60^\\circ}{\\mathrm{sen}\\,45^\\circ}=\\frac{\\sqrt3}{\\sqrt2}=\\sqrt{\\frac32}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en22-f21",
@@ -457,7 +477,8 @@
    "$1{,}3\\ \\mathrm{kg}$",
    "$1{,}5\\ \\mathrm{kg}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "No referencial do elevador, a gravidade aparente é $g'=10+1{,}0=11\\ \\mathrm{m/s^2}$. Seja $a$ a aceleração das massas em relação à roldana.\n\n**Massa A:**\n\n$$5{,}0\\cdot11-20=5{,}0a\\ \\Rightarrow\\ a=7{,}0\\ \\mathrm{m/s^2}$$\n\n**Massa B:**\n\n$$20-11m_B=7{,}0m_B\\ \\Rightarrow\\ m_B=\\frac{20}{18}\\approx1{,}1\\ \\mathrm{kg}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en22-f22",
@@ -479,6 +500,7 @@
    "$425\\ \\mathrm{Hz}$",
    "$510\\ \\mathrm{Hz}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Diferença de caminho até A:** $\\Delta x=5{,}0-4{,}0=1{,}0\\ \\mathrm{m}$.\n\n**Interferência destrutiva**, com fontes em fase: $\\Delta x$ é um múltiplo ímpar de $\\dfrac\\lambda2$. A menor frequência corresponde ao maior comprimento de onda:\n\n$$\\frac\\lambda2=1{,}0\\ \\Rightarrow\\ \\lambda=2{,}0\\ \\mathrm{m}$$\n\n$$f=\\frac{340}{2{,}0}=170\\ \\mathrm{Hz}$$\n\n**Alternativa B.**"
  }
 ]

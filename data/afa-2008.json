@@ -17,7 +17,8 @@
    "$100$",
    "$50$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A velocidade passa de $+50\\ \\mathrm{m/s}$ para $-50\\ \\mathrm{m/s}$, com aceleração de módulo constante:\n\n$$\\Delta t=\\frac{|\\Delta v|}{a}=\\frac{100}{0{,}2}=500\\ \\mathrm{s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa08-f02",
@@ -37,7 +38,8 @@
    "$\\left(\\dfrac vg\\right)^{1/2}$",
    "$\\left(\\dfrac vg\\right)^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No encontro, o primeiro corpo desceu $\\dfrac h2$ e o segundo subiu $\\dfrac h2$:\n\n$$\\frac h2=\\frac{gt^2}{2}\\qquad\\frac h2=vt-\\frac{gt^2}{2}$$\n\n**Somando:** $h=vt$, logo $t=\\dfrac hv$.\n\n**Na primeira equação:**\n\n$$h=g\\frac{h^2}{v^2}\\ \\Rightarrow\\ h=\\frac{v^2}{g}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa08-f03",
@@ -58,7 +60,8 @@
    "$\\dfrac57$",
    "$\\dfrac79$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $u$ a velocidade do avião em relação ao ar. A do vento é $0{,}75u$.\n\n**(1) A favor do vento:** $v_1=u+0{,}75u=1{,}75u$.\n\n**(2) Velocidade própria perpendicular ao vento:**\n\n$$v_2=\\sqrt{u^2+(0{,}75u)^2}=1{,}25u$$\n\n**Mesma distância:**\n\n$$\\frac{\\Delta t_1}{\\Delta t_2}=\\frac{v_2}{v_1}=\\frac{1{,}25}{1{,}75}=\\frac57$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa08-f04",
@@ -78,7 +81,8 @@
    "$\\sqrt{Rg\\,\\mathrm{sen}\\,\\theta}$",
    "$\\sqrt{Rg\\,\\mathrm{tg}\\,\\theta}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Forças no corpo:**\n\n$$T\\cos\\theta=mg\\qquad T\\,\\mathrm{sen}\\,\\theta=\\frac{mv^2}{R}$$\n\n**Dividindo:**\n\n$$\\mathrm{tg}\\,\\theta=\\frac{v^2}{Rg}\\ \\Rightarrow\\ v=\\sqrt{Rg\\,\\mathrm{tg}\\,\\theta}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa08-f05",
@@ -102,7 +106,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Bola 1 (com ar).** Ela parte do repouso, e a tangente inicial é horizontal. A velocidade cresce até o valor limite, em $t_1$. A partir daí, o movimento é uniforme, e o gráfico é uma reta.\n\n**Bola 2 (vácuo).** Ela é solta em $t_1$, em queda livre. O gráfico é uma parábola com concavidade para baixo, que parte da mesma altura com tangente horizontal.\n\nÉ o gráfico (B). Em (A), a bola 1 começaria com velocidade diferente de zero e seria freada. **Alternativa B.**"
  },
  {
   "id": "afa08-f06",
@@ -123,7 +128,8 @@
    "50%",
    "75%"
   ],
-  "g": 3
+  "g": 3,
+  "res": "As bolas são idênticas e caem da mesma altura. No vácuo, a energia mecânica se conserva, com velocidade final $2v_L$:\n\n$$mgh=\\frac{m(2v_L)^2}{2}=4\\cdot\\frac{mv_L^2}{2}$$\n\n**Situação 1.** A bola chega ao solo com $v_L$, isto é, com $\\dfrac14$ da energia inicial. A energia dissipada é\n\n$$1-\\frac14=75\\%$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa08-f07",
@@ -143,7 +149,8 @@
    "$\\dfrac{v_1^2-v_2^2}{v_2^2}$",
    "$\\dfrac{v_2^2}{v_1^2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Corpo 2**, em circunferência de raio $2R$:\n\n$$T_2=\\frac{mv_2^2}{2R}$$\n\n**Corpo 1**, em circunferência de raio $R$, puxado para dentro pelo fio 1 e para fora pelo fio 2:\n\n$$T_1-T_2=\\frac{mv_1^2}{R}$$\n\n**Razão:**\n\n$$\\frac{T_1}{T_2}=1+\\frac{2v_1^2}{v_2^2}=\\frac{2v_1^2+v_2^2}{v_2^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa08-f08",
@@ -164,7 +171,8 @@
    "15%",
    "20%"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Potência da queda-d'água**, com $700\\ \\mathrm{m^3/s}=7\\cdot10^5\\ \\mathrm{kg/s}$:\n\n$$P=7\\cdot10^5\\cdot10\\cdot112=784\\ \\mathrm{MW}$$\n\n**Perda:**\n\n$$\\frac{784-700}{784}\\approx0{,}107\\approx10\\%$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa08-f09",
@@ -189,7 +197,8 @@
    "opção (D) da figura"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** nenhuma opção traz o conjunto correto de forças.\n\nNo referencial fixo na Terra, atuam sobre a pessoa:\n\n- o peso $\\vec P$, para baixo;\n- o atrito estático $\\vec F_{at}$, para cima, que equilibra o peso;\n- a normal $\\vec N$ da parede, dirigida para o eixo.\n\nA força centrípeta não é uma força a mais: é o nome da resultante, que aqui é a própria normal. A força centrífuga só aparece no referencial que gira com o brinquedo. A opção C seria a mais próxima, se $\\vec F_{cp}$ fosse entendida como a normal."
  },
  {
   "id": "afa08-f10",
@@ -209,7 +218,8 @@
    "menor que o peso do piloto.",
    "nula."
   ],
-  "g": 0
+  "g": 0,
+  "res": "No ponto mais baixo, o centro da trajetória está acima do piloto, e a resultante centrípeta aponta para cima:\n\n$$N-P=\\frac{mv^2}{R}\\ \\Rightarrow\\ N=P+\\frac{mv^2}{R}>P$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa08-f11",
@@ -229,7 +239,8 @@
    "$v_A=0$ e $v_B=v_C=\\dfrac v2$",
    "$v_A=v_B=v_C=\\dfrac v3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Em um choque frontal e perfeitamente elástico entre massas iguais, os corpos trocam de velocidade.\n\n- **A com B:** A para, e B adquire a velocidade $v$.\n- **B com C:** B para, e C adquire a velocidade $v$.\n\nO resultado conserva a quantidade de movimento, $mv$, e a energia cinética, $\\dfrac{mv^2}{2}$. As opções C e D conservariam a primeira, mas não a segunda. **Alternativa B.**"
  },
  {
   "id": "afa08-f12",
@@ -250,7 +261,8 @@
    "apenas II e III.",
    "I, II e III."
   ],
-  "g": 1
+  "g": 1,
+  "res": "- **I, correta:** a atração gravitacional é a única força relevante e faz o papel de resultante centrípeta.\n- **II, correta:** para permanecer sobre o mesmo ponto do equador, o satélite tem o período de rotação da Terra, 24 horas.\n- **III, incorreta:** há gravidade no satélite, e é ela que o mantém em órbita. Os objetos flutuam porque têm a mesma aceleração que o satélite.\n\n**Alternativa B.**"
  },
  {
   "id": "afa08-f13",
@@ -271,7 +283,8 @@
    "$\\dfrac{d\\sqrt3}{4}$",
    "$\\dfrac{d\\sqrt3}{6}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Tração.** Os corpos laterais estão em equilíbrio, e a tração em cada lado do fio é $mg$.\n\n**Ponto M.** Seja $\\varphi$ o ângulo de cada trecho com a vertical:\n\n$$2mg\\cos\\varphi=mg\\ \\Rightarrow\\ \\varphi=60^\\circ$$\n\n**Afastamento $y$**, com metade da distância entre as roldanas igual a $\\dfrac d2$:\n\n$$\\mathrm{tg}\\,60^\\circ=\\frac{d/2}{y}\\ \\Rightarrow\\ y=\\frac{d}{2\\sqrt3}=\\frac{d\\sqrt3}{6}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa08-f14",
@@ -292,7 +305,8 @@
    "$\\dfrac56$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Com as medidas da figura, o cálculo é o seguinte.\n\nO peso atua no meio da viga, a $\\dfrac\\ell2$ da extremidade esquerda. As distâncias dos fios a esse ponto são:\n\n$$d_A=\\frac\\ell2-\\frac\\ell6=\\frac\\ell3\\qquad d_B=\\frac\\ell2-\\frac\\ell4=\\frac\\ell4$$\n\n**Momentos em relação ao centro da viga:**\n\n$$T_A\\cdot\\frac\\ell3=T_B\\cdot\\frac\\ell4\\ \\Rightarrow\\ \\frac{T_A}{T_B}=\\frac34$$"
  },
  {
   "id": "afa08-f15",
@@ -312,7 +326,8 @@
    "penderia para o lado das rolhas de cortiça, pois enquanto estava no ar o empuxo sobre a cortiça é maior que o empuxo sobre o ferro.",
    "não penderia para nenhum lado, porque no vácuo não tem empuxo."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**No ar**, a balança compara os pesos aparentes, já descontados os empuxos:\n\n$$P_{Fe}-E_{Fe}=P_{cort}-E_{cort}$$\n\nA cortiça é menos densa e ocupa um volume maior. O empuxo sobre ela é maior, e o peso real também: $P_{cort}>P_{Fe}$.\n\n**No vácuo**, não há empuxo, e a balança pende para o lado da cortiça. **Alternativa C.**"
  },
  {
   "id": "afa08-f16",
@@ -332,7 +347,8 @@
    "$T_A+T_B=P_A-P_B$",
    "$T_A<T_B$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "As esferas têm o mesmo volume e estão totalmente imersas: $E_A=E_B=E$ (B correta).\n\n**Esfera A**, sustentada pelo fio: $T_A=P_A-E$.\n\n**Esfera B**, presa ao fundo: $T_B=E-P_B$.\n\n- Como $P_A>E>P_B$, a afirmação A é correta.\n- Somando, $T_A+T_B=P_A-P_B$, e a C é correta.\n- A relação entre $T_A$ e $T_B$ depende dos pesos, e não se pode afirmar que $T_A<T_B$.\n\nA afirmação incorreta é a D. **Alternativa D.**"
  },
  {
   "id": "afa08-f17",
@@ -352,7 +368,8 @@
    "para a temperatura de $0\\ {}^\\circ\\mathrm C$ e pressão de $0{,}5\\ \\mathrm{atm}$, a substância se encontra no estado de vapor.",
    "se aumentarmos gradativamente a temperatura da substância, quando ela se encontra a $70\\ {}^\\circ\\mathrm C$ e sob pressão de $3\\ \\mathrm{atm}$, ocorrerá sublimação da mesma."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O ponto triplo está em $70\\ {}^\\circ\\mathrm{C}$ e $2\\ \\mathrm{atm}$, e o ponto crítico, em $340\\ {}^\\circ\\mathrm{C}$ e $4\\ \\mathrm{atm}$. Abaixo das curvas, a substância está no estado de vapor.\n\n- **A, falsa:** a $0\\ {}^\\circ\\mathrm{C}$, a curva de sublimação passa um pouco acima de $1\\ \\mathrm{atm}$. Nas condições normais, a substância é vapor.\n- **B, falsa:** abaixo da temperatura crítica, o vapor pode ser condensado por compressão.\n- **C, verdadeira:** a $0\\ {}^\\circ\\mathrm{C}$ e $0{,}5\\ \\mathrm{atm}$, o ponto está abaixo da curva de sublimação.\n- **D, falsa:** a $70\\ {}^\\circ\\mathrm{C}$ e $3\\ \\mathrm{atm}$, a substância é sólida, e o aquecimento provoca fusão.\n\n**Alternativa C.**"
  },
  {
   "id": "afa08-f18",
@@ -372,7 +389,8 @@
    "de D até A o gás é comprimido sem trocar calor com o meio externo.",
    "de B até C o gás expande devido ao calor recebido do meio externo."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Rendimento:**\n\n$$\\eta=1-\\frac{300}{600}=0{,}5\\ \\Rightarrow\\ Q_1=\\frac{1500}{0{,}5}=3000\\ \\mathrm{J}$$\n\nA afirmação A é correta.\n\n- **AB:** expansão isotérmica a $T_1$ (B correta).\n- **DA:** compressão adiabática, sem troca de calor (C correta).\n- **BC:** expansão adiabática. O gás não recebe calor e se expande à custa da energia interna. A afirmação D é incorreta.\n\n**Alternativa D.**"
  },
  {
   "id": "afa08-f19",
@@ -392,7 +410,8 @@
    "$2{,}5\\,p_0$",
    "$4{,}0\\,p_0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Com volume e temperatura constantes, a pressão é proporcional à massa de gás:\n\n$$\\frac{p}{p_0}=\\frac{m}{b}$$\n\nPelo gráfico linear, em $t=a$, a massa é $\\dfrac{b+2b}{2}=1{,}5b$. Então $p=1{,}5\\,p_0$. **Alternativa A.**"
  },
  {
   "id": "afa08-f20",
@@ -412,7 +431,8 @@
    "$15\\ \\mathrm m$",
    "$18\\ \\mathrm m$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O percurso do raio refletido é igual à distância entre o observador e a imagem A', situada $8\\ \\mathrm{m}$ atrás do espelho.\n\n- Distância na direção perpendicular ao espelho: $8+4=12\\ \\mathrm{m}$.\n- Distância na direção paralela ao espelho: $9\\ \\mathrm{m}$.\n\n$$A'O=\\sqrt{12^2+9^2}=15\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa08-f21",
@@ -433,7 +453,8 @@
    "$\\dfrac f3$",
    "$\\dfrac23f$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Espelho.** Os raios saem de P e voltam a P. Esse ponto é o centro de curvatura, e $d=2f$.\n\n**Lente.** P é objeto real, a $\\dfrac d2=f$ da lente, e Q é a imagem, a $d=2f$:\n\n$$\\frac{1}{f_L}=\\frac1f+\\frac{1}{2f}=\\frac{3}{2f}\\ \\Rightarrow\\ f_L=\\frac23f$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa08-f22",
@@ -453,7 +474,8 @@
    "$\\dfrac{\\lambda}{4n}$",
    "$\\dfrac{\\lambda}{5n}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O raio refletido na face superior sofre inversão de fase, pois passa do ar para um meio mais refringente. O refletido na face inferior não sofre.\n\n**Interferência construtiva**, com incidência quase normal e espessura $e$:\n\n$$2ne=\\left(m+\\frac12\\right)\\lambda$$\n\nA menor espessura ocorre para $m=0$:\n\n$$e=\\frac{\\lambda}{4n}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa08-f23",
@@ -474,7 +496,8 @@
    "$\\sqrt{\\dfrac{K}{M+m}}$ e $\\sqrt{\\dfrac{M+m}{K}}$",
    "$\\dfrac{M+m}{mv}\\sqrt{\\dfrac{K}{M+m}}$ e $\\sqrt{\\dfrac{M+m}{K}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Colisão inelástica:**\n\n$$V=\\frac{mv}{M+m}$$\n\n**Pulsação do conjunto:**\n\n$$\\omega=\\sqrt{\\frac{K}{M+m}}$$\n\n**Amplitude.** O conjunto parte da posição de equilíbrio com a velocidade máxima, $V=a\\omega$:\n\n$$a=\\frac V\\omega=\\frac{mv}{M+m}\\sqrt{\\frac{M+m}{K}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa08-f24",
@@ -497,7 +520,8 @@
    "configuração (C) da figura",
    "configuração (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Pulso para cima**, que vem da corda mais densa ($\\mu_1$):\n\n- transmitido à corda leve: para cima;\n- refletido de volta à corda densa: para cima, sem inversão.\n\n**Pulso para baixo**, que vem da corda menos densa ($\\mu_2$):\n\n- transmitido à corda densa: para baixo;\n- refletido de volta à corda leve: invertido, para cima.\n\nNa corda 1 há um pulso para cima e outro para baixo, e na corda 2, dois para cima. É a configuração (A). **Alternativa A.**"
  },
  {
   "id": "afa08-f25",
@@ -518,7 +542,8 @@
    "$600$",
    "$800$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Força elétrica**, de atração, ao longo do plano:\n\n$$F_e=\\frac{9\\cdot10^9\\cdot6\\cdot10^{-6}\\cdot1\\cdot10^{-6}}{(3\\cdot10^{-2})^2}=60\\ \\mathrm{N}$$\n\n**Peso ao longo do plano.** O plano forma $60^\\circ$ com a vertical:\n\n$$P_x=mg\\cos60^\\circ=40\\cdot\\frac12=20\\ \\mathrm{N}$$\n\n**Equilíbrio.** O fio transmite a força da mola:\n\n$$k(L-L_0)=60+20\\ \\Rightarrow\\ k=\\frac{80}{0{,}4}=200\\ \\mathrm{N/m}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa08-f26",
@@ -539,7 +564,8 @@
    "entre 12 e 15 minutos.",
    "superior a 15 minutos."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O valor de $R$ não é dado, mas a potência no resistor tem um máximo, atingido quando $R=r$:\n\n$$P_{max}=\\frac{\\varepsilon^2}{4r}=\\frac{2500}{12}\\approx208\\ \\mathrm{W}$$\n\n**Tempo mínimo:**\n\n$$\\Delta t_{min}=\\frac{2\\cdot10^5}{208}=960\\ \\mathrm{s}=16\\ \\mathrm{min}$$\n\nPara qualquer $R$, o tempo é de pelo menos 16 minutos. **Alternativa D.**"
  },
  {
   "id": "afa08-f27",
@@ -559,7 +585,8 @@
    "$2$",
    "$4$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Se a potência em $R_2$ é nula, não há corrente no ramo de $G_1$, e a tensão em $R_3$ é igual a $\\varepsilon_1$.\n\n**Malha direita.** $G_2$ alimenta $R_4$ e $R_3$ em série, com resistências iguais:\n\n$$U_3=\\frac{\\varepsilon_2}{2}\\ \\Rightarrow\\ \\varepsilon_1=\\frac{\\varepsilon_2}{2}\\ \\Rightarrow\\ \\frac{\\varepsilon_1}{\\varepsilon_2}=\\frac12$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa08-f28",
@@ -582,7 +609,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O capacitor está em paralelo com o reostato. Em regime permanente:\n\n$$U=Ri=\\frac{\\varepsilon R}{R+r}\\qquad Q=CU=\\frac{C\\varepsilon R}{R+r}$$\n\nA carga é nula para $R=0$, cresce com $R$ e tende ao valor $C\\varepsilon$. É o gráfico (A). **Alternativa A.**"
  },
  {
   "id": "afa08-f29",
@@ -603,7 +631,8 @@
    "$\\dfrac{\\pi Bq}{2m}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Se B é o ponto em que a partícula sai da região, o cálculo é o seguinte.\n\nA partícula entra perpendicularmente à fronteira e descreve uma semicircunferência:\n\n$$r=\\frac{mv}{Bq}\\qquad T=\\frac{2\\pi m}{Bq}$$\n\n$$\\Delta t=\\frac T2=\\frac{\\pi m}{Bq}$$\n\nEsse é o valor da opção B. O enunciado, porém, não garante que a distância AB seja igual ao diâmetro da trajetória."
  },
  {
   "id": "afa08-f30",
@@ -623,6 +652,7 @@
    "mover a espira na direção $x$.",
    "mover a espira na direção $y$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A corrente induzida exige variação do fluxo magnético na espira.\n\n- **A e B:** desligar o interruptor ou queimar a lâmpada anula a corrente em AB, e o fluxo varia.\n- **C:** ao mover a espira na direção $x$, ela se afasta ou se aproxima do fio, onde o campo tem outra intensidade, e o fluxo varia.\n- **D:** a direção $y$ é paralela a AB. A distância ao fio não muda, e o fluxo produzido por ele permanece praticamente constante.\n\n**Alternativa D.**"
  }
 ]

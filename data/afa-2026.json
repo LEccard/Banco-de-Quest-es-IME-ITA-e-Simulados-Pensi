@@ -19,7 +19,8 @@
    "$16$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Os dados do enunciado são incompatíveis.\n\n**Primeiro quarto de volta**, em um tempo $t$, com velocidade de $v_0$ a $2v_0$:\n\n$$\\frac{2\\pi R}{4}=\\frac{v_0+2v_0}{2}t=1{,}5v_0t\\qquad a_t=\\frac{v_0}{t}$$\n\n**Pelo tempo dado para a volta completa,** $3t$, a velocidade final seria $4v_0$ e a distância, $\\dfrac{v_0+4v_0}{2}\\cdot3t=7{,}5v_0t$. Isso corresponde a 5 quartos de volta, e não a 4.\n\n**Pela distância de uma volta** (4 quartos), a equação de Torricelli dá\n\n$$v_f^2=v_0^2+4\\cdot(4v_0^2-v_0^2)=13v_0^2$$\n\nComo $T=\\dfrac{mv^2}{R}$, a razão $\\dfrac{T_f}{T_0}$ seria $16$ pelo primeiro caminho e $13$ pelo segundo. Não há resposta única."
  },
  {
   "id": "afa26-f50",
@@ -40,7 +41,8 @@
    "$0{,}60$",
    "$0{,}75$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Nas transformações adiabáticas não há troca de calor. O calor é absorvido em BC e cedido em DA, ambas isobáricas, com $Q=\\dfrac52p\\,\\Delta V$ para o gás monoatômico.\n\n$$Q_{BC}=\\frac52\\cdot32p\\cdot(2V-V)=80pV$$\n\n$$|Q_{DA}|=\\frac52\\cdot p\\cdot(16V-8V)=20pV$$\n\n**Rendimento:**\n\n$$\\eta=1-\\frac{20}{80}=0{,}75$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa26-f51",
@@ -64,7 +66,8 @@
    "figura (c)",
    "figura (d)"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Densidade.** Com 75% do volume imerso, a barra tem densidade igual a $0{,}75$ da do líquido. Se a fração imersa for $x$, o empuxo é\n\n$$E=\\frac{x}{0{,}75}P$$\n\n**Momentos em relação à extremidade presa ao fio.** O peso atua a $\\dfrac L2$ dela, e o empuxo, no meio da parte imersa, a $L-\\dfrac{xL}{2}$ (distâncias ao longo da barra):\n\n$$P\\cdot\\frac L2=\\frac{xP}{0{,}75}\\left(L-\\frac{xL}{2}\\right)\\ \\Rightarrow\\ x^2-2x+0{,}75=0\\ \\Rightarrow\\ x=0{,}5$$\n\nMetade da barra fica imersa.\n\n**Tensão no fio:**\n\n$$T=P-\\frac{0{,}5}{0{,}75}P=\\frac P3$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa26-f52",
@@ -85,7 +88,8 @@
    "$140$",
    "$284$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Variação de temperatura:**\n\n$$R=R_0(1+\\alpha\\Delta\\theta)=1{,}6R_0\\ \\Rightarrow\\ \\Delta\\theta=\\frac{0{,}6}{5\\cdot10^{-3}}=120\\ {}^\\circ\\mathrm{C}$$\n\n$$\\theta=20+120=140\\ {}^\\circ\\mathrm{C}$$\n\n**Em Fahrenheit:**\n\n$$\\theta_F=1{,}8\\cdot140+32=284\\ {}^\\circ\\mathrm{F}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa26-f53",
@@ -110,7 +114,8 @@
    "$\\{2gL_0[\\Delta\\theta(\\alpha_A-\\alpha_B)-\\mu]\\}^{1/2}$",
    "$\\{2gL_0[\\Delta\\theta(\\alpha_A-\\alpha_B)+\\mu]\\}^{1/2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Desnível entre os pontos 1 e 2:**\n\n$$h=L_0(1+\\alpha_A\\Delta\\theta)-L_0(1+\\alpha_B\\Delta\\theta)=L_0\\Delta\\theta(\\alpha_A-\\alpha_B)$$\n\n**Trabalho do atrito.** Em um plano de inclinação $\\beta$ e comprimento $d$:\n\n$$W=-\\mu mg\\cos\\beta\\cdot d=-\\mu mgL_0$$\n\npois $d\\cos\\beta=L_0$ é a distância horizontal.\n\n**Energia:**\n\n$$\\frac{mv^2}{2}=mgL_0\\Delta\\theta(\\alpha_A-\\alpha_B)-\\mu mgL_0$$\n\n$$v=\\{2gL_0[\\Delta\\theta(\\alpha_A-\\alpha_B)-\\mu]\\}^{1/2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa26-f54",
@@ -131,7 +136,8 @@
    "$0{,}2$",
    "$0{,}1$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A esfera se carrega por indução, e os elétrons passam pela lâmpada. Com brilho normal, a corrente é a nominal:\n\n$$i=\\frac PU=\\frac{50}{10}=5\\ \\mathrm{A}$$\n\n$$q=i\\,\\Delta t=5\\cdot0{,}04\\cdot10^{-3}=0{,}2\\cdot10^{-3}\\ \\mathrm{C}=0{,}2\\ \\mathrm{mC}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa26-f55",
@@ -151,7 +157,8 @@
    "figura (c)",
    "figura (d)"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A glicerina é mais refringente que o ar. Pela lei de Snell:\n\n$$n_{ar}\\,\\mathrm{sen}\\,\\theta=n_{gl}\\,\\mathrm{sen}\\,\\alpha\\ \\Rightarrow\\ \\alpha<\\theta$$\n\nO raio refratado se aproxima da normal. Parte da luz é refletida com ângulo $\\theta$. Não há reflexão total nem refração rasante quando a luz vai do meio menos para o mais refringente, e $\\alpha=0$ exigiria incidência normal. **Alternativa B.**"
  },
  {
   "id": "afa26-f56",
@@ -172,7 +179,8 @@
    "$40$",
    "$200$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Energia térmica em um dia:**\n\n$$P_t=\\frac{1600}{0{,}32}=5000\\ \\mathrm{MW}$$\n\n$$E=5{,}0\\cdot10^9\\cdot86400=4{,}32\\cdot10^{14}\\ \\mathrm{J}$$\n\n**Massa de urânio.** Só $0{,}08\\%$ da massa se converte em energia:\n\n$$E=0{,}0008\\,m\\,c^2\\ \\Rightarrow\\ m=\\frac{4{,}32\\cdot10^{14}}{8\\cdot10^{-4}\\cdot9\\cdot10^{16}}=6{,}0\\ \\mathrm{kg}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa26-f57",
@@ -193,7 +201,8 @@
    "$0{,}60$",
    "$0{,}70$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Massa de B.** O período é proporcional a $\\sqrt m$. Como $T'=2T$, a massa total é $4\\cdot4=16\\ \\mathrm{kg}$, e B tem $12\\ \\mathrm{kg}$.\n\n**Colisão.** Em $t=T$, o bloco A está em repouso em $x=0{,}50\\ \\mathrm{m}$. Os blocos seguem juntos:\n\n$$12\\cdot2=16v\\ \\Rightarrow\\ v=1{,}5\\ \\mathrm{m/s}$$\n\n**Nova amplitude:**\n\n$$\\frac{kA'^2}{2}=\\frac{kx^2}{2}+\\frac{Mv^2}{2}\\ \\Rightarrow\\ A'^2=0{,}25+\\frac{16\\cdot2{,}25}{150}=0{,}49$$\n\n$$A'=0{,}70\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa26-f58",
@@ -213,7 +222,8 @@
    "$\\dfrac{2\\omega}{\\pi}$",
    "$2\\omega\\pi$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O ponto A é a posição de deslocamento $x=A$ dos dois sistemas. A massa 1 passa por ele em $t=0,\\ T,\\ 2T,\\ldots$ e a massa 2, defasada de $\\pi$, em $t=\\dfrac T2,\\ \\dfrac{3T}{2},\\ldots$\n\nHá, portanto, uma massa em A a cada meio período. Como as massas são idênticas, basta a luz piscar nesse intervalo para que se veja sempre uma massa parada em A:\n\n$$f_{max}=\\frac{1}{T/2}=\\frac2T=\\frac{2\\omega}{2\\pi}=\\frac\\omega\\pi$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa26-f59",
@@ -236,7 +246,8 @@
    "II, III, IV",
    "II, IV, V"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Tipo de lente.** A figura 1 mostra imagem direita quando o objeto está perto, e a figura 2, imagem invertida na horizontal quando ele está longe. É o comportamento de uma lente convergente, que a banca associou aos perfis côncavo-convexo (**I**) e plano-convexo (**II**).\n\n**III, correta.** A inversão ocorre só na direção horizontal. A palavra ACADEMIA aparece trocada da esquerda para a direita, como em um espelho.\n\n**IV, incorreta.** As letras C, D e E não têm eixo de simetria vertical e aparecem invertidas.\n\n**V, incorreta.** As letras A, M e I têm eixo de simetria vertical, e suas imagens são iguais aos objetos.\n\n**Observação:** a taça cheia tem as duas faces convexas, e as afirmativas I e II só valem no sentido de que ela age como uma lente convergente. O gabarito oficial considera as duas corretas.\n\n**Alternativa A.**"
  },
  {
   "id": "afa26-f60",
@@ -261,7 +272,8 @@
    "$2{,}4$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O cálculo com os dados do gráfico é o seguinte.\n\n**Leitura da balança.** No MHS, $a=-\\omega^2x$, e a normal é\n\n$$N=m(g-\\omega^2x)$$\n\n**Em $x=0$:** $N=mg=6{,}0\\ \\mathrm{N}$, logo $m=0{,}60\\ \\mathrm{kg}$.\n\n**Em $x=-0{,}20\\ \\mathrm{m}$:**\n\n$$9{,}0=6{,}0+0{,}60\\,\\omega^2\\cdot0{,}20\\ \\Rightarrow\\ \\omega=5{,}0\\ \\mathrm{rad/s}$$\n\n$$T=\\frac{2\\pi}{5{,}0}\\approx1{,}26\\ \\mathrm{s}$$\n\nO valor $1{,}2\\ \\mathrm{s}$ da alternativa B só é obtido com $\\pi=3$."
  },
  {
   "id": "afa26-f61",
@@ -281,7 +293,8 @@
    "$\\dfrac{4}{3}$",
    "$\\dfrac{3}{2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Nas linhas ventrais, a interferência é construtiva, e a diferença de caminhos é um múltiplo inteiro do comprimento de onda: $\\Delta=n\\lambda$. A linha central tem $n=0$, e a ordem cresce de uma em uma para cada lado.\n\nPela figura, P está na terceira linha a partir da central, e Q, na segunda:\n\n$$\\frac{\\Delta p}{\\Delta q}=\\frac{3\\lambda}{2\\lambda}=\\frac32$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa26-f62",
@@ -302,7 +315,8 @@
    "$9 < |\\vec{v}_A| < 11$",
    "$10 < |\\vec{v}_A| < 12$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Movimentos**, com eixo para cima e origem na posição inicial de A. A carga de B é negativa, e a força aponta para cima, contra o campo:\n\n$$a_B=\\frac{|q|E}{m}=\\frac{8\\cdot10^{-6}\\cdot2{,}0\\cdot10^3}{40\\cdot10^{-3}}=0{,}40\\ \\mathrm{m/s^2}$$\n\n$$y_A=v_At\\qquad y_B=2000-32t+0{,}20t^2$$\n\n**Dois encontros.** A equação $0{,}20t^2-(32+v_A)t+2000=0$ deve ter duas raízes:\n\n$$(32+v_A)^2>4\\cdot0{,}20\\cdot2000=1600\\ \\Rightarrow\\ v_A>8\\ \\mathrm{m/s}$$\n\n**Mesmo sentido.** B inverte o movimento em $t=\\dfrac{32}{0{,}40}=80\\ \\mathrm{s}$, em $y_B=720\\ \\mathrm{m}$. O primeiro encontro deve ocorrer depois disso, e A ainda precisa estar abaixo de B nesse instante:\n\n$$80v_A<720\\ \\Rightarrow\\ v_A<9\\ \\mathrm{m/s}$$\n\nPortanto, $8<|\\vec v_A|<9$. **Alternativa B.**"
  },
  {
   "id": "afa26-f63",
@@ -322,7 +336,8 @@
    "A relação $q_1 + q_2 = +Q$ é uma das situações possíveis, desde que $q$, $q_1$ e $q_2$ sejam positivas.",
    "Se $q$, $q_1$ e $q_2$ forem negativas, a carga $q$, no centro do quadrado, não ficará sob a ação da força resultante descrita na figura."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A força resultante é vertical e aponta para baixo. As forças de A e B, juntas, são verticais. Para não haver componente horizontal, $q_1=q_2$.\n\n**A, correta.** De $q_1=q_2$ segue $q_1-q_2=0$.\n\n**B, incorreta.** Com $q<0$, as cargas positivas atraem $q$. As de cima puxam para cima e as de baixo, para baixo. A resultante para baixo exige $q_1+q_2>2Q$, o que não é compatível com $q_1+q_2=+Q$.\n\n**C, correta.** Com todas positivas, as de cima empurram $q$ para baixo, com força maior quando $q_1+q_2<2Q$. O valor $+Q$ é possível.\n\n**D, correta.** Com $q$, $q_1$ e $q_2$ negativas, as de cima atraem $q$ e as de baixo a repelem, e a resultante seria para cima.\n\nPede-se a incorreta. **Alternativa B.**"
  },
  {
   "id": "afa26-f64",
@@ -347,6 +362,7 @@
    "II e III, somente.",
    "I, II e III."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I, verdadeira.** Um ciclo do fluxo dura $4\\pi\\ \\mathrm{ms}$, o tempo de uma volta do rotor:\n\n$$\\omega=\\frac{2\\pi}{4\\pi\\cdot10^{-3}}=500\\ \\mathrm{rad/s}\\ \\Rightarrow\\ v=\\omega r=500\\cdot0{,}02=10\\ \\mathrm{m/s}=36\\ \\mathrm{km/h}$$\n\n**II, verdadeira.** O fluxo varia $18\\ \\mathrm{mWb}$ em $\\dfrac\\pi2\\ \\mathrm{ms}$:\n\n$$\\varepsilon=\\frac{18\\cdot10^{-3}}{\\frac\\pi2\\cdot10^{-3}}=\\frac{36}{\\pi}\\approx12\\ \\mathrm{V}$$\n\ncom $\\pi\\approx3$.\n\n**III, falsa.** Em cada ciclo há quatro trechos com variação de $18\\ \\mathrm{mWb}$. O módulo da carga que passa pela lâmpada é\n\n$$q=\\frac{4\\cdot18\\cdot10^{-3}}{2{,}4}=3\\cdot10^{-2}\\ \\mathrm{C}$$\n\nmuito maior que $0{,}15\\ \\mu\\mathrm{C}$. **Alternativa A.**"
  }
 ]

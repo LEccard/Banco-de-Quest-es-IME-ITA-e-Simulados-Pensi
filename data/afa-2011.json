@@ -17,7 +17,8 @@
    "$4v$",
    "$(4-2\\sqrt2)v$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O triângulo é retângulo e isósceles. Com $B=C=d$, o trecho A mede $d\\sqrt2$.\n\n**Tempo total:**\n\n$$\\Delta t=\\frac{d\\sqrt2}{v}+\\frac{d}{2v}+\\frac dv=\\frac{d(2\\sqrt2+3)}{2v}$$\n\n**Velocidade média:**\n\n$$v_m=\\frac{(2+\\sqrt2)d}{\\Delta t}=\\frac{2(2+\\sqrt2)}{3+2\\sqrt2}v=2(2+\\sqrt2)(3-2\\sqrt2)v=(4-2\\sqrt2)v$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa11-f42",
@@ -37,7 +38,8 @@
    "$1{,}00$",
    "$4{,}00$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Após $2\\ \\mathrm{h}$, A percorreu $160\\ \\mathrm{km}$, e B, $150\\ \\mathrm{km}$.\n\n**Tempo de movimento de B:**\n\n$$t_B=\\frac{150}{100}=1{,}5\\ \\mathrm{h}$$\n\n$$\\Delta t=2-1{,}5=0{,}50\\ \\mathrm{h}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa11-f43",
@@ -58,7 +60,8 @@
    "$100\\ \\mathrm s$",
    "$500\\ \\mathrm s$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Funções horárias**, a partir da mesma posição:\n\n$$S_A=50t-0{,}1t^2\\qquad S_B=-50t+0{,}1t^2$$\n\n**Encontro:**\n\n$$50t-0{,}1t^2=-50t+0{,}1t^2\\ \\Rightarrow\\ 100t=0{,}2t^2\\ \\Rightarrow\\ t=500\\ \\mathrm{s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa11-f44",
@@ -79,7 +82,8 @@
    "$3mg$",
    "$4mg$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Lançamento horizontal** da altura $2R$, com alcance $4R$:\n\n$$t=2\\sqrt{\\frac Rg}\\qquad v=\\frac{4R}{t}=2\\sqrt{gR}$$\n\n**Ponto mais alto:**\n\n$$T+mg=\\frac{mv^2}{R}=4mg\\ \\Rightarrow\\ T=3mg$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa11-f45",
@@ -99,7 +103,8 @@
    "$\\sqrt7$",
    "$3$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Com $B=2A$ e ângulo de $60^\\circ$:\n\n$$S^2=A^2+4A^2+2\\cdot A\\cdot2A\\cdot\\frac12=7A^2$$\n\n$$D^2=A^2+4A^2-2A^2=3A^2$$\n\n$$\\frac SD=\\sqrt{\\frac73}=\\frac{\\sqrt{21}}{3}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa11-f46",
@@ -120,7 +125,8 @@
    "apenas III e IV.",
    "todas as afirmativas."
   ],
-  "g": 1
+  "g": 1,
+  "res": "- **I, correta:** $2m\\,v_A=m\\,v_B$, logo $v_A=\\dfrac{v_B}{2}$.\n- **II, correta:** o impulso de uma força que atua durante um intervalo de tempo é $\\vec F\\Delta t$, e isso vale também para o atrito.\n- **III, correta:** a velocidade e a quantidade de movimento dependem do referencial.\n- **IV, incorreta:** a força do jovem sobre os próprios cabelos é interna e não altera a quantidade de movimento dele.\n\n**Alternativa B.**"
  },
  {
   "id": "afa11-f47",
@@ -140,7 +146,8 @@
    "maior que 2",
    "menor que 1"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Lançamento.** Com a mesma energia cinética $E$, a esfera de maior massa tem menor velocidade:\n\n$$v_0^2=\\frac{2E}{m}\\ \\Rightarrow\\ v_{0A}^2=\\frac{v_{0B}^2}{2}$$\n\n**Chegada ao solo**, da mesma altura $h$:\n\n$$v^2=v_0^2+2gh$$\n\nO segundo termo é igual para as duas, e $v_A<v_B$. A razão é menor que 1. **Alternativa D.**"
  },
  {
   "id": "afa11-f48",
@@ -161,7 +168,8 @@
    "II e III apenas.",
    "I, II e III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "- **I, correta:** a leitura só é confiável após o equilíbrio térmico, que não é instantâneo.\n- **II, correta:** o vidro está em contato com o corpo e se aquece primeiro. O tubo se dilata, e o nível do mercúrio desce um pouco.\n- **III, correta:** quando o mercúrio se aquece, ele se dilata mais que o vidro, e o nível sobe até o equilíbrio.\n\n**Alternativa D.**"
  },
  {
   "id": "afa11-f49",
@@ -182,7 +190,8 @@
    "$R_3$",
    "$R_4$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Antes do rompimento.** $R_1$, $R_2$, $R_3$ e $R_4$ estão sob $110\\ \\mathrm{V}$, e $R_5$, sob $220\\ \\mathrm{V}$.\n\n**Depois do rompimento em A.** $R_1$ e $R_2$ continuam ligados ao neutro, e $R_5$ não depende dele. Já $R_3$ e $R_4$ perdem o neutro e ficam em série sob $220\\ \\mathrm{V}$:\n\n$$i=\\frac{220}{220+110}=\\frac23\\ \\mathrm{A}$$\n\n$$U_3=\\frac23\\cdot220\\approx147\\ \\mathrm{V}\\qquad U_4=\\frac23\\cdot110\\approx73\\ \\mathrm{V}$$\n\nA tensão, e com ela a potência, só aumenta em $R_3$. **Alternativa C.**"
  },
  {
   "id": "afa11-f50",
@@ -203,7 +212,8 @@
    "II e III.",
    "III e IV."
   ],
-  "g": 1
+  "g": 1,
+  "res": "- **I, verdadeira:** o ar preso entre as partículas é melhor isolante que a madeira.\n- **II, falsa:** a água é mais densa a $4\\ {}^\\circ\\mathrm{C}$ e se acumula no fundo, que pode atingir essa temperatura.\n- **III, falsa:** as plantas e os objetos emitem radiação infravermelha, e não ultravioleta, e é ela que o vidro bloqueia.\n- **IV, verdadeira:** a túnica clara reflete a radiação, e a lã reduz a troca de calor com o ambiente.\n\n**Alternativa B.**"
  },
  {
   "id": "afa11-f51",
@@ -224,7 +234,8 @@
    "quantidade de calor trocada pelo gás com o ambiente em cada ciclo é nula.",
    "temperatura do gás é menor no ponto C."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Trabalho por ciclo.** É a área do retângulo, percorrido no sentido horário:\n\n$$\\tau=1{,}0\\cdot10^5\\cdot0{,}4\\cdot10^{-3}=40\\ \\mathrm{J}$$\n\n**Potência:**\n\n$$P=40\\cdot40=1600\\ \\mathrm{W}$$\n\n**Demais opções.** O trabalho é positivo (B falsa). No ciclo, $Q=\\tau=40\\ \\mathrm{J}$ (C falsa). A menor temperatura corresponde ao menor produto $pV$, no ponto D (D falsa). **Alternativa A.**"
  },
  {
   "id": "afa11-f52",
@@ -245,7 +256,8 @@
    "$25$",
    "$50$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Energia armazenada**, com $100\\ \\mathrm{V}$ no capacitor:\n\n$$E=\\frac{CU^2}{2}=\\frac{13\\cdot10^{-6}\\cdot100^2}{2}=65\\ \\mathrm{mJ}$$\n\n**Descarga.** Os três resistores estão em paralelo, sob a mesma tensão, e a energia se divide na proporção de $\\dfrac1R$:\n\n$$\\frac{E_{1\\Omega}}{E}=\\frac{1}{1+\\dfrac15+\\dfrac1{10}}=\\frac{1}{1{,}3}$$\n\n$$E_{1\\Omega}=\\frac{65}{1{,}3}=50\\ \\mathrm{mJ}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa11-f53",
@@ -266,7 +278,8 @@
    "$\\gamma>\\beta>\\alpha$",
    "$\\beta>\\alpha>\\gamma$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Os três raios têm o mesmo ângulo de incidência. O índice de refração da água cresce do vermelho para o violeta:\n\n$$n_{Vm}<n_{Am}<n_{Vi}$$\n\nPela lei de Snell, $\\mathrm{sen}\\,r=\\dfrac{\\mathrm{sen}\\,i}{n}$, e o maior índice corresponde ao menor ângulo de refração:\n\n$$\\alpha>\\beta>\\gamma$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa11-f54",
@@ -290,7 +303,8 @@
    "configuração (C) da figura",
    "configuração (D) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Na situação inicial, a corda está em repouso instantâneo, com 1 e 3 no máximo e 2 no mínimo.\n\n- $\\dfrac14$ de ciclo: corda na horizontal, com 1 e 3 descendo e 2 subindo.\n- $\\dfrac24$ de ciclo: configuração invertida, em repouso.\n- $\\dfrac34$ de ciclo: corda de novo na horizontal, com 1 e 3 subindo e 2 descendo.\n\nÉ a configuração (C). **Alternativa C.**"
  },
  {
   "id": "afa11-f55",
@@ -314,7 +328,8 @@
    "imagem (C) da figura",
    "imagem (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Câmara escura.** No anteparo, a imagem é invertida nas direções vertical e horizontal. A haste do L passa para o lado oposto, e a base passa para cima.\n\n**Espelho plano.** Ele não altera as posições de cima e de baixo nem os lados: cada ponto do anteparo aparece bem à frente dele. O observador, voltado para o espelho, vê a base no alto e a haste à esquerda.\n\nÉ a imagem (D). **Alternativa D.**"
  },
  {
   "id": "afa11-f56",
@@ -335,7 +350,8 @@
    "$\\dfrac{k_Ak_Bd^2}{2(k_A+k_B)^2}$",
    "$\\dfrac{k_B^2d^2}{2k_A(k_A+k_B)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Deformações.** As forças têm a mesma intensidade $F$, e os blocos se encontram:\n\n$$x_A=\\frac{F}{k_A}\\qquad x_B=\\frac{F}{k_B}\\qquad x_A+x_B=d$$\n\n$$F=\\frac{k_Ak_B}{k_A+k_B}d$$\n\n**Energia total:**\n\n$$E=\\frac{Fx_A}{2}+\\frac{Fx_B}{2}=\\frac{Fd}{2}=\\frac{k_Ak_Bd^2}{2(k_A+k_B)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa11-f57",
@@ -355,7 +371,8 @@
    "somente o atrairá se o polo A for o Norte.",
    "somente o repelirá se o polo A for o Sul."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Pela lei de Lenz, a corrente induzida se opõe à variação de fluxo que a produz. Na aproximação do ímã, o fluxo aumenta, e a bobina cria um polo igual ao que se aproxima.\n\nA repulsão ocorre qualquer que seja o polo A. **Alternativa B.**"
  },
  {
   "id": "afa11-f58",
@@ -376,7 +393,8 @@
    "independe do ângulo $\\theta_0$.",
    "sempre formará o mesmo ângulo $\\theta_0$ com o vetor velocidade instantânea."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A resultante das forças elétrica e gravitacional é constante:\n\n$$\\vec a=\\frac{q\\vec E}{m}+\\vec g$$\n\nEla não depende da posição nem do ângulo de lançamento $\\theta_0$.\n\n**Demais opções.** A aceleração é nula se $qE=mg$ (A falsa) e é uniforme na região (B falsa). Quando há aceleração, a direção da velocidade muda, e o ângulo entre as duas varia (D falsa). **Alternativa C.**"
  },
  {
   "id": "afa11-f59",
@@ -400,7 +418,8 @@
    "opção (C) da figura",
    "opção (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Comprimento de onda:**\n\n$$\\lambda=\\frac{340}{340}=1\\ \\mathrm{m}$$\n\n**Ressonância.** A coluna de ar tem um ventre na boca e um nó na superfície da água:\n\n$$L=\\frac\\lambda4=0{,}25\\ \\mathrm{m}\\ \\text{ou}\\ L=\\frac{3\\lambda}{4}=0{,}75\\ \\mathrm{m}$$\n\nAs alturas de água são $h=0{,}75\\ \\mathrm{m}$, com um quarto de onda, ou $h=0{,}25\\ \\mathrm{m}$, com três quartos de onda.\n\nA opção (D) mostra um quarto de onda com $h=0{,}75\\ \\mathrm{m}$. A opção (C) tem $h=0{,}25\\ \\mathrm{m}$, mas desenha só um quarto de onda. **Alternativa D.**"
  },
  {
   "id": "afa11-f60",
@@ -421,6 +440,7 @@
    "$\\dfrac1B\\cdot\\left(\\dfrac{2mU}{q}\\right)^{1/2}$",
    "$\\left(\\dfrac{2mU}{Bq}\\right)^{1/2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Aceleração pela ddp:**\n\n$$qU=\\frac{mv^2}{2}\\ \\Rightarrow\\ v=\\sqrt{\\frac{2qU}{m}}$$\n\n**Movimento circular no campo magnético:**\n\n$$r=\\frac{mv}{qB}=\\frac1B\\left(\\frac{2mU}{q}\\right)^{1/2}$$\n\n**Alternativa C.**"
  }
 ]

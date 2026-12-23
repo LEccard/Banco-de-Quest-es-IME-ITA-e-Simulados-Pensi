@@ -19,7 +19,8 @@
    "O instante $t$ é igual a $\\delta v/(v^2+u^2)$.",
    "A distância $d$ é igual a $\\delta u/\\sqrt{v^2+u^2}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Distância entre os dois em função do tempo:**\n\n$$d^2=(\\delta-ut)^2+(vt)^2$$\n\n**Mínimo** dessa função do segundo grau:\n\n$$t=\\frac{\\delta u}{u^2+v^2}$$\n\n**Distância do avião a $O$ nesse instante:**\n\n$$\\delta-ut=\\delta-\\frac{\\delta u^2}{u^2+v^2}=\\frac{\\delta v^2}{v^2+u^2}$$\n\n**Demais opções.** O helicóptero percorre $\\dfrac{\\delta v}{u}$ até o avião chegar a $O$ (A). No instante $t$, ele está a $\\dfrac{\\delta uv}{u^2+v^2}$ de $O$ (B). A distância mínima é $\\dfrac{\\delta v}{\\sqrt{v^2+u^2}}$ (E). **Alternativa C.**"
  },
  {
   "id": "ita13-f02",
@@ -41,7 +42,8 @@
    "$b>(2M-m)g/k$.",
    "$b>(M-2m)g/k$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A mola está presa ao teto da caixa e esticada de $b$.\n\n**Oscilação após o rompimento.** O corpo oscila em torno da posição em que a mola está esticada de $\\dfrac{mg}{k}$, com amplitude\n\n$$A=b-\\frac{mg}{k}$$\n\n**Ponto mais alto.** A deformação da mola é\n\n$$\\frac{mg}{k}-A=\\frac{2mg}{k}-b$$\n\nSe $b>\\dfrac{2mg}{k}$, a mola está comprimida de $b-\\dfrac{2mg}{k}$ e empurra o teto para cima.\n\n**Perda de contato.** Essa força deve superar o peso da caixa:\n\n$$k\\left(b-\\frac{2mg}{k}\\right)>Mg\\ \\Rightarrow\\ b>\\frac{(M+2m)g}{k}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita13-f03",
@@ -62,7 +64,8 @@
    "$\\left|Dn(M\\lambda_2-m\\lambda_1)/d\\right|$",
    "$\\left|D(Mn\\lambda_2-m\\lambda_1)/d\\right|$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Primeiro experimento, no ar.** O máximo de ordem $m$ está em\n\n$$y_1=\\frac{m\\lambda_1D}{d}$$\n\n**Segundo experimento, na água.** O comprimento de onda passa a $\\dfrac{\\lambda_2}{n}$, e o máximo de ordem $M$ está em\n\n$$y_2=\\frac{M\\lambda_2D}{nd}$$\n\n**Distância entre as franjas:**\n\n$$|y_2-y_1|=\\left|\\frac{D(M\\lambda_2-mn\\lambda_1)}{nd}\\right|$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita13-f04",
@@ -84,7 +87,8 @@
    "$2g/(3\\sqrt2)\\le a\\le 3g/(4\\sqrt2)$.",
    "$g/(2\\sqrt3)\\le a\\le 3g/(4\\sqrt3)$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Os centros formam um triângulo equilátero, e as forças de contato com o cilindro de cima fazem $30^\\circ$ com a vertical. Sejam $N_1$ a força do cilindro da esquerda e $N_2$ a do da direita.\n\n**Cilindro de cima:**\n\n$$(N_1+N_2)\\cos30^\\circ=mg\\qquad(N_1-N_2)\\,\\mathrm{sen}\\,30^\\circ=ma$$\n\n$$N_2=\\frac{mg}{\\sqrt3}-ma$$\n\n**Contato com o cilindro da direita,** $N_2\\ge0$:\n\n$$a\\le\\frac{g}{\\sqrt3}$$\n\n**Contato entre os de baixo.** O cilindro da direita é empurrado por $N_2$ e pela força $C$ do da esquerda:\n\n$$C+N_2\\,\\mathrm{sen}\\,30^\\circ=ma\\qquad C\\ge0\\ \\Rightarrow\\ ma\\ge\\frac12\\left(\\frac{mg}{\\sqrt3}-ma\\right)$$\n\n$$a\\ge\\frac{g}{3\\sqrt3}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita13-f05",
@@ -105,7 +109,8 @@
    "$(2L^2-3r^2)/(r^2-L^2)$.",
    "$(3L^2-2r^2)/(L^2-2r^2)$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Sem atrito, as normais passam pelo centro $O$. Os momentos dos pesos em relação a $O$ devem se equilibrar.\n\n**Posição de $Q$.** Seja $\\beta$ o ângulo da barra com a horizontal. Como a barra é uma corda da circunferência que parte da extremidade do diâmetro, $L=2r\\cos\\beta$. A distância horizontal de $M$ a $O$ é\n\n$$x=L\\cos\\beta-r=\\frac{L^2}{2r}-r=\\frac{L^2-2r^2}{2r}$$\n\n**Equilíbrio:**\n\n$$mg\\,r=Mg\\,x\\ \\Rightarrow\\ \\frac mM=\\frac{L^2-2r^2}{2r^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita13-f06",
@@ -127,7 +132,8 @@
    "$2\\cos\\theta+\\mathrm{sen}\\,\\theta=\\sqrt2$.",
    "$2\\cos\\theta+\\mathrm{sen}\\,\\theta=\\sqrt2/2$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Posições.** A corda sempre abrange $90^\\circ$. Quando $F$ está a um ângulo $\\theta$ do ápice, $G$ está a $90^\\circ-\\theta$ do outro lado. As alturas em relação a $O$ são $r\\cos\\theta$ e $r\\,\\mathrm{sen}\\,\\theta$.\n\n**Conservação da energia**, a partir do repouso com as duas partículas a $45^\\circ$:\n\n$$\\frac{2mv^2}{2}=mgr\\left(\\sqrt2-\\cos\\theta-\\mathrm{sen}\\,\\theta\\right)$$\n\n**Perda de contato em $F$.** A tração é tangente à superfície, e a normal é nula:\n\n$$mg\\cos\\theta=\\frac{mv^2}{r}\\ \\Rightarrow\\ \\cos\\theta=\\sqrt2-\\cos\\theta-\\mathrm{sen}\\,\\theta$$\n\n$$2\\cos\\theta+\\mathrm{sen}\\,\\theta=\\sqrt2$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita13-f07",
@@ -149,7 +155,8 @@
    "$e=4gd/(v_0^2\\cos2\\alpha-gd)$.",
    "$e=2gd/(v_0^2\\tan2\\alpha-gd)$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A parede é lisa, então o choque não altera a componente vertical da velocidade. O tempo total é o de um lançamento comum:\n\n$$t=\\frac{2v_0\\,\\mathrm{sen}\\,\\alpha}{g}$$\n\n**Movimento horizontal.** A ida é feita com $v_0\\cos\\alpha$ e a volta com $ev_0\\cos\\alpha$:\n\n$$\\frac{d}{v_0\\cos\\alpha}+\\frac{d}{ev_0\\cos\\alpha}=\\frac{2v_0\\,\\mathrm{sen}\\,\\alpha}{g}$$\n\n$$1+\\frac1e=\\frac{v_0^2\\,\\mathrm{sen}\\,2\\alpha}{gd}\\ \\Rightarrow\\ e=\\frac{gd}{v_0^2\\,\\mathrm{sen}\\,2\\alpha-gd}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita13-f08",
@@ -171,7 +178,8 @@
    "$-(m_c+m_e)v_c^2/2$.",
    "$-m_e(m_e+m_c)v_c^2/(2m_c)$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Quantidade de movimento.** O sistema é isolado e parte do repouso. Desprezando a massa do gás:\n\n$$m_cv_c=m_ev_e\\ \\Rightarrow\\ v_e=\\frac{m_cv_c}{m_e}$$\n\n**Energia.** A expansão é adiabática, e a energia cinética das peças vem da energia interna do gás:\n\n$$\\Delta U=-\\left(\\frac{m_cv_c^2}{2}+\\frac{m_ev_e^2}{2}\\right)=-\\frac{m_cv_c^2}{2}\\left(1+\\frac{m_c}{m_e}\\right)$$\n\n$$\\Delta U=-\\frac{m_c(m_e+m_c)v_c^2}{2m_e}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita13-f09",
@@ -193,7 +201,8 @@
    "$2\\ \\mathrm{m/s}$.",
    "$4\\ \\mathrm{m/s}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Com $\\mathrm{tg}\\,\\theta=\\dfrac34$, temos $\\mathrm{sen}\\,\\theta=0{,}6$ e $\\cos\\theta=0{,}8$. A altura descida é $h=15\\cdot0{,}6=9\\ \\mathrm{m}$.\n\n**Quantidade de movimento horizontal.** Seja $u$ a velocidade do corpo em relação à rampa e $V$ a da rampa:\n\n$$120V=80(0{,}8u-V)\\ \\Rightarrow\\ V=0{,}32u$$\n\n**Componentes da velocidade do corpo em relação ao piso:** $0{,}8u-V=0{,}48u$ e $0{,}6u$.\n\n**Energia:**\n\n$$80\\cdot10\\cdot9=\\frac{120(0{,}32u)^2}{2}+\\frac{80\\left[(0{,}48u)^2+(0{,}6u)^2\\right]}{2}$$\n\n$$7200\\approx29{,}8u^2\\ \\Rightarrow\\ u\\approx15{,}6\\ \\mathrm{m/s}$$\n\n$$V\\approx0{,}32\\cdot15{,}6\\approx5\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita13-f10",
@@ -215,7 +224,8 @@
    "10%",
    "75%"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Com o vazamento, o ar ocupa a parte de cima da embalagem e o óleo, a de baixo. As duas regiões funcionam como capacitores em paralelo.\n\nSeja $x$ a fração de óleo restante e $K=\\dfrac{\\varepsilon_0L^2}{d}$:\n\n$$C_0=2K\\qquad C=2Kx+K(1-x)=K(1+x)$$\n\n$$K(1+x)=\\frac34\\cdot2K\\ \\Rightarrow\\ x=0{,}5$$\n\nVazaram 50% do óleo. **Alternativa B.**"
  },
  {
   "id": "ita13-f11",
@@ -236,7 +246,8 @@
    "Apenas a II e a III são corretas.",
    "Todas são corretas."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Todo circuito fechado tem alguma indutância, pois a própria corrente cria um fluxo magnético através dele.\n\n**I, correta.** Ao fechar a chave, a corrente cresce a partir de zero, o fluxo varia e surge uma f.e.m. autoinduzida que se opõe a esse crescimento.\n\n**II, correta.** Depois de muito tempo, a corrente se estabiliza em $\\dfrac{\\varepsilon}{R}$, o fluxo fica constante e a autoindução cessa.\n\n**III, correta.** A f.e.m. autoinduzida é $-L\\dfrac{\\Delta i}{\\Delta t}$ e existe sempre que a corrente varia. **Alternativa E.**"
  },
  {
   "id": "ita13-f12",
@@ -258,7 +269,8 @@
    "$1^\\circ$, sentido horário.",
    "$1^\\circ$, sentido anti-horário."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Desvio no prisma**, com ângulos pequenos:\n\n$$\\delta=(n-1)A=(1{,}5-1)\\cdot4^\\circ=2^\\circ$$\n\nO raio chega ao espelho inclinado $2^\\circ$ para baixo.\n\n**Condição.** O raio refletido deve ser horizontal. A normal ao espelho tem de ser a bissetriz entre a direção de onde o raio vem ($2^\\circ$ acima da horizontal) e a direção de volta (horizontal). Ela deve ficar $1^\\circ$ acima da horizontal.\n\n**Rotação.** A normal aponta para a esquerda e precisa subir $1^\\circ$, o que corresponde a girar o espelho $1^\\circ$ no sentido horário. **Alternativa D.**"
  },
  {
   "id": "ita13-f13",
@@ -279,7 +291,8 @@
    "$4{,}0\\ \\mathrm{cm}$.",
    "$5{,}0\\ \\mathrm{cm}$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Comprimento de onda no ar:**\n\n$$\\lambda=\\frac{3\\cdot10^8}{2{,}5\\cdot10^9}=0{,}12\\ \\mathrm{m}=12\\ \\mathrm{cm}$$\n\n**Máximo de reflexão.** Só a reflexão na primeira face inverte a fase. A interferência construtiva exige\n\n$$2ne=\\left(m+\\frac12\\right)\\lambda$$\n\n**Espessura mínima** ($m=0$):\n\n$$e=\\frac{\\lambda}{4n}=\\frac{12}{4\\cdot1{,}5}=2{,}0\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita13-f14",
@@ -300,7 +313,8 @@
    "$2$, $4/3$, $7/3$ e $5/3$.",
    "$2$, $2/3$, $4/3$ e $4$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Tomamos potencial zero no nó inferior, entre os dois resistores de baixo.\n\n- Nó central, acima de $\\varepsilon_2$: $10\\ \\mathrm{V}$.\n- Nó da esquerda, ligado ao polo positivo de $\\varepsilon_1$: $10+30=40\\ \\mathrm{V}$.\n- Nó da direita: $V$, a determinar.\n\n**Lei dos nós na direita,** $i_1=i_2+i_3$:\n\n$$\\frac{40-V}{10}=\\frac{V-10}{10}+\\frac{V}{10}\\ \\Rightarrow\\ V=\\frac{50}{3}\\ \\mathrm{V}$$\n\n**Correntes:**\n\n$$i_1=\\frac{40-50/3}{10}=\\frac73\\ \\mathrm{A}\\qquad i_2=\\frac{50/3-10}{10}=\\frac23\\ \\mathrm{A}$$\n\n$$i_3=\\frac{50/3}{10}=\\frac53\\ \\mathrm{A}\\qquad i_4=\\frac{40}{10}=4\\ \\mathrm{A}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita13-f15",
@@ -322,7 +336,8 @@
    "$V(b)>V(d)$ e a carga é negativa.",
    "$V(b)<V(d)$ e a carga é negativa."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Cargas induzidas.** A carga central $-Q$ induz $+Q$ nas superfícies internas ($a$ e $c$). Como as cascas são neutras, surge $-Q$ nas superfícies externas ($b$ e $d$). A carga na superfície de raio $d$ é negativa.\n\n**Potenciais.** Entre as cascas, o campo aponta para o centro, em direção à carga negativa. O potencial diminui no sentido do campo, então é menor na casca interna: $V(b)<V(d)$. **Alternativa E.**"
  },
  {
   "id": "ita13-f16",
@@ -344,7 +359,8 @@
    "$1/4\\ \\mathrm m$.",
    "$1/8\\ \\mathrm m$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Empuxo**, com metade do volume $V$ em cada líquido e $m=\\rho V$:\n\n$$E=4\\rho\\frac V2g+6\\rho\\frac V2g=5\\rho Vg=5mg$$\n\n**Equilíbrio.** O empuxo supera o peso, e a mola, presa ao fundo, está esticada e puxa a esfera para baixo:\n\n$$5mg=mg+kx\\ \\Rightarrow\\ x=\\frac{4mg}{k}=\\frac{4\\cdot5\\cdot10}{800}=\\frac14\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita13-f17",
@@ -366,7 +382,8 @@
    "a lei zero da termodinâmica.",
    "a lei de conservação da quantidade de movimento."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O texto trata da irreversibilidade: um corpo isolado evolui para a temperatura uniforme, e o processo inverso não ocorre espontaneamente. A lei que estabelece esse sentido é a segunda lei da termodinâmica, segundo a qual a entropia de um sistema isolado não diminui. As leis de conservação e a segunda lei de Newton seriam compatíveis com os dois sentidos do tempo. **Alternativa C.**"
  },
  {
   "id": "ita13-f18",
@@ -388,7 +405,8 @@
    "Apenas a III é correta.",
    "Todas são corretas."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A energia de ionização é $-E_1$, com $E_1<0$.\n\n**II, correta.** A função trabalho é a metade da energia de ionização: $\\phi=-\\dfrac{E_1}{2}$.\n\n**I, correta.** O fóton emitido na transição tem energia $\\dfrac{E_1}{n^2}-E_1$. A energia cinética máxima é\n\n$$E_C=\\frac{E_1}{n^2}-E_1-\\left(-\\frac{E_1}{2}\\right)=\\frac{E_1}{n^2}-\\frac{E_1}{2}$$\n\n**III, correta.** Pela equação de Einstein, $E_C=hf-\\phi$ cresce com a frequência a partir da frequência de corte. **Alternativa E.**"
  },
  {
   "id": "ita13-f19",
@@ -410,7 +428,8 @@
    "$i=(1/4\\pi)(i_1+i_2)$ e anti-horário.",
    "$i=(1/\\pi)(i_1+i_2)$ e horário."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Campo dos fios no centro.** Pela regra da mão direita, os dois campos entram no papel e se somam:\n\n$$B_f=\\frac{\\mu_0i_1}{2\\pi\\cdot2R}+\\frac{\\mu_0i_2}{2\\pi\\cdot2R}=\\frac{\\mu_0(i_1+i_2)}{4\\pi R}$$\n\n**Condição.** O módulo só pode permanecer igual ao da espira, $B_e=\\dfrac{\\mu_0i}{2R}$, se o campo dela for oposto ao dos fios:\n\n$$B_f-B_e=B_e\\ \\Rightarrow\\ B_f=2B_e$$\n\n$$\\frac{\\mu_0(i_1+i_2)}{4\\pi R}=\\frac{\\mu_0i}{R}\\ \\Rightarrow\\ i=\\frac{1}{4\\pi}(i_1+i_2)$$\n\n**Sentido.** O campo da espira sai do papel, o que corresponde à corrente anti-horária. **Alternativa D.**"
  },
  {
   "id": "ita13-f20",
@@ -432,7 +451,8 @@
    "$E=-GMm/\\sqrt{a^2+b^2}$.",
    "$v'=\\sqrt{2GM/(a-e)}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Energia nos dois extremos da órbita**, com distâncias $a+e$ (velocidade $v$) e $a-e$ (velocidade $v'$):\n\n$$E=\\frac{mv^2}{2}-\\frac{GMm}{a+e}=\\frac{mv'^2}{2}-\\frac{GMm}{a-e}$$\n\n**Eliminando as velocidades.** Como $v(a+e)=v'(a-e)$:\n\n$$(a+e)^2\\left(E+\\frac{GMm}{a+e}\\right)=(a-e)^2\\left(E+\\frac{GMm}{a-e}\\right)$$\n\n$$E\\left[(a+e)^2-(a-e)^2\\right]=-GMm\\left[(a+e)-(a-e)\\right]$$\n\n$$4aeE=-2eGMm\\ \\Rightarrow\\ E=-\\frac{GMm}{2a}$$\n\nA alternativa E dá a velocidade de escape no perigeu, incompatível com uma órbita fechada. **Alternativa A.**"
  },
  {
   "id": "ita13-d21",

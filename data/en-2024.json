@@ -19,7 +19,8 @@
    "$m^2\\left(\\dfrac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^2$",
    "$m\\left(\\dfrac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^{1/2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O movimento tem duas etapas: com o cabo, a caixa acelera durante $\\Delta t$; sem ele, o atrito a freia até parar.\n\n**Acelerações:**\n\n$$a_1=\\frac{T-\\mu_cmg}{m}\\qquad a_2=\\mu_cg$$\n\n**Distância total**, com $v=a_1\\Delta t$:\n\n$$D-L=\\frac{v^2}{2a_1}+\\frac{v^2}{2a_2}=\\frac{a_1\\Delta t^2}{2}\\cdot\\frac{a_1+a_2}{a_2}$$\n\n**Como $a_1+a_2=\\dfrac Tm$:**\n\n$$D-L=\\frac{(T-\\mu_cmg)\\,T}{2m^2\\mu_cg}\\Delta t^2\\ \\Rightarrow\\ \\Delta t=m\\left(\\frac{2(D-L)g\\mu_c}{T(T-mg\\mu_c)}\\right)^{1/2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en24-f02",
@@ -40,7 +41,8 @@
    "$1{,}4\\times 10^{-1}$",
    "$1{,}9\\times 10^{-1}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A tábua tende a girar em torno do cavalete direito, por causa da argamassa. No limite, a reação do cavalete esquerdo é nula.\n\n**Braços em relação ao cavalete direito:**\n\n- argamassa ($490\\ \\mathrm{N}$): $0{,}75-0{,}25=0{,}50\\ \\mathrm{m}$, à direita;\n- água ($30\\ \\mathrm{N}$): $3{,}0+0{,}50=3{,}5\\ \\mathrm{m}$, à esquerda;\n- tábua ($60\\ \\mathrm{N}$): $1{,}5\\ \\mathrm{m}$, à esquerda;\n- pedreiro ($1000\\ \\mathrm{N}$): $x$, à esquerda.\n\n**Equilíbrio:**\n\n$$490\\cdot0{,}50=30\\cdot3{,}5+60\\cdot1{,}5+1000x\\ \\Rightarrow\\ x=0{,}050\\ \\mathrm{m}$$\n\n**Distância ao balde.** A face do balde está a $0{,}75-0{,}50=0{,}25\\ \\mathrm{m}$ do cavalete:\n\n$$d=0{,}25+0{,}050=3{,}0\\cdot10^{-1}\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en24-f03",
@@ -61,7 +63,8 @@
    "$2\\pi\\sqrt{\\dfrac{mL}{Mg}}$",
    "$2\\pi\\sqrt{\\dfrac{ML}{mg}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Bloco em repouso:** a tração no fio é $F=Mg$.\n\n**Esfera.** Seja $\\varphi$ o ângulo do fio com a vertical. O raio da trajetória é $L\\,\\mathrm{sen}\\,\\varphi$:\n\n$$Mg\\,\\mathrm{sen}\\,\\varphi=m\\omega^2L\\,\\mathrm{sen}\\,\\varphi\\ \\Rightarrow\\ \\omega=\\sqrt{\\frac{Mg}{mL}}$$\n\n$$T=\\frac{2\\pi}{\\omega}=2\\pi\\sqrt{\\frac{mL}{Mg}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en24-f04",
@@ -82,7 +85,8 @@
    "maior que $2\\sqrt{2}$ segundos.",
    "maior que $0{,}2\\sqrt{2}$ segundos."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade das ondas:** $v=\\sqrt{10\\cdot20}=10\\sqrt2\\ \\mathrm{m/s}$.\n\n**Condição de onda rasa:**\n\n$$\\frac\\lambda2>20\\ \\Rightarrow\\ \\lambda>40\\ \\mathrm{m}$$\n\n**Período**, com o navio parado:\n\n$$T=\\frac\\lambda v>\\frac{40}{10\\sqrt2}=2\\sqrt2\\ \\mathrm{s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en24-f05",
@@ -103,7 +107,8 @@
    "$R_0 e^{B/32}$",
    "$R_0 e^{B/40}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A escala Réaumur tem $80$ divisões entre a fusão e a ebulição da água: $\\dfrac{\\theta_C}{100}=\\dfrac{\\theta_R}{80}$.\n\n- $48\\ {}^\\circ\\mathrm{R}=60\\ {}^\\circ\\mathrm{C}=333\\ \\mathrm{K}$\n- $80\\ {}^\\circ\\mathrm{R}=100\\ {}^\\circ\\mathrm{C}=373\\ \\mathrm{K}$\n\nA temperatura na expressão da resistência deve estar em kelvin:\n\n$$\\Delta R=R_0\\left(e^{B/373}-e^{B/333}\\right)$$\n\n**Alternativa A.**"
  },
  {
   "id": "en24-f06",
@@ -124,7 +129,8 @@
    "100 vezes maior do que no instante $t_1$.",
    "igual ao do instante $t_1$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Calor que entra pela parede:**\n\n$$\\phi=\\frac{kA\\,\\Delta T}{L}=\\frac{0{,}1\\cdot50\\cdot20}{0{,}20}=500\\ \\mathrm{W}$$\n\n**Calor emitido pelos alunos:** $25\\cdot100=2500\\ \\mathrm{W}$.\n\n**Razão entre os custos.** O coeficiente de desempenho é o mesmo:\n\n$$\\frac{\\text{custo em }t_2}{\\text{custo em }t_1}=\\frac{500+2500}{500}=6$$\n\n**Alternativa B.**"
  },
  {
   "id": "en24-f07",
@@ -146,7 +152,8 @@
    "$5{,}0\\ \\mathrm{mT}$; sentido negativo",
    "$50\\ \\mathrm{mT}$; sentido negativo"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Força elétrica.** Em $v=0$, só ela atua: $F_x=-4{,}8\\cdot10^{-19}\\ \\mathrm{N}$.\n\n**Força magnética.** Em $v=60\\ \\mathrm{m/s}$, a resultante é nula, e as duas forças têm o mesmo módulo:\n\n$$evB=4{,}8\\cdot10^{-19}\\ \\Rightarrow\\ B=\\frac{4{,}8\\cdot10^{-19}}{1{,}6\\cdot10^{-19}\\cdot60}=0{,}050\\ \\mathrm{T}=50\\ \\mathrm{mT}$$\n\n**Sentido.** A força magnética aponta para $+x$, com velocidade em $+y$ e carga negativa. Para uma carga positiva, a força seria em $-x$. Pela regra da mão direita, $\\hat j\\times(-\\hat k)=-\\hat i$, e o campo está no sentido negativo de $z$. **Alternativa E.**"
  },
  {
   "id": "en24-f08",
@@ -169,7 +176,8 @@
    "(F) (V) (F) (V)",
    "(V) (F) (F) (V)"
   ],
-  "g": 2
+  "g": 2,
+  "res": "- **(F)** No ciclo, $\\Delta U=0$, e o calor total é igual ao trabalho total: $300-100=200\\ \\mathrm{J}$.\n- **(V)** Na expansão isotérmica, $\\Delta U=0$ e $Q_{CA}=300\\ \\mathrm{J}$.\n- **(F)** No processo isobárico, $Q_{AB}=nC_P(T_B-T_A)=\\dfrac72nR(T_B-T_A)$. A expressão dada tem o fator $\\dfrac72$ em excesso.\n- **(F)** Para gás diatômico, $C_V=\\dfrac52R$ e $Q_{BC}=\\dfrac52nR(T_C-T_B)$.\n\nA sequência é (F)(V)(F)(F). **Alternativa C.**"
  },
  {
   "id": "en24-f09",
@@ -191,7 +199,8 @@
    "$24$",
    "$25$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Aceleração máxima:** $a_{\\text{máx}}=\\dfrac{kA}{m}$. Com $A$ e $m$ fixos, ela é proporcional à constante elástica.\n\n**Molas em paralelo:** $k=k_1+k_2$. Para no mínimo quintuplicar a aceleração:\n\n$$k_1+k_2\\ge5k_1\\ \\Rightarrow\\ \\frac{k_2}{k_1}\\ge4$$\n\n**Alternativa B.**"
  },
  {
   "id": "en24-f10",
@@ -213,7 +222,8 @@
    "$\\dfrac{1}{\\pi}$",
    "$\\dfrac{1}{2\\pi}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Campos em C:**\n\n- espira: $B_2=\\dfrac{\\mu_0I_2}{2R}$, perpendicular ao plano do papel;\n- fio, à distância $R$: $B_1=\\dfrac{\\mu_0I_1}{2\\pi R}$, no plano do papel.\n\n**Composição.** Os campos são perpendiculares:\n\n$$B_1^2+B_2^2=(2B_2)^2\\ \\Rightarrow\\ B_1=\\sqrt3B_2$$\n\n$$\\frac{I_1}{\\pi}=\\sqrt3I_2\\ \\Rightarrow\\ \\frac{I_1}{I_2}=\\sqrt3\\,\\pi$$\n\n**Alternativa A.**"
  },
  {
   "id": "en24-f11",
@@ -235,7 +245,8 @@
    "−10%",
    "−12%"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Chave aberta.** Não há corrente, e a tensão no capacitor é $\\varepsilon_2=5{,}0\\ \\mathrm{V}$.\n\n**Chave fechada.** As fontes estão em oposição na malha externa:\n\n$$i=\\frac{\\varepsilon_2-\\varepsilon_1}{R_1+R_2}=\\frac{1{,}0}{0{,}50}=2{,}0\\ \\mathrm{A}$$\n\n$$U=\\varepsilon_2-R_2i=5{,}0-0{,}40=4{,}6\\ \\mathrm{V}$$\n\n**Variação da carga**, proporcional à tensão:\n\n$$\\frac{4{,}6-5{,}0}{5{,}0}=-8\\%$$\n\n**Alternativa C.**"
  },
  {
   "id": "en24-f12",
@@ -257,7 +268,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pela equação de Torricelli:\n\n$$v^2=v_0^2-2gy\\ \\Rightarrow\\ v=\\sqrt{v_0^2-2gy}$$\n\nO gráfico é um arco de parábola de eixo horizontal. A velocidade parte de $v_0$ e diminui cada vez mais rapidamente com $y$, até zero na altura máxima. **Alternativa D.**"
  },
  {
   "id": "en24-f13",
@@ -280,7 +292,8 @@
    "$3\\sqrt{\\dfrac{gh}{10}}$",
    "$\\dfrac{9}{2}\\sqrt{gh}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Manômetro.** Seja $\\mu=\\dfrac{\\mu_{Hg}}{10}$ a massa específica do líquido:\n\n$$p_1-p_2=(\\mu_{Hg}-\\mu)gh=9\\mu gh$$\n\n**Continuidade:** $A_1=3A_2$, e $v_1=\\dfrac{v_2}{3}$.\n\n**Bernoulli:**\n\n$$p_1-p_2=\\frac\\mu2\\left(v_2^2-\\frac{v_2^2}{9}\\right)=\\frac49\\mu v_2^2$$\n\n$$\\frac49v_2^2=9gh\\ \\Rightarrow\\ v_2=\\frac92\\sqrt{gh}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en24-f14",
@@ -302,7 +315,8 @@
    "$\\sqrt{\\dfrac{7GM}{2L}}$",
    "$2\\sqrt{\\dfrac{Gm}{4L}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A distância de cada estrela ao centro é $\\dfrac{L}{\\sqrt2}$.\n\n**Energia potencial do meteorito no centro:**\n\n$$E_p=-4\\cdot\\frac{GMm\\sqrt2}{L}$$\n\n**Escape**, com energia mecânica nula:\n\n$$\\frac{mv^2}{2}=\\frac{4\\sqrt2\\,GMm}{L}\\ \\Rightarrow\\ v^2=8\\sqrt2\\,\\frac{GM}{L}=2^{7/2}\\frac{GM}{L}$$\n\n$$v=2^{7/4}\\sqrt{\\frac{GM}{L}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en24-f15",
@@ -323,7 +337,8 @@
    "II e III.",
    "II e IV."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A distância entre a franja central e a primeira franja clara é\n\n$$d_5=\\frac{\\lambda d_4}{d_2}$$\n\nEla não depende de $d_1$ nem de $d_3$.\n\n- **I:** $d_5$ não muda.\n- **II:** $d_4$ e $d_2$ dobram, e $d_5$ não muda.\n- **III:** $d_5$ cai à metade.\n- **IV:** $d_5$ cai à quarta parte.\n\n**Alternativa A.**"
  },
  {
   "id": "en24-f16",
@@ -345,7 +360,8 @@
    "3,6 ; horário",
    "3,6 ; anti-horário"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fem induzida.** A área da espira no campo é $2{,}0\\cdot1{,}5=3{,}0\\ \\mathrm{m^2}$:\n\n$$\\varepsilon_{ind}=3{,}0\\cdot1{,}2=3{,}6\\ \\mathrm{V}$$\n\n**Sentido.** O fluxo para dentro do papel aumenta. A corrente induzida cria um campo para fora e é anti-horária.\n\n**Fonte.** O polo positivo está voltado para cima, no lado esquerdo, e ela tende a produzir corrente horária.\n\n**Resultado:**\n\n$$i=\\frac{3{,}6-2{,}0}{1{,}0}=1{,}6\\ \\mathrm{A}$$\n\nA fem induzida predomina, e o sentido é anti-horário. **Alternativa B.**"
  },
  {
   "id": "en24-f17",
@@ -359,7 +375,7 @@
    "Dinâmica Retilínea|Polias"
   ],
   "fig": null,
-  "st": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa $m^*$ (tal que $m + m^* > M$) que poderá ser erguida pelo elevador a uma velocidade constante igual a v.",
+  "st": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa $m^{\\ast}$ (tal que $m + m^{\\ast} > M$) que poderá ser erguida pelo elevador a uma velocidade constante igual a v.",
   "alts": [
    "$M + \\dfrac{P}{gv}$",
    "$M - \\dfrac{P}{gv}$",
@@ -367,7 +383,8 @@
    "$\\dfrac{P}{gv} - (M - m)$",
    "$\\dfrac{P}{gv} + (M - m)$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Com velocidade constante, o motor equilibra a diferença entre o peso do elevador carregado e o do contrapeso:\n\n$$F=(m+m^{\\ast}-M)g$$\n\n**No limite de potência:**\n\n$$P=Fv=(m+m^{\\ast}-M)gv\\ \\Rightarrow\\ m^{\\ast}=\\frac{P}{gv}+(M-m)$$\n\n**Alternativa E.**"
  },
  {
   "id": "en24-f18",
@@ -388,7 +405,8 @@
    "$\\dfrac{\\sqrt{5}}{3}$",
    "$\\dfrac{\\sqrt{3}}{2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A densidade do material é igual à da água, $\\rho$. O peso do cilindro é igual ao empuxo:\n\n$$\\rho(\\pi R^2H-\\pi r^2h)g=\\rho\\frac{\\pi R^2H}{2}g\\ \\Rightarrow\\ r^2h=\\frac{R^2H}{2}$$\n\n**Com $H=1{,}5h$:**\n\n$$\\frac{r^2}{R^2}=\\frac{1{,}5}{2}=\\frac34\\ \\Rightarrow\\ \\frac rR=\\frac{\\sqrt3}{2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en24-f19",
@@ -409,7 +427,8 @@
    "$-4{,}8$",
    "$-24$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O trabalho do agente externo é a variação da energia potencial do sistema. A distância entre $q_2$ e $q_3$ não muda, e o termo desse par é constante. A hipotenusa mede $50\\ \\mathrm{cm}$.\n\n**Antes:** $q_2$ a $30\\ \\mathrm{cm}$ de $q_1$ e $q_3$ a $50\\ \\mathrm{cm}$. **Depois:** o contrário.\n\n$$W=kq_1(q_3-q_2)\\left(\\frac{1}{0{,}30}-\\frac{1}{0{,}50}\\right)$$\n\n$$W=9\\cdot10^9\\cdot20\\cdot10^{-6}\\cdot100\\cdot10^{-6}\\cdot\\frac43=24\\ \\mathrm{J}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en24-f20",
@@ -430,7 +449,8 @@
    "$\\arccos\\left(\\dfrac{7}{10}\\right)$",
    "$\\arccos\\left(\\dfrac{1}{2}\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Não há força externa horizontal, e a quantidade de movimento horizontal continua nula. A cunha recua com $v$, e a velocidade horizontal do caramujo em relação ao solo é $u\\cos\\theta-v$:\n\n$$m(u\\cos\\theta-v)=7mv\\ \\Rightarrow\\ u\\cos\\theta=8v$$\n\n**Com $u=10v$:**\n\n$$\\cos\\theta=\\frac{8}{10}=\\frac45$$\n\n**Alternativa C.**"
  },
  {
   "id": "en24-f21",
@@ -451,7 +471,8 @@
    "$71\\ {}^\\circ\\mathrm{C}$",
    "$85\\ {}^\\circ\\mathrm{C}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Pressões absolutas:**\n\n$$p_1=205+95=300\\ \\mathrm{kPa}\\qquad p_2=225+105=330\\ \\mathrm{kPa}$$\n\n**Gás ideal**, com $V_2=1{,}05V_1$ e $T_1=298\\ \\mathrm{K}$:\n\n$$T_2=T_1\\frac{p_2V_2}{p_1V_1}=298\\cdot1{,}10\\cdot1{,}05\\approx344\\ \\mathrm{K}\\approx71\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en24-f22",
@@ -472,6 +493,7 @@
    "$10^{18}\\,r_1$",
    "$10^{36}\\,r_1$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Na onda esférica, a intensidade é inversamente proporcional ao quadrado da distância:\n\n$$\\Delta\\beta=10\\log\\frac{I_1}{I_2}=20\\log\\frac{r_2}{r_1}$$\n\n$$36=20\\log\\frac{r_2}{r_1}\\ \\Rightarrow\\ r_2=10^{1{,}8}\\,r_1$$\n\n**Alternativa B.**"
  }
 ]

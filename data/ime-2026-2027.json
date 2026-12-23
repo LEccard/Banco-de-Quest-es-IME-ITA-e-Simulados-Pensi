@@ -18,7 +18,8 @@
    "$6\\pi$",
    "$12\\pi$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Derivando a primeira equação e usando a segunda, eliminamos $y$. Da segunda equação, $v_x=-\\dfrac{y}{4}$; da primeira, $v_y=\\dfrac{x}{9}$.\n\n$$a_x=\\frac{dv_x}{dt}=-\\frac{v_y}{4}=-\\frac{1}{4}\\cdot\\frac{x}{9}=-\\frac{x}{36}$$\n\nEssa é a equação de um MHS com $\\omega^2=\\dfrac{1}{36}$, ou seja, $\\omega=\\dfrac16\\ \\mathrm{rad/s}$. O mesmo vale para $y$:\n\n$$a_y=\\frac{v_x}{9}=-\\frac{y}{36}$$\n\nOs dois movimentos têm o mesmo período, então a trajetória é fechada (uma elipse), percorrida em\n\n$$T=\\frac{2\\pi}{\\omega}=12\\pi$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime27-f17",
@@ -40,7 +41,8 @@
    "$\\dfrac{2}{3}$",
    "$\\dfrac{4}{7}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Sejam $r_a$ e $r_p$ as distâncias ao apoastro e ao periastro. Fazendo $r_a=9u$ e $r_p=4u$, o semieixo maior é\n\n$$a=\\frac{r_a+r_p}{2}=\\frac{13u}{2}$$\n\nO ponto $B$ é a extremidade do semieixo menor. Como a soma das distâncias aos dois focos vale $2a$ e, por simetria, essas distâncias são iguais em $B$, temos $SB=a$.\n\nA energia potencial é $U=-\\dfrac{GMm}{r}$, inversamente proporcional à distância:\n\n$$\\frac{U_a}{U_B}=\\frac{SB}{r_a}=\\frac{13u/2}{9u}=\\frac{13}{18}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime27-f18",
@@ -63,7 +65,8 @@
    "$\\dfrac{8EQ}{3m}$",
    "$\\dfrac{2EQ}{3m}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Forças elétricas.** O plano positivo gera campo $E$ que se afasta dele: para cima acima do plano e para baixo abaixo dele.\n\n- Carga $-Q$ (acima do plano): força $QE$ para baixo.\n- Carga $+3Q$ (abaixo do plano): força $3QE$ para baixo.\n\n**Vínculo.** As roldanas engrenadas têm a mesma velocidade $v$ no perímetro e giram em sentidos opostos. Se a carga da esquerda desce, a da direita também desce, ambas com velocidade $v$.\n\n**Energia.** Cada roldana é um anel com toda a massa à distância do raio, logo sua energia cinética é $\\dfrac12 mv^2$, seja qual for o raio. Quando os fios se deslocam $h$:\n\n$$QEh+3QEh=\\frac12mv^2+\\frac12(2m)v^2=\\frac32mv^2$$\n\nCom $v^2=2ah$:\n\n$$4QEh=\\frac32m\\cdot2ah\\quad\\Rightarrow\\quad a=\\frac{4EQ}{3m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime27-f19",
@@ -85,7 +88,8 @@
    "$0{,}92\\,c$",
    "$0{,}39\\,c$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Nave X** (aproxima-se da fonte). Pelo efeito Doppler relativístico:\n\n$$\\frac{\\lambda}{2}=\\lambda\\sqrt{\\frac{1-\\beta_X}{1+\\beta_X}}\\ \\Rightarrow\\ \\frac{1-\\beta_X}{1+\\beta_X}=\\frac14\\ \\Rightarrow\\ \\beta_X=0{,}6$$\n\n**Nave Y** (afasta-se da fonte):\n\n$$3\\lambda=\\lambda\\sqrt{\\frac{1+\\beta_Y}{1-\\beta_Y}}\\ \\Rightarrow\\ \\frac{1+\\beta_Y}{1-\\beta_Y}=9\\ \\Rightarrow\\ \\beta_Y=0{,}8$$\n\n**Velocidade relativa.** No gráfico, a curva de $0{,}6\\,c$ na abscissa $0{,}8\\,c$ indica pouco menos de $0{,}4\\,c$. O cálculo confirma:\n\n$$v_{rel}=\\frac{0{,}8c-0{,}6c}{1-0{,}8\\cdot0{,}6}=\\frac{0{,}2c}{0{,}52}\\approx0{,}39\\,c$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime27-f20",
@@ -107,7 +111,8 @@
    "$+Q$",
    "$+Q-q$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "No interior da camada condutora externa ($3a<r<4a$), o campo é nulo no equilíbrio. Aplicando a lei de Gauss a uma superfície esférica dentro dessa camada, a carga total envolvida é zero.\n\nAs cargas envolvidas são:\n\n- a partícula central: $-Q$;\n- a camada condutora interna, que é neutra: $0$;\n- a casca isolante em $r=2a$: $+q$;\n- a carga induzida em $r=3a$: $q_{ind}$.\n\n$$-Q+0+q+q_{ind}=0\\quad\\Rightarrow\\quad q_{ind}=+Q-q$$\n\nA casca em $r=4a$ está fora da superfície gaussiana e não influi no resultado. **Alternativa E.**"
  },
  {
   "id": "ime27-f21",
@@ -129,7 +134,8 @@
    "$3\\sqrt{5}$",
    "$2\\sqrt{5}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A plataforma permanece horizontal, então ela e o bloco descrevem um movimento circular de translação de raio $R$, com aceleração centrípeta $\\omega^2R$.\n\nSeja $\\theta$ o ângulo do raio da junta com a horizontal. No trecho superior da trajetória, a aceleração tem uma componente para baixo, o que diminui a normal:\n\n$$F_{at}=m\\omega^2R\\cos\\theta\\qquad N=m(g-\\omega^2R\\,\\mathrm{sen}\\,\\theta)$$\n\nPara não haver deslizamento, $F_{at}\\le\\mu N$:\n\n$$\\omega^2R(\\cos\\theta+\\mu\\,\\mathrm{sen}\\,\\theta)\\le\\mu g$$\n\nEssa condição precisa valer em toda a volta. O máximo do termo entre parênteses é $\\sqrt{1+\\mu^2}=\\sqrt{1{,}44}=1{,}2$:\n\n$$\\omega^2=\\frac{\\mu g}{1{,}2R}=\\frac{\\sqrt{0{,}44}\\cdot10}{1{,}2\\cdot\\frac34\\sqrt{0{,}44}}=\\frac{100}{9}\\quad\\Rightarrow\\quad\\omega=\\frac{10}{3}\\ \\mathrm{rad/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime27-f22",
@@ -150,7 +156,8 @@
    "1,83",
    "2,50"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Momentos em relação a A:**\n\n$$F_B\\cdot2{,}7=75\\cdot0{,}9+30\\cdot3{,}3+30\\cdot3{,}9=283{,}5\\quad\\Rightarrow\\quad F_B=105\\ \\mathrm{kN}$$\n\n**Forças verticais:**\n\n$$F_A+F_B=75+30+30=135\\quad\\Rightarrow\\quad F_A=30\\ \\mathrm{kN}$$\n\n$$\\frac{F_B}{F_A}=\\frac{105}{30}=3{,}50$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime27-f23",
@@ -171,7 +178,8 @@
    "$\\dfrac{40}{45}$",
    "$\\dfrac{43}{45}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $Q_1$ o calor recebido pela primeira máquina. Como os ciclos são de Carnot:\n\n$$W_1=Q_1\\left(1-\\frac{T_2}{900}\\right)\\qquad Q_{rej}=Q_1\\frac{T_2}{900}$$\n\nA segunda máquina recebe $Q_2=0{,}8\\,Q_{rej}$ e produz\n\n$$W_2=0{,}8\\,Q_1\\frac{T_2}{900}\\left(1-\\frac{300}{T_2}\\right)=0{,}8\\,Q_1\\frac{T_2-300}{900}$$\n\nImpondo $W_2=0{,}4\\,W_1$:\n\n$$0{,}8(T_2-300)=0{,}4(900-T_2)\\quad\\Rightarrow\\quad T_2=500\\ \\mathrm{K}$$\n\nOs rendimentos são\n\n$$\\eta_1=1-\\frac{500}{900}=\\frac49\\qquad\\eta_2=1-\\frac{300}{500}=\\frac25$$\n\n$$\\eta_1+\\eta_2=\\frac{20+18}{45}=\\frac{38}{45}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime27-f24",
@@ -193,7 +201,8 @@
    "145",
    "195"
   ],
-  "g": 2
+  "g": 2,
+  "res": "As forças da explosão são internas, então o centro de massa segue a parábola original enquanto os dois fragmentos estão no ar. A velocidade vertical inicial é $10\\sqrt2\\cdot\\mathrm{sen}\\,45^\\circ=10\\ \\mathrm{m/s}$.\n\nEm $t=1{,}9\\ \\mathrm{s}$:\n\n$$y_{CM}=10\\cdot1{,}9-\\frac{10\\cdot1{,}9^2}{2}=19-18{,}05=0{,}95\\ \\mathrm{m}=95\\ \\mathrm{cm}$$\n\nNesse instante o fragmento mais pesado está no fundo do buraco, em $y=-5\\ \\mathrm{cm}$. Pela definição de centro de massa:\n\n$$95=\\frac23(-5)+\\frac13y\\quad\\Rightarrow\\quad y=285+10=295\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime27-f25",
@@ -215,7 +224,8 @@
    "$(3/2\\,,\\,2)$",
    "$(2\\,,\\,5/2)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Nos dois casos há simetria entre os terminais. Tomamos potencial $+U$ em um terminal, $-U$ no outro e, por antissimetria, $0$ no centro. A tensão da fonte é $V=2U$.\n\n**Primeira malha (terminais em vértices vizinhos).** Os quatro vértices restantes têm potenciais $v_1,\\ v_2,\\ -v_2,\\ -v_1$. Pela lei dos nós:\n\n$$3v_1=U+v_2\\qquad 3v_2=v_1-v_2\\ \\Rightarrow\\ v_1=4v_2$$\n\nLogo $v_2=\\dfrac{U}{11}$ e $v_1=\\dfrac{4U}{11}$. A corrente que sai do terminal é\n\n$$I_1=\\frac{2U}{R}+\\frac{U}{R}+\\frac{U-\\frac{4U}{11}}{R}=\\frac{40U}{11R}$$\n\n**Segunda malha (terminais separados por um vértice).** O vértice inferior e o superior têm potencial $0$, como o centro. O vértice vizinho ao terminal, do lado de cima, tem $3v=U$, isto é, $v=\\dfrac U3$:\n\n$$I_2=\\frac UR+\\frac UR+\\frac{U-\\frac U3}{R}=\\frac{8U}{3R}$$\n\n**Razão:**\n\n$$\\frac{I_1}{I_2}=\\frac{40}{11}\\cdot\\frac38=\\frac{15}{11}\\approx1{,}36$$\n\nO valor está no intervalo $(1,\\,3/2)$. **Alternativa C.**"
  },
  {
   "id": "ime27-f26",
@@ -236,7 +246,8 @@
    "$\\sqrt{Sg(e^{L/b}-e^{-L/b})^{-1}}$",
    "$\\dfrac{1}{2}\\sqrt{Sg(e^{L/b}-e^{-L/b})}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A velocidade do pulso é $v=\\sqrt{T/\\mu}$. A componente horizontal da tração, $T_0$, é a mesma em toda a corda, e a componente vertical é nula no ponto mais baixo. A tração mínima é, portanto, $T_0$, no ponto $x=0$.\n\n**Equilíbrio de metade da corda** (peso $\\mu gS/2$), sendo $\\theta_L$ o ângulo na extremidade:\n\n$$T\\,\\mathrm{sen}\\,\\theta_L=\\frac{\\mu gS}{2}\\qquad T\\cos\\theta_L=T_0$$\n\n$$T_0=\\frac{\\mu gS}{2\\,\\mathrm{tg}\\,\\theta_L}=\\frac{\\mu gS}{e^{L/b}-e^{-L/b}}$$\n\nAssim:\n\n$$v_{min}=\\sqrt{\\frac{T_0}{\\mu}}=\\sqrt{Sg\\left(e^{L/b}-e^{-L/b}\\right)^{-1}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime27-f27",
@@ -258,7 +269,8 @@
    "3,5",
    "4,0"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Corrente.** A pilha alimenta as 10 espiras entre os contatos:\n\n$$i=\\frac{6}{10\\cdot0{,}04}=15\\ \\mathrm{A}$$\n\n**Campo do solenoide.** São 10 espiras em $50\\ \\mathrm{mm}$, ou seja, $n=200$ espiras por metro:\n\n$$B=\\mu ni=2\\cdot10^{-6}\\cdot200\\cdot15=6\\cdot10^{-3}\\ \\mathrm{T}$$\n\n**Força:**\n\n$$F=45\\cdot6\\cdot10^{-3}\\cdot1{,}5=0{,}405\\ \\mathrm{N}$$\n\n**Deslocamento.** O projétil parte inteiramente dentro da extremidade direita e começa a sair quando sua frente chega à outra extremidade: $d=300-50=250\\ \\mathrm{mm}$.\n\n**Teorema da energia cinética:**\n\n$$0{,}405\\cdot0{,}25=\\frac{0{,}010\\,v^2}{2}\\ \\Rightarrow\\ v^2=20{,}25\\ \\Rightarrow\\ v=4{,}5\\ \\mathrm{m/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime27-f28",
@@ -280,7 +292,8 @@
    "1,0",
    "0,5"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Após cada inversão, as esferas caem de uma altura igual ao comprimento disponível:\n\n- 8 inversões no tubo A: $8\\cdot0{,}50=4\\ \\mathrm{m}$;\n- 10 inversões em A + B: $10\\cdot0{,}80=8\\ \\mathrm{m}$;\n- 12 inversões em A + B + C: $12\\cdot1{,}50=18\\ \\mathrm{m}$.\n\nA altura total de queda é $H=30\\ \\mathrm{m}$. Toda a energia das quedas vira calor nas esferas:\n\n$$mgH=mc\\,\\Delta T\\quad\\Rightarrow\\quad\\Delta T=\\frac{10\\cdot30}{150}=2{,}0\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime27-f29",
@@ -301,7 +314,8 @@
    "$\\dfrac{\\pi Rn}{3c}$",
    "$\\dfrac{\\sqrt{3}\\,\\pi Rn}{2c}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O caminho mais curto sobre a esfera é o arco de circunferência máxima (centro no centro da Terra). Precisamos do ângulo $\\alpha$ entre os vetores posição de A e B:\n\n$$\\vec A=R\\left(\\frac{\\sqrt2}{2},\\,0,\\,\\frac{\\sqrt2}{2}\\right)\\qquad\\vec B=R\\left(0,\\,\\frac{\\sqrt2}{2},\\,\\frac{\\sqrt2}{2}\\right)$$\n\n$$\\cos\\alpha=\\frac{\\vec A\\cdot\\vec B}{R^2}=\\frac12\\quad\\Rightarrow\\quad\\alpha=\\frac{\\pi}{3}$$\n\nO comprimento do arco é $\\dfrac{\\pi R}{3}$ e a luz viaja na fibra com velocidade $c/n$:\n\n$$t=\\frac{\\pi R/3}{c/n}=\\frac{\\pi Rn}{3c}$$\n\nO arco sobre o paralelo de $45^\\circ$ seria mais longo ($\\sqrt2\\,\\pi R/4$). **Alternativa D.**"
  },
  {
   "id": "ime27-f30",
@@ -322,7 +336,8 @@
    "$M_1+\\dfrac{4}{3}\\rho\\pi R^3$",
    "$M_1+\\dfrac{4}{3}\\rho\\pi R^3-m_e$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Na Situação 2, o líquido exerce sobre a esfera um empuxo para cima:\n\n$$E=\\rho\\cdot\\frac43\\pi R^3g$$\n\nPela terceira lei de Newton, a esfera exerce sobre o líquido uma força de mesmo módulo para baixo. O restante do equilíbrio da esfera (peso menos empuxo) é garantido pela mão do pesquisador, que não faz parte do sistema apoiado na balança. Por isso a massa $m_e$ não aparece.\n\n$$M_2g=M_1g+\\frac43\\rho\\pi R^3g\\quad\\Rightarrow\\quad M_2=M_1+\\frac43\\rho\\pi R^3$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime27-d01",

@@ -18,7 +18,8 @@
    "10",
    "13"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**1, verdadeira.** O SI de 2019 é definido por sete constantes com valor exato: $\\Delta\\nu_{\\mathrm{Cs}}$, $c$, $h$, $e$, $k_B$, $N_A$ e $K_{\\mathrm{cd}}$, esta última para radiação de $540\\ \\mathrm{THz}$.\n\n**2, falsa.** Falta $\\Delta\\nu_{\\mathrm{Cs}}$, e o número 683 é o valor da eficácia luminosa, em lúmens por watt, não a frequência.\n\n**4, verdadeira.** O cilindro de platina e irídio deixou de ser o padrão. O quilograma é definido a partir de $h$, com $c$ e $\\Delta\\nu_{\\mathrm{Cs}}$.\n\n**8, falsa.** A unidade básica elétrica é o ampere, e não o coulomb.\n\n**Soma:** $1+4=5$. **Alternativa B.**"
  },
  {
   "id": "ita22-f02",
@@ -40,7 +41,8 @@
    "11",
    "13"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Tomamos o sentido para baixo como positivo e $u$ como o módulo da velocidade de B no choque. Antes da colisão, $v_A=2u$ e $v_B=-u$.\n\n**Conservação da quantidade de movimento:**\n\n$$m\\cdot2u-3m\\cdot u=mv_A'+3mv_B'\\ \\Rightarrow\\ v_A'+3v_B'=-u$$\n\n**Coeficiente de restituição**, com velocidade de aproximação $3u$:\n\n$$v_B'-v_A'=0{,}5\\cdot3u=1{,}5u$$\n\n**Resolvendo:**\n\n$$v_A'=-\\frac{11u}{8}\\qquad v_B'=\\frac u8\\qquad\\left|\\frac{v_A'}{v_B'}\\right|=11$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita22-f03",
@@ -62,7 +64,8 @@
    "$3PL/P_h$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** as alternativas A e C são idênticas e trazem o resultado correto.\n\n**Momentos em relação à articulação A**, no instante em que a corda atinge a tensão máxima $1{,}5P$. O fator $\\cos\\theta$ aparece em todos os termos e se cancela:\n\n$$1{,}5P\\cdot L=P\\cdot\\frac L2+P_h\\cdot d$$\n\n$$d=\\frac{PL}{P_h}$$"
  },
  {
   "id": "ita22-f04",
@@ -84,7 +87,8 @@
    "$mg\\left(1-\\dfrac{H}{R}\\right)$",
    "$mg\\left(1-\\dfrac{2H}{R}\\right)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidade no ponto mais baixo**, sem atrito:\n\n$$mgH=\\frac{mv^2}{2}\\ \\Rightarrow\\ v^2=2gH$$\n\n**Normal.** Imediatamente antes de chegar ao trecho horizontal, o garoto ainda está na trajetória circular de raio $R$:\n\n$$N-mg=\\frac{mv^2}{R}\\ \\Rightarrow\\ N=mg\\left(1+\\frac{2H}{R}\\right)$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita22-f05",
@@ -106,7 +110,8 @@
    "$\\dfrac{2b^2k\\Delta\\phi}{LMm}$",
    "$\\dfrac{4b^2k\\Delta\\phi}{LMm}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Cada massa $m$ é atraída pela massa $M$ mais próxima. As duas forças formam um binário de braço $L$. Como o ângulo é pequeno, elas são praticamente perpendiculares à haste:\n\n$$\\tau=\\frac{GMm}{b^2}\\,L$$\n\n**Equilíbrio com o torque do fio:**\n\n$$\\frac{GMmL}{b^2}=\\kappa\\,\\Delta\\phi\\ \\Rightarrow\\ G=\\frac{b^2\\kappa\\,\\Delta\\phi}{LMm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita22-f06",
@@ -128,7 +133,8 @@
    "$\\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1-k}{k}\\right)$",
    "$\\dfrac{\\rho v_1^2}{2}\\left(\\dfrac{1-k^2}{k}\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Continuidade:**\n\n$$A_1v_1=kA_1v_2\\ \\Rightarrow\\ v_2=\\frac{v_1}{k}$$\n\n**Bernoulli** em um tubo horizontal:\n\n$$p_1-p_2=\\frac\\rho2(v_2^2-v_1^2)=\\frac{\\rho v_1^2}{2}\\left(\\frac{1}{k^2}-1\\right)=\\frac{\\rho v_1^2}{2}\\left(\\frac{1-k^2}{k^2}\\right)$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita22-f07",
@@ -150,7 +156,8 @@
    "$\\sqrt{\\dfrac{8}{3}}\\times\\dfrac{\\pi l}{T}$",
    "$\\sqrt{\\dfrac{8}{27}}\\times\\dfrac{\\pi l}{T}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Constante da mola.** Os dois carrinhos oscilam livremente com a massa reduzida $\\mu=\\dfrac{M\\cdot2M}{3M}=\\dfrac{2M}{3}$:\n\n$$T=2\\pi\\sqrt{\\frac{2M}{3k}}\\ \\Rightarrow\\ \\frac kM=\\frac{8\\pi^2}{3T^2}$$\n\n**Depois da liberação.** Enquanto a mola está comprimida, o carrinho $2M$ fica encostado na parede. Quando ela atinge o comprimento natural, $M$ tem velocidade\n\n$$\\frac{kl^2}{2}=\\frac{Mv^2}{2}\\ \\Rightarrow\\ v=l\\sqrt{\\frac kM}=\\sqrt{\\frac83}\\,\\frac{\\pi l}{T}$$\n\n**Centro de massa.** A partir daí o sistema se solta da parede, não há força externa horizontal, e a velocidade do centro de massa fica constante no valor máximo:\n\n$$V_{CM}=\\frac{Mv}{3M}=\\frac13\\sqrt{\\frac83}\\,\\frac{\\pi l}{T}=\\sqrt{\\frac{8}{27}}\\,\\frac{\\pi l}{T}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita22-f08",
@@ -173,7 +180,8 @@
    "$230\\ {}^\\circ\\mathrm{C}\\le T\\le280\\ {}^\\circ\\mathrm{C}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** a distância $d$ aparece como $20{,}0\\ \\mathrm{cm}$ no texto e como $20{,}0\\ \\mathrm{mm}$ na figura, e cada valor leva a uma resposta diferente.\n\n**Relação entre temperatura e inclinação.** A lâmina se curva em um arco de ângulo $\\theta$. Os centros das duas camadas distam $e=0{,}15\\ \\mathrm{mm}$:\n\n$$\\theta=\\frac{(\\alpha_1-\\alpha_2)\\,\\Delta T\\,\\ell}{e}$$\n\nO raio refletido gira $2\\theta$, com $\\mathrm{tg}\\,2\\theta=\\dfrac Ld$.\n\n**Com $d=20{,}0\\ \\mathrm{cm}$:** $\\mathrm{tg}\\,2\\theta=0{,}57$ e $\\theta\\approx0{,}26\\ \\mathrm{rad}$.\n\n$$\\Delta T=\\frac{0{,}26\\cdot0{,}15}{16\\cdot10^{-6}\\cdot50}\\approx49\\ \\mathrm{K}\\ \\Rightarrow\\ T\\approx69\\ {}^\\circ\\mathrm{C}\\ \\text{(intervalo A)}$$\n\n**Com $d=20{,}0\\ \\mathrm{mm}$:** $\\mathrm{tg}\\,2\\theta=5{,}7$ e $\\theta\\approx0{,}70\\ \\mathrm{rad}$.\n\n$$\\Delta T\\approx131\\ \\mathrm{K}\\ \\Rightarrow\\ T\\approx151\\ {}^\\circ\\mathrm{C}\\ \\text{(intervalo C)}$$"
  },
  {
   "id": "ita22-f09",
@@ -195,7 +203,8 @@
    "Apenas a sentença III é verdadeira.",
    "Apenas as sentenças I e II são verdadeiras."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I, falsa.** Uma única corda vibra ao mesmo tempo no modo fundamental e em harmônicos. Os picos em $500$, $1000$, $1500$ e $2000\\ \\mathrm{Hz}$ podem vir de uma só tecla. Não são necessárias cinco teclas.\n\n**II, falsa.** A velocidade do som no ar depende das condições do ar, e não da frequência.\n\n**III, falsa.** A frequência fundamental é\n\n$$f=\\frac{1}{2L}\\sqrt{\\frac T\\mu}$$\n\nEla é inversamente proporcional à **raiz quadrada** da densidade linear. **Alternativa A.**"
  },
  {
   "id": "ita22-f10",
@@ -217,7 +226,8 @@
    "$5\\ \\mathrm{cm}\\le x\\le8\\ \\mathrm{cm}$",
    "$6\\ \\mathrm{cm}\\le x\\le8\\ \\mathrm{cm}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Para não haver imagem em $x>8\\ \\mathrm{cm}$, nem a luz que vai direto para a lente nem a que antes reflete no espelho pode convergir além dela.\n\n**Luz direta.** A lente forma imagem real se o objeto estiver a mais de $5\\ \\mathrm{cm}$ dela. É preciso $8-x\\le5$, ou seja, $x\\ge3\\ \\mathrm{cm}$.\n\n**Luz refletida no espelho.** A imagem do espelho está em\n\n$$x'=\\frac{2x}{x-2}$$\n\nPara $x\\ge3\\ \\mathrm{cm}$, ela é real, com $2<x'\\le6\\ \\mathrm{cm}$, e serve de objeto para a lente. Também é preciso $8-x'\\le5$:\n\n$$\\frac{2x}{x-2}\\ge3\\ \\Rightarrow\\ x\\le6\\ \\mathrm{cm}$$\n\n**Conclusão:** $3\\ \\mathrm{cm}\\le x\\le6\\ \\mathrm{cm}$. **Alternativa B.**"
  },
  {
   "id": "ita22-f11",
@@ -238,7 +248,8 @@
    "9,0 mm",
    "Não é possível observar uma franja verde a partir desse arranjo experimental."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Os máximos ficam em $x=\\dfrac{m\\lambda D}{d}$, com espaçamentos de $1{,}2\\ \\mathrm{mm}$ para o azul e $1{,}5\\ \\mathrm{mm}$ para o amarelo. Eles coincidem a $6{,}0\\ \\mathrm{mm}$ do centro (quinto máximo azul e quarto amarelo).\n\nMesmo onde as duas cores se superpõem, não surge luz verde. Cada radiação mantém seu comprimento de onda, e não há componente verde na fonte. A soma de luz azul e amarela, de mesma intensidade, dá uma sensação próxima do branco. A mistura que resulta em verde é a de pigmentos, que funciona por absorção. **Alternativa E.**"
  },
  {
   "id": "ita22-f12",
@@ -261,7 +272,8 @@
    "1,33 s",
    "1,66 s"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O campo magnético está na direção $z$, e a força magnética não tem componente nessa direção. O movimento vertical depende apenas de $E_z$ e do peso:\n\n$$a_z=\\frac{qE_z}{m}-g=\\frac{20\\cdot10^{-6}\\cdot800}{1{,}0\\cdot10^{-3}}-10=16-10=6\\ \\mathrm{m/s^2}$$\n\n**Tempo até $z=1{,}0\\ \\mathrm{m}$**, com velocidade inicial vertical $v_\\parallel=2{,}0\\ \\mathrm{m/s}$ para cima:\n\n$$1=2t+3t^2\\ \\Rightarrow\\ t=\\frac13\\approx0{,}33\\ \\mathrm{s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita22-f13",
@@ -282,7 +294,8 @@
    "$8C/3$",
    "$8C$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Há 6 vértices, e cada par está ligado por um capacitor $C$. Sejam A e B os terminais.\n\n**Simetria.** Os outros 4 vértices se ligam da mesma forma a A e a B, então têm todos o mesmo potencial, médio entre os de A e B. Os capacitores entre eles ficam descarregados.\n\n**Restam em paralelo:**\n\n- o capacitor direto entre A e B: $C$;\n- 4 caminhos com dois capacitores em série: $4\\cdot\\dfrac C2=2C$.\n\n$$C_{eq}=C+2C=3C$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita22-f14",
@@ -305,7 +318,8 @@
    "$\\dfrac{n_1\\mu_0I_0a^2A(\\rho_1+\\rho_2)}{n_2Lb\\rho_1\\rho_2}$.",
    "$\\dfrac{n_1\\mu_0I_0a^2A}{n_2Lb(\\rho_1+\\rho_2)}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Força eletromotriz.** O campo do solenoide interno, $B=\\mu_0n_1I_0t$, ocupa apenas a área $\\pi a^2$. O solenoide externo tem $N=n_2L$ voltas:\n\n$$\\varepsilon=N\\mu_0n_1I_0\\,\\pi a^2$$\n\n**Resistência do externo.** Cada metade tem $\\dfrac N2$ voltas de comprimento $2\\pi b$:\n\n$$R=\\frac N2\\cdot\\frac{2\\pi b}{A}(\\rho_1+\\rho_2)=\\frac{N\\pi b(\\rho_1+\\rho_2)}{A}$$\n\n**Corrente:**\n\n$$I=\\frac\\varepsilon R=\\frac{n_1\\mu_0I_0a^2A}{b(\\rho_1+\\rho_2)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita22-f15",
@@ -327,7 +341,8 @@
    "$52.000\\ \\mathrm{km^2}$",
    "$680.000\\ \\mathrm{km^2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Potência do Sol:**\n\n$$P=\\frac{\\Delta m\\,c^2}{\\Delta t}=4{,}3\\cdot10^9\\cdot9\\cdot10^{16}\\approx3{,}9\\cdot10^{26}\\ \\mathrm{W}$$\n\n**Intensidade na Terra**, a $1{,}5\\cdot10^{11}\\ \\mathrm{m}$:\n\n$$I=\\frac{3{,}9\\cdot10^{26}}{4\\pi(1{,}5\\cdot10^{11})^2}\\approx1{,}4\\cdot10^3\\ \\mathrm{W/m^2}$$\n\n**Área.** Com rendimento de 25% e iluminação em metade do dia, cada metro quadrado fornece em média $1400\\cdot0{,}25\\cdot0{,}5\\approx170\\ \\mathrm{W}$:\n\n$$A=\\frac{54\\cdot10^9}{170}\\approx3{,}2\\cdot10^8\\ \\mathrm{m^2}=320\\ \\mathrm{km^2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita22-d01",

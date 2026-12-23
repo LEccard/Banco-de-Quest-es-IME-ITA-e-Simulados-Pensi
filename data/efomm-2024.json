@@ -18,7 +18,8 @@
    "$2{,}5\\times10^6$",
    "$2{,}5\\times10^7$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Potência líquida irradiada:**\n\n$$P_L=eA(E_{pele}-E_{amb})=0{,}98\\cdot1{,}5\\cdot(498-418)=117{,}6\\ \\mathrm{W}$$\n\n**Energia em um dia** ($86\\,400\\ \\mathrm{s}$):\n\n$$E=117{,}6\\cdot86\\,400\\approx1{,}0\\cdot10^7\\ \\mathrm{J}$$\n\n**Em calorias alimentares:**\n\n$$\\frac{1{,}0\\cdot10^7}{4\\cdot10^3}\\approx2{,}5\\cdot10^3$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm24-f22",
@@ -39,7 +40,8 @@
    "12 kV/mm",
    "15 kV/mm"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Tensão da fonte.** O primeiro capacitor foi submetido a $2V_{\\text{máx}}$, e o segundo, ligado à mesma fonte, a $\\dfrac{V'_{\\text{máx}}}{2}$:\n\n$$\\frac{V'_{\\text{máx}}}{2}=2V_{\\text{máx}}\\ \\Rightarrow\\ V'_{\\text{máx}}=4V_{\\text{máx}}$$\n\n**Rigidez dielétrica.** Supondo a mesma distância $d$ entre as placas, $E_{\\text{máx}}=\\dfrac{V_{\\text{máx}}}{d}$ também quadruplica:\n\n$$E'_{\\text{máx}}=4\\cdot3{,}0=12\\ \\mathrm{kV/mm}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm24-f23",
@@ -60,7 +62,8 @@
    "$9/8$",
    "$10/9$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Raio da roda.** A expressão é real para $0\\le y\\le2$. O diâmetro é $2\\ \\mathrm{m}$, e $R=1\\ \\mathrm{m}$.\n\n**Velocidade de A.** No rolamento sem escorregamento, a roda gira instantaneamente em torno do ponto de contato, e a velocidade de A é perpendicular ao segmento que une os dois. Sendo $r$ o comprimento desse segmento:\n\n$$v=\\omega r\\qquad v_x=\\omega y$$\n\n**Cálculo de $r$.** Pela equação da circunferência, $r^2=2Ry=2y$:\n\n$$\\frac{v}{v_x}=\\frac{\\sqrt{2y}}{y}=\\sqrt{\\frac{2}{1{,}62}}=\\sqrt{\\frac{100}{81}}=\\frac{10}{9}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm24-f24",
@@ -81,7 +84,8 @@
    "para uma pressão igual a $P_C$ e temperatura acima de $T_C$ e abaixo $T_B$, o único estado possível é água no estado líquido.",
    "a uma temperatura $T$ maior que $T_A$ e menor que $T_B$ e pressão igual a $P_A$, o único estado possível é o de vapor."
   ],
-  "g": 4
+  "g": 4,
+  "res": "As três curvas separam as regiões: sólido à esquerda, líquido entre a curva de fusão e a de vaporização, e vapor à direita e abaixo.\n\n- **A, falsa:** a curva de fusão se inclina para a esquerda. Na pressão $P_B$, há líquido em temperaturas pouco abaixo de $T_C$.\n- **B, falsa:** nessa faixa pode haver vapor. É o caso de $P_A$ com $T>T_A$.\n- **C, falsa:** a linha que passa por esses pontos é a de coexistência líquido-vapor.\n- **D, falsa:** na pressão $P_C$ e acima de $T_C$, o estado é vapor.\n- **E, verdadeira:** na pressão $P_A$, a vaporização ocorre em $T_A$. Acima dessa temperatura só há vapor.\n\n**Alternativa E.**"
  },
  {
   "id": "efomm24-f25",
@@ -103,7 +107,8 @@
    "4,0 cm",
    "4,5 cm"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Deflexão.** O movimento é uniforme na horizontal e uniformemente variado na vertical:\n\n$$y=\\frac12\\cdot\\frac{qE}{m}\\left(\\frac{L}{v_x}\\right)^2$$\n\nCom o mesmo campo, $y$ é proporcional a $L^2$.\n\n**Novo comprimento:**\n\n$$\\left(\\frac{L'}{L}\\right)^2=\\frac{2{,}00}{0{,}50}=4\\ \\Rightarrow\\ L'=2L=4{,}0\\ \\mathrm{cm}$$\n\n$$\\Delta L=2{,}0\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm24-f26",
@@ -124,7 +129,8 @@
    "$20\\ \\mu\\mathrm{C}$",
    "$30\\ \\mu\\mathrm{C}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Todos os pontos de um arco estão à mesma distância da origem, e o potencial de cada arco é $\\dfrac{kQ}{r}$.\n\n**Potencial na origem:**\n\n$$V=\\frac Uq=\\frac{28{,}8\\cdot10^{-4}}{2\\cdot10^{-9}}=1{,}44\\cdot10^6\\ \\mathrm{V}$$\n\n**Soma dos potenciais:**\n\n$$\\frac{Q_1}{r_1}+\\frac{Q_2}{r_2}+\\frac{Q}{r_3}=\\frac Vk=1{,}6\\cdot10^{-4}\\ \\mathrm{C/m}$$\n\n$$0{,}8\\cdot10^{-4}-1{,}2\\cdot10^{-4}+\\frac{Q}{0{,}15}=1{,}6\\cdot10^{-4}\\ \\Rightarrow\\ Q=30\\ \\mu\\mathrm{C}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm24-f27",
@@ -149,7 +155,8 @@
    "expressão (D) da figura",
    "expressão (E) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Geometria.** Na altura $h$, a velocidade da partícula em relação à pista é tangente ao arco. A razão entre as componentes vertical e horizontal é\n\n$$\\frac{u_y}{u_x}=\\frac{\\sqrt{2Rh-h^2}}{R-h}$$\n\n**Quantidade de movimento horizontal.** Se $v_x$ é a componente horizontal da velocidade da partícula em relação ao solo, a pista recua com $V=\\dfrac mMv_x$. Assim:\n\n$$u_x=v_x+V=v_x\\left(1+\\frac mM\\right)$$\n\n$$v_y=u_y=v_x\\left(1+\\frac mM\\right)\\frac{\\sqrt{2Rh-h^2}}{R-h}$$\n\n**Velocidade em relação ao solo:**\n\n$$v^2=v_x^2+v_y^2=v_x^2\\left[1+\\frac{2Rh-h^2}{(R-h)^2}\\left(1+\\frac mM\\right)^2\\right]$$\n\n**Energia:**\n\n$$mg(R-h)=\\frac{mv^2}{2}+\\frac{MV^2}{2}\\ \\Rightarrow\\ 2g(R-h)=v^2+\\frac mMv_x^2$$\n\n**Eliminando $v_x$:**\n\n$$v=\\left[\\frac{2g(R-h)}{1+\\dfrac{m/M}{1+\\dfrac{2Rh-h^2}{(R-h)^2}\\left(1+\\dfrac mM\\right)^2}}\\right]^{1/2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm24-f28",
@@ -174,7 +181,8 @@
    "par de expressões (D) da figura",
    "par de expressões (E) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Barra 1.** Seja $N$ a normal, perpendicular a essa barra. A distância da articulação ao contato, pela lei dos senos, é $d=\\dfrac{L_2\\,\\mathrm{sen}\\,\\varphi}{\\mathrm{sen}\\,\\theta}$. O atrito age ao longo da barra 1 e não produz torque nela:\n\n$$Nd=m_1g\\frac{L_1}{2}\\cos\\theta\\ \\Rightarrow\\ N=\\frac{m_1gL_1\\,\\mathrm{sen}\\,2\\theta}{4L_2\\,\\mathrm{sen}\\,\\varphi}$$\n\n**Barra 2.** O ângulo entre as barras é $180^\\circ-(\\theta+\\varphi)$. No contato, a normal tem braço $-L_2\\cos(\\theta+\\varphi)$, e o atrito $f$ tem braço $L_2\\,\\mathrm{sen}(\\theta+\\varphi)$, em um sentido ou no outro:\n\n$$m_2g\\frac{L_2}{2}\\cos\\varphi=-NL_2\\cos(\\theta+\\varphi)\\pm fL_2\\,\\mathrm{sen}(\\theta+\\varphi)$$\n\n**Limites.** Com $f\\le\\mu N$ e substituindo $N$:\n\n$$\\frac{L_1\\,\\mathrm{sen}\\,2\\theta}{L_2\\,\\mathrm{sen}\\,2\\varphi}\\left[-\\cos(\\theta+\\varphi)-\\mu\\,\\mathrm{sen}(\\theta+\\varphi)\\right]\\le\\frac{m_2}{m_1}\\le\\frac{L_1\\,\\mathrm{sen}\\,2\\theta}{L_2\\,\\mathrm{sen}\\,2\\varphi}\\left[-\\cos(\\theta+\\varphi)+\\mu\\,\\mathrm{sen}(\\theta+\\varphi)\\right]$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm24-f29",
@@ -195,7 +203,8 @@
    "30000",
    "40000"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A velocidade dos pontos do raio cresce linearmente de $0$, no eixo, a $\\omega R$, na borda. A velocidade média é $\\dfrac{\\omega R}{2}$, e a fem induzida é\n\n$$\\varepsilon=BR\\cdot\\frac{\\omega R}{2}=\\frac{B\\omega R^2}{2}$$\n\n$$\\omega=\\frac{2\\varepsilon}{BR^2}=\\frac{2\\cdot12}{40\\cdot10^{-3}\\cdot0{,}20^2}=15\\,000\\ \\mathrm{rad/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm24-f30",
@@ -217,7 +226,8 @@
    "$1+\\dfrac{2M}{m}-\\sqrt{\\left(1+\\dfrac{2M}{m}\\right)^2-1}$",
    "$1+\\dfrac{M}{2m}+\\sqrt{\\left(1+\\dfrac{M}{2m}\\right)^2-1}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Caixa.** Na roldana, o fio puxa com $T$ para a esquerda e com $T$ na direção do trecho inclinado. A caixa acelera para a esquerda:\n\n$$T(1-\\cos\\theta)=MA$$\n\n**Vínculo.** O trecho horizontal encurta, e o inclinado se alonga na mesma taxa. Com $\\theta$ constante, a aceleração do objeto em relação à roldana é $A$ ao longo do fio, para baixo e para a direita. Em relação ao solo, a componente horizontal é $A(1-\\cos\\theta)$, para a esquerda.\n\n**Objeto, na horizontal:**\n\n$$T\\cos\\theta=mA(1-\\cos\\theta)$$\n\n**Dividindo as equações:**\n\n$$\\frac{\\cos\\theta}{1-\\cos\\theta}=\\frac{m(1-\\cos\\theta)}{M}\\ \\Rightarrow\\ \\cos^2\\theta-2\\left(1+\\frac{M}{2m}\\right)\\cos\\theta+1=0$$\n\nA raiz menor que 1 é\n\n$$\\cos\\theta=1+\\frac{M}{2m}-\\sqrt{\\left(1+\\frac{M}{2m}\\right)^2-1}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm24-f31",
@@ -239,7 +249,8 @@
    "3 minutos e 20 segundos.",
    "2 minutos."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Potência da fonte:** $\\dfrac{7500}{60}=125\\ \\mathrm{cal/s}$.\n\n**Fusão**, durante $160\\ \\mathrm{s}$:\n\n$$125\\cdot160=m\\cdot80\\ \\Rightarrow\\ m=250\\ \\mathrm{g}$$\n\n**Aquecimento da água.** Os patamares de $7{,}5\\ {}^\\circ\\text{Ø}$ e $60\\ {}^\\circ\\text{Ø}$ correspondem à fusão e à ebulição, isto é, a $0\\ {}^\\circ\\mathrm{C}$ e $100\\ {}^\\circ\\mathrm{C}$:\n\n$$\\Delta t=\\frac{250\\cdot1\\cdot100}{125}=200\\ \\mathrm{s}$$\n\n**Instante pedido:**\n\n$$t_e=10+160+200=370\\ \\mathrm{s}=6\\ \\mathrm{min}\\ 10\\ \\mathrm{s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm24-f32",
@@ -260,7 +271,8 @@
    "$2\\sqrt2$",
    "2"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Distância do fio 1 a P:**\n\n$$r_1=\\frac{\\mu_0i_1}{2\\pi B_1}=\\frac{2\\cdot10^{-7}\\cdot3}{0{,}3\\cdot10^{-6}}=2\\ \\mathrm{m}$$\n\n**Campo do fio 2.** As retas que ligam P aos fios são perpendiculares, e os campos também:\n\n$$B_2^2=B^2-B_1^2=0{,}10-0{,}09=0{,}01\\ \\Rightarrow\\ B_2=0{,}1\\ \\mu\\mathrm{T}$$\n\n$$r_2=\\frac{2\\cdot10^{-7}\\cdot1}{0{,}1\\cdot10^{-6}}=2\\ \\mathrm{m}$$\n\n**Distância entre os fios:**\n\n$$d=\\sqrt{2^2+2^2}=2\\sqrt2\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm24-f33",
@@ -282,7 +294,8 @@
    "$4\\,T_1$",
    "$16\\,T_1$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Harmônicos.** A figura mostra 2 ventres ($n_1=2$). Com 9 nós, há 8 ventres ($n_2=8$).\n\n**Mesma frequência e mesmo comprimento:**\n\n$$f=\\frac{n}{2L}\\sqrt{\\frac T\\mu}\\ \\Rightarrow\\ n_1\\sqrt{T_1}=n_2\\sqrt{T_2}$$\n\n$$T_2=\\left(\\frac28\\right)^2T_1=\\frac{T_1}{16}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm24-f34",
@@ -305,7 +318,8 @@
    "300 V"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.**\n\n**O que os dados permitem.** Na expansão isobárica de um gás monoatômico, a potência fornecida pelo resistor é\n\n$$\\frac{U^2}{R}=\\frac52\\,pAv$$\n\nPara a mesma velocidade $v$ do êmbolo, $U^2$ é proporcional à pressão $p$ do gás.\n\n**Pressão.** Ela depende da pressão atmosférica e da área do êmbolo, que não foram informadas. Se a pressão atmosférica fosse desprezada, $p$ seria proporcional ao peso sustentado, que passa de $1\\ \\mathrm{kg}$ para $6\\ \\mathrm{kg}$:\n\n$$U'=20\\sqrt6\\approx49\\ \\mathrm{V}$$\n\nEsse valor também não está entre as opções."
  },
  {
   "id": "efomm24-f35",
@@ -327,7 +341,8 @@
    "As alternativas II e IV são verdadeiras.",
    "As alternativas I, III e IV são verdadeiras."
   ],
-  "g": 0
+  "g": 0,
+  "res": "- **I, verdadeira:** a força magnética é perpendicular à velocidade da carga, e seu trabalho é nulo.\n- **II, falsa:** cargas estáticas não mantêm outra carga em equilíbrio estável apenas com forças elétricas (teorema de Earnshaw).\n- **III, falsa:** o movimento só é harmônico simples se a força restauradora for proporcional ao deslocamento.\n- **IV, falsa:** a normal nunca é a reação ao peso. A reação ao peso atua na Terra. Na superfície horizontal, as duas forças podem ter apenas o mesmo módulo.\n\n**Alternativa A.**"
  },
  {
   "id": "efomm24-f36",
@@ -349,7 +364,8 @@
    "$\\dfrac{5+\\sqrt{321}}{40}$",
    "$\\dfrac{5+\\sqrt{345}}{40}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Situação inicial.** A massa da embarcação é $100\\cdot4\\cdot1=400\\ \\mathrm{kg}$, e o calado é $\\dfrac{400}{1000\\cdot4}=0{,}1\\ \\mathrm{m}$.\n\n**Colisão.** O pacote chega com $\\sqrt{2\\cdot10\\cdot20}=20\\ \\mathrm{m/s}$:\n\n$$100\\cdot20=500V\\ \\Rightarrow\\ V=4\\ \\mathrm{m/s}$$\n\n**Oscilação.** A nova posição de equilíbrio tem calado $\\dfrac{500}{4000}=0{,}125\\ \\mathrm{m}$. O empuxo age como uma mola de constante $k=\\rho gA=4\\cdot10^4\\ \\mathrm{N/m}$:\n\n$$\\omega^2=\\frac{4\\cdot10^4}{500}=80\\ \\mathrm{s^{-2}}$$\n\nO movimento começa a $0{,}025\\ \\mathrm{m}$ do equilíbrio, com $4\\ \\mathrm{m/s}$:\n\n$$A^2=0{,}025^2+\\frac{4^2}{80}=\\frac{1}{1600}+\\frac{320}{1600}\\ \\Rightarrow\\ A=\\frac{\\sqrt{321}}{40}\\ \\mathrm{m}$$\n\n**Profundidade máxima:**\n\n$$\\frac{5}{40}+\\frac{\\sqrt{321}}{40}=\\frac{5+\\sqrt{321}}{40}\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm24-f37",
@@ -371,7 +387,8 @@
    "5,0 m/s",
    "10,0 m/s"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O carrinho se aproxima de um autofalante e se afasta do outro, com velocidade $u$. As frequências percebidas são\n\n$$f_1=f\\,\\frac{v+u}{v}\\qquad f_2=f\\,\\frac{v-u}{v}$$\n\n**Batimentos:**\n\n$$f_{bat}=f_1-f_2=\\frac{2fu}{v}$$\n\n**Velocidade limite:**\n\n$$u=\\frac{15\\cdot340}{2\\cdot510}=5{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm24-f38",
@@ -393,7 +410,8 @@
    "10 km/s e 11 km/s",
    "11 km/s e 12 km/s"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidade orbital em X**, com $M_X=M_T$ e $R_X=\\dfrac{R_T}{2}$:\n\n$$v_{orb}=\\sqrt{\\frac{GM_T}{R_T/2}}=\\sqrt{\\frac{2GM_T}{R_T}}=11{,}2\\ \\mathrm{km/s}$$\n\nEla é igual à velocidade de escape da Terra.\n\n**Rotação de X.** O equador de X tem metade do raio e período 12 vezes menor que o da Terra:\n\n$$v_{eq}=460\\cdot\\frac12\\cdot12=2760\\ \\mathrm{m/s}$$\n\n**Lançamento.** A energia é mínima no equador, no sentido da rotação:\n\n$$v=11{,}2-2{,}76\\approx8{,}4\\ \\mathrm{km/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm24-f39",
@@ -414,7 +432,8 @@
    "3,5 kg a mais.",
    "12,0 kg a mais."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Períodos lidos nos gráficos:**\n\n- 1º dia: $T_1=3{,}0\\ \\mathrm{s}$;\n- 100º dia: $T_2=\\dfrac{11{,}6}{4}=2{,}9\\ \\mathrm{s}$;\n- massa padrão: 12 oscilações em $12\\ \\mathrm{s}$, $T_0=1{,}0\\ \\mathrm{s}$.\n\n**Massas.** De $T=2\\pi\\sqrt{\\dfrac mk}$, $m$ é proporcional a $T^2$:\n\n$$m_1=6{,}0\\cdot3{,}0^2=54{,}0\\ \\mathrm{kg}\\qquad m_2=6{,}0\\cdot2{,}9^2\\approx50{,}5\\ \\mathrm{kg}$$\n\nO astronauta perdeu cerca de $3{,}5\\ \\mathrm{kg}$. **Alternativa B.**"
  },
  {
   "id": "efomm24-f40",
@@ -436,6 +455,7 @@
    "As alternativas II e IV são verdadeiras.",
    "As alternativas I, III e IV são verdadeiras."
   ],
-  "g": 0
+  "g": 0,
+  "res": "- **I, verdadeira:** na expansão isobárica, o volume e a temperatura aumentam, e o gás absorve calor.\n- **II, falsa:** na compressão adiabática BC, a temperatura aumenta, e $T_C>T_B$.\n- **III, falsa:** na compressão isobárica CD, a temperatura diminui, e a energia interna também.\n- **IV, falsa:** o coeficiente de desempenho é a razão entre o calor retirado da fonte fria e o trabalho recebido:\n\n$$\\frac{Q_{AB}}{|Q_{CD}|-Q_{AB}}=\\frac{T_B-T_A}{(T_C-T_D)-(T_B-T_A)}$$\n\n**Alternativa A.**"
  }
 ]

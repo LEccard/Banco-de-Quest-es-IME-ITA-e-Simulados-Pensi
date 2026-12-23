@@ -19,7 +19,8 @@
    "30 A",
    "35 A"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Potência total:**\n\n$$P=0{,}30+0{,}20+0{,}20+0{,}35+0{,}80+0{,}50+0{,}20+0{,}25+1{,}00=3{,}80\\ \\mathrm{kW}$$\n\n**Corrente:**\n\n$$i=\\frac{3800}{220}\\approx17{,}3\\ \\mathrm{A}$$\n\nO disjuntor deve ter a menor corrente nominal acima desse valor: $20\\ \\mathrm{A}$. **Alternativa B.**"
  },
  {
   "id": "efomm25-f22",
@@ -41,7 +42,8 @@
    "$400/3$",
    "200"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**CA.** A reta passa pela origem, e $\\dfrac PT$ é constante: o processo é isovolumétrico. Com $T_C=T_B=2T_A$ e $C_V=\\dfrac52R$:\n\n$$|Q_{CA}|=n\\cdot\\frac52R(2T_A-T_A)=200\\ \\Rightarrow\\ nRT_A=80\\ \\mathrm{J}$$\n\n**AB.** A pressão é constante:\n\n$$\\tau_{AB}=P\\Delta V=nR(T_B-T_A)=nRT_A=80\\ \\mathrm{J}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm25-f23",
@@ -64,7 +66,8 @@
    "$3\\sqrt{11}/11$",
    "$9/11$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Temperaturas.** A volume constante:\n\n$$\\frac{T_2}{T_1}=\\frac{P_2}{P_1}=\\frac{9}{121}$$\n\n**Velocidades do som:**\n\n$$\\frac{v_2}{v_1}=\\sqrt{\\frac{T_2}{T_1}}=\\frac{3}{11}$$\n\n**Harmônicos.** Com as extremidades equivalentes, $f=\\dfrac{nv}{2L}$. A frequência e o comprimento não mudam, e $n$ é inversamente proporcional a $v$:\n\n$$\\frac{n_2}{n_1}=\\frac{v_1}{v_2}=\\frac{11}{3}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm25-f24",
@@ -85,7 +88,8 @@
    "$4i\\dfrac{\\sqrt{3}}{3}$",
    "$4i$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Campos em O.** As espiras são perpendiculares entre si:\n\n- a de raio $r$, no plano $xz$, produz campo na direção $y$: $B_y=\\dfrac{\\mu_0i}{2r}$;\n- a de raio $4r$, no plano $yz$, produz campo na direção $x$: $B_x=\\dfrac{\\mu_0i'}{8r}$.\n\n**Direção do campo resultante:**\n\n$$\\mathrm{tg}\\,30^\\circ=\\frac{B_y}{B_x}=\\frac{4i}{i'}\\ \\Rightarrow\\ i'=\\frac{4i}{1/\\sqrt3}=4i\\sqrt3$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm25-f25",
@@ -106,7 +110,8 @@
    "$2y_{max}\\cdot\\cos(13\\pi/12)$",
    "$2y_{max}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fases.** Em $x=0$ e $t=0$, $y=y_{max}\\,\\mathrm{sen}\\,\\phi$:\n\n- onda 1: $\\mathrm{sen}\\,\\phi_1=\\dfrac12$;\n- onda 2: $\\mathrm{sen}\\,\\phi_2=\\dfrac{\\sqrt2}{2}$.\n\nAs duas partículas têm o mesmo sentido de movimento, e as fases ficam no mesmo quadrante. A diferença entre elas é\n\n$$|\\phi_1-\\phi_2|=\\frac\\pi4-\\frac\\pi6=\\frac{\\pi}{12}$$\n\n**Amplitude resultante**, pela soma de senos dada:\n\n$$2y_{max}\\cos\\frac{\\phi_1-\\phi_2}{2}=2y_{max}\\cos\\frac{\\pi}{24}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm25-f26",
@@ -127,7 +132,8 @@
    "IV e V",
    "V"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Intensidades.** O limiar da dor corresponde a $I=10^{-12}\\cdot10^{12}=1\\ \\mathrm{W/m^2}$, e a fonte A produz em P\n\n$$I_A=10^{-12}\\cdot10^{8}=10^{-4}\\ \\mathrm{W/m^2}$$\n\n**Fonte B**, de mesma potência:\n\n$$I_B=I_A\\left(\\frac{R_A}{R_B}\\right)^2$$\n\n**Condição.** Para $I_A+I_B>1$, é preciso que $\\left(\\dfrac{R_A}{R_B}\\right)^2>10^4-1$, isto é, $R_B$ menor que cerca de $10^{-2}R_A$.\n\nSó a posição V atende, com $I_B=10^{-4}\\cdot10^6=100\\ \\mathrm{W/m^2}$. Na posição IV, $I_B=10^{-2}\\ \\mathrm{W/m^2}$. **Alternativa E.**"
  },
  {
   "id": "efomm25-f27",
@@ -149,7 +155,8 @@
    "$12/\\sqrt{3}\\ \\mathrm{m}$",
    "$8/\\sqrt{3}\\ \\mathrm{m}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Colisão em A**, com $v=\\sqrt{2gh}$:\n\n- componente paralela ao plano, que se conserva: $v\\,\\mathrm{sen}\\,30^\\circ=\\dfrac v2$;\n- componente normal, multiplicada por $0{,}5$: $0{,}5\\,v\\cos30^\\circ=\\dfrac{\\sqrt3}{4}v$.\n\n**Componentes horizontal e vertical** após a colisão:\n\n$$v_x=\\frac v2\\cos30^\\circ+\\frac{\\sqrt3}{4}v\\,\\mathrm{sen}\\,30^\\circ=\\frac{3\\sqrt3}{8}v$$\n\n$$v_y=-\\frac v2\\,\\mathrm{sen}\\,30^\\circ+\\frac{\\sqrt3}{4}v\\cos30^\\circ=\\frac v8$$\n\n**Ponto P.** Ele está a $3\\ \\mathrm{m}$ de A na horizontal e $\\mathrm{tg}\\,30^\\circ=\\dfrac{1}{\\sqrt3}\\ \\mathrm{m}$ abaixo:\n\n$$-\\frac{1}{\\sqrt3}=3\\cdot\\frac{v_y}{v_x}-\\frac{g\\cdot9}{2v_x^2}=\\frac{1}{\\sqrt3}-\\frac{32g}{3v^2}$$\n\nCom $v^2=2gh$:\n\n$$\\frac{2}{\\sqrt3}=\\frac{16}{3h}\\ \\Rightarrow\\ h=\\frac{8}{\\sqrt3}\\ \\mathrm{m}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm25-f28",
@@ -171,7 +178,8 @@
    "5,0",
    "6,0"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O campo aponta para baixo, e a carga é positiva. A gravidade aparente é\n\n$$g'=g+\\frac{qE}{M}$$\n\n**Período pela metade:**\n\n$$T=2\\pi\\sqrt{\\frac{L}{g'}}=\\frac{T_0}{2}\\ \\Rightarrow\\ g'=4g$$\n\n$$\\frac{qE}{M}=3g\\ \\Rightarrow\\ E=\\frac{3\\cdot0{,}1\\cdot10}{1{,}0}=3{,}0\\ \\mathrm{N/C}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm25-f29",
@@ -193,7 +201,8 @@
    "50,0",
    "100,0"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Raio da trajetória:**\n\n$$R=\\frac{mv}{qB}=\\frac{7{,}0\\cdot10^6}{3{,}5\\cdot10^{11}\\cdot0{,}2}=1{,}0\\cdot10^{-4}\\ \\mathrm{m}=100\\ \\mu\\mathrm{m}$$\n\n**Geometria.** A velocidade gira de $30^\\circ$ até ficar horizontal, no ponto mais alto da circunferência. A distância horizontal entre a entrada e esse ponto é\n\n$$D=R\\,\\mathrm{sen}\\,30^\\circ=50{,}0\\ \\mu\\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm25-f30",
@@ -214,7 +223,8 @@
    "$5000\\sqrt{11/5}$",
    "$5000\\sqrt{\\dfrac{6}{5}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Geometria.** O eixo $x$ está ao longo da barra. As correntes vão da ponta $(4,0,0)$ aos pontos $(0,\\pm3,z)$ da parede:\n\n$$4^2+3^2+z^2=6^2\\ \\Rightarrow\\ z=\\sqrt{11}\\ \\mathrm{m}$$\n\n**Torque de cada corrente**, de tração $T$:\n\n$$\\vec\\tau=(4,0,0)\\times\\frac T6(-4,\\pm3,\\sqrt{11})\\ \\Rightarrow\\ |\\vec\\tau|=\\frac{4T}{6}\\sqrt{11+9}$$\n\n**Equilíbrio.** As componentes devidas a $z$ sustentam o peso, aplicado a $2\\ \\mathrm{m}$ da parede:\n\n$$2\\cdot\\frac{4T}{6}\\sqrt{11}=5000\\cdot2\\ \\Rightarrow\\ \\frac{4T}{6}=\\frac{5000}{\\sqrt{11}}$$\n\n$$|\\vec\\tau|=5000\\sqrt{\\frac{20}{11}}=10000\\sqrt{\\frac{5}{11}}\\ \\mathrm{N\\cdot m}$$\n\nAs componentes devidas a $\\pm3$ se cancelam entre as duas correntes. **Alternativa A.**"
  },
  {
   "id": "efomm25-f31",
@@ -235,7 +245,8 @@
    "$(4-\\sqrt{3})/3$",
    "$(5-\\sqrt{3})/4$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Posições**, com O na origem: $A=(0{,}5;\\ 0{,}5)$. Como A está $0{,}5\\ \\mathrm{m}$ acima de B e $AB=1\\ \\mathrm{m}$, a barra forma $30^\\circ$ com a horizontal, e $x_B=\\dfrac12+\\dfrac{\\sqrt3}{2}$.\n\n**Centro instantâneo de rotação (I)** da barra AB. A velocidade de A é perpendicular a OA, e a de B é horizontal. I está na interseção da reta OA com a vertical por B: $I=(x_B,\\ x_B)$.\n\n$$\\vec{AI}=\\left(\\frac{\\sqrt3}{2},\\ \\frac{\\sqrt3}{2}\\right)$$\n\n**Ponto de menor velocidade.** É o ponto da barra mais próximo de I, o pé da perpendicular. AP é a projeção de $\\vec{AI}$ sobre a direção AB, $\\left(\\dfrac{\\sqrt3}{2},\\ -\\dfrac12\\right)$:\n\n$$AP=\\frac34-\\frac{\\sqrt3}{4}=\\frac{3-\\sqrt3}{4}\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm25-f32",
@@ -259,7 +270,8 @@
    "$1{,}5\\cdot10^{-2}$",
    "$5{,}0\\cdot10^{-4}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Taxa de aquecimento:**\n\n$$R=\\frac{12\\,000}{8}=1500\\ \\mathrm{cal/min}$$\n\n**Fusão**, durante $2\\ \\mathrm{min}$:\n\n$$1500\\cdot2=m\\cdot3{,}0\\ \\Rightarrow\\ m=1000\\ \\mathrm{g}$$\n\n**Aquecimento do líquido**, durante $6\\ \\mathrm{min}$, com $\\Delta\\theta=50\\cdot6=300\\ {}^\\circ\\mathrm{C}$:\n\n$$9000=1000\\cdot c\\cdot300\\ \\Rightarrow\\ c=3{,}0\\cdot10^{-2}\\ \\mathrm{cal/g\\,{}^\\circ C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm25-f33",
@@ -281,7 +293,8 @@
    "$Q/3$",
    "$4Q/27$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Após cada contato, as esferas têm o mesmo potencial, e a carga total se divide na proporção dos raios.\n\n- **A e B** (raios $r$ e $2r$): $Q_A=\\dfrac13\\cdot2Q=\\dfrac{2Q}{3}$.\n- **A e C** (raios $r$ e $4r$): $Q_A=\\dfrac15\\left(\\dfrac{2Q}{3}+Q\\right)=\\dfrac Q3$.\n- **A e D** (raios $r$ e $8r$): $Q_A=\\dfrac19\\left(\\dfrac Q3+Q\\right)=\\dfrac{4Q}{27}$.\n\n**Alternativa E.**"
  },
  {
   "id": "efomm25-f34",
@@ -302,7 +315,8 @@
    "4",
    "2"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Volume deslocado**, com densidade da água de $1\\ \\mathrm{t/m^3}$: $16\\,000\\ \\mathrm{m^3}$. A área submersa da seção transversal é\n\n$$A=\\frac{16\\,000}{100}=160\\ \\mathrm{m^2}$$\n\n**Parte triangular.** A área total dela é $\\dfrac{50\\cdot10}{2}=250\\ \\mathrm{m^2}$, e a linha-d'água fica no triângulo. Com calado $H$, a largura é $5H$:\n\n$$\\frac{5H\\cdot H}{2}=160\\ \\Rightarrow\\ H=8\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm25-f35",
@@ -325,7 +339,8 @@
    "$\\mathrm{arctg}(3/4)+0{,}02$",
    "$\\mathrm{arctg}(3/4)+0{,}01$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade da onda no fio**, com $T_0=\\dfrac{mv^2}{R}$:\n\n$$v_p=\\sqrt{\\frac{mv^2}{R\\mu}}=v\\sqrt{\\frac{2{,}5}{4\\cdot10^{-3}}}=25v$$\n\n**Fase 1.** Até a onda percorrer os $2\\ \\mathrm{m}$ entre o corte e o objeto, o MCU continua:\n\n$$t_1=\\frac{2}{25v}\\qquad\\Delta\\theta=\\frac{vt_1}{R}=\\frac{2}{25\\cdot4}=0{,}02\\ \\mathrm{rad}$$\n\n**Fase 2.** O objeto segue pela tangente até $(0,5)$. O raio de $4\\ \\mathrm{m}$, a tangente e a distância de $5\\ \\mathrm{m}$ à origem formam um triângulo retângulo, e o trecho mede $3\\ \\mathrm{m}$. O ângulo entre o fio e o eixo $y$ no início dessa fase é $\\mathrm{arctg}\\dfrac34$.\n\n**No instante do corte**, o objeto estava $0{,}02\\ \\mathrm{rad}$ antes, mais afastado do eixo $y$:\n\n$$\\mathrm{arctg}(3/4)+0{,}02$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm25-f36",
@@ -350,7 +365,8 @@
    "0,4 m; para direita.",
    "0,6 m; para esquerda."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Período.** Pelo gráfico, $T=2\\ \\mathrm{s}$. O instante $t=4{,}5\\ \\mathrm{s}$ equivale a $4{,}5-2\\cdot2=0{,}5\\ \\mathrm{s}$.\n\n**Em $t=0{,}5\\ \\mathrm{s}$**, a velocidade é $-\\dfrac{\\pi}{10}\\ \\mathrm{m/s}$, de módulo máximo. O bloco está na posição de equilíbrio, $x=0{,}5\\ \\mathrm{m}$.\n\n**Sentido.** A velocidade é negativa. Como o bloco parte de $x_{eq}+A$ em $t=0$, ele se move para a esquerda. **Alternativa A.**"
  },
  {
   "id": "efomm25-f37",
@@ -372,7 +388,8 @@
    "$\\sqrt{2}$",
    "$\\sqrt{2}/2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Estrelas**, separadas por $2R$:\n\n$$\\frac{GM^2}{4R^2}=M\\Omega^2R\\ \\Rightarrow\\ \\Omega^2=\\frac{GM}{4R^3}$$\n\n**Cosmonauta**, a uma altura $z\\ll R$. As componentes das duas atrações ao longo do eixo se somam:\n\n$$ma=-2\\cdot\\frac{GMm}{R^2}\\cdot\\frac zR\\ \\Rightarrow\\ \\omega^2=\\frac{2GM}{R^3}$$\n\n**Razão entre os períodos:**\n\n$$\\frac{T_c}{T_e}=\\frac\\Omega\\omega=\\sqrt{\\frac18}=\\frac{\\sqrt2}{4}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm25-f38",
@@ -393,7 +410,8 @@
    "$\\sqrt{32}\\ \\mathrm{m/s}$",
    "$\\sqrt{33}\\ \\mathrm{m/s}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Seja $M$ a massa da corrente. Não há atrito, e a energia mecânica se conserva.\n\n**Queda do centro de massa da parte inclinada.** Essa parte tem massa $\\dfrac M2$ e comprimento $10\\ \\mathrm{m}$. O centro dela está $5\\,\\mathrm{sen}\\,30^\\circ=2{,}5\\ \\mathrm{m}$ abaixo do nível horizontal:\n\n$$\\frac{Mv^2}{2}=\\frac{M\\cdot2^2}{2}+\\frac M2\\cdot10\\cdot2{,}5$$\n\n$$v^2=4+25=29\\ \\Rightarrow\\ v=\\sqrt{29}\\ \\mathrm{m/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm25-f39",
@@ -415,7 +433,8 @@
    "I e II.",
    "I e III."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Capacidade térmica molar.** No processo adiabático, $|W|=\\Delta U=C_V\\Delta T$ por mol:\n\n$$C_V=\\frac{125R}{50}=\\frac52R$$\n\n- **I, verdadeira:** $\\dfrac52R$ é o valor de um gás diatômico, como o oxigênio. Para o hélio, seria $\\dfrac32R$.\n- **II, falsa:** sem troca de calor, o gás só se aquece se for comprimido.\n- **III, verdadeira:** no processo isobárico, $W=R\\Delta T=100R\\ \\mathrm{J/mol}$.\n\n**Alternativa E.**"
  },
  {
   "id": "efomm25-f40",
@@ -437,6 +456,7 @@
    "$24/31$",
    "$31/42$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Trocas de calor.** O gás recebe calor no aquecimento isovolumétrico e cede calor na compressão isobárica:\n\n$$Q_1=\\frac{C_V}{R}(32PV-PV)=31\\frac{C_V}{R}PV\\qquad Q_2=\\frac{C_P}{R}(8PV-PV)=7\\frac{C_P}{R}PV$$\n\n$$\\eta=1-\\frac{Q_2}{Q_1}=1-\\frac{7C_P}{31C_V}$$\n\n**Resultado do gabarito**, com gás diatômico, $\\dfrac{C_P}{C_V}=\\dfrac75$:\n\n$$\\eta=1-\\frac{49}{155}=\\frac{106}{155}$$\n\n**Observação:** o enunciado não diz que o gás é diatômico, e o diagrama indica outro valor. Na adiabática, $32PV^\\gamma=P(8V)^\\gamma$ dá $\\gamma=\\dfrac53$, de gás monoatômico. Com esse valor:\n\n$$\\eta=1-\\frac{7}{31}\\cdot\\frac53=\\frac{58}{93}\\approx62\\%$$\n\nEsse resultado não está entre as opções. Mantém-se aqui o gabarito preliminar da banca. **Alternativa A.**"
  }
 ]

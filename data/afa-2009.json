@@ -17,7 +17,8 @@
    "$7{,}5\\ \\mathrm s$",
    "$10\\ \\mathrm s$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O corpo B inicia o movimento em $t=0$.\n\n**Corpo A.** A reta passa pelos pontos $(7{,}5\\ \\mathrm{s};\\ 10\\ \\mathrm{m})$ e $(10\\ \\mathrm{s};\\ 20\\ \\mathrm{m})$. O primeiro é o encontro com B, cuja velocidade é $-4\\ \\mathrm{m/s}$: $10=40-4t$.\n\n$$v_A=\\frac{20-10}{10-7{,}5}=4\\ \\mathrm{m/s}$$\n\n**Início do movimento**, em $s=0$:\n\n$$t=10-\\frac{20}{4}=5{,}0\\ \\mathrm{s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa09-f02",
@@ -37,7 +38,8 @@
    "uniforme nos dois trechos, sendo $v_1=v_2>v$",
    "uniforme nos dois trechos, sendo $v_1=v_2=v$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A sombra está sempre na vertical da bola, e a componente horizontal da sua velocidade é $v$. Em um plano inclinado de $\\alpha$ em relação à horizontal, a velocidade ao longo do plano é\n\n$$v_s=\\frac{v}{\\cos\\alpha}$$\n\nComo $\\alpha$ e $v$ são constantes, o movimento é uniforme. Os dois trechos têm a mesma inclinação em módulo, então $v_1=v_2>v$. **Alternativa C.**"
  },
  {
   "id": "afa09-f03",
@@ -57,7 +59,8 @@
    "$4{,}8$",
    "$6{,}0$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Componentes da velocidade inicial.** A horizontal é constante, $6{,}0\\ \\mathrm{m/s}$:\n\n$$v_{0y}=\\sqrt{10^2-6^2}=8{,}0\\ \\mathrm{m/s}$$\n\n**Altura da cesta**, $3{,}0\\ \\mathrm{m}$ acima do ponto de lançamento:\n\n$$3=8t-5t^2\\ \\Rightarrow\\ t=0{,}6\\ \\mathrm{s}\\ \\text{ou}\\ t=1{,}0\\ \\mathrm{s}$$\n\nA bola cai na cesta na descida, em $t=1{,}0\\ \\mathrm{s}$:\n\n$$x=6{,}0\\cdot1{,}0=6{,}0\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa09-f04",
@@ -78,7 +81,8 @@
    "$\\dfrac{20}{3}\\dfrac vg$",
    "$12\\dfrac vg$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Raio da roda-gigante**, com $\\pi=3$:\n\n$$v=\\frac{2\\pi r}{T}\\ \\Rightarrow\\ r=\\frac{vT}{6}$$\n\n**Tempo.** A pessoa vai do ponto mais alto ao mais baixo em $t=\\dfrac T2$.\n\n**Bola**, lançada para cima com velocidade $v$, que desce $2r$:\n\n$$-2r=vt-\\frac{gt^2}{2}\\ \\Rightarrow\\ -\\frac{vT}{3}=\\frac{vT}{2}-\\frac{gT^2}{8}$$\n\n$$\\frac{gT}{8}=\\frac{5v}{6}\\ \\Rightarrow\\ T=\\frac{20}{3}\\cdot\\frac vg$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa09-f05",
@@ -99,7 +103,8 @@
    "$\\sqrt{11Rg}$",
    "$\\sqrt{15Rg}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O terceiro looping, de raio $3R$, é o maior e impõe a condição mais exigente.\n\n**Ponto mais alto**, na iminência de perder o contato:\n\n$$v_t^2=g\\cdot3R$$\n\n**Descida** de $6R$ até o final do looping:\n\n$$v^2=3Rg+2g\\cdot6R=15Rg\\ \\Rightarrow\\ v=\\sqrt{15Rg}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa09-f06",
@@ -119,7 +124,8 @@
    "combinação (C) da figura",
    "combinação (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Polias ligadas por correia têm a mesma velocidade linear, e $f_1R_1=f_2R_2$. Polias no mesmo eixo têm a mesma frequência.\n\n- **(A):** A move B, e C move D: $f_S=f\\cdot\\dfrac{R}{3R}\\cdot\\dfrac{R/2}{R/10}=\\dfrac f3\\cdot5=\\dfrac53f$.\n- **(B):** C move B, e D move A: $f_S=f\\cdot\\dfrac16\\cdot\\dfrac1{10}=\\dfrac{f}{60}$.\n- **(C):** B move C, e A move D: $f_S=f\\cdot6\\cdot10=60f$.\n- **(D):** D move A, e C move B: $f_S=f\\cdot\\dfrac{1}{10}\\cdot\\dfrac16=\\dfrac{f}{60}$.\n\n**Alternativa A.**"
  },
  {
   "id": "afa09-f07",
@@ -139,7 +145,8 @@
    "$A_1>A_2$",
    "$A_3<A_2$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pela segunda lei de Kepler, o raio vetor varre áreas iguais em tempos iguais, e a área é proporcional ao intervalo de tempo.\n\n- De 1 a 2 e de 2 a 3, no mesmo $\\Delta t$: $A_1=A_2$.\n- De 4 a 5, em $\\Delta t'<\\Delta t$: $A_3<A_1=A_2$.\n\n**Alternativa D.**"
  },
  {
   "id": "afa09-f08",
@@ -162,7 +169,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "No ponto P, as atrações dos dois corpos se equilibram:\n\n$$\\frac{G\\cdot16m_B\\,m}{d^2}=\\frac{Gm_B\\,m}{(x-d)^2}\\ \\Rightarrow\\ 4(x-d)=d\\ \\Rightarrow\\ d=\\frac45x$$\n\nA distância $d$ é diretamente proporcional a $x$, e o gráfico é uma reta crescente, como em (A). **Alternativa A.**"
  },
  {
   "id": "afa09-f09",
@@ -183,7 +191,8 @@
    "$2\\mu_em_A$",
    "$4\\mu_em_A$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Bloco B.** Ele está preso a uma polia móvel, sustentada por dois trechos do mesmo fio:\n\n$$2T=m_Bg\\ \\Rightarrow\\ T=\\frac{m_Bg}{2}$$\n\n**Bloco A**, na iminência de escorregar:\n\n$$T=\\mu_em_Ag\\ \\Rightarrow\\ m_B=2\\mu_em_A$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa09-f10",
@@ -207,7 +216,8 @@
    "situação (C) da figura",
    "situação (D) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No referencial do vagão acelerado para a direita, a gravidade aparente aponta para baixo e para a esquerda.\n\n- **Pêndulo:** a bolinha de ferro se alinha com a gravidade aparente e se desvia para a esquerda.\n- **Superfície da água:** fica perpendicular à gravidade aparente, mais alta do lado esquerdo.\n- **Isopor:** é menos denso que a água, e o empuxo aponta no sentido oposto ao da gravidade aparente. A bolinha se desvia para a direita.\n\nÉ a situação (B). **Alternativa B.**"
  },
  {
   "id": "afa09-f11",
@@ -227,7 +237,8 @@
    "$54{,}0$",
    "$42{,}8$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Temperatura às 11 h 30 min.** Entre 11 h e 12 h, a temperatura cai linearmente de $38$ a $36\\ {}^\\circ\\mathrm{C}$. No meio do intervalo, é $37\\ {}^\\circ\\mathrm{C}$.\n\n**Conversão:**\n\n$$\\theta_F=1{,}8\\cdot37+32=98{,}6\\ {}^\\circ\\mathrm{F}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa09-f12",
@@ -247,7 +258,8 @@
    "$30$",
    "$36$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Coeficiente aparente**, com $\\gamma_{vidro}=3\\cdot1{,}0\\cdot10^{-5}=0{,}3\\cdot10^{-4}\\ {}^\\circ\\mathrm{C}^{-1}$:\n\n$$\\gamma_{ap}=1{,}8\\cdot10^{-4}-0{,}3\\cdot10^{-4}=1{,}5\\cdot10^{-4}\\ {}^\\circ\\mathrm{C}^{-1}$$\n\n**Volume entornado:**\n\n$$\\Delta V=2000\\cdot1{,}5\\cdot10^{-4}\\cdot100=30\\ \\mathrm{cm^3}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa09-f13",
@@ -267,7 +279,8 @@
    "$200$",
    "$100$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $E$ o equivalente em água do calorímetro. O calor cedido pela água morna é absorvido pela água fria e pelo calorímetro:\n\n$$300\\cdot1\\cdot(45-30)=(250+E)\\cdot1\\cdot(30-20)$$\n\n$$4500=2500+10E\\ \\Rightarrow\\ E=200\\ \\mathrm{g}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa09-f14",
@@ -287,7 +300,8 @@
    "$1104$",
    "$-552$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Estado A**, com $T=250\\ \\mathrm{K}$:\n\n$$pv=nRT=3\\cdot8\\cdot250=6000\\ \\mathrm{J}$$\n\n**Área do triângulo:**\n\n$$|\\tau|=\\frac{(3v-v)(2p-p)}{2}=pv=6000\\ \\mathrm{J}$$\n\n**Sinal.** O ciclo é percorrido no sentido anti-horário: a expansão ocorre a uma pressão menor que a compressão. O trabalho é negativo, $\\tau=-6000\\ \\mathrm{J}$. **Alternativa B.**"
  },
  {
   "id": "afa09-f15",
@@ -307,7 +321,8 @@
    "$1{,}5\\,V$",
    "$2{,}0\\,V$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A temperatura e a quantidade de gás são constantes. Seja $V'$ o volume de cada balão menor:\n\n$$pV=\\frac p3(V+4V')\\ \\Rightarrow\\ 4V'=2V\\ \\Rightarrow\\ V'=0{,}5\\,V$$\n\nO volume de dois balões menores é $2V'=1{,}0\\,V$. **Alternativa B.**"
  },
  {
   "id": "afa09-f16",
@@ -331,7 +346,8 @@
    "imagem (C) da figura",
    "imagem (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Cada ponto do objeto emite luz para toda a abertura da lente. A tinta só limita a região por onde a luz passa e reduz a luminosidade. A imagem continua a ser a do objeto completo, e não a da abertura.\n\n**Imagem.** O objeto distante está além do foco, e a imagem real, no anteparo, é invertida: a letra A de cabeça para baixo, como em (D). **Alternativa D.**"
  },
  {
   "id": "afa09-f17",
@@ -351,7 +367,8 @@
    "o observador A visualiza P' a uma distância $3d/2$ do espelho e o observador B, à distância $5d/4$ do espelho.",
    "ambos os observadores visualizam P' a uma distância $2d$ do ponto P."
   ],
-  "g": 3
+  "g": 3,
+  "res": "No espelho plano, a imagem é simétrica do objeto em relação ao espelho: P' fica a uma distância $d$ atrás dele. A posição da imagem não depende do observador.\n\nA distância entre P e P' é $d+d=2d$ para os dois observadores. **Alternativa D.**"
  },
  {
   "id": "afa09-f18",
@@ -371,7 +388,8 @@
    "$\\dfrac{\\mu d^2}{(\\Delta t)^2}$",
    "$\\dfrac{\\mu d^2}{9(\\Delta t)^2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $L$ a distância entre os pássaros e $v$ a velocidade do pulso.\n\n**De A até B:** $L=v\\Delta t$.\n\n**De A ao poste e de volta**, com reflexão na extremidade do fio, a uma distância $d$ de B:\n\n$$2(L+d)=3v\\Delta t\\ \\Rightarrow\\ 2v\\Delta t+2d=3v\\Delta t\\ \\Rightarrow\\ v=\\frac{2d}{\\Delta t}$$\n\n**Tração:**\n\n$$v=\\sqrt{\\frac F\\mu}\\ \\Rightarrow\\ F=\\mu v^2=\\frac{4\\mu d^2}{(\\Delta t)^2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa09-f19",
@@ -392,7 +410,8 @@
    "$5/6$",
    "$1$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Constante equivalente.** As duas molas atuam em paralelo: $K_e=2\\cdot50=100\\ \\mathrm{N/m}$.\n\n**Amplitude:**\n\n$$\\frac{100A^2}{2}=50\\ \\Rightarrow\\ A=1\\ \\mathrm{m}$$\n\n**Aceleração máxima do conjunto:**\n\n$$a=\\frac{K_eA}{m_A+m_B}=\\frac{100}{12}=\\frac{25}{3}\\ \\mathrm{m/s^2}$$\n\n**Bloco A.** O atrito é a única força horizontal sobre ele:\n\n$$\\mu g\\ge a\\ \\Rightarrow\\ \\mu_{min}=\\frac{25/3}{10}=\\frac56$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa09-f20",
@@ -412,7 +431,8 @@
    "criado por duas cargas puntiformes situadas no eixo $y$.",
    "criado por duas cargas puntiformes situadas nas bissetrizes dos quadrantes ímpares."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Os vértices B e D têm o mesmo $x$ e o mesmo potencial, $5\\ \\mathrm{V}$. A linha BD, paralela ao eixo $y$, é equipotencial, e o campo é perpendicular a ela.\n\nAo longo de $x$, o potencial cresce uniformemente:\n\n- $x=0$: $0\\ \\mathrm{V}$;\n- $x=a$: $5\\ \\mathrm{V}$;\n- $x=2a$: $10\\ \\mathrm{V}$.\n\nEsses valores são compatíveis com um campo uniforme na direção do eixo $x$, no sentido negativo. **Alternativa A.**"
  },
  {
   "id": "afa09-f21",
@@ -433,7 +453,8 @@
    "$\\dfrac{v_0}{g}\\left(\\mathrm{sen}\\,2\\theta+\\dfrac{qE}{mg}\\right)$",
    "$\\dfrac{v_0}{2g}\\left(1+\\dfrac{qE}{m}\\,\\mathrm{sen}\\,2\\theta\\right)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Tempo de voo**, definido pela direção vertical:\n\n$$t=\\frac{2v_0\\,\\mathrm{sen}\\,\\theta}{g}$$\n\n**Direção horizontal**, com aceleração $\\dfrac{qE}{m}$:\n\n$$x=v_0\\cos\\theta\\,t+\\frac{qE}{2m}t^2=\\frac{v_0^2\\,\\mathrm{sen}\\,2\\theta}{g}+\\frac{2qEv_0^2\\,\\mathrm{sen}^2\\theta}{mg^2}$$\n\nComo $2\\,\\mathrm{sen}^2\\theta=\\mathrm{sen}\\,2\\theta\\,\\mathrm{tg}\\,\\theta$:\n\n$$x=\\frac{v_0^2}{g}\\,\\mathrm{sen}\\,2\\theta\\left(1+\\frac{qE}{mg}\\,\\mathrm{tg}\\,\\theta\\right)$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa09-f22",
@@ -454,7 +475,8 @@
    "$15$",
    "$20$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Chave aberta.** Os dois resistores estão em série, com resistência total $R$:\n\n$$P_1=\\frac{U^2}{R}$$\n\n**Chave fechada.** Um dos resistores fica em curto, e resta $\\dfrac R2$:\n\n$$P_2=\\frac{U^2}{R/2}=2P_1$$\n\nCom a mesma vazão, a elevação de temperatura é proporcional à potência: $\\Delta\\theta=2\\cdot10=20\\ {}^\\circ\\mathrm{C}$. **Alternativa D.**"
  },
  {
   "id": "afa09-f23",
@@ -475,7 +497,8 @@
    "$\\dfrac23\\left(\\dfrac UR\\right)^2$",
    "$\\dfrac{1}{2R}\\left(\\dfrac U6\\right)^2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Ponte de Wheatstone.** Entre A e B, além de $R_1$, há uma ponte formada por $R_2$, $R_4$, $R_3$ e $R_5$, com $R_6$ no centro. Ela está equilibrada:\n\n$$\\frac{R_2}{R_4}=\\frac{R}{2R}=\\frac12\\qquad\\frac{R_3}{R_5}=\\frac{2R}{4R}=\\frac12$$\n\nNão há corrente em $R_6$.\n\n**Ramo de $R_3$ e $R_5$:**\n\n$$i=\\frac{U}{2R+4R}=\\frac{U}{6R}$$\n\n$$P_3=2R\\cdot\\frac{U^2}{36R^2}=\\frac{U^2}{18R}=\\frac{1}{2R}\\left(\\frac U3\\right)^2$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa09-f24",
@@ -499,7 +522,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A lâmpada e o reostato estão em paralelo, ligados à bateria de resistência interna $r$.\n\n**De A para B.** A resistência do reostato aumenta, e a resistência equivalente do circuito também. A corrente total diminui, e a queda interna $ri$ também.\n\nA tensão na lâmpada, $U=\\varepsilon-ri$, aumenta. Com resistência constante, a potência $\\dfrac{U^2}{R_L}$ cresce, como no gráfico (A). **Alternativa A.**"
  },
  {
   "id": "afa09-f25",
@@ -520,6 +544,7 @@
    "$2{,}5$ e $5$",
    "$1{,}25$ e $2{,}5$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Corrente no trecho AB:**\n\n$$F=BiL\\ \\Rightarrow\\ i=\\frac{3}{4\\cdot0{,}30}=2{,}5\\ \\mathrm{A}$$\n\n**Ddp entre C e D.** Com o capacitor carregado, não há corrente no ramo dele, e os $2{,}5\\ \\mathrm{A}$ passam pelo ramo CD. O fio da diagonal põe em curto os dois resistores de $4\\ \\Omega$, e resta o de $2\\ \\Omega$:\n\n$$U_{CD}=2\\cdot2{,}5=5\\ \\mathrm{V}$$\n\n**Alternativa C.**"
  }
 ]

@@ -18,7 +18,8 @@
    "$t_2$",
    "$t_3$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Os móveis se reencontram quando as áreas sob os gráficos, isto é, os deslocamentos, são iguais.\n\nO gráfico é simétrico em relação a $t_2$. A área entre as curvas de $t_0$ a $t_2$, em que B é mais rápido, representa a vantagem de B. A partir de $t_2$, A é mais rápido e recupera a mesma área em um intervalo igual, de $t_2$ a $t_4$.\n\nO reencontro ocorre em $t_4$. **Alternativa A.**"
  },
  {
   "id": "afa16-f50",
@@ -40,7 +41,8 @@
    "$2\\sqrt{2}\\,v_0$",
    "$4v_0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O bloco para por ação do atrito, e a resultante ao longo da rampa é constante. A desaceleração $a$ é a mesma nos dois lançamentos.\n\n**Parada na metade** da rampa de comprimento $L$: $v_0^2=2a\\dfrac L2$.\n\n**Parada no final:** $v^2=2aL$.\n\n$$\\frac{v^2}{v_0^2}=2\\ \\Rightarrow\\ v=\\sqrt2\\,v_0$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa16-f51",
@@ -65,7 +67,8 @@
    "3",
    "4"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Partícula 1.** A energia cinética inicial é $2\\ \\mathrm{J}$:\n\n$$\\frac{1\\cdot v_1^2}{2}=2\\ \\Rightarrow\\ v_1=2\\ \\mathrm{m/s}$$\n\n**Partícula 2.** Após cair $20\\ \\mathrm{m}$, a energia cinética é $416\\ \\mathrm{J}$:\n\n$$\\frac{2v_2^2}{2}+2\\cdot10\\cdot20=416\\ \\Rightarrow\\ v_2=4\\ \\mathrm{m/s}$$\n\n**Velocidades angulares**, com raios $2R$ e $R$:\n\n$$\\frac{\\omega_2}{\\omega_1}=\\frac{4/R}{2/(2R)}=4$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa16-f52",
@@ -85,7 +88,8 @@
    "subirá com velocidade constante.",
    "descerá com aceleração de $6{,}25\\ \\mathrm{m/s^2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Forças no balão:**\n\n$$E=\\rho_{ar}Vg=1{,}3\\cdot2{,}0\\cdot10=26\\ \\mathrm{N}\\qquad P=1{,}6\\cdot10=16\\ \\mathrm{N}$$\n\nO empuxo é maior que o peso, e o balão sobe:\n\n$$a=\\frac{26-16}{1{,}6}=6{,}25\\ \\mathrm{m/s^2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa16-f53",
@@ -106,7 +110,8 @@
    "$\\dfrac{1 - \\omega^2 r}{GM}$",
    "$\\dfrac{GMR^2 - \\omega^2 r^2}{GM}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**No polo**, o corpo não descreve circunferência, e o peso aparente é a própria atração gravitacional:\n\n$$g_p=\\frac{GM}{R^2}$$\n\n**No equador**, parte da atração fornece a resultante centrípeta, com raio $R$:\n\n$$g_e=\\frac{GM}{R^2}-\\omega^2R$$\n\n**Razão:**\n\n$$\\frac{g_e}{g_p}=1-\\frac{\\omega^2R^3}{GM}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa16-f54",
@@ -126,7 +131,8 @@
    "para cada $1\\ {}^\\circ\\mathrm{C}$ de variação de temperatura, o comprimento de uma barra de $1{,}0\\ \\mathrm{m}$ desse material varia $13\\cdot 10^{-6}\\ \\mathrm{m}$",
    "o coeficiente de dilatação volumétrica do ferro é $39\\cdot 10^{-18}\\ {}^\\circ\\mathrm{C}^{-1}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O coeficiente linear indica a variação de comprimento por unidade de comprimento e por grau. Uma barra de $1{,}0\\ \\mathrm{m}$ varia $13\\cdot10^{-6}\\ \\mathrm{m}$ para cada $1\\ {}^\\circ\\mathrm{C}$.\n\n**Demais opções:**\n\n- A: $\\Delta L=10{,}0\\cdot13\\cdot10^{-6}\\cdot20=2{,}6\\cdot10^{-3}\\ \\mathrm{m}=2{,}6\\ \\mathrm{mm}$, e não $2{,}6\\ \\mathrm{cm}$.\n- B: $\\beta=2\\alpha=26\\cdot10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$.\n- D: $\\gamma=3\\alpha=39\\cdot10^{-6}\\ {}^\\circ\\mathrm{C}^{-1}$.\n\n**Alternativa C.**"
  },
  {
   "id": "afa16-f55",
@@ -146,7 +152,8 @@
    "15; 3000",
    "75; 3000"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Calor necessário para a água:**\n\n$$Q=1000\\cdot1\\cdot90=9\\cdot10^4\\ \\mathrm{cal}$$\n\n**Calor liberado.** Só 20% são aproveitados:\n\n$$Q_T=\\frac{9\\cdot10^4}{0{,}2}=4{,}5\\cdot10^5\\ \\mathrm{cal}$$\n\n**Massa de carvão:**\n\n$$m=\\frac{4{,}5\\cdot10^5}{6000}=75\\ \\mathrm{g}$$\n\n**Potência**, com $1\\ \\mathrm{cal}\\approx4\\ \\mathrm{J}$ e $\\Delta t=600\\ \\mathrm{s}$:\n\n$$P=\\frac{4{,}5\\cdot10^5\\cdot4}{600}=3000\\ \\mathrm{W}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa16-f56",
@@ -169,7 +176,8 @@
    "$L_1 = \\dfrac{L_2}{4}$; $L_2 = \\dfrac{L_3}{4}$ e $L_3 = 16L_1$",
    "$L_1 = 2L_2$; $L_2 = 3L_3$ e $L_3 = 6L_1$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Períodos lidos nos gráficos:**\n\n- pêndulo 1: duas oscilações em $2\\ \\mathrm{s}$, logo $T_1=1\\ \\mathrm{s}$;\n- pêndulo 2: meia oscilação em $1\\ \\mathrm{s}$, logo $T_2=2\\ \\mathrm{s}$;\n- pêndulo 3: uma oscilação e meia em $6\\ \\mathrm{s}$, logo $T_3=4\\ \\mathrm{s}$.\n\n**Comprimentos.** O período não depende da massa. Com $g=\\pi^2\\ \\mathrm{m/s^2}$:\n\n$$T=2\\pi\\sqrt{\\frac Lg}\\ \\Rightarrow\\ L=\\frac{T^2}{4}$$\n\n$$L_1=\\frac14\\ \\mathrm{m}\\qquad L_2=1\\ \\mathrm{m}\\qquad L_3=4\\ \\mathrm{m}$$\n\nPortanto, $L_1=\\dfrac{L_2}{4}$, $L_2=\\dfrac{L_3}{4}$ e $L_3=16L_1$. **Alternativa C.**"
  },
  {
   "id": "afa16-f57",
@@ -193,7 +201,8 @@
    "$\\lambda_2 < \\lambda_1$ e $d_2 > d_1$",
    "$\\lambda_2 < \\lambda_1$ e $d_2 < d_1$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O primeiro mínimo da difração em fenda simples satisfaz $d\\,\\mathrm{sen}\\,\\theta=\\lambda$. A largura do máximo central é proporcional a $\\dfrac\\lambda d$.\n\n- **Figura 2:** o máximo central fica mais estreito. Com a mesma fenda, $\\lambda_2<\\lambda_1$.\n- **Figura 3:** o máximo central fica mais largo. Com o mesmo comprimento de onda, $d_2<d_1$.\n\n**Alternativa D.**"
  },
  {
   "id": "afa16-f58",
@@ -216,7 +225,8 @@
    "formas (c) da figura",
    "formas (d) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Cada observador vê diretamente a metade do seu lado e, no espelho, a imagem simétrica dela em relação a $r$. A reflexão na diagonal troca \"em cima\" por \"à direita\" e \"embaixo\" por \"à esquerda\".\n\n**Observador 1** (lado superior esquerdo):\n\n- o círculo superior esquerdo, preto embaixo, gera no canto inferior direito um círculo preto à esquerda;\n- no quadrado superior direito, a parte preta de cima reflete-se à direita, e a metade superior direita fica preta;\n- no quadrado inferior esquerdo, a parte visível é branca, e ele aparece todo branco.\n\n**Observador 2** (lado inferior direito):\n\n- o círculo inferior direito, preto em cima, gera no canto superior esquerdo um círculo preto à direita;\n- o quadrado superior direito aparece todo branco;\n- no quadrado inferior esquerdo, a parte preta de baixo reflete-se à esquerda, e a metade inferior esquerda fica preta.\n\nSão as formas (b). **Alternativa B.**"
  },
  {
   "id": "afa16-f59",
@@ -237,7 +247,8 @@
    "$\\dfrac{1}{2}$",
    "$\\dfrac{1}{5}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Força restauradora.** É a componente da atração elétrica ao longo do eixo. Para $x\\ll D$, a distância entre as cargas é praticamente $D$:\n\n$$F_x=-\\frac{k|qQ|}{D^2}\\cdot\\frac xD=-\\frac{k|qQ|}{D^3}x$$\n\n**Constante efetiva:**\n\n$$K=\\frac{9\\cdot10^9\\cdot2{,}0\\cdot10^{-5}\\cdot3{,}0\\cdot10^{-6}}{27}=0{,}02\\ \\mathrm{N/m}$$\n\n**Pulsação:**\n\n$$\\omega=\\sqrt{\\frac Km}=\\sqrt{\\frac{0{,}02}{0{,}08}}=\\frac12\\ \\mathrm{rad/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa16-f60",
@@ -262,7 +273,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A carga é negativa, e a força elétrica aponta para baixo, como o peso. A resultante é constante:\n\n$$F=mg+qE$$\n\nO movimento é análogo ao de um projétil. Na direção $x$, $d=v_0\\cos\\theta\\,t$, e na vertical,\n\n$$y=d\\,\\mathrm{tg}\\,\\theta-\\frac{F}{2mv_0^2\\cos^2\\theta}d^2$$\n\n**Energia potencial total:**\n\n$$\\Delta E_p=(mg+qE)y$$\n\nEla varia com $d$ segundo uma parábola com concavidade para baixo que parte da origem: cresce até a altura máxima e depois diminui. É o gráfico (b). **Alternativa B.**"
  },
  {
   "id": "afa16-f61",
@@ -283,7 +295,8 @@
    "3,0",
    "5,0"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Calor dissipado no resistor**, com $t=12{,}5\\ \\mathrm{min}=750\\ \\mathrm{s}$:\n\n$$Q=Ri^2t=1\\cdot0{,}4^2\\cdot750=120\\ \\mathrm{J}$$\n\n**Trabalho do gás.** Acima do êmbolo há vácuo, e o gás só ergue o peso:\n\n$$\\tau=mgh=6{,}0\\cdot10\\cdot0{,}80=48\\ \\mathrm{J}$$\n\n**Primeira lei**, com $R\\approx8\\ \\mathrm{J/(mol\\cdot K)}$:\n\n$$\\Delta U=120-48=72\\ \\mathrm{J}=\\frac32nR\\Delta T=\\frac32\\cdot2\\cdot8\\,\\Delta T\\ \\Rightarrow\\ \\Delta T=3{,}0\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa16-f62",
@@ -307,7 +320,8 @@
    "mola apresentará uma deformação máxima dada por $\\dfrac{Bi\\ell}{mgK}$",
    "mola apresentará uma deformação máxima dada por $\\dfrac{Bi\\ell + mg}{K}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Lados CD e EF.** São paralelos a $\\vec B$, e a força magnética neles é nula.\n\n**Lados DE e FC.** São perpendiculares a $\\vec B$ e percorridos por correntes de sentidos opostos. As forças são verticais, de mesmo módulo e sentidos contrários.\n\n**Efeito.** Essas duas forças têm resultante nula. O torque delas é em torno de um eixo perpendicular a CD e não tem componente ao longo do suporte $S$, único eixo em que a espira pode girar.\n\nA espira permanece em equilíbrio na posição original. **Alternativa B.**"
  },
  {
   "id": "afa16-f63",
@@ -331,7 +345,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "No instante $t$, a barra está à distância $Vt$ do vértice.\n\n**Fem induzida**, no trecho da barra entre os trilhos:\n\n$$\\varepsilon=B\\cdot2Vt\\,\\mathrm{tg}\\frac\\theta2\\cdot V$$\n\n**Resistência dos trilhos**, de seção $S$ e resistividade $\\rho$:\n\n$$R=\\frac{\\rho}{S}\\cdot\\frac{2Vt}{\\cos(\\theta/2)}$$\n\n**Corrente:**\n\n$$i=\\frac\\varepsilon R=\\frac{BVS}{\\rho}\\,\\mathrm{sen}\\frac\\theta2$$\n\nA fem e a resistência crescem na mesma proporção, e a corrente é constante. É o gráfico (a). **Alternativa A.**"
  },
  {
   "id": "afa16-f64",
@@ -351,6 +366,7 @@
    "5,0",
    "5,4"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Na colisão, o átomo só absorve energias iguais às diferenças entre os seus níveis. A partir do estado fundamental, de $-21{,}4\\ \\mathrm{eV}$:\n\n- até $E_2$: $7{,}0\\ \\mathrm{eV}$;\n- até $E_3$: $13{,}0\\ \\mathrm{eV}$;\n- até $E_4$: $17{,}4\\ \\mathrm{eV}$.\n\nCom $12{,}0\\ \\mathrm{eV}$, só a primeira transição é possível:\n\n$$12{,}0-7{,}0=5{,}0\\ \\mathrm{eV}$$\n\n**Alternativa C.**"
  }
 ]

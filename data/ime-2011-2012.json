@@ -19,7 +19,8 @@
    "$g(2\\,\\mathrm{sen}\\,\\theta-\\cos\\theta)$",
    "$g(2\\,\\mathrm{sen}\\,\\theta+\\cos\\theta)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Figura 1.** O conjunto está na iminência de movimento, e só a massa superior tem atrito:\n\n$$2mg\\,\\mathrm{sen}\\,\\theta=\\mu mg\\cos\\theta\\ \\Rightarrow\\ \\mu\\cos\\theta=2\\,\\mathrm{sen}\\,\\theta$$\n\n**Figura 2.** A componente do peso ao longo do plano ($3mg\\,\\mathrm{sen}\\,\\theta$) supera o atrito estático máximo ($2mg\\,\\mathrm{sen}\\,\\theta$), e o conjunto desce. O atrito passa a ser cinético, com coeficiente $\\mu/2$:\n\n$$3mg\\,\\mathrm{sen}\\,\\theta-\\frac\\mu2mg\\cos\\theta=3ma$$\n\n$$3mg\\,\\mathrm{sen}\\,\\theta-mg\\,\\mathrm{sen}\\,\\theta=3ma\\ \\Rightarrow\\ a=\\frac{2g\\,\\mathrm{sen}\\,\\theta}{3}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime12-f17",
@@ -41,7 +42,8 @@
    "$v\\sqrt{q^2B^2\\,\\mathrm{sen}^2\\theta+m^2v^2/r^2}$",
    "$v\\sqrt{q^2B^2\\cos^2\\theta+m^2v^2/r^2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A normal do trilho tem duas componentes perpendiculares entre si (o peso é desprezado, pois não consta dos dados).\n\n**No plano do trilho:** ela fornece a força centrípeta, $N_1=\\dfrac{mv^2}{r}$.\n\n**Perpendicular ao plano:** ela equilibra a força magnética. A velocidade é tangente à circunferência e forma ângulo $\\theta+90^\\circ$ com o campo:\n\n$$N_2=qvB\\,\\mathrm{sen}(\\theta+90^\\circ)=qvB\\cos\\theta$$\n\n**Módulo:**\n\n$$N=\\sqrt{q^2v^2B^2\\cos^2\\theta+\\frac{m^2v^4}{r^2}}=v\\sqrt{q^2B^2\\cos^2\\theta+\\frac{m^2v^2}{r^2}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime12-f18",
@@ -62,7 +64,8 @@
    "arco de espiral.",
    "arco de elipse, sem se constituir em uma circunferência."
   ],
-  "g": 0
+  "g": 0,
+  "res": "O ponto P pertence ao espelho, então a distância da imagem a P é sempre igual à do objeto, $d$. A imagem permanece em uma circunferência de centro P e raio $d$.\n\nA reta que une P à imagem faz ângulo $2\\theta$ com o solo. Quando $\\theta$ vai de $\\dfrac\\pi2$ a $0$, esse ângulo varia de $\\pi$ a $0$, o que corresponde a meia volta.\n\nA aceleração angular só altera o ritmo do movimento, não a forma da trajetória, que é uma semicircunferência. **Alternativa A.**"
  },
  {
   "id": "ime12-f19",
@@ -84,7 +87,8 @@
    "$2{,}5$",
    "$3{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Peso do cubo:** $P=22{,}4\\cdot(0{,}5)^3=2{,}8\\ \\mathrm{kN}$.\n\n**Equilíbrio do ponto A:**\n\n$$T_{AB}\\cos30^\\circ=T_{AC}\\cos45^\\circ\\qquad T_{AB}\\,\\mathrm{sen}\\,30^\\circ+T_{AC}\\,\\mathrm{sen}\\,45^\\circ=2{,}8$$\n\nDa primeira, $T_{AB}\\approx0{,}815\\,T_{AC}$. Substituindo:\n\n$$T_{AC}(0{,}408+0{,}705)=2{,}8\\ \\Rightarrow\\ T_{AC}\\approx2{,}5\\ \\mathrm{kN}$$\n\n**Comprimento de AC.** A mola se alonga $\\dfrac{2{,}5}{10}=0{,}25\\ \\mathrm{m}$, e o cabo passa a medir $0{,}75\\ \\mathrm{m}$.\n\n**Geometria.** A distância horizontal entre B e C é $2{,}3\\ \\mathrm{m}$:\n\n$$AB\\cos30^\\circ+0{,}75\\cos45^\\circ=2{,}3\\ \\Rightarrow\\ AB=\\frac{2{,}3-0{,}53}{0{,}865}\\approx2{,}0\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime12-f20",
@@ -106,7 +110,8 @@
    "$0{,}9$",
    "$1{,}2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Conservação da quantidade de movimento no choque:**\n\n$$x:\\ 2\\cdot1+1\\cdot2\\cos60^\\circ=3v_x\\ \\Rightarrow\\ v_x=1\\ \\mathrm{m/s}$$\n\n$$y:\\ 1\\cdot2\\,\\mathrm{sen}\\,60^\\circ=3v_y\\ \\Rightarrow\\ v_y=\\frac{\\sqrt3}{3}\\ \\mathrm{m/s}$$\n\n$$v^2=1+\\frac13=\\frac43\\qquad\\mathrm{tg}\\,\\beta=\\frac{\\sqrt3}{3}\\ \\Rightarrow\\ \\sec^2\\beta=\\frac43$$\n\n**Atrito no piso rugoso:** $\\mu=0{,}10\\cdot\\dfrac43$.\n\n**Energia:**\n\n$$\\frac{v^2}{2}=\\mu gd\\ \\Rightarrow\\ d=\\frac{4/3}{2\\cdot0{,}10\\cdot\\frac43\\cdot10}=0{,}5\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime12-f21",
@@ -128,7 +133,8 @@
    "a capacitância diminui.",
    "a energia armazenada no capacitor diminui."
   ],
-  "g": 0
+  "g": 0,
+  "res": "O capacitor continua ligado à fonte, então a tensão $U$ entre as placas não muda.\n\n- A capacitância aumenta para $C'=\\kappa C$, com $\\kappa>1$. Isso elimina D.\n- A carga $Q=C'U$ aumenta.\n- A tensão e o campo $E=\\dfrac Ud$ permanecem iguais, o que elimina B e C.\n- A energia $\\dfrac{C'U^2}{2}$ aumenta, o que elimina E.\n\n**Alternativa A.**"
  },
  {
   "id": "ime12-f22",
@@ -150,7 +156,8 @@
    "$(Mg-T)/2.R.L.B.x$",
    "$(Mg-2T)/2.R.L.B.x$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Força magnética.** Com corrente para a direita e campo entrando na página, a força no fio aponta para cima, com módulo $BiL$. Cada segmento puxa o fio para cima com $T$:\n\n$$2T+BiL=Mg\\ \\Rightarrow\\ i=\\frac{Mg-2T}{BL}$$\n\n**Tensão no fio:**\n\n$$U=Ri=\\frac{R(Mg-2T)}{BL}$$\n\n**Deformações.** No primeiro segmento, $x=\\dfrac Tk$. No segundo, as duas molas de constante $2k$ em série se deformam, cada uma, $\\dfrac{T}{2k}$, no total $\\dfrac Tk=x$. O produto das deformações é $x^2$:\n\n$$\\frac{U}{x^2}=\\frac{R(Mg-2T)}{L\\,B\\,x^2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime12-f23",
@@ -171,7 +178,8 @@
    "$L^{-2}\\theta^{-2}T^{2}$",
    "$L^{-2}\\theta^{2}T^{-1}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Dimensões** (com $M$ para massa):\n\n$$[V]=\\frac{ML^2T^{-3}}{L^2\\theta}=MT^{-3}\\theta^{-1}$$\n\n$$[\\alpha]=\\theta L^{-1}\\qquad[\\beta]=\\frac{MLT^{-2}\\cdot T}{L^2}=ML^{-1}T^{-1}$$\n\n**Dimensão de $k$:**\n\n$$[k]=\\frac{[V]}{[\\alpha][\\beta]}=\\frac{MT^{-3}\\theta^{-1}}{M\\theta L^{-2}T^{-1}}=L^2\\theta^{-2}T^{-2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime12-f24",
@@ -193,7 +201,8 @@
    "$1620\\sqrt3$",
    "$1710\\sqrt3$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Tensão da bateria**, pela energia do capacitor:\n\n$$\\frac{25\\cdot10^{-6}E^2}{2}=0{,}0162\\ \\Rightarrow\\ E^2=1296\\ \\Rightarrow\\ E=36\\ \\mathrm{V}$$\n\n**Circuito com a chave em $b$:** $4\\ \\Omega$ em série com $6\\ \\Omega$ e $3\\ \\Omega$ em paralelo ($2\\ \\Omega$). A corrente total é $\\dfrac{36}{6}=6\\ \\mathrm{A}$, e no resistor de $3\\ \\Omega$ passam $4\\ \\mathrm{A}$:\n\n$$P=3\\cdot4^2=48\\ \\mathrm{W}\\ \\Rightarrow\\ t=\\frac{432}{48}=9\\ \\mathrm{s}$$\n\n**Lançamento.** Esse é o tempo de subida:\n\n$$v_0\\,\\mathrm{sen}\\,30^\\circ=10\\cdot9\\ \\Rightarrow\\ v_0=180\\ \\mathrm{m/s}$$\n\n**Alcance:**\n\n$$A=v_0\\cos30^\\circ\\cdot2t=180\\cdot\\frac{\\sqrt3}{2}\\cdot18=1620\\sqrt3\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime12-f25",
@@ -215,7 +224,8 @@
    "$\\dfrac{af_E}{f_L}$",
    "$f_L+\\dfrac{af_E}{f_L}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O objeto está no infinito, então o espelho esférico formaria a imagem no seu plano focal, à distância $f_E$ do vértice.\n\nO espelho plano intercepta os raios à distância $a$ do vértice, antes dessa imagem. Ele a desloca para a direção da ocular, a uma distância $f_E-a$ do eixo do espelho esférico.\n\nPara a imagem final ficar nas condições usuais de observação (no infinito), essa imagem intermediária deve estar no plano focal da ocular:\n\n$$b=(f_E-a)+f_L=f_L+f_E-a$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime12-f26",
@@ -237,7 +247,8 @@
    "I e III",
    "II e III"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**I, falsa.** O módulo da velocidade é constante ($3\\ \\mathrm{m/s}$), mas sua direção muda, e o vetor momento linear também.\n\n**II, falsa.** A aceleração é centrípeta, com módulo $\\omega v=6\\ \\mathrm{m/s^2}$. O momento da força em relação ao centro é nulo porque a força aponta para ele, não porque a força seja nula.\n\n**III, verdadeira.** A força é sempre perpendicular à velocidade e não realiza trabalho. A energia cinética é constante. **Alternativa B.**"
  },
  {
   "id": "ime12-f27",
@@ -261,7 +272,8 @@
    "$180$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado do cálculo não aparece entre as alternativas.\n\n**Corrente no circuito.** Em $R_2=6\\ \\Omega$, a potência é $\\dfrac23\\ \\mathrm{W}$:\n\n$$6i_2^2=\\frac23\\ \\Rightarrow\\ i_2=\\frac13\\ \\mathrm{A}\\qquad i_1=\\frac23\\ \\mathrm{A}\\ (R_1=3\\ \\Omega)\\qquad i=1\\ \\mathrm{A}$$\n\n**Resistência total.** A ponte está equilibrada ($1\\cdot4=2\\cdot2$), então $R_7$ não conduz. Ela vale $3\\ \\Omega$ em paralelo com $6\\ \\Omega$, ou seja, $2\\ \\Omega$. Somando $R_1$ e $R_2$ em paralelo ($2\\ \\Omega$), $R=4\\ \\Omega$. A tensão no capacitor é $4\\ \\mathrm{V}$.\n\n**Capacitância final**, com a carga ainda igual a $32\\ \\mathrm{pC}$:\n\n$$C'=\\frac{32}{4}=8\\ \\mathrm{pF}$$\n\nÉ metade da inicial, então a distância entre as placas dobrou, de $10\\ \\mathrm{cm}$ para $20\\ \\mathrm{cm}$. A compressão máxima da mola é $x=10\\ \\mathrm{cm}$.\n\n**Energia**, desprezando a força elétrica entre as placas:\n\n$$mgx=\\frac{kx^2}{2}\\ \\Rightarrow\\ k=\\frac{2\\cdot1\\cdot10}{0{,}10}=200\\ \\mathrm{N/m}$$"
  },
  {
   "id": "ime12-f28",
@@ -282,7 +294,8 @@
    "$\\cos\\theta=n\\lambda/a-\\mathrm{sen}\\,\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$",
    "$\\mathrm{sen}\\,\\theta=2n\\lambda/a-\\cos\\alpha$; $n=\\dots,-3,-2,-1,0,1,2,3,\\dots$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A diferença de percurso tem duas partes, ambas em prejuízo do raio que passa pela fenda inferior.\n\n- **Antes das fendas:** a luz vem de cima com inclinação $\\alpha$ e percorre $a\\,\\mathrm{sen}\\,\\alpha$ a mais até a fenda inferior.\n- **Depois das fendas:** para um ponto acima, na direção $\\theta$, o raio inferior percorre $a\\,\\mathrm{sen}\\,\\theta$ a mais, pois $d\\gg a$.\n\n**Condição de máximo:**\n\n$$a\\,\\mathrm{sen}\\,\\alpha+a\\,\\mathrm{sen}\\,\\theta=n\\lambda\\ \\Rightarrow\\ \\mathrm{sen}\\,\\theta=\\frac{n\\lambda}{a}-\\mathrm{sen}\\,\\alpha$$\n\ncom $n$ inteiro qualquer. **Alternativa C.**"
  },
  {
   "id": "ime12-f29",
@@ -304,7 +317,8 @@
    "$4/3\\ R_T$",
    "$3/2\\ R_T$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Em órbita circular de raio $r$, a energia cinética é\n\n$$E_c=\\frac{mv^2}{2}=\\frac{GMm}{2r}$$\n\n**Em torno da Terra**, $r=2R_T+R_T=3R_T$.\n\n**No outro planeta**, com massa $\\dfrac{M}{20}$ e raio de órbita $r'$:\n\n$$\\frac{GMm}{20\\cdot2r'}=\\frac{1}{10}\\cdot\\frac{GMm}{2\\cdot3R_T}\\ \\Rightarrow\\ r'=\\frac32R_T$$\n\n**Distância ao solo**, descontando o raio $\\dfrac{R_T}{3}$ do planeta:\n\n$$h=\\frac32R_T-\\frac13R_T=\\frac76R_T$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime12-f30",
@@ -327,7 +341,8 @@
    "$\\dfrac{\\sqrt{14}}{4}$",
    "$\\dfrac{\\sqrt{30}}{6}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Tomamos os momentos em relação a P, que está no meio da hipotenusa, à distância horizontal $\\dfrac L2$ do cateto vertical. Seja $W$ o peso da chapa.\n\n**Peso.** O centro de massa está a $\\dfrac L3$ do cateto vertical, com braço $\\dfrac L2-\\dfrac L3=\\dfrac L6$.\n\n**Empuxo.** A parte imersa é um triângulo semelhante com metade das dimensões, logo com $\\dfrac14$ do volume. A chapa é 3 vezes mais densa que a água:\n\n$$E=\\frac14\\cdot\\frac W3=\\frac{W}{12}$$\n\nSeu centro está a $\\dfrac L6$ do cateto vertical, com braço $\\dfrac L3$.\n\n**Força elétrica** $F$, para cima, no cateto vertical, com braço $\\dfrac L2$:\n\n$$F\\cdot\\frac L2+\\frac{W}{12}\\cdot\\frac L3=W\\cdot\\frac L6\\ \\Rightarrow\\ F=\\frac{5}{18}W$$\n\n**Distância entre as cargas.** À distância $L$ a força vale $W$, e ela varia com o inverso do quadrado:\n\n$$\\frac{L^2}{d^2}=\\frac{5}{18}\\ \\Rightarrow\\ \\frac dL=\\sqrt{\\frac{18}{5}}=\\frac{3\\sqrt{10}}{5}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime12-d01",

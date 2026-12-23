@@ -19,7 +19,8 @@
    "$450$",
    "$600$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A energia interna retida deve aquecer o chumbo até $327\\ {}^\\circ\\mathrm{C}$ e fundi-lo por completo. Por unidade de massa:\n\n$$c\\,\\Delta T+L=125\\,(327-175)+26000=19000+26000=45000\\ \\mathrm{J/kg}$$\n\nEssa energia corresponde a 25% da energia cinética:\n\n$$0{,}25\\cdot\\frac{v^2}{2}=45000\\ \\Rightarrow\\ v^2=360000\\ \\Rightarrow\\ v=600\\ \\mathrm{m/s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime24-f17",
@@ -40,7 +41,8 @@
    "$3Kh$",
    "$2Kh$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O ângulo do vértice do cone é reto, então o raio da seção na altura $h$ (linha d'água) também vale $h$. O volume submerso inicial é $\\dfrac{\\pi h^3}{3}$.\n\nApós a inserção da partícula, a profundidade passa a $h+\\Delta h$. O empuxo adicional equilibra o peso da partícula:\n\n$$\\rho g\\,\\frac{\\pi}{3}\\left[(h+\\Delta h)^3-h^3\\right]=K\\rho\\pi h^3g$$\n\nCom $\\Delta h\\ll h$, $(h+\\Delta h)^3\\approx h^3+3h^2\\Delta h$:\n\n$$\\frac{\\pi}{3}\\cdot3h^2\\Delta h=K\\pi h^3\\ \\Rightarrow\\ \\Delta h=Kh$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime24-f18",
@@ -61,7 +63,8 @@
    "$\\dfrac{2(n-1)df}{c}$ deve ser um número inteiro ímpar",
    "$\\dfrac{2(n+1)df}{c}$ deve ser um número inteiro par"
   ],
-  "g": 2
+  "g": 2,
+  "res": "No trecho de espessura $d$, o número de comprimentos de onda contidos em cada raio é:\n\n- raio no vácuo: $\\dfrac{d}{\\lambda}=\\dfrac{df}{c}$;\n- raio na película: $\\dfrac{d}{\\lambda/n}=\\dfrac{ndf}{c}$.\n\nOs raios saem em fase se, e somente se, a diferença entre esses números for inteira:\n\n$$\\frac{ndf}{c}-\\frac{df}{c}=\\frac{(n-1)df}{c}\\in\\mathbb{Z}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime24-f19",
@@ -83,7 +86,8 @@
    "$5\\pi$",
    "$10\\pi$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Campo do fio no centro da espira:**\n\n$$B=\\frac{\\mu I}{2\\pi R}=\\frac{4\\pi\\cdot10^{-7}\\cdot50}{2\\pi\\cdot0{,}1}=10^{-4}\\ \\mathrm{T}$$\n\nO módulo de $\\vec B$ é constante, mas sua direção gira com a posição da espira (é tangente à trajetória). O eixo da espira permanece paralelo a $y$, então o fluxo varia harmonicamente:\n\n$$\\Phi=BA\\,\\mathrm{sen}(\\omega t)\\qquad\\omega=\\frac{2\\pi}{2}=\\pi\\ \\mathrm{rad/s}$$\n\n**Amplitude da força eletromotriz:**\n\n$$\\varepsilon_{max}=BA\\omega=10^{-4}\\cdot10^{-4}\\cdot\\pi=\\pi\\cdot10^{-8}\\ \\mathrm{V}$$\n\n**Resistência:**\n\n$$\\mathcal R=\\frac{\\varepsilon_{max}}{i}=\\frac{\\pi\\cdot10^{-8}}{10^{-3}}=\\pi\\cdot10^{-5}\\ \\Omega=10\\pi\\ \\mu\\Omega$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime24-f20",
@@ -104,7 +108,8 @@
    "$V/(3S)$",
    "$V/(6S)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "As temperaturas finais são $T_1=400\\ \\mathrm{K}$ e $T_2=200\\ \\mathrm{K}$, partindo de $300\\ \\mathrm{K}$. A transformação é isobárica:\n\n$$\\frac{V}{300}=\\frac{V_1}{400}\\ \\Rightarrow\\ V_1=\\frac43V\\qquad\\frac{V}{300}=\\frac{V_2}{200}\\ \\Rightarrow\\ V_2=\\frac23V$$\n\nA soma continua igual a $2V$, como exige o recipiente rígido. O êmbolo varre o volume\n\n$$Sx=\\frac43V-V=\\frac V3\\ \\Rightarrow\\ x=\\frac{V}{3S}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime24-f21",
@@ -125,7 +130,8 @@
    "$\\dfrac{\\sqrt{17}\\,\\gamma TL}{12}$",
    "$\\dfrac{\\gamma TL}{4}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Na dilatação, todas as dimensões do corpo crescem na mesma proporção, com coeficiente linear $\\alpha=\\dfrac\\gamma3$. Com A fixo, B se afasta de A ao longo da reta AB.\n\n**Distância AB:**\n\n$$AB=\\sqrt{L^2+\\left(\\frac L4\\right)^2}=\\frac{\\sqrt{17}}{4}L$$\n\n**Deslocamento de B:**\n\n$$\\Delta=AB\\cdot\\alpha T=\\frac{\\sqrt{17}}{4}L\\cdot\\frac{\\gamma T}{3}=\\frac{\\sqrt{17}\\,\\gamma TL}{12}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime24-f22",
@@ -146,7 +152,8 @@
    "$1250$",
    "$2500$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Força entre os cabos** (correntes paralelas, atração):\n\n$$F=\\frac{\\mu I^2\\ell}{2\\pi d}=\\frac{8\\pi\\cdot10^{-7}\\cdot10}{2\\pi\\cdot0{,}05}I^2=8\\cdot10^{-5}\\,I^2$$\n\n**Força máxima nos isoladores.** Cada cabo é preso por 2 isoladores, e cada um suporta\n\n$$625\\cdot10^4\\cdot10\\cdot10^{-6}=62{,}5\\ \\mathrm{N}$$\n\n**Condição limite:**\n\n$$8\\cdot10^{-5}\\,I^2=2\\cdot62{,}5=125\\ \\Rightarrow\\ I^2=1{,}5625\\cdot10^6\\ \\Rightarrow\\ I=1250\\ \\mathrm{A}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime24-f23",
@@ -169,7 +176,8 @@
    "$21$",
    "$23$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Forças na estrutura:**\n\n- força elétrica em C: a carga é negativa, então a força é contrária ao campo, para cima, com módulo $5\\cdot4{,}6=23\\ \\mathrm{N}$;\n- peso da partícula: $3\\ \\mathrm{N}$ para baixo, em C;\n- peso da barra BC: $25\\ \\mathrm{N}$ para baixo, a $2\\ \\mathrm{m}$ de B.\n\n**Momentos em relação a B.** A reação em A é horizontal, com braço de $3\\ \\mathrm{m}$:\n\n$$R_A\\cdot3=(23-3)\\cdot4-25\\cdot2=30\\ \\Rightarrow\\ R_A=10\\ \\mathrm{N}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime24-f24",
@@ -192,7 +200,8 @@
    "$72$",
    "$96$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O circuito é simétrico em relação ao eixo vertical da fonte. Os extremos do resistor de $10\\ \\Omega$ estão no mesmo potencial, e ele não é percorrido por corrente.\n\n**Cada metade do circuito:**\n\n- parte de cima: $1+3=4\\ \\Omega$ em paralelo com $12\\ \\Omega$, o que dá $3\\ \\Omega$;\n- parte de baixo: $2+4=6\\ \\Omega$ em paralelo com $30\\ \\Omega$, o que dá $5\\ \\Omega$.\n\nCada metade vale $8\\ \\Omega$, e as duas estão em paralelo com a fonte: $R_{eq}=4\\ \\Omega$.\n\n$$P=\\frac{V^2}{R_{eq}}=\\frac{144}{4}=36\\ \\mathrm{W}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime24-f25",
@@ -213,7 +222,8 @@
    "$2{,}41\\sqrt{GM/r}$",
    "$2{,}82\\sqrt{GM/r}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Órbita circular:**\n\n$$\\frac{mv^2}{r}=\\frac{GMm}{r^2}\\ \\Rightarrow\\ v_o=\\sqrt{\\frac{GM}{r}}$$\n\n**Escape a partir da mesma distância:**\n\n$$\\frac{mv_e^2}{2}-\\frac{GMm}{r}=0\\ \\Rightarrow\\ v_e=\\sqrt2\\sqrt{\\frac{GM}{r}}$$\n\n**Diferença:**\n\n$$v_e-v_o=(\\sqrt2-1)\\sqrt{\\frac{GM}{r}}\\approx0{,}41\\sqrt{\\frac{GM}{r}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime24-f26",
@@ -235,7 +245,8 @@
    "$480$",
    "$600$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Imagem \"a\".** A imagem \"b\" está $6\\ \\mathrm{m}$ atrás do espelho, então \"a\" está $6\\ \\mathrm{m}$ à frente dele, ou seja, a $18-6=12\\ \\mathrm{m}$ da lente.\n\n**Posição do objeto:**\n\n$$\\frac14=\\frac1p+\\frac1{12}\\ \\Rightarrow\\ p=6\\ \\mathrm{m}$$\n\n**Imagem \"c\".** A imagem \"b\" funciona como objeto a $18+6=24\\ \\mathrm{m}$ da lente:\n\n$$\\frac14=\\frac1{24}+\\frac1{p'}\\ \\Rightarrow\\ p'=\\frac{24}{5}=4{,}8\\ \\mathrm{m}$$\n\n**Distância pedida:** $d=6-4{,}8=1{,}2\\ \\mathrm{m}=120\\ \\mathrm{cm}$. **Alternativa B.**"
  },
  {
   "id": "ime24-f27",
@@ -258,7 +269,8 @@
    "$6\\sqrt{3}$",
    "$4\\sqrt{3}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Posição do submarino.** No ar, o raio percorre $12\\ \\mathrm{m}$ na horizontal e $9\\ \\mathrm{m}$ na vertical (hipotenusa $15\\ \\mathrm{m}$), então $\\mathrm{sen}\\,i=0{,}8$. Pela lei de Snell:\n\n$$1\\cdot0{,}8=\\frac43\\,\\mathrm{sen}\\,r\\ \\Rightarrow\\ \\mathrm{sen}\\,r=0{,}6\\ \\Rightarrow\\ \\mathrm{tg}\\,r=\\frac34$$\n\nNa água, o deslocamento horizontal é $4\\cdot\\dfrac34=3\\ \\mathrm{m}$. O submarino está a $12+3=15\\ \\mathrm{m}$ da vertical da carga.\n\n**Tempo de queda da carga** (peso $18\\ \\mathrm{N}$, empuxo $10\\ \\mathrm{N}$):\n\n$$a=\\frac{18-10}{1{,}8}=\\frac{40}{9}\\ \\mathrm{m/s^2}\\qquad4=\\frac12\\cdot\\frac{40}{9}t^2\\ \\Rightarrow\\ t=\\frac{3}{\\sqrt5}\\ \\mathrm{s}$$\n\n**Velocidade do submarino:**\n\n$$v=\\frac{15}{3/\\sqrt5}=5\\sqrt5\\ \\mathrm{m/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime24-f28",
@@ -279,7 +291,8 @@
    "$5$",
    "$2\\sqrt{5}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Os pontos A e B têm a mesma ordenada, então o espelho é sempre horizontal, na posição $y_E=-5-2t$.\n\nA imagem é simétrica de S em relação ao espelho:\n\n$$x'=\\mathrm{sen}\\,t\\qquad y'=2y_E-y_S=-10-4t-\\cos t$$\n\n**Velocidade da imagem:**\n\n$$v'_x=\\cos t\\qquad v'_y=-4+\\mathrm{sen}\\,t$$\n\n$$v'^2=\\cos^2t+16-8\\,\\mathrm{sen}\\,t+\\mathrm{sen}^2t=17-8\\,\\mathrm{sen}\\,t$$\n\nO máximo ocorre quando $\\mathrm{sen}\\,t=-1$:\n\n$$v'_{max}=\\sqrt{25}=5\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime24-f29",
@@ -302,7 +315,8 @@
    "$\\dfrac{3kqQ}{2am}$",
    "$\\dfrac{kqQ}{am}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Região externa** ($r>2a$). A casca tem carga total nula, então o campo é o de uma carga $-Q$ no centro. De $r=3a$ até $r=2a$, a força elétrica realiza o trabalho\n\n$$W=kqQ\\left(\\frac{1}{2a}-\\frac{1}{3a}\\right)=\\frac{kqQ}{6a}$$\n\n**Região do condutor** ($a<r<2a$). O campo é nulo no metal em equilíbrio, e as cargas nas paredes do túnel são desprezadas. A partícula atravessa o túnel com velocidade constante.\n\n**Energia cinética em $x=-a$:**\n\n$$\\frac{mv^2}{2}=\\frac{kqQ}{6a}\\ \\Rightarrow\\ v^2=\\frac{kqQ}{3am}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime24-f30",
@@ -323,7 +337,8 @@
    "$5{,}0\\ \\mathrm{s}$ e $7{,}2\\times10^{8}\\ \\mathrm{m}$",
    "$5{,}0\\ \\mathrm{s}$ e $9{,}0\\times10^{8}\\ \\mathrm{m}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O intervalo de $4\\ \\mathrm{s}$ é medido por um único relógio, a bordo da CEOS: é o tempo próprio entre a passagem por Al-Quds e a emissão da luz.\n\n$$\\gamma=\\frac{1}{\\sqrt{1-0{,}6^2}}=\\frac{1}{0{,}8}=1{,}25$$\n\n**No referencial de Al-Quds:**\n\n$$t_{QUDS}=\\gamma\\cdot4=5{,}0\\ \\mathrm{s}$$\n\n$$d=0{,}6\\cdot3\\cdot10^8\\cdot5{,}0=9{,}0\\cdot10^8\\ \\mathrm{m}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime24-d01",

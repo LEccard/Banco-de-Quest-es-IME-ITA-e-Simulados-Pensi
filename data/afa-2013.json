@@ -17,7 +17,8 @@
    "$8u$",
    "$6u$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Como $6^2+8^2=10^2$, os vetores $\\vec A$ e $\\vec B$ são perpendiculares.\n\nDe $\\vec A+\\vec C=\\vec0$, vem $\\vec C=-\\vec A$. Então:\n\n$$\\vec F=\\vec S+\\vec R=(\\vec A+\\vec B)+(\\vec B-\\vec A)=2\\vec B$$\n\n$$|\\vec F|=2\\cdot8u=16u$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa13-f42",
@@ -42,7 +43,8 @@
    "$2(n-1)$, $3\\pi$",
    "$5(n+1)$, $5\\pi$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Instante em que o fio se solta.** As polias C e D giram juntas, com $\\omega_C=2\\pi\\ \\mathrm{rad/s}$. Pela correia:\n\n$$\\omega_BR_B=\\omega_CR_C\\ \\Rightarrow\\ \\omega_A=\\omega_B=\\frac{10}{2}\\cdot2\\pi=10\\pi\\ \\mathrm{rad/s}$$\n\n**Aceleração do fio**, com $v=\\omega_AR_A=10\\pi\\ \\mathrm{m/s}$:\n\n$$v^2=2aL\\ \\Rightarrow\\ a=\\frac{100\\pi^2}{20\\pi}=5\\pi\\ \\mathrm{m/s^2}$$\n\n**Voltas da polia A:**\n\n- com o fio: $\\dfrac{10\\pi}{2\\pi\\cdot1}=5$ voltas;\n- depois, enquanto C dá $n$ voltas: $5n$ voltas.\n\nO total é $5(n+1)$. **Alternativa D.**"
  },
  {
   "id": "afa13-f43",
@@ -63,7 +65,8 @@
    "$6{,}0$",
    "$8{,}0$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Partícula b.** O vértice da parábola está em $t=4\\ \\mathrm{s}$, em que a velocidade é nula:\n\n$$0=8+a\\cdot4\\ \\Rightarrow\\ a=-2\\ \\mathrm{m/s^2}$$\n\n**Tangência em $t=3\\ \\mathrm{s}$.** As velocidades são iguais:\n\n$$v_a=8-2\\cdot3=2\\ \\mathrm{m/s}$$\n\n**Espaço percorrido por a**, em movimento uniforme:\n\n$$\\Delta S=2\\cdot4=8{,}0\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa13-f44",
@@ -84,7 +87,8 @@
    "$\\left(\\dfrac52\\dfrac{mgH}{k}\\right)^{1/2}$",
    "$\\left(3\\dfrac{H^2k}{mg}\\right)^{1/2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Trajetória após B.** O plano avança $h$ na horizontal, e o alcance de B até C é $2h$. Com lançamento a $45^\\circ$ e C à distância $h$ abaixo de B:\n\n$$-h=2h-\\frac{g(2h)^2}{v_B^2}\\ \\Rightarrow\\ v_B^2=\\frac{4gh}{3}$$\n\n**Altura máxima:**\n\n$$H=h+\\frac{v_B^2\\,\\mathrm{sen}^2\\,45^\\circ}{2g}=h+\\frac h3=\\frac{4h}{3}$$\n\n**Energia:**\n\n$$\\frac{kx^2}{2}=mgh+\\frac{mv_B^2}{2}=\\frac53mgh=\\frac54mgH$$\n\n$$x=\\left(\\frac52\\cdot\\frac{mgH}{k}\\right)^{1/2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa13-f45",
@@ -108,7 +112,8 @@
    "$\\dfrac32$",
    "$2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Figura 1:** $N_1=\\mu_1Vg$.\n\n**Figura 2.** A esfera flutua com metade do volume submerso:\n\n$$\\mu_1Vg=\\mu\\frac V2g\\ \\Rightarrow\\ \\mu=2\\mu_1$$\n\n**Figura 3.** A esfera é empurrada contra a superfície superior:\n\n$$N_2=\\mu Vg-\\mu_1Vg=\\mu_1Vg$$\n\nA razão é $\\dfrac{N_2}{N_1}=1$. **Alternativa B.**"
  },
  {
   "id": "afa13-f46",
@@ -128,7 +133,8 @@
    "$\\sqrt3\\,g\\ell$",
    "$\\sqrt[4]{2}\\sqrt{g\\ell}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Geometria.** O centro C está a $\\dfrac\\ell2$ abaixo da articulação. O fio forma $30^\\circ$ com a horizontal, e o raio é\n\n$$r=\\ell\\cos30^\\circ=\\frac{\\sqrt3}{2}\\ell$$\n\n**Forças.** Na iminência de perder o contato, a normal é nula:\n\n$$T\\,\\mathrm{sen}\\,30^\\circ=mg\\qquad T\\cos30^\\circ=\\frac{mv^2}{r}$$\n\n$$v^2=\\frac{gr}{\\mathrm{tg}\\,30^\\circ}=g\\cdot\\frac{\\sqrt3}{2}\\ell\\cdot\\sqrt3=\\frac32g\\ell$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa13-f47",
@@ -148,7 +154,8 @@
    "1,00.",
    "2,00."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A inclinação de cada reta é $L_0\\alpha$, e as retas são paralelas:\n\n$$\\ell\\,\\alpha_A=2\\ell\\,\\alpha_B\\ \\Rightarrow\\ \\frac{\\alpha_A}{\\alpha_B}=2{,}00$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa13-f48",
@@ -170,7 +177,8 @@
    "21"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** os calores específicos dados são incompatíveis com um gás ideal, pois $c_p-c_v=\\dfrac52R-\\dfrac23R\\ne R$. O valor coerente seria $c_v=\\dfrac32R$.\n\n**Temperaturas**, por $pV=nRT$: $T_A=500\\ \\mathrm{K}$, $T_B=1000\\ \\mathrm{K}$ e $T_C=2000\\ \\mathrm{K}$.\n\n**Trabalho no ciclo:**\n\n$$\\tau=1{,}0\\cdot10^5\\cdot0{,}2=2\\cdot10^4\\ \\mathrm{J}$$\n\n**Calor recebido em AB e BC**, com $c_v=\\dfrac32R$:\n\n$$Q=5\\cdot12\\cdot500+5\\cdot20\\cdot1000=1{,}3\\cdot10^5\\ \\mathrm{J}\\ \\Rightarrow\\ \\eta\\approx15\\%$$\n\nCom o valor impresso, $c_v=\\dfrac23R$, o rendimento seria próximo de $18\\%$. A resposta depende de qual dado se considera."
  },
  {
   "id": "afa13-f49",
@@ -190,7 +198,8 @@
    "a altura da coluna líquida será igual nos dois termômetros, porém com valores numéricos sempre diferentes.",
    "a altura da coluna líquida será diferente nos dois termômetros."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Tamanho do grau.** Entre a fusão e a ebulição da água há $100$ divisões na escala Celsius e $180$ na Fahrenheit. Uma variação de $1\\ {}^\\circ\\mathrm{C}$ equivale a uma de $1{,}8\\ {}^\\circ\\mathrm{F}$, e a unidade Celsius é $1{,}8$ vez a unidade Fahrenheit.\n\n**Demais opções.** Os termômetros são idênticos, e a altura da coluna é igual nos dois (D falsa). Os valores numéricos coincidem em $-40$ (A e C falsas). **Alternativa B.**"
  },
  {
   "id": "afa13-f50",
@@ -211,7 +220,8 @@
    "$1{,}2\\,n_1$",
    "$1{,}1\\,n_1$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Primeira situação.** O raio não sofre desvio, e $n_1=n_2$.\n\n**Segunda situação.** O raio incide na interface a $45^\\circ$ e chega integralmente a D, o que indica reflexão total:\n\n$$\\mathrm{sen}\\,45^\\circ>\\frac{n_2}{n_3}\\ \\Rightarrow\\ n_3>\\sqrt2\\,n_1\\approx1{,}41\\,n_1$$\n\nDas opções, só $1{,}5\\,n_1$ atende. **Alternativa A.**"
  },
  {
   "id": "afa13-f51",
@@ -231,7 +241,8 @@
    "III",
    "III e IV"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Pontos separados por $\\lambda$ estão em fase, e pontos separados por $\\dfrac\\lambda2$ estão em oposição de fase.\n\n- $\\alpha$ e $\\beta$: distância $\\lambda$, em fase.\n- $\\beta$ e $\\gamma$: distância $\\dfrac\\lambda2$, em oposição.\n- $\\alpha$ e $\\gamma$: distância $\\dfrac{3\\lambda}{2}$, em oposição.\n\nSó a afirmativa III é verdadeira. A IV é falsa porque $\\gamma$ também está em oposição a $\\alpha$. **Alternativa C.**"
  },
  {
   "id": "afa13-f52",
@@ -252,7 +263,8 @@
    "$\\left(\\dfrac{f}{f-x}\\right)^2$",
    "$\\left(\\dfrac{f}{f-x}\\right)^{1/2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Frequência fundamental:**\n\n$$f=\\frac{1}{2L}\\sqrt{\\frac T\\mu}\\ \\Rightarrow\\ T\\propto f^2$$\n\n**Corda A.** A tensão aumenta até a frequência igualar a da corda B, que é $f$. Antes, a frequência era menor, $f-x$, pois havia $x$ batimentos por segundo.\n\n$$\\frac{T_{maior}}{T_{menor}}=\\left(\\frac{f}{f-x}\\right)^2$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa13-f53",
@@ -272,7 +284,8 @@
    "$\\dfrac12$",
    "$\\dfrac{1}{\\operatorname{sen}\\theta}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O período do sistema massa-mola é\n\n$$T=2\\pi\\sqrt{\\frac mk}$$\n\nA componente do peso ao longo do movimento é constante e só desloca a posição de equilíbrio. O período não depende da inclinação, e $\\dfrac{T'}{T}=1$. **Alternativa A.**"
  },
  {
   "id": "afa13-f54",
@@ -293,7 +306,8 @@
    "$+\\dfrac{\\sqrt2}{2}mv^2$",
    "$-\\dfrac{\\sqrt2}{2}mv^2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Resultante centrípeta:**\n\n$$\\frac{kQq}{r^2}=\\frac{mv^2}{r}\\ \\Rightarrow\\ \\frac{kQq}{r}=mv^2$$\n\n**Energia total:**\n\n$$E=\\frac{mv^2}{2}-\\frac{kQq}{r}=\\frac{mv^2}{2}-mv^2=-\\frac12mv^2$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa13-f55",
@@ -314,7 +328,8 @@
    "$150\\ \\Omega$.",
    "$600\\ \\Omega$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Chaves abertas.** Os três resistores estão em série:\n\n$$i=\\frac{1{,}5}{100+50+300}=\\frac{1}{300}\\ \\mathrm{A}$$\n\n**Chaves fechadas.** $C_2$ põe o resistor de $50\\ \\Omega$ em curto, e $C_1$ liga $R$ em paralelo com o de $100\\ \\Omega$. A tensão no resistor de $100\\ \\Omega$ continua\n\n$$U=100\\cdot\\frac{1}{300}=\\frac13\\ \\mathrm{V}$$\n\nA corrente total, no resistor de $300\\ \\Omega$, é\n\n$$I=\\frac{1{,}5-1/3}{300}=\\frac{7}{1800}\\ \\mathrm{A}$$\n\nA corrente em $R$ é $\\dfrac{7}{1800}-\\dfrac{6}{1800}=\\dfrac{1}{1800}\\ \\mathrm{A}$, e\n\n$$R=\\frac{1/3}{1/1800}=600\\ \\Omega$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa13-f56",
@@ -335,7 +350,8 @@
    "diminui e aumenta.",
    "fica constante e aumenta."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Com a chave desligada, as cargas dos capacitores não mudam.\n\n**$C_1$:** a carga e a capacitância são as mesmas, e a ddp fica constante.\n\n**$C_2$:** a armadura inclinada se aproxima de B, e a capacitância aumenta. Com $U=\\dfrac QC$ e carga constante, a ddp diminui. **Alternativa B.**"
  },
  {
   "id": "afa13-f57",
@@ -358,7 +374,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Cada raio do disco funciona como uma barra que gira em um campo uniforme, com fem entre o eixo e a borda\n\n$$\\varepsilon=\\frac{B\\omega R^2}{2}$$\n\nCom $B$, $\\omega$ e $R$ constantes, a fem é constante. A potência na lâmpada, $\\dfrac{\\varepsilon^2}{R_L}$, também não varia com o tempo. É o gráfico (C). **Alternativa C.**"
  },
  {
   "id": "afa13-f58",
@@ -378,7 +395,8 @@
    "ultravioleta",
    "infravermelho"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia do fóton:**\n\n$$\\Delta E=13{,}6\\left(1-\\frac14\\right)=10{,}2\\ \\mathrm{eV}$$\n\n**Comprimento de onda:**\n\n$$\\lambda=\\frac{hc}{\\Delta E}\\approx\\frac{1240}{10{,}2}\\approx122\\ \\mathrm{nm}\\approx1{,}2\\cdot10^{-7}\\ \\mathrm{m}$$\n\nNo diagrama, esse valor está na faixa do ultravioleta. **Alternativa C.**"
  },
  {
   "id": "afa13-f59",
@@ -401,7 +419,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A força magnética é sempre perpendicular à velocidade e não realiza trabalho. A energia cinética não muda, e o módulo da velocidade permanece igual a $v_0$ em qualquer posição, mesmo com o campo variando. É o gráfico (D). **Alternativa D.**"
  },
  {
   "id": "afa13-f60",
@@ -421,6 +440,7 @@
    "$0{,}25$",
    "$0{,}35$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Comprimento de onda mínimo.** Ele ocorre quando toda a energia do elétron é convertida em um único fóton:\n\n$$\\lambda_{min}=\\frac{hc}{eU}=\\frac{4{,}1\\cdot10^{-15}\\cdot3{,}0\\cdot10^8}{4{,}0\\cdot10^4}\\approx3{,}1\\cdot10^{-11}\\ \\mathrm{m}=0{,}31\\ \\text{Å}$$\n\nOs raios X emitidos têm $\\lambda\\ge0{,}31\\ \\text{Å}$. Das opções, só $0{,}35$ é possível. **Alternativa D.**"
  }
 ]

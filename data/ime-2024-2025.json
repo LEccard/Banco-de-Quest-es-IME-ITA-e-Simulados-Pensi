@@ -20,7 +20,8 @@
    "$4/11\\ g$, de cima para baixo (desenrolando o fio)",
    "$4/11\\ g$, de baixo para cima (enrolando o fio)"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Vínculos.** Seja $v$ a velocidade da partícula de massa $2m$ (disco E, raio $r$).\n\n- $\\omega_D=\\omega_E=\\dfrac vr$; a borda de D tem velocidade $3v$.\n- C (raio $r$) está engrenado a D: $\\omega_C=\\omega_B=\\dfrac{3v}{r}$; a borda de B (raio $2r$) tem velocidade $6v$.\n- A está engrenado a B: a borda de A e a partícula de massa $m$ têm velocidade $6v$.\n\n**Sentidos.** Se $2m$ desce, D gira no sentido horário, C e B no anti-horário e A no horário. O fio de A, à esquerda, sobe. Uma partícula desce enquanto a outra sobe.\n\n**Energia.** Suponha que $2m$ suba $h$; então $m$ desce $6h$:\n\n$$mg\\cdot6h-2mg\\cdot h=\\frac{2mv^2}{2}+\\frac{m(6v)^2}{2}=19mv^2$$\n\nCom $v^2=2ah$:\n\n$$4gh=38ah\\quad\\Rightarrow\\quad a=\\frac{2}{19}\\,g$$\n\nO valor é positivo, logo a partícula de massa $2m$ de fato sobe e o fio se enrola. **Alternativa A.**"
  },
  {
   "id": "ime25-f17",
@@ -41,7 +42,8 @@
    "$\\dfrac{1}{4}\\,\\dfrac{kq^2}{L^2}\\,(4+\\sqrt{2})$",
    "$\\dfrac{1}{4}\\,\\dfrac{kq^2}{L^2}\\,(2+\\sqrt{2})$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O enunciado não fornece o peso da partícula pendurada, então o desprezamos: a tração equilibra a resultante das forças elétricas.\n\nSeja $F=\\dfrac{kq^2}{L^2}$. As forças sobre a carga $+q$ pendurada (vértice inferior direito) são:\n\n- da carga $+q$ acima: $F$ para baixo;\n- da carga $-q$ à esquerda: $F$ para a esquerda;\n- da carga $+q$ na diagonal (distância $L\\sqrt2$): $\\dfrac F2$, para a direita e para baixo a $45^\\circ$.\n\n**Componentes:**\n\n$$F_x=F\\left(-1+\\frac{\\sqrt2}{4}\\right)\\qquad F_y=-F\\left(1+\\frac{\\sqrt2}{4}\\right)$$\n\n**Módulo da resultante:**\n\n$$T=F\\sqrt{\\left(1-\\frac{\\sqrt2}{4}\\right)^2+\\left(1+\\frac{\\sqrt2}{4}\\right)^2}=F\\sqrt{2+\\frac14}=\\frac32\\cdot\\frac{kq^2}{L^2}$$\n\nA resultante aponta para baixo e para a esquerda, o que é compatível com o fio inclinado para cima e para a direita. **Alternativa C.**"
  },
  {
   "id": "ime25-f18",
@@ -64,7 +66,8 @@
    "$21$",
    "$10$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Situação 1.** A coluna de gás mede $50-5=45\\ \\mathrm{cm}$ e o desnível do mercúrio é $7-5=2\\ \\mathrm{cm}$:\n\n$$P_1=70+2=72\\ \\mathrm{cmHg}$$\n\n**Situação 2.** A coluna de gás mede $50-10=40\\ \\mathrm{cm}$. Com temperatura constante:\n\n$$72\\cdot45=P_2\\cdot40\\ \\Rightarrow\\ P_2=81\\ \\mathrm{cmHg}$$\n\nO desnível do mercúrio é, portanto, $81-70=11\\ \\mathrm{cm}$:\n\n$$x-10=11\\ \\Rightarrow\\ x=21\\ \\mathrm{cm}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime25-f19",
@@ -85,7 +88,8 @@
    "$86{,}4$",
    "$36{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Como a tensão é constante, a energia é o produto da tensão pela carga total. A carga é a área sob o gráfico $I\\times t$:\n\n$$Q=2\\cdot3+\\frac{2\\cdot2}{2}=8\\ \\mathrm{A\\cdot h}=28800\\ \\mathrm{C}$$\n\n$$E=VQ=6\\cdot28800=172800\\ \\mathrm{J}=172{,}8\\ \\mathrm{kJ}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime25-f20",
@@ -106,7 +110,8 @@
    "$14$",
    "$16$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Massa das chapas** ($L=0{,}2\\ \\mathrm{m}$): duas retangulares e duas triangulares.\n\n$$A=2\\cdot6L^2+2\\cdot\\frac{L^2\\sqrt3}{4}=L^2\\left(12+\\frac{\\sqrt3}{2}\\right)\\approx0{,}04\\cdot12{,}85=0{,}514\\ \\mathrm{m^2}$$\n\n$$m_1=8\\cdot0{,}514\\approx4{,}11\\ \\mathrm{kg}$$\n\n**Massa da carga:** $m_2=240\\cdot(0{,}1)^3=0{,}24\\ \\mathrm{kg}$.\n\n**Volume submerso.** A seção submersa é um triângulo equilátero de altura $h$, com lado $\\dfrac{2h}{\\sqrt3}$ e área $\\dfrac{h^2}{\\sqrt3}$. O comprimento é $6L=1{,}2\\ \\mathrm{m}$:\n\n$$V=\\frac{1{,}2\\,h^2}{\\sqrt3}=\\frac{6}{5\\sqrt3}h^2\\approx0{,}68\\,h^2$$\n\n**Equilíbrio:**\n\n$$1000\\cdot0{,}68\\,h^2=4{,}35\\ \\Rightarrow\\ h^2\\approx0{,}0064\\ \\Rightarrow\\ h\\approx0{,}08\\ \\mathrm{m}=8\\ \\mathrm{cm}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime25-f21",
@@ -128,7 +133,8 @@
    "$f_1 \\geq f_2 \\geq f_3 \\geq f_4 \\geq f_5 \\geq f_f$",
    "$f_1 = f_5 \\leq f_3 = f_f \\leq f_2 = f_4$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A frequência percebida depende da componente da velocidade da fonte na direção do observador.\n\n- **Pontos 1 e 2:** a fonte se aproxima de \"o\", então $f>f_f$. No ponto 1 a componente de aproximação é maior que no ponto 2, logo $f_1\\ge f_2$.\n- **Ponto 3:** a velocidade é horizontal e o observador está na mesma vertical. A componente na direção dele é nula, logo $f_3=f_f$.\n- **Pontos 4 e 5:** a fonte se afasta, então $f<f_f$. O afastamento é mais rápido no ponto 5, logo $f_4\\ge f_5$.\n\n$$f_1\\ge f_2\\ge f_3=f_f\\ge f_4\\ge f_5$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime25-f22",
@@ -152,7 +158,8 @@
    "$\\dfrac{mA\\sqrt{\\dfrac{k}{M}}}{eB}$",
    "$\\dfrac{2mA\\sqrt{2\\dfrac{k}{M}}}{eB}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Velocidade do canhão.** As duas molas em paralelo equivalem a uma de constante $2k$. A velocidade máxima da oscilação é\n\n$$v_{y,\\,max}=\\omega A=A\\sqrt{\\frac{2k}{M}}$$\n\n**Movimento do elétron.** A componente $v_x=-v$ é paralela a $\\vec B$ e não sofre força. A componente $v_y$ é perpendicular a $\\vec B$ e produz, no plano $yz$, uma circunferência de raio\n\n$$r=\\frac{mv_y}{eB}$$\n\nO elétron sai de $z=0$ com velocidade na direção $y$, tangente a essa circunferência. O ponto mais distante na direção $z$ fica a um diâmetro da saída:\n\n$$z_{max}=2r_{max}=\\frac{2mA\\sqrt{2\\dfrac kM}}{eB}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime25-f23",
@@ -174,7 +181,8 @@
    "$\\dfrac{1}{2}\\,mg\\cos\\alpha\\sqrt{\\cos^2\\alpha+\\dfrac{1}{4}\\operatorname{sen}^2\\alpha}$",
    "$\\dfrac{1}{2}\\,mg\\cos\\alpha$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O objeto desliza sem atrito, então exerce sobre a rampa apenas a força normal $N=mg\\cos\\alpha$, perpendicular a ela. A rampa tem massa desprezível.\n\n**Momentos em relação a A.** No meio da rampa, o braço de $N$ é $\\dfrac{L}{2\\cos\\alpha}$:\n\n$$R_BL=mg\\cos\\alpha\\cdot\\frac{L}{2\\cos\\alpha}\\ \\Rightarrow\\ R_B=\\frac{mg}{2}$$\n\n**Componentes da reação em A:**\n\n$$A_x=N\\,\\mathrm{sen}\\,\\alpha=mg\\,\\mathrm{sen}\\,\\alpha\\cos\\alpha$$\n\n$$A_y=N\\cos\\alpha-R_B=mg\\left(\\cos^2\\alpha-\\frac12\\right)$$\n\n**Módulo:**\n\n$$R_A^2=(mg)^2\\left[\\cos^2\\alpha\\,\\mathrm{sen}^2\\alpha+\\cos^4\\alpha-\\cos^2\\alpha+\\frac14\\right]=\\frac{(mg)^2}{4}$$\n\npois $\\cos^2\\alpha\\,(\\mathrm{sen}^2\\alpha+\\cos^2\\alpha)=\\cos^2\\alpha$. Logo $R_A=\\dfrac12mg$. **Alternativa B.**"
  },
  {
   "id": "ime25-f24",
@@ -195,7 +203,8 @@
    "$\\dfrac{\\lambda}{2(3+2\\sqrt{2})}$",
    "$\\dfrac{\\lambda}{2(3-2\\sqrt{2})}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Caminho óptico no bloco:**\n\n$$\\int_0^Ln\\,dx=\\sqrt{2L}\\int_0^L\\frac{dx}{\\sqrt{L+x}}=\\sqrt{2L}\\cdot2\\left(\\sqrt{2L}-\\sqrt L\\right)=4L-2\\sqrt2\\,L$$\n\nO outro feixe percorre $L$ no vácuo. A diferença de caminho óptico é\n\n$$\\Delta=4L-2\\sqrt2\\,L-L=L\\,(3-2\\sqrt2)$$\n\nA primeira interferência destrutiva ocorre com $\\Delta=\\dfrac\\lambda2$:\n\n$$L=\\frac{\\lambda}{2(3-2\\sqrt2)}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime25-f25",
@@ -216,7 +225,8 @@
    "$0{,}75\\ \\mathrm{c}$",
    "$0{,}80\\ \\mathrm{c}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Somamos as velocidades pela composição relativística, que também pode ser lida no gráfico.\n\n**Foguete Y em relação ao referencial inercial:**\n\n$$v_Y=\\frac{0{,}5+0{,}3}{1+0{,}5\\cdot0{,}3}\\,c=\\frac{0{,}8}{1{,}15}\\,c\\approx0{,}70\\,c$$\n\nNo gráfico: curva de $0{,}5\\,c$, ordenada $0{,}3\\,c$, abscissa próxima de $0{,}7\\,c$.\n\n**Projétil Z:**\n\n$$v_Z=\\frac{0{,}70+0{,}1}{1+0{,}70\\cdot0{,}1}\\,c\\approx0{,}75\\,c$$\n\nNo gráfico: curva de $0{,}7\\,c$, ordenada $0{,}1\\,c$, abscissa próxima de $0{,}75\\,c$. **Alternativa D.**"
  },
  {
   "id": "ime25-f26",
@@ -238,7 +248,8 @@
    "$2CGmM/B^2$",
    "$AGmM/C^2$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "As equações descrevem uma elipse de semieixos $A$ e $B$ centrada na origem. Como $C=\\sqrt{A^2-B^2}$ é a semidistância focal, o planeta está em um dos focos.\n\nAs distâncias extremas do satélite ao planeta são\n\n$$r_{min}=A-C\\qquad r_{max}=A+C$$\n\nA energia potencial $U=-\\dfrac{GMm}{r}$ é maior no ponto mais distante:\n\n$$\\Delta U=GMm\\left(\\frac{1}{A-C}-\\frac{1}{A+C}\\right)=GMm\\,\\frac{2C}{A^2-C^2}=\\frac{2CGmM}{B^2}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime25-f27",
@@ -260,7 +271,8 @@
    "$\\dfrac{u\\operatorname{sen}\\beta}{\\operatorname{sen}(\\beta+\\alpha)+h\\operatorname{sen}\\alpha/L}$",
    "$\\dfrac{u}{\\cos\\alpha+h\\operatorname{sen}\\alpha\\cos\\beta/L}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Colocamos a origem em P, com $x$ para a direita. O lado inclinado do trapézio faz ângulo $\\beta$ com a horizontal, e seu vértice superior, na altura $L$, está inicialmente em $x=-h+L\\cot\\beta$.\n\nNo caso limite, o objeto alcança a altura $L$ junto com o vértice superior. A partir daí ele passa por cima do trapézio.\n\n**Instante em que o objeto atinge a altura $L$:**\n\n$$t=\\frac{L}{v\\,\\mathrm{sen}\\,\\alpha}$$\n\n**Igualando as posições horizontais:**\n\n$$v\\cos\\alpha\\cdot t=-h+L\\cot\\beta+ut$$\n\n$$L\\cot\\alpha-L\\cot\\beta+h=\\frac{uL}{v\\,\\mathrm{sen}\\,\\alpha}$$\n\nIsolando $v$ e usando $\\cot\\alpha-\\cot\\beta=\\dfrac{\\mathrm{sen}(\\beta-\\alpha)}{\\mathrm{sen}\\,\\alpha\\,\\mathrm{sen}\\,\\beta}$:\n\n$$v=\\frac{u}{\\dfrac{\\mathrm{sen}(\\beta-\\alpha)}{\\mathrm{sen}\\,\\beta}+\\dfrac{h\\,\\mathrm{sen}\\,\\alpha}{L}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime25-f28",
@@ -282,7 +294,8 @@
    "$-f\\Delta n/(n^2-1)$",
    "$f\\Delta n/(n^2-1)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O objeto está muito distante, então a imagem se forma no foco: $i=f$. Com $f=\\dfrac{K}{n-1}$:\n\n$$f+\\Delta f=\\frac{K}{n-1+\\Delta n}=\\frac{K}{n-1}\\left(1+\\frac{\\Delta n}{n-1}\\right)^{-1}\\approx f\\left(1-\\frac{\\Delta n}{n-1}\\right)$$\n\n$$\\Delta i=\\Delta f\\approx-\\frac{f\\,\\Delta n}{n-1}$$\n\nO sinal negativo indica que, se o índice aumenta, a lente fica mais convergente e a imagem se aproxima dela. **Alternativa C.**"
  },
  {
   "id": "ime25-f29",
@@ -304,7 +317,8 @@
    "$18$",
    "$20$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O calor atravessa a parede e o isolante em série. A resistência térmica por unidade de área é\n\n$$\\frac{e_1}{k_1}+\\frac{e_2}{k_2}=\\frac{0{,}15}{3}+\\frac{0{,}004}{0{,}02}=0{,}05+0{,}20=0{,}25\\ \\mathrm{m^2\\cdot{}^\\circ C/W}$$\n\n**Fluxo de calor**, com área $2\\cdot0{,}84=1{,}68\\ \\mathrm{m^2}$:\n\n$$\\Phi=\\frac{1{,}68\\,(295-45)}{0{,}25}=1680\\ \\mathrm{W}$$\n\n**Energia em uma hora:** $Q=1680\\cdot3600=6{,}048\\cdot10^6\\ \\mathrm{J}$.\n\n**Massa de gelo:**\n\n$$m=\\frac{6{,}048\\cdot10^6}{336\\cdot10^3}=18\\ \\mathrm{kg}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime25-f30",
@@ -326,7 +340,8 @@
    "$3$",
    "$0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A distribuição de carga é volumétrica, sem carga puntiforme no centro nem camada superficial em $r=R$. Isso impõe duas condições ao campo.\n\n**Continuidade em $r=R$.** O campo externo é nulo:\n\n$$A\\cos\\frac{3\\pi}{2}+\\frac{(2-R)^2}{R}-1=0\\ \\Rightarrow\\ (2-R)^2=R\\ \\Rightarrow\\ R^2-5R+4=0$$\n\nAs raízes são $R=1$ e $R=4$. Como $R<3\\ \\mathrm{m}$, temos $R=1\\ \\mathrm{m}$.\n\n**Campo nulo no centro**, por simetria e pela lei de Gauss:\n\n$$E(0)=A+\\frac{4}{R}-1=0\\ \\Rightarrow\\ A=1-4=-3$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime25-d01",

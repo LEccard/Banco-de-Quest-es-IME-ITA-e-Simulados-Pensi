@@ -19,7 +19,8 @@
    "$f=2f_0$",
    "$f>2f_0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A fonte sobe durante $\\dfrac{v_0}{g}=\\dfrac{98}{9{,}8}=10\\ \\mathrm{s}$. No instante $t=10\\ \\mathrm{s}$ ela está no ponto mais alto, a $490\\ \\mathrm{m}$ do observador.\n\nO som leva um tempo para descer. O que o observador ouve em $t=10\\ \\mathrm{s}$ foi emitido antes, quando a fonte ainda subia, isto é, se afastava dele com velocidade $u>0$:\n\n$$f=f_0\\,\\frac{v_{som}}{v_{som}+u}<f_0$$\n\nComo o denominador é finito, $f>0$. Assim, $0<f<f_0$. **Alternativa A.**"
  },
  {
   "id": "ime20-f17",
@@ -42,7 +43,8 @@
    "$4{,}8$",
    "$9{,}6$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade logo após o choque.** O conjunto parte da posição de equilíbrio, onde a velocidade é máxima:\n\n$$v'=\\omega A=2\\cdot0{,}4=0{,}8\\ \\mathrm{m/s}$$\n\n**Conservação da quantidade de movimento no choque:**\n\n$$mv=(M+m)v'\\ \\Rightarrow\\ 2v=12\\cdot0{,}8\\ \\Rightarrow\\ v=4{,}8\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime20-f18",
@@ -63,7 +65,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O detector acompanha a roda, então a distância à fonte não muda. Só varia o ângulo $\\theta$ entre os planos de polarização, por causa da rotação da roda.\n\nPela lei de Malus:\n\n$$I_L=I_0\\cos^2\\theta$$\n\n- máximos em $\\theta=0^\\circ,\\ 180^\\circ$ e $360^\\circ$;\n- zeros em $\\theta=90^\\circ$ e $270^\\circ$, com a curva tangente ao eixo, pois a derivada $-I_0\\,\\mathrm{sen}\\,2\\theta$ é nula nesses pontos.\n\nO gráfico (B) tem essas características. O (A) tem os mesmos zeros, mas forma bicos neles, como $|\\cos\\theta|$. **Alternativa B.**"
  },
  {
   "id": "ime20-f19",
@@ -85,7 +88,8 @@
    "$5{,}00$",
    "$10{,}00$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O pulso incide no espelho côncavo na direção do centro de curvatura, então volta pelo mesmo caminho até $M_R$. Entre a primeira e a segunda reflexão em $M_R$ passa o tempo\n\n$$\\Delta t=\\frac{2L}{c}=\\frac{6\\cdot10^3}{3\\cdot10^8}=2\\cdot10^{-5}\\ \\mathrm{s}$$\n\nNesse intervalo, o espelho gira $\\omega\\Delta t$, e o raio refletido gira o dobro, $2\\omega\\Delta t$. O arco percorrido em $M_F$ é\n\n$$\\Delta s=L\\cdot2\\omega\\Delta t\\ \\Rightarrow\\ \\omega=\\frac{0{,}30}{2\\cdot3\\cdot10^3\\cdot2\\cdot10^{-5}}=2{,}50\\ \\mathrm{rad/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime20-f20",
@@ -107,7 +111,8 @@
    "$\\sqrt{3}(2M-\\mu hL^2)g/3$",
    "$\\sqrt{3}(8M-\\mu hL^2)g/6$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A barra é içada lentamente, então está sempre em equilíbrio. No rompimento, 25% do volume $hL^2$ está imerso:\n\n$$E=\\frac{\\mu hL^2g}{4}$$\n\nOs fios AB e AC fazem $60^\\circ$ com a haste horizontal. Equilíbrio vertical no ponto A:\n\n$$2T\\,\\mathrm{sen}\\,60^\\circ+E=Mg\\ \\Rightarrow\\ \\sqrt3\\,T=Mg-\\frac{\\mu hL^2g}{4}$$\n\n$$T=\\frac{(4M-\\mu hL^2)g}{4\\sqrt3}=\\frac{\\sqrt3\\,(4M-\\mu hL^2)g}{12}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime20-f21",
@@ -130,7 +135,8 @@
    "08 min e 34 s",
    "08 min e 50 s"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Velocidades**, por $E_c=\\dfrac{60v^2}{2}=30v^2$:\n\n- $750\\ \\mathrm{J}$: $v=5\\ \\mathrm{m/s}$;\n- $480\\ \\mathrm{J}$: $v=4\\ \\mathrm{m/s}$;\n- $1920\\ \\mathrm{J}$: $v=8\\ \\mathrm{m/s}$.\n\nQuando $E_c$ varia linearmente com a distância, a força resultante é constante e o movimento é uniformemente variado. Nesse caso, a velocidade média é a média das velocidades extremas.\n\n**Tempos:**\n\n$$t_1=\\frac{900}{5}=180\\ \\mathrm{s}\\qquad t_2=\\frac{900}{(5+4)/2}=200\\ \\mathrm{s}\\qquad t_3=\\frac{900}{(4+8)/2}=150\\ \\mathrm{s}$$\n\n$$t=530\\ \\mathrm{s}=8\\ \\mathrm{min}\\ 50\\ \\mathrm{s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime20-f22",
@@ -153,7 +159,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fora da esfera:** a carga negativa atrai a partícula positiva. A velocidade aumenta na aproximação e diminui no afastamento, de forma simétrica.\n\n**Dentro da esfera:** o campo de uma casca uniformemente carregada é nulo. A velocidade é constante entre os furos. Isso elimina (A), (D) e (E).\n\n**Perto da placa:** o campo de uma placa grande é uniforme, então a aceleração é constante. A velocidade obedece a $v^2=v_0^2+2a\\,\\Delta x$ e cresce sem disparar perto da placa. No gráfico (C), a inclinação aumenta cada vez mais, o que exigiria um campo crescente.\n\nO gráfico (B) é o que melhor representa o movimento. **Alternativa B.**"
  },
  {
   "id": "ime20-f23",
@@ -175,7 +182,8 @@
    "$1{,}20$",
    "$1{,}25$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Os dois feixes sofrem o mesmo número de reflexões, então a interferência depende apenas da diferença de caminho óptico. Os espelhos equidistam de C. Cada película acrescenta ao caminho o termo $2e(n-1)$, por causa da ida e da volta.\n\n- Feixe por B: $2\\cdot2{,}0\\,(1{,}25-1)=1{,}0\\ \\mu\\mathrm{m}$.\n- Feixe por D: $2\\cdot2{,}5\\,(n_2-1)=5(n_2-1)\\ \\mu\\mathrm{m}$.\n\n**Interferência destrutiva**, com $\\lambda=0{,}5\\ \\mu\\mathrm{m}$:\n\n$$|5(n_2-1)-1{,}0|=\\left(m+\\frac12\\right)0{,}5=0{,}25;\\ 0{,}75;\\ 1{,}25;\\ \\ldots$$\n\nO menor índice com $n_2\\ge1$ vem de $5(n_2-1)=1{,}0-0{,}75=0{,}25$:\n\n$$n_2=1{,}05$$\n\nO valor seguinte, $1{,}0-1{,}25$, daria $n_2<1$. **Alternativa B.**"
  },
  {
   "id": "ime20-f24",
@@ -197,7 +205,8 @@
    "$31{,}5\\times10^{-3}$",
    "$37{,}8\\times10^{-3}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Vetor entre as partículas:**\n\n$$p_1-p_2=\\left(\\frac{4}{\\sqrt t},\\ -\\frac{3}{\\sqrt t}\\right)\\ \\Rightarrow\\ r=\\frac{5}{\\sqrt t}$$\n\nA direção é constante, e a componente $y$ corresponde a $\\dfrac35$ do módulo.\n\n**Força:**\n\n$$F=\\frac{kq_1q_2}{r^2}=\\frac{9\\cdot10^9\\cdot2\\cdot10^{-6}\\cdot2{,}5\\cdot10^{-6}}{25}\\,t=1{,}8\\cdot10^{-3}\\,t$$\n\n$$F_y=\\frac35F=1{,}08\\cdot10^{-3}\\,t$$\n\n**Impulso.** É a área sob a reta $F_y\\times t$ entre $1{,}0$ e $6{,}0\\ \\mathrm{s}$:\n\n$$I_y=1{,}08\\cdot10^{-3}\\cdot\\frac{1+6}{2}\\cdot5=18{,}9\\cdot10^{-3}\\ \\mathrm{N\\cdot s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime20-f25",
@@ -220,7 +229,8 @@
    "1 e 3, apenas.",
    "2 e 3, apenas."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O rendimento é $\\eta=\\dfrac{W}{W+Q_f}$:\n\n$$\\eta_A=\\frac{60}{100}=0{,}60\\qquad\\eta_B=\\frac{30}{45}=\\frac23\\qquad\\eta_C=\\frac{12}{20}=0{,}60$$\n\nO limite de Carnot entre $900\\ \\mathrm{K}$ e $300\\ \\mathrm{K}$ é $1-\\dfrac{300}{900}=\\dfrac23$.\n\n**Afirmativa 1, correta.** Os rendimentos de A e C dependem apenas dos valores de $W$ e $Q_f$ da tabela, e são iguais.\n\n**Afirmativa 2, incorreta.** A máquina B teria exatamente o rendimento de Carnot. Isso só é possível para uma máquina reversível, e as máquinas do inventor são reais.\n\n**Afirmativa 3, correta.** Dobrando o calor rejeitado:\n\n$$\\eta_A=\\frac{60}{140}\\approx0{,}43\\qquad\\eta_B=\\frac{30}{60}=0{,}50\\qquad\\eta_C=\\frac{12}{28}\\approx0{,}43$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime20-f26",
@@ -242,7 +252,8 @@
    "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2+ag\\cos\\alpha}}}$",
    "$2\\pi\\sqrt{\\dfrac{L}{\\sqrt{g^2+a^2+2ag\\cos\\alpha}}}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "No referencial do foguete, o pêndulo se comporta como se estivesse sob uma gravidade aparente\n\n$$\\vec g_{ap}=\\vec g-\\vec a$$\n\nO vetor $\\vec g$ aponta para baixo e $-\\vec a$ faz ângulo $\\alpha$ com a vertical, também para baixo. O ângulo entre os dois é $\\alpha$:\n\n$$g_{ap}=\\sqrt{g^2+a^2+2ag\\cos\\alpha}$$\n\nO período para pequenas oscilações é\n\n$$\\tau=2\\pi\\sqrt{\\frac{L}{g_{ap}}}=2\\pi\\sqrt{\\frac{L}{\\sqrt{g^2+a^2+2ag\\cos\\alpha}}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime20-f27",
@@ -263,7 +274,8 @@
    "$\\dfrac{c}{n_o}$",
    "$\\dfrac{c}{4n_o}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $\\varphi$ o ângulo entre o feixe e o eixo $x$. O índice varia só com $y$, então a normal às camadas é o eixo $y$ e a lei de Snell fica\n\n$$n(y)\\cos\\varphi=\\text{constante}=n_o$$\n\npois na origem $\\varphi=0$. A velocidade da luz em cada ponto é\n\n$$v=\\frac cn=\\frac{c\\cos\\varphi}{n_o}$$\n\ne sua componente $y$ é\n\n$$v_y=v\\,\\mathrm{sen}\\,\\varphi=\\frac{c}{n_o}\\,\\mathrm{sen}\\,\\varphi\\cos\\varphi=\\frac{c}{2n_o}\\,\\mathrm{sen}\\,2\\varphi$$\n\nO máximo ocorre em $\\varphi=45^\\circ$ e vale $\\dfrac{c}{2n_o}$. **Alternativa B.**"
  },
  {
   "id": "ime20-f28",
@@ -286,7 +298,8 @@
    "$8$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Na figura, o capacitor aparece com o valor \"1C\", que não é unidade de capacitância. Segue a resolução supondo $C=1\\ \\mathrm{F}$.\n\n**Tensão inicial no capacitor:**\n\n$$\\frac{CV_0^2}{2}=4{,}5\\ \\Rightarrow\\ |V_0|=3\\ \\mathrm{V}$$\n\n**Polaridade.** A corrente inicial é $i(0)=\\dfrac{5-V_0}{2}$:\n\n- com $V_0=+3\\ \\mathrm{V}$, $i(0)=1\\ \\mathrm{A}$, incompatível com $i(0)>2\\ \\mathrm{A}$;\n- com $V_0=-3\\ \\mathrm{V}$, $i(0)=4\\ \\mathrm{A}$, compatível.\n\n**Regime permanente.** Com corrente nula, o capacitor fica com $5\\ \\mathrm{V}$:\n\n$$|\\Delta V|=5-(-3)=8\\ \\mathrm{V}$$\n\nSob essa hipótese, o resultado seria o da alternativa E."
  },
  {
   "id": "ime20-f29",
@@ -307,7 +320,8 @@
    "$\\dfrac{2xq}{(x^2+y^2)mv}$",
    "$\\dfrac{(x^2+y^2)mv}{2yq}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Em A, a velocidade é para a direita e o campo sai do papel. Para carga positiva, a força aponta para baixo, e a partícula passa a descrever uma circunferência de raio $R$ com centro a uma distância $R$ abaixo de A.\n\nCom origem em A, o centro está em $(0,\\,-R)$ e o ponto D em $(-x,\\,-y)$. Como D pertence à circunferência:\n\n$$x^2+(R-y)^2=R^2\\ \\Rightarrow\\ R=\\frac{x^2+y^2}{2y}$$\n\nSendo $R=\\dfrac{mv}{qB}$:\n\n$$B=\\frac{mv}{qR}=\\frac{2ymv}{(x^2+y^2)\\,q}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime20-f30",
@@ -329,7 +343,8 @@
    "$2v^2/f$",
    "$4v^2/f$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O feixe horizontal chega à lente à altura $h$ do eixo e, depois dela, passa pelo foco. A uma distância $D$ da lente, sua altura é\n\n$$y=h\\left(1-\\frac Df\\right)$$\n\n**Como $h$ e $D$ variam.** A partícula sobe com velocidade $v$, então $h=h_0+vt$. A lente e o anteparo se afastam, cada um com velocidade $v$, então $D=D_0+2vt$.\n\n$$y=(h_0+vt)\\left(1-\\frac{D_0+2vt}{f}\\right)$$\n\nO único termo em $t^2$ é $-\\dfrac{2v^2}{f}t^2$. O anteparo se move com velocidade constante e só na horizontal, então a aceleração do ponto de impacto nesse referencial é\n\n$$|a|=2\\cdot\\frac{2v^2}{f}=\\frac{4v^2}{f}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime20-d01",

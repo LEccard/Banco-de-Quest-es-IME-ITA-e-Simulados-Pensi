@@ -20,7 +20,8 @@
    "$\\dfrac{Kx^2-2QV}{2mg(\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta))}$",
    "$\\dfrac{Kx^2+2QV}{2mg(\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta))}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O corpo sai do repouso e chega ao final da rampa em repouso. A energia da mola e o trabalho elétrico são consumidos pelo peso e pelo atrito.\n\n- Mola: $\\dfrac{Kx^2}{2}$.\n- Região com diferença de potencial: o corpo positivo vai do lado $+$ para o lado $-$ e ganha $QV$.\n- Ganho de energia potencial: $mgd\\,\\mathrm{sen}(\\theta)$.\n- Atrito: $\\mu mgd\\cos(\\theta)$.\n\n$$\\frac{Kx^2}{2}+QV=mgd\\,[\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta)]$$\n\n$$d=\\frac{Kx^2+2QV}{2mg(\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta))}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime16-f17",
@@ -42,7 +43,8 @@
    "$\\left(\\dfrac{m}{QB}\\right)\\pi$",
    "$2\\left(\\dfrac{m}{QB}\\right)\\pi$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Força perpendicular às lâminas.** Com $\\vec B=(f,\\,f,\\,B)$ e $\\vec v=(v_x,\\,v_y,\\,0)$:\n\n$$F_z=Q(v_xB_y-v_yB_x)=Qf(t)\\,(v_x-v_y)$$\n\nA normal se anula quando $v_x=v_y$, isto é, quando a velocidade faz $45^\\circ$ com os eixos.\n\n**Movimento no plano.** A componente $B$ faz a velocidade girar com velocidade angular $\\omega=\\dfrac{QB}{m}$, a partir do eixo $x$. O gabarito considera o primeiro instante em que os módulos de $v_x$ e $v_y$ se igualam:\n\n$$\\omega t=\\frac\\pi4\\ \\Rightarrow\\ t=\\left(\\frac{m}{QB}\\right)\\frac\\pi4$$\n\n**Alternativa B.**\n\n**Observação:** com carga positiva e $B>0$ no eixo $z$, o giro é no sentido horário, e em $\\omega t=\\pi/4$ tem-se $v_y=-v_x$. Levando o sinal em conta, a condição $v_x=v_y$ só ocorreria em $\\omega t=3\\pi/4$, valor que não está entre as opções. O gabarito oficial corresponde ao giro no sentido anti-horário."
  },
  {
   "id": "ime16-f18",
@@ -64,7 +66,8 @@
    "50,0 e 1,67",
    "58,3 e 2,50"
   ],
-  "g": 2
+  "g": 2,
+  "res": "As barras são rotuladas e sem peso, então trabalham só com forças axiais. A componente horizontal $H$ é a mesma nas três.\n\n**Barra CD.** Sua inclinação é $\\dfrac{2{,}0}{1{,}5}=\\dfrac43$, logo $V_D=\\dfrac43H$.\n\n**Momentos em relação a A**, com D em $5{,}5\\ \\mathrm{m}$ à direita e $2{,}0\\ \\mathrm{m}$ abaixo:\n\n$$V_D\\cdot5{,}5+H\\cdot2=40\\cdot2+50\\cdot4\\ \\Rightarrow\\ \\frac{28}{3}H=280\\ \\Rightarrow\\ H=30\\ \\mathrm{kN}$$\n\n$$V_D=40\\ \\mathrm{kN}\\qquad V_A=90-40=50\\ \\mathrm{kN}$$\n\n**Altura $h$**, pela direção da barra AB:\n\n$$\\frac h2=\\frac{V_A}{H}=\\frac53\\ \\Rightarrow\\ h\\approx3{,}33\\ \\mathrm{m}$$\n\n**Tração máxima.** Com $H$ igual em todas, a maior tração está na barra de maior componente vertical, AB:\n\n$$T_{AB}=\\sqrt{30^2+50^2}\\approx58{,}3\\ \\mathrm{kN}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime16-f19",
@@ -86,7 +89,8 @@
    "680",
    "1360"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A intensidade diminui para os dois lados, então o observador está em um ponto de máximo (interferência construtiva).\n\n**Diferença de percurso:**\n\n$$d_1=3\\ \\mathrm{m}\\qquad d_2=\\sqrt{3^2+4^2}=5\\ \\mathrm{m}\\qquad\\Delta=2\\ \\mathrm{m}$$\n\nCom as fontes em fase, $\\Delta=n\\lambda$. A menor frequência corresponde ao maior comprimento de onda, com $n=1$:\n\n$$\\lambda=2\\ \\mathrm{m}\\ \\Rightarrow\\ f=\\frac{340}{2}=170\\ \\mathrm{Hz}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime16-f20",
@@ -109,7 +113,8 @@
    "$\\dfrac{m\\sqrt{2gh}}{3T}$",
    "$\\dfrac{m\\sqrt{2gh}}{2T}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Corpo A no plano horizontal:** massa $\\dfrac m2$ e energia $\\dfrac{mgh}{2}$.\n\n$$\\frac12\\cdot\\frac m2v^2=\\frac{mgh}{2}\\ \\Rightarrow\\ v=\\sqrt{2gh}\\qquad p_A=\\frac{m\\sqrt{2gh}}{2}$$\n\n**Corpo B.** O impulso é a área do trapézio do gráfico, de $0$ a $4T$:\n\n$$p_B=\\frac{(4T+2T)F}{2}=3FT$$\n\n**Choque inelástico com parada.** As quantidades de movimento são opostas e de mesmo módulo:\n\n$$3FT=\\frac{m\\sqrt{2gh}}{2}\\ \\Rightarrow\\ F=\\frac{m\\sqrt{2gh}}{6T}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime16-f21",
@@ -131,7 +136,8 @@
    "I e II apenas.",
    "I, II e III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Percorremos o tubo de A até B, somando a pressão ao descer e subtraindo ao subir:\n\n$$P_A+\\rho_1gL_1-\\rho_2g\\cdot0{,}20-\\rho_1gL_2+\\rho_2g\\cdot0{,}30=P_B$$\n\n$$P_A-P_B=\\rho_1g(L_2-L_1)-0{,}10\\,\\rho_2g$$\n\n**Afirmação I, correta.** Com $L_2-L_1=0{,}10\\ \\mathrm{m}$ e $20\\ \\mathrm{mm}$ de água equivalentes a $200\\ \\mathrm{Pa}$:\n\n$$200=0{,}10\\cdot10\\,(\\rho_1-\\rho_2)\\ \\Rightarrow\\ \\rho_1-\\rho_2=200\\ \\mathrm{kg/m^3}=0{,}2\\ \\mathrm{kg/L}$$\n\n**Afirmação II, correta:**\n\n$$300=1000-\\rho_2\\ \\Rightarrow\\ \\rho_2=700\\ \\mathrm{kg/m^3}=0{,}7\\ \\mathrm{kg/L}$$\n\n**Afirmação III, incorreta.** Com $L_2-L_1=0{,}20\\ \\mathrm{m}$ e $\\rho_1=500\\ \\mathrm{kg/m^3}$:\n\n$$200=500\\cdot10\\cdot0{,}20-\\rho_3\\ \\Rightarrow\\ \\rho_3=800\\ \\mathrm{kg/m^3}$$\n\nO Fluido 3 seria menos denso que a água. **Alternativa D.**"
  },
  {
   "id": "ime16-f22",
@@ -154,7 +160,8 @@
    "$2\\,\\mathrm{sen}(\\pi/3)$",
    "$3\\cos(\\pi/3)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O corpo só translada, então o momento resultante em relação ao centro de massa é nulo. As reações do solo são iguais e simétricas, e seus momentos se cancelam. A força $F$ precisa, portanto, passar pelo centro de massa: $y_{CM}=1{,}5$.\n\n**Centro de massa** (o corpo é homogêneo, usamos áreas):\n\n- duas pernas: área $2\\cdot\\dfrac{y^2}{4}=\\dfrac{y^2}{2}$, centro em $\\dfrac y2$;\n- triângulo equilátero: área $\\dfrac{\\sqrt3}{4}y^2$, centro em $y+\\dfrac{\\sqrt3}{6}y$.\n\n$$y_{CM}=\\frac{\\dfrac{y^3}{4}+\\dfrac{\\sqrt3}{4}y^3+\\dfrac{y^3}{8}}{\\dfrac{y^2}{2}+\\dfrac{\\sqrt3}{4}y^2}=y\\,\\frac{3+2\\sqrt3}{2(2+\\sqrt3)}=\\frac{\\sqrt3}{2}y$$\n\nIgualando a $1{,}5$:\n\n$$y=\\sqrt3=2\\,\\mathrm{sen}\\left(\\frac\\pi3\\right)$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime16-f23",
@@ -176,7 +183,8 @@
    "$\\dfrac{C}{1-\\varepsilon}$",
    "$\\dfrac{C}{2(1+\\varepsilon)}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A bobina de potencial, com $R_p$, está ligada diretamente à fonte. A bobina de corrente está em série com a carga $R$. Como $R\\gg R_c$:\n\n$$I_p=\\frac{V}{R_p}\\qquad I_c\\approx\\frac VR$$\n\n**Potências:**\n\n$$P_{instrumento}=C\\cdot\\frac{V}{R_p}\\cdot\\frac VR=\\frac{C}{R_p}\\cdot\\frac{V^2}{R}\\qquad P_{real}=\\frac{V^2}{R}$$\n\n**Erro relativo:**\n\n$$\\varepsilon=\\frac{P_{instrumento}}{P_{real}}-1=\\frac{C}{R_p}-1\\ \\Rightarrow\\ R_p=\\frac{C}{1+\\varepsilon}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime16-f24",
@@ -197,7 +205,8 @@
    "$(3^{1/2}+5)\\dfrac C2$",
    "$(3^{1/2}+1)\\dfrac C2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Uma malha semi-infinita.** Seja $xC$ a capacitância vista na entrada de uma das malhas. Ela começa com dois capacitores em série com o conjunto formado por um capacitor $C$ em paralelo com o restante da malha, que também vale $xC$:\n\n$$\\frac1x=1+1+\\frac{1}{1+x}\\ \\Rightarrow\\ 2x^2+2x-1=0\\ \\Rightarrow\\ x=\\frac{\\sqrt3-1}{2}$$\n\n**Montagem.** Cada malha está em paralelo com um capacitor $C$ da parte central: o vertical da esquerda, o vertical da direita e o horizontal inferior. Cada um desses três conjuntos vale\n\n$$C+xC=\\frac{\\sqrt3+1}{2}C$$\n\nOs três estão em série entre A e B:\n\n$$C_s=\\frac{\\sqrt3+1}{6}C$$\n\n**Capacitância equivalente.** O capacitor horizontal superior liga A e B diretamente:\n\n$$C_{eq}=C+\\frac{\\sqrt3+1}{6}C=(3^{1/2}+7)\\frac C6$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime16-f25",
@@ -219,7 +228,8 @@
    "$\\omega\\sqrt{\\dfrac{L^2-r^2}{2}}$",
    "$\\dfrac{\\omega L}{\\sqrt2}\\sqrt{\\dfrac{L-r}{L+r}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Tração à distância $r$.** Ela fornece a força centrípeta do trecho externo, de comprimento $L-r$ e massa $\\mu(L-r)$, cujo centro de massa está a $\\dfrac{L+r}{2}$ do eixo:\n\n$$T=\\mu(L-r)\\,\\omega^2\\,\\frac{L+r}{2}=\\frac{\\mu\\omega^2(L^2-r^2)}{2}$$\n\n**Velocidade do pulso no referencial da corda:**\n\n$$v=\\sqrt{\\frac T\\mu}=\\omega\\sqrt{\\frac{L^2-r^2}{2}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime16-f26",
@@ -240,7 +250,8 @@
    "$\\dfrac{x^2}{4}+y^2=1$",
    "$4x^2+y^2=4$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Os eixos são paralelos, então as posições se somam vetorialmente: a posição da partícula vista por 1 é a posição do observador 2 vista por 1 mais a posição da partícula vista por 2.\n\n$$x=x_1-x_2=3\\cos t-5\\cos t=-2\\cos t$$\n\n$$y=y_1-y_2=4\\,\\mathrm{sen}\\,t-5\\,\\mathrm{sen}\\,t=-\\mathrm{sen}\\,t$$\n\nEliminando $t$ com $\\cos^2t+\\mathrm{sen}^2t=1$:\n\n$$\\frac{x^2}{4}+y^2=1$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime16-f27",
@@ -263,7 +274,8 @@
    "$\\left(\\dfrac1{62}+\\dfrac1{44}\\right)\\dfrac{U^2ST}{\\rho L}$",
    "$\\left(\\dfrac1{62}+\\dfrac1{22}\\right)\\dfrac{U^2ST}{\\rho L}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Circuito inicial.** Há 6 segmentos $L$ em cima, $L$ na lateral direita e $8{,}5L$ embaixo:\n\n$$R_1=\\frac{15{,}5\\,\\rho L}{S}\\qquad I=\\frac{U}{R_1}$$\n\nA corrente $I$ supera apenas a ruptura de $f_1$ ($0{,}9I$), que queima em $t=\\dfrac T4$.\n\n**Giro do segmento.** Durante o $\\dfrac T4$ seguinte, o circuito fica aberto. Em $t=\\dfrac T2$, o segmento à esquerda de $f_1$ toca o batente.\n\n**Segundo circuito.** Restam 4 segmentos em cima, o segmento que girou e $6L$ embaixo:\n\n$$R_2=\\frac{11\\,\\rho L}{S}\\qquad I_2=\\frac{15{,}5}{11}I\\approx1{,}41\\,I$$\n\nEssa corrente queima $f_2$ ($1{,}1I$), mas não $f_3$ ($1{,}5I$). O circuito abre em $t=\\dfrac{3T}{4}$, e o próximo contato só ocorreria em $t=T$, quando a chave abre.\n\n**Energia.** Há condução em dois intervalos de $\\dfrac T4$:\n\n$$E=\\frac T4\\left(\\frac{U^2}{R_1}+\\frac{U^2}{R_2}\\right)=\\left(\\frac{1}{62}+\\frac{1}{44}\\right)\\frac{U^2ST}{\\rho L}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime16-f28",
@@ -285,7 +297,8 @@
    "a lente delgada C é convergente de borda delgada, possuindo índice de refração menor que o meio.",
    "as lentes plano-convexas B poderiam ser substituídas por lentes de Fresnel, menos espessas, mais leves, proporcionando menor perda da energia luminosa."
   ],
-  "g": 4
+  "g": 4,
+  "res": "- **A, incorreta.** O espelho A é côncavo. Ele devolve ao condensador a luz emitida para trás.\n- **B, incorreta.** Para que a imagem real se forme no mesmo plano do filamento, ele deve estar no centro de curvatura do espelho, e não no plano focal.\n- **C, incorreta.** A imagem é projetada na tela, portanto é real.\n- **D, incorreta.** Uma lente de borda delgada só é convergente quando seu índice de refração é maior que o do meio.\n- **E, correta.** As lentes B formam o condensador, que concentra a luz no filme. Lentes de Fresnel fazem o mesmo com espessura e massa menores e absorvem menos luz.\n\n**Alternativa E.**"
  },
  {
   "id": "ime16-f29",
@@ -306,7 +319,8 @@
    "$\\dfrac{n}{n_{\\text{água}}}+\\dfrac12$",
    "$\\dfrac{n_{\\text{água}}}{n}-1$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Para ângulos pequenos, a lei de Snell fica $n_{\\text{água}}\\,i=n\\,r$ na entrada e $n\\,r'=n_{\\text{água}}\\,i'$ na saída.\n\nNo prisma, $r+r'=\\alpha$, e o desvio total é\n\n$$\\Delta=(i+i')-\\alpha=\\frac{n}{n_{\\text{água}}}(r+r')-\\alpha=\\left(\\frac{n}{n_{\\text{água}}}-1\\right)\\alpha$$\n\n$$\\frac\\Delta\\alpha=\\frac{n}{n_{\\text{água}}}-1$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime16-f30",
@@ -328,7 +342,8 @@
    "0,00001",
    "0,000001"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Aquecimento da haste:**\n\n$$\\Delta T=\\frac QC=\\frac{400}{4}=100\\ \\mathrm{K}$$\n\n**Dilatação**, com comprimento inicial $L$:\n\n$$\\Delta L=L\\alpha\\Delta T=10^{-6}\\cdot100\\,L=10^{-4}L$$\n\n**Compressão isotérmica.** A coluna de gás também mede $L$ no início e passa a $L-\\Delta L$:\n\n$$P_iL=P_f(L-\\Delta L)\\ \\Rightarrow\\ \\frac{P_i}{P_f}=1-10^{-4}$$\n\n$$\\frac{P_f-P_i}{P_f}=10^{-4}=0{,}0001$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime16-d01",

@@ -18,7 +18,8 @@
    "$-\\dfrac{v}{4t}$",
    "$-\\dfrac{3v}{4t}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A aceleração média depende apenas das velocidades inicial e final. Do gráfico, a velocidade é $0$ no instante $0$ e $-v$ no instante $4t$:\n\n$$a_m=\\frac{-v-0}{4t-0}=-\\frac{v}{4t}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime08-f17",
@@ -40,7 +41,8 @@
    "$5\\ \\mathrm{cm}$",
    "$6\\ \\mathrm{cm}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Constante da mola**, com $P=400\\ \\mathrm{N}$:\n\n$$k=\\frac{400}{0{,}20}=2000\\ \\mathrm{N/m}$$\n\n**Empuxo com metade do cubo submersa:**\n\n$$E=1000\\cdot\\frac{(0{,}4)^3}{2}\\cdot10=320\\ \\mathrm{N}$$\n\n**Nova deformação:**\n\n$$x=\\frac{400-320}{2000}=0{,}04\\ \\mathrm{m}=4\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime08-f18",
@@ -61,7 +63,8 @@
    "a energia total é maior",
    "a velocidade tangencial é maior"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Em uma órbita circular de raio $r$:\n\n$$v=\\sqrt{\\frac{GM}{r}}\\qquad a_c=\\frac{GM}{r^2}\\qquad E_c=\\frac{GMm}{2r}\\qquad E_p=-\\frac{GMm}{r}\\qquad E=-\\frac{GMm}{2r}$$\n\nCom $r$ menor:\n\n- a aceleração centrípeta, a energia cinética e a velocidade aumentam;\n- a energia potencial e a energia total diminuem (ficam mais negativas).\n\nSó a afirmação sobre a velocidade tangencial está correta. **Alternativa E.**"
  },
  {
   "id": "ime08-f19",
@@ -83,7 +86,8 @@
    "expansão isocórica",
    "compressão isocórica"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A energia interna de um gás ideal depende só da temperatura.\n\n- **Expansão isotérmica:** a temperatura não muda.\n- **Compressão adiabática:** a temperatura aumenta.\n\nPara a variação total ser nula, a terceira transformação precisa reduzir a temperatura.\n\n- Compressão isotérmica: a temperatura não muda.\n- Expansão isobárica: a temperatura aumenta.\n- **Compressão isobárica:** $\\dfrac VT$ é constante, então a temperatura diminui com o volume.\n- \"Expansão isocórica\" e \"compressão isocórica\" são contraditórias, pois na transformação isocórica o volume é constante.\n\n**Alternativa C.**"
  },
  {
   "id": "ime08-f20",
@@ -104,7 +108,8 @@
    "$2{,}97\\ \\mathrm A$",
    "$3{,}65\\ \\mathrm A$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "As fontes fixam os potenciais dos vértices superiores em $12\\ \\mathrm{V}$ e $7\\ \\mathrm{V}$ em relação ao nó inferior. Os resistores de $6$, $8$ e $10\\ \\Omega$ ficam ligados diretamente a elas e não influem em $I$.\n\n**Lei dos nós no ponto central**, de potencial $V$:\n\n$$\\frac{12-V}{4}+\\frac{7-V}{5}=\\frac V2\\ \\Rightarrow\\ 4{,}4=0{,}95V\\ \\Rightarrow\\ V\\approx4{,}63\\ \\mathrm{V}$$\n\n$$I=\\frac{4{,}63}{2}\\approx2{,}32\\ \\mathrm{A}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime08-f21",
@@ -126,7 +131,8 @@
    "$2{,}4\\ \\mathrm s$",
    "$2{,}5\\ \\mathrm s$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A imagem é invertida e quatro vezes maior, logo é real e $p'=4p$. Ela está $30\\ \\mathrm{cm}$ acima da barra:\n\n$$p'-p=30\\ \\Rightarrow\\ 3p=30\\ \\Rightarrow\\ p=10\\ \\mathrm{cm}$$\n\n**Queda até $0{,}1\\ \\mathrm{m}$ do espelho:**\n\n$$32-0{,}1=\\frac{10t^2}{2}\\ \\Rightarrow\\ t=\\sqrt{6{,}38}\\approx2{,}5\\ \\mathrm{s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime08-f22",
@@ -148,7 +154,8 @@
    "a força resultante e o momento da força resultante em relação ao centro da trajetória são nulos.",
    "o momento da força resultante em relação ao centro da trajetória é $20\\ \\mathrm{N\\cdot m}$, e a força resultante não é nula."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A partícula descreve um movimento circular, e a força resultante é centrípeta.\n\n- A resultante não é nula, o que elimina A e D.\n- A direção da velocidade muda, então o vetor quantidade de movimento não é constante, o que elimina C.\n- A resultante aponta para o centro da trajetória. Seu momento em relação a esse ponto é nulo, o que elimina E.\n\n**Alternativa B.**"
  },
  {
   "id": "ime08-f23",
@@ -169,7 +176,8 @@
    "$2{,}1\\ \\mathrm{cm}<R<2{,}3\\ \\mathrm{cm}$",
    "$2{,}4\\ \\mathrm{cm}<R<2{,}6\\ \\mathrm{cm}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Comprimento de onda:** $\\lambda=\\dfrac{340}{680}=0{,}5\\ \\mathrm{m}$.\n\n**Comprimento do tubo.** O tubo de ensaio é fechado no fundo e aberto na boca, e no modo fundamental\n\n$$L=\\frac\\lambda4=12{,}5\\ \\mathrm{cm}$$\n\n**Raio:**\n\n$$\\pi R^2L=100\\ \\mathrm{cm^3}\\ \\Rightarrow\\ R^2=\\frac{8}{\\pi}\\approx2{,}55\\ \\Rightarrow\\ R\\approx1{,}6\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime08-f24",
@@ -190,7 +198,8 @@
    "4",
    "5"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Derivando a equação dos pontos conjugados em relação ao tempo:\n\n$$\\frac1f=\\frac1p+\\frac{1}{p'}\\ \\Rightarrow\\ v'=v\\left(\\frac{p'}{p}\\right)^2=v\\left(\\frac{p'-f}{f}\\right)^2$$\n\nPara a imagem real, que se forma além do foco, a velocidade cresce com a distância $p'-f$. Entre os pontos dados, o mais distante do foco nesse lado é o 5.\n\nOs pontos 1 e 2 ficam entre a lente e o foco, onde o objeto real não forma imagem. No foco (ponto 3), a velocidade tende a zero. **Alternativa E.**"
  },
  {
   "id": "ime08-f25",
@@ -212,7 +221,8 @@
    "diminuindo seu valor, aumentará a corrente fornecida pela fonte e, consequentemente, a potência dissipada em $R$.",
    "diminuindo seu valor, necessariamente aumentará a potência dissipada em $R$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Corrente e tensão:**\n\n$$i=\\frac{V}{R+r}\\qquad U_R=\\frac{VR}{R+r}=\\frac{V}{1+\\frac rR}$$\n\nQuando $R$ aumenta, $i$ diminui e $U_R$ aumenta.\n\n**Potência em $R$:**\n\n$$P=\\frac{V^2R}{(R+r)^2}$$\n\nEla cresce enquanto $R<r$, é máxima em $R=r$ e diminui para $R>r$. Portanto, aumentar $R$ sempre aumenta a tensão, mas nem sempre a potência. **Alternativa B.**"
  },
  {
   "id": "ime08-f26",
@@ -234,7 +244,8 @@
    "$\\alpha=\\dfrac aL$",
    "$\\alpha=0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Enquanto o vagão acelera**, o fio fica em repouso em relação a ele, inclinado de um ângulo $\\theta$ com a vertical:\n\n$$\\mathrm{tg}\\,\\theta=\\frac ag\\ \\Rightarrow\\ \\theta=\\mathrm{arctg}\\,\\frac ag$$\n\n**Quando a velocidade passa a ser constante**, o vagão vira um referencial inercial, e a massa se comporta como um pêndulo solto desse ângulo. A componente tangencial do peso produz\n\n$$mg\\,\\mathrm{sen}\\,\\theta=m\\alpha L\\ \\Rightarrow\\ \\alpha=\\frac gL\\,\\mathrm{sen}\\left[\\mathrm{arctg}\\,\\frac ag\\right]$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime08-f27",
@@ -257,7 +268,8 @@
    "$\\rho=\\dfrac{2K\\sqrt{D^2+B^2}}{CLEg}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O enunciado não fornece o comprimento natural das molas, e a posição dos máximos de uma fenda única não é compatível com as alternativas.\n\n**Abertura da fenda.** Desprezando o comprimento natural das molas, a abertura $d$ é a deformação delas ao sustentar a placa inferior, de massa $\\rho CLE$:\n\n$$2Kd=\\rho CLEg\\ \\Rightarrow\\ d=\\frac{\\rho CLEg}{2K}$$\n\n**Difração.** O ângulo do ponto que dista $B$ do máximo central satisfaz $\\mathrm{sen}\\,\\theta=\\dfrac{B}{\\sqrt{D^2+B^2}}$.\n\nSe fosse usada a condição $d\\,\\mathrm{sen}\\,\\theta=\\lambda$, sairia a expressão da alternativa D:\n\n$$\\rho=\\frac{2K\\lambda\\sqrt{D^2+B^2}}{CLEgB}$$\n\nEm uma fenda única, porém, essa condição corresponde ao primeiro **mínimo**. O máximo seguinte ao central ocorre em $d\\,\\mathrm{sen}\\,\\theta\\approx1{,}43\\lambda$, resultado que não aparece entre as opções."
  },
  {
   "id": "ime08-f28",
@@ -279,7 +291,8 @@
    "$4\\ \\mathrm{m/s}$",
    "$5\\ \\mathrm{m/s}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Subida.** A energia inicial é $\\dfrac{4\\cdot36}{2}=72\\ \\mathrm{J}$ e, no ponto mais alto, $mgh=40\\ \\mathrm{J}$. O atrito dissipou $32\\ \\mathrm{J}$.\n\n**Descida.** A perda é a mesma:\n\n$$\\frac{4v^2}{2}=40-32=8\\ \\Rightarrow\\ v=2\\ \\mathrm{m/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime08-f29",
@@ -300,7 +313,8 @@
    "$+1$, $-1$, $-1$ e $+1$",
    "$-1$, $-1$, $-1$ e $+1$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Dimensões**, com $A$ para corrente elétrica:\n\n- $[B]=MT^{-2}A^{-1}$;\n- $[Q]=ML^2T^{-2}$;\n- $[I]=MLT^{-1}$;\n- $[L]=L$;\n- $[V]=ML^2T^{-3}A^{-1}$.\n\n**Igualando os expoentes:**\n\n- $A$: $-w=-1\\ \\Rightarrow\\ w=1$;\n- $M$: $x+y+w=1\\ \\Rightarrow\\ y=-x$;\n- $T$: $-2x-y-3w=-2\\ \\Rightarrow\\ -x=1\\ \\Rightarrow\\ x=-1,\\ y=1$;\n- $L$: $2x+y+z+2w=0\\ \\Rightarrow\\ z=-1$.\n\nOs valores são $-1$, $+1$, $-1$ e $+1$. **Alternativa C.**"
  },
  {
   "id": "ime08-f30",
@@ -321,7 +335,8 @@
    "$0{,}9\\ \\mathrm m$",
    "$1{,}2\\ \\mathrm m$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Reações.** A carga total é $450\\ \\mathrm{kN}$, e $R_A=2R_B$:\n\n$$R_A=300\\ \\mathrm{kN}\\qquad R_B=150\\ \\mathrm{kN}$$\n\n**Momentos em relação a A**, com os eixos em $D$, $D+1{,}5$ e $D+3{,}0$:\n\n$$150\\,(3D+4{,}5)=150\\cdot4{,}5\\ \\Rightarrow\\ D=0$$\n\nO eixo dianteiro está exatamente sobre o apoio A. **Alternativa A.**"
  },
  {
   "id": "ime08-d01",

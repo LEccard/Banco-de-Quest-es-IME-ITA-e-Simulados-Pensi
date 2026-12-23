@@ -19,7 +19,8 @@
    "4",
    "6"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Os corpos têm massas iguais e velocidades opostas, então a quantidade de movimento total é nula e eles param após o choque. Toda a energia cinética vira aquecimento:\n\n$$2\\cdot\\frac{mv^2}{2}=2m\\,c\\,\\Delta T\\ \\Rightarrow\\ v^2=2c\\,\\Delta T=2\\cdot2\\cdot2=8$$\n\n$$v=2\\sqrt2\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime14-f17",
@@ -41,7 +42,8 @@
    "$2\\omega d+v$ e $|2\\omega d-v|$",
    "$2\\omega d+v$ e $\\sqrt{(2\\omega d)^2+v^2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A velocidade da imagem é a soma de dois efeitos.\n\n**Rotação do espelho com o objeto parado.** A imagem fica sempre à distância $d$ de P. Quando o espelho gira um ângulo $\\varphi$, a imagem gira $2\\varphi$, então sua velocidade é $2\\omega d$, perpendicular à reta que a une a P.\n\n**Movimento do objeto com o espelho parado.** A imagem tem velocidade simétrica à do objeto, de módulo $v$.\n\nO objeto pode se mover em qualquer direção, então o segundo vetor pode ter qualquer direção em relação ao primeiro. Os extremos ocorrem quando são paralelos:\n\n$$v_{max}=2\\omega d+v\\qquad v_{min}=|2\\omega d-v|$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime14-f18",
@@ -63,7 +65,8 @@
    "a carga poderá entrar em oscilação em torno de qualquer ponto, dependendo do valor de $v$.",
    "a carga passará por perto das duas cargas fixas e prosseguirá indefinidamente pelo trilho."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A carga $+Q$ parte do infinito com velocidade $v$, onde a energia potencial é nula. Sua energia mecânica total é $\\dfrac{mv^2}{2}>0$.\n\nAs cargas fixas são negativas, então a energia potencial da carga móvel é negativa em todo o trilho. Pela conservação da energia:\n\n$$E_c=\\frac{mv^2}{2}-U>\\frac{mv^2}{2}>0$$\n\nA energia cinética nunca se anula, e a carga nunca inverte o movimento. Ela acelera perto de cada carga fixa, desacelera ao se afastar e segue indefinidamente. **Alternativa E.**"
  },
  {
   "id": "ime14-f19",
@@ -84,7 +87,8 @@
    "90",
    "95"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Relação entre as velocidades do som.** O enunciado fornece as temperaturas e as massas molares, o que indica o uso de $v=\\sqrt{\\gamma RT/M}$ para os dois meios, com o mesmo $\\gamma$:\n\n$$\\frac{v_{\\text{água}}}{v_{ar}}=\\sqrt{\\frac{M_{ar}}{M_{\\text{água}}}}=\\sqrt{\\frac{1}{0{,}04}}=5$$\n\n**Tempos iguais.** Até a pessoa, o som percorre $20\\ \\mathrm{m}$ no ar. Até o mergulhador, percorre $1\\ \\mathrm{m}$ no ar e a profundidade $h$ na água:\n\n$$\\frac{20}{v_{ar}}=\\frac{1}{v_{ar}}+\\frac{h}{5v_{ar}}\\ \\Rightarrow\\ h=5\\cdot19=95\\ \\mathrm{m}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime14-f20",
@@ -105,7 +109,8 @@
    "1,5 m e 50 kN",
    "2,0 m e 40 kN"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Forças verticais:**\n\n$$25+35=20+P\\ \\Rightarrow\\ P=40\\ \\mathrm{kN}$$\n\n**Momentos em relação a B**, com $x$ a distância da carga variável a esse apoio:\n\n$$25\\cdot4=20\\cdot3+40x\\ \\Rightarrow\\ x=1{,}0\\ \\mathrm{m}$$\n\nA posição está entre a carga fixa e o apoio B, como exigido. **Alternativa B.**"
  },
  {
   "id": "ime14-f21",
@@ -127,7 +132,8 @@
    "$v^2=\\dfrac12gh$",
    "$v^2=4gh$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Para ficar em equilíbrio parado no plano inclinado, o bloco precisa de atrito com o plano. Se não houvesse atrito, ele voltaria a descer.\n\nEsse atrito também atua durante a subida e dissipa energia:\n\n$$\\frac{mv^2}{2}=mgh+|W_{at}|\\ \\Rightarrow\\ \\frac{mv^2}{2}>mgh\\ \\Rightarrow\\ v^2>2gh$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime14-f22",
@@ -149,7 +155,8 @@
    "$C$ e $D$",
    "$B$ e $E$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Tensão necessária no capacitor.** A energia é $8\\cdot10^{-6}\\cdot3600=2{,}88\\cdot10^{-2}\\ \\mathrm{J}$:\n\n$$\\frac{CV^2}{2}=2{,}88\\cdot10^{-2}\\ \\Rightarrow\\ V^2=\\frac{5{,}76\\cdot10^{-2}}{10^{-4}}=576\\ \\Rightarrow\\ V=24\\ \\mathrm{V}$$\n\n**Circuito da Figura 2.** Os fios que se cruzam no centro não têm contato, e o ponto E pertence ao ramo BC. De A até B, o caminho A–D–C–E–B está todo em série:\n\n$$2+3+1+2+12=20\\ \\Omega$$\n\nEle está em paralelo com o resistor de $20\\ \\Omega$, o que dá $10\\ \\Omega$:\n\n$$I=\\frac{100}{15+10}=4\\ \\mathrm{A}$$\n\nCada ramo de $20\\ \\Omega$ conduz $2\\ \\mathrm{A}$.\n\n**Tensões:** entre B e E, $12\\cdot2=24\\ \\mathrm{V}$, exatamente o valor procurado. As outras opções dão valores diferentes: $V_{AB}=40\\ \\mathrm{V}$, $V_{BC}=28\\ \\mathrm{V}$, $V_{CE}=4\\ \\mathrm{V}$ e $V_{CD}=2\\ \\mathrm{V}$. **Alternativa E.**"
  },
  {
   "id": "ime14-f23",
@@ -170,7 +177,8 @@
    "$\\dfrac{1}{\\sqrt2}$",
    "$\\dfrac{1}{\\sqrt[3]2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O cone é o mesmo nas duas situações, então o empuxo e o volume submerso são iguais.\n\nSeja $k=\\dfrac{\\overline{VA}}{h}$. O cone menor, de vértice V e altura $\\overline{VA}$, é semelhante ao cone todo e tem volume $k^3V_0$.\n\n- **Situação I** (vértice para cima): o cone menor está fora do líquido, e o volume submerso é $V_0(1-k^3)$.\n- **Situação II** (vértice para baixo): o cone menor é a parte submersa, com volume $k^3V_0$.\n\n$$1-k^3=k^3\\ \\Rightarrow\\ k^3=\\frac12\\ \\Rightarrow\\ k=\\frac{1}{\\sqrt[3]2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime14-f24",
@@ -192,7 +200,8 @@
    "$\\dfrac{2}{\\sqrt{\\pi\\rho G}}$",
    "$\\dfrac{2\\pi}{\\sqrt{3\\rho G}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A uma distância $r$ do centro, só a massa interna atrai o ponto material:\n\n$$F=\\frac{Gm}{r^2}\\cdot\\rho\\,\\frac43\\pi r^3=\\left(\\frac43\\pi\\rho Gm\\right)r$$\n\nA força é proporcional à distância e aponta para o centro. O movimento é um MHS com\n\n$$\\omega=\\sqrt{\\frac{4\\pi\\rho G}{3}}$$\n\nDe uma extremidade à outra passa meio período:\n\n$$t=\\frac T2=\\frac\\pi\\omega=\\pi\\sqrt{\\frac{3}{4\\pi\\rho G}}=\\sqrt{\\frac{3\\pi}{4\\rho G}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime14-f25",
@@ -214,7 +223,8 @@
    "$2\\sqrt3$",
    "$\\sqrt3$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Lançamento** ($g=10\\ \\mathrm{m/s^2}$). O objeto cai $1{,}80\\ \\mathrm{m}$:\n\n$$t=\\sqrt{\\frac{2\\cdot1{,}8}{10}}=0{,}6\\ \\mathrm{s}\\qquad D=5\\sqrt3\\cdot0{,}6=3\\sqrt3\\ \\mathrm{m}$$\n\nDentro da água, ele desce na vertical.\n\n**Raio no ar.** A linha de visada faz $30^\\circ$ com o horizonte, ou $60^\\circ$ com a normal. Ela encontra a superfície à distância $1{,}8\\,\\mathrm{tg}\\,60^\\circ=1{,}8\\sqrt3\\ \\mathrm{m}$. Restam $1{,}2\\sqrt3\\ \\mathrm{m}$ na horizontal, dentro da água.\n\n**Refração:**\n\n$$\\mathrm{sen}\\,60^\\circ=\\frac{5\\sqrt3}{6}\\,\\mathrm{sen}\\,r\\ \\Rightarrow\\ \\mathrm{sen}\\,r=0{,}6\\ \\Rightarrow\\ \\mathrm{tg}\\,r=0{,}75$$\n\n**Profundidade:**\n\n$$h=\\frac{1{,}2\\sqrt3}{0{,}75}=1{,}6\\sqrt3\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime14-f26",
@@ -236,7 +246,8 @@
    "4,2",
    "5,0"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A bateria está entre $a$ e $d$. Há dois ramos em paralelo, ambos com resistência total $r+1$ (em $\\mathrm{k\\Omega}$), sendo $r$ a resistência de cada cabo:\n\n- $a$ – resistor $R$ – $b$ – cabo – $d$;\n- $a$ – cabo – $c$ – barra – $d$.\n\nCom $V_d=0$ e $V_a=10\\ \\mathrm{V}$:\n\n$$V_b=\\frac{10r}{r+1}\\qquad V_c=\\frac{10}{r+1}\\qquad V_{cb}=\\frac{10(1-r)}{1+r}$$\n\n**Sem objeto:** $V_{cb}=5\\ \\mathrm{V}\\ \\Rightarrow\\ 2(1-r)=1+r\\ \\Rightarrow\\ r=\\dfrac13\\ \\mathrm{k\\Omega}$.\n\n**Com objeto:** a resistência do cabo é proporcional a $L/S$:\n\n$$r'=\\frac13\\cdot\\frac{1{,}1}{0{,}9}\\approx0{,}407\\ \\mathrm{k\\Omega}$$\n\n$$V'_{cb}=\\frac{10\\,(1-0{,}407)}{1{,}407}\\approx4{,}2\\ \\mathrm{V}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime14-f27",
@@ -257,7 +268,8 @@
    "$y^2-x^2=\\dfrac{\\lambda^2}{2}$",
    "$y^2-x^2=\\dfrac{\\lambda^2}{4}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A interferência construtiva de primeira ordem ocorre onde a diferença das distâncias às duas fontes é $\\lambda$:\n\n$$|d_1-d_2|=\\lambda$$\n\nEsse lugar geométrico é uma hipérbole com focos nas fontes, no eixo $y$.\n\n- semidistância focal: $c=\\dfrac a2=\\dfrac{\\sqrt2\\lambda}{2}$;\n- semieixo real: $a_h=\\dfrac\\lambda2$;\n- semieixo imaginário: $b_h^2=c^2-a_h^2=\\dfrac{\\lambda^2}{2}-\\dfrac{\\lambda^2}{4}=\\dfrac{\\lambda^2}{4}$.\n\n$$\\frac{y^2}{\\lambda^2/4}-\\frac{x^2}{\\lambda^2/4}=1\\ \\Rightarrow\\ y^2-x^2=\\frac{\\lambda^2}{4}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime14-f28",
@@ -279,7 +291,8 @@
    "36",
    "60"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Aquecimento do objeto**, pela dilatação volumétrica:\n\n$$3\\alpha\\,\\Delta T=0{,}01\\ \\Rightarrow\\ \\Delta T=\\frac{0{,}01}{4{,}8\\cdot10^{-5}}\\approx208{,}3\\ {}^\\circ\\mathrm{C}$$\n\n$$Q_{obj}=0{,}160\\cdot432\\cdot208{,}3\\approx14400\\ \\mathrm{J}$$\n\n**Energia que atravessa a placa em $60\\ \\mathrm{s}$:**\n\n$$Q_{placa}=\\frac{50\\cdot0{,}6\\cdot(195-175)}{0{,}30}\\cdot60=2000\\cdot60=120000\\ \\mathrm{J}$$\n\n**Fração utilizada:**\n\n$$\\frac{14400}{120000}=12\\%$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime14-f29",
@@ -301,7 +314,8 @@
    "$\\dfrac{\\pi\\eta\\rho d^3v^3}{10}$",
    "$\\dfrac{\\pi\\eta\\rho d^3v^3}{12}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A massa de ar que atravessa a área da turbina em um tempo $t$ é\n\n$$m=\\rho\\,\\frac{\\pi d^2}{4}\\,vt$$\n\nA potência disponível é a energia cinética desse ar por unidade de tempo:\n\n$$P_{ar}=\\frac{mv^2}{2t}=\\frac{\\pi\\rho d^2v^3}{8}$$\n\nCom rendimento $\\eta$:\n\n$$P=\\frac{\\pi\\eta\\rho d^2v^3}{8}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime14-f30",
@@ -323,7 +337,8 @@
    "no plano $xy$, aproximando-se",
    "paralelo ao plano $xz$, aproximando-se."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Equilíbrio inicial.** O bloco está em repouso, e não há força magnética. A força elétrica precisa ter componente vertical para cima, para equilibrar o peso, já que a mola é horizontal. O campo aponta para baixo e para a esquerda, então a carga é negativa e a força elétrica aponta para cima e para a direita. A componente horizontal é equilibrada pela mola, que está distendida.\n\n**Depois de solto.** O peso continua equilibrado pela componente vertical da força elétrica. Resta a componente horizontal, no sentido $+x$, que acelera o bloco para longe de O.\n\n**Efeito do campo magnético.** Com velocidade no sentido $+x$ e campo no sentido $-y$, a força magnética tem a direção $z$. Ela não tem componente vertical, e o movimento se encurva mantendo-se em um plano paralelo a $xz$. O bloco inicia o movimento afastando-se do observador. **Alternativa A.**"
  },
  {
   "id": "ime14-d01",

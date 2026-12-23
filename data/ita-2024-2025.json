@@ -19,7 +19,8 @@
    "$2D$",
    "$2\\sqrt{2}D$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Instante em que a velocidade média é nula.** A partícula volta à posição inicial:\n\n$$x(0)=\\sqrt{D^2+D^2}=\\sqrt2D$$\n\n$$\\sqrt{D^2+(Vt-D)^2}=\\sqrt2D\\ \\Rightarrow\\ Vt-D=D\\ \\Rightarrow\\ t=\\frac{2D}{V}$$\n\n**Movimento.** A posição diminui até o mínimo $x=D$, em $t=\\dfrac DV$, e depois aumenta de volta até $\\sqrt2D$.\n\n**Distância percorrida:**\n\n$$2(\\sqrt2D-D)=2(\\sqrt2-1)D$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita25-f14",
@@ -43,7 +44,8 @@
    "$\\dfrac{1}{2}\\sqrt{a_0\\ell+2gR}$",
    "$\\sqrt{2(a_0\\ell+2gR)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**De A a B:** $v_B^2=2a_0\\ell$.\n\n**De B a C.** O carrinho desce $2R$ sem atrito:\n\n$$v_C^2=v_B^2+2g(2R)=2a_0\\ell+4gR$$\n\n**Colisão em D.** Os carrinhos têm massas iguais e seguem juntos:\n\n$$mv_C=2mv'\\ \\Rightarrow\\ v'=\\frac12\\sqrt{2a_0\\ell+4gR}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita25-f15",
@@ -65,7 +67,8 @@
    "$4\\times10^{9}\\ \\mathrm{m}$",
    "$6\\times10^{9}\\ \\mathrm{m}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Entre a lua cheia e a nova passa meio ciclo de fases, então o período é de cerca de $2\\cdot58=116$ dias. Na estimativa, desprezamos a diferença entre o período das fases e o de revolução.\n\n$$T=116\\cdot86400\\approx1{,}0\\cdot10^7\\ \\mathrm{s}$$\n\n**Terceira lei de Kepler**, com $M=6\\cdot10^{24}\\ \\mathrm{kg}$:\n\n$$r^3=\\frac{GMT^2}{4\\pi^2}\\approx\\frac{4{,}0\\cdot10^{14}\\cdot1{,}0\\cdot10^{14}}{39{,}5}\\approx1{,}0\\cdot10^{27}\\ \\Rightarrow\\ r\\approx1\\cdot10^9\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita25-f16",
@@ -87,7 +90,8 @@
    "2,3",
    "1,0"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Constantes elásticas.** $T_1=2T_2=3T_3$ e $T=2\\pi\\sqrt{\\dfrac mk}$, logo\n\n$$k_2=4k_1\\qquad k_3=9k_1$$\n\n**Molas em série:**\n\n$$\\frac1k=\\frac{1}{k_1}\\left(1+\\frac14+\\frac19\\right)=\\frac{49}{36k_1}\\ \\Rightarrow\\ k=\\frac{36}{49}k_1$$\n\n**Razão entre as frequências**, com massa $4m$ no sistema em série:\n\n$$\\frac{f_1}{f_s}=\\sqrt{\\frac{k_1}{m}\\cdot\\frac{4m}{k}}=2\\cdot\\frac76=\\frac73\\approx2{,}3$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita25-f17",
@@ -109,7 +113,8 @@
    "$\\dfrac{3}{8}L$",
    "$\\dfrac{3}{4}L$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Tomamos os momentos em relação à articulação. O ângulo da barra se cancela, pois todas as forças são verticais. Seja $P$ o peso da barra e $W$ o empuxo que ela teria totalmente submersa.\n\n**Caso (a).** O empuxo $\\dfrac W4$ atua no meio da parte submersa, a $\\dfrac{7L}{8}$ da articulação:\n\n$$P\\frac L2=\\frac W4\\cdot\\frac{7L}{8}\\ \\Rightarrow\\ P=\\frac{7W}{16}$$\n\n**Caso (b).** Seja $s$ a fração submersa. O objeto pontual, de peso $\\dfrac P2$, tem volume desprezível:\n\n$$P\\frac L2+\\frac P2L=Ws\\left(L-\\frac{sL}{2}\\right)\\ \\Rightarrow\\ \\frac{7}{16}=s-\\frac{s^2}{2}$$\n\n$$s^2-2s+\\frac78=0\\ \\Rightarrow\\ s=1-\\frac{\\sqrt2}{4}$$\n\nO comprimento submerso é $L\\left(1-\\dfrac{\\sqrt2}{4}\\right)$. **Alternativa B.**"
  },
  {
   "id": "ita25-f18",
@@ -133,7 +138,8 @@
    "$\\sqrt{\\dfrac{2Q}{k}+\\left(\\dfrac{P_0A}{k}\\right)^2}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O processo descrito não é possível nas condições dadas.\n\n**Conta que o enunciado sugere.** No início, a mola equilibra a pressão do gás, com compressão $x_0=\\dfrac{P_0A}{k}$. No processo isotérmico a energia interna do gás não muda, e todo o calor vira trabalho sobre a mola:\n\n$$Q=\\frac{kx^2}{2}-\\frac{kx_0^2}{2}\\ \\Rightarrow\\ x=\\sqrt{\\frac{2Q}{k}+\\left(\\frac{P_0A}{k}\\right)^2}$$\n\nEssa é a expressão da alternativa E.\n\n**Inconsistência.** Em um processo reversível, o êmbolo passa por estados de equilíbrio, com $PA=kx$ em todos eles. Na expansão, $x$ aumenta, e a pressão teria de aumentar. Em uma expansão isotérmica, porém, a pressão diminui. As duas condições não podem valer ao mesmo tempo."
  },
  {
   "id": "ita25-f19",
@@ -155,7 +161,8 @@
    "$40\\log\\left(\\dfrac{R_1}{R_2}\\right)$",
    "$80\\log\\left(\\dfrac{R_1}{R_2}\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A potência sonora que chega ao pistão maior é toda transferida ao menor, então a intensidade varia com o inverso da área:\n\n$$I_1\\,\\pi R_1^2=I_2\\,\\pi R_2^2\\ \\Rightarrow\\ \\frac{I_2}{I_1}=\\left(\\frac{R_1}{R_2}\\right)^2$$\n\n**Amplificação em decibéis:**\n\n$$\\Delta\\beta=10\\log\\frac{I_2}{I_1}=20\\log\\left(\\frac{R_1}{R_2}\\right)$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita25-f20",
@@ -177,7 +184,8 @@
    "apenas II e III.",
    "I, II e III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**I, incorreta.** O ângulo de espalhamento depende do ponto em que o raio atinge a gotícula. Raios de uma mesma cor emergem em várias direções, com concentração maior perto de um ângulo próprio de cada cor (cerca de $42^\\circ$ para o vermelho).\n\n**II, correta.** A luz refrata ao entrar na gota, reflete na superfície interna e refrata ao sair.\n\n**III, correta.** A luz solar contém todas as cores, e o índice de refração da água varia com o comprimento de onda, o que separa essas cores. **Alternativa D.**"
  },
  {
   "id": "ita25-f21",
@@ -200,7 +208,8 @@
    "$\\dfrac{\\varepsilon_0L^2}{a}(3{,}2\\kappa_o+1{,}8\\kappa_a)$",
    "$\\dfrac{\\varepsilon_0L^2}{a}(1{,}6\\kappa_o+6{,}4\\kappa_a)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Parte na água.** Seja $x$ a fração da altura do cubo imersa na água. O empuxo dos dois líquidos equilibra o peso:\n\n$$0{,}90(1-x)+1{,}0x=0{,}92\\ \\Rightarrow\\ x=0{,}2$$\n\n**Distâncias.** O cubo está centralizado, então cada face lateral dista $\\dfrac a2$ do tanque. A face superior está no nível da abertura, então a inferior dista $a$ do fundo.\n\n**Capacitores em paralelo:**\n\n- laterais no óleo: $4\\cdot\\dfrac{\\kappa_o\\varepsilon_0L\\cdot0{,}8L}{a/2}=6{,}4\\kappa_o\\dfrac{\\varepsilon_0L^2}{a}$;\n- laterais na água: $4\\cdot\\dfrac{\\kappa_a\\varepsilon_0L\\cdot0{,}2L}{a/2}=1{,}6\\kappa_a\\dfrac{\\varepsilon_0L^2}{a}$;\n- fundo na água: $\\kappa_a\\dfrac{\\varepsilon_0L^2}{a}$.\n\n$$C=\\frac{\\varepsilon_0L^2}{a}(6{,}4\\kappa_o+2{,}6\\kappa_a)$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita25-f22",
@@ -222,7 +231,8 @@
    "$20\\ \\Omega$",
    "$50\\ \\Omega$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O circuito é uma ponte de Wheatstone. Ela está equilibrada quando o voltímetro indica zero, o que o gráfico mostra em $R_2=60\\ \\Omega$.\n\n**Condição de equilíbrio:**\n\n$$R_xR_2=R_1R_3\\ \\Rightarrow\\ R_x=\\frac{20\\cdot30}{60}=10\\ \\Omega$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita25-f23",
@@ -244,7 +254,8 @@
    "6,7 A",
    "8,5 A"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Circunferência.** Os três pontos estão no plano $xy$. O centro é $(2,\\,0,\\,0)$ e o raio é $2\\ \\mathrm{m}$.\n\n**Força eletromotriz.** Só a componente $z$ do campo é perpendicular ao plano e produz fluxo:\n\n$$|\\varepsilon|=12\\cdot\\pi\\cdot2^2=48\\pi\\ \\mathrm{V}$$\n\n**Resistência:** $3\\cdot2\\pi\\cdot2=12\\pi\\ \\Omega$.\n\n**Corrente:**\n\n$$I=\\frac{48\\pi}{12\\pi}=4{,}0\\ \\mathrm{A}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita25-f24",
@@ -266,7 +277,8 @@
    "640 nm",
    "653 nm"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**À temperatura ambiente.** O fóton espalhado tem comprimento de onda menor e mais energia que o incidente. Ele absorveu um *quantum* vibracional do cristal:\n\n$$\\Delta E=hc\\left(\\frac{1}{590}-\\frac{1}{620}\\right)$$\n\n**Perto do zero absoluto.** O cristal está no estado fundamental e não tem energia vibracional para ceder. O fóton só pode perder o mesmo *quantum*:\n\n$$\\frac1\\lambda=\\frac{1}{620}-\\left(\\frac{1}{590}-\\frac{1}{620}\\right)=\\frac{2}{620}-\\frac{1}{590}\\approx1{,}531\\cdot10^{-3}\\ \\mathrm{nm^{-1}}$$\n\n$$\\lambda\\approx653\\ \\mathrm{nm}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita25-d01",

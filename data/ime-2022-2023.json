@@ -18,7 +18,8 @@
    "$9$",
    "$10$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Massas** (em gramas, com $L$ em cm):\n\n- chapa: 6 faces de área $L^2$, massa $6L^2S$;\n- óleo: $0{,}8\\cdot0{,}20L^3=0{,}16L^3$.\n\n**Empuxo.** A parte submersa tem altura $0{,}76L$, então a massa de água deslocada é $1\\cdot0{,}76L^3$.\n\n**Equilíbrio:**\n\n$$0{,}76L^3=6L^2S+0{,}16L^3\\ \\Rightarrow\\ 0{,}60L=6S\\ \\Rightarrow\\ \\frac LS=10\\ \\mathrm{cm^3/g}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime23-f17",
@@ -40,7 +41,8 @@
    "$17$",
    "$20$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Potência do aquecedor:**\n\n$$P=\\frac{V^2}{R}=\\frac{600^2}{5}=72000\\ \\mathrm{W}$$\n\n**Massa a aquecer.** Durante o tempo $t$ (em minutos), entram $10t$ litros a $20\\ {}^\\circ\\mathrm{C}$. Toda a água, $220+10t$ kg, passa de $20\\ {}^\\circ\\mathrm{C}$ a $60\\ {}^\\circ\\mathrm{C}$.\n\n**Balanço de energia:**\n\n$$72000\\cdot60\\,t=(220+10t)\\cdot4200\\cdot40$$\n\n$$4{,}32\\cdot10^6\\,t=1{,}68\\cdot10^5\\,(220+10t)\\ \\Rightarrow\\ 25{,}71\\,t=220+10t$$\n\n$$t=\\frac{220}{15{,}71}\\approx14\\ \\mathrm{min}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime23-f18",
@@ -61,7 +63,8 @@
    "$\\dfrac{1-\\left(\\dfrac{\\lambda_r}{\\lambda_g}\\right)^2}{1+\\left(\\dfrac{\\lambda_r}{\\lambda_g}\\right)^2}\\,c$",
    "$\\dfrac{1+\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)}{1-\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)}\\,c$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O semáforo estava vermelho ($\\lambda_r$), e o físico, ao se aproximar, via verde ($\\lambda_g<\\lambda_r$). Pelo efeito Doppler relativístico na aproximação, com $\\beta=v/c$:\n\n$$\\frac{\\lambda_g}{\\lambda_r}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}$$\n\nElevando ao quadrado e isolando $\\beta$:\n\n$$\\left(\\frac{\\lambda_g}{\\lambda_r}\\right)^2(1+\\beta)=1-\\beta\\ \\Rightarrow\\ v=\\frac{1-\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)^2}{1+\\left(\\dfrac{\\lambda_g}{\\lambda_r}\\right)^2}\\,c$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime23-f19",
@@ -83,7 +86,8 @@
    "$4$",
    "$2\\sqrt{3}/3$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A partícula solta converte toda a energia potencial elétrica em energia cinética.\n\n**Experimento A** (massa $2m$, cargas $Q$ e $2Q$, distância $d$):\n\n$$\\frac{kQ\\cdot2Q}{d}=\\frac{2m\\,v_A^2}{2}\\ \\Rightarrow\\ v_A^2=\\frac{2kQ^2}{md}$$\n\n**Experimento B** (massa $6m$, cargas $Q$ e $3Q$, distância $2d$):\n\n$$\\frac{kQ\\cdot3Q}{2d}=\\frac{6m\\,v_B^2}{2}\\ \\Rightarrow\\ v_B^2=\\frac{kQ^2}{2md}$$\n\n**Razão:**\n\n$$\\frac{v_A^2}{v_B^2}=4\\ \\Rightarrow\\ \\frac{v_A}{v_B}=2$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime23-f20",
@@ -106,7 +110,8 @@
    "$\\dfrac{f}{v}\\left\\{v-\\sqrt{2gL[1-\\cos(\\theta_{max})]}\\right\\}$",
    "$\\dfrac{fv}{v-\\sqrt{2gL\\cos(\\theta_{max})}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O observador está praticamente no ponto mais baixo da trajetória. A frequência é máxima quando a fonte se aproxima dele com a maior velocidade, que é atingida justamente ao chegar a esse ponto.\n\n**Conservação da energia:**\n\n$$mgL(1-\\cos\\theta_{max})=\\frac{mu^2}{2}\\ \\Rightarrow\\ u=\\sqrt{2gL(1-\\cos\\theta_{max})}$$\n\n**Efeito Doppler** (fonte se aproximando, observador parado):\n\n$$f_{max}=\\frac{fv}{v-u}=\\frac{fv}{v-\\sqrt{2gL[1-\\cos(\\theta_{max})]}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime23-f21",
@@ -127,7 +132,8 @@
    "$9{,}1$",
    "$14{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Tomamos os momentos em relação ao apoio.\n\n- Força de $20\\ \\mathrm{N}$ para cima, a $20\\ \\mathrm{m}$ à esquerda: $400\\ \\mathrm{N\\cdot m}$ no sentido horário.\n- Força de $40\\ \\mathrm{N}$ para baixo, a $x$ à esquerda: $40x$ no sentido anti-horário.\n- Força de $40\\ \\mathrm{N}$ inclinada de $30^\\circ$: só a componente vertical, $40\\,\\mathrm{sen}\\,30^\\circ=20\\ \\mathrm{N}$, tem momento, igual a $20\\cdot8=160\\ \\mathrm{N\\cdot m}$ no sentido anti-horário.\n\n$$40x+160=400\\ \\Rightarrow\\ x=6{,}0\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime23-f22",
@@ -148,7 +154,8 @@
    "$0{,}60$",
    "$0{,}80$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Para a mesma diferença de temperatura, a taxa de transferência é inversamente proporcional à resistência térmica. Por unidade de área:\n\n$$\\frac{q_2}{q_1}=\\frac{e/k}{e/k+e_p/k_p}=0{,}4\\ \\Rightarrow\\ \\frac{e_p}{k_p}=1{,}5\\,\\frac ek$$\n\nCom $e=10\\ \\mathrm{cm}$ e $e_p=0{,}6\\ \\mathrm{cm}$:\n\n$$\\frac{k_p}{k}=\\frac{e_p}{1{,}5\\,e}=\\frac{0{,}6}{15}=0{,}04$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime23-f23",
@@ -171,7 +178,8 @@
    "$\\sqrt{17}$",
    "$\\sqrt{53}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Instante do choque.** As duas coordenadas devem coincidir:\n\n- $x$: $t^2-9t+13=-2t+3\\ \\Rightarrow\\ t^2-7t+10=0\\ \\Rightarrow\\ t=2$ ou $t=5$;\n- $y$: $t-2=t^2-7t+13\\ \\Rightarrow\\ t^2-8t+15=0\\ \\Rightarrow\\ t=3$ ou $t=5$.\n\nLogo $t_{choque}=5$.\n\n**Velocidades antes do choque:**\n\n$$\\vec v_A=(2t-9,\\ 1)=(1,\\,1)\\qquad\\vec v_B=(-2,\\ 2t-7)=(-2,\\,3)$$\n\n**Conservação da quantidade de movimento.** As massas são iguais, então a soma das velocidades não muda no choque:\n\n$$\\vec v_A'+\\vec v_B'=(-1,\\,4)\\ \\Rightarrow\\ |\\vec v_A'+\\vec v_B'|=\\sqrt{1+16}=\\sqrt{17}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime23-f24",
@@ -194,7 +202,8 @@
    "$\\dfrac{9(mg+EQ)}{4m}$",
    "$\\dfrac{(mg+EQ)}{8m}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O plano positivo atrai a carga $-Q$, então a força elétrica $EQ$ e o peso $mg$ são ambos para baixo.\n\nAs roldanas estão em contato e giram sem deslizar: os pontos dos dois perímetros têm a mesma velocidade $v$ da partícula. Como toda a massa de cada anel está no perímetro, a energia cinética de cada um é $\\dfrac12Mv^2$.\n\n**Energia**, para uma descida $h$:\n\n$$(mg+EQ)h=\\frac{mv^2}{2}+\\frac{mv^2}{2}+\\frac{2mv^2}{2}=2mv^2$$\n\nCom $v^2=2ah$:\n\n$$(mg+EQ)h=4mah\\ \\Rightarrow\\ a=\\frac{mg+EQ}{4m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime23-f25",
@@ -217,7 +226,8 @@
    "$2(2+\\sqrt{2})A$ e $\\sqrt{2}A\\sqrt{k/m}$",
    "$2(2+\\sqrt{2})A$ e $2\\sqrt{2}A\\sqrt{k/m}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Colocamos a partícula em $x=0$ e contamos o tempo a partir do instante em que o espelho da esquerda a toca. Esse ponto é o extremo direito da oscilação dele:\n\n$$x_1=-A+A\\cos\\omega t\\qquad\\omega=\\sqrt{\\frac km}$$\n\nO espelho da direita toca a partícula no seu extremo esquerdo, então oscila em torno de $x=A$. Em $t=0$ ele passa pelo centro afastando-se, com velocidade máxima:\n\n$$x_2=A+A\\,\\mathrm{sen}\\,\\omega t$$\n\n**Imagens.** Em cada espelho, a imagem está em $2x_1$ e $2x_2$. A distância entre elas é\n\n$$D=2(x_2-x_1)=4A+2A(\\mathrm{sen}\\,\\omega t-\\cos\\omega t)$$\n\nO termo entre parênteses tem máximo $\\sqrt2$:\n\n$$D_{max}=4A+2\\sqrt2A=2(2+\\sqrt2)A$$\n\n**Velocidade relativa:**\n\n$$\\frac{dD}{dt}=2A\\omega(\\cos\\omega t+\\mathrm{sen}\\,\\omega t)\\ \\Rightarrow\\ v_{max}=2\\sqrt2\\,A\\sqrt{\\frac km}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime23-f26",
@@ -241,7 +251,8 @@
    "$mg\\alpha cT/2$ e $k(\\alpha TL)^2/16$",
    "$mg\\alpha cT$ e $k(\\alpha TL)^2/8$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Dilatação da barra:** $\\Delta c=\\alpha cT$. A extremidade superior é fixa, então a inferior desce $\\Delta c$.\n\n**Trabalho do peso.** O centro de massa, no meio da barra, desce metade desse valor:\n\n$$W=mg\\,\\frac{\\alpha cT}{2}$$\n\n**Energia no apoio elástico.** A gangorra gira em torno do pino. A ponta horizontal (braço $2L$) desce $\\alpha cT$, e a ponta vertical (braço $L$) desloca-se metade disso:\n\n$$x=\\frac{\\alpha cT}{2}\\ \\Rightarrow\\ E=\\frac{kx^2}{2}=\\frac{k(\\alpha cT)^2}{8}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime23-f27",
@@ -264,7 +275,8 @@
    "$72$",
    "$96$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O circuito é simétrico em relação ao eixo vertical da fonte. Os extremos do resistor de $10\\ \\Omega$ têm o mesmo potencial, e ele não é percorrido por corrente.\n\n**Cada metade do circuito:**\n\n- parte de cima: $1+3=4\\ \\Omega$ em paralelo com $12\\ \\Omega$, o que dá $3\\ \\Omega$;\n- parte de baixo: $2+4=6\\ \\Omega$ em paralelo com $30\\ \\Omega$, o que dá $5\\ \\Omega$.\n\nCada metade vale $8\\ \\Omega$. As duas metades em paralelo dão $R_{eq}=4\\ \\Omega$:\n\n$$P=\\frac{12^2}{4}=36\\ \\mathrm{W}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime23-f28",
@@ -285,7 +297,8 @@
    "$0{,}26$ e $0{,}59$",
    "$0{,}22$ e $0{,}59$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A distância entre fendas consecutivas é\n\n$$d=\\frac{1\\ \\mathrm{cm}}{4000}=2{,}5\\cdot10^{-6}\\ \\mathrm{m}$$\n\nOs máximos da rede obedecem a $d\\,\\mathrm{sen}\\,\\theta=m\\lambda$:\n\n$$\\mathrm{sen}\\,\\theta_1=\\frac{5{,}5\\cdot10^{-7}}{2{,}5\\cdot10^{-6}}=0{,}22\\qquad\\mathrm{sen}\\,\\theta_2=2\\cdot0{,}22=0{,}44$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime23-f29",
@@ -307,7 +320,8 @@
    "$\\dfrac{3}{4}\\left(\\dfrac{I\\pi}{QB}\\right)$",
    "$\\dfrac{7}{12}\\left(\\dfrac{I\\pi}{QB}\\right)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O campo magnético não altera o módulo da velocidade, e os choques inelásticos conservam a quantidade de movimento. Em todos os trechos, o conjunto em movimento tem quantidade de movimento de módulo $I$.\n\nO raio da trajetória é $r=\\dfrac{p}{qB}=\\dfrac{I}{qB}$, com a carga total do conjunto:\n\n- trecho 1–2: carga $Q$, $r_1=\\dfrac{I}{QB}$;\n- trecho 2–3: carga $Q+2Q=3Q$, $r_2=\\dfrac{I}{3QB}$;\n- trecho 3–final: carga $3Q+3Q=6Q$, $r_3=\\dfrac{I}{6QB}$.\n\nCada trecho é um quarto de circunferência, de comprimento $\\dfrac{\\pi r}{2}$:\n\n$$d=\\frac\\pi2\\cdot\\frac{I}{QB}\\left(1+\\frac13+\\frac16\\right)=\\frac34\\left(\\frac{I\\pi}{QB}\\right)$$\n\nA figura não está em escala. **Alternativa D.**"
  },
  {
   "id": "ime23-f30",
@@ -330,7 +344,8 @@
    "$7{,}00$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado do cálculo não aparece entre as alternativas.\n\n**Distância focal** de uma lente plano-convexa no ar:\n\n$$\\frac1f=(n-1)\\frac1R\\ \\Rightarrow\\ f=\\frac{R}{n-1}$$\n\n**Índices nos extremos do intervalo:**\n\n$$n(0{,}4)=1{,}5+\\frac{0{,}00784}{0{,}16}=1{,}549\\qquad n(0{,}7)=1{,}5+\\frac{0{,}00784}{0{,}49}=1{,}516$$\n\n**Distâncias focais:**\n\n$$f(0{,}4)=\\frac{7}{0{,}549}\\approx12{,}75\\ \\mathrm{cm}\\qquad f(0{,}7)=\\frac{7}{0{,}516}\\approx13{,}57\\ \\mathrm{cm}$$\n\n**Ajuste máximo**, com $\\Delta L=0$ no menor foco:\n\n$$\\Delta L_{max}\\approx13{,}57-12{,}75\\approx0{,}82\\ \\mathrm{cm}$$\n\nO valor mais próximo nas alternativas é $0{,}70\\ \\mathrm{cm}$, que não corresponde ao resultado."
  },
  {
   "id": "ime23-d01",

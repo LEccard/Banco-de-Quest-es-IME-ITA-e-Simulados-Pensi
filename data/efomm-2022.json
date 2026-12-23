@@ -18,7 +18,8 @@
    "34,0 cal",
    "39,0 cal"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Para manter a temperatura da sala, a fonte deve repor o calor conduzido pelo vidro a cada segundo:\n\n$$\\phi=\\frac{kA\\,\\Delta\\theta}{e}=\\frac{2{,}0\\cdot10^{-3}\\cdot100\\cdot(25-8)}{1{,}0}=3{,}4\\ \\mathrm{cal/s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm22-f22",
@@ -40,7 +41,8 @@
    "$22\\ {}^\\circ\\mathrm{C}$",
    "$25\\ {}^\\circ\\mathrm{C}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Potência:** $\\dfrac{14\\,000}{4}=3500\\ \\mathrm{cal/s}$.\n\n**Vazão em massa:** $\\dfrac{15\\,000}{60}=250\\ \\mathrm{g/s}$.\n\n**Aquecimento da água:**\n\n$$3500=250\\cdot1\\cdot\\Delta\\theta\\ \\Rightarrow\\ \\Delta\\theta=14\\ {}^\\circ\\mathrm{C}$$\n\n$$\\theta=8+14=22\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm22-f23",
@@ -63,7 +65,8 @@
    "70"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** as frequências dadas não são compatíveis com uma corda fixa nas duas extremidades.\n\n**Cálculo previsto.** Duas frequências de ressonância consecutivas diferem da frequência fundamental:\n\n$$f_1=1500-1300=200\\ \\mathrm{Hz}\\ \\Rightarrow\\ v=2Lf_1=240\\ \\mathrm{m/s}$$\n\n$$T=\\mu v^2=\\frac{0{,}52\\cdot10^{-3}}{0{,}60}\\cdot240^2\\approx50\\ \\mathrm{N}$$\n\n**Inconsistência.** As frequências de ressonância deveriam ser múltiplos inteiros de $200\\ \\mathrm{Hz}$. Porém, $\\dfrac{1300}{200}=6{,}5$ e $\\dfrac{1500}{200}=7{,}5$."
  },
  {
   "id": "efomm22-f24",
@@ -85,7 +88,8 @@
    "$\\dfrac{Mv}{\\sqrt{Km}}$",
    "$\\dfrac{Mv}{\\sqrt{K(M+m)}}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Colisão totalmente inelástica:**\n\n$$mv=(M+m)V\\ \\Rightarrow\\ V=\\frac{mv}{M+m}$$\n\n**Oscilação.** A energia cinética do conjunto se transforma em energia elástica:\n\n$$\\frac{(M+m)V^2}{2}=\\frac{KA^2}{2}\\ \\Rightarrow\\ A=V\\sqrt{\\frac{M+m}{K}}=\\frac{mv}{\\sqrt{K(M+m)}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm22-f25",
@@ -107,7 +111,8 @@
    "Somente I é verdadeira.",
    "Somente II é verdadeira."
   ],
-  "g": 1
+  "g": 1,
+  "res": "- **I, verdadeira:** a difração é acentuada quando o comprimento de onda é da ordem das dimensões do obstáculo ou maior.\n- **II, falsa:** na extremidade fixa, o pulso reflete com inversão de fase.\n- **III, verdadeira:** a frequência depende da fonte e não muda na refração. Mudam a velocidade e o comprimento de onda.\n\n**Alternativa B.**"
  },
  {
   "id": "efomm22-f26",
@@ -129,7 +134,8 @@
    "219",
    "258"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Rendimento da máquina:** $\\eta=\\dfrac{400}{1000}=0{,}40$.\n\n**Rendimento de Carnot:**\n\n$$\\eta_C=\\frac{0{,}40}{0{,}70}=\\frac47$$\n\n**Fonte fria**, com $T_Q=873\\ \\mathrm{K}$:\n\n$$1-\\frac{T_F}{873}=\\frac47\\ \\Rightarrow\\ T_F=\\frac37\\cdot873\\approx374\\ \\mathrm{K}\\approx101\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm22-f27",
@@ -150,7 +156,8 @@
    "1,39",
    "1,47"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Para pequenos ângulos, a profundidade aparente é a profundidade real dividida pelo índice de refração do fluido:\n\n$$n=\\frac{h_{real}}{h_{ap}}=\\frac{5{,}0}{3{,}4}\\approx1{,}47$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm22-f28",
@@ -172,7 +179,8 @@
    "5,45",
    "6,25"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A barra desce pela reta vertical que passa por $(1,1)$, a $45^\\circ$ dos eixos. As hastes da hélice passam por essa direção após girar $45^\\circ$, $135^\\circ$, etc.\n\n**Primeira passagem:**\n\n$$\\frac\\pi4=\\frac12\\cdot\\frac{2\\pi}{3}t^2\\ \\Rightarrow\\ t^2=\\frac34\\ \\mathrm{s^2}$$\n\nA barra caiu $5\\cdot\\dfrac34=3{,}75\\ \\mathrm{m}$, e a extremidade inferior ainda está acima do plano da hélice. Não há contato.\n\n**Segunda passagem:**\n\n$$\\frac{3\\pi}{4}=\\frac{\\pi}{3}t^2\\ \\Rightarrow\\ t^2=\\frac94\\ \\mathrm{s^2}$$\n\nA barra caiu $5\\cdot\\dfrac94=11{,}25\\ \\mathrm{m}$. A extremidade inferior está $11{,}25-5=6{,}25\\ \\mathrm{m}$ abaixo do plano da hélice, e essa é a distância pedida. **Alternativa E.**"
  },
  {
   "id": "efomm22-f29",
@@ -194,7 +202,8 @@
    "72 V",
    "110 V"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Calor necessário.** Os $5\\ \\mathrm{kg}$ de água são aquecidos até $100\\ {}^\\circ\\mathrm{C}$, e $2\\ \\mathrm{kg}$ são vaporizados:\n\n$$Q=5\\cdot4{,}0\\cdot90+2\\cdot2230=1800+4460=6260\\ \\mathrm{kJ}$$\n\n**Potência**, em $1800\\ \\mathrm{s}$:\n\n$$P=\\frac{6260\\cdot10^3}{1800}\\approx3478\\ \\mathrm{W}$$\n\n**Fem:**\n\n$$P=\\frac{\\varepsilon^2}{R}\\ \\Rightarrow\\ \\varepsilon=\\sqrt{3478\\cdot1{,}0}\\approx59\\ \\mathrm{V}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm22-f30",
@@ -216,7 +225,8 @@
    "$-20{,}0\\ \\mu\\mathrm{C}$",
    "$-37{,}5\\ \\mu\\mathrm{C}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Aceleração.** Para a mesma altura, $h=\\dfrac{at^2}{2}$. Com o dobro do tempo, a aceleração é $\\dfrac g4$.\n\n**Força elétrica.** Ela reduz a aceleração, e portanto aponta para cima, no sentido do campo. A carga é positiva:\n\n$$mg-qE=\\frac{mg}{4}\\ \\Rightarrow\\ q=\\frac{3mg}{4E}=\\frac{3\\cdot5}{4\\cdot3{,}75\\cdot10^5}=10{,}0\\ \\mu\\mathrm{C}$$\n\n**Alternativa B.**"
  },
  {
   "id": "efomm22-f31",
@@ -237,7 +247,8 @@
    "ao pousarem com as patas num mesmo fio, a corrente não flui pelo seu corpo.",
    "pousam no fio somente em dias ensolarados."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Com as duas patas no mesmo fio, a resistência do trecho de fio entre elas é muito pequena, e a diferença de potencial entre as patas é praticamente nula. A corrente segue pelo fio, e não pelo corpo do pássaro. **Alternativa D.**"
  },
  {
   "id": "efomm22-f32",
@@ -259,7 +270,8 @@
    "$2{,}0\\times10^{-3}\\ \\mathrm{T}$",
    "$4{,}0\\times10^{-3}\\ \\mathrm{T}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Velocidade ao chegar ao solo:**\n\n$$v=\\sqrt{2gh}=\\sqrt{2\\cdot10\\cdot20}=20\\ \\mathrm{m/s}$$\n\n**Campo de uma carga em movimento.** O ponto P está a $1{,}0\\ \\mathrm{m}$ da carga, em direção perpendicular à velocidade:\n\n$$B=\\frac{\\mu_0}{4\\pi}\\cdot\\frac{qv}{r^2}=10^{-7}\\cdot\\frac{2{,}0\\cdot10^3\\cdot20}{1^2}=4{,}0\\cdot10^{-3}\\ \\mathrm{T}$$\n\n**Alternativa E.**"
  },
  {
   "id": "efomm22-f33",
@@ -280,7 +292,8 @@
    "-54.000",
    "-56.000"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Na horizontal, só a força de arrasto atua. Seu trabalho é a variação da energia cinética:\n\n$$W=\\frac{1000}{2}(2^2-10^2)=-48\\,000\\ \\mathrm{J}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm22-f34",
@@ -301,7 +314,8 @@
    "12,0 mA, no sentido anti-horário.",
    "3,0 mA, no sentido anti-horário."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Taxa de variação do campo:**\n\n$$\\frac{\\Delta B}{\\Delta t}=\\frac{9{,}0-3{,}0}{3{,}0-1{,}0}=3{,}0\\ \\mathrm{mT/s}$$\n\n**Corrente**, com área de $0{,}04\\ \\mathrm{m^2}$:\n\n$$i=\\frac{3{,}0\\cdot10^{-3}\\cdot0{,}04}{10\\cdot10^{-3}}=12\\cdot10^{-3}\\ \\mathrm{A}=12{,}0\\ \\mathrm{mA}$$\n\n**Sentido.** O fluxo para cima aumenta, e a corrente induzida cria um campo para baixo. Vista de cima, ela é horária. **Alternativa C.**"
  },
  {
   "id": "efomm22-f35",
@@ -323,7 +337,8 @@
    "0,5",
    "0,1"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Com o capacitor carregado, não passa corrente por ele. A tensão nele é a mesma do resistor:\n\n$$U=\\frac QC=\\frac{16}{2{,}0}=8\\ \\mathrm{V}$$\n\n**Corrente no gerador:**\n\n$$U=\\varepsilon-ri\\ \\Rightarrow\\ 8=10-1\\cdot i\\ \\Rightarrow\\ i=2\\ \\mathrm{A}$$\n\n$$R=\\frac Ui=\\frac82=4\\ \\Omega$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm22-f36",
@@ -344,7 +359,8 @@
    "$6\\ \\mu\\mathrm{C}$",
    "$8\\ \\mu\\mathrm{C}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Equilíbrio da esfera A:**\n\n$$F=mg\\,\\mathrm{tg}\\,30^\\circ=180\\sqrt3\\cdot10^{-3}\\cdot10\\cdot\\frac{\\sqrt3}{3}=1{,}8\\ \\mathrm{N}$$\n\n**Lei de Coulomb**, com $|q_B|=2|q_A|$ e distância de $0{,}10\\ \\mathrm{m}$:\n\n$$1{,}8=\\frac{9\\cdot10^9\\cdot2q_A^2}{0{,}10^2}\\ \\Rightarrow\\ q_A^2=10^{-12}\\ \\Rightarrow\\ |q_A|=1\\ \\mu\\mathrm{C}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm22-f37",
@@ -370,7 +386,8 @@
    "$3/7$",
    "$5/11$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Forças.** A normal é $N=mg$. O atrito equilibra a força da corda. Na iminência de escorregar, $F=\\mu mg=\\dfrac{mg}{\\pi}$.\n\n**Braços em relação ao ponto de contato**, que fica na vertical do centro do semicírculo:\n\n- peso: $h\\,\\mathrm{sen}\\,\\theta=\\dfrac{4R}{3\\pi}\\mathrm{sen}\\,\\theta$;\n- força da corda, à altura da extremidade: $R-R\\,\\mathrm{sen}\\,\\theta$.\n\n**Torque nulo:**\n\n$$\\frac{mg}{\\pi}R(1-\\mathrm{sen}\\,\\theta)=mg\\,\\frac{4R}{3\\pi}\\mathrm{sen}\\,\\theta$$\n\n$$1-\\mathrm{sen}\\,\\theta=\\frac43\\mathrm{sen}\\,\\theta\\ \\Rightarrow\\ \\mathrm{sen}\\,\\theta=\\frac37$$\n\n**Alternativa D.**"
  },
  {
   "id": "efomm22-f38",
@@ -391,7 +408,8 @@
    "8,0",
    "9,0"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $x$ a elevação de $L_1$ no lado esquerdo. Os ramos são iguais, e $L_1$ desce $x$ no lado direito.\n\n**Alturas:** $L_3$ tem $3x$. O desnível de $L_1$ é $2x$, e $L_2$, com a superfície no mesmo nível de $L_3$, tem $3x+2x=5x$.\n\n**Pressões no nível da base de $L_2$:**\n\n$$d_3\\cdot3x+d_1\\cdot2x=d_2\\cdot5x$$\n\n$$6+2d_1=20\\ \\Rightarrow\\ d_1=7{,}0\\ \\mathrm{g/cm^3}$$\n\n**Alternativa C.**"
  },
  {
   "id": "efomm22-f39",
@@ -413,7 +431,8 @@
    "$7/20$",
    "$27/32$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Quantidade de movimento horizontal**, com $v$ para a esfera e $V$ para a pista:\n\n$$2v=10V\\qquad v+V=3\\ \\Rightarrow\\ V=0{,}5\\ \\mathrm{m/s},\\quad v=2{,}5\\ \\mathrm{m/s}$$\n\n**Energia:**\n\n$$mgh=\\frac{2\\cdot2{,}5^2}{2}+\\frac{10\\cdot0{,}5^2}{2}=7{,}5\\ \\mathrm{J}\\ \\Rightarrow\\ h=\\frac{7{,}5}{20}=\\frac38\\ \\mathrm{m}$$\n\n**Alternativa A.**"
  },
  {
   "id": "efomm22-f40",
@@ -435,6 +454,7 @@
    "$60-40\\sqrt{5}$",
    "$90-40\\sqrt{5}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Deformações da tira:**\n\n- na posição horizontal: $20-10=10\\ \\mathrm{cm}$;\n- puxada: comprimento $2\\sqrt{10^2+5^2}=10\\sqrt5\\ \\mathrm{cm}$, deformação $10(\\sqrt5-1)\\ \\mathrm{cm}$.\n\n**Energia cedida à esfera** até a tira voltar à horizontal:\n\n$$\\Delta E=\\frac{200}{2}\\cdot0{,}1^2\\left[(\\sqrt5-1)^2-1\\right]=5-2\\sqrt5\\ \\mathrm{J}$$\n\n**Altura total**, medida desde o ponto mais baixo:\n\n$$mgH=\\Delta E\\ \\Rightarrow\\ H=\\frac{5-2\\sqrt5}{0{,}01\\cdot10}=50-20\\sqrt5\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  }
 ]

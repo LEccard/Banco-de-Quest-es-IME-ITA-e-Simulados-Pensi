@@ -19,7 +19,8 @@
    "$\\dfrac{13}{2}\\left|\\dfrac{q}{m}\\right|$",
    "$13\\left|\\dfrac{q}{m}\\right|$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A aceleração em cada eixo é $\\dfrac qm$ vezes o campo. Integrando no tempo:\n\n$$v_x=-\\frac52\\cdot\\frac qm\\cos(2t)\\qquad v_y=6\\,\\frac qm\\,\\mathrm{sen}(2t)$$\n\nAs constantes de integração são nulas, pois a trajetória é uma elipse fechada e a partícula não tem velocidade média.\n\n$$v=\\left|\\frac qm\\right|\\sqrt{\\frac{25}{4}\\cos^2(2t)+36\\,\\mathrm{sen}^2(2t)}$$\n\nComo $36>\\dfrac{25}{4}$, o máximo ocorre quando $\\mathrm{sen}^2(2t)=1$:\n\n$$v_{max}=6\\left|\\frac qm\\right|$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime13-f17",
@@ -40,7 +41,8 @@
    "$[v\\,\\mathrm{sen}(\\theta)]/2d$",
    "$[v\\,\\mathrm{sen}^2(\\theta)]/2d$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Rotação do raio refletido.** A distância de A ao foguete é $\\dfrac{d}{\\mathrm{sen}\\,\\theta}$. A componente da velocidade do foguete perpendicular ao raio é $v\\,\\mathrm{sen}\\,\\theta$:\n\n$$\\omega_{raio}=\\frac{v\\,\\mathrm{sen}\\,\\theta}{d/\\mathrm{sen}\\,\\theta}=\\frac{v\\,\\mathrm{sen}^2(\\theta)}{d}$$\n\n**Rotação do espelho.** O raio incidente em A tem direção fixa. Quando um espelho gira um ângulo, o raio refletido gira o dobro:\n\n$$\\omega_{espelho}=\\frac{\\omega_{raio}}{2}=\\frac{v\\,\\mathrm{sen}^2(\\theta)}{2d}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime13-f18",
@@ -61,7 +63,8 @@
    "9",
    "12"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Posições possíveis da lente**, com $p=x$ e $p'=L-x$:\n\n$$\\frac{16}{3L}=\\frac1x+\\frac{1}{L-x}=\\frac{L}{x(L-x)}\\ \\Rightarrow\\ x(L-x)=\\frac{3L^2}{16}\\ \\Rightarrow\\ x=\\frac L4\\ \\text{ou}\\ x=\\frac{3L}{4}$$\n\n**Ampliações**, $|A|=\\dfrac{p'}{p}$:\n\n- $x=\\dfrac L4$: $|A_1|=3$;\n- $x=\\dfrac{3L}{4}$: $|A_2|=\\dfrac13$.\n\nA imagem descreve uma circunferência de raio $|A|r$ com a mesma velocidade angular do objeto, então a velocidade é proporcional à ampliação:\n\n$$\\frac{v_1}{v_2}=\\frac{3}{1/3}=9$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime13-f19",
@@ -83,7 +86,8 @@
    "3,00",
    "6,60"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A única força durante o voo é o peso, então a variação do momento linear é o impulso do peso: $|\\Delta\\vec p|=mgt$.\n\n**Tempo de voo.** A velocidade inicial faz $60^\\circ$ com a vertical: $v_{0y}=20\\cos60^\\circ=10\\ \\mathrm{m/s}$.\n\n$$-2{,}20=10t-5t^2\\ \\Rightarrow\\ 5t^2-10t-2{,}2=0\\ \\Rightarrow\\ t=2{,}2\\ \\mathrm{s}$$\n\n**Impulso:**\n\n$$|\\Delta\\vec p|=0{,}300\\cdot10\\cdot2{,}2=6{,}60\\ \\mathrm{kg\\cdot m/s}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime13-f20",
@@ -104,7 +108,8 @@
    "175",
    "200"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Pesos dos trechos da barra horizontal:** $6000\\ \\mathrm{N}$, a $0{,}5\\ \\mathrm{m}$ de B, e $8000\\ \\mathrm{N}$, a $1{,}5\\ \\mathrm{m}$ de B.\n\n**Cabo.** O comprimento é $\\sqrt{1{,}5^2+2^2}=2{,}5\\ \\mathrm{m}$, e o seno do ângulo com a barra é $\\dfrac{1{,}5}{2{,}5}=0{,}6$.\n\n**Momentos em relação a B:**\n\n$$T\\cdot0{,}6\\cdot2=6000\\cdot0{,}5+8000\\cdot1{,}5=15000\\ \\Rightarrow\\ T=12500\\ \\mathrm{N}$$\n\n**Tensão normal no cabo:**\n\n$$\\sigma=\\frac{12500\\ \\mathrm{N}}{100\\ \\mathrm{mm^2}}=125\\ \\mathrm{MPa}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime13-f21",
@@ -125,7 +130,8 @@
    "pode ser maior ou menor que o comprimento de onda da onda produzida na corda, dependendo das velocidades de propagação da onda sonora e da onda produzida na corda.",
    "pode ser maior ou menor que o comprimento de onda da onda produzida na corda, dependendo das frequências da onda sonora e da onda produzida na corda."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A corda força o ar a vibrar com a mesma frequência, então $f$ é igual nas duas ondas. O comprimento de onda é $\\lambda=\\dfrac vf$:\n\n$$\\frac{\\lambda_{som}}{\\lambda_{corda}}=\\frac{v_{som}}{v_{corda}}$$\n\nA velocidade na corda, $\\sqrt{T/\\mu}$, depende da tração e da densidade linear, e pode ser maior ou menor que a do som no ar. O comprimento de onda da onda sonora pode ser maior ou menor que o da onda na corda, conforme essas velocidades. **Alternativa D.**"
  },
  {
   "id": "ime13-f22",
@@ -146,7 +152,8 @@
    "$5\\pi\\times10^{-15}$",
    "$2{,}5\\pi\\times10^{-15}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Ângulo percorrido.** A partícula parte da distância horizontal $r$ do centro e atinge o anteparo à distância $d=\\dfrac{\\sqrt2}{2}r$:\n\n$$\\cos\\varphi=\\frac dr=\\frac{\\sqrt2}{2}\\ \\Rightarrow\\ \\varphi=\\frac\\pi4$$\n\n**Velocidade angular no campo magnético:**\n\n$$\\omega=\\frac{qB}{m}=\\frac{10\\cdot10^{-6}\\cdot0{,}5}{10\\cdot10^{-20}}=5\\cdot10^{13}\\ \\mathrm{rad/s}$$\n\n**Tempo:**\n\n$$t=\\frac\\varphi\\omega=\\frac{\\pi/4}{5\\cdot10^{13}}=5\\pi\\cdot10^{-15}\\ \\mathrm{s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime13-f23",
@@ -167,7 +174,8 @@
    "produto da velocidade pela raiz quadrada do comprimento.",
    "produto do comprimento pelo quadrado da velocidade."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pela lei de Fourier, $[k]=\\dfrac{\\text{potência}}{\\text{comprimento}\\times\\text{temperatura}}$. Logo $[k]\\cdot L$ já tem a dimensão de $\\gamma$ (potência sobre temperatura).\n\nO restante da expressão precisa ter a dimensão de comprimento:\n\n$$\\frac{[a]\\,L^3}{[v]^2}=L\\ \\Rightarrow\\ [v]^2=[a]\\,L^2=LT^{-2}\\cdot L^2=L^3T^{-2}$$\n\n$$[v]=L^{3/2}T^{-1}=(LT^{-1})\\cdot L^{1/2}$$\n\nÉ o produto de uma velocidade pela raiz quadrada de um comprimento. **Alternativa D.**"
  },
  {
   "id": "ime13-f24",
@@ -188,7 +196,8 @@
    "$\\dfrac{f}{1+\\dfrac uv\\cos(\\alpha)}$",
    "$\\dfrac{\\cos(\\alpha)}{1+\\dfrac uv}f$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A frequência medida é o número de frentes de onda que passam pelo observador por segundo. Só importa a velocidade relativa na direção de propagação.\n\nA componente da velocidade do observador nessa direção é $u\\cos(\\alpha)$, no mesmo sentido da onda. A velocidade da onda em relação a ele, nessa direção, é $v-u\\cos(\\alpha)$:\n\n$$f'=\\frac{v-u\\cos(\\alpha)}{\\lambda}=\\frac{v-u\\cos(\\alpha)}{v}\\,f=\\left[1-\\frac uv\\cos(\\alpha)\\right]f$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime13-f25",
@@ -209,7 +218,8 @@
    "$\\dfrac{qI}{2-q}$",
    "$\\dfrac12q(1+q)I$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Em cada interface, a fração transmitida é $q$ e a refletida é $1-q$.\n\n- O feixe que atravessa sem reflexões internas sai com $q\\cdot q\\,I=q^2I$.\n- Cada saída seguinte exige mais duas reflexões internas, com fator $(1-q)^2$.\n\nA intensidade total é a soma de uma progressão geométrica infinita:\n\n$$I_T=q^2I\\left[1+(1-q)^2+(1-q)^4+\\cdots\\right]=\\frac{q^2I}{1-(1-q)^2}=\\frac{q^2I}{q(2-q)}=\\frac{qI}{2-q}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime13-f26",
@@ -231,7 +241,8 @@
    "$(\\sqrt{17}+2)R$",
    "$18R$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Ponto P.** Ele está na altura do centro da circunferência. A normal $N$ é horizontal e o peso é vertical, então a resultante é\n\n$$\\sqrt{N^2+(mg)^2}=\\sqrt{17}\\,mg\\ \\Rightarrow\\ N=4mg$$\n\nA normal é a força centrípeta:\n\n$$\\frac{mv_P^2}{R}=4mg\\ \\Rightarrow\\ v_P^2=4gR$$\n\n**Conservação da energia**, de P (altura $R$) até o ponto mais alto da rampa:\n\n$$mgh_{max}=mgR+\\frac{mv_P^2}{2}=mgR+2mgR\\ \\Rightarrow\\ h_{max}=3R$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime13-f27",
@@ -252,7 +263,8 @@
    "64,0",
    "66,7"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Distância AB:** $20\\ \\mathrm{m/s}\\cdot600\\ \\mathrm{s}=12000\\ \\mathrm{m}$.\n\n| Trecho | Duração | Distância |\n|---|---|---|\n| $20\\ \\mathrm{m/s}$ até a metade | $300\\ \\mathrm{s}$ | $6000\\ \\mathrm{m}$ |\n| De $20$ a $10\\ \\mathrm{m/s}$ | $20\\ \\mathrm{s}$ | $300\\ \\mathrm{m}$ |\n| $10\\ \\mathrm{m/s}$ até $t=540\\ \\mathrm{s}$ | $220\\ \\mathrm{s}$ | $2200\\ \\mathrm{m}$ |\n| De $10$ a $30\\ \\mathrm{m/s}$ | $22\\ \\mathrm{s}$ | $440\\ \\mathrm{m}$ |\n\nAté aqui foram $8940\\ \\mathrm{m}$. Restam $3060\\ \\mathrm{m}$ a $30\\ \\mathrm{m/s}$, em $102\\ \\mathrm{s}$.\n\n$$t=540+22+102=664\\ \\mathrm{s}\\ \\Rightarrow\\ \\text{atraso}=664-600=64{,}0\\ \\mathrm{s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime13-f28",
@@ -274,7 +286,8 @@
    "o ponto $x=240\\ \\mathrm m$ está dentro do intervalo provável de ruptura do cabo.",
    "o ponto $x=210\\ \\mathrm m$ está dentro do intervalo provável de ruptura do cabo."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A corrente de $10\\ \\mathrm{A}$ se divide entre $R=10\\ \\Omega$ e o trecho do cabo até a ruptura, de resistência $0{,}01x$, que se fecha pela terra:\n\n$$V=10\\cdot\\frac{10\\cdot0{,}01x}{10+0{,}01x}$$\n\n**Leitura nominal**, $V=16{,}67\\ \\mathrm{V}$: resistência equivalente de $1{,}667\\ \\Omega$, logo $0{,}01x=2\\ \\Omega$ e $x=200\\ \\mathrm{m}$.\n\n**Com erro de $\\pm10\\%$:**\n\n- $V=15{,}0\\ \\mathrm{V}$: $R_{eq}=1{,}5\\ \\Omega\\ \\Rightarrow\\ 0{,}01x=\\dfrac{1{,}5\\cdot10}{8{,}5}\\ \\Rightarrow\\ x\\approx176\\ \\mathrm{m}$;\n- $V=18{,}3\\ \\mathrm{V}$: $R_{eq}=1{,}83\\ \\Omega\\ \\Rightarrow\\ x\\approx224\\ \\mathrm{m}$.\n\nO intervalo provável de ruptura vai de $176\\ \\mathrm{m}$ a $224\\ \\mathrm{m}$. As alternativas B e C trocam o mínimo pelo máximo, e $240\\ \\mathrm{m}$ está fora. O ponto $x=210\\ \\mathrm{m}$ está dentro. **Alternativa E.**"
  },
  {
   "id": "ime13-f29",
@@ -296,7 +309,8 @@
    "0,5",
    "$0{,}5-2\\dfrac{M_3}{M_2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Conversões:** $41\\ {}^\\circ\\mathrm{F}=5\\ {}^\\circ\\mathrm{C}$ e $293\\ \\mathrm{K}=20\\ {}^\\circ\\mathrm{C}$.\n\n**Escala X.** Os pares $(5\\ {}^\\circ\\mathrm{C},\\ 10\\ {}^\\circ\\mathrm{X})$ e $(20\\ {}^\\circ\\mathrm{C},\\ 19\\ {}^\\circ\\mathrm{X})$ definem a relação linear. Para $13\\ {}^\\circ\\mathrm{X}$:\n\n$$\\frac{\\theta-5}{20-5}=\\frac{13-10}{19-10}\\ \\Rightarrow\\ \\theta=10\\ {}^\\circ\\mathrm{C}$$\n\n**Trocas de calor.** A temperatura de equilíbrio coincide com a inicial de $M_3$, que não troca calor no balanço final:\n\n$$M_1c\\,(10-5)=M_2c\\,(20-10)\\ \\Rightarrow\\ \\frac{M_1}{M_2}=2$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime13-f30",
@@ -318,7 +332,8 @@
    "$55\\leq R\\leq65$",
    "$R\\leq45$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A corrente no fusível é máxima logo após o fechamento da chave, quando o capacitor descarregado equivale a um curto-circuito e anula a tensão no resistor de $5\\ \\Omega$.\n\n**Resistência da ponte nesse instante:**\n\n$$\\frac{4\\cdot12}{16}+\\frac{3\\cdot6}{9}=3+2=5\\ \\Omega$$\n\n**Corrente no fusível.** Seja $I$ a corrente da ponte. No resistor de $4\\ \\Omega$ passam $\\dfrac34I$ e, no de $3\\ \\Omega$, $\\dfrac23I$. A diferença passa pelo fusível:\n\n$$\\frac34I-\\frac23I=\\frac{I}{12}\\le1{,}5\\ \\Rightarrow\\ I\\le18\\ \\mathrm{A}$$\n\n**Resistência variável.** Ela está em paralelo com a ponte e deve receber pelo menos $20-18=2\\ \\mathrm{A}$. Com $I=18\\ \\mathrm{A}$, a tensão é $90\\ \\mathrm{V}$:\n\n$$R\\le\\frac{90}{2}=45\\ \\Omega$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime13-d01",

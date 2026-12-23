@@ -18,7 +18,8 @@
    "$\\beta=0$, $\\gamma=1$, e $\\delta=3$",
    "$\\beta=-10$, $\\gamma=3$, e $\\delta=9$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Dimensões:** potência $ML^2T^{-3}$, $[G]=M^{-1}L^3T^{-2}$, $[c]=LT^{-1}$, $[Q]=ML^2$ e $[w]=T^{-1}$.\n\n**Igualando os expoentes:**\n\n- $M$: $1=-1+\\gamma\\ \\Rightarrow\\ \\gamma=2$;\n- $L$: $2=3+\\beta+2\\gamma\\ \\Rightarrow\\ \\beta=-5$;\n- $T$: $-3=-2-\\beta-\\delta\\ \\Rightarrow\\ \\delta=6$.\n\n**Alternativa A.**"
  },
  {
   "id": "ita17-f02",
@@ -40,7 +41,8 @@
    "$L\\ge a(-1+\\tan\\alpha/2\\mu)$",
    "$L\\ge a(1+\\tan\\alpha/\\mu)/2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O pino Q, abaixo do bastão, exerce uma normal $N_Q$ para cima. O pino P, acima da extremidade inferior, exerce $N_P$ para baixo. As duas são perpendiculares ao bastão.\n\n**Momentos em relação a P:**\n\n$$N_Qa=W\\cos\\alpha\\cdot\\frac L2\\ \\Rightarrow\\ N_Q=\\frac{WL\\cos\\alpha}{2a}$$\n\n**Equilíbrio perpendicular ao bastão:** $N_P=N_Q-W\\cos\\alpha$.\n\n**Equilíbrio ao longo do bastão.** O atrito nos dois pinos sustenta a componente do peso:\n\n$$W\\,\\mathrm{sen}\\,\\alpha\\le\\mu(N_P+N_Q)=\\mu W\\cos\\alpha\\left(\\frac La-1\\right)$$\n\n$$L\\ge a\\left(1+\\frac{\\tan\\alpha}{\\mu}\\right)$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita17-f03",
@@ -62,7 +64,8 @@
    "$\\mu g\\sqrt{2L}/\\sqrt{a-\\mu g}$",
    "$\\mu g\\sqrt{2L}/\\sqrt{a+\\mu g}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Aceleração do bloco no referencial externo.** A única força horizontal é o atrito cinético, para a frente: $a_b=\\mu g$.\n\n**Aceleração relativa ao vagão:** $a-\\mu g$, para trás. O tempo para percorrer $L$ é\n\n$$L=\\frac{(a-\\mu g)t^2}{2}\\ \\Rightarrow\\ t=\\sqrt{\\frac{2L}{a-\\mu g}}$$\n\n**Velocidade do bloco no referencial externo:**\n\n$$v=\\mu g\\,t=\\frac{\\mu g\\sqrt{2L}}{\\sqrt{a-\\mu g}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita17-f04",
@@ -84,7 +87,8 @@
    "9 kV",
    "10 kV"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Raio da gota.** O volume de líquido da película se conserva:\n\n$$4\\pi R^2e=\\frac43\\pi r^3\\ \\Rightarrow\\ r^3=3R^2e=3\\cdot100\\cdot3{,}3\\cdot10^{-6}\\approx10^{-3}\\ \\mathrm{cm^3}$$\n\n$$r\\approx0{,}10\\ \\mathrm{cm}$$\n\n**Potencial.** A carga se conserva, e a capacitância é proporcional ao raio:\n\n$$V'=V\\,\\frac Rr=100\\cdot\\frac{10}{0{,}10}=10^4\\ \\mathrm{V}=10\\ \\mathrm{kV}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita17-f05",
@@ -105,7 +109,8 @@
    "trás e trás.",
    "frente e não sofrem atrito."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Rodas dianteiras (motrizes).** O motor as faz girar, e elas empurram o solo para trás. O solo reage com atrito para a **frente**, que acelera o carro.\n\n**Rodas traseiras.** Elas são arrastadas pelo carro e precisam aumentar sua rotação. O atrito que as faz girar mais depressa, sem deslizar, aponta para **trás**. **Alternativa B.**"
  },
  {
   "id": "ita17-f06",
@@ -127,7 +132,8 @@
    "$2\\pi\\sqrt{2\\rho LS-rt}/\\sqrt{2\\rho Sg}$",
    "$2\\pi\\sqrt{2\\rho LS+rt}/\\sqrt{2\\rho Sg}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Posição do centro de massa.** A água sai pela base, e o nível desce dentro do tubo. No instante $t$, a coluna diminuiu $\\dfrac{rt}{\\rho S}$. A base não muda de lugar, então o centro de massa desce metade disso:\n\n$$L'=L+\\frac{rt}{2\\rho S}$$\n\n**Período:**\n\n$$T=2\\pi\\sqrt{\\frac{L'}{g}}=2\\pi\\sqrt{\\frac{2\\rho LS+rt}{2\\rho Sg}}=\\frac{2\\pi\\sqrt{2\\rho LS+rt}}{\\sqrt{2\\rho Sg}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita17-f07",
@@ -150,7 +156,8 @@
    "$(\\mathrm{sen}\\,2\\phi\\cot\\theta-\\mathrm{sen}^2\\theta)/4$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado correto não aparece entre as alternativas.\n\n**Haste.** Sem atrito no contato com $M$, a força $N$ é perpendicular à haste. Momentos em relação ao piso, para uma haste de comprimento $\\ell$:\n\n$$N\\ell=mg\\,\\frac\\ell2\\,\\mathrm{sen}\\,\\phi\\ \\Rightarrow\\ N=\\frac{mg\\,\\mathrm{sen}\\,\\phi}{2}$$\n\n**Massa $M$.** A haste a empurra com $N$, para baixo e para fora. Com a tração $T$ no fio:\n\n$$T\\,\\mathrm{sen}\\,\\theta=N\\cos\\phi\\qquad T\\cos\\theta=Mg+N\\,\\mathrm{sen}\\,\\phi$$\n\n$$Mg=N(\\cos\\phi\\cot\\theta-\\mathrm{sen}\\,\\phi)$$\n\n$$\\frac Mm=\\frac{\\mathrm{sen}\\,2\\phi\\cot\\theta-2\\,\\mathrm{sen}^2\\phi}{4}$$\n\nA alternativa C difere desse resultado apenas por trazer $\\mathrm{sen}^2\\theta$ no lugar de $\\mathrm{sen}^2\\phi$."
  },
  {
   "id": "ita17-f08",
@@ -172,7 +179,8 @@
    "I e II.",
    "II e III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**I, correta.** A corrente no resistor é $\\dfrac VR$, e a área do gráfico dividida por $R$ é a carga coletada. A tensão negativa (área M) corresponde aos elétrons, mais rápidos, que chegam primeiro. A positiva (área N) corresponde às cargas positivas.\n\n**II, correta.** As duas áreas são aproximadamente iguais. Cada uma mede perto de $0{,}05\\ \\mathrm{V\\cdot\\mu s}$:\n\n$$Q\\approx\\frac{0{,}05\\cdot10^{-6}}{50}=10^{-9}\\ \\mathrm{C}=1\\ \\mathrm{nC}$$\n\n**III, incorreta.** Se as densidades fossem iguais em todos os instantes, a tensão seria sempre nula. **Alternativa D.**"
  },
  {
   "id": "ita17-f09",
@@ -193,7 +201,8 @@
    "podem ser ejetados instantaneamente, com energia que depende da frequência da radiação absorvida e da energia do elétron no metal.",
    "não podem ser ejetados instantaneamente e a energia cinética após a ejeção depende da frequência da radiação absorvida e da energia do elétron no metal."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A luz solar contém fótons com energia $h\\nu>W$, capazes de ejetar elétrons.\n\n- No efeito fotoelétrico, cada elétron absorve um fóton inteiro. A ejeção é praticamente instantânea, sem acúmulo de energia, o que elimina A e E.\n- A energia cinética depende da frequência do fóton absorvido e da energia que o elétron tinha no metal. A luz solar tem muitas frequências, e as energias não são iguais, o que elimina B.\n- O enunciado diz que a placa absorve radiação, o que elimina C.\n\n**Alternativa D.**"
  },
  {
   "id": "ita17-f10",
@@ -214,7 +223,8 @@
    "III, V e VI",
    "I, IV e VI"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Primeiro experimento, $d\\gg\\lambda$.** A difração é desprezível, e a luz segue em linha reta. Só a região em frente à fenda é iluminada, com largura próxima de $d$. O detector $F_2$ está em $L>4d$, fora dela. Vale a afirmativa I.\n\n**Segundo experimento, $d\\sim\\lambda$.** A luz se espalha por difração, com máximo de intensidade no centro.\n\n- $F_2$ pode receber radiação menos intensa que $F_1$: IV é possível.\n- $F_2$ pode estar em um mínimo de difração, e só $F_1$ detecta: V é possível.\n- Só $F_2$ detectar é impossível, pois $F_1$ está no máximo central: VI é falsa.\n\nAs afirmativas possíveis são I, IV e V. **Alternativa B.**"
  },
  {
   "id": "ita17-f11",
@@ -236,7 +246,8 @@
    "mola $N-1$ é igual a $\\ell+mg/k$.",
    "mola $N$ é igual a $\\ell$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Cada mola sustenta o peso de todas as partículas que estão abaixo dela. A mola $j$ sustenta $N-j+1$ partículas:\n\n$$L_j=\\ell+(N-j+1)\\frac{mg}{k}$$\n\n- mola 1: $\\ell+\\dfrac{Nmg}{k}$;\n- mola 2: $\\ell+\\dfrac{(N-1)mg}{k}$;\n- **mola 3:** $\\ell+\\dfrac{(N-2)mg}{k}$;\n- mola $N-1$: $\\ell+\\dfrac{2mg}{k}$;\n- mola $N$: $\\ell+\\dfrac{mg}{k}$.\n\n**Alternativa C.**"
  },
  {
   "id": "ita17-f12",
@@ -257,7 +268,8 @@
    "504 MeV",
    "506 MeV"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A variação do fluxo induz ao longo da trajetória uma força eletromotriz de\n\n$$\\varepsilon=\\frac{\\Delta\\Phi}{\\Delta t}=1000\\ \\mathrm{V}$$\n\nA cada volta, o elétron ganha $1000\\ \\mathrm{eV}$. Em $500\\,000$ voltas:\n\n$$\\Delta E=5\\cdot10^5\\cdot10^3\\ \\mathrm{eV}=500\\ \\mathrm{MeV}$$\n\n$$E_f=500+2=502\\ \\mathrm{MeV}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita17-f13",
@@ -279,7 +291,8 @@
    "$2g(qB/m)^2$",
    "$g(m/qB)^2/2$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**No ponto mais baixo**, a velocidade é horizontal e a aceleração vale $g$, para cima:\n\n$$qvB-mg=mg\\ \\Rightarrow\\ v=\\frac{2mg}{qB}$$\n\n**Conservação da energia.** A força magnética não realiza trabalho:\n\n$$mgh=\\frac{mv^2}{2}\\ \\Rightarrow\\ h=\\frac{v^2}{2g}=2g\\left(\\frac{m}{qB}\\right)^2$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita17-f14",
@@ -301,7 +314,8 @@
    "15 min e 3 km.",
    "20 min e 2 km."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Tempo.** O odômetro indica $6\\ \\mathrm{km}$ percorridos, e a velocidade escalar média informada é $36\\ \\mathrm{km/h}$:\n\n$$t=\\frac{6}{36}\\ \\mathrm{h}=10\\ \\mathrm{min}$$\n\n**Deslocamento.** O carro avança $2\\ \\mathrm{km}$, volta $2\\ \\mathrm{km}$ (velocidade negativa) e avança mais $2\\ \\mathrm{km}$:\n\n$$\\Delta s=2-2+2=2\\ \\mathrm{km}$$\n\n**Observação:** o gráfico não é compatível com a média informada. Somando os trechos, o tempo seria $4+2+1+2=9\\ \\mathrm{min}$, com média de $40\\ \\mathrm{km/h}$. O gabarito oficial usa a média dada no enunciado.\n\n**Alternativa B.**"
  },
  {
   "id": "ita17-f15",
@@ -322,7 +336,8 @@
    "As linhas do espectro encontrado são explicadas pelo modelo de Rutherford.",
    "Balmer obteve em 1885 a fórmula empírica para o comprimento de onda: $\\lambda=R\\left(\\frac{1}{2^2}-\\frac{1}{n^2}\\right)$, em que $n=3,4\\cdots$ e $R$ é a constante de Rydberg."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**A, correta.** As linhas visíveis correspondem às transições para o nível $n=2$ (série de Balmer), previstas pelo modelo de Bohr com ótima concordância.\n\n**B, incorreta.** Da esquerda para a direita, os comprimentos de onda diminuem, do vermelho ($656{,}3\\ \\mathrm{nm}$) para o violeta.\n\n**C, incorreta.** As linhas se acumulam em um limite de $364{,}6\\ \\mathrm{nm}$, próximo ao ultravioleta.\n\n**D, incorreta.** O modelo de Rutherford não explica linhas discretas.\n\n**E, incorreta.** A expressão dada é a do inverso do comprimento de onda, $\\dfrac1\\lambda$. **Alternativa A.**"
  },
  {
   "id": "ita17-f16",
@@ -344,7 +359,8 @@
    "$4{,}8\\ \\mathrm{g/cm^3}$",
    "$20{,}0\\ \\mathrm{g/cm^3}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Em uma órbita rasante, de raio praticamente igual ao do planeta:\n\n$$\\frac{GMm}{R^2}=m\\frac{4\\pi^2}{T^2}R\\ \\Rightarrow\\ M=\\frac{4\\pi^2R^3}{GT^2}$$\n\n**Massa específica média:**\n\n$$\\rho=\\frac{M}{\\frac43\\pi R^3}=\\frac{3\\pi}{GT^2}=\\frac{9{,}42}{6{,}67\\cdot10^{-11}\\cdot5400^2}\\approx4{,}8\\cdot10^3\\ \\mathrm{kg/m^3}$$\n\n$$\\rho\\approx4{,}8\\ \\mathrm{g/cm^3}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita17-f17",
@@ -366,7 +382,8 @@
    "39 e 30.",
    "12,8 e 128"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Comprimento de onda**, com o som a $340\\ \\mathrm{m/s}$:\n\n$$\\lambda=\\frac{340}{34000}=0{,}01\\ \\mathrm{m}=1\\ \\mathrm{cm}$$\n\n**Geometria.** $E_1$, $E_2$ e $R$ formam um triângulo retângulo com cateto de $40\\ \\mathrm{cm}$.\n\n- Diferença de $1\\lambda$: $E_2R=41\\ \\mathrm{cm}$ e $y=\\sqrt{41^2-40^2}=9\\ \\mathrm{cm}$.\n- Diferença de $10\\lambda$: $E_2R=50\\ \\mathrm{cm}$ e $y=\\sqrt{50^2-40^2}=30\\ \\mathrm{cm}$.\n\n**Alternativa A.**"
  },
  {
   "id": "ita17-f18",
@@ -388,7 +405,8 @@
    "0,75",
    "2,25"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Dados do ciclo.** Com $\\gamma=2$ e $C_P-C_V=R$, temos $C_V=R$ e $C_P=2R$.\n\n**Adiabática YZ:** $20\\cdot2^2=P_Z\\cdot4^2\\ \\Rightarrow\\ P_Z=5{,}0\\ \\mathrm{atm}$.\n\n**Produtos $PV=nRT$** (em $\\mathrm{atm\\cdot\\ell}$): Y, $40$; Z, $20$; X, $5\\cdot2=10$.\n\n**Calores:**\n\n- XY (isocórico): $Q_q=nC_V\\Delta T=40-10=30$, recebido;\n- ZX (isobárico): $Q_f=nC_P|\\Delta T|=2(20-10)=20$, cedido.\n\n**Rendimentos:**\n\n$$\\eta=1-\\frac{20}{30}=\\frac13\\qquad\\eta_{Carnot}=1-\\frac{T_X}{T_Y}=1-\\frac{10}{40}=\\frac34$$\n\n$$\\frac{\\eta}{\\eta_{Carnot}}=\\frac{1/3}{3/4}\\approx0{,}44$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita17-f19",
@@ -410,7 +428,8 @@
    "I e II.",
    "II e III."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Leitura das fotos.** O comprimento de onda é $6\\ \\mathrm{m}$. Em $0{,}5\\ \\mathrm{s}$, a onda avançou $1{,}5\\ \\mathrm{m}$, ou esse valor mais um número inteiro $n$ de comprimentos de onda:\n\n$$v=\\frac{1{,}5+6n}{0{,}5}=3+12n\\ \\mathrm{(m/s)}$$\n\n**I, incorreta.** O valor mínimo de $3\\ \\mathrm{m/s}$ é o da propagação da onda. O ponto P oscila na vertical, e sua velocidade se anula nos extremos.\n\n**II, possível.** $T=\\dfrac\\lambda v=\\dfrac{6}{3+12n}$. Para $n=1$, $T=0{,}4\\ \\mathrm{s}$.\n\n**III, possível.** Para $n=0$, com $\\mu=0{,}04\\ \\mathrm{kg/m}$:\n\n$$F=\\mu v^2=0{,}04\\cdot3^2=0{,}36\\ \\mathrm{N}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita17-f20",
@@ -433,7 +452,8 @@
    "$\\rho R^2Sw\\sqrt{2gh}(1-wR/\\sqrt{2gh})$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O resultado depende de como se considera a massa de água que atinge as pás, o que o enunciado não esclarece.\n\n**Velocidade do jato:** $v=\\sqrt{2gh}$. No choque inelástico, a água passa a ter a velocidade da pá, $wR$.\n\n**Se toda a água que sai do orifício atinge alguma pá**, a vazão em massa é $\\rho Sv$, e a força média vale\n\n$$F=\\rho Sv(v-wR)$$\n\nCom $w$ constante, o torque do atrito iguala o do jato:\n\n$$\\tau=FR=\\rho SRv(v-wR)=2\\rho ghRS\\left(1-\\frac{wR}{\\sqrt{2gh}}\\right)$$\n\nÉ a expressão da alternativa D.\n\n**Se for considerada uma única pá**, que se afasta do jato, a massa que a atinge por segundo é $\\rho S(v-wR)$, e $\\tau=\\rho SR(v-wR)^2$, que não está entre as opções."
  },
  {
   "id": "ita17-d21",

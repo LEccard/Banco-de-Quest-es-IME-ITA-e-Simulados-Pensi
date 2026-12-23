@@ -17,7 +17,8 @@
    "no instante 2 s, a velocidade do móvel é nula.",
    "nos instantes 1 s e 3 s, os vetores velocidades são iguais."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A velocidade é a inclinação da tangente ao gráfico $S\\times t$. Em $t=2\\ \\mathrm{s}$, a posição é mínima, a tangente é horizontal e a velocidade é nula.\n\n**Demais opções:**\n\n- A: no primeiro segundo, $S$ diminui, e o movimento é retrógrado.\n- B: a concavidade é para cima, e a aceleração é positiva.\n- D: em $1\\ \\mathrm{s}$ e $3\\ \\mathrm{s}$, as velocidades têm o mesmo módulo e sentidos opostos.\n\n**Alternativa C.**"
  },
  {
   "id": "afa10-f02",
@@ -38,7 +39,8 @@
    "$3{,}0$",
    "$5{,}3$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A velocidade muda de direção em $90^\\circ$ e mantém o módulo de $15\\ \\mathrm{m/s}$:\n\n$$|\\Delta\\vec v|=15\\sqrt2\\ \\mathrm{m/s}$$\n\n$$a_m=\\frac{|\\Delta\\vec v|}{\\Delta t}=\\frac{15\\sqrt2}{5\\sqrt2}=3{,}0\\ \\mathrm{m/s^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa10-f03",
@@ -59,7 +61,8 @@
    "ambas estão descendo."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** com os dados fornecidos, as partículas não colidem.\n\n**Partícula A.** Ela atinge a vertical de B no instante\n\n$$t=\\frac{200\\sqrt3}{80\\cos30^\\circ}=5\\ \\mathrm{s}$$\n\n$$y_A=40\\cdot5-5\\cdot5^2=75\\ \\mathrm{m}$$\n\n**Partícula B**, lançada $2\\ \\mathrm{s}$ depois:\n\n$$y_B=70\\cdot3-5\\cdot3^2=165\\ \\mathrm{m}$$\n\nAs alturas são diferentes. Nesse instante, A estaria descendo, pois atinge a altura máxima em $4\\ \\mathrm{s}$, e B estaria subindo, o que sugere a opção C como a resposta pretendida."
  },
  {
   "id": "afa10-f04",
@@ -79,7 +82,8 @@
    "$2$",
    "$1/2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A atração gravitacional é a resultante centrípeta:\n\n$$\\frac{GMm}{r^2}=m\\omega^2r\\ \\Rightarrow\\ \\omega=\\sqrt{\\frac{GM}{r^3}}$$\n\n$$\\frac{\\omega}{\\omega'}=\\sqrt{\\frac{(2R)^3}{R^3}}=\\sqrt8=2\\sqrt2$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa10-f05",
@@ -100,7 +104,8 @@
    "sequência (C) da figura",
    "sequência (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidade e aceleração do vagão:**\n\n$$v=20-10t\\qquad a=-10\\ \\mathrm{m/s^2}$$\n\n- $t=1\\ \\mathrm{s}$: $v=+10\\ \\mathrm{m/s}$, para a direita;\n- $t=2\\ \\mathrm{s}$: $v=0$;\n- $t=3\\ \\mathrm{s}$: $v=-10\\ \\mathrm{m/s}$, para a esquerda.\n\n**Pêndulo.** A aceleração é constante e para a esquerda nos três instantes. O fio puxa a esfera para a esquerda, e ela fica desviada para a direita, com a mesma inclinação nos três casos.\n\nÉ a sequência (A). **Alternativa A.**"
  },
  {
   "id": "afa10-f06",
@@ -120,7 +125,8 @@
    "$E_1<E_2<E_3$",
    "$E_1=E_2>E_3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Pelo teorema da energia cinética, a energia adquirida é o trabalho da força no deslocamento horizontal $d$:\n\n$$E_1=Fd\\qquad E_2=E_3=Fd\\cos\\theta$$\n\nComo $\\cos\\theta<1$, $E_1>E_2=E_3$. **Alternativa B.**"
  },
  {
   "id": "afa10-f07",
@@ -140,7 +146,8 @@
    "$v_3<v_1<v_2$",
    "$v_2<v_3<v_1$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O impulso, área sob o gráfico $F\\times t$, é igual à variação da quantidade de movimento. Até $t=2\\ \\mathrm{s}$:\n\n- (1): $\\dfrac{1\\cdot4}{2}+1\\cdot4=6\\ \\mathrm{N\\cdot s}$;\n- (2): $2\\cdot4=8\\ \\mathrm{N\\cdot s}$;\n- (3): $\\dfrac{2\\cdot4}{2}=4\\ \\mathrm{N\\cdot s}$.\n\nO bloco parte do repouso e tem a mesma massa nos três casos, então $v_3<v_1<v_2$. **Alternativa C.**"
  },
  {
   "id": "afa10-f08",
@@ -160,7 +167,8 @@
    "$\\dfrac{mg+F_1}{F_2-mg}$",
    "$\\dfrac{mg-F_1}{mg-F_2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O dinamômetro indica o peso menos o empuxo:\n\n$$F_1=mg-\\rho_AVg\\qquad F_2=mg-\\rho_BVg$$\n\n$$\\frac{\\rho_A}{\\rho_B}=\\frac{mg-F_1}{mg-F_2}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa10-f09",
@@ -180,7 +188,8 @@
    "$16$",
    "$32$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No trecho MN, a água super-resfriada passa de $-5\\ {}^\\circ\\mathrm{C}$ para $0\\ {}^\\circ\\mathrm{C}$ sem ceder calor ao meio. O calor liberado pela massa $m$ que se solidifica aquece o conjunto:\n\n$$m\\cdot80=160\\cdot1{,}0\\cdot5\\ \\Rightarrow\\ m=10\\ \\mathrm{g}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa10-f10",
@@ -200,7 +209,8 @@
    "$2{,}7\\cdot10^{-4}$",
    "$8{,}1\\cdot10^{-4}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O volume que transborda é a dilatação aparente:\n\n$$\\gamma_{ap}=\\frac{\\Delta V_{ap}}{V_0\\Delta\\theta}=\\frac{27}{3000\\cdot100}=9{,}0\\cdot10^{-5}\\ {}^\\circ\\mathrm{C}^{-1}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa10-f11",
@@ -220,7 +230,8 @@
    "$3$",
    "$4$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Primeira posição.** Pela figura, o objeto tem $2\\ \\mathrm{cm}$, a imagem tem $1\\ \\mathrm{cm}$ e é invertida, e a distância entre eles é $3\\ \\mathrm{cm}$:\n\n$$\\frac{p'}{p}=\\frac12\\qquad p-p'=3\\ \\Rightarrow\\ p=6\\ \\mathrm{cm},\\ p'=3\\ \\mathrm{cm}$$\n\n**Distância focal:**\n\n$$\\frac1f=\\frac16+\\frac13\\ \\Rightarrow\\ f=2\\ \\mathrm{cm}$$\n\n**Nova posição**, com aumento $+2$ (imagem direita):\n\n$$2=\\frac{f}{f-p}=\\frac{2}{2-p}\\ \\Rightarrow\\ p=1\\ \\mathrm{cm}$$\n\n**Observação:** o aumento $-2$, de imagem invertida, ocorreria em $p=3\\ \\mathrm{cm}$. O enunciado dá o aumento positivo. **Alternativa A.**"
  },
  {
   "id": "afa10-f12",
@@ -243,7 +254,8 @@
    "diagrama (C) da figura",
    "diagrama (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**AB:** a temperatura é constante e o volume aumenta. É uma expansão isotérmica, e no diagrama $P\\times V$ aparece como um arco de hipérbole descendente.\n\n**BC:** o volume é constante e a temperatura diminui. A pressão também diminui, num segmento vertical para baixo.\n\nÉ o diagrama (A). **Alternativa A.**"
  },
  {
   "id": "afa10-f13",
@@ -263,7 +275,8 @@
    "bicôncava.",
    "convexo-côncava."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A imagem vista através da lente é direita e maior que o objeto. Só uma lente convergente produz esse tipo de imagem, com o objeto entre ela e o foco.\n\nNo ar, são convergentes as lentes de bordas finas. Entre as opções, só a côncavo-convexa é desse tipo. As outras três têm bordas grossas e são divergentes. **Alternativa B.**"
  },
  {
   "id": "afa10-f14",
@@ -283,7 +296,8 @@
    "$\\dfrac12$",
    "$3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Os mínimos de interferência são igualmente espaçados. Seja $\\Delta x$ a distância entre dois mínimos consecutivos.\n\n- A é o primeiro mínimo à direita, em $+\\dfrac{\\Delta x}{2}$.\n- B é o segundo mínimo à direita, em $+\\dfrac{3\\Delta x}{2}$.\n- C é o segundo mínimo à esquerda, em $-\\dfrac{3\\Delta x}{2}$.\n\n$$\\frac{AB}{BC}=\\frac{\\Delta x}{3\\Delta x}=\\frac13$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa10-f15",
@@ -303,7 +317,8 @@
    "será positivo.",
    "será negativo."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Ponto A.** Ele é equidistante dos dois anéis, de cargas opostas, e $V_A=0$ em qualquer posição da mediatriz.\n\n**Ponto B.** Ele está mais próximo do anel positivo, e $V_B>0$.\n\n**Trabalho do agente externo**, com velocidade constante e carga $q<0$:\n\n$$\\tau_{ext}=q(V_B-V_A)<0$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa10-f16",
@@ -324,7 +339,8 @@
    "$2\\ell\\,(mg\\cos\\theta+qE\\,\\mathrm{sen}\\,\\theta)$",
    "$qE\\ell\\cos\\theta$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A e B estão na mesma altura, e o trabalho do peso é nulo. A tração é perpendicular ao movimento e não realiza trabalho.\n\n**Trabalho da força elétrica**, no deslocamento horizontal $2\\ell\\,\\mathrm{sen}\\,\\theta$, no sentido do campo:\n\n$$E_{cB}=qE\\cdot2\\ell\\,\\mathrm{sen}\\,\\theta$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa10-f17",
@@ -345,7 +361,8 @@
    "$\\frac52$, $\\frac13$, $6$",
    "$\\frac52$, $\\frac23$, $3$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Fonte:** $\\varepsilon=3\\cdot1{,}5=4{,}5\\ \\mathrm{V}$.\n\n**$V_1$**, em paralelo com $R_1$:\n\n$$V_1=4{,}5-2{,}0=2{,}5=\\frac52\\ \\mathrm{V}$$\n\n**Correntes:**\n\n$$i=\\frac{2{,}5}{2{,}5}=1\\ \\mathrm{A}\\qquad i_3=\\frac{2{,}0}{3{,}0}=\\frac23\\ \\mathrm{A}$$\n\nO amperímetro está em série com $R_2$:\n\n$$i_2=1-\\frac23=\\frac13\\ \\mathrm{A}\\qquad R_2=\\frac{2{,}0}{1/3}=6\\ \\Omega$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa10-f18",
@@ -365,7 +382,8 @@
    "$4$",
    "$0$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Com o capacitor carregado, não há corrente no ramo dele. As razões entre os resistores são iguais nos dois ramos:\n\n$$\\frac24=\\frac12$$\n\nA ponte está equilibrada, e os terminais do capacitor têm o mesmo potencial:\n\n$$U=0\\ \\Rightarrow\\ Q=CU=0$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa10-f19",
@@ -386,7 +404,8 @@
    "$mqh(g+B)$",
    "$mqh(g^2-B^2)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A força magnética é sempre perpendicular à velocidade e não realiza trabalho. Só o peso realiza trabalho até o plano $xy$:\n\n$$E_c=mgh$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa10-f20",
@@ -406,6 +425,7 @@
    "somente II e III.",
    "I, II e III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "- **I, correta:** a força magnética desloca os portadores de carga para as extremidades. As cargas separadas criam um campo elétrico, que exerce força sobre os portadores.\n- **II, correta:** a força elétrica se opõe à magnética, e a separação cessa quando $qE=qvB$.\n- **III, correta:** o campo $E=vB$ no condutor de comprimento $\\ell$ corresponde à diferença de potencial $\\varepsilon=E\\ell=B\\ell v$ entre as extremidades, igual à força eletromotriz com o circuito aberto.\n\n**Alternativa D.**"
  }
 ]

@@ -19,7 +19,8 @@
    "$C_{equivalente} = \\dfrac{kC_0}{\\dfrac{a}{d}\\left(1 - \\dfrac{d}{k}\\right) - 1}$",
    "$C_{equivalente} = \\dfrac{C_0}{1 - \\dfrac{a}{d}\\left(1 + \\dfrac{k}{d}\\right)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O arranjo equivale a capacitores em série: uma camada de vácuo, de espessura total $d-a$, e o material, de espessura $a$:\n\n$$\\frac1C=\\frac{d-a}{\\varepsilon_0A}+\\frac{a}{k\\varepsilon_0A}=\\frac{d}{\\varepsilon_0A}\\left[1-\\frac ad\\left(1-\\frac1k\\right)\\right]$$\n\n**Com $C_0=\\dfrac{\\varepsilon_0A}{d}$:**\n\n$$C=\\frac{C_0}{1-\\dfrac ad\\left(1-\\dfrac1k\\right)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en21-f02",
@@ -40,7 +41,8 @@
    "$9{,}2\\ \\mathrm{m/s}$",
    "$10\\ \\mathrm{m/s}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A viatura tem $40\\ \\mathrm{m/s}$. Seja $u$ a velocidade do ciclista, no mesmo sentido.\n\n**Viatura atrás, aproximando-se:**\n\n$$f_1=f\\,\\frac{340-u}{340-40}$$\n\n**Viatura à frente, afastando-se:**\n\n$$f_2=f\\,\\frac{340+u}{340+40}$$\n\n**Razão $\\dfrac{f_2}{f_1}=\\dfrac56$:**\n\n$$\\frac{340+u}{340-u}=\\frac56\\cdot\\frac{380}{300}=\\frac{19}{18}\\ \\Rightarrow\\ u=\\frac{340}{37}\\approx9{,}2\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f03",
@@ -62,7 +64,8 @@
    "$27{,}0\\pi\\ \\mathrm{rad/s}$",
    "$45{,}0\\pi\\ \\mathrm{rad/s}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Roda A.** Com aceleração constante a partir do repouso, a velocidade final é o dobro da média:\n\n$$\\omega_A=2\\cdot\\frac{180\\cdot2\\pi}{40}=18\\pi\\ \\mathrm{rad/s}$$\n\n**Roda B**, ligada a A pela fita:\n\n$$\\omega_B=18\\pi\\cdot\\frac{0{,}3}{0{,}2}=27\\pi\\ \\mathrm{rad/s}$$\n\n**Roda C**, solidária a B: $\\omega_C=27\\pi\\ \\mathrm{rad/s}$.\n\n**Roda D**, em contato com C:\n\n$$\\omega_D=27\\pi\\cdot\\frac{0{,}25}{0{,}3}=22{,}5\\pi\\ \\mathrm{rad/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "en21-f04",
@@ -84,7 +87,8 @@
    "$400\\ \\mathrm{K}$ e $4000\\ \\mathrm{J}$",
    "$750\\ \\mathrm{K}$ e $4800\\ \\mathrm{J}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Fonte quente:**\n\n$$0{,}20=1-\\frac{300}{T_Q}\\ \\Rightarrow\\ T_Q=375\\ \\mathrm{K}$$\n\n**Calores:**\n\n$$Q_Q=\\frac{800}{0{,}20}=4000\\ \\mathrm{J}\\qquad Q_F=4000-800=3200\\ \\mathrm{J}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en21-f05",
@@ -107,7 +111,8 @@
    "$300\\ \\mathrm{N}$",
    "$750\\ \\mathrm{N}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Força na mola:**\n\n$$F_2=kx=1{,}5\\cdot10^4\\cdot0{,}20=3000\\ \\mathrm{N}$$\n\n**Prensa hidráulica.** A razão entre os diâmetros é 10, e entre as áreas, 100:\n\n$$F_1=\\frac{3000}{100}=30\\ \\mathrm{N}$$\n\n**Alavanca:**\n\n$$F_a\\cdot40=30\\cdot10\\ \\Rightarrow\\ F_a=7{,}5\\ \\mathrm{N}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en21-f06",
@@ -128,7 +133,8 @@
    "$5{,}0\\ \\mathrm{m/s}$",
    "$6{,}0\\ \\mathrm{m/s}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A rocha estava em repouso, e a quantidade de movimento total é nula. A do terceiro pedaço, de $250\\ \\mathrm{kg}$, equilibra a soma vetorial das outras duas, que são perpendiculares:\n\n$$p_1=200\\cdot5=1000\\ \\mathrm{kg\\cdot m/s}\\qquad p_2=500\\cdot1{,}5=750\\ \\mathrm{kg\\cdot m/s}$$\n\n$$p_3=\\sqrt{1000^2+750^2}=1250\\ \\mathrm{kg\\cdot m/s}$$\n\n$$v_3=\\frac{1250}{250}=5{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f07",
@@ -149,7 +155,8 @@
    "$0{,}4\\ \\mathrm{N}$",
    "$0{,}5\\ \\mathrm{N}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Volume da esfera:**\n\n$$V=\\frac43\\cdot3\\cdot2^3=32\\ \\mathrm{cm^3}$$\n\nSão $12\\ \\mathrm{cm^3}$ na água e $20\\ \\mathrm{cm^3}$ no óleo.\n\n**Empuxo.** A massa de fluido deslocada é $12\\cdot1+20\\cdot0{,}9=30\\ \\mathrm{g}$, e $E=0{,}3\\ \\mathrm{N}$.\n\n**Equilíbrio**, com peso de $0{,}1\\ \\mathrm{N}$:\n\n$$T=E-P=0{,}3-0{,}1=0{,}2\\ \\mathrm{N}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en21-f08",
@@ -171,7 +178,8 @@
    "$\\dfrac{\\sqrt{3}}{2}$",
    "$\\sqrt{3}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No mesmo percurso a partir do repouso, $v^2=2ad$. Com o dobro da velocidade, a aceleração no tapete é 4 vezes maior.\n\n- com o tapete: $a=g\\,\\mathrm{sen}\\,30^\\circ=\\dfrac g2$;\n- sem o tapete: $a'=g(\\mathrm{sen}\\,30^\\circ-\\mu\\cos30^\\circ)$.\n\n$$\\frac12-\\mu\\frac{\\sqrt3}{2}=\\frac14\\cdot\\frac12\\ \\Rightarrow\\ \\mu=\\frac38\\cdot\\frac{2}{\\sqrt3}=\\frac{\\sqrt3}{4}$$\n\n**Alternativa B.**"
  },
  {
   "id": "en21-f09",
@@ -193,7 +201,8 @@
    "$n_{substância} = 1{,}45$ e $y = \\dfrac{R}{\\mathrm{sen}^{-1}\\left(\\dfrac{1}{1{,}45}\\right)}$",
    "$n_{substância} = 1{,}47$ e $y = \\dfrac{R}{\\mathrm{tg}\\left[\\mathrm{sen}^{-1}\\left(\\dfrac{1}{1{,}47}\\right)\\right]}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Índice de refração:**\n\n$$n=\\frac{3\\cdot10^8}{2{,}04\\cdot10^8}\\approx1{,}47$$\n\n**Ângulo limite.** O raio que atinge a borda do disco incide no ângulo limite $\\alpha$:\n\n$$\\mathrm{sen}\\,\\alpha=\\frac{1}{1{,}47}$$\n\n**Profundidade:**\n\n$$\\mathrm{tg}\\,\\alpha=\\frac Ry\\ \\Rightarrow\\ y=\\frac{R}{\\mathrm{tg}\\left[\\mathrm{sen}^{-1}\\left(\\dfrac{1}{1{,}47}\\right)\\right]}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en21-f10",
@@ -216,7 +225,8 @@
    "$10R$",
    "$15R$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Descida:** $v_1=\\sqrt{2gH}$.\n\n**Colisão totalmente inelástica** com massas iguais: $v_2=\\dfrac{v_1}{2}$.\n\n**Circunferência completa.** No ponto mais alto, $v^2\\ge gR$. Pela energia, na base é preciso\n\n$$v_2^2=gR+4gR=5gR$$\n\n**Altura mínima:**\n\n$$\\frac{2gH}{4}=5gR\\ \\Rightarrow\\ H=10R$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f11",
@@ -238,7 +248,8 @@
    "$\\dfrac{\\dfrac{kq^2}{d^2} + \\dfrac{Mg}{\\mathrm{tg}\\,\\theta}}{K_M}$",
    "$\\dfrac{\\left(\\dfrac{kq^2}{d^2} - Mg\\right)\\mathrm{tg}\\,\\theta}{K_M}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Forças horizontais sobre $q_1$:**\n\n- repulsão de $q_2$: $\\dfrac{kq^2}{d^2}$, para a esquerda;\n- componente da tração do fio: $T\\,\\mathrm{sen}\\,\\theta$, para a esquerda;\n- força da mola: $K_M\\Delta x$, para a direita.\n\n**Vertical:** $T\\cos\\theta=Mg$, e $T\\,\\mathrm{sen}\\,\\theta=Mg\\,\\mathrm{tg}\\,\\theta$.\n\n**Equilíbrio:**\n\n$$\\Delta x=\\frac{\\dfrac{kq^2}{d^2}+Mg\\,\\mathrm{tg}\\,\\theta}{K_M}$$\n\nA mola empurra a carga, e a deformação é uma compressão. **Alternativa C.**"
  },
  {
   "id": "en21-f12",
@@ -259,7 +270,8 @@
    "$\\dfrac{4\\pi}{T}\\sqrt{\\dfrac{r_A^3}{r_B}}$",
    "$\\dfrac{4\\pi}{T\\cdot r_B}\\sqrt{r_A^3}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Terceira lei de Kepler:**\n\n$$T_B=T\\left(\\frac{r_B}{r_A}\\right)^{3/2}$$\n\n**Velocidade orbital:**\n\n$$v_B=\\frac{2\\pi r_B}{T_B}=\\frac{2\\pi}{T}\\,r_B\\sqrt{\\frac{r_A^3}{r_B^3}}=\\frac{2\\pi}{T}\\sqrt{\\frac{r_A^3}{r_B}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "en21-f13",
@@ -281,7 +293,8 @@
    "$400\\ \\mathrm{Hz}$",
    "$500\\ \\mathrm{Hz}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "No modo fundamental:\n\n$$f=\\frac{1}{2\\ell}\\sqrt{\\frac{mg}{\\mu}}$$\n\nA frequência é proporcional a $\\sqrt m$. Com a massa quadruplicada, ela dobra:\n\n$$f'=2\\cdot200=400\\ \\mathrm{Hz}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f14",
@@ -303,7 +316,8 @@
    "$94\\ \\mathrm{V}$",
    "$118\\ \\mathrm{V}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Corrente.** Com velocidade constante, a força magnética equilibra o peso do bloco:\n\n$$BiL=mg\\ \\Rightarrow\\ i=\\frac{12}{0{,}4\\cdot0{,}60}=50\\ \\mathrm{A}$$\n\nA força magnética aponta para a esquerda. Com o campo para cima, a corrente na barra vai de C para A.\n\n**Fem.** A fem induzida pelo movimento também tende a gerar corrente de C para A, no mesmo sentido do gerador:\n\n$$E+BLv=Ri\\ \\Rightarrow\\ E=2{,}0\\cdot50-0{,}4\\cdot0{,}60\\cdot25=100-6=94\\ \\mathrm{V}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f15",
@@ -325,7 +339,8 @@
    "$6\\ \\mathrm{s}$",
    "$10\\ \\mathrm{s}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Períodos**, com $\\pi=3$:\n\n$$T_{mola}=2\\pi\\sqrt{\\frac mk}=6\\sqrt{\\frac{4}{144}}=1\\ \\mathrm{s}$$\n\n$$T_{pendulo}=2\\pi\\sqrt{\\frac\\ell g}=6\\sqrt{\\frac{0{,}10}{10}}=0{,}6\\ \\mathrm{s}$$\n\n**Reencontro.** Os dois voltam juntos à posição inicial no menor múltiplo comum dos períodos: $3\\ \\mathrm{s}$, com 3 oscilações da mola e 5 do pêndulo. **Alternativa C.**"
  },
  {
   "id": "en21-f16",
@@ -347,7 +362,8 @@
    "$350\\ \\mathrm{N}$",
    "$425\\ \\mathrm{N}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Componente vertical:** $v_y=10\\cdot0{,}9=9\\ \\mathrm{m/s}$.\n\n**Tempo de voo.** A altura máxima é $2+\\dfrac{9^2}{20}=6{,}05\\ \\mathrm{m}$, e a descida dura\n\n$$\\sqrt{\\frac{2\\cdot6{,}05}{10}}=1{,}1\\ \\mathrm{s}$$\n\nO tempo total é $0{,}9+1{,}1=2{,}0\\ \\mathrm{s}$.\n\n**Componente horizontal:** $v_x=\\dfrac{30}{2{,}0}=15\\ \\mathrm{m/s}$.\n\n**Força média:**\n\n$$v=\\sqrt{15^2+9^2}\\approx17{,}5\\ \\mathrm{m/s}$$\n\n$$F=\\frac{mv}{\\Delta t}=\\frac{0{,}2\\cdot17{,}5}{0{,}01}\\approx350\\ \\mathrm{N}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f17",
@@ -370,7 +386,8 @@
    "$0{,}575\\times 10^{-2}$",
    "$0{,}578\\times 10^{-1}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Resistência equivalente.** O trecho em paralelo ($12{,}0$, $6{,}0$ e $12{,}0\\ \\Omega$) equivale a $3{,}0\\ \\Omega$:\n\n$$R_{eq}=10{,}0+3{,}0+4{,}0+8{,}0=25{,}0\\ \\Omega$$\n\n**Corrente total e tensão no paralelo:**\n\n$$i=\\frac{40{,}0}{25{,}0}=1{,}6\\ \\mathrm{A}\\qquad U=3{,}0\\cdot1{,}6=4{,}8\\ \\mathrm{V}$$\n\n**Potência no resistor dentro do gelo:**\n\n$$P=\\frac{4{,}8^2}{12{,}0}=1{,}92\\ \\mathrm{W}$$\n\n**Taxa de fusão**, com $L=334\\ \\mathrm{J/g}$:\n\n$$\\frac{1{,}92}{334}\\approx0{,}575\\cdot10^{-2}\\ \\mathrm{g/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "en21-f18",
@@ -391,7 +408,8 @@
    "a força que um fio exerce sobre o outro é atrativa e a força que o fio A exerce sobre o fio B é maior que a força que o fio B exerce sobre A.",
    "a força que um fio exerce sobre o outro é atrativa e a força que o fio A exerce sobre o fio B é igual à força que o fio B exerce sobre A."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Correntes paralelas de mesmo sentido se atraem. As forças que os fios exercem entre si formam um par de ação e reação e têm o mesmo módulo, ainda que as correntes sejam diferentes:\n\n$$F=\\frac{\\mu_0I_AI_BL}{2\\pi d}=\\frac{\\mu_0I^2L}{\\pi d}$$\n\n**Alternativa E.**"
  },
  {
   "id": "en21-f19",
@@ -413,7 +431,8 @@
    "$L(1 + 40\\alpha)$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.**\n\n**Cálculo.** Cada placa dilata $\\Delta L=L\\alpha\\,\\Delta\\theta=20L\\alpha$, metade para cada lado. Entre duas placas vizinhas, o espaço ocupado é\n\n$$2\\cdot\\frac{20L\\alpha}{2}=20L\\alpha$$\n\nA distância deve ser maior que $20L\\alpha$.\n\n**Observação:** pela dilatação superficial, com $\\beta=2\\alpha$, o novo lado é $L\\sqrt{1+40\\alpha}$, e a distância é $L\\left(\\sqrt{1+40\\alpha}-1\\right)\\approx20L\\alpha$. Assim, as opções B e D são praticamente equivalentes."
  },
  {
   "id": "en21-f20",
@@ -434,6 +453,7 @@
    "$(5\\sqrt{3}\\,\\hat{i} + 10{,}0\\,\\hat{j})\\ \\mathrm{N}$",
    "$(12{,}5\\sqrt{3}\\,\\hat{i} + 7{,}5\\,\\hat{j})\\ \\mathrm{N}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Torque nulo em relação ao pino.** O peso da barra está a $0{,}5\\ \\mathrm{m}$, e o da placa, a $0{,}75\\ \\mathrm{m}$:\n\n$$T\\,\\mathrm{sen}\\,30^\\circ\\cdot1{,}0=10\\cdot0{,}5+10\\cdot0{,}75\\ \\Rightarrow\\ T=25\\ \\mathrm{N}$$\n\n**Resultante nula:**\n\n$$F_x=T\\cos30^\\circ=12{,}5\\sqrt3\\ \\mathrm{N}$$\n\n$$F_y=20-T\\,\\mathrm{sen}\\,30^\\circ=7{,}5\\ \\mathrm{N}$$\n\n$$\\vec F=(12{,}5\\sqrt3\\,\\hat i+7{,}5\\,\\hat j)\\ \\mathrm{N}$$\n\n**Alternativa E.**"
  }
 ]

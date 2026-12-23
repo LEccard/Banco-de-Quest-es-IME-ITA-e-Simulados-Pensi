@@ -19,7 +19,8 @@
    "$10^{2}$ Hz.",
    "$10^{4}$ Hz."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Análise dimensional.** Com $\\nu=G^a\\,m^b\\,R^c$, a única combinação com dimensão de frequência é\n\n$$\\nu\\approx\\sqrt{\\frac{Gm}{R^3}}$$\n\nComo $m=\\dfrac43\\pi R^3\\rho$, a menos de um fator numérico próximo da unidade:\n\n$$\\nu\\sim\\sqrt{G\\rho}$$\n\n**Valores:** $\\rho=5\\cdot10^{14}\\ \\mathrm{g/cm^3}=5\\cdot10^{17}\\ \\mathrm{kg/m^3}$.\n\n$$\\nu\\sim\\sqrt{6{,}7\\cdot10^{-11}\\cdot5\\cdot10^{17}}\\approx6\\cdot10^3\\ \\mathrm{Hz}$$\n\nCom o fator $\\dfrac{4\\pi}{3}$ dentro da raiz, o valor passa a $1{,}2\\cdot10^4\\ \\mathrm{Hz}$. A ordem de grandeza é $10^4\\ \\mathrm{Hz}$. **Alternativa E.**"
  },
  {
   "id": "ita18-f02",
@@ -40,7 +41,8 @@
    "passa a rede e cai na linha de fundo.",
    "passa a rede e cai fora da quadra."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Componentes da velocidade:** $v_x=12\\cos15^\\circ\\approx11{,}6\\ \\mathrm{m/s}$ e $v_y=12\\,\\mathrm{sen}\\,15^\\circ\\approx3{,}1\\ \\mathrm{m/s}$.\n\n**Na rede**, a $9\\ \\mathrm{m}$: $t=\\dfrac{9}{11{,}6}\\approx0{,}78\\ \\mathrm{s}$.\n\n$$y=3{,}0+3{,}1\\cdot0{,}78-5\\cdot0{,}78^2\\approx2{,}4\\ \\mathrm{m}>2{,}24\\ \\mathrm{m}$$\n\nA bola passa a rede.\n\n**No solo:**\n\n$$3{,}0+3{,}1t-5t^2=0\\ \\Rightarrow\\ t\\approx1{,}15\\ \\mathrm{s}\\ \\Rightarrow\\ x\\approx13{,}3\\ \\mathrm{m}<18\\ \\mathrm{m}$$\n\nA bola cai antes da linha de fundo. **Alternativa C.**"
  },
  {
   "id": "ita18-f03",
@@ -61,7 +63,8 @@
    "$L_Am_A/L_Bm_B$.",
    "$L_Bm_B/L_Am_A$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O equilíbrio exige momentos iguais em relação ao centro em todo instante:\n\n$$m_A(L_A-v_At)=m_B(L_B-v_Bt)$$\n\nEm $t=0$, $m_AL_A=m_BL_B$. Subtraindo, sobra\n\n$$m_Av_A=m_Bv_B\\ \\Rightarrow\\ \\frac{v_A}{v_B}=\\frac{m_B}{m_A}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita18-f04",
@@ -84,7 +87,8 @@
    "$\\sqrt{\\dfrac{2mgL}{M}}$",
    "$\\sqrt{gL}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Vínculo.** Enquanto há contato, a componente horizontal da velocidade de $m$ é igual à velocidade $V$ do bloco. A velocidade $v$ de $m$ é perpendicular à haste. Com a haste a $30^\\circ$ da horizontal:\n\n$$V=v\\,\\mathrm{sen}\\,30^\\circ\\ \\Rightarrow\\ v=2V$$\n\n**Conservação da energia.** A massa $m$ desceu de $L$ para $L\\,\\mathrm{sen}\\,30^\\circ=\\dfrac L2$:\n\n$$mg\\frac L2=\\frac{m(2V)^2}{2}+\\frac{MV^2}{2}\\ \\Rightarrow\\ V=\\sqrt{\\frac{mgL}{M+4m}}$$\n\nDepois da separação, o bloco mantém essa velocidade, pois não há atrito. **Alternativa B.**"
  },
  {
   "id": "ita18-f05",
@@ -105,7 +109,8 @@
    "102.",
    "130."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Efeito Doppler**, com a fonte em movimento e o observador parado:\n\n$$\\nu_{\\mathrm{Mi}}=\\nu\\,\\frac{c}{c-v}\\qquad\\nu_{\\mathrm{Ré}}=\\nu\\,\\frac{c}{c+v}$$\n\n**Razão**, com $c=340\\ \\mathrm{m/s}$:\n\n$$\\frac{c+v}{c-v}=\\frac{10}{9}\\ \\Rightarrow\\ v=\\frac{c}{19}\\approx17{,}9\\ \\mathrm{m/s}\\approx64\\ \\mathrm{km/h}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita18-f06",
@@ -127,7 +132,8 @@
    "149 kPa.",
    "150 kPa."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade na base.** A área da superfície livre é 100 vezes a da base, e a velocidade da superfície é desprezível:\n\n$$v_b=\\sqrt{2gh}=\\sqrt{2\\cdot10\\cdot5}=10\\ \\mathrm{m/s}$$\n\n**Velocidade a $15\\ \\mathrm{cm}$ de altura.** O raio nesse nível é\n\n$$r=10+\\frac{15}{500}\\cdot90=12{,}7\\ \\mathrm{cm}$$\n\n$$v=10\\left(\\frac{10}{12{,}7}\\right)^2\\approx6{,}2\\ \\mathrm{m/s}$$\n\n**Bernoulli** entre a superfície e esse nível, com $p_0=100\\ \\mathrm{kPa}$:\n\n$$p=p_0+\\rho g(5{,}00-0{,}15)-\\frac{\\rho v^2}{2}\\approx100+48{,}5-19{,}2\\approx129\\ \\mathrm{kPa}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita18-f07",
@@ -149,7 +155,8 @@
    "$t_1<t_2<t_3$; $v_1=v_3>v_2$",
    "$t_1<t_2=t_3$; $v_1>v_2=v_3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Supomos a força de resistência proporcional à velocidade da partícula em relação ao ar, o que torna independentes os movimentos horizontal e vertical.\n\n**Tempos.** No vácuo não há resistência, e a queda é mais rápida. No segundo e no terceiro casos, o movimento vertical é o mesmo, pois o vento é horizontal:\n\n$$t_1<t_2=t_3$$\n\n**Velocidades no solo:**\n\n- no terceiro caso, o ar acompanha a partícula na horizontal, e a componente $v_0$ se mantém;\n- no segundo, a componente horizontal diminui, com a mesma componente vertical, logo $v_3>v_2$;\n- no vácuo, a componente horizontal também se mantém e a vertical é a maior, logo $v_1>v_3$.\n\n$$v_1>v_3>v_2$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita18-f08",
@@ -170,7 +177,8 @@
    "a pontilhada.",
    "a cheia que termina abaixo de 50 km/h."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A velocidade média é a distância dividida pelo tempo, e os trechos lentos pesam mais do que em uma média simples das velocidades.\n\n**No km 20.** Nos últimos $9\\ \\mathrm{km}$, a velocidade cresce de $10$ para $100\\ \\mathrm{km/h}$. Tomando em cada quilômetro a velocidade média entre os extremos ($15$, $25$, ..., $95\\ \\mathrm{km/h}$):\n\n$$t\\approx\\frac{1}{15}+\\frac{1}{25}+\\cdots+\\frac{1}{95}\\approx0{,}23\\ \\mathrm{h}\\ \\Rightarrow\\ v_m\\approx\\frac{9}{0{,}23}\\approx39\\ \\mathrm{km/h}$$\n\nA curva termina abaixo de $50\\ \\mathrm{km/h}$.\n\n**Forma da curva.** Logo depois do km 11, quase todo o trecho de $9\\ \\mathrm{km}$ ainda foi percorrido a $10\\ \\mathrm{km/h}$, e a média sobe devagar. Perto do km 20, os quilômetros lentos vão saindo da conta, e ela sobe rápido. A concavidade é para cima, como na curva cheia. **Alternativa E.**"
  },
  {
   "id": "ita18-f09",
@@ -192,7 +200,8 @@
    "$32T$.",
    "$64T$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A força magnética é a centrípeta:\n\n$$qvB=\\frac{mv^2}{R}\\ \\Rightarrow\\ \\omega=\\frac{qB}{m}=\\frac{q\\mu}{mR^3}$$\n\n$$T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi mR^3}{q\\mu}\\ \\Rightarrow\\ T\\propto R^3$$\n\nPara um raio $4R$, o período é $4^3T=64T$. **Alternativa E.**"
  },
  {
   "id": "ita18-f10",
@@ -214,7 +223,8 @@
    "206.",
    "194."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Não há forças externas horizontais, e a quantidade de movimento horizontal total é nula.\n\n**No ponto mais baixo**, com $v$ a velocidade do corpo e $V$ a do tubo, em sentidos opostos:\n\n$$mv=MV$$\n\n**Conservação da energia**, com descida de $2r$:\n\n$$mg(2r)=\\frac{mv^2}{2}+\\frac{MV^2}{2}$$\n\n**Velocidade relativa**, $u=v+V$. Combinando as equações:\n\n$$u^2=4gr\\,\\frac{M+m}{M}=4\\cdot10\\cdot0{,}10\\cdot\\frac{1296}{1225}$$\n\n$$u=2\\cdot\\frac{36}{35}\\approx2{,}06\\ \\mathrm{m/s}=206\\ \\mathrm{cm/s}$$\n\nNo sentido anti-horário, o corpo passa pelo ponto mais baixo indo para a direita, no sentido positivo de $x$. **Alternativa D.**"
  },
  {
   "id": "ita18-f11",
@@ -236,7 +246,8 @@
    "5/4",
    "7/5"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Antes do choque.** Com a mesma velocidade angular e $r_2=\\dfrac{r_1}{2}$, as velocidades são $v_1=2u$ e $v_2=u$. O choque é frontal, com sentidos opostos.\n\n**Depois do choque.** Em um choque elástico, a velocidade relativa de afastamento é igual à de aproximação, $3u$. Como os módulos são iguais, cada massa volta com $1{,}5u$.\n\n**Conservação da quantidade de movimento:**\n\n$$m_1\\cdot2u-m_2u=-1{,}5m_1u+1{,}5m_2u\\ \\Rightarrow\\ 3{,}5m_1=2{,}5m_2$$\n\n$$\\frac{m_2}{m_1}=\\frac75$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita18-f12",
@@ -257,7 +268,8 @@
    "$-\\dfrac{6}{4\\pi\\epsilon_0}\\dfrac{q_1q_2a_1a_2}{r^4}$.",
    "$\\dfrac{8}{4\\pi\\epsilon_0}\\dfrac{q_1q_2a_1a_2}{r^4}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Somamos as quatro forças sobre o sistema 2, com o sentido positivo para a direita e $k=\\dfrac{1}{4\\pi\\epsilon_0}$:\n\n$$F=kq_1q_2\\left[-\\frac{1}{r^2}+\\frac{1}{(r+a_1)^2}+\\frac{1}{(r+a_2)^2}-\\frac{1}{(r+a_1+a_2)^2}\\right]$$\n\n**Aproximação**, colocando $\\dfrac{1}{r^2}$ em evidência, com $z_1=\\dfrac{a_1}{r}$ e $z_2=\\dfrac{a_2}{r}$:\n\n- os termos constantes somam $-1+1+1-1=0$;\n- os termos de primeira ordem somam $-2z_1-2z_2+2(z_1+z_2)=0$;\n- os de segunda ordem somam $3z_1^2+3z_2^2-3(z_1+z_2)^2=-6z_1z_2$.\n\n$$F=-\\frac{6}{4\\pi\\epsilon_0}\\,\\frac{q_1q_2a_1a_2}{r^4}$$\n\nO sinal negativo indica atração. **Alternativa D.**"
  },
  {
   "id": "ita18-f13",
@@ -279,7 +291,8 @@
    "$2\\pi\\sqrt{\\dfrac{L^3}{Gm}\\left(\\dfrac{4-\\sqrt{2}}{7}\\right)}$.",
    "$\\sqrt{\\dfrac{L^3}{Gm}\\left(\\dfrac{4+\\sqrt{2}}{2}\\right)}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Força sobre cada corpo**, dirigida ao centro:\n\n$$F=\\sqrt2\\,\\frac{Gm^2}{L^2}+\\frac{Gm^2}{2L^2}=\\frac{Gm^2}{L^2}\\left(\\sqrt2+\\frac12\\right)$$\n\n**Movimento circular** de raio $\\dfrac{L}{\\sqrt2}$:\n\n$$m\\omega^2\\frac{L}{\\sqrt2}=F\\ \\Rightarrow\\ \\omega^2=\\frac{Gm}{L^3}\\cdot\\frac{4+\\sqrt2}{2}$$\n\n**Período**, racionalizando:\n\n$$T=2\\pi\\sqrt{\\frac{L^3}{Gm}\\cdot\\frac{2}{4+\\sqrt2}}=2\\pi\\sqrt{\\frac{L^3}{Gm}\\left(\\frac{4-\\sqrt2}{7}\\right)}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita18-f14",
@@ -300,7 +313,8 @@
    "35 e 15",
    "40 e 10"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Ampliações em módulo**, com $|A|=\\left|\\dfrac{f}{p-f}\\right|$:\n\n- espelho côncavo, $f=16$: $\\dfrac{16}{|p_1-16|}$;\n- espelho convexo, $f=-16$: $\\dfrac{16}{p_2+16}$.\n\n**Imagens do mesmo tamanho:**\n\n$$|p_1-16|=p_2+16$$\n\nCom $p_1+p_2=50$, a solução com distâncias positivas é\n\n$$p_1=p_2+32\\ \\Rightarrow\\ p_1=41\\ \\mathrm{cm},\\quad p_2=9\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita18-f15",
@@ -322,7 +336,8 @@
    "Dobram-se a distância entre camadas $d$ (pela escolha de outro material) e o comprimento de onda dos raios X. Além disso, diminui-se a velocidade dos elétrons pela metade.",
    "Diminui-se a intensidade dos raios X e aumenta-se a energia dos elétrons."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Com $\\theta$ medido em relação à normal, os máximos ocorrem quando\n\n$$2d\\cos\\theta=n\\lambda$$\n\nIsso vale para os raios X e para os elétrons, cujo comprimento de onda é $\\lambda_e=\\dfrac{h}{mv}$. A intensidade do feixe e o número de elétrons não alteram os ângulos.\n\n- **A e E:** só a energia ou a velocidade dos elétrons tem efeito, e só $\\beta$ muda.\n- **B:** só a frequência dos raios X tem efeito, e só $\\alpha$ muda.\n- **C:** mudam o comprimento de onda dos raios X e o dos elétrons. Os dois ângulos se alteram.\n- **D:** $d$ dobra, e os dois comprimentos de onda também. As razões $\\dfrac\\lambda d$ ficam iguais, e nenhum ângulo muda.\n\n**Alternativa C.**"
  },
  {
   "id": "ita18-f16",
@@ -344,7 +359,8 @@
    "4/3",
    "5/4"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Medimos os deslocamentos para baixo a partir da posição em que as molas têm comprimento natural.\n\n**Situação inicial.** Sejam $x_1$ e $x_2$ os deslocamentos das massas:\n\n$$kx_1-k(x_2-x_1)=mg\\qquad k(x_2-x_1)+kx_2=mg$$\n\nA solução é $x_1=x_2=\\dfrac{mg}{k}$.\n\n**Sem a mola inferior.** A mola de cima sustenta as duas massas, e a do meio sustenta uma:\n\n$$x_1'=\\frac{2mg}{k}\\qquad x_2'=x_1'+\\frac{mg}{k}=\\frac{3mg}{k}$$\n\n**Deslocamentos:**\n\n$$d_1=\\frac{mg}{k}\\qquad d_2=\\frac{2mg}{k}\\qquad\\frac{d_2}{d_1}=2$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita18-f17",
@@ -365,7 +381,8 @@
    "o teorema da energia cinética.",
    "o conceito de temperatura."
   ],
-  "g": 1
+  "g": 1,
+  "res": "No texto, o calor passaria do lado mais frio para o mais quente sem realização de trabalho, partindo de uma temperatura uniforme. A energia total se conserva, e a primeira lei não é violada.\n\nA segunda lei da termodinâmica, no enunciado de Clausius, proíbe exatamente isso: o calor não passa espontaneamente de um corpo frio para um corpo quente. Esse é o experimento mental conhecido como demônio de Maxwell. **Alternativa B.**"
  },
  {
   "id": "ita18-f18",
@@ -386,7 +403,8 @@
    "gráfico (D) da figura.",
    "gráfico (E) da figura."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Em $t=0$.** Os fios são paralelos, com correntes no mesmo sentido, e se atraem. O segundo fio está em $z=d$, acima do primeiro, e a força sobre ele aponta para baixo. Seu valor é $-K$, o que elimina D e E.\n\n**Durante o giro.** Só a componente da corrente paralela ao fio fixo, $I\\cos(wt)$, contribui para a força vertical:\n\n$$F\\approx-K\\cos(wt)$$\n\n- $wt=\\dfrac\\pi2$: fios perpendiculares, $F=0$;\n- $wt=\\pi$: correntes opostas, repulsão máxima, $F=+K$;\n- $wt=2\\pi$: volta a $-K$.\n\nO gráfico com essa forma é o (A). **Alternativa A.**"
  },
  {
   "id": "ita18-f19",
@@ -409,7 +427,8 @@
    "$\\dfrac{2L}{\\pi c}\\sqrt{\\dfrac{2mgh(1-\\cos\\theta)}{\\rho Sc\\Delta t}}$",
    "$\\dfrac{L}{\\pi c}\\sqrt{\\dfrac{2mgh(1-\\cos\\theta)}{\\rho Sc\\Delta t}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Energia transferida ao ar.** Em relação ao ponto mais baixo, o pêndulo parte da altura $2h$ e retorna à altura $h(1-\\cos\\theta)$:\n\n$$E=mg[2h-h(1-\\cos\\theta)]=mgh(1+\\cos\\theta)$$\n\n**Energia da onda sonora.** A intensidade de uma onda plana de amplitude $A$ é $\\dfrac12\\rho c\\,\\omega^2A^2$. Durante $\\Delta t$, através da área $S$:\n\n$$E=\\frac12\\rho c\\,\\omega^2A^2S\\,\\Delta t$$\n\n**Harmônica fundamental.** O tubo é fechado pela membrana em uma ponta e aberto na outra, logo $\\lambda=4L$:\n\n$$\\omega=2\\pi\\frac{c}{4L}=\\frac{\\pi c}{2L}$$\n\n**Amplitude:**\n\n$$A=\\frac1\\omega\\sqrt{\\frac{2E}{\\rho cS\\Delta t}}=\\frac{2L}{\\pi c}\\sqrt{\\frac{2mgh(1+\\cos\\theta)}{\\rho Sc\\,\\Delta t}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita18-f20",
@@ -430,7 +449,8 @@
    "$\\left[\\left(1+\\beta\\frac{P_B}{P_A}\\frac{T_A}{T_B}\\right)/\\left(\\alpha+\\beta\\frac{T_A}{T_B}\\right)\\right]P_A$",
    "$\\left[\\left(\\beta\\frac{P_B}{P_A}\\frac{T_A}{T_B}-1\\right)/\\left(\\alpha+\\beta\\frac{T_A}{T_B}\\right)\\right]P_A$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O número total de mols não muda. Com volumes e temperaturas constantes em cada recipiente:\n\n$$\\frac{P_AV_A}{T_A}+\\frac{P_B\\beta V_A}{T_B}=\\frac{P_{Af}V_A}{T_A}+\\frac{P_{Bf}\\beta V_A}{T_B}$$\n\nCom $P_{Bf}=\\dfrac{P_{Af}}{\\alpha}$ e multiplicando por $\\dfrac{T_A}{V_A}$:\n\n$$P_A+\\beta P_B\\frac{T_A}{T_B}=P_{Af}\\left(1+\\frac\\beta\\alpha\\,\\frac{T_A}{T_B}\\right)$$\n\n$$P_{Af}=\\left[\\frac{1+\\beta\\dfrac{P_B}{P_A}\\dfrac{T_A}{T_B}}{1+\\dfrac\\beta\\alpha\\dfrac{T_A}{T_B}}\\right]P_A$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita18-d21",
