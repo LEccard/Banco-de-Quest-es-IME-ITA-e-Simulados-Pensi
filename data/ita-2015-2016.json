@@ -18,7 +18,8 @@
    "$\\mathrm{kg.m.s^{-3}}$",
    "$\\mathrm{kg.m^{-1}s^{-1}}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Isolando a viscosidade na lei de Stokes e lembrando que $6\\pi$ é adimensional:\n\n$$\\eta=\\frac{F}{6\\pi rv}\\ \\Rightarrow\\ [\\eta]=\\frac{\\mathrm{kg\\cdot m\\cdot s^{-2}}}{\\mathrm{m}\\cdot\\mathrm{m\\cdot s^{-1}}}=\\mathrm{kg\\cdot m^{-1}\\cdot s^{-1}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita16-f02",
@@ -39,7 +40,8 @@
    "$2{,}4\\times10^3\\ \\mathrm{kg}$.",
    "$4{,}0\\times10^3\\ \\mathrm{kg}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Geometria.** As barras inclinadas medem $\\sqrt{3^2+4^2}=5{,}0\\ \\mathrm{m}$ e formam com a horizontal um ângulo de seno $0{,}8$ e cosseno $0{,}6$.\n\n**Nó Q.** As barras PQ e QR são comprimidas com força $C$ cada:\n\n$$2C\\cdot0{,}8=Mg\\ \\Rightarrow\\ C=\\frac{Mg}{1{,}6}$$\n\n**Nó R.** A barra PR é tracionada: $T=0{,}6C$.\n\n**Limites.** A compressão máxima, $5{,}0\\cdot10^3\\ \\mathrm{N}$, é atingida primeiro. Nesse caso, a tração é só $3{,}0\\cdot10^3\\ \\mathrm{N}$:\n\n$$Mg=1{,}6\\cdot5{,}0\\cdot10^3=8{,}0\\cdot10^3\\ \\mathrm{N}\\ \\Rightarrow\\ M=8{,}0\\cdot10^2\\ \\mathrm{kg}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f03",
@@ -60,7 +62,8 @@
    "$1{,}0\\ \\mathrm{km}$.",
    "$1{,}2\\ \\mathrm{km}$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O painel muda em saltos. Ele mantém uma velocidade enquanto ela ainda permite chegar ao próximo sinal aberto e passa à seguinte quando ela deixa de ser suficiente.\n\nSeja $D$ a distância entre os semáforos.\n\n- A indicação passa de $45$ para $50\\ \\mathrm{km/h}$ quando o tempo restante de sinal aberto é $\\dfrac{D}{45}$.\n- Ela passa de $50$ para $60\\ \\mathrm{km/h}$ quando o tempo restante é $\\dfrac{D}{50}$.\n\nA indicação de $50\\ \\mathrm{km/h}$ dura a diferença entre esses tempos, $8{,}0\\ \\mathrm{s}$:\n\n$$\\frac{D}{45}-\\frac{D}{50}=\\frac{8{,}0}{3600}\\ \\Rightarrow\\ \\frac{D}{450}=\\frac{1}{450}\\ \\Rightarrow\\ D=1{,}0\\ \\mathrm{km}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita16-f04",
@@ -83,7 +86,8 @@
    "$\\sqrt{(M+m)d}/\\sqrt{hM}$."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado do cálculo não aparece entre as alternativas.\n\nSupomos a plataforma de massa desprezível.\n\n**Constante da mola.** A pessoa provoca o deslocamento $d$: $Mg=kd$.\n\n**Primeira oscilação.** Ao soltar o bloco, a posição de equilíbrio sobe $\\dfrac{mg}{k}$, e o sistema parte do repouso:\n\n$$A_1=\\frac{mg}{k}=\\frac{m\\,d}{M}$$\n\n**Choque.** Ao fim de uma oscilação completa, a plataforma está de novo em repouso no ponto mais baixo. O bloco chega com $\\sqrt{2gh}$, e o conjunto passa a ter\n\n$$v=\\frac{m\\sqrt{2gh}}{M+m}$$\n\n**Segunda oscilação.** Esse ponto é a posição de equilíbrio do sistema com o bloco, então $v$ é a velocidade máxima:\n\n$$A_2=v\\sqrt{\\frac{M+m}{k}}=m\\sqrt{\\frac{2hd}{M(M+m)}}$$\n\n**Razão:**\n\n$$\\frac{A_1}{A_2}=\\sqrt{\\frac{(M+m)d}{2hM}}$$\n\nA alternativa E difere desse resultado por um fator $\\sqrt2$."
  },
  {
   "id": "ita16-f05",
@@ -105,7 +109,8 @@
    "$500\\ \\mathrm m$ e $23{,}7\\ \\mathrm s$.",
    "$500\\ \\mathrm m$ e $34{,}1\\ \\mathrm s$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Fase com propulsão** ($10\\ \\mathrm{s}$):\n\n$$h_1=\\frac{5\\cdot10^2}{2}=250\\ \\mathrm{m}\\qquad v=5\\cdot10=50\\ \\mathrm{m/s}$$\n\n**Subida livre:**\n\n$$h_2=\\frac{50^2}{2\\cdot10}=125\\ \\mathrm{m}\\qquad t_2=\\frac{50}{10}=5\\ \\mathrm{s}$$\n\n**Altura máxima:** $250+125=375\\ \\mathrm{m}$.\n\n**Queda:**\n\n$$t_3=\\sqrt{\\frac{2\\cdot375}{10}}\\approx8{,}7\\ \\mathrm{s}$$\n\n**Tempo total:** $10+5+8{,}7=23{,}7\\ \\mathrm{s}$. **Alternativa A.**"
  },
  {
   "id": "ita16-f06",
@@ -127,7 +132,8 @@
    "$19{,}6\\ \\mathrm{m/s}$.",
    "$22{,}3\\ \\mathrm{m/s}$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "Na iminência de tombar, a normal atua só nas rodas externas. Igualamos os momentos do atrito e da normal em relação ao centro de gravidade:\n\n$$F_{at}\\cdot3{,}00=N\\cdot1{,}00$$\n\nCom $F_{at}=\\dfrac{mv^2}{R}$ e $N=mg$:\n\n$$v^2=\\frac{gR}{3}=\\frac{10\\cdot76{,}8}{3}=256\\ \\Rightarrow\\ v=16{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f07",
@@ -149,7 +155,8 @@
    "Apenas as afirmações I e II são verdadeiras.",
    "Apenas as afirmações I e III são verdadeiras."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**I, verdadeira.** As duas estrelas ficam sempre em lados opostos do centro de massa e completam a volta juntas.\n\n**II, verdadeira.** Com $D=R_1+R_2$ e $R_1=\\dfrac{M_2D}{M_1+M_2}$:\n\n$$\\frac{GM_1M_2}{D^2}=M_1\\frac{4\\pi^2}{T^2}R_1\\ \\Rightarrow\\ T=2\\pi\\sqrt{\\frac{D^3}{G(M_1+M_2)}}$$\n\n**III, falsa.** As áreas varridas em um mesmo tempo são proporcionais a $R_1^2$ e $R_2^2$. Elas só são iguais se as massas forem iguais. **Alternativa D.**"
  },
  {
   "id": "ita16-f08",
@@ -170,7 +177,8 @@
    "$\\dfrac{P_2-P_1}{g\\rho_1}-\\dfrac{P_2}{g\\rho_1}$",
    "$\\dfrac{P_2-P_1}{g\\rho_1}-\\dfrac{P_2}{g\\rho_2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Volume externo do cubo**, pelo empuxo:\n\n$$P_1-P_2=\\rho_2gV\\ \\Rightarrow\\ V=\\frac{P_1-P_2}{g\\rho_2}$$\n\n**Volume do material:**\n\n$$V_m=\\frac{P_1}{g\\rho_1}$$\n\n**Volume da região vazia:**\n\n$$V-V_m=\\frac{P_1-P_2}{g\\rho_2}-\\frac{P_1}{g\\rho_1}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita16-f09",
@@ -192,7 +200,8 @@
    "$8\\times10^{-4}\\ {}^\\circ\\mathrm C^{-1}$",
    "$10\\times10^{-4}\\ {}^\\circ\\mathrm C^{-1}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Pelo gráfico, o tempo de 10 oscilações varia entre $80{,}0\\ \\mathrm{s}$ e $80{,}5\\ \\mathrm{s}$, o que corresponde à variação de $20\\ {}^\\circ\\mathrm{C}$.\n\nComo $T\\propto\\sqrt L$, para pequenas dilatações:\n\n$$\\frac{\\Delta T}{T}\\approx\\frac12\\alpha\\,\\Delta\\theta$$\n\n$$\\alpha=\\frac{2\\cdot0{,}5}{80\\cdot20}\\approx6\\cdot10^{-4}\\ {}^\\circ\\mathrm{C}^{-1}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f10",
@@ -214,7 +223,8 @@
    "$40\\ \\mathrm N$",
    "$50\\ \\mathrm N$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Na amplitude máxima**, a velocidade é nula e a tensão equilibra a componente do peso ao longo do fio:\n\n$$T_1=mg\\cos60^\\circ=10\\ \\Rightarrow\\ mg=20\\ \\mathrm{N}$$\n\n**No ponto mais baixo**, onde a velocidade é máxima:\n\n$$v^2=2g\\ell(1-\\cos60^\\circ)=g\\ell$$\n\n$$T_2=mg+\\frac{mv^2}{\\ell}=2mg=40\\ \\mathrm{N}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita16-f11",
@@ -236,7 +246,8 @@
    "$2\\ \\mathrm{m/s}$",
    "$5\\ \\mathrm{m/s}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "As cargas do líquido são separadas pela força magnética até que a força elétrica a equilibre:\n\n$$qE=qvB\\ \\Rightarrow\\ \\frac Ud=vB$$\n\n$$v=\\frac{U}{Bd}=\\frac{0{,}40\\cdot10^{-3}}{0{,}01\\cdot0{,}020}=2\\ \\mathrm{m/s}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita16-f12",
@@ -257,7 +268,8 @@
    "$1{,}4\\times10^3\\ \\mathrm{m/s}$",
    "$1{,}4\\times10^4\\ \\mathrm{m/s}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O ar para na abertura voltada para o escoamento. Pela equação de Bernoulli, a diferença de pressão entre os ramos é $\\dfrac{\\rho_{ar}v^2}{2}$, medida pelo desnível do líquido:\n\n$$\\frac{\\rho_{ar}v^2}{2}=\\rho_\\ell gh$$\n\n$$v=\\sqrt{\\frac{2\\cdot1{,}2\\cdot10^4\\cdot10\\cdot0{,}10}{1{,}2}}=\\sqrt{2\\cdot10^4}\\approx1{,}4\\cdot10^2\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f13",
@@ -279,7 +291,8 @@
    "$2{,}5$.",
    "$3{,}0$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O empuxo é o peso do ar deslocado, $E=\\rho_{ar}Vg$.\n\n- **Densidade do ar:** $\\rho_{ar}=\\dfrac{pM_{ar}}{RT}$.\n- **Volume do balão:** $V=\\dfrac{nRT}{p}$, com a mesma pressão e a mesma temperatura do ar externo.\n\n$$E=\\frac{pM_{ar}}{RT}\\cdot\\frac{nRT}{p}\\,g=nM_{ar}g$$\n\nO empuxo não depende de $p$ nem de $T$, e a razão é $1{,}0$. **Alternativa C.**"
  },
  {
   "id": "ita16-f14",
@@ -300,7 +313,8 @@
    "$2/5$",
    "$3/5$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Sejam $\\rho$ e $2\\rho$ as densidades dos líquidos e $V$ o volume do corpo. Um terço do volume está em cada líquido e um terço está no ar.\n\n**Densidade do corpo:**\n\n$$\\rho_cVg=\\rho\\frac V3g+2\\rho\\frac V3g\\ \\Rightarrow\\ \\rho_c=\\rho$$\n\n**Só com o líquido mais denso:**\n\n$$\\rho Vg=2\\rho V_ig\\ \\Rightarrow\\ \\frac{V_i}{V}=\\frac12$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita16-f15",
@@ -322,7 +336,8 @@
    "$\\sqrt3-1$.",
    "$(\\sqrt5-1)/2$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Geometria.** Pela figura, cada aba tem comprimento $2a$ e é tocada pela esfera no meio. A aba superior, de peso $\\dfrac P2$, tem o centro sobre o ponto de contato. A lateral, também de peso $\\dfrac P2$, fica à distância $a$ do centro da esfera.\n\n**Forças no limite.** No topo, normal $N_1$ e atrito $\\mu N_1$ horizontal. Na lateral, normal $N_2$ e atrito $\\mu N_2$ para cima.\n\n- Horizontal: $\\mu N_1=N_2$.\n- Vertical: $N_1+\\mu N_2=P$.\n- Momentos em relação ao centro da esfera: $\\mu N_1a+\\mu N_2a=\\dfrac P2a$.\n\n**Resolvendo.** Das duas primeiras, $N_1=\\dfrac{P}{1+\\mu^2}$. Na terceira:\n\n$$\\frac{\\mu(1+\\mu)}{1+\\mu^2}=\\frac12\\ \\Rightarrow\\ \\mu^2+2\\mu-1=0\\ \\Rightarrow\\ \\mu=\\sqrt2-1$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f16",
@@ -344,7 +359,8 @@
    "$1{,}6$.",
    "$3{,}2$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A frequência fundamental de uma corda de seção circular é\n\n$$f=\\frac{1}{2L}\\sqrt{\\frac{T}{\\rho\\pi r^2}}$$\n\nCom o mesmo comprimento e a mesma frequência, a razão $\\dfrac{T}{\\rho r^2}$ é igual nas duas cordas:\n\n$$\\frac{T}{\\rho_Cr_C^2}=\\frac{T/3}{\\rho_Fr_F^2}\\ \\Rightarrow\\ \\left(\\frac{r_C}{r_F}\\right)^2=\\frac{3}{1{,}15}\\approx2{,}6\\ \\Rightarrow\\ \\frac{r_C}{r_F}\\approx1{,}6$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita16-f17",
@@ -365,7 +381,8 @@
    "$nd/(n-1)$",
    "$\\sqrt n\\,d/(\\sqrt n-1)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O raio mais crítico é o que segue junto à parede interna da curva, pois incide na parede externa com o menor ângulo em relação à normal.\n\n**Ângulo de incidência.** A normal passa pelo centro de curvatura. O raio está à distância $R$ do centro, e a parede externa a $R+d$:\n\n$$\\mathrm{sen}\\,\\theta=\\frac{R}{R+d}$$\n\n**Reflexão total**, com o ar do lado de fora:\n\n$$\\frac{R}{R+d}\\ge\\frac1n\\ \\Rightarrow\\ R(n-1)\\ge d\\ \\Rightarrow\\ R_{min}=\\frac{d}{n-1}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f18",
@@ -387,7 +404,8 @@
    "$0{,}6\\times10^{-2}\\ \\mathrm C$",
    "$0{,}3\\times10^{-2}\\ \\mathrm C$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Carga.** Com as chaves (1) fechadas, os capacitores da figura ficam em paralelo com a bateria.\n\n**Descarga.** Com as chaves (2) fechadas, eles ficam em série com $R$. O gráfico mostra que a tensão inicial no resistor é $24\\ \\mathrm{V}$. A figura traz dois capacitores, e cada um contribui com $12\\ \\mathrm{V}$.\n\n**Carga transferida.** Em uma associação em série, a carga que passa pelo resistor é a de cada capacitor:\n\n$$Q=C\\,U=1000\\cdot10^{-6}\\cdot12=1{,}2\\cdot10^{-2}\\ \\mathrm{C}$$\n\n**Observação:** o enunciado fala em três capacitores, mas a figura mostra dois. O gabarito oficial corresponde à figura. Com três, o resultado seria $0{,}8\\cdot10^{-2}\\ \\mathrm{C}$, que não aparece nas alternativas.\n\n**Alternativa C.**"
  },
  {
   "id": "ita16-f19",
@@ -408,7 +426,8 @@
    "$2\\pi NBr\\Delta r/(R^2\\Delta t)$.",
    "$2\\pi NBr\\Delta r/(R\\Delta t^2)$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A corrente é máxima quando o campo é perpendicular ao plano da bobina.\n\n**Variação da área**, com $\\Delta r\\ll r$:\n\n$$\\Delta A=\\pi(r+\\Delta r)^2-\\pi r^2\\approx2\\pi r\\,\\Delta r$$\n\n**Força eletromotriz e corrente:**\n\n$$\\varepsilon=\\frac{NB\\,\\Delta A}{\\Delta t}\\ \\Rightarrow\\ i=\\frac{2\\pi NBr\\,\\Delta r}{R\\,\\Delta t}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita16-f20",
@@ -429,7 +448,8 @@
    "$5/9$.",
    "$5/13$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "Usamos o efeito Doppler relativístico na aproximação, com $\\beta=\\dfrac vc$:\n\n$$\\frac{\\lambda_0}{\\lambda}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\ \\Rightarrow\\ \\frac{1+\\beta}{1-\\beta}=\\left(\\frac{600}{400}\\right)^2=\\frac94$$\n\n$$4+4\\beta=9-9\\beta\\ \\Rightarrow\\ \\beta=\\frac{5}{13}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita16-d21",
