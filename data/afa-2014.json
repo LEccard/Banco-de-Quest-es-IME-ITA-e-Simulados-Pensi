@@ -18,7 +18,8 @@
    "$1{,}5$",
    "$3{,}5$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Queda do objeto.** Ele cai da altura $2R$, a partir do repouso em relação à Terra:\n\n$$t=\\sqrt{\\frac{2\\cdot2R}{g}}=2\\sqrt{\\frac Rg}$$\n\n**Motocicleta.** No mesmo tempo, ela percorre meia circunferência:\n\n$$v=\\frac{\\pi R}{t}\\ \\Rightarrow\\ v^2=\\frac{\\pi^2gR}{4}=2{,}5\\,gR$$\n\n**Ponto A.** A normal e o peso apontam para o centro:\n\n$$N+P=\\frac{mv^2}{R}=2{,}5P\\ \\Rightarrow\\ \\frac NP=1{,}5$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa14-f50",
@@ -42,7 +43,8 @@
    "$2$",
    "$\\sqrt3$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Subida.** Pelo gráfico, a desaceleração é $\\dfrac{4}{0{,}5}=8\\ \\mathrm{m/s^2}$, e a distância AB é $\\dfrac{4\\cdot0{,}5}{2}=1\\ \\mathrm{m}$.\n\n$$g\\,\\mathrm{sen}\\,37^\\circ+\\frac{F_{at}}{m}=8\\ \\Rightarrow\\ \\frac{F_{at}}{m}=8-6=2\\ \\mathrm{m/s^2}$$\n\n**Descida.** O atrito muda de sentido:\n\n$$a=6-2=4\\ \\mathrm{m/s^2}$$\n\n$$v=\\sqrt{2\\cdot4\\cdot1}=2\\sqrt2\\ \\mathrm{m/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa14-f51",
@@ -63,7 +65,8 @@
    "$2m\\cdot g\\cdot L_0^{-1}$",
    "$\\dfrac{m\\cdot g}{\\sqrt6-2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Geometria.** A barra e a mola são perpendiculares. A hipotenusa é $2L_0$ e a barra é $L_0$. A mola mede\n\n$$\\sqrt{(2L_0)^2-L_0^2}=\\sqrt3L_0$$\n\nO ângulo da barra com a horizontal tem cosseno $\\dfrac12$, isto é, $60^\\circ$.\n\n**Força da mola:** $F=kL_0(\\sqrt3-1)$, perpendicular à barra.\n\n**Momentos em relação à articulação da barra:**\n\n$$mg\\cdot\\frac{L_0}{2}\\cos60^\\circ=kL_0(\\sqrt3-1)\\cdot L_0$$\n\n$$k=\\frac{mgL_0^{-1}}{4(\\sqrt3-1)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa14-f52",
@@ -83,7 +86,8 @@
    "II e IV.",
    "III e IV."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Rendimentos.** A máquina 1 opera entre $500\\ \\mathrm{K}$ e $800\\ \\mathrm{K}$:\n\n$$\\eta_1=1-\\frac{500}{800}=0{,}375\\qquad\\eta_2=1-\\frac{227}{527}\\approx0{,}57$$\n\n- **I, correta:** $\\eta_2>\\eta_1$.\n- **II, incorreta:** $Q_1=\\dfrac{2000}{0{,}375}\\approx5333\\ \\mathrm{J}$.\n- **III, correta:** $Q_2=4000\\cdot\\dfrac{227}{527}\\approx1720\\ \\mathrm{J}$.\n- **IV, incorreta:** para o mesmo calor recebido, a de maior rendimento rejeita menos calor.\n\n**Alternativa B.**"
  },
  {
   "id": "afa14-f53",
@@ -104,7 +108,8 @@
    "$\\left(\\dfrac{M-m_1}{M-m_2}\\right)\\dfrac1x+\\left(\\dfrac{m_2-m_1}{M-m_2}\\right)\\gamma$",
    "$\\left(\\dfrac{M-m_2}{M-m_1}\\right)\\dfrac1x+\\left(\\dfrac{m_1-m_2}{M-m_1}\\right)\\gamma$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A massa equilibrada pela balança é a do corpo menos a do líquido deslocado.\n\n**A $0\\ {}^\\circ\\mathrm{C}$:** $M-m_1=\\rho_0V_0$.\n\n**À temperatura $x$**, o volume do corpo aumenta e a densidade do líquido diminui:\n\n$$M-m_2=\\rho_0V_0\\,\\frac{1+\\gamma x}{1+\\gamma_Lx}$$\n\n**Dividindo:**\n\n$$1+\\gamma_Lx=\\left(\\frac{M-m_1}{M-m_2}\\right)(1+\\gamma x)$$\n\nComo $\\dfrac{M-m_1}{M-m_2}-1=\\dfrac{m_2-m_1}{M-m_2}$:\n\n$$\\gamma_L=\\left(\\frac{m_2-m_1}{M-m_2}\\right)\\frac1x+\\left(\\frac{M-m_1}{M-m_2}\\right)\\gamma$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa14-f54",
@@ -125,7 +130,8 @@
    "$6{,}0$",
    "$8{,}0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "As quedas ocorrem com velocidade constante, e toda a energia potencial perdida aquece a água.\n\n$$E=40\\,(M_1+M_2)gh=40\\cdot10\\cdot10\\cdot2{,}0=8000\\ \\mathrm{J}$$\n\n$$\\Delta\\theta=\\frac{E}{mc}=\\frac{8000}{1000\\cdot4{,}0}=2{,}0\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa14-f55",
@@ -146,7 +152,8 @@
    "na transformação 1, a variação da entropia é não nula e $Q_1=\\dfrac54Q_2$.",
    "na transformação 2, a variação da entropia é nula e $Q'_1=3Q'_2$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "As duas transformações são ciclos de Carnot. A entropia é função de estado, e a variação em cada ciclo é nula.\n\n**Relação entre calores e temperaturas:**\n\n$$\\frac{Q_1}{Q_2}=\\frac{500}{400}=\\frac54\\qquad\\frac{Q_1'}{Q_2'}=\\frac{300}{100}=3$$\n\n**Demais opções:**\n\n- A: BC, DA, FG e HE são adiabáticas reversíveis, sem variação de entropia.\n- B: em AB e EF o gás recebe calor, e a entropia aumenta. Em CD e GH, ela diminui.\n- C: a relação entre os calores está certa, mas a variação de entropia do ciclo é nula.\n\n**Alternativa D.**"
  },
  {
   "id": "afa14-f56",
@@ -166,7 +173,8 @@
    "$E_{CA}>E_{CB}$",
    "$E_{PB}>E_{PA}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pelo gráfico, o período de A é o dobro do período de B, e $\\omega_B=2\\omega_A$. As massas e as amplitudes são iguais, e em $t_1$ e em $t_2$ os dois sistemas estão na mesma posição.\n\n**Em $t_1$**, energia cinética:\n\n$$E_C=\\frac{m\\omega^2(A^2-x^2)}{2}\\ \\Rightarrow\\ E_{CB}=4E_{CA}$$\n\n**Em $t_2$**, energia potencial:\n\n$$E_P=\\frac{m\\omega^2x^2}{2}\\ \\Rightarrow\\ E_{PB}=4E_{PA}$$\n\nPortanto, $E_{PB}>E_{PA}$. **Alternativa D.**"
  },
  {
   "id": "afa14-f57",
@@ -191,7 +199,8 @@
    "imagem (C) da figura",
    "imagem (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Arranjo I.** Cada espelho plano fornece uma imagem em que os círculos ficam lado a lado, como em (c). A dupla reflexão fornece uma imagem girada de $180^\\circ$, como em (a).\n\n**Arranjos II e III.** Como $p>f$, a imagem é real e invertida: o círculo que estava em cima passa para baixo. Conforme o lado de onde ela é observada, tem o aspecto de (a) ou de (b).\n\n**Imagem (d).** Ela mantém os círculos na ordem original, um sobre o outro, e só troca a direita pela esquerda. Exigiria uma imagem direita, que nenhum dos arranjos produz nessas condições. **Alternativa D.**"
  },
  {
   "id": "afa14-f58",
@@ -214,7 +223,8 @@
    "opção (C) da figura",
    "opção (D) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Espaçamento da rede:**\n\n$$d=\\frac{10^{-3}}{1000}=10^{-6}\\ \\mathrm{m}$$\n\n**Máximos:**\n\n$$d\\,\\mathrm{sen}\\,\\theta=n\\lambda\\ \\Rightarrow\\ \\mathrm{sen}\\,\\theta=0{,}4n\\le1\\ \\Rightarrow\\ n\\le2{,}5$$\n\nAs ordens possíveis são $n=0,\\ \\pm1,\\ \\pm2$, num total de 5 pontos brilhantes. **Alternativa C.**"
  },
  {
   "id": "afa14-f59",
@@ -234,7 +244,8 @@
    "$0<\\dfrac{q_A}{q_B}<4\\dfrac{F_A}{F_B}$",
    "$0<\\dfrac{|q_A|}{|q_B|}<\\dfrac{F_B}{F_A}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Sinais.** A resultante em C aponta para dentro do triângulo. As duas forças são de atração, e $q_A$ e $q_B$ têm o mesmo sinal: $\\dfrac{q_A}{q_B}>0$.\n\n**Distâncias.** O triângulo é isósceles, com base AC:\n\n$$AC=2\\,BC\\cos\\alpha$$\n\n**Lei de Coulomb:**\n\n$$\\frac{F_A}{F_B}=\\frac{q_A}{q_B}\\cdot\\frac{BC^2}{AC^2}\\ \\Rightarrow\\ \\frac{q_A}{q_B}=4\\cos^2\\alpha\\,\\frac{F_A}{F_B}$$\n\nComo $\\cos^2\\alpha<1$:\n\n$$0<\\frac{q_A}{q_B}<4\\,\\frac{F_A}{F_B}$$\n\nAs relações A e B dependem do valor de $q_C$, e D não vale para qualquer $\\alpha$. **Alternativa C.**"
  },
  {
   "id": "afa14-f60",
@@ -255,7 +266,8 @@
    "$2\\dfrac{Kq}{mv_0^2}$",
    "$4\\dfrac{Kq^2}{mv_0^2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Na distância mínima, as duas partículas têm a mesma velocidade $u$.\n\n**Quantidade de movimento:** $mv_0=2mu$, logo $u=\\dfrac{v_0}{2}$.\n\n**Energia:**\n\n$$\\frac{mv_0^2}{2}=2\\cdot\\frac m2\\cdot\\frac{v_0^2}{4}+\\frac{Kq^2}{d}\\ \\Rightarrow\\ \\frac{Kq^2}{d}=\\frac{mv_0^2}{4}$$\n\n$$d=4\\,\\frac{Kq^2}{mv_0^2}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa14-f61",
@@ -279,7 +291,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A potência no reostato é máxima quando $R$ é igual à resistência interna equivalente e vale $\\dfrac{\\varepsilon_{eq}^2}{4r_{eq}}$.\n\n- **Série:** $\\varepsilon_{eq}=2\\varepsilon$ e $r_{eq}=2r$. O máximo ocorre em $R=2r$ e vale $\\dfrac{4\\varepsilon^2}{8r}=\\dfrac{\\varepsilon^2}{2r}$.\n- **Paralelo:** $\\varepsilon_{eq}=\\varepsilon$ e $r_{eq}=\\dfrac r2$. O máximo ocorre em $R=\\dfrac r2$ e vale $\\dfrac{\\varepsilon^2}{2r}$.\n\nOs máximos são iguais, e o da associação em paralelo ocorre em uma resistência menor. É o gráfico (C). **Alternativa C.**"
  },
  {
   "id": "afa14-f62",
@@ -300,7 +313,8 @@
    "$\\dfrac{\\mu i\\ell qv}{2\\pi d^2}$",
    "$\\dfrac{\\mu i\\ell qv}{2\\pi d}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Campo de cada fio em P:** $B_1=\\dfrac{\\mu i}{2\\pi d}$.\n\n**Campo resultante.** As correntes são opostas. As componentes na direção $y$ se cancelam, e as componentes na direção $x$, com cosseno $\\dfrac{\\ell/2}{d}$, se somam:\n\n$$B=2\\cdot\\frac{\\mu i}{2\\pi d}\\cdot\\frac{\\ell}{2d}=\\frac{\\mu i\\ell}{2\\pi d^2}$$\n\n**Força.** A velocidade, na direção $y$, é perpendicular a $\\vec B$:\n\n$$F=qvB=\\frac{\\mu i\\ell qv}{2\\pi d^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa14-f63",
@@ -321,7 +335,8 @@
    "$\\dfrac{T_0\\sqrt3}{2}$ e $\\dfrac23L\\sqrt3$",
    "$\\dfrac{T_0\\sqrt3}{2}$ e $\\dfrac{L\\sqrt3}{2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Fator de Lorentz:**\n\n$$\\gamma=\\frac{1}{\\sqrt{1-0{,}5^2}}=\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}$$\n\n**Período.** $T_0$ é o tempo próprio, medido na nave. Romeu mede um intervalo dilatado:\n\n$$T=\\gamma T_0=\\frac23T_0\\sqrt3$$\n\n**Comprimento.** Romeu mede o comprimento contraído $L$. Julieta mede o comprimento próprio:\n\n$$L_0=\\gamma L=\\frac23L\\sqrt3$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa14-f64",
@@ -341,6 +356,7 @@
    "chumbo e prata.",
    "chumbo e sódio."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A maior energia dos fótons visíveis é a do violeta de maior frequência, $7{,}50\\cdot10^{14}\\ \\mathrm{Hz}$:\n\n$$E=hf=4{,}1\\cdot10^{-15}\\cdot7{,}50\\cdot10^{14}\\approx3{,}1\\ \\mathrm{eV}$$\n\nO efeito fotoelétrico exige $E>\\omega$. Só o sódio, com $2{,}3\\ \\mathrm{eV}$, atende. **Alternativa B.**"
  }
 ]
