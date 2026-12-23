@@ -19,7 +19,8 @@
    "$10^6$",
    "$10^8$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A combinação das constantes dadas que tem dimensão de velocidade é $\\dfrac{K_0e^2}{\\hbar}$, que nesse sistema vale 1. O valor numérico de $c$ é quantas vezes a velocidade da luz supera essa unidade:\n\n$$\\frac{c\\,\\hbar}{K_0e^2}=\\frac{3\\cdot10^8\\cdot1{,}05\\cdot10^{-34}}{9\\cdot10^9\\cdot(1{,}6\\cdot10^{-19})^2}\\approx137$$\n\nEsse número é o inverso da constante de estrutura fina. A ordem de grandeza é $10^2$. **Alternativa B.**"
  },
  {
   "id": "ita21-f02",
@@ -41,7 +42,8 @@
    "$5{,}3\\times10^2$.",
    "$1{,}0\\times10^3$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Força resultante** sobre a carga:\n\n$$F_R=ma=1000\\cdot0{,}50=500\\ \\mathrm{N}$$\n\n**Força da locomotiva.** As resistências absorvem 5,0% do trabalho, e só 95% dele vira energia cinética. No mesmo deslocamento:\n\n$$0{,}95\\,F=500\\ \\Rightarrow\\ F\\approx5{,}3\\cdot10^2\\ \\mathrm{N}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita21-f03",
@@ -63,7 +65,8 @@
    "$v\\sqrt{\\dfrac{2(h-2r)}{g}}$",
    "$3v\\sqrt{\\dfrac{2(h-R-r)}{g}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Primeiro choque.** A bola de basquete bate na parede e volta com velocidade $v$, enquanto a de gude ainda vem com velocidade $v$ em sentido oposto.\n\n**Segundo choque.** A massa da bola de gude é desprezível diante da massa da outra. No referencial da bola de basquete, a de gude chega com $2v$ e volta com $2v$. Em relação ao solo:\n\n$$v'=2v+v=3v$$\n\n**Queda.** O centro da bola de gude desce de $h$ até $r$:\n\n$$t=\\sqrt{\\frac{2(h-r)}{g}}\\ \\Rightarrow\\ \\Delta S=3v\\sqrt{\\frac{2(h-r)}{g}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita21-f04",
@@ -85,7 +88,8 @@
    "$\\sqrt{\\dfrac{Gm}{3d}}$",
    "$\\sqrt{\\dfrac{3Gm}{d}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Força sobre um satélite.** Os outros dois o atraem com forças $\\dfrac{Gm^2}{d^2}$, que formam $60^\\circ$ entre si:\n\n$$F=\\sqrt3\\,\\frac{Gm^2}{d^2}$$\n\n**Movimento circular** em torno do centro de massa, com raio $\\dfrac{d}{\\sqrt3}$:\n\n$$\\sqrt3\\,\\frac{Gm^2}{d^2}=\\frac{mv^2}{d/\\sqrt3}\\ \\Rightarrow\\ v=\\sqrt{\\frac{Gm}{d}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita21-f05",
@@ -107,7 +111,8 @@
    "$2\\sqrt{h\\left(H-h+\\frac{m}{2\\rho A}\\right)}$",
    "$\\sqrt{h\\left(H-h+\\frac{m}{\\rho A}\\right)}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade de saída.** O pistão acrescenta uma pressão $\\dfrac{mg}{A}$ na superfície do líquido. Pela equação de Bernoulli, desprezando a velocidade da superfície:\n\n$$\\frac{mg}{A}+\\rho g(H-h)=\\frac{\\rho v^2}{2}\\ \\Rightarrow\\ v=\\sqrt{2g\\left(H-h+\\frac{m}{\\rho A}\\right)}$$\n\n**Tempo de queda** da altura $h$: $t=\\sqrt{\\dfrac{2h}{g}}$.\n\n**Alcance:**\n\n$$D=vt=2\\sqrt{h\\left(H-h+\\frac{m}{\\rho A}\\right)}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita21-f06",
@@ -128,7 +133,8 @@
    "$2T_A$.",
    "$3T_A$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O gás se expande contra o vácuo (expansão livre). Não há força externa resistindo à expansão, logo o trabalho é nulo. Também não há troca de calor. Pela primeira lei:\n\n$$\\Delta U=Q-W=0$$\n\nA energia interna de um gás ideal depende só da temperatura, que permanece $T_A$. **Alternativa C.**"
  },
  {
   "id": "ita21-f07",
@@ -149,7 +155,8 @@
    "$\\dfrac{\\sqrt{2}M\\Delta f}{m}$.",
    "$\\dfrac{2M\\Delta f}{m}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Frequências antes e depois:**\n\n$$f=\\frac{1}{2\\pi}\\sqrt{\\frac kM}\\qquad f'=\\frac{1}{2\\pi}\\sqrt{\\frac{k}{M+m}}=f\\left(1+\\frac mM\\right)^{-1/2}$$\n\n**Aproximação.** Como $\\Delta f\\ll f$, temos $m\\ll M$:\n\n$$f'\\approx f\\left(1-\\frac{m}{2M}\\right)\\ \\Rightarrow\\ \\Delta f=\\frac{fm}{2M}\\ \\Rightarrow\\ f=\\frac{2M\\,\\Delta f}{m}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita21-f08",
@@ -171,7 +178,8 @@
    "V V F V.",
    "V V V F."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A frequência fundamental de uma corda é $f=\\dfrac{1}{2L}\\sqrt{\\dfrac T\\mu}$.\n\n**I, verdadeira.** Uma corda mais fina tem $\\mu$ menor e $f$ maior.\n\n**II, falsa.** $f\\propto\\sqrt T$. Um aumento de 1,00% na tensão eleva a frequência em cerca de 0,50%.\n\n**III, verdadeira.** O material altera a intensidade dos harmônicos, que define o timbre, mesmo com a mesma fundamental.\n\n**IV, verdadeira.** Pressionar a corda reduz $L$. A frequência aumenta, e o comprimento de onda do som no ar diminui.\n\nA sequência é V F V V. **Alternativa C.**"
  },
  {
   "id": "ita21-f09",
@@ -193,7 +201,8 @@
    "V V F.",
    "F V V."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Vergência da lente na água:**\n\n$$\\frac1f=\\left(\\frac{1{,}2}{1{,}3}-1\\right)\\left(\\frac{1}{5{,}0}+\\frac{1}{2{,}0}\\right)\\approx-0{,}054\\ \\mathrm{cm^{-1}}\\ \\Rightarrow\\ f\\approx-18{,}6\\ \\mathrm{cm}$$\n\nA lente é menos refringente que a água e, embora biconvexa, se comporta como **divergente**.\n\n**Imagem**, com $p=100\\ \\mathrm{cm}$:\n\n$$\\frac{1}{p'}=-0{,}054-0{,}010\\ \\Rightarrow\\ p'\\approx-16\\ \\mathrm{cm}$$\n\nA imagem é virtual e tem altura $80\\cdot\\dfrac{15{,}7}{100}\\approx12{,}5\\ \\mathrm{cm}$.\n\n**I, falsa. II, verdadeira. III, falsa.** **Alternativa B.**"
  },
  {
   "id": "ita21-f10",
@@ -214,7 +223,8 @@
    "32",
    "33"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Condição de máximo:** $d\\,\\mathrm{sen}\\,\\theta=m\\lambda$.\n\nNo limite da faixa, $\\mathrm{sen}\\,30^\\circ=0{,}5$:\n\n$$|m|\\le\\frac{16\\cdot10^{-6}\\cdot0{,}5}{500\\cdot10^{-9}}=16$$\n\nSão os valores inteiros de $-16$ a $16$, incluindo o zero e os extremos:\n\n$$2\\cdot16+1=33$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita21-f11",
@@ -236,7 +246,8 @@
    "8:1:1",
    "1:8:8"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Em contato, as esferas ficam com o mesmo potencial, e a carga se divide na proporção dos raios. No final, cada esfera tem $\\dfrac Q3$.\n\n**Primeiro contato.** $E_1$ fica com $\\dfrac Q3$ e $E_2$ com $\\dfrac{2Q}{3}$:\n\n$$\\frac{R_2}{R_1}=2$$\n\n**Segundo contato.** A carga $\\dfrac{2Q}{3}$ se divide igualmente entre $E_2$ e $E_3$, logo $R_2=R_3$.\n\n**Massas**, proporcionais ao cubo dos raios $1:2:2$:\n\n$$m_1:m_2:m_3=1:8:8$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita21-f12",
@@ -259,7 +270,8 @@
    "$R_D=A_S$ de ($R_A$ e $R_C$)"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** nenhuma alternativa apresenta uma relação correta.\n\n**Leitura do gráfico.** Para a mesma tensão, no fim da escala, as correntes em A, B, C e D ocupam 8, 4, 3 e 2 divisões. A resistência é inversamente proporcional à corrente. Com uma unidade conveniente:\n\n$$R_A=3\\qquad R_B=6\\qquad R_C=8\\qquad R_D=12$$\n\n**Verificação:**\n\n- A) $R_C$ e $R_D$ em paralelo: $\\dfrac{8\\cdot12}{20}=4{,}8\\neq6$.\n- B) $R_A+R_B=9\\neq12$.\n- C) $R_C$ e $R_D$ em paralelo: $4{,}8\\neq3$.\n- D) $R_B+R_C=14\\neq3$.\n- E) $R_A+R_C=11\\neq12$."
  },
  {
   "id": "ita21-f13",
@@ -280,7 +292,8 @@
    "$15\\ \\mu\\mathrm{F}$",
    "$800\\ \\mu\\mathrm{F}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Duração do flash.** Uma maçã tem cerca de $8\\ \\mathrm{cm}$ de diâmetro. O projétil a atravessa em\n\n$$\\Delta t\\approx\\frac{0{,}08}{500}=1{,}6\\cdot10^{-4}\\ \\mathrm{s}$$\n\n**Capacitância.** A duração da descarga é da ordem da constante de tempo $RC$:\n\n$$C\\approx\\frac{\\Delta t}{R}=\\frac{1{,}6\\cdot10^{-4}}{10}=1{,}6\\cdot10^{-5}\\ \\mathrm{F}\\approx15\\ \\mu\\mathrm{F}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita21-f14",
@@ -301,7 +314,8 @@
    "gráfico (D) da figura.",
    "gráfico (E) da figura."
   ],
-  "g": 0
+  "g": 0,
+  "res": "Aplicamos a lei de Ampère a circunferências de raio $r$ centradas no eixo, com densidade de corrente $J$.\n\n- **$r<\\dfrac R2$:** não há corrente interna, e $B=0$.\n- **$\\dfrac R2<r<R$:**\n\n$$B\\cdot2\\pi r=\\mu_0J\\pi\\left(r^2-\\frac{R^2}{4}\\right)\\ \\Rightarrow\\ B=\\frac{\\mu_0J}{2}\\left(r-\\frac{R^2}{4r}\\right)$$\n\nO campo parte de zero em $r=\\dfrac R2$ e cresce continuamente, com concavidade para baixo.\n\n- **$r>R$:** toda a corrente está incluída, e $B\\propto\\dfrac1r$, tendendo a zero.\n\nO gráfico com essas características é o (A). **Alternativa A.**"
  },
  {
   "id": "ita21-f15",
@@ -322,7 +336,8 @@
    "60 V",
    "130 V"
   ],
-  "g": 4
+  "g": 4,
+  "res": "No início, o plano da espira é paralelo ao campo e o fluxo é nulo. Após um quarto de volta, o fluxo é máximo:\n\n$$\\Delta\\Phi=NBA=200\\cdot1{,}25\\cdot\\pi\\cdot(0{,}050)^2\\approx1{,}96\\ \\mathrm{Wb}$$\n\n**Força eletromotriz média:**\n\n$$\\varepsilon=\\frac{\\Delta\\Phi}{\\Delta t}=\\frac{1{,}96}{15\\cdot10^{-3}}\\approx1{,}3\\cdot10^2\\ \\mathrm{V}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita21-d01",
