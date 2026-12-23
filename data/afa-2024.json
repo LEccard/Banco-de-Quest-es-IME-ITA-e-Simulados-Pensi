@@ -17,7 +17,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Retrógrado** significa velocidade negativa. **Acelerado** significa que o módulo da velocidade aumenta, isto é, velocidade e aceleração têm o mesmo sinal.\n\nNo gráfico (c), a velocidade parte de zero e se torna cada vez mais negativa, com inclinação constante. O movimento é retrógrado e uniformemente acelerado.\n\n**Demais gráficos.** Em (a), o movimento começa progressivo. Em (b), a aceleração varia. Em (d), a velocidade é negativa, mas seu módulo diminui, e o movimento é retardado. **Alternativa C.**"
  },
  {
   "id": "afa24-f50",
@@ -39,7 +40,8 @@
    "$312{,}5$",
    "$400{,}0$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Desaceleração** das duas partículas: $a=\\mu g=1\\ \\mathrm{m/s^2}$.\n\n**Encontro:**\n\n$$-100+40t-\\frac{t^2}{2}=125-10t+\\frac{t^2}{2}\\ \\Rightarrow\\ t^2-50t+225=0\\ \\Rightarrow\\ t=5\\ \\mathrm{s}$$\n\n$$S=-100+200-12{,}5=87{,}5\\ \\mathrm{m}$$\n\nAs velocidades nesse instante são $v_A=35\\ \\mathrm{m/s}$ e $v_B=-5\\ \\mathrm{m/s}$.\n\n**Colisão:**\n\n- quantidade de movimento: $4\\cdot35-5=4v'_A+v'_B=135$;\n- restituição: $v'_B-v'_A=0{,}25\\cdot40=10$.\n\n$$5v'_A=125\\ \\Rightarrow\\ v'_A=25\\ \\mathrm{m/s}$$\n\n**Percurso até parar:**\n\n$$d=\\frac{25^2}{2\\cdot1}=312{,}5\\ \\mathrm{m}\\ \\Rightarrow\\ S_A=87{,}5+312{,}5=400{,}0\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa24-f51",
@@ -60,7 +62,8 @@
    "$\\dfrac{k(y_B-y_A)^2}{mg\\,\\mathrm{sen}\\,\\alpha}$",
    "$\\dfrac{k(y_B-y_A)^2}{2mg\\,\\mathrm{sen}\\,\\alpha}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O bloco está em repouso em A e em B, e não há atrito. A energia elástica inicial se transforma em energia potencial gravitacional:\n\n$$\\frac{kx^2}{2}=mg(y_B-y_A)=mg\\,d\\,\\mathrm{sen}\\,\\alpha$$\n\n$$d=\\frac{kx^2}{2mg\\,\\mathrm{sen}\\,\\alpha}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa24-f52",
@@ -80,7 +83,8 @@
    "$-2$",
    "$-4$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pelo teorema do impulso:\n\n$$I=m(v-v_0)\\ \\Rightarrow\\ -28=2(v-10)\\ \\Rightarrow\\ v=-4\\ \\mathrm{m/s}$$\n\nA partícula inverte o sentido do movimento. **Alternativa D.**"
  },
  {
   "id": "afa24-f53",
@@ -100,7 +104,8 @@
    "$1{,}6\\times10^{-2}$",
    "$2{,}0\\times10^{-2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fluxo de calor**, com $1\\ \\mathrm{cal}=4{,}2\\ \\mathrm{J}$:\n\n$$\\Phi=\\frac{1000\\cdot4{,}2}{5{,}0\\cdot60}=14\\ \\mathrm{W}$$\n\n**Área lateral do tubo**, com $\\pi\\approx3$. A espessura é pequena em relação ao raio, e tratamos a parede como plana:\n\n$$A=2\\pi rL=2\\cdot3\\cdot0{,}10\\cdot0{,}20=0{,}12\\ \\mathrm{m^2}$$\n\n**Lei de Fourier:**\n\n$$k=\\frac{\\Phi\\,\\varepsilon}{A\\,\\Delta T}=\\frac{14\\cdot3\\cdot10^{-3}}{0{,}12\\cdot25}=1{,}4\\cdot10^{-2}\\ \\mathrm{W\\cdot m^{-1}\\cdot K^{-1}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa24-f54",
@@ -121,7 +126,8 @@
    "$513$",
    "$613$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Rendimento da máquina:**\n\n$$\\eta=\\frac{\\tau}{Q_1}=\\frac{1200}{4000}=0{,}30$$\n\n**Rendimento de Carnot:**\n\n$$\\eta_C=\\frac{0{,}30}{0{,}75}=0{,}40$$\n\n**Fonte fria**, com $T_1=127+273=400\\ \\mathrm{K}$:\n\n$$1-\\frac{T_2}{400}=0{,}40\\ \\Rightarrow\\ T_2=240\\ \\mathrm{K}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa24-f55",
@@ -146,7 +152,8 @@
    "$2$",
    "$4$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Os raios incidem perpendicularmente na face plana e a atravessam sem desvio, qualquer que seja o meio à esquerda. O desvio ocorre só na face convexa, entre a lente ($n=1{,}5$) e o meio de índice $n_2=1$:\n\n$$\\frac{n_2}{P}=\\frac{n-n_2}{R}\\ \\Rightarrow\\ P=\\frac{1\\cdot0{,}5}{0{,}5}=1{,}0\\ \\mathrm{m}$$\n\nO resultado não depende de $n_1$ nem de $n_3$. Portanto, $P=P'$, e a razão é $1$. **Alternativa B.**"
  },
  {
   "id": "afa24-f56",
@@ -168,7 +175,8 @@
    "$\\sqrt{\\dfrac{5m_2}{2m_1}}$",
    "$\\sqrt{\\dfrac{2h_2}{h_1}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Altura mínima para o looping.** No ponto mais alto, na iminência de perder contato, $v^2=gR$:\n\n$$mgh=mg\\cdot2R+\\frac{mgR}{2}\\ \\Rightarrow\\ h=\\frac{5R}{2}$$\n\nCom raios $\\dfrac d2$ e $d$: $h_1=\\dfrac{5d}{4}$ e $h_2=\\dfrac{5d}{2}$, logo $h_2=2h_1$.\n\n**Amplitudes.** Toda a energia passa para a mola:\n\n$$mgh=\\frac{kA^2}{2}\\ \\Rightarrow\\ A=\\sqrt{\\frac{2mgh}{k}}$$\n\n$$\\frac{A_1}{A_2}=\\sqrt{\\frac{m_1h_1}{m_2h_2}}=\\sqrt{\\frac{m_1}{2m_2}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa24-f57",
@@ -192,7 +200,8 @@
    "$y_R(x,t) = (0{,}1)\\,\\mathrm{sen}[1600\\pi t]\\,\\mathrm{sen}[4\\pi x]$ e o diagrama (c) da figura",
    "$y_R(x,t) = (0{,}2)\\,\\mathrm{sen}[2\\pi x]\\,\\mathrm{sen}[1600\\pi t]$ e o diagrama (d) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Soma das ondas**, com $a=2\\pi x$ e $b=1600\\pi t$:\n\n$$y_R=0{,}10\\left[\\cos(a-b)-\\cos(a+b)\\right]=0{,}20\\,\\mathrm{sen}\\,a\\,\\mathrm{sen}\\,b$$\n\n$$y_R(x,t)=0{,}2\\,\\mathrm{sen}[2\\pi x]\\,\\mathrm{sen}[1600\\pi t]$$\n\n**Harmônico.** Os nós ocorrem onde $\\mathrm{sen}[2\\pi x]=0$: em $x=0$, $0{,}5\\ \\mathrm{m}$ e $1\\ \\mathrm{m}$. A corda tem dois ventres e vibra no segundo harmônico, como no diagrama (d). **Alternativa D.**"
  },
  {
   "id": "afa24-f58",
@@ -213,7 +222,8 @@
    "$\\dfrac{1}{4}Q_B\\sqrt{\\dfrac{K}{m_B\\,g\\,\\mathrm{sen}\\,\\theta}}$",
    "$\\dfrac{1}{2}\\sqrt{\\dfrac{K\\,Q_A\\,Q_B}{m_B\\,g\\cos\\theta}}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Relação entre as cargas.** O campo é nulo em P, com $AP=r$ e $BP=4r$:\n\n$$\\frac{KQ_A}{r^2}=\\frac{KQ_B}{(4r)^2}\\ \\Rightarrow\\ Q_B=16Q_A$$\n\n**Equilíbrio de B.** A repulsão elétrica equilibra a componente do peso ao longo do plano:\n\n$$\\frac{KQ_AQ_B}{d^2}=m_Bg\\,\\mathrm{sen}\\,\\theta$$\n\nCom $Q_A=\\dfrac{Q_B}{16}$:\n\n$$d=\\frac14Q_B\\sqrt{\\frac{K}{m_B\\,g\\,\\mathrm{sen}\\,\\theta}}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa24-f59",
@@ -233,7 +243,8 @@
    "I e IV.",
    "III e IV."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A potência útil é $P_U=\\varepsilon i-ri^2$, uma parábola com zeros em $i=0$ e $i=\\dfrac\\varepsilon r$ (corrente de curto-circuito).\n\n**I, correta.** O vértice fica no ponto médio dos zeros: $i_1=\\dfrac{\\varepsilon}{2r}$.\n\n**II, incorreta.** Com $i_1$, a tensão nos terminais é $\\varepsilon-ri_1=\\dfrac\\varepsilon2$.\n\n**III, incorreta.** A área do gráfico $P_U\\times i$ não tem dimensão de tensão. A tensão é a razão $\\dfrac{P_U}{i}$.\n\n**IV, correta.** $i_1=\\dfrac{\\varepsilon}{R+r}=\\dfrac{\\varepsilon}{2r}$ leva a $R=r$. **Alternativa C.**"
  },
  {
   "id": "afa24-f60",
@@ -254,7 +265,8 @@
    "I, II e IV."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** a combinação correta de afirmações não aparece entre as alternativas.\n\n**I, incorreta a rigor.** A histerese é típica dos ferromagnéticos, mas também aparece em materiais ferrimagnéticos, como as ferritas.\n\n**II, correta.** O fenômeno é a histerese magnética: a magnetização depende da história do material.\n\n**III, correta.** O magnetismo residual é o valor de $M$ quando $B_{ext}=0$. Em geral, em um ciclo mais estreito, as curvas passam mais perto da origem, e esse valor é menor.\n\n**IV, incorreta.** A área do ciclo mede a energia dissipada em cada volta, na forma de calor.\n\nSeriam corretas apenas II e III, opção que não foi oferecida."
  },
  {
   "id": "afa24-f61",
@@ -275,7 +287,8 @@
    "$\\dfrac{V_{MN}}{L}$, $\\dfrac{\\varepsilon - U_G}{r}$",
    "$\\dfrac{V_{MN}}{BL}$, $\\dfrac{\\varepsilon}{r}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidade dos portadores.** Na placa, a força magnética separa cargas até que a força elétrica a equilibre (efeito Hall):\n\n$$q\\frac{V_{MN}}{L}=qvB\\ \\Rightarrow\\ v=\\frac{V_{MN}}{BL}$$\n\n**Corrente.** Pela equação do gerador:\n\n$$U_G=\\varepsilon-ri\\ \\Rightarrow\\ i=\\frac{\\varepsilon-U_G}{r}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa24-f62",
@@ -297,7 +310,8 @@
    "$\\dfrac{B\\varepsilon L}{V_c\\,g\\,(d_c-d_L)}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O enunciado menciona molas que não aparecem na figura. Sem molas, o cálculo é o seguinte.\n\n**Bloco imerso.** A tração no fio é o peso aparente:\n\n$$T=V_cg(d_c-d_L)$$\n\n**Barra condutora.** A força magnética, para cima, equilibra essa tração:\n\n$$BiL=V_cg(d_c-d_L)$$\n\n**Corrente:** $i=\\dfrac\\varepsilon R$, pois o gerador é ideal.\n\n$$R=\\frac{B\\varepsilon L}{V_c\\,g\\,(d_c-d_L)}$$\n\nÉ a expressão que aparece na alternativa D."
  },
  {
   "id": "afa24-f63",
@@ -317,7 +331,8 @@
    "II e III.",
    "I, III e IV."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I, correta.** No modelo de Bohr, $hf=E_i-E_f$, e as frequências são discretas.\n\n**II, incorreta.** Falta a distância. A aceleração é $a=\\dfrac{Kq^2}{m_er^2}$.\n\n**III, incorreta.** O estado fundamental é um dos estados estacionários e é o de menor energia.\n\n**IV, incorreta.** A relação $E=hf$ não faz parte do modelo de Rutherford, que é clássico. Ela foi introduzida por Planck e Einstein e usada por Bohr. **Alternativa A.**"
  },
  {
   "id": "afa24-f64",
@@ -337,6 +352,7 @@
    "$13$",
    "$14$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fator de Lorentz**, para $v=0{,}80c$:\n\n$$\\gamma=\\frac{1}{\\sqrt{1-0{,}64}}=\\frac{1}{0{,}60}$$\n\n**Tempo na Terra.** O comandante mede o tempo próprio de 12 meses:\n\n$$\\Delta t=\\frac{12}{0{,}60}=20\\ \\mathrm{meses}$$\n\n**Idade de Fabinho:** 10 anos e 4 meses mais 20 meses, isto é, 12 anos. **Alternativa B.**"
  }
 ]

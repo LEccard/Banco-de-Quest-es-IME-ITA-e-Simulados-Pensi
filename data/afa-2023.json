@@ -17,7 +17,8 @@
    "$1{,}0$",
    "$2{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "As duas partículas estavam separadas por $3{,}0\\ \\mathrm{m}$, e B percorreu o dobro de A:\n\n$$d_A+2d_A=3{,}0\\ \\Rightarrow\\ d_A=1{,}0\\ \\mathrm{m}$$\n\n**Velocidade de A**, que partiu do repouso com aceleração constante:\n\n$$d_A=\\frac{0+v_A}{2}t\\ \\Rightarrow\\ v_A=\\frac{2\\cdot1{,}0}{2}=1{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa23-f18",
@@ -37,7 +38,8 @@
    "$z - x = \\left(\\dfrac{\\mu_E}{\\mu_A} + 1\\right)\\cdot\\dfrac{V}{S}$",
    "$z + x = \\left(\\dfrac{\\mu_A}{\\mu_E} + 1\\right)\\cdot\\dfrac{V}{S}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $m$ a massa do barquinho. A elevação do nível é o volume deslocado dividido por $S$.\n\n**Esfera no barco.** O conjunto desloca água com peso igual ao seu:\n\n$$y-x=\\frac{m+\\mu_EV}{\\mu_AS}$$\n\n**Esfera no fundo.** O barco desloca $\\dfrac{m}{\\mu_A}$, e a esfera, só o próprio volume:\n\n$$z-x=\\frac{m}{\\mu_AS}+\\frac VS$$\n\n**Subtraindo:**\n\n$$y-z=\\left(\\frac{\\mu_E}{\\mu_A}-1\\right)\\cdot\\frac VS$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa23-f19",
@@ -58,7 +60,8 @@
    "$\\dfrac{2Q}{3\\Delta x^2}$",
    "$\\dfrac{4Q}{\\Delta x}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O trabalho do gás fica armazenado na mola, inicialmente sem deformação. Pela primeira lei:\n\n$$Q=\\Delta U+\\frac{k\\Delta x^2}{2}$$\n\n$$2Q=\\Delta U+\\frac{k(2\\Delta x)^2}{2}$$\n\n**Subtraindo:**\n\n$$Q=\\frac{3k\\Delta x^2}{2}\\ \\Rightarrow\\ k=\\frac{2Q}{3\\Delta x^2}$$\n\nA solução despreza o trabalho contra a pressão atmosférica. **Alternativa C.**"
  },
  {
   "id": "afa23-f20",
@@ -78,7 +81,8 @@
    "$18$",
    "$36$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Largura da espira na fronteira do campo.** Com o vértice E em $15\\ \\mathrm{cm}$, o segmento da espira sobre o eixo $y$ mede\n\n$$L=2\\cdot15\\cdot\\mathrm{tg}\\,30^\\circ=10\\sqrt3\\ \\mathrm{cm}$$\n\n**Corrente induzida:**\n\n$$i=\\frac{BLv}{R}=\\frac{2\\cdot0{,}1\\sqrt3\\cdot0{,}30}{1}=0{,}06\\sqrt3\\ \\mathrm{A}$$\n\n**Força.** A resultante magnética sobre a parte imersa equivale à de um fio reto de comprimento $L$:\n\n$$F=BiL=2\\cdot0{,}06\\sqrt3\\cdot0{,}1\\sqrt3=0{,}036\\ \\mathrm{N}=36\\ \\mathrm{mN}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa23-f21",
@@ -102,7 +106,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O capacitor e $R_2$ estão em paralelo, com a mesma tensão $U=R_2i_B=10i_B$. Essa associação está em série com $R_1$ e a bateria:\n\n$$12=2i_A+10i_B\\ \\Rightarrow\\ i_A=6-5i_B$$\n\nA relação é linear.\n\n- **Logo após fechar a chave**, o capacitor está descarregado: $U=0$, $i_B=0$ e $i_A=6\\ \\mathrm{A}$.\n- **No regime final**, não há corrente no capacitor: $i_A=i_B=1\\ \\mathrm{A}$.\n\nÉ o segmento de reta do gráfico (a). **Alternativa A.**"
  },
  {
   "id": "afa23-f22",
@@ -123,7 +128,8 @@
    "$\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{\\mu gM}{(M+m)L}}$",
    "$\\dfrac{1}{\\pi}\\sqrt{\\dfrac{\\mu g(M+m)}{2ML}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Amplitude do carrinho em relação à terra.** Sem força externa horizontal, o centro de massa não se move. Se o carrinho tem amplitude $a$, a prancha tem amplitude $\\dfrac{ma}{M}$ no sentido oposto. Juntas, elas somam metade do comprimento:\n\n$$a\\left(1+\\frac mM\\right)=\\frac L2\\ \\Rightarrow\\ a=\\frac{ML}{2(M+m)}$$\n\n**Limite do atrito.** A aceleração máxima do carrinho é $\\omega^2a$:\n\n$$\\mu mg=m\\omega^2a\\ \\Rightarrow\\ \\omega^2=\\frac{2\\mu g(M+m)}{ML}$$\n\n**Frequência:**\n\n$$f=\\frac{1}{2\\pi}\\sqrt{\\frac{2\\mu g(M+m)}{ML}}=\\frac1\\pi\\sqrt{\\frac{\\mu g(M+m)}{2ML}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa23-f23",
@@ -147,7 +153,8 @@
    "$\\dfrac{1}{(\\alpha_A+\\alpha_B)\\cdot\\Delta\\theta}$",
    "$\\dfrac{1}{(\\alpha_B-\\alpha_A)\\cdot\\Delta\\theta}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Inclinação da barra.** Seja $L$ o comprimento inicial dos fios e da barra. A diferença entre os fios dilatados é\n\n$$\\Delta L=L(\\alpha_B-\\alpha_A)\\Delta\\theta$$\n\nOs fios continuam na vertical, e a distância horizontal entre eles é $L$:\n\n$$\\mathrm{tg}\\,\\beta=(\\alpha_B-\\alpha_A)\\Delta\\theta$$\n\n**Iminência de tombar.** A vertical pelo centro de massa passa pela aresta inferior da base:\n\n$$\\mathrm{tg}\\,\\beta=\\frac{b/2}{h/2}=\\frac bh$$\n\n**Portanto:**\n\n$$\\frac hb=\\frac{1}{(\\alpha_B-\\alpha_A)\\cdot\\Delta\\theta}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa23-f24",
@@ -168,7 +175,8 @@
    "dado pela equação $0{,}4\\left|\\mathrm{sen}\\left(2t + \\dfrac{3\\pi}{2}\\right)\\right|$",
    "dado pela equação $0{,}4\\left|\\mathrm{sen}(2t - \\pi)\\right|$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A lâmpada está na parede, e o espelho é paralelo a ela. Pela simetria da reflexão, o raio que atinge A volta à parede a uma distância de L igual ao dobro da distância horizontal entre L e A. O mesmo vale para B.\n\nEssas distâncias não dependem de $x$. Quando o espelho oscila, A' e B' ficam parados na parede, e a velocidade de um em relação ao outro é nula. **Alternativa A.**"
  },
  {
   "id": "afa23-f25",
@@ -192,7 +200,8 @@
    "$5$",
    "$7$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Usamos a conservação da energia, com as velocidades do gráfico.\n\n**De A a B** ($3{,}0$ para $1{,}0\\ \\mathrm{m/s}$):\n\n$$h_1=\\frac{3{,}0^2-1{,}0^2}{2g}=\\frac{8}{2g}$$\n\n**De A a C** ($3{,}0$ para $7{,}0\\ \\mathrm{m/s}$):\n\n$$h_2=\\frac{7{,}0^2-3{,}0^2}{2g}=\\frac{40}{2g}$$\n\n$$\\frac{h_2}{h_1}=\\frac{40}{8}=5$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa23-f26",
@@ -213,7 +222,8 @@
    "$5247{,}0$",
    "$10494{,}0$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A velocidade relativa entre a Terra e o méson, $v$, é a mesma nos dois referenciais. As distâncias são\n\n$$d'=v\\,\\Delta t'\\qquad d=v\\,\\Delta t$$\n\n$$d=d'\\cdot\\frac{\\Delta t}{\\Delta t'}=660\\cdot15{,}9=10494\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa23-f27",
@@ -234,7 +244,8 @@
    "$0{,}7$",
    "$1$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Adotamos $\\rho_{gelo}=0{,}92\\ \\mathrm{g/cm^3}$, $L=80\\ \\mathrm{cal/g}$ e $g=10\\ \\mathrm{m/s^2}$.\n\n**Massa inicial de gelo**, pela tração:\n\n$$T=(\\rho_a-\\rho_g)Vg\\ \\Rightarrow\\ V=\\frac{1{,}0}{80\\cdot10}=1{,}25\\cdot10^{-3}\\ \\mathrm{m^3}\\ \\Rightarrow\\ m=1150\\ \\mathrm{g}$$\n\n**Gelo derretido**, com o resfriamento da água até $0\\ {}^\\circ\\mathrm{C}$:\n\n$$3450\\cdot1\\cdot16=m'\\cdot80\\ \\Rightarrow\\ m'=690\\ \\mathrm{g}$$\n\nRestam $460\\ \\mathrm{g}$ de gelo, e o equilíbrio ocorre a $0\\ {}^\\circ\\mathrm{C}$.\n\n**Tração final.** Ela é proporcional à massa de gelo:\n\n$$T'=1{,}0\\cdot\\frac{460}{1150}=0{,}4\\ \\mathrm{N}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa23-f28",
@@ -255,7 +266,8 @@
    "$90$",
    "$150$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Na superfície de uma esfera, $E=\\dfrac{kQ}{R^2}$ e $V=\\dfrac{kQ}{R}$, logo $V=ER$. O raio é $5\\ \\mathrm{cm}$:\n\n$$V_{max}=3\\cdot10^6\\cdot0{,}05=1{,}5\\cdot10^5\\ \\mathrm{V}=150\\ \\mathrm{kV}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa23-f29",
@@ -276,7 +288,8 @@
    "$\\sqrt{2}\\,mv$",
    "$\\sqrt{5}\\,mv$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Primeira canaleta.** A sai com velocidade $v$ e colide elasticamente com B, de mesma massa. As duas trocam de velocidade: A para e B segue com $v$.\n\n**Segunda canaleta.** B sai com $v$, para cima, e colide com C, de massa $2m$ e $e=0{,}5$:\n\n$$mv=mv_B+2mv_C\\qquad v_C-v_B=0{,}5v\\ \\Rightarrow\\ v_C=\\frac v2,\\quad v_B=0$$\n\n**Terceira canaleta.** C faz um quarto de volta e sai na horizontal com $\\dfrac v2$.\n\n**Impulso total.** A quantidade de movimento passa de $mv$, vertical, a $2m\\cdot\\dfrac v2=mv$, horizontal:\n\n$$I=\\sqrt{(mv)^2+(mv)^2}=\\sqrt2\\,mv$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa23-f30",
@@ -296,7 +309,8 @@
    "$2{,}5$",
    "$3{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Altura máxima e distância horizontal até ela:**\n\n$$H_y=\\frac{v_0^2\\,\\mathrm{sen}^2\\theta}{2g}\\qquad H_x=\\frac{v_0^2\\,\\mathrm{sen}\\,\\theta\\cos\\theta}{g}$$\n\n$$\\mathrm{tg}\\,\\alpha=\\frac{H_y}{H_x}=\\frac{\\mathrm{tg}\\,\\theta}{2}\\ \\Rightarrow\\ \\frac{\\mathrm{tg}\\,\\theta}{\\mathrm{tg}\\,\\alpha}=2{,}0$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa23-f31",
@@ -317,7 +331,8 @@
    "$2\\sqrt{3}$",
    "$\\dfrac{\\sqrt{3}}{3}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Na subida, a desaceleração é $a=g(\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta)$, e o tempo até parar é $\\dfrac{v_0}{a}$.\n\n**Para $30^\\circ$:**\n\n$$a=g\\left(\\frac12+\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt3}{2}\\right)=\\frac{5g}{4}$$\n\n**Para $60^\\circ$:**\n\n$$a'=g\\left(\\frac{\\sqrt3}{2}+\\frac{\\sqrt3}{2}\\cdot\\frac12\\right)=\\frac{3\\sqrt3g}{4}$$\n\n**Razão entre os tempos:**\n\n$$\\frac{t}{t'}=\\frac{a'}{a}=\\frac{3\\sqrt3}{5}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa23-f32",
@@ -338,6 +353,7 @@
    "$y = 4\\cos(10\\pi t)$",
    "$y = 4\\cos\\left[2\\pi(5t + 35) + \\dfrac{3\\pi}{2}\\right]$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Comprimento de onda:**\n\n$$\\lambda=\\frac vf=\\frac{10}{5}=2\\ \\mathrm{cm}$$\n\n**Diferença de caminhos em P:**\n\n$$\\Delta=70-40=30\\ \\mathrm{cm}=15\\lambda$$\n\nÉ um número inteiro de comprimentos de onda. Como as fontes vibram em oposição de fase, a interferência em P é destrutiva. As amplitudes são iguais, e a rolha não oscila: fica na altura da superfície, $y=20\\ \\mathrm{cm}$, em qualquer instante. **Alternativa A.**"
  }
 ]
