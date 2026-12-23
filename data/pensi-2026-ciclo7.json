@@ -13,6 +13,7 @@
    "Cinemática vetorial|Lançamento Oblíquo",
    "Dinâmica Retilínea|Atrito"
   ],
+  "orig": "ime15-d01",
   "fig": "figuras/pensi-2026/pensi26-c7-d01.png",
   "st": "{{fig}}\n\nUma mola comprimida por uma deformação $x$ está em contato com um corpo de massa $m$, que se encontra inicialmente em repouso no Ponto A da rampa circular. O corpo é liberado e inicia um movimento sem atrito na rampa. Ao atingir o ponto B sob um ângulo $\\theta$ indicado na figura, o corpo abandona a superfície da rampa. No ponto mais alto da trajetória, entra em contato com uma superfície plana horizontal com coeficiente de atrito cinético $\\mu$. Após deslocar-se por uma distância $d$ nesta superfície horizontal, o corpo atinge o repouso. Determine, em função dos parâmetros mencionados:\n\na) a altura final do corpo $H_f$ em relação ao solo;\n\nb) a distância $d$ percorrida ao longo da superfície plana horizontal.\n\n**Dados:** aceleração da gravidade: $g$; constante elástica da mola: $k$; raio da rampa circular: $h$.",
   "gab": "a) $H_f=h(1-\\cos\\theta)+\\mathrm{sen}^2\\theta\\left(\\frac{kx^2}{2mg}+h\\cos\\theta\\right)$; b) $d=\\frac{\\cos^2\\theta}{2\\mu g}\\left(\\frac{kx^2}{m}+2gh\\cos\\theta\\right)$",
@@ -30,6 +31,7 @@
    "Eletrização, Força e Campo elétrico|Campo Elétrico",
    "Espelhos Planos e Esféricos|Sombra e Eclipses"
   ],
+  "orig": "ime12-d07",
   "fig": "figuras/pensi-2026/pensi26-c7-d02.png",
   "st": "{{fig}}\n\nA figura apresenta uma fonte de luz e um objeto com carga $+q$ e massa $m$ que penetram numa região sujeita a um campo elétrico $E$ uniforme e sem a influência da força da gravidade. No instante $t = 0$, suas velocidades horizontais iniciais são $v$ e $2v$, respectivamente. Determine:\n\na) o instante $t$ em que o objeto se choca com o anteparo;\n\nb) a equação da posição da sombra do objeto no anteparo em função do tempo;\n\nc) a velocidade máxima da sombra do objeto no anteparo;\n\nd) a equação da velocidade da sombra do objeto no anteparo em função do tempo caso o campo elétrico esteja agindo horizontalmente da esquerda para a direita.",
   "gab": "a) $t=\\sqrt{\\frac{2dm}{qE}}$; b) $x_s=vt\\,\\frac{6dm+qEt^2}{2dm+qEt^2}$; c) $3v$ (em $t=0$); d) $v_s=3v+\\frac{2qE}{m}t$",
@@ -47,6 +49,7 @@
    "Termodinâmica|Primeira Lei",
    "Ondas 1|Tubos Aberto e Fechado"
   ],
+  "orig": "ime09-d01",
   "fig": "figuras/pensi-2026/pensi26-c7-d03.png",
   "st": "Considere o sistema mostrado abaixo onde um recipiente cilíndrico com gás ideal é mantido a uma temperatura $T$ por ação de uma placa quente. A tampa do recipiente, com massa $m$, é equilibrada pela ação do gás. Esta tampa está conectada, por meio de uma haste não deformável, ao êmbolo de um tubo de ar, aberto na extremidade inferior, mantendo os dois sempre na mesma altura. Sabendo-se que existe um diapasão vibrando a uma frequência $f$ na extremidade aberta, determine o menor número de mols do gás necessário para que seja observado o modo fundamental de ressonância do tubo de ar.\n\n{{fig}}\n\n**Dado:** velocidade de propagação do som no ar: $v$\n\n**Observação:** o conjunto haste-êmbolo possui massa desprezível.",
   "gab": "$n=\\frac{mgv}{4fRT}$",
@@ -64,6 +67,7 @@
    "Máquinas Térmicas|Motor",
    "Máquinas Térmicas|Ciclo de Carnot"
   ],
+  "orig": "ime12-d03",
   "fig": null,
   "st": "Em visita a uma instalação fabril, um engenheiro observa o funcionamento de uma máquina térmica que produz trabalho e opera em um ciclo termodinâmico, extraindo energia de um reservatório térmico a $1000\\ \\mathrm{K}$ e rejeitando calor para um segundo reservatório a $600\\ \\mathrm{K}$. Os dados de operação da máquina indicam que seu índice de desempenho é $80\\%$. Ele afirma que é possível racionalizar a operação acoplando uma segunda máquina térmica ao reservatório de menor temperatura e fazendo com que esta rejeite calor para o ambiente, que se encontra a $300\\ \\mathrm{K}$. Ao ser informado de que apenas $60\\%$ do calor rejeitado pela primeira máquina pode ser efetivamente aproveitado, o engenheiro argumenta que, sob estas condições, a segunda máquina pode disponibilizar uma quantidade de trabalho igual a $30\\%$ da primeira máquina. Admite-se que o índice de desempenho da segunda máquina, que também opera em um ciclo termodinâmico, é metade do da primeira máquina. Por meio de uma análise termodinâmica do problema, verifique se o valor de $30\\%$ está correto.\n\n**Observação:** o índice de desempenho de uma máquina térmica é a razão entre o seu rendimento real e o rendimento máximo teoricamente admissível.",
   "gab": "Não: a segunda máquina fornece cerca de $25{,}5\\ \\%$ do trabalho da primeira",
@@ -82,6 +86,7 @@
    "Geradores e Receptores|Leis de Kirchoff",
    "Eletrodinâmica e associação de resistores|Segunda Lei de Ohm"
   ],
+  "orig": "ime17-d06",
   "fig": "figuras/pensi-2026/pensi26-c7-d05.png",
   "st": "{{fig}}\n\nUma fonte de tensão com uma resistência interna, $R_{int}$, tem as barras $B_1$ e $B_2$ condutoras conectadas aos seus terminais A e B, conforme apresentado na Figura 1. A barra $B_3$, de $30\\ \\mathrm{m}$ de comprimento, pode mover-se sem atrito sobre as barras $B_1$ e $B_2$ e inicialmente encontra-se em repouso na posição $x = 0\\ \\mathrm{m}$.\n\nNo instante $t = 0$, a barra $B_3$ começa a deslocar-se para a direita, com velocidade $v(t)$ dada pelo gráfico apresentado na Figura 2.\n\nA fonte de tensão possui característica terminal dada pelo gráfico apresentado na Figura 3, onde $I_{fonte}$ é a corrente fornecida pela fonte de tensão e $V_{AB}$ é a tensão medida entre os seus terminais A e B.\n\nDiante do exposto, determine:\n\na) O valor da resistência $R_{int}$ da fonte de tensão (que é desprezível quando comparado com a da barra $B_3$);\n\nb) A distância percorrida pela barra $B_3$ no instante em que a tensão entre suas extremidades for igual a metade da tensão $V_{int}$;\n\nc) Em que instante de tempo a barra atingirá a distância percorrida no item b;\n\nd) A corrente $I_{fonte}$ no instante calculado no item c.\n\n**Dados:** resistividades das barras $B_1$, $B_2$ e $B_3$: $\\rho = 0{,}5\\ \\Omega\\mathrm{m}$; área da seção transversal das barras $B_1$, $B_2$ e $B_3$: $2{,}5\\ \\mathrm{mm^2}$.",
   "gab": "a) $2\\ \\Omega$; b) $15\\ \\mathrm{m}$; c) $3{,}5\\ \\mathrm{s}$; d) $\\approx4{,}2\\cdot10^{-6}\\ \\mathrm{A}$",
@@ -118,6 +123,7 @@
    "MHS|Massa Mola",
    "MHS|Energia MHS"
   ],
+  "orig": "ime12-d09",
   "fig": "figuras/pensi-2026/pensi26-c7-d07.png",
   "st": "{{fig}}\n\nNa Figura 1 é apresentado um corpo de massa $m$ e carga $+q$ imerso em um campo magnético $B$. O corpo possui uma velocidade $v$ perpendicular ao campo magnético. Nele incide um feixe de luz paralela que o ilumina, projetando a sua sombra em uma tela onde executa um movimento equivalente ao de um corpo com massa $m$ preso a uma mola, conforme apresentado na Figura 2. Determine:\n\na) o valor da constante elástica da mola;\n\nb) a energia potencial elástica máxima;\n\nc) a velocidade máxima do corpo;\n\nd) a frequência do movimento.\n\n**Observação:** despreze a ação da gravidade.",
   "gab": "a) $K=\\frac{q^2B^2}{m}$; b) $\\frac{mv^2}{2}$; c) $v$; d) $f=\\frac{qB}{2\\pi m}$",
@@ -135,6 +141,7 @@
    "Eletrodinâmica e associação de resistores|Simetria",
    "Eletrodinâmica e associação de resistores|Potência Elétrica"
   ],
+  "orig": "ime08-d04",
   "fig": "figuras/pensi-2026/pensi26-c7-d08.png",
   "st": "A malha de resistores apresentada na figura ao lado é conectada pelos terminais $A$ e $C$ a uma fonte de tensão constante. A malha é submersa em um recipiente com água e, após 20 minutos, observa-se que o líquido entra em ebulição. Repetindo as condições mencionadas, determine o tempo que a água levaria para entrar em ebulição, caso a fonte tivesse sido conectada aos terminais $A$ e $B$.\n\n{{fig}}",
   "gab": "$16\\ \\mathrm{min}$",
@@ -151,6 +158,7 @@
   "ass": [
    "Ondas 2|Fenda Única"
   ],
+  "orig": "ime16-d08",
   "fig": "figuras/pensi-2026/pensi26-c7-d09.png",
   "st": "{{fig}}\n\nUma fenda é iluminada com luz monocromática cujo comprimento de onda é igual a $510\\ \\mathrm{nm}$. Em um grande anteparo, capaz de refletir toda a luz que atravessa a fenda, são observados apenas cinco mínimos de intensidade de cada lado do máximo central. Sabendo que um dos mínimos encontra-se em $\\theta$, tal que $\\mathrm{sen}(\\theta) = \\dfrac{3}{4}$ e $\\cos(\\theta) = \\dfrac{\\sqrt{7}}{4}$, sendo assim:\n\na) Determine a largura da fenda.\n\nb) Sabendo que a interferência no anteparo é causada pela diferença de caminhos entre dois raios de mesma intensidade, calcule a razão $I_1/I_2$ entre as intensidades luminosas medidas em dois pontos do anteparo, cujas posições angulares, medidas em relação ao eixo do máximo central, satisfazem: $\\mathrm{sen}\\,\\theta_1 = \\dfrac{1}{16}$ e $\\mathrm{sen}\\,\\theta_2 = \\dfrac{1}{8}$.\n\nConsidere a fenda uniformemente iluminada e adote a aproximação de anteparo distante, desprezando as variações dos fatores geométricos de propagação entre esses pontos.",
   "gab": "a) $a=\\dfrac{16\\lambda}3=2720\\ \\mathrm{nm}$; b) $\\dfrac{I_1}{I_2}=1$",
@@ -273,6 +281,7 @@
    "MHS|Massa Mola",
    "Lentes|Posição e Aumento Imagem"
   ],
+  "orig": "ime16-d10",
   "fig": "figuras/pensi-2026/pensi26-c7ita-d06.png",
   "st": "A figura abaixo mostra uma fonte luminosa e uma lente convergente, de massa $10\\ \\mathrm g$ e distância focal $f=26{,}25\\ \\mathrm{cm}$, presas a molas idênticas, de massas desprezíveis e relaxadas, de constante elástica $k=20\\ \\mathrm{g/s^2}$. A fonte e a lente são colocadas em contato, provocando a mesma elongação de $10\\ \\mathrm{cm}$ nas três molas. Em seguida são soltas e movimentam-se sem atrito. Considere a massa do conjunto fonte luminosa + suporte igual a $20\\ \\mathrm g$.\n\n{{fig}}\n\nDo instante inicial até o instante em que a fonte e a lente se encontram novamente, determine o tempo total em que a imagem formada é virtual.",
   "gab": "$\\Delta t=2\\left[\\arccos\\dfrac14+\\arccos\\dfrac34\\right]\\approx4{,}1\\ \\mathrm s$",
@@ -308,6 +317,7 @@
    "Eletrodinâmica e associação de resistores|Potência Elétrica",
    "Geradores e Receptores|Leis de Kirchoff"
   ],
+  "orig": "ime13-d10",
   "fig": "figuras/pensi-2026/pensi26-c7ita-d08.png",
   "st": "A Figura 1a apresenta um circuito composto por uma fonte de tensão alimentando um elemento desconhecido, denominado CAIXA PRETA, em paralelo com uma resistência de $0{,}5\\ \\Omega$. As formas de onda da tensão fornecida pela fonte e da potência solicitada pelo circuito são apresentadas nas figuras 1b e 1c, respectivamente.\n\n{{fig}}\n\nPede-se:\n\na) o esboço dos gráficos das correntes $i_T(t)$, $i_1(t)$ e $i_2(t)$;\n\nb) o esboço do gráfico da potência dissipada no resistor de $0{,}5\\ \\Omega$;\n\nc) a energia consumida pelo circuito no intervalo de tempo entre $0$ e $5\\ \\mathrm s$.",
   "gab": "a) $i_T$: $1+t$, $2$, $4-t$, $1$ e $1$; $i_2$: $4$, $6-2t$, $2$, $8-2t$ e $16-4t$; $i_1$: $t-3$, $2t-4$, $2-t$, $2t-7$ e $4t-15$ (em $\\mathrm A$, para cada intervalo de $1\\ \\mathrm s$ entre $0$ e $5\\ \\mathrm s$); b) $P$: $8$, $2(3-t)^2$, $2$, $2(4-t)^2$ e $2(8-2t)^2$ (em $\\mathrm W$, nos mesmos intervalos); c) $7\\ \\mathrm J$",

@@ -474,6 +474,8 @@
    "Cinemática escalar|Derivada",
    "Dinâmica Curvilínea|Força Centrípeta"
   ],
+  "orig": "ime14-d03",
+  "adapt": true,
   "fig": null,
   "st": "Suponha um corpo se movimentando pelo espaço preso a um carrinho. Considere que esse corpo é regido pelas seguintes equações de posições, sendo $k_1$ e $k_2$ constantes.\n\n$$x(t)=\\frac1{k_1}\\mathrm{sen}(k_1t)+\\frac1{k_2}\\cos(k_2t)$$\n\n$$y(t)=\\frac1{k_1}\\cos(k_1t)-\\frac1{k_2}\\mathrm{sen}(k_2t)$$\n\n$$z(t)=t+1$$\n\nDetermine:\n\na) A relação entre $k_1$ e $k_2$ para que o módulo da velocidade desse corpo seja constante.\n\nb) A partir dos resultados do item a), os vetores velocidade e aceleração em um instante qualquer $t$.\n\nc) A partir dos resultados do item a), os vetores aceleração normal e tangencial do corpo num instante qualquer $t$.\n\nd) A partir dos resultados do item a), determine os valores de $k_1$ e $k_2$ para que no instante de tempo $t_x=\\dfrac{2\\pi}{3k}$ a aceleração normal do corpo seja igual a $\\dfrac{\\sqrt2}{2}$.",
   "gab": "a) $k_1=k_2$; b) $\\vec v=(\\cos kt-\\mathrm{sen}\\,kt;\\ -\\mathrm{sen}\\,kt-\\cos kt;\\ 1)$ e $\\vec a=(-k(\\mathrm{sen}\\,kt+\\cos kt);\\ k(\\mathrm{sen}\\,kt-\\cos kt);\\ 0)$; c) $\\vec a_{tg}=\\vec0$ e $\\vec a_n=\\vec a$; d) $k_1=k_2=\\dfrac12$",
@@ -513,6 +515,8 @@
   "ass": [
    "Calorimetria|Calor Sensível e Latente"
   ],
+  "orig": "ime19-d02",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c2-d08.png",
   "st": "A Figura 1 ilustra um tanque industrial contendo duas entradas e uma saída. A temperatura do líquido no interior do tanque deve ser controlada através de uma fonte de calor, a fim de alimentar o processo industrial conectado na saída do tanque. Considere desprezível a perda de calor da água dentro do tanque para o exterior.\n\n{{fig}}\n\nDados:\n\n- Vazão das válvulas de entrada: $Z_A=1{,}2\\ \\mathrm{L/min}$ e $Z_B=1{,}2\\ \\mathrm{L/min}$;\n- Temperatura das válvulas de entrada: $T_A=20\\ ^\\circ\\mathrm{C}$ e $T_B=30\\ ^\\circ\\mathrm{C}$;\n- Densidade e calor específico da água: $\\rho=1\\ \\mathrm{kg/L}$ e $c=4200\\ \\mathrm{J/kg}\\,{}^\\circ\\mathrm{C}$\n\nConsidere o tanque inicialmente vazio, com a válvula de saída fechada e o sistema de aquecimento desligado. Em $t=0$, as válvulas de entrada A e B são abertas. Considerando que as válvulas A e B não se fecham em nenhum momento, determine:\n\na) A temperatura da água no interior do tanque em $t=50\\ \\mathrm{min}$;\n\nb) Em que momento a temperatura da água no interior do tanque atinge $32\\ ^\\circ\\mathrm{C}$, se a fonte de aquecimento é ligada em $t=50\\ \\mathrm{min}$, e a potência gerada pela fonte varia de acordo com o gráfico da Figura 2;\n\nc) A temperatura da água no interior do tanque em $t=120\\ \\mathrm{min}$.",
   "gab": "a) $25\\ ^\\circ\\mathrm{C}$; b) $t=(132-8\\sqrt{41})\\ \\mathrm{min}\\approx80{,}8\\ \\mathrm{min}$; c) $35\\ ^\\circ\\mathrm{C}$",
