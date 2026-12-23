@@ -245,6 +245,7 @@
    "Cinemática escalar|Gráficos",
    "Eletrização, Força e Campo elétrico|Campo Elétrico"
   ],
+  "orig": "ita09-f02",
   "fig": "figuras/pensi-2026/pensi26-c1-f10.png",
   "st": "Uma partícula carregada negativamente está se movendo na direção $+x$ quando entra em um campo elétrico uniforme atuando nessa mesma direção e sentido. Considerando que sua posição em $t=0\\ \\mathrm{s}$ é $x=0\\ \\mathrm{m}$, assinale a opção que indica qual gráfico representa melhor a posição da partícula como função do tempo durante o primeiro segundo?\n\n{{fig}}",
   "alts": [
@@ -376,6 +377,7 @@
    "Análise Dimensional|Análise Dimensional",
    "Acústica|Velocidade do Som"
   ],
+  "orig": "ita19-d08",
   "fig": null,
   "st": "Sejam $T$, $P$, $V$ e $\\rho$, respectivamente, a temperatura, a pressão, o volume e a densidade de massa de um meio gasoso no qual há propagação de ondas sonoras.\n\na) Supondo uma expressão empírica para a velocidade da onda sonora em um gás, $v_s=KT^aP^bV^c\\rho^d$, em que $K$ é um número real, determine os expoentes $a$, $b$, $c$ e $d$.\n\nb) Considere uma onda sonora que se propaga em um sistema composto por dois ambientes contendo, respectivamente, os gases neônio, mantido à temperatura $T_1$, e nitrogênio, à temperatura $T_2=5T_1/3$. Os ambientes estão separados entre si por uma membrana fina, impermeável e termoisolante, que permite a transmissão do som de um para outro ambiente. Considerando a constante do item anterior dada por $K=\\sqrt\\gamma$, em que $\\gamma$ é o coeficiente de Poisson do meio gasoso no qual o som se propaga, determine a razão numérica entre as respectivas velocidades de propagação do som nos gases.",
   "gab": "a) $a=0,\\ b=\\dfrac12,\\ c=0,\\ d=-\\dfrac12$; b) $\\dfrac{v_{Ne}}{v_{N_2}}=\\sqrt{\\dfrac{5M_{N_2}}{7M_{Ne}}}=1$",

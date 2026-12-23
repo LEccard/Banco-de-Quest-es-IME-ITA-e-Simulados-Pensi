@@ -36,6 +36,8 @@
    "Trabalho Energia e Potência|Conservação de Energia",
    "Dinâmica Curvilínea|Força Centrípeta"
   ],
+  "orig": "ita08-f17",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c6-f14.png",
   "st": "Em uma brincadeira de aventura, o garoto (de massa $M$) lança-se por uma corda amarrada em um galho de árvore num ponto de altura $L$ acima do gatinho (de massa $M/10$) da figura, que pretende resgatar. Considere $g$ a aceleração da gravidade e $H=L/5$ a altura da plataforma de onde se lança, e considere que, devido a força de resistência do ar, 20% da energia mecânica do garoto foi perdida até o ponto imediatamente antes dele pegar o gato. Sendo assim, indique o valor de tensão na corda imediatamente após o garoto apanhar o gatinho para aterrissá-lo na outra margem do lago.\n\n{{fig}}",
   "alts": [
@@ -62,6 +64,7 @@
    "Hidrostática|Empuxo",
    "Eletrização, Força e Campo elétrico|Lei de Coulomb"
   ],
+  "orig": "ime12-f30",
   "fig": "figuras/pensi-2026/pensi26-c6-f15.png",
   "st": "{{fig}}\n\nUma chapa triangular, cujo material constituinte tem 3 vezes a densidade específica da água, está parcialmente imersa na água, podendo girar sem atrito em torno do ponto $P$, situado na superfície da água. Na parte superior da chapa, há uma carga positiva que interage com uma carga negativa presa no teto. Sabe-se que, se colocadas a uma distância $L$, essas cargas de massas desprezíveis provocam uma força de atração igual ao peso da chapa. Para manter o equilíbrio mostrado na figura, a razão $d/L$, em que $d$ é a distância entre as cargas, deve ser igual a:",
   "alts": [
@@ -187,6 +190,8 @@
    "Termodinâmica|Primeira Lei",
    "Termodinâmica|Transformações no PxV"
   ],
+  "orig": "ita25-f18",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c6-f20.png",
   "st": "Um recipiente é dividido ao meio por um êmbolo de área $A$. O lado esquerdo do êmbolo é conectado ao recipiente por uma mola ideal de constante elástica $k$, em uma região onde há vácuo. No lado direito do êmbolo, há $n$ mols de um gás ideal monoatômico a uma pressão inicial $P_0$ e temperatura inicial $T_0$. Então, uma quantidade $Q$ de calor é transferida a esse gás. Assinale a alternativa que indica o valor de $Q$ para que na situação final a força elástica da mola seja o dobro da força elástica na situação inicial.\n\n{{fig}}",
   "alts": [
@@ -238,6 +243,7 @@
    "Eletromagnetismo 2|Fem Induzida",
    "Eletromagnetismo 2|Bobina"
   ],
+  "orig": "ita08-f10",
   "fig": "figuras/pensi-2026/pensi26-c6-f22.png",
   "st": "A figura mostra uma bobina com 80 espiras de $0{,}5\\ \\mathrm{m^2}$ de área e $40\\ \\Omega$ de resistência. Uma indução magnética de $4$ teslas é inicialmente aplicada ao longo do plano da bobina. Esta é então girada de modo que seu plano perfaça um ângulo de $30^\\circ$ em relação à posição inicial, conforme a figura abaixo.\n\n{{fig}}\n\nNesse caso, qual o valor da carga elétrica que deve fluir pela bobina?",
   "alts": [

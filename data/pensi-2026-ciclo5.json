@@ -39,6 +39,8 @@
    "Dinâmica Retilínea|Plano Inclinado",
    "Dinâmica Retilínea|Atrito"
   ],
+  "orig": "ita26-f14",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c5-f14.png",
   "st": "Uma pequena esfera de massa $m$ é abandonada do topo de uma rampa rugosa, fixa no solo, que possui coeficiente de atrito cinético $\\mu$ com a esfera.\n\n{{fig}}\n\nNo mesmo instante em que a esfera inicia seu movimento, um canhão, situado a uma distância horizontal $D$ do ponto mais baixo da rampa, e a uma altura $h$ relativa ao solo, dispara obliquamente um projétil com velocidade $v$, inclinada de $\\theta$ com a horizontal. Sabendo que o projétil atingiu a esfera no exato instante em que esta entra em contato com o solo, assinale a alternativa que corresponde à magnitude da velocidade $v$.",
   "alts": [
@@ -216,6 +218,8 @@
    "Capacitores|Energia Armazenada",
    "Capacitores|Carga Armazenada"
   ],
+  "orig": "ita11-f19",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c5-f21.png",
   "st": "No circuito ideal da figura 1, inicialmente aberto, o capacitor de capacitância $C_X=C$ encontra-se carregado e armazena uma energia potencial elétrica $E$. O capacitor de capacitância $C_Y=2C_X$ está inicialmente descarregado. O circuito é então fechado, e é imediatamente colocado um equipamento no capacitor $C_Y$ que mede sua carga em função do tempo, de forma que após um tempo muito longo, ele gera o gráfico representado pela figura 2. Sendo assim, encontre o valor de $x$ do gráfico.\n\n{{fig}}",
   "alts": [
@@ -240,6 +244,8 @@
   "ass": [
    "Ondas 2|Percurso óptico diferente"
   ],
+  "orig": "ime20-f23",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c5-f22.png",
   "st": "Uma fonte luminosa $A$ emite uma luz com comprimento de onda $\\lambda$, no vácuo, na direção de um anteparo localizado em $C$. Em frente ao espelho localizado em $B$, encontra-se a película $P_1$ com índice de refração $n_1$ e espessura $d_1$, e em frente ao espelho localizado em $D$, encontra-se a película $P_2$ com índice de refração $n_2$ e espessura $d_2$.\n\n{{fig}}\n\nObservações:\n\n- os espelhos equidistam do centro do anteparo $C$;\n- após ser emitido do ponto $A$, parte do feixe de luz reflete em direção a $B$ e parte refrata em direção a $D$;\n- após refletir em $B$, o feixe refrata diretamente em direção a $E$;\n- após refletir em $D$, o feixe volta a refletir totalmente em $C$ em direção a $E$.\n\nAssinale a opção que indica um valor para o índice de refração $n_2$ em que ocorre interferência totalmente destrutiva para um observador localizado em $E$.",
   "alts": [
@@ -266,6 +272,8 @@
    "Eletromagnetismo 1|Força Magnética",
    "Cinemática vetorial|Lançamento Oblíquo"
   ],
+  "orig": "ime21-f23",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c5-f23.png",
   "st": "Uma partícula de massa $m=2\\ \\mathrm g$ e carga $q=2\\ \\mathrm{mC}$ positiva é lançada, no instante $t=0$, a partir da origem de um sistema de coordenadas com velocidade $v_0=20\\ \\mathrm{m/s}$ e ângulo $\\alpha=37^\\circ$ com a horizontal, conforme a figura. No instante $t_1=0{,}9\\ \\mathrm s$, a partícula é submetida a um campo magnético de intensidade $B=\\pi\\ \\mathrm T$, na direção vertical. Considerando $g=10\\ \\mathrm{m/s^2}$ a aceleração da gravidade local, determine as coordenadas $(x;\\ z)$ do ponto em que a partícula encontra o solo $(y=0)$, no SI. Caso necessário, adote $\\pi=3{,}14$.\n\n{{fig}}",
   "alts": [
@@ -319,6 +327,7 @@
    "Cinemática vetorial|Lançamento Oblíquo",
    "Impulso e Quantidade de Movimento|Colisão Unidimensional"
   ],
+  "orig": "ita17-d23",
   "fig": null,
   "st": "De uma planície horizontal, duas partículas são lançadas de posições opostas perfazendo trajetórias num mesmo plano vertical e se chocando elasticamente no ponto de sua altitude máxima — a mesma para ambas. A primeira partícula é lançada a $30^\\circ$ e aterriza a $90^\\circ$, também em relação ao solo, a uma distância $L$ de seu lançamento. A segunda é lançada a $60^\\circ$ em relação ao solo. Desprezando a resistência do ar, determine:\n\na) a relação entre as massas das partículas;\n\nb) a distância entre os pontos de lançamento;\n\nc) a distância horizontal percorrida pela segunda partícula.",
   "gab": "a) $\\dfrac{m_1}{m_2}=\\dfrac53$; b) $\\dfrac{4L}{3}$; c) $\\dfrac{5L}{3}$",
@@ -337,6 +346,8 @@
    "Dinâmica Retilínea|Atrito",
    "Ondas 1|Harmônicos"
   ],
+  "orig": "ita19-d02",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c5-d02.png",
   "st": "A figura abaixo mostra uma barra homogênea de massa $M$ que se encontra em equilíbrio. Sabendo que a corda que está segurando a barra tem comprimento $L$ e massa $m \\ll M$, e que nesta corda tem um dispositivo que permite a medida de frequências sonoras pela observação da ressonância entre o som e a corda oscilando em seu modo fundamental, determine:\n\n{{fig}}\n\na) O coeficiente de atrito estático da barra com o solo.\n\nb) a frequência medida pelo dispositivo em função de $M$, $m$ e $L$.",
   "gab": "a) $\\mu_e\\ge\\dfrac{12}{41}\\approx0{,}29$; b) $f=\\dfrac12\\sqrt{\\dfrac{3Mg}{10mL}}=\\dfrac12\\sqrt{\\dfrac{3M}{mL}}$ (SI, com $g=10\\ \\mathrm{m/s^2}$)",

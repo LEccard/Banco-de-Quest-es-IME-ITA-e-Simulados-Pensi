@@ -166,6 +166,7 @@
    "Máquinas Térmicas|Ciclo de Carnot",
    "Máquinas Térmicas|Motor"
   ],
+  "orig": "ime18-f21",
   "fig": null,
   "st": "Considere as afirmações abaixo, relativas a uma máquina térmica que executa um ciclo termodinâmico durante o qual há realização de trabalho.\n\n**Afirmação I.** Se as temperaturas das fontes forem $27\\ ^\\circ\\mathrm{C}$ e $427\\ ^\\circ\\mathrm{C}$, a máquina térmica poderá apresentar um rendimento de 40%.\n\n**Afirmação II.** Se o rendimento da máquina for 40% do rendimento ideal para temperaturas das fontes iguais a $27\\ ^\\circ\\mathrm{C}$ e $327\\ ^\\circ\\mathrm{C}$ e se o calor rejeitado pela máquina for $0{,}8\\ \\mathrm{kJ}$, o trabalho realizado será $1{,}8\\ \\mathrm{kJ}$.\n\n**Afirmação III.** Se a temperatura de uma das fontes for $727\\ ^\\circ\\mathrm{C}$ e se a razão entre o calor rejeitado pela máquina e o calor recebido for $0{,}4$, a outra fonte apresentará uma temperatura de $-23\\ ^\\circ\\mathrm{C}$ no caso de o rendimento da máquina ser 80% do rendimento ideal.\n\nEstá(ão) correta(s) a(s) seguinte(s) afirmação(ões):",
   "alts": [
@@ -190,6 +191,7 @@
   "ass": [
    "Estática dos sólidos|Equilíbrio de Torque"
   ],
+  "orig": "ime17-f21",
   "fig": "figuras/pensi-2026/pensi26-c4-f23.png",
   "st": "{{fig}}\n\nA figura acima apresenta uma estrutura em equilíbrio, formada por uma barra horizontal $CE$ e duas barras verticais rotuladas $AC$ e $BD$. Todas as barras possuem material uniforme e homogêneo e as barras $AC$ e $BD$ têm peso desprezível, enquanto a barra $CE$ tem densidade linear de massa $\\mu$. Na extremidade da barra $CE$, há uma carga concentrada vertical, de cima para baixo, de $1{,}8\\ \\mathrm{kN}$. Para que a força de tração na barra $BD$ seja $8{,}1\\ \\mathrm{kN}$, a densidade linear de massa $\\mu$ da barra $CE$, em $\\mathrm{kg/m}$, e a força em módulo na barra $AC$, em $\\mathrm{kN}$, devem ser iguais a:",
   "alts": [
@@ -390,6 +392,7 @@
    "Dinâmica Curvilínea|Força Centrípeta",
    "Cinemática escalar|Transmissão de Movimento"
   ],
+  "orig": "ime18-d04",
   "fig": "figuras/pensi-2026/pensi26-c4-d01.png",
   "st": "A figura abaixo mostra um dispositivo composto por um motor elétrico, cujo eixo se encontra ligado a uma polia ideal de raio $R$, solidária a uma segunda polia de raio $r$, sem deslizamento.\n\n{{fig}}\n\nSolidário ao segundo eixo há um disco rígido metálico de raio $r$. Em duas extremidades opostas deste disco, foram fixados dois pêndulos compostos idênticos, com fios ideais e esferas homogêneas, de massa $m$. Existe um fio extensível ligando as esferas inferiores, provendo uma força elástica $F_{elástica}$ que as mantém na configuração mostrada na figura. Determine, em função de $g$, $m$, $r$ e $R$:\n\na) a velocidade angular $\\omega$ do motor elétrico;\n\nb) a força elástica $F_{elástica}$ do fio extensível.\n\nDado: aceleração da gravidade: $g$.",
   "gab": "a) $\\omega=\\dfrac{r}{3R}\\sqrt{\\dfrac{g\\sqrt3}{r}}$; b) $F_{elástica}=\\dfrac{mg\\sqrt3}{3}$",
@@ -430,6 +433,7 @@
    "Máquinas Térmicas|Ciclo de Carnot",
    "Termodinâmica|Transformações no PxV"
   ],
+  "orig": "ime13-d06",
   "fig": null,
   "st": "Um industrial deseja lançar no mercado uma máquina térmica que opere entre dois reservatórios térmicos cujas temperaturas são $900\\ \\mathrm K$ e $300\\ \\mathrm K$, com rendimento térmico de 40% do máximo teoricamente admissível. Ele adquire os direitos de um engenheiro que depositou uma patente de uma máquina térmica operando em um ciclo termodinâmico composto por quatro processos descritos a seguir:\n\nProcesso 1–2: processo isovolumétrico com aumento de pressão: $(V_i,\\ p_i)\\to(V_i,\\ p_f)$\n\nProcesso 2–3: processo isobárico com aumento de volume: $(V_i,\\ p_f)\\to(V_f,\\ p_f)$\n\nProcesso 3–4: processo isovolumétrico com redução de pressão: $(V_f,\\ p_f)\\to(V_f,\\ p_i)$\n\nProcesso 4–1: processo isobárico com redução de volume: $(V_f,\\ p_i)\\to(V_i,\\ p_i)$\n\nO engenheiro afirma que o rendimento desejado é obtido para qualquer valor de $\\dfrac{p_f}{p_i}>1$ desde que a razão entre os volumes $\\dfrac{V_f}{V_i}$ seja igual a 2. Porém, testes exaustivos do protótipo da máquina indicam que o rendimento é inferior ao desejado. Ao ser questionado sobre o assunto, o engenheiro argumenta que os testes não foram conduzidos de forma correta e mantém sua afirmação original. Supondo que a substância de trabalho que percorre o ciclo $1\\to2\\to3\\to4\\to1$ seja um gás ideal monoatômico e baseado em uma análise termodinâmica do problema, verifique se o rendimento desejado pode ser atingido.",
   "gab": "O rendimento desejado ($4/15$) não pode ser atingido: para $V_f/V_i=2$, o rendimento é sempre menor que $1/4$.",
@@ -451,6 +455,7 @@
    "MHS|MHS Genérico",
    "MHS|Velocidade/Aceleração Máxima"
   ],
+  "orig": "ime20-d03",
   "fig": "figuras/pensi-2026/pensi26-c4-d04.png",
   "st": "Uma partícula, inicialmente em repouso sobre o plano horizontal $XY$, está presa a duas molas idênticas, cada uma solidária em sua outra extremidade a um cursor que pode movimentar-se sobre seu respectivo eixo, como mostrado na figura. As molas são rígidas o suficiente para se deflexionarem apenas nas direções ortogonais de seus respectivos eixos aos quais estão presas. No instante $t=0$, a partícula é puxada para o ponto de coordenadas $\\left(\\dfrac{11}{10}L,\\ \\dfrac{12}{10}L\\right)$ e é lançada com velocidade inicial $\\left(\\dfrac{\\sqrt3}{10}\\omega L,\\ 0\\right)$.\n\n{{fig}}\n\nDetermine:\n\na) as equações das componentes de posição, velocidade e aceleração da partícula nos eixos $X$ e $Y$, em função do tempo.\n\nb) a área no interior da trajetória percorrida pela partícula durante o movimento.\n\nDados:\n\n- massa da partícula: $m$;\n- constante elástica das molas: $k$;\n- $\\omega=\\sqrt{\\dfrac km}$;\n- comprimento das molas não deflexionadas: $L$.\n\nObservações:\n\n- o plano $XY$ é totalmente liso;\n- não há influência da gravidade no movimento;\n- os cursores deslizam sem atrito pelos eixos;\n- as coordenadas $X$ e $Y$ da partícula são sempre positivas.",
   "gab": "a) $x=L+\\dfrac L5\\cos\\left(\\omega t+\\dfrac{5\\pi}3\\right)$, $v_x=-\\dfrac{\\omega L}5\\mathrm{sen}\\left(\\omega t+\\dfrac{5\\pi}3\\right)$, $a_x=-\\dfrac{\\omega^2L}5\\cos\\left(\\omega t+\\dfrac{5\\pi}3\\right)$, $y=L+\\dfrac L5\\cos(\\omega t)$, $v_y=-\\dfrac{\\omega L}5\\mathrm{sen}(\\omega t)$, $a_y=-\\dfrac{\\omega^2L}5\\cos(\\omega t)$; b) $\\dfrac{\\pi L^2\\sqrt3}{50}$",
@@ -485,6 +490,7 @@
    "Treliças|Treliça",
    "Treliças|Estrutura"
   ],
+  "orig": "ime17-d08",
   "fig": "figuras/pensi-2026/pensi26-c4-d06.png",
   "st": "A figura abaixo apresenta uma estrutura em equilíbrio, formada por oito barras $AC$, $BC$, $AF$, $CF$, $CD$, $DE$, $DF$ e $EF$ conectadas por articulações e apoiadas nos pontos $A$ e $B$.\n\n{{fig}}\n\nOs apoios $A$ e $B$ impedem as translações nas direções dos eixos $x$ e $y$. Todas as barras são constituídas por material uniforme e homogêneo e possuem pesos desprezíveis. No ponto $D$, há uma carga concentrada, paralela à direção do eixo $x$, da direita para esquerda, de $20\\ \\mathrm{kN}$, e, no ponto $E$, existe uma carga concentrada, paralela à direção do eixo $y$, de cima para baixo, de $30\\ \\mathrm{kN}$. Determine:\n\na) as componentes da reação do apoio $A$, em $\\mathrm{kN}$;\n\nb) as componentes da reação do apoio $B$, em $\\mathrm{kN}$;\n\nc) as barras que possuem forças de tração, indicando os módulos destas forças em $\\mathrm{kN}$;\n\nd) as barras que possuem forças de compressão, indicando os módulos destas forças em $\\mathrm{kN}$.",
   "gab": "a) $A_x=\\dfrac{55}6\\ \\mathrm{kN}$ para a esquerda e $A_y=100\\ \\mathrm{kN}$ para cima; b) $B_x=\\dfrac{175}6\\ \\mathrm{kN}$ para a direita e $B_y=70\\ \\mathrm{kN}$ para baixo; c) $DE=78\\ \\mathrm{kN}$, $BC=\\dfrac{455}6\\ \\mathrm{kN}$, $CD=92\\sqrt2\\ \\mathrm{kN}$, $AC=\\dfrac{143}6\\ \\mathrm{kN}$; d) $EF=72\\ \\mathrm{kN}$, $CF=72\\ \\mathrm{kN}$, $DF=122\\ \\mathrm{kN}$, $AF=122\\ \\mathrm{kN}$",
@@ -523,6 +529,8 @@
    "Geradores e Receptores|Leis de Kirchoff",
    "Eletrodinâmica e associação de resistores|Associação de Resistores"
   ],
+  "orig": "ime24-d09",
+  "adapt": true,
   "fig": "figuras/pensi-2026/pensi26-c4-d08.png",
   "st": "Em um laboratório de instrumentação elétrica, deseja-se obter uma corrente de referência por meio de uma ponte resistiva e, em seguida, reproduzir essa mesma corrente em outro circuito com auxílio de um elemento ajustável.\n\n{{fig}}\n\nNo Circuito 1 da Figura 1, os resistores são ôhmicos e os fios de ligação têm resistência desprezível. O arranjo forma uma ponte resistiva cujos ramos laterais possuem resistores de $10\\ \\Omega$ e $3\\ \\Omega$, conforme indicado, e cujo ramo transversal entre os nós $B$ e $C$ possui um resistor de $4\\ \\Omega$.\n\nNo Circuito 2 da Figura 2, há duas baterias ideais idênticas de $48\\ \\mathrm V$, bem como resistores ôhmicos de $6\\ \\Omega$, $12\\ \\Omega$ e $8\\ \\Omega$, dispostos conforme a figura. O ramo vertical da direita contém um elemento ajustável, regulado de modo que por ele circule uma corrente $i_1$ igual, em módulo, à corrente que atravessa o resistor de $4\\ \\Omega$ do Circuito 1.\n\nDetermine os valores das correntes $i_1$, $i_2$, $i_3$ e $i_4$.",
   "gab": "$i_1=3\\ \\mathrm A$, $i_2=4\\ \\mathrm A$, $i_3=2\\ \\mathrm A$, $i_4=3\\ \\mathrm A$",
@@ -542,6 +550,7 @@
   "ass": [
    "Ondas 2|Percurso óptico diferente"
   ],
+  "orig": "ime11-d09",
   "fig": "figuras/pensi-2026/pensi26-c4-d09.png",
   "st": "A figura mostra dois raios luminosos $r_1$ e $r_2$, de mesma frequência e inicialmente com diferença de fase $\\delta_1$, ambos incidindo perpendicularmente em uma das paredes de um reservatório que contém líquido.\n\n{{fig}}\n\nO reservatório possui uma fenda de comprimento $h$ preenchida pelo líquido, na direção de $r_2$. Determine o comprimento da fenda para que a diferença de fase medida no Detector $D$ entre os raios seja $\\delta_2$.\n\nDados:\n\n- índice de refração do líquido: $n$;\n- índice de refração da parede do reservatório: $n_R$;\n- comprimento de onda dos raios luminosos no ar: $\\lambda$.\n\nObservação:\n\n- considere o índice de refração da parede do reservatório maior que o índice de refração do líquido.",
   "gab": "$h=\\dfrac{\\lambda(\\delta_2-\\delta_1)}{2\\pi(n_R-n)}$",

@@ -79,6 +79,8 @@ aside summary{display:none}
 .src{font-weight:700;font-size:14px;margin-right:4px}
 .tag{font-size:13px;min-height:0;padding:2px 10px;color:var(--mute)}
 button.tag:hover{border-color:var(--pen);color:var(--pen-ink)}
+.uso{display:table;font-size:14px;font-weight:500;background:var(--pen);color:#15171a;border-radius:6px;padding:4px 10px;margin:0 0 8px}
+.uso.adp{background:none;color:var(--pen-ink);border:1.5px dashed var(--pen)}
 .st{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.6}
 .st p{margin:0 0 10px}
 .alts{list-style:none;padding:0;margin:6px 0 0;font-family:"Source Serif 4",Georgia,serif;font-size:17px;display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:4px 18px}
@@ -181,6 +183,11 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 let TAX=[],Q=[],KEYS=new Set();
 const srcName=q=>q.prova==='Pensi'?'Simulado Pensi '+q.ano+(q.ciclo?' · '+q.ciclo:''):q.prova+' '+q.ano;
+// Aviso de uso em simulado Pensi. A própria questão Pensi conta como usada no seu ciclo. Se ela veio de outra prova do banco,
+// "orig" traz o id da questão original, que também recebe o aviso; "adapt": true indica que o enunciado ou os dados foram mudados.
+let USOS={};
+const calcUsos=()=>{USOS={};const add=(id,q,ad)=>{const l=USOS[id]=USOS[id]||[],t=srcName(q);if(!l.some(u=>u.t===t&&u.ad===ad))l.push({t,ad})};Q.forEach(q=>{if(q.prova!=='Pensi')return;add(q.id,q,false);[].concat(q.orig||[]).forEach(o=>add(o,q,!!q.adapt))})};
+const usoHtml=q=>[false,true].map(ad=>{const l=(USOS[q.id]||[]).filter(u=>u.ad===ad);return l.length?'<div class="uso'+(ad?' adp':'')+'"><b>'+(ad?'Versão adaptada já usada':'Já usada')+':</b> '+l.map(u=>esc(u.t)).join('; ')+'</div>':''}).join('');
 const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*/g,'$1<em>$2</em>');
 // "fig" pode ser um caminho ou uma lista de caminhos. No enunciado, {{fig}} é a 1ª figura, {{fig2}} a 2ª, e assim por diante.
 const figs=q=>q.fig?(Array.isArray(q.fig)?q.fig:[q.fig]):[];
@@ -230,7 +237,7 @@ const seg=(el,key,vals,lb)=>{$(el).innerHTML=['Todas',...vals].map(v=>{const on=
 const altsCls=q=>q.alts.some(a=>a.length>44&&/^\$[^$]*\$$/.test(a))?' uma':'';
 const gabHtml=q=>{if(q.alts&&q.g!=null)return '<div class="gab"><b>Gabarito:</b> '+L[q.g]+') '+esc(q.alts[q.g])+'</div>';return q.gab?'<div class="gab"><b>Gabarito:</b> '+esc(q.gab)+'</div>':''};
 const addBtn=q=>{const k=LISTA.indexOf(q.id);return k<0?'<button class="btn" type="button" data-a="ladd" data-id="'+esc(q.id)+'">+ Adicionar à lista</button>':'<button class="btn inl" type="button" data-a="ldel" data-id="'+esc(q.id)+'" title="Tirar da lista">✓ Questão '+(k+1)+' da lista · Tirar</button>'};
-const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts'+altsCls(q)+'">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
+const card=q=>'<article class="q" id="'+esc(q.id)+'"><div class="num">'+esc(q.n)+'<small>'+esc(tipoOf(q))+'</small></div><div>'+usoHtml(q)+'<div class="meta"><span class="src">'+esc(srcName(q))+'</span>'+topsOf(q).map(t=>'<button type="button" class="tag" data-a="addtop" data-v="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts'+altsCls(q)+'">'+q.alts.map((a,i)=>'<li'+(i===q.g?' class="ok"':'')+'><b>'+L[i]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
  +'<div class="acts">'+addBtn(q)+'<button class="btn" type="button" data-a="md" data-id="'+esc(q.id)+'">Copiar Texto</button>'+(SHOW_RES&&q.res?'<button class="btn" type="button" aria-expanded="'+OPEN.has(q.id)+'" data-a="res" data-id="'+esc(q.id)+'">'+(OPEN.has(q.id)?'Ocultar gabarito comentado':'Ver gabarito comentado')+'</button>':'')+'</div>'
  +(SHOW_RES&&q.res&&OPEN.has(q.id)?'<div class="res"><div class="st">'+md2html(q.res,q)+'</div><div class="acts"><button class="btn" type="button" data-a="rmd" data-id="'+esc(q.id)+'">Copiar só o gabarito comentado</button></div></div>':'')+'</div></article>';
 function render(){
@@ -252,7 +259,7 @@ function render(){
  save();
 }
 function renderL(){const n=LISTA.length;$('#lcount').textContent=n;$('#fcount').textContent=n;$('#fab').hidden=!n||!$('#lv').hidden;if($('#lv').hidden)return;
- const it=LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';return '<article class="q"><div class="num">'+(i+1)+'<small>'+esc(tipoOf(q))+'</small></div><div><div class="meta"><span class="src">'+esc(srcName(q))+' · questão '+esc(q.n)+'</span></div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts'+altsCls(q)+'">'+q.alts.map((a,j)=>'<li'+(j===q.g?' class="ok"':'')+'><b>'+L[j]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
+ const it=LISTA.map((id,i)=>{const q=Q.find(x=>x.id===id);if(!q)return '';return '<article class="q"><div class="num">'+(i+1)+'<small>'+esc(tipoOf(q))+'</small></div><div>'+usoHtml(q)+'<div class="meta"><span class="src">'+esc(srcName(q))+' · questão '+esc(q.n)+'</span></div><div class="st">'+md2html(q.st,q)+'</div>'+(!hasMk(q)?figHtml(q):'')+(q.alts?'<ol class="alts'+altsCls(q)+'">'+q.alts.map((a,j)=>'<li'+(j===q.g?' class="ok"':'')+'><b>'+L[j]+')</b>'+esc(a)+'</li>').join('')+'</ol>':'')+gabHtml(q)
   +'<div class="acts"><button class="btn" type="button" data-a="lup" data-id="'+esc(id)+'"'+(i?'':' disabled')+'>↑ Subir</button><button class="btn" type="button" data-a="ldown" data-id="'+esc(id)+'"'+(i<n-1?'':' disabled')+'>↓ Descer</button><button class="btn dng" type="button" data-a="lrm" data-id="'+esc(id)+'">Excluir questão</button></div></div></article>'}).join('');
  $('#lv').innerHTML='<div class="bar"><h2>Lista de questões</h2><div class="acts" style="margin:0"><button class="btn" type="button" data-a="voltar">← Voltar ao banco</button><button class="btn pri" type="button" data-a="lcopy"'+(n?'':' disabled')+'>Copiar lista</button></div></div><p class="note" style="margin:0 0 14px">'+n+(n===1?' questão':' questões')+'. "Copiar lista" copia tudo em ordem no formato do Dastra (Questão 1, 2, 3…, com fonte e, nas discursivas, answer).</p>'
   +(n?it:'<div class="empty">A lista está vazia. Volte ao banco e use "+ Adicionar à lista" nas questões.</div>')
@@ -303,7 +310,7 @@ $('#d-x').onclick=()=>{const d=$('#dlg');d.close?d.close():d.removeAttribute('op
 const mq=matchMedia('(max-width:820px)'),syncFold=()=>{$('#fold').open=!mq.matches};syncFold();mq.addEventListener('change',syncFold);
 const J=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
 Promise.all([J('data/assuntos.json'),J('data/provas.json')]).then(([t,ps])=>Promise.all(ps.map(p=>J('data/'+p))).then(qs=>{
- TAX=t;KEYS=new Set(TAX.flatMap(F=>F.topicos.flatMap(T=>T.subtopicos.map(x=>T.nome+'|'+x))));Q=qs.flat();
+ TAX=t;KEYS=new Set(TAX.flatMap(F=>F.topicos.flatMap(T=>T.subtopicos.map(x=>T.nome+'|'+x))));Q=qs.flat();calcUsos();
  const TN=new Set(TAX.flatMap(F=>F.topicos.map(T=>T.nome)));S.tops=(S.tops||[]).filter(t=>TN.has(t));S.openF=S.openF||[];S.ano=S.ano.filter(a=>Q.some(q=>q.ano===a));
  $('#q').value=S.q||'';
  const nP=new Set(Q.map(q=>q.prova+q.ano+(q.ciclo||''))).size;
