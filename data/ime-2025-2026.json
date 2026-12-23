@@ -19,7 +19,8 @@
    "D",
    "E"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Sentido do desvio.** O fio tem corrente para cima, e à esquerda dele o campo magnético sai do plano. Para uma carga positiva com velocidade para a direita, a força seria para baixo; como a carga é negativa, a força aponta para cima. Isso elimina C, D e E.\n\n**Raio da trajetória.** Vale $r=\\dfrac{mv}{|q|B}$. Se o campo fosse uniforme, o raio seria o lado $L$ do quadrado e a partícula chegaria à linha superior exatamente no canto comum aos dois quadrados de cima, à distância $L$ da linha vertical inicial.\n\nO campo do fio, porém, aumenta à medida que a partícula se aproxima dele. O raio de curvatura fica menor que $L$ e a trajetória se fecha mais. A partícula cruza a linha superior antes desse canto, isto é, no ponto A. **Alternativa A.**"
  },
  {
   "id": "ime26-f17",
@@ -41,7 +42,8 @@
    "$40$",
    "$20$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Resistência equivalente**, pela potência da fonte:\n\n$$P=\\frac{V^2}{R_{eq}}\\ \\Rightarrow\\ R_{eq}=\\frac{15^2}{22{,}5}=10\\ \\Omega$$\n\nO termistor $R$ está em paralelo com $10\\ \\Omega$, e o conjunto está em série com $4\\ \\Omega$:\n\n$$\\frac{10R}{10+R}+4=10\\ \\Rightarrow\\ 10R=60+6R\\ \\Rightarrow\\ R=15\\ \\Omega$$\n\n**Gráfico.** A reta passa por $(0,\\,30)$ e $(100,\\,5)$:\n\n$$R=30-0{,}25\\,T\\ \\Rightarrow\\ 15=30-0{,}25\\,T\\ \\Rightarrow\\ T=60\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime26-f18",
@@ -64,7 +66,8 @@
    "$-19/3$",
    "$-5/2$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Ciclo motor** (entre $1000\\ \\mathrm{K}$ e $300\\ \\mathrm{K}$), reversível, recebendo $800\\ \\mathrm{kJ/min}$ da fonte quente:\n\n$$W=800\\left(1-\\frac{300}{1000}\\right)=560\\ \\mathrm{kJ/min}$$\n\n**Ciclo de refrigeração.** Toda essa potência o aciona, e ele rejeita $5040\\ \\mathrm{kJ/min}$ na fonte a $300\\ \\mathrm{K}$. O calor retirado da fonte fria é\n\n$$Q_f=5040-560=4480\\ \\mathrm{kJ/min}$$\n\nComo o ciclo é reversível:\n\n$$\\frac{T_f}{300}=\\frac{4480}{5040}=\\frac89\\ \\Rightarrow\\ T_f=\\frac{800}{3}\\ \\mathrm{K}$$\n\n$$\\theta_f=\\frac{800}{3}-273=-\\frac{19}{3}\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime26-f19",
@@ -85,7 +88,8 @@
    "$(1/12^2+10/13^3)(kQ^2/a^2)$",
    "$(1/12^2+12/13^3)(kQ^2/a^2)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A carga $-Q$ está em $(0,\\,12a)$ e é atraída pelas três cargas positivas.\n\n**Carga da origem** (distância $12a$): força vertical para baixo $F_0=\\dfrac{kQ^2}{12^2a^2}$.\n\n**Cargas em $\\pm5a$.** A distância é $\\sqrt{(5a)^2+(12a)^2}=13a$. As componentes horizontais se cancelam e as verticais se somam, com $\\cos\\theta=\\dfrac{12}{13}$:\n\n$$2\\cdot\\frac{kQ^2}{13^2a^2}\\cdot\\frac{12}{13}=\\frac{24}{13^3}\\cdot\\frac{kQ^2}{a^2}$$\n\nA haste equilibra a resultante, que a comprime:\n\n$$F=\\left(\\frac{1}{12^2}+\\frac{24}{13^3}\\right)\\frac{kQ^2}{a^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime26-f20",
@@ -107,7 +111,8 @@
    "$\\sqrt{GM/(2b)}$",
    "$\\sqrt{GM/b}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O ponto mais próximo da estrela é o vértice da parábola, $(0,\\,-b/2)$, à distância $r=\\dfrac b2$ do foco.\n\nA trajetória parabólica corresponde a energia mecânica nula, o que concorda com a velocidade desprezível em pontos muito distantes. Por conservação da energia:\n\n$$\\frac{mv^2}{2}-\\frac{GMm}{b/2}=0\\quad\\Rightarrow\\quad v^2=\\frac{4GM}{b}\\quad\\Rightarrow\\quad v=2\\sqrt{\\frac{GM}{b}}$$\n\n**Verificação pela curvatura.** No vértice, o raio de curvatura é $b$ e a força é centrípeta: $\\dfrac{mv^2}{b}=\\dfrac{GMm}{(b/2)^2}$, que leva ao mesmo resultado. **Alternativa B.**"
  },
  {
   "id": "ime26-f21",
@@ -129,7 +134,8 @@
    "$\\dfrac{3}{5}dga$",
    "$\\dfrac{2}{3}dga$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Seja $P$ a pressão do ar na posição horizontal (igual dos dois lados) e $A$ a área da seção. A temperatura é constante, então $PV$ se conserva em cada coluna.\n\n- Coluna de baixo: $P\\cdot2a=P_1\\cdot a\\ \\Rightarrow\\ P_1=2P$.\n- Coluna de cima: $P\\cdot2a=P_2\\cdot3a\\ \\Rightarrow\\ P_2=\\dfrac{2P}{3}$.\n\nEquilíbrio do mercúrio na vertical:\n\n$$P_1=P_2+dga\\ \\Rightarrow\\ 2P-\\frac{2P}{3}=dga\\ \\Rightarrow\\ P=\\frac34\\,dga$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime26-f22",
@@ -150,7 +156,8 @@
    "$220$",
    "$240$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No caso limite, a água chega à linha indicada e o empuxo iguala o peso total.\n\n**Volume submerso do casco.** A frente inclinada a $45^\\circ$ avança $80\\ \\mathrm{cm}$ e, portanto, sobe $0{,}8\\ \\mathrm{m}$. A vista lateral é um trapézio de altura $0{,}8\\ \\mathrm{m}$ e bases $6{,}2\\ \\mathrm{m}$ e $7{,}0\\ \\mathrm{m}$, com média $6{,}6\\ \\mathrm{m}$:\n\n$$V_1=0{,}8\\cdot6{,}6\\cdot2{,}7\\approx14{,}3\\ \\mathrm{m^3}$$\n\n**Volume das 6 rodas** (raio $0{,}6\\ \\mathrm{m}$, largura $0{,}4\\ \\mathrm{m}$):\n\n$$V_2=6\\cdot0{,}45=2{,}7\\ \\mathrm{m^3}$$\n\n**Equilíbrio.** A massa de água deslocada é $1000\\cdot(14{,}3+2{,}7)=17000\\ \\mathrm{kg}$:\n\n$$17000=15000+11\\cdot100+5N\\ \\Rightarrow\\ N=\\frac{900}{5}=180$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime26-f23",
@@ -171,7 +178,8 @@
    "$9\\,k$",
    "$\\dfrac{3}{2}\\,k$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Completando quadrados na equação da trajetória:\n\n$$4(x-4)^2+9(y-3)^2=36\\quad\\Rightarrow\\quad\\frac{(x-4)^2}{3^2}+\\frac{(y-3)^2}{2^2}=1$$\n\nA mola presa ao cursor que desliza sobre o eixo $x$ permanece vertical, então sua deformação depende apenas da coordenada $y$ da partícula. Na direção $y$, a partícula executa um MHS em torno de $y=3\\ \\mathrm{m}$, posição em que essa mola não está deformada, com amplitude $2\\ \\mathrm{m}$.\n\n$$E_{x,\\,max}=\\frac{k\\cdot2^2}{2}=2k$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime26-f24",
@@ -192,7 +200,8 @@
    "$0{,}95\\,c$",
    "$0{,}60\\,c$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Após um tempo $5\\,dt$ no referencial inercial:\n\n- amostra B: resta a fração $\\left(\\dfrac12\\right)^5=\\dfrac1{32}$;\n- amostra A: deve restar o dobro, $\\dfrac1{16}=\\left(\\dfrac12\\right)^4$, ou seja, passaram-se 4 meias-vidas.\n\nA meia-vida da amostra A, medida no referencial inercial, é então\n\n$$dt'=\\frac{5\\,dt}{4}=1{,}25\\,dt$$\n\nNo gráfico, a ordenada $1{,}25\\,dt$ corresponde a $0{,}6\\,c$. O cálculo confirma: $\\gamma=\\dfrac{1}{\\sqrt{1-0{,}6^2}}=1{,}25$. **Alternativa E.**"
  },
  {
   "id": "ime26-f25",
@@ -215,7 +224,8 @@
    "$\\dfrac{5}{21}\\,g$",
    "$\\dfrac{1}{5}\\,g$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Vínculos.** Se a partícula da direita desce com velocidade $v$, a barra gira e sua extremidade esquerda sobe com velocidade $\\dfrac{2}{5}v$, na razão dos braços ($2\\ \\mathrm{m}$ e $5\\ \\mathrm{m}$). O fio é inextensível, então a partícula da esquerda sobe com a mesma velocidade $\\dfrac25v$.\n\n**Conservação da energia.** Quando a partícula da direita desce $h$, a da esquerda sobe $\\dfrac25h$:\n\n$$mgh-mg\\cdot\\frac{2h}{5}=\\frac{mv^2}{2}+\\frac m2\\left(\\frac{2v}{5}\\right)^2$$\n\n$$\\frac35gh=\\frac{29}{25}\\cdot\\frac{v^2}{2}$$\n\nCom $v^2=2ah$ no início do movimento:\n\n$$\\frac35g=\\frac{29}{25}a\\quad\\Rightarrow\\quad a=\\frac{15}{29}\\,g$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime26-f26",
@@ -237,7 +247,8 @@
    "$2\\times10^{3}$",
    "$2\\times10^{6}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade máxima.** O drone acelera do repouso até $v$ e depois desacelera até parar. Nos dois trechos a velocidade média é $v/2$:\n\n$$h=\\frac v2\\,\\Delta t\\ \\Rightarrow\\ v=\\frac{2\\cdot9}{6}=3\\ \\mathrm{m/s}$$\n\n**Aceleração com os motores ligados.** A subida após a falha dura $\\dfrac{3}{10}=0{,}3\\ \\mathrm{s}$; o trecho acelerado dura $5{,}7\\ \\mathrm{s}$:\n\n$$a=\\frac{3}{5{,}7}=\\frac{10}{19}\\ \\mathrm{m/s^2}$$\n\n**Força dos quatro motores:**\n\n$$4F=m(g+a)=0{,}19\\left(10+\\frac{10}{19}\\right)=2\\ \\mathrm{N}\\ \\Rightarrow\\ F=0{,}5\\ \\mathrm{N}$$\n\n**Velocidade angular:**\n\n$$\\omega=\\sqrt{\\frac{0{,}5}{5\\cdot10^{-7}}}=1\\cdot10^3\\ \\mathrm{rad/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime26-f27",
@@ -260,7 +271,8 @@
    "$\\sqrt{1+\\dfrac{m}{M}}\\,\\tan\\alpha$",
    "$\\left(1+\\sqrt{\\dfrac{m}{M}}\\right)\\tan\\alpha$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Quantidade de movimento horizontal.** Não há forças externas horizontais. Se o bloco tem componente $v_x$ e a cunha recua com velocidade $V$:\n\n$$mv_x=MV\\ \\Rightarrow\\ V=\\frac mMv_x$$\n\n**Vínculo.** Em relação à cunha, o bloco se move paralelamente ao plano inclinado:\n\n$$\\tan\\alpha=\\frac{v_y}{v_x+V}=\\frac{v_y}{v_x\\left(1+\\frac mM\\right)}$$\n\nA tangente do ângulo entre a velocidade do bloco e o eixo $x$, em relação ao solo, é\n\n$$\\frac{v_y}{v_x}=\\left(1+\\frac mM\\right)\\tan\\alpha$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime26-f28",
@@ -281,7 +293,8 @@
    "$4$",
    "$5$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "O índice de refração cresce do ar para o plástico e do plástico para o vidro. As duas reflexões ocorrem com inversão de fase, e essas inversões se compensam. A interferência depende só da diferença de caminho $2d$ no plástico.\n\nPara interferência destrutiva:\n\n$$2nd=\\left(m+\\frac12\\right)\\lambda\\ \\Rightarrow\\ d=(2m+1)\\frac{\\lambda}{4n}=(2m+1)\\frac{500}{4{,}8}\\approx104{,}2\\,(2m+1)\\ \\mathrm{nm}$$\n\nCom $d\\le1000\\ \\mathrm{nm}$, temos $2m+1\\le9{,}6$. Os valores possíveis são $1,\\ 3,\\ 5,\\ 7$ e $9$, num total de 5. **Alternativa E.**"
  },
  {
   "id": "ime26-f29",
@@ -303,7 +316,8 @@
    "$91\\ \\mathrm{Hz}$",
    "$101\\ \\mathrm{Hz}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Som direto.** O drone se afasta da fonte parada:\n\n$$f_1=1000\\cdot\\frac{340-17}{340}=950\\ \\mathrm{Hz}$$\n\n**Som refletido.** A parede, afastando-se da fonte, recebe\n\n$$f_p=1000\\cdot\\frac{340-34}{340}=900\\ \\mathrm{Hz}$$\n\nAo refletir, ela age como fonte que se afasta do drone, e o drone se move ao encontro da onda refletida:\n\n$$f_2=900\\cdot\\frac{340+17}{340+34}\\approx859\\ \\mathrm{Hz}$$\n\n**Batimento:**\n\n$$f_b=|f_1-f_2|\\approx950-859=91\\ \\mathrm{Hz}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime26-f30",
@@ -325,7 +339,8 @@
    "$0$",
    "$2{,}25$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Imagem do próprio objeto na lente** ($p=6\\ \\mathrm{m}$, $f=3\\ \\mathrm{m}$):\n\n$$\\frac13=\\frac16+\\frac1{p'}\\ \\Rightarrow\\ p'=6\\ \\mathrm{m}$$\n\n**Imagem no espelho.** O objeto está a $9-6=3\\ \\mathrm{m}$ do espelho:\n\n$$\\frac16=\\frac13+\\frac1{p'_e}\\ \\Rightarrow\\ p'_e=-6\\ \\mathrm{m}$$\n\nA imagem é virtual, $6\\ \\mathrm{m}$ atrás do espelho, e portanto a $9+6=15\\ \\mathrm{m}$ da lente.\n\n**Imagem dessa imagem na lente:**\n\n$$\\frac13=\\frac1{15}+\\frac1{p''}\\ \\Rightarrow\\ p''=\\frac{15}{4}=3{,}75\\ \\mathrm{m}$$\n\nAs duas imagens ficam do mesmo lado da lente:\n\n$$AB=6-3{,}75=2{,}25\\ \\mathrm{m}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime26-d01",
