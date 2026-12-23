@@ -17,7 +17,8 @@
    "B é retardado e progressivo.",
    "C é, necessariamente, uniforme e progressivo."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Partícula A.** No trecho de $0$ a $t$, o espaço diminui, e a velocidade é negativa: movimento retrógrado. A inclinação da curva aumenta em módulo, e a rapidez cresce: movimento acelerado.\n\n**Partícula B.** A velocidade é positiva e crescente: movimento progressivo e acelerado. Isso descarta B e C.\n\n**Partícula C.** A aceleração é nula, mas não se conhece o sinal da velocidade. A partícula pode até estar em repouso, o que descarta D. **Alternativa A.**"
  },
  {
   "id": "afa27-f50",
@@ -39,7 +40,8 @@
    "$2{,}4$",
    "$1{,}2$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia inicial**, a partir da posição da mola comprimida:\n\n$$E=\\frac{kx^2}{2}=\\frac{100\\cdot0{,}20^2}{2}=2{,}0\\ \\mathrm{J}$$\n\n**Lançamento a $45^\\circ$, da altura $h$.** A distância horizontal até o ponto mais alto é $1{,}5h$:\n\n$$\\frac{v_0^2\\,\\mathrm{sen}\\,90^\\circ}{2g}=1{,}5h\\ \\Rightarrow\\ v_0^2=3gh$$\n\n**Conservação da energia:**\n\n$$2{,}0=mgh+\\frac{mv_0^2}{2}=2{,}5\\,mgh\\ \\Rightarrow\\ mgh=0{,}80\\ \\mathrm{J}$$\n\n**Energia cinética no ponto mais alto**, onde $v=v_0\\cos45^\\circ$:\n\n$$E_c=\\frac{mv_0^2}{4}=\\frac34mgh=0{,}60\\ \\mathrm{J}$$\n\n**Aquecimento.** Metade dessa energia, $0{,}30\\ \\mathrm{J}$, aquece a esfera. Com o calor específico do chumbo igual a $125\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$:\n\n$$\\Delta\\theta=\\frac{0{,}30}{1{,}0\\cdot10^{-3}\\cdot125}=2{,}4\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa27-f51",
@@ -60,7 +62,8 @@
    "$0{,}6$",
    "$0{,}8$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A energia cinética é máxima na posição de equilíbrio, com $L=110\\ \\mathrm{cm}$. A deformação da mola nessa posição é $0{,}10\\ \\mathrm{m}$:\n\n$$mg=k\\cdot0{,}10\\ \\Rightarrow\\ \\frac mk=\\frac{0{,}10}{10}=0{,}010\\ \\mathrm{s^2}$$\n\n**Período:**\n\n$$T=2\\pi\\sqrt{\\frac mk}=2\\pi\\cdot0{,}10\\approx0{,}6\\ \\mathrm{s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa27-f52",
@@ -84,7 +87,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Sem escorregamento, a velocidade do trator é $v=\\omega R$ para todas as rodas. Como $R_T=2R_D$:\n\n$$\\omega_DR_D=\\omega_T\\cdot2R_D\\ \\Rightarrow\\ \\omega_D=2\\omega_T$$\n\nAs duas velocidades angulares são proporcionais a $v$, com o mesmo formato de trapézio, e a das rodas dianteiras é sempre o dobro. É o gráfico D. **Alternativa D.**"
  },
  {
   "id": "afa27-f53",
@@ -105,7 +109,8 @@
    "diferença de pressão hidrostática do ar, sendo maior na parte inferior da asa que na parte superior, devido à sua espessura.",
    "diferença de pressão entre as superfícies inferior e superior das asas, decorrente da variação da velocidade de escoamento do ar, sendo a pressão menor na superfície onde a velocidade é maior."
   ],
-  "g": 3
+  "g": 3,
+  "res": "No escoamento ideal, a equação de Bernoulli mostra que a pressão é menor onde a velocidade é maior. O ar passa mais depressa sobre a asa do que sob ela, e a diferença de pressão entre as superfícies resulta em uma força para cima.\n\n**Demais opções.** Em A, as partículas que se separam no bordo de ataque não precisam se reencontrar ao mesmo tempo no bordo de fuga. Em B, a queda de pressão não vem de conversão em energia potencial gravitacional. Em C, a diferença de pressão hidrostática pela espessura da asa é desprezível. **Alternativa D.**"
  },
  {
   "id": "afa27-f54",
@@ -125,7 +130,8 @@
    "o vapor contido no balão torna-se saturado, como consequência do resfriamento, possibilitando o retorno de moléculas energéticas para o líquido, fazendo com que volte a ferver.",
    "o vapor contido no balão condensa, devido à troca de calor com o pano molhado, diminuindo a pressão de vapor e, como a água permanece a uma temperatura considerável, ela volta a ferver."
   ],
-  "g": 3
+  "g": 3,
+  "res": "Um líquido ferve quando sua pressão de vapor se iguala à pressão sobre ele. Com o balão tampado, a pressão no interior é praticamente a do vapor de água.\n\nO pano molhado resfria o vapor, que se condensa em parte, e a pressão cai. A temperatura de ebulição diminui e fica abaixo da temperatura da água, que ainda está bem quente. A água volta a ferver. **Alternativa D.**"
  },
  {
   "id": "afa27-f55",
@@ -146,7 +152,8 @@
    "$t\\cdot(1+\\alpha\\cdot\\Delta\\theta)$",
    "$t\\cdot(1+\\alpha\\cdot\\Delta\\theta)^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A aceleração na calha é $g\\,\\mathrm{sen}\\,\\beta$, que não muda porque a inclinação é a mesma. O tempo de descida em um comprimento $L$ é\n\n$$t=\\sqrt{\\frac{2L}{g\\,\\mathrm{sen}\\,\\beta}}$$\n\nCom $L'=L(1+\\alpha\\Delta\\theta)$:\n\n$$t'=t\\sqrt{\\frac{L'}{L}}=t(1+\\alpha\\cdot\\Delta\\theta)^{1/2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa27-f56",
@@ -168,7 +175,8 @@
    "$40$",
    "$80$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A velocidade é constante, então a força elétrica e a magnética se equilibram:\n\n$$qE=qvB\\ \\Rightarrow\\ v=\\frac EB=\\frac{4{,}0}{2{,}0\\cdot10^{-1}}=20\\ \\mathrm{m/s}$$\n\nNo espelho plano, a imagem é simétrica ao objeto e se aproxima do espelho com a mesma velocidade, $20\\ \\mathrm{m/s}$. **Alternativa B.**"
  },
  {
   "id": "afa27-f57",
@@ -189,7 +197,8 @@
    "$40$",
    "$41$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A potência do chuveiro não muda, e toda ela aquece a água:\n\n$$P=\\rho\\,\\Phi\\,c\\,\\Delta\\theta\\ \\Rightarrow\\ \\Phi_1\\Delta\\theta_1=\\Phi_2\\Delta\\theta_2$$\n\n$$182\\cdot(31-11)=130\\cdot\\Delta\\theta_2\\ \\Rightarrow\\ \\Delta\\theta_2=28\\ {}^\\circ\\mathrm{C}$$\n\nA temperatura de saída é $11+28=39\\ {}^\\circ\\mathrm{C}$. **Alternativa B.**"
  },
  {
   "id": "afa27-f58",
@@ -211,7 +220,8 @@
    "$\\dfrac{\\mu}{\\mu\\cos\\theta+\\mathrm{sen}\\,\\theta}\\cdot(mg+BiL)$",
    "$\\dfrac{\\mu\\,\\mathrm{sen}\\,\\theta+\\cos\\theta}{\\mu}\\cdot(mg-BiL)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Força magnética.** A corrente vai para a esquerda, e o campo entra na folha. A força $BiL$ aponta para baixo.\n\n**Equilíbrio:**\n\n- vertical: $T\\cos\\theta+N=mg+BiL$;\n- horizontal, na iminência de movimento: $T\\,\\mathrm{sen}\\,\\theta=\\mu N$.\n\n**Substituindo** $N=\\dfrac{T\\,\\mathrm{sen}\\,\\theta}{\\mu}$:\n\n$$T\\left(\\cos\\theta+\\frac{\\mathrm{sen}\\,\\theta}{\\mu}\\right)=mg+BiL$$\n\n$$T=\\frac{\\mu}{\\mu\\cos\\theta+\\mathrm{sen}\\,\\theta}(mg+BiL)$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa27-f59",
@@ -233,7 +243,8 @@
    "$10^{20}$",
    "$10^{24}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A frequência é mínima quando o par está praticamente em repouso. Cada fóton recebe a energia de repouso de uma partícula:\n\n$$hf=m_ec^2=9{,}1\\cdot10^{-31}\\cdot(3\\cdot10^8)^2\\approx8{,}2\\cdot10^{-14}\\ \\mathrm{J}$$\n\n$$f=\\frac{8{,}2\\cdot10^{-14}}{6{,}6\\cdot10^{-34}}\\approx1{,}2\\cdot10^{20}\\ \\mathrm{Hz}$$\n\nA ordem de grandeza é $10^{20}$. **Alternativa C.**"
  },
  {
   "id": "afa27-f60",
@@ -254,7 +265,8 @@
    "$0$",
    "$+6{,}0$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A força resultante em $Q_B$ é perpendicular a AB e aponta para baixo.\n\n**Carga $Q_C$.** Só ela tem componente vertical sobre $Q_B$. Para que essa componente seja para baixo, a força deve ser de repulsão, e $Q_C$ é negativa, como $Q_B$.\n\n**Carga $Q_A$.** A repulsão de $Q_C$ também empurra $Q_B$ para a direita. Para anular essa componente, $Q_A$ deve atrair $Q_B$, logo $Q_A=+1\\ \\mu\\mathrm{C}$.\n\n**Equilíbrio horizontal**, com distâncias iguais:\n\n$$F_{CB}\\cos60^\\circ=F_{AB}\\ \\Rightarrow\\ |Q_C|=2|Q_A|\\ \\Rightarrow\\ Q_C=-2\\ \\mu\\mathrm{C}$$\n\n**Soma:** $1-3-2=-4{,}0\\ \\mu\\mathrm{C}$. **Alternativa A.**"
  },
  {
   "id": "afa27-f61",
@@ -275,7 +287,8 @@
    "$\\dfrac{h}{\\sqrt{2m_0K+\\dfrac{K}{c}}}$",
    "$\\dfrac{h}{\\sqrt{\\dfrac{K}{c}-2m_0K}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Quantidade de movimento relativística.** Com $E=K+m_0c^2$ e $E^2=(pc)^2+(m_0c^2)^2$:\n\n$$(pc)^2=(K+m_0c^2)^2-(m_0c^2)^2=K^2+2Km_0c^2$$\n\n$$p=\\sqrt{2m_0K+\\frac{K^2}{c^2}}$$\n\n**Comprimento de onda:**\n\n$$\\lambda=\\frac hp=\\frac{h}{\\sqrt{2m_0K+\\dfrac{K^2}{c^2}}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa27-f62",
@@ -295,7 +308,8 @@
    "Real, invertida em relação ao objeto e do mesmo tamanho da imagem fornecida pelo espelho côncavo.",
    "Virtual, invertida em relação ao objeto e com metade da altura da imagem fornecida pelo espelho côncavo."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Espelho côncavo**, com $f=\\dfrac R2$ e $p=0{,}75R$:\n\n$$\\frac{1}{p'}=\\frac2R-\\frac{4}{3R}=\\frac{2}{3R}\\ \\Rightarrow\\ p'=1{,}5R\\qquad A_1=-\\frac{1{,}5R}{0{,}75R}=-2$$\n\nA imagem é real, invertida e tem o dobro da altura do objeto.\n\n**Espelho convexo**, com $f=-\\dfrac R2$. A primeira imagem está a $2R-1{,}5R=0{,}5R$ dele:\n\n$$\\frac{1}{p'}=-\\frac2R-\\frac2R=-\\frac4R\\ \\Rightarrow\\ p'=-\\frac R4\\qquad A_2=+\\frac12$$\n\nA imagem final é virtual, direita em relação à primeira imagem e com metade da altura dela. Em relação ao objeto, é invertida e do mesmo tamanho. **Alternativa D.**"
  },
  {
   "id": "afa27-f63",
@@ -317,7 +331,8 @@
    "$\\dfrac{4}{9}\\left(\\mathrm{tg}\\,\\Omega-\\mathrm{tg}\\,\\alpha\\right)H$",
    "$\\left(1-\\dfrac{\\mathrm{tg}\\,\\alpha}{\\mathrm{tg}\\,\\Omega}\\right)H$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Coeficiente de atrito.** Com inclinação $\\theta$, a descida é uniforme, logo $\\mu=\\mathrm{tg}\\,\\theta$.\n\n**Descida de A a B**, com inclinação $\\alpha$ e comprimento $\\dfrac{H}{\\mathrm{sen}\\,\\alpha}$:\n\n$$mgH-\\mu mg\\cos\\alpha\\cdot\\frac{H}{\\mathrm{sen}\\,\\alpha}=\\frac{mv^2}{2}\\ \\Rightarrow\\ v^2=2gH\\left(1-\\frac{\\mathrm{tg}\\,\\theta}{\\mathrm{tg}\\,\\alpha}\\right)$$\n\n**Colisão elástica** com a partícula de massa $2m$ em repouso:\n\n$$v_2=\\frac{2m}{m+2m}v=\\frac23v$$\n\n**Subida sem atrito:**\n\n$$h=\\frac{v_2^2}{2g}=\\frac49\\left(1-\\frac{\\mathrm{tg}\\,\\theta}{\\mathrm{tg}\\,\\alpha}\\right)H$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa27-f64",
@@ -337,6 +352,7 @@
    "$\\pi\\left(B_V^2+B_H^2\\right)^{1/2}L^2f$",
    "$\\dfrac{\\pi}{2}\\left[(B_V+B_H)Lf\\right]^{1/2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A pá gira em um plano horizontal, e só a componente vertical do campo atravessa a área varrida. A componente horizontal não gera f.e.m. ao longo da pá.\n\nEm uma volta, a pá varre a área $\\pi L^2$ no tempo $\\dfrac1f$:\n\n$$\\varepsilon=\\frac{\\Delta\\Phi}{\\Delta t}=\\frac{B_V\\,\\pi L^2}{1/f}=\\pi B_VL^2f$$\n\n**Alternativa B.**"
  }
 ]

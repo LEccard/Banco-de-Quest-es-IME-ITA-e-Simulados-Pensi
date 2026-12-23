@@ -19,7 +19,8 @@
    "o brilho das duas lâmpadas aumenta.",
    "o brilho das duas lâmpadas permanece o mesmo."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Chave aberta.** As duas lâmpadas idênticas estão em série e recebem $2V$ das duas fontes da direita. Cada uma fica com tensão $V$.\n\n**Chave fechada.** A fonte da esquerda impõe tensão $V$ em $L_2$. Em $L_1$, a tensão é $2V-V=V$.\n\nAs tensões não mudam, e a corrente na fonte da esquerda é nula. O brilho das duas permanece o mesmo. **Alternativa E.**"
  },
  {
   "id": "ita08-f02",
@@ -40,7 +41,8 @@
    "$0{,}3$",
    "$4{,}0$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Pela terceira lei de Kepler, $M=\\dfrac{4\\pi^2r^3}{GT^2}$. Comparando com o sistema Terra-Sol:\n\n$$\\frac{M_G}{M_S}=\\left(\\frac{r_G}{r_T}\\right)^3\\left(\\frac{T_T}{T_G}\\right)^2=\\left(\\frac{1}{14}\\right)^3\\left(\\frac{365}{13}\\right)^2\\approx0{,}29$$\n\nO valor é próximo de $0{,}3$. A massa do planeta não interfere. **Alternativa D.**"
  },
  {
   "id": "ita08-f03",
@@ -61,7 +63,8 @@
    "$1{,}0$",
    "$5{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Forças verticais.** As paredes não têm atrito e só exercem forças horizontais. A corda sustenta todo o peso:\n\n$$T=3000\\ \\mathrm{N}$$\n\n**Forças horizontais.** As reações das duas paredes têm o mesmo módulo $N$ e formam um binário.\n\n**Geometria.** A barra mede $50\\ \\mathrm{cm}$ e ocupa $40\\ \\mathrm{cm}$ na horizontal, logo $30\\ \\mathrm{cm}$ na vertical.\n\n**Momentos.** O peso está a $10\\ \\mathrm{cm}$ da linha da corda:\n\n$$3000\\cdot10=N\\cdot30\\ \\Rightarrow\\ N=1000\\ \\mathrm{N}$$\n\n$$\\frac TN=3{,}0$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita08-f04",
@@ -82,7 +85,8 @@
    "Em qualquer ponto do Equador.",
    "A leitura independe da localização da balança já que a massa do objeto é invariável."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A leitura é o peso aparente. Por causa da rotação da Terra, parte da força gravitacional fornece a resultante centrípeta $m\\omega^2R\\cos\\lambda$, o que reduz a leitura.\n\nNos polos ($\\lambda=90^\\circ$), o raio do movimento é nulo e não há redução. A leitura é máxima. **Alternativa C.**"
  },
  {
   "id": "ita08-f05",
@@ -103,7 +107,8 @@
    "$x=-2$; $y=2$",
    "$x=-2$; $y=-2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Dimensões:**\n\n- $[I]=\\mathrm{\\dfrac{W}{m^2}}=\\mathrm{kg\\,s^{-3}}$;\n- $[\\rho v]=\\mathrm{kg\\,m^{-2}\\,s^{-1}}$.\n\nEntão:\n\n$$[f^xa^y]=\\frac{\\mathrm{kg\\,s^{-3}}}{\\mathrm{kg\\,m^{-2}\\,s^{-1}}}=\\mathrm{m^2\\,s^{-2}}$$\n\nComo $[f]=\\mathrm{s^{-1}}$ e $[a]=\\mathrm{m}$, temos $x=2$ e $y=2$. **Alternativa A.**"
  },
  {
   "id": "ita08-f06",
@@ -124,7 +129,8 @@
    "$0{,}21\\,a$",
    "$1{,}71\\,a$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Pulsação:** $\\omega=\\dfrac{2\\pi}{8/3}=\\dfrac{3\\pi}{4}\\ \\mathrm{rad/s}$.\n\n**Fases depois de $\\dfrac89\\ \\mathrm{s}$.** $P_2$ parte do deslocamento máximo, e $P_1$ está adiantada de $\\dfrac{\\pi}{12}$:\n\n$$\\varphi_2=\\frac{3\\pi}{4}\\cdot\\frac89=\\frac{2\\pi}{3}\\qquad\\varphi_1=\\frac{2\\pi}{3}+\\frac{\\pi}{12}=\\frac{3\\pi}{4}$$\n\n**Posições:**\n\n$$x_2=a\\cos\\frac{2\\pi}{3}=-0{,}50a\\qquad x_1=a\\cos\\frac{3\\pi}{4}\\approx-0{,}71a$$\n\nA distância é $0{,}21a$. **Alternativa D.**"
  },
  {
   "id": "ita08-f07",
@@ -145,7 +151,8 @@
    "II e IV",
    "I e III"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Usamos a regra da mão direita em cada fio.\n\n- **Fio L** (corrente em $-y$): o campo sai do plano para $x>0$ (I e IV) e entra para $x<0$ (II e III).\n- **Fio M** (corrente em $-x$): o campo entra no plano para $y>0$ (I e II) e sai para $y<0$ (III e IV).\n\n**Comparação:**\n\n| Quadrante | L | M |\n|---|---|---|\n| I | sai | entra |\n| II | entra | entra |\n| III | entra | sai |\n| IV | sai | sai |\n\nOs sentidos são opostos em I e III. **Alternativa E.**"
  },
  {
   "id": "ita08-f08",
@@ -166,7 +173,8 @@
    "$\\dfrac{IBab}{2\\pi}$",
    "$\\dfrac{IBab}{\\pi}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O torque máximo é $\\tau=IBS$, em que $S$ é a área da espira. O comprimento do fio, $2(a+b)$, é fixo, e a figura plana de maior área para um perímetro dado é o círculo.\n\n$$2\\pi r=2(a+b)\\ \\Rightarrow\\ r=\\frac{a+b}{\\pi}$$\n\n$$\\tau_{max}=IB\\pi r^2=\\frac{IB(a+b)^2}{\\pi}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita08-f09",
@@ -188,7 +196,8 @@
    "$E=1{,}46\\ \\mathrm{MeV}$; $\\lambda=0{,}28\\times10^{-2}\\ \\mathrm{fm}$",
    "$E=1{,}71\\ \\mathrm{MeV}$; $\\lambda=559\\ \\mathrm{fm}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Energia de repouso de cada partícula:**\n\n$$mc^2=\\frac{9{,}11\\cdot10^{-31}\\cdot9\\cdot10^{16}}{1{,}6\\cdot10^{-19}}\\approx0{,}51\\ \\mathrm{MeV}$$\n\n**Energia dos fótons.** A quantidade de movimento total é nula, e os dois fótons têm a mesma energia. Cada um fica com a energia total de uma partícula:\n\n$$E=1{,}20+0{,}51=1{,}71\\ \\mathrm{MeV}$$\n\n**Comprimento de onda:**\n\n$$\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{1{,}71\\cdot1{,}6\\cdot10^{-13}}\\approx7{,}26\\cdot10^{-13}\\ \\mathrm{m}=726\\ \\mathrm{fm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita08-f10",
@@ -209,7 +218,8 @@
    "$3{,}5\\ \\mathrm C$",
    "$0{,}50\\ \\mathrm C$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Fluxo por espira.** Na posição inicial, o campo está no plano da bobina, e o fluxo é nulo. Depois da rotação de $30^\\circ$:\n\n$$\\Phi=BA\\,\\mathrm{sen}\\,30^\\circ=4\\cdot0{,}5\\cdot0{,}5=1\\ \\mathrm{Wb}$$\n\n**Carga:**\n\n$$q=\\frac{N\\,\\Delta\\Phi}{R}=\\frac{80\\cdot1}{40}=2{,}0\\ \\mathrm{C}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita08-f11",
@@ -230,7 +240,8 @@
    "Move-se para a direita com aceleração constante.",
    "Move-se para a esquerda com aceleração constante."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Sentido da força.** A corrente sobe de H a G, segue até M e desce pela barra de M a N. O campo sai do plano. Pela regra da mão, a força sobre a corrente descendente aponta para a esquerda.\n\n**Movimento.** O gerador mantém a corrente constante, mesmo com a f.e.m. induzida pelo movimento. A força $F=BIL$ é constante, e a barra se move para a esquerda com aceleração constante. **Alternativa E.**"
  },
  {
   "id": "ita08-f12",
@@ -252,7 +263,8 @@
    "$V_0\\sqrt{\\dfrac{\\mu\\,\\mathrm{sen}\\,\\theta+\\cos\\theta}{\\mu\\,\\mathrm{sen}\\,\\theta-\\cos\\theta}}$",
    "$V_0\\sqrt{\\dfrac{\\mu\\,\\mathrm{sen}\\,\\theta-\\cos\\theta}{\\mu\\,\\mathrm{sen}\\,\\theta+\\cos\\theta}}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $d$ a distância percorrida na subida.\n\n**Subida**, com desaceleração $g(\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta)$:\n\n$$V_0^2=2g(\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta)d$$\n\n**Descida**, com aceleração $g(\\mathrm{sen}\\,\\theta-\\mu\\cos\\theta)$:\n\n$$V^2=2g(\\mathrm{sen}\\,\\theta-\\mu\\cos\\theta)d$$\n\n**Dividindo:**\n\n$$V=V_0\\sqrt{\\frac{\\mathrm{sen}\\,\\theta-\\mu\\cos\\theta}{\\mathrm{sen}\\,\\theta+\\mu\\cos\\theta}}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita08-f13",
@@ -274,7 +286,8 @@
    "$u=\\sqrt{\\dfrac{gLm}{\\left(1+\\frac Mm\\right)2M\\tan\\theta}}$",
    "$u=\\sqrt{\\dfrac{2gLm}{\\left(1+\\frac Mm\\right)M\\tan\\theta}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Quantidade de movimento horizontal:**\n\n$$mv\\cos\\theta=Mu\\ \\Rightarrow\\ v\\cos\\theta=\\frac{Mu}{m}$$\n\n**Tempo de voo:**\n\n$$t=\\frac{2v\\,\\mathrm{sen}\\,\\theta}{g}=\\frac{2Mu\\,\\mathrm{tg}\\,\\theta}{mg}$$\n\n**Distância em relação à prancha.** Os dois se movem em sentidos opostos:\n\n$$L=(v\\cos\\theta+u)t=u\\left(1+\\frac Mm\\right)\\frac{2Mu\\,\\mathrm{tg}\\,\\theta}{mg}$$\n\n$$u=\\sqrt{\\frac{gLm}{\\left(1+\\frac Mm\\right)2M\\,\\mathrm{tg}\\,\\theta}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita08-f14",
@@ -296,7 +309,8 @@
    "$\\sqrt{69{,}5}$",
    "$\\sqrt{8{,}2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Deformações da mola:**\n\n- em P: comprimento $\\sqrt{2^2+2^2}=2{,}83\\ \\mathrm{m}$, deformação $1{,}83\\ \\mathrm{m}$;\n- em T: comprimento $2\\ \\mathrm{m}$, deformação $1\\ \\mathrm{m}$.\n\n**Conservação da energia** (a barra é horizontal, e o peso não realiza trabalho):\n\n$$\\frac{mv^2}{2}=\\frac k2\\left(1{,}83^2-1^2\\right)\\ \\Rightarrow\\ v^2=10\\,(3{,}34-1)\\approx23{,}4$$\n\n$$v=\\sqrt{23{,}4}\\ \\mathrm{m/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita08-f15",
@@ -318,7 +332,8 @@
    "opção (D) da figura",
    "opção (E) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidades:** $v_1=\\sqrt{\\dfrac\\tau\\mu}$ e $v_2=\\sqrt{\\dfrac{\\tau}{4\\mu}}=\\dfrac{v_1}{2}$.\n\n**Impedâncias:** $z_1=\\mu v_1$ e $z_2=4\\mu\\cdot\\dfrac{v_1}{2}=2z_1$.\n\n**Amplitudes**, com $\\dfrac{z_1}{z_2}=\\dfrac12$:\n\n$$a_r=\\frac{\\frac12-1}{\\frac12+1}a_1=-\\frac{a_1}{3}\\qquad a_t=\\frac{2}{1+2}a_1=\\frac{2a_1}{3}$$\n\nA onda refletida é invertida e tem metade da amplitude da transmitida. Isso deixa as opções A e B.\n\n**Posições.** No mesmo tempo, a onda refletida, mais rápida, percorre o dobro da distância da transmitida e fica mais longe da junção. É o que mostra a figura A. **Alternativa A.**"
  },
  {
   "id": "ita08-f16",
@@ -339,7 +354,8 @@
    "A soma de uma frequência fundamental com a sua segunda harmônica com metade da amplitude.",
    "A soma de uma frequência fundamental com a sua primeira harmônica com metade da amplitude."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Período:** $T\\approx36\\ \\mathrm{ms}$.\n\n**Teste da opção A.** Com a mesma amplitude e chamando $\\theta=\\dfrac{2\\pi t}{T}$:\n\n$$y=\\mathrm{sen}\\,\\theta+\\mathrm{sen}\\,2\\theta+\\mathrm{sen}\\,3\\theta=\\mathrm{sen}\\,2\\theta\\,(1+2\\cos\\theta)$$\n\n**Zeros:** $\\theta=\\dfrac\\pi2,\\ \\dfrac{2\\pi}{3},\\ \\pi,\\ \\dfrac{4\\pi}{3},\\ \\dfrac{3\\pi}{2}$, isto é, $t=9$, $12$, $18$, $24$ e $27\\ \\mathrm{ms}$. São os cinco cruzamentos que aparecem no gráfico dentro de um período.\n\n**Máximo:** cerca de $2{,}5$ vezes a amplitude de cada componente, próximo do início do período, também de acordo com o gráfico.\n\nA questão chama de primeira e segunda harmônicas as frequências $2f$ e $3f$. **Alternativa A.**"
  },
  {
   "id": "ita08-f17",
@@ -362,7 +378,8 @@
    "$(M+m)g\\left[1+\\left(\\dfrac{M}{M+m}\\right)^2\\dfrac{2H}{L}\\right]$",
    "$(m+M)g\\left[\\left(\\dfrac{M}{M+m}\\right)^2\\dfrac{2H}{L}-1\\right]$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Descida do garoto:** $v=\\sqrt{2gH}$.\n\n**Resgate**, uma colisão inelástica no ponto mais baixo:\n\n$$Mv=(M+m)V\\ \\Rightarrow\\ V^2=\\left(\\frac{M}{M+m}\\right)^2\\cdot2gH$$\n\n**Tensão logo depois**, no movimento circular de raio $L$:\n\n$$T-(M+m)g=\\frac{(M+m)V^2}{L}$$\n\n$$T=(M+m)g\\left[1+\\left(\\frac{M}{M+m}\\right)^2\\frac{2H}{L}\\right]$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita08-f18",
@@ -383,7 +400,8 @@
    "o ângulo de $\\arcsin(10\\lambda_2/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_2$ é observada.",
    "o ângulo de $\\arcsin(15\\lambda_2/d)$ corresponde à posição onde somente a luz de comprimento de onda $\\lambda_2$ é observada."
   ],
-  "g": 1
+  "g": 1,
+  "res": "Só se observa $\\lambda_1$ em uma direção em que ela tem máximo e $\\lambda_2$ tem mínimo:\n\n$$d\\,\\mathrm{sen}\\,\\theta=n_1\\lambda_1=\\left(n_2+\\frac12\\right)\\lambda_2$$\n\nCom $\\lambda_1=1{,}15\\lambda_2$, o produto $1{,}15n_1$ deve ser um semi-inteiro:\n\n- $n_1=5$: $5{,}75$;\n- $n_1=10$: $11{,}5$, que é semi-inteiro;\n- $n_1=15$: $17{,}25$.\n\n**Opções D e E.** $\\dfrac{10}{1{,}15}\\approx8{,}7$ e $\\dfrac{15}{1{,}15}\\approx13{,}04$ não são semi-inteiros.\n\nA direção é $\\arcsin\\left(\\dfrac{10\\lambda_1}{d}\\right)$. **Alternativa B.**"
  },
  {
   "id": "ita08-f19",
@@ -405,7 +423,8 @@
    "$\\dfrac{3}{4+12K}$",
    "$\\dfrac{1}{4+12K}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O capacitor com o dielétrico equivale a dois em série: um com vácuo e espessura $\\dfrac{3d}{4}$ e outro com dielétrico e espessura $\\dfrac d4$. Com $C_0=\\dfrac{\\varepsilon_0A}{d}$:\n\n$$\\frac{1}{C_1}=\\frac{3d/4}{\\varepsilon_0A}+\\frac{d/4}{K\\varepsilon_0A}=\\frac{1}{C_0}\\left(\\frac34+\\frac{1}{4K}\\right)$$\n\n$$\\frac{C_0}{C_1}=\\frac{3K+1}{4K}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita08-f20",
@@ -427,7 +446,8 @@
    "$W=\\frac32(p_iv_i)\\left(2^{1,7}-1\\right)$",
    "$W=\\frac52(p_iv_i)\\left(2^{1,4}-1\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O oxigênio é diatômico, com $\\gamma=\\dfrac75=1{,}4$.\n\n**Pressão final:**\n\n$$p_fv_f^\\gamma=p_iv_i^\\gamma\\ \\Rightarrow\\ p_f=2^{1,4}p_i$$\n\n**Trabalho sobre o gás.** No processo adiabático, ele é igual à variação da energia interna:\n\n$$W=\\frac{p_fv_f-p_iv_i}{\\gamma-1}=\\frac{2^{1,4}p_i\\cdot\\frac{v_i}{2}-p_iv_i}{0{,}4}=\\frac52(p_iv_i)\\left(2^{0,4}-1\\right)$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita08-d21",
