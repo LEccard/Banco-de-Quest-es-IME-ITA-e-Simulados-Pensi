@@ -18,7 +18,8 @@
    "$3\\rho ga^4/(2\\mathcal Eh^2)$",
    "$3\\rho gbh/(2\\mathcal E)$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O sólido se comporta como uma viga engastada em uma extremidade e sujeita ao próprio peso, distribuído ao longo do comprimento $a$.\n\n**Carga por comprimento:** $w=\\rho gbh$.\n\n**Momento de inércia da seção** em relação ao eixo horizontal: $I=\\dfrac{bh^3}{12}$.\n\n**Deflexão da extremidade livre** (resultado conhecido para carga uniforme):\n\n$$\\delta=\\frac{wa^4}{8\\mathcal EI}=\\frac{\\rho gbh\\,a^4\\cdot12}{8\\mathcal E\\,bh^3}=\\frac{3\\rho ga^4}{2\\mathcal Eh^2}$$\n\n**Verificação qualitativa.** A deflexão deve crescer com $a$, diminuir com $h$ e $\\mathcal E$ e não depender de $b$, já que vigas iguais lado a lado se deformam do mesmo modo. Só a alternativa D atende a isso com a dimensão correta. **Alternativa D.**"
  },
  {
   "id": "ita14-f02",
@@ -40,7 +41,8 @@
    "o período de translação de $S$ é maior que o de $T$.",
    "se $S$ e $T$ têm a mesma massa, então a energia mecânica de $S$ é maior que a de $T$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Período.** Pela terceira lei de Kepler, $T^2=\\dfrac{4\\pi^2}{GM}a^3$. O período depende só do semieixo maior, que é igual nas duas órbitas. A afirmação C está correta, e a D não.\n\n**Áreas.** Em um mesmo período, o círculo tem área $\\pi a^2$, e a elipse, $\\pi ab$, que é menor. Isso descarta A e B.\n\n**Energia.** $E=-\\dfrac{GMm}{2a}$ é a mesma para massas iguais, o que descarta E. **Alternativa C.**"
  },
  {
   "id": "ita14-f03",
@@ -62,7 +64,8 @@
    "$a/2-m/(\\rho\\pi r^2)$",
    "$a(3r^2+a^2)/(6r^2)-m/(\\rho\\pi r^2)$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Empuxo com o buraco tampado.** Seja $V$ o volume da parte da esfera acima do fundo (uma calota de altura $a$ e base de raio $r$):\n\n$$V=\\frac{\\pi a(3r^2+a^2)}{6}$$\n\nSe a água também molhasse a base da calota, a força da água seria $\\rho gV$ para cima. Como ela não atua na base, falta a força $\\rho gh\\,\\pi r^2$. A força resultante da água é\n\n$$F=\\rho gV-\\rho gh\\,\\pi r^2$$\n\n**Desprendimento.** A esfera se solta quando $F=mg$:\n\n$$\\rho\\frac{\\pi a(3r^2+a^2)}{6}-\\rho h\\pi r^2=m$$\n\n$$h=\\frac{a(3r^2+a^2)}{6r^2}-\\frac{m}{\\rho\\pi r^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita14-f04",
@@ -84,7 +87,8 @@
    "$35{,}2\\ \\mu\\mathrm m$ e $16{,}0\\ \\mathrm m$.",
    "$29{,}4\\ \\mu\\mathrm m$ e $-16{,}0\\ \\mathrm m$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Espessura no centro.** A reflexão na placa inverte a fase, e a reflexão na face inferior da lente não. Há escuro quando $2t=m\\lambda$.\n\nNa borda, a lente toca a placa ($t=0$, $m=0$). São 50 anéis escuros, com $m$ de $0$ a $49$, e o ponto central escuro tem $m=50$:\n\n$$t=\\frac{50\\cdot589\\cdot10^{-9}}{2}\\approx14{,}7\\ \\mu\\mathrm{m}$$\n\n**Distância focal**, com uma face plana e uma côncava:\n\n$$\\frac1f=(1{,}50-1)\\left(-\\frac{1}{8{,}00}\\right)\\ \\Rightarrow\\ f=-16{,}0\\ \\mathrm{m}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita14-f05",
@@ -107,7 +111,8 @@
    "$4\\pi^2r_0^3/(\\alpha AV_m^2)$.",
    "$16\\pi^2r^3/(27\\alpha AV^2)$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Constante da mola.** Para as oscilações, $T^2=\\dfrac{4\\pi^2}{k}(m+m_{placa})$. O coeficiente angular é\n\n$$\\alpha=\\frac{4\\pi^2}{k}\\ \\Rightarrow\\ k=\\frac{4\\pi^2}{\\alpha}$$\n\n**Equilíbrio com tensão aplicada.** A força elétrica entre as placas equilibra a força adicional da mola:\n\n$$\\frac{\\varepsilon AV^2}{2r^2}=k(r_0-r)$$\n\n**No máximo do gráfico,** $V=V_m$ e $r=\\dfrac{2r_0}{3}$:\n\n$$\\varepsilon=\\frac{2k}{AV_m^2}\\cdot\\frac{4r_0^2}{9}\\cdot\\frac{r_0}{3}=\\frac{8kr_0^3}{27AV_m^2}=\\frac{32\\pi^2r_0^3}{27\\alpha AV_m^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita14-f06",
@@ -128,7 +133,8 @@
    "$1+N\\lambda/(2d)$.",
    "$1-N\\lambda/d$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "A luz atravessa a cápsula duas vezes, na ida e na volta. A retirada do ar altera o caminho óptico em\n\n$$\\Delta=2nd-2d=2(n-1)d$$\n\nO deslocamento de $N$ franjas corresponde a $N$ comprimentos de onda:\n\n$$2(n-1)d=N\\lambda\\ \\Rightarrow\\ n=1+\\frac{N\\lambda}{2d}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita14-f07",
@@ -149,7 +155,8 @@
    "$m_r/\\varepsilon_r$.",
    "$\\varepsilon_r/m_r$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "No modelo de Bohr, a energia de ionização do hidrogênio é\n\n$$E_H=\\frac{m_0e^4}{8\\varepsilon_0^2h^2}$$\n\nNo semicondutor, trocamos $m_0$ por $m_rm_0$ e $\\varepsilon_0$ por $\\varepsilon_r\\varepsilon_0$:\n\n$$\\frac{E}{E_H}=\\frac{m_r}{\\varepsilon_r^2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita14-f08",
@@ -171,7 +178,8 @@
    "$\\gamma$ e $1/\\gamma$.",
    "$1$ e $1/\\gamma$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "O campo $\\vec E$ está na direção $x$, perpendicular às placas. No referencial $S$, a carga das placas é a mesma em todos os casos, e o campo depende só da densidade superficial, $E=\\dfrac{\\sigma}{\\varepsilon_0}$.\n\n**$S'$, movimento em $x$.** A contração ocorre na distância entre as placas e não altera a área. A densidade de carga é a mesma, e $\\dfrac{E'}{E}=1$.\n\n**$S''$, movimento em $y$.** Um dos lados das placas se contrai por um fator $\\dfrac1\\gamma$. A densidade de carga aumenta, e $\\dfrac{E''}{E}=\\gamma$. **Alternativa C.**"
  },
  {
   "id": "ita14-f09",
@@ -193,7 +201,8 @@
    "I e IV.",
    "III."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**I, correta.** Em equilíbrio não há movimento de cargas, e todos os pontos do metal têm o mesmo potencial.\n\n**II, incorreta.** A carga induzida se concentra nas regiões mais próximas do objeto e não é uniforme.\n\n**III, incorreta.** A força sobre uma carga negativa aponta para os potenciais maiores.\n\n**IV, correta.** No ponto médio, os potenciais das duas cargas se cancelam. O potencial é nulo, como no infinito, e o trabalho total é zero. **Alternativa D.**"
  },
  {
   "id": "ita14-f10",
@@ -216,7 +225,8 @@
    "$9pV/2$."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** O enunciado descreve uma máquina térmica, que recebe calor da fonte quente e cede à fria. No gráfico, porém, o ciclo é percorrido no sentido anti-horário, que é o de um refrigerador.\n\n**Calor absorvido pelo gás no ciclo da figura:**\n\n- $LM$ (isobárica): $Q=\\dfrac52\\,p\\cdot3V=\\dfrac{15}{2}pV$;\n- $MN$ (isocórica): $Q=\\dfrac32\\cdot3p\\cdot4V=18pV$.\n\n$$Q_{abs}=\\frac{15}{2}pV+18pV=\\frac{51}{2}pV$$\n\n**Calor cedido em $NL$:**\n\n$$Q=\\Delta U+W=-\\frac{45}{2}pV-\\frac{15}{2}pV=-30pV$$\n\nO gás cede mais calor do que absorve, e o trabalho no ciclo é negativo, $-\\dfrac92pV$, o que confirma a inconsistência."
  },
  {
   "id": "ita14-f11",
@@ -237,7 +247,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Dentro e nas proximidades do ímã, o campo ao longo do eixo aponta para cima. O fluxo no anel cresce até a metade do ímã e depois diminui.\n\n**Descida.**\n\n1. Até o meio do ímã, o fluxo para cima aumenta. A corrente induzida se opõe a isso e é horária, isto é, negativa.\n2. Depois do meio, o fluxo diminui, e a corrente é anti-horária, positiva.\n\n**Subida.** O anel repete a sequência: o fluxo aumenta até o meio (corrente negativa) e depois diminui (corrente positiva).\n\nA sequência de sinais é negativa, positiva, negativa e positiva, com corrente nula no ponto mais baixo, onde o anel para. É o gráfico C. **Alternativa C.**"
  },
  {
   "id": "ita14-f12",
@@ -262,7 +273,8 @@
    "quadripolo (D) da figura",
    "quadripolo (E) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Significado dos termos.** Com $i_2=0$, $z_{11}$ é a resistência vista pelo primeiro par de terminais. Com $i_1=0$, $z_{22}$ é a vista pelo segundo par.\n\n**Quadripolo D:**\n\n$$z_{11}=\\frac{8\\cdot(4+4)}{8+8}=4\\ \\Omega\\qquad z_{22}=\\frac{4\\cdot(4+8)}{4+12}=3\\ \\Omega$$\n\nPara $z_{12}$, com $i_1=0$, a fração de $i_2$ que passa por $8\\ \\Omega$ é $\\dfrac{4}{16}$:\n\n$$z_{12}=8\\cdot\\frac{4}{16}=2\\ \\Omega$$\n\n**Demais opções.** Os valores de $z_{11}$ são $3\\ \\Omega$ (A), $7\\ \\Omega$ (B), $6\\ \\Omega$ (C) e $3\\ \\Omega$ (E), diferentes de $4\\ \\Omega$. **Alternativa D.**"
  },
  {
   "id": "ita14-f13",
@@ -284,7 +296,8 @@
    "$\\sqrt{GM^2\\,\\mathrm{sen}^2\\alpha/[d(M+m)c^2]}$",
    "$\\sqrt{GM^2\\cos^2\\alpha/[d(M+m)c^2]}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Velocidade da estrela $m$.** Ela descreve um círculo de raio $r=\\dfrac{Md}{M+m}$:\n\n$$\\frac{GMm}{d^2}=\\frac{mv^2}{r}\\ \\Rightarrow\\ v^2=\\frac{GM^2}{d(M+m)}$$\n\n**Componente na direção da Terra.** Na posição mostrada, a velocidade é perpendicular ao raio e, portanto, paralela à reta que liga o centro de massa a $T$. O ângulo com a linha de visada é $\\alpha$:\n\n$$v_r=v\\cos\\alpha$$\n\n**Efeito Doppler**, com $v\\ll c$:\n\n$$\\left|\\frac{f-f_0}{f_0}\\right|=\\frac{v_r}{c}=\\sqrt{\\frac{GM^2\\cos^2\\alpha}{d(M+m)c^2}}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita14-f14",
@@ -305,7 +318,8 @@
    "$1/2$ e $1/3$",
    "$1/4$ e $1/9$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Em $P$, equidistante dos orifícios, as ondas chegam em fase, e as amplitudes se somam. A intensidade é proporcional ao quadrado da amplitude total.\n\n- Três orifícios abertos: $I\\propto(3A)^2=9A^2$.\n- Um tampado: $I_1\\propto(2A)^2=4A^2$.\n- Dois tampados: $I_2\\propto A^2$.\n\nA intensidade fica reduzida a\n\n$$\\frac{I_1}{I}=\\frac49\\qquad\\frac{I_2}{I}=\\frac19$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita14-f15",
@@ -327,7 +341,8 @@
    "Todo sistema tende naturalmente para o estado de equilíbrio.",
    "É impossível converter calor totalmente em trabalho."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A degradação da energia significa que, embora a energia total se conserve, ela passa a formas menos aproveitáveis. O trabalho pode ser convertido integralmente em calor, mas uma máquina em ciclo não consegue fazer a conversão inversa por completo. Essa é a formulação de Kelvin da segunda lei.\n\n**Demais opções.** A é a primeira lei. B é falsa, pois o calor flui espontaneamente do corpo quente para o frio. C e D não tratam da perda de capacidade de realizar trabalho. **Alternativa E.**"
  },
  {
   "id": "ita14-f16",
@@ -349,7 +364,8 @@
    "$\\omega=\\sqrt{4gh/(3a^2)}$",
    "$\\omega=\\sqrt{4gh/(9a^2)}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "No referencial que gira com o cilindro, os pontos da superfície têm a mesma energia potencial. Comparando o centro com a borda, a uma altura $z$ acima dele:\n\n$$gz-\\frac{\\omega^2a^2}{2}=0\\ \\Rightarrow\\ z=\\frac{\\omega^2a^2}{2g}$$\n\nIgualamos ao valor dado para o limite:\n\n$$\\frac{\\omega^2a^2}{2g}=\\frac h3+\\frac{\\omega^2a^2}{4g}\\ \\Rightarrow\\ \\frac{\\omega^2a^2}{4g}=\\frac h3$$\n\n$$\\omega=\\sqrt{\\frac{4gh}{3a^2}}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita14-f17",
@@ -371,7 +387,8 @@
    "II e III.",
    "III."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**I, falsa.** Durante a colisão, a articulação exerce um impulso externo sobre o disco, e a quantidade de movimento não se conserva em geral. O que se conserva é o momento angular em relação a $P$.\n\n**II, falsa.** O projétil fica incrustado, a colisão é inelástica e parte da energia cinética se dissipa.\n\n**III, verdadeira.** Depois da colisão não há atrito, e a força na articulação não realiza trabalho. A energia mecânica é a mesma em qualquer posição, inclusive em $\\theta/2$. **Alternativa E.**"
  },
  {
   "id": "ita14-f18",
@@ -392,7 +409,8 @@
    "$B_3>B_2>B_4>B_1$.",
    "$B_4>B_3>B_2>B_1$."
   ],
-  "g": 2
+  "g": 2,
+  "res": "No centro, cada espira contribui com $b=\\dfrac{\\mu_0I}{2r}$. A espira menor produz o maior campo: $b_1>b_2>b_3$, da menor para a maior.\n\n**Somando com os sentidos da figura:**\n\n- (1): $B_1=|b_2+b_3-b_1|$;\n- (2): $B_2=b_1+b_2+b_3$, o maior de todos;\n- (3): $B_3=b_1+b_2-b_3$;\n- (4): $B_4=b_1-b_2+b_3$.\n\nComo $b_2>b_3$, temos $B_3>B_4$.\n\n**Comparação com $B_1$.** Na figura, os raios são aproximadamente $1:2{,}5:3{,}4$. Com $b_1=1$, $b_2\\approx0{,}40$ e $b_3\\approx0{,}30$:\n\n$$B_2\\approx1{,}7\\qquad B_3\\approx1{,}1\\qquad B_4\\approx0{,}9\\qquad B_1\\approx0{,}3$$\n\nPortanto, $B_2>B_3>B_4>B_1$. **Alternativa C.**"
  },
  {
   "id": "ita14-f19",
@@ -414,7 +432,8 @@
    "$3{,}2$.",
    "$1{,}6$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Energia de cada fóton.** O potencial de corte é $2{,}5\\ \\mathrm{V}$:\n\n$$hf=\\phi+eV_c=4{,}1+2{,}5=6{,}6\\ \\mathrm{eV}$$\n\n**Fótons por segundo.** Na saturação, cada fóton gera um elétron, e $\\dfrac{N}{\\Delta t}=\\dfrac ie$. A potência é\n\n$$P=\\frac ie\\cdot6{,}6e=10\\ \\mu\\mathrm{A}\\cdot6{,}6\\ \\mathrm{V}=66\\ \\mu\\mathrm{W}$$\n\n**Intensidade:**\n\n$$I=\\frac{66}{5{,}0}\\approx13\\ \\mu\\mathrm{W/cm^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita14-f20",
@@ -436,7 +455,8 @@
    "$2gd/c$",
    "$gd\\sqrt{gd}/c^2$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Ganho na descida.** A redução da energia potencial, com massa efetiva $\\dfrac{\\mathcal E}{c^2}$, aumenta a energia do fóton:\n\n$$\\Delta\\mathcal E=\\frac{\\mathcal E}{c^2}gd\\ \\Rightarrow\\ \\frac{\\Delta f}{f}=\\frac{gd}{c^2}$$\n\n**Compensação pelo efeito Doppler.** Com a fonte se afastando a $v\\ll c$, a frequência diminui na fração $\\dfrac vc$:\n\n$$\\frac vc=\\frac{gd}{c^2}\\ \\Rightarrow\\ v=\\frac{gd}{c}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita14-d21",
