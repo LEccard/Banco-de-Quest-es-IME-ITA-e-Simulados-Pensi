@@ -17,7 +17,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Retrógrado:** o móvel se desloca no sentido negativo da trajetória, com $v<0$.\n\n**Acelerado:** o módulo da velocidade aumenta, e a aceleração tem o mesmo sinal da velocidade, $a<0$.\n\n**Gráficos:**\n\n- (A): o espaço diminui e depois aumenta. O movimento é retardado e depois progressivo.\n- (B): o espaço varia linearmente, em movimento uniforme.\n- (C): a velocidade é positiva, em movimento progressivo.\n- (D): a aceleração é constante e negativa, compatível com o movimento descrito.\n\n**Alternativa D.**"
  },
  {
   "id": "afa12-f42",
@@ -40,7 +41,8 @@
    "$\\dfrac{t_2-t_1}{2t_1}$",
    "$\\dfrac{t_2+t_1}{2t_2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "As distâncias são as áreas sob o gráfico:\n\n$$AB=v_0t_1\\qquad BC=\\frac{v_0(t_2-t_1)}{2}$$\n\n$$\\frac{BC}{AB}=\\frac{t_2-t_1}{2t_1}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa12-f43",
@@ -61,7 +63,8 @@
    "$|\\vec A|\\cdot|\\vec B|$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o enunciado diz que as duas velocidades são medidas em relação ao solo. Nesse caso, $\\vec B$ já seria o movimento resultante do avião, perpendicular ao vento, o que contradiz a figura.\n\n**Resultado pretendido.** Se $\\vec B$ for a velocidade do avião em relação ao ar, a velocidade em relação ao solo é $\\vec A+\\vec B$, perpendicular a $\\vec A$:\n\n$$\\vec A\\cdot(\\vec A+\\vec B)=0\\ \\Rightarrow\\ A^2+AB\\cos\\theta=0\\ \\Rightarrow\\ \\cos\\theta=-\\frac{|\\vec A|}{|\\vec B|}$$\n\nSeria a opção B."
  },
  {
   "id": "afa12-f44",
@@ -82,7 +85,8 @@
    "$\\dfrac H3$",
    "$\\dfrac H9$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Antes da colisão:** $v^2=2gH$.\n\n**Colisão elástica** de A, de massa $m$, com B, de massa $2m$, em repouso:\n\n$$v_A'=\\frac{m-2m}{m+2m}v=-\\frac v3$$\n\n**Subida de A:**\n\n$$h=\\frac{(v/3)^2}{2g}=\\frac H9$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa12-f45",
@@ -102,7 +106,8 @@
    "$3{,}60$",
    "$7{,}20$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Terceira lei de Kepler:**\n\n$$\\left(\\frac{T_E}{T_I}\\right)^2=\\left(\\frac{6{,}72}{4{,}20}\\right)^3=1{,}6^3\\approx4{,}1$$\n\n$$T_E\\approx2{,}02\\cdot1{,}8\\approx3{,}6\\ \\mathrm{dias}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa12-f46",
@@ -122,7 +127,8 @@
    "40",
    "44"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Combustível em uma hora:**\n\n$$m=8000\\cdot0{,}675=5400\\ \\mathrm{g}$$\n\n**Potência fornecida pela combustão:**\n\n$$P_T=\\frac{5400\\cdot10^4\\cdot4}{3600}=6\\cdot10^4\\ \\mathrm{W}=60\\ \\mathrm{kW}$$\n\n**Rendimento:**\n\n$$\\eta=\\frac{24}{60}=40\\%$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa12-f47",
@@ -142,7 +148,8 @@
    "29",
    "32"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Com o volume constante, $p$ é proporcional a $nT$. Restam 90% da massa de ar:\n\n$$\\frac{p_2}{p_1}=\\frac{n_2T_2}{n_1T_1}=0{,}90\\cdot\\frac{320}{300}=0{,}96$$\n\n$$p_2=0{,}96\\cdot30\\approx29\\ \\mathrm{libras/pol^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa12-f48",
@@ -166,7 +173,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Peso do líquido:** $P_L=\\rho gV'$, aplicado à distância $x$ de A.\n\n**Momentos em relação a A:**\n\n$$R_BL=P\\frac L2+\\rho gV'x$$\n\n$$R_B=\\frac P2+\\frac{\\rho gVx}{L}\\cdot\\frac{V'}{V}$$\n\nO gráfico é uma reta crescente que parte de $\\dfrac P2$, como em (A). **Alternativa A.**"
  },
  {
   "id": "afa12-f49",
@@ -187,7 +195,8 @@
    "I, III e IV",
    "II e IV"
   ],
-  "g": 3
+  "g": 3,
+  "res": "- **I, incorreta:** a máquina térmica converte energia térmica em mecânica, e não o contrário.\n- **II, correta:** é o enunciado de Clausius.\n- **III, incorreta:** contraria o enunciado de Kelvin-Planck. Parte do calor é sempre rejeitada para a fonte fria.\n- **IV, correta:** é o teorema de Carnot.\n\n**Alternativa D.**"
  },
  {
   "id": "afa12-f50",
@@ -208,7 +217,8 @@
    "$\\sqrt2$",
    "$\\sqrt3$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Inclinação da superfície.** No vagão acelerado, a superfície do líquido fica perpendicular à gravidade aparente:\n\n$$\\mathrm{tg}\\,\\alpha=\\frac ag=\\frac{\\sqrt3}{3}\\ \\Rightarrow\\ \\alpha=30^\\circ$$\n\n**Sentido.** Com aceleração para a esquerda, o líquido sobe do lado direito, e a normal se inclina para a esquerda, em direção ao raio incidente:\n\n$$\\theta_2=60^\\circ-30^\\circ=30^\\circ$$\n\n**Lei de Snell.** Os índices são os mesmos, e a razão entre os senos de refração é igual à razão entre os senos de incidência:\n\n$$\\frac{\\mathrm{sen}\\,r_1}{\\mathrm{sen}\\,r_2}=\\frac{\\mathrm{sen}\\,60^\\circ}{\\mathrm{sen}\\,30^\\circ}=\\sqrt3$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa12-f51",
@@ -228,7 +238,8 @@
    "II",
    "I e III"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A distância entre franjas claras consecutivas é $\\dfrac{\\lambda D}{d}$. Entre uma clara e a escura vizinha, é a metade:\n\n$$x=\\frac{\\lambda D}{2d}\\ \\Rightarrow\\ \\lambda=\\frac{2xd}{D}$$\n\n- **I, correta.**\n- **II, incorreta:** o segundo máximo secundário está a duas franjas do central, isto é, $4x$.\n- **III, incorreta:** no primeiro mínimo, a diferença de caminhos é $\\dfrac\\lambda2=\\dfrac{xd}{D}$.\n\n**Alternativa A.**"
  },
  {
   "id": "afa12-f52",
@@ -252,7 +263,8 @@
    "II e III apenas.",
    "I, II e III"
   ],
-  "g": 0
+  "g": 0,
+  "res": "- **I, correta.** A primeira lente fornece uma imagem direita e ampliada, o que só ocorre com lente convergente.\n- **II, correta.** A segunda lente reduz a ampliação e, portanto, a convergência do conjunto. Ela é divergente, como pode ser uma lente plano-côncava no ar.\n- **III, incorreta.** A vergência do conjunto é menor que a da primeira lente, e a distância focal é maior. Para uma imagem direita, com $p=d$, o aumento $\\dfrac{f}{f-d}$ diminui quando $f$ aumenta.\n\n**Alternativa A.**"
  },
  {
   "id": "afa12-f53",
@@ -275,7 +287,8 @@
    "opção (C) da figura",
    "opção (D) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Da condição $0<V_A-V_C<V_B-V_C$, conclui-se que\n\n$$V_C<V_A<V_B$$\n\nO potencial diminui no sentido das linhas de força. Percorrendo a linha no sentido de $\\vec E$, os pontos aparecem na ordem B, A, C, como na opção (C). **Alternativa C.**"
  },
  {
   "id": "afa12-f54",
@@ -300,7 +313,8 @@
    "$5/4$",
    "$6/5$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Comprimento de onda.** A corda passa de 2 para 4 ventres, e $\\lambda$ se reduz à metade. Com a mesma frequência, a velocidade também cai à metade.\n\n**Tração.** Como $v=\\sqrt{\\dfrac T\\mu}$, a tração passa a $\\dfrac14$ da inicial:\n\n$$\\frac{T_2}{T_1}=\\frac{\\rho Vg-\\delta Vg}{\\rho Vg}=1-\\frac\\delta\\rho=\\frac14$$\n\n$$\\frac\\rho\\delta=\\frac43$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa12-f55",
@@ -320,7 +334,8 @@
    "$\\ell\\sqrt2E$",
    "$\\ell E$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O campo tem a direção da diagonal BD. A diagonal AC é perpendicular a ela e, portanto, é uma linha equipotencial.\n\nOs pontos A e O estão sobre AC, e $V_A-V_O=0$. **Alternativa A.**"
  },
  {
   "id": "afa12-f56",
@@ -341,7 +356,8 @@
    "$\\dfrac{2S\\varepsilon_1\\varepsilon_2}{d(\\varepsilon_1+\\varepsilon_2)}\\cdot U$",
    "$\\dfrac{d(\\varepsilon_1+\\varepsilon_2)}{2S\\varepsilon_1\\varepsilon_2}\\cdot U$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O conjunto equivale a dois capacitores em série, cada um com distância $\\dfrac d2$ entre as placas:\n\n$$C_1=\\frac{2\\varepsilon_1S}{d}\\qquad C_2=\\frac{2\\varepsilon_2S}{d}$$\n\n$$C=\\frac{C_1C_2}{C_1+C_2}=\\frac{2S\\varepsilon_1\\varepsilon_2}{d(\\varepsilon_1+\\varepsilon_2)}$$\n\nA carga é $Q=CU=\\dfrac{2S\\varepsilon_1\\varepsilon_2}{d(\\varepsilon_1+\\varepsilon_2)}\\cdot U$. **Alternativa C.**"
  },
  {
   "id": "afa12-f57",
@@ -361,7 +377,8 @@
    "II, III e IV",
    "III"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Só há corrente em um passarinho se existir diferença de potencial entre as suas patas.\n\n- **II e IV:** as patas estão sobre o mesmo fio ideal, sem lâmpada entre elas. A ddp é nula, e certamente não há corrente.\n- **I:** as patas estão nos terminais de uma lâmpada percorrida por corrente. Há ddp.\n- **III:** as patas estão nos terminais da lâmpada central da ponte. Com cinco lâmpadas idênticas, a ponte estaria equilibrada, mas o passarinho I, em paralelo com uma das lâmpadas, desfaz esse equilíbrio. Não se pode garantir ddp nula.\n\n**Alternativa B.**"
  },
  {
   "id": "afa12-f58",
@@ -382,7 +399,8 @@
    "12",
    "15"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O tempo é mínimo quando a potência no resistor é máxima, isto é, quando a resistência interna da associação é igual a $2{,}5\\ \\Omega$.\n\n**Associação** com $n$ pilhas em série em cada um dos $m$ ramos em paralelo:\n\n$$\\frac{0{,}25\\,n}{m}=2{,}5\\qquad nm=40\\ \\Rightarrow\\ n=20,\\ m=2$$\n\n**Potência:**\n\n$$\\varepsilon=20\\cdot1{,}5=30\\ \\mathrm{V}\\qquad i=\\frac{30}{2{,}5+2{,}5}=6\\ \\mathrm{A}\\qquad P=2{,}5\\cdot6^2=90\\ \\mathrm{W}$$\n\n**Tempo:**\n\n$$\\Delta t=\\frac{1000\\cdot4{,}5\\cdot10}{90}=500\\ \\mathrm{s}\\approx8\\ \\mathrm{min}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa12-f59",
@@ -405,7 +423,8 @@
    "gráfico (C) da figura",
    "gráfico (D) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Forças.** A carga é negativa, e a força elétrica aponta para baixo, como o peso. A força magnética está na direção $z$ e depende do módulo da velocidade.\n\n**Trajetória retilínea.** A velocidade está na direção $y$, e a resultante em $z$ deve ser nula:\n\n$$qvB=qE+mg$$\n\nComo as outras forças são constantes, $v$ também é constante. Não há força na direção do movimento. É o gráfico (A). **Alternativa A.**"
  },
  {
   "id": "afa12-f60",
@@ -425,6 +444,7 @@
    "é inversamente proporcional a $T$.",
    "não depende de $T$."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Carga que atravessa o filamento** em uma aproximação:\n\n$$|q|=i_m\\Delta t=\\frac{1}{R}\\cdot\\frac{\\Delta\\Phi}{\\Delta t}\\cdot\\Delta t=\\frac{\\Delta\\Phi}{R}$$\n\nO número de elétrons, $n=\\dfrac{\\Delta\\Phi}{Re}$, depende apenas da variação de fluxo entre as posições extremas do ímã e da resistência. O tempo de aproximação se cancela, e $n$ não depende de $T$. **Alternativa D.**"
  }
 ]
