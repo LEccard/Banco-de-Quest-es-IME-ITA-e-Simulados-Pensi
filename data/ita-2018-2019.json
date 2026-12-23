@@ -20,7 +20,8 @@
    "apenas III é falsa.",
    "há mais de uma observação falsa."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**I, verdadeira.** A luz é uma onda eletromagnética transversal. A luz solar direta contém muitas frequências e não tem direção de polarização preferencial.\n\n**II, falsa.** A reflexão total só ocorre quando a luz vai de um meio mais refringente para um menos refringente. Do ar para a água, parte da luz sempre refrata.\n\n**III, verdadeira.** A areia tem calor específico menor que o da água, e aquece e esfria mais depressa. A diferença de temperatura gera a circulação de ar entre a terra e o mar. **Alternativa C.**"
  },
  {
   "id": "ita19-f02",
@@ -42,7 +43,8 @@
    "$\\dfrac{k(l-r)\\cos\\theta}{mg+kr}$.",
    "$\\dfrac{(l-r)k\\cos\\theta}{mg+k(l-r)\\cos\\theta}$."
   ],
-  "g": 0
+  "g": 0,
+  "res": "A tração $T$ é a mesma em toda a corda.\n\n**Partícula sobre a mesa:**\n\n$$T=m\\omega_1^2r\\ \\Rightarrow\\ \\omega_1^2=\\frac{T}{mr}$$\n\n**Partícula suspensa**, em uma circunferência de raio $x=(l-r)\\,\\mathrm{sen}\\,\\theta$:\n\n- vertical: $T\\cos\\theta=mg$;\n- horizontal: $T\\,\\mathrm{sen}\\,\\theta+kx=m\\omega_2^2x\\ \\Rightarrow\\ \\omega_2^2=\\dfrac{T}{m(l-r)}+\\dfrac km$.\n\n**Razão**, com $T=\\dfrac{mg}{\\cos\\theta}$:\n\n$$\\left(\\frac{\\omega_2}{\\omega_1}\\right)^2=\\frac{r}{l-r}+\\frac{kr\\cos\\theta}{mg}=\\frac{r[mg+k(l-r)\\cos\\theta]}{mg(l-r)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ita19-f03",
@@ -64,7 +66,8 @@
    "$2\\pi\\left(\\dfrac{R^3}{GM}\\right)^{1/2}$.",
    "$2\\pi\\left(\\dfrac{4R^3}{3GM}\\right)^{1/2}$."
   ],
-  "g": 1
+  "g": 1,
+  "res": "À distância $x$ do centro, só a massa interna atrai o objeto:\n\n$$F=\\frac{Gm}{x^2}\\cdot M\\frac{x^3}{R^3}=\\frac{GMm}{R^3}\\,x$$\n\nA força é proporcional à distância e dirigida ao centro, então o movimento é harmônico simples, com\n\n$$\\omega=\\sqrt{\\frac{GM}{R^3}}$$\n\nIr de um polo ao outro leva meio período:\n\n$$t=\\frac\\pi\\omega=\\pi\\left(\\frac{R^3}{GM}\\right)^{1/2}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ita19-f04",
@@ -85,7 +88,8 @@
    "10 cm",
    "5,0 cm"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Usamos $A=\\dfrac{f}{f-p}$.\n\n**Primeira posição.** A imagem reduzida em espelho côncavo é real e invertida:\n\n$$-\\frac12=\\frac{f}{f-p_1}\\ \\Rightarrow\\ p_1=3f$$\n\n**Segunda posição.** Com a imagem também real e o dobro do objeto:\n\n$$-2=\\frac{f}{f-p_2}\\ \\Rightarrow\\ p_2=\\frac{3f}{2}$$\n\n**Deslocamento:**\n\n$$3f-\\frac{3f}{2}=15\\ \\Rightarrow\\ f=10\\ \\mathrm{cm}$$\n\nA imagem ampliada também poderia ser virtual, com $p_2=\\dfrac f2$ e $f=6\\ \\mathrm{cm}$, valor que não aparece nas alternativas. **Alternativa D.**"
  },
  {
   "id": "ita19-f05",
@@ -107,7 +111,8 @@
    "$5{,}00\\ \\Omega$",
    "$19{,}2\\ \\Omega$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Na recarga, as células funcionam como receptores e se opõem à fonte.\n\n- Força eletromotriz total: $50\\cdot2{,}30=115\\ \\mathrm{V}$.\n- Resistência interna total: $50\\cdot0{,}100=5{,}00\\ \\Omega$.\n\n$$220-115=6{,}00\\,(5{,}00+R)\\ \\Rightarrow\\ R=17{,}5-5{,}00=12{,}5\\ \\Omega$$\n\n**Alternativa C.**"
  },
  {
   "id": "ita19-f06",
@@ -128,7 +133,8 @@
    "$\\dfrac{\\cos^2\\theta}{2}$",
    "$\\dfrac{\\mathrm{sen}^2\\theta}{2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Forças na barra:** o peso $P$ no CG, a tração horizontal $T$ na extremidade superior e a normal da quina, perpendicular à barra, pois não há atrito.\n\n**Equilíbrio ao longo da barra**, onde a normal não atua:\n\n$$T\\cos\\theta=P\\,\\mathrm{sen}\\,\\theta\\ \\Rightarrow\\ T=P\\,\\mathrm{tg}\\,\\theta$$\n\n**Momentos em relação à quina.** A extremidade superior dista $\\dfrac l2-d$ dela:\n\n$$P\\,d\\cos\\theta=T\\left(\\frac l2-d\\right)\\mathrm{sen}\\,\\theta$$\n\n$$d\\cos^2\\theta=\\left(\\frac l2-d\\right)\\mathrm{sen}^2\\theta\\ \\Rightarrow\\ \\frac dl=\\frac{\\mathrm{sen}^2\\theta}{2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ita19-f07",
@@ -149,7 +155,8 @@
    "III.",
    "II."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A bola gira e se move em relação ao ar, e por isso sofre uma força lateral (efeito Magnus).\n\n**Sentido da força.** Vista do leste, a bola gira no sentido anti-horário. Durante a queda, o ar sobe em relação a ela. No lado norte, a superfície da bola se move para cima, junto com o ar, e a velocidade relativa do escoamento arrastado é maior. A pressão ali é menor, e a força aponta para o norte.\n\n**I, falsa.** Existe essa força horizontal.\n\n**II, verdadeira.** A bola adquire quantidade de movimento para o norte, o que torna verdadeira a afirmação \"para o norte ou para o oeste\".\n\n**III, falsa.** Ela não ganha quantidade de movimento nem para o leste nem para o sul.\n\n**IV, verdadeira.** A força aumenta com $\\omega$, e o desvio em relação a C também. **Alternativa B.**"
  },
  {
   "id": "ita19-f08",
@@ -171,7 +178,8 @@
    "Há mais de uma afirmação falsa.",
    "Todas as afirmações são verdadeiras."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**I, verdadeira.** À mesma temperatura, a energia cinética média de translação é igual para as duas espécies, $\\dfrac32kT$. A molécula de oxigênio, diatômica, tem ainda energia cinética de rotação, e seu total é maior.\n\n**II, verdadeira.** Com a mesma energia de translação, a partícula de menor massa é mais rápida. O hélio ($4\\ \\mathrm{g/mol}$) é mais veloz que o oxigênio ($32\\ \\mathrm{g/mol}$).\n\n**III, falsa.** O vazamento por um orifício muito pequeno (efusão) é mais rápido para as partículas mais velozes. O gás que sai é mais rico em hélio que o que permanece no reservatório. **Alternativa C.**"
  },
  {
   "id": "ita19-f09",
@@ -193,7 +201,8 @@
    "10,0 V/m.",
    "16,0 V/m."
   ],
-  "g": 3
+  "g": 3,
+  "res": "O campo é uniforme, e cada componente é a queda de potencial por unidade de comprimento no eixo correspondente.\n\n**Eixo $x$**, de R a P, com $10\\ \\mathrm{m}$:\n\n$$E_x=\\frac{130-50}{10}=8{,}0\\ \\mathrm{V/m}$$\n\n**Eixo $y$**, de S a Q, com $10\\ \\mathrm{m}$:\n\n$$E_y=\\frac{120-60}{10}=6{,}0\\ \\mathrm{V/m}$$\n\n**Módulo:**\n\n$$E=\\sqrt{8{,}0^2+6{,}0^2}=10{,}0\\ \\mathrm{V/m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ita19-f10",
@@ -215,7 +224,8 @@
    "$\\pi\\dfrac{mv}{qB}$.",
    "$2\\pi\\dfrac{mv}{qB}$."
   ],
-  "g": 4
+  "g": 4,
+  "res": "A partícula descreve uma hélice. A componente da velocidade paralela a $\\vec B$ é constante, e a perpendicular gira com período\n\n$$T=\\frac{2\\pi m}{qB}$$\n\nA velocidade retoma a direção e o sentido iniciais após um período completo. O módulo da velocidade é sempre $v$, então a distância percorrida sobre a trajetória é\n\n$$d=vT=2\\pi\\frac{mv}{qB}$$\n\nO resultado não depende de $\\theta$. **Alternativa E.**"
  },
  {
   "id": "ita19-f11",
@@ -237,7 +247,8 @@
    "apenas II e IV.",
    "apenas I, II e IV."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**I, verdadeira.** Aumentar $V_2$ atrai mais elétrons para $E_2$, até que todos os emitidos sejam coletados. A corrente satura em $I_{max}$.\n\n**II, falsa.** Só os fótons com energia maior que a função trabalho do metal ejetam elétrons. O filamento emite também radiação de baixa frequência, que não causa ejeção.\n\n**III, falsa.** O obstáculo impede que $E_2$ receba radiação, e ele não emite elétrons. Com $V_2$ muito negativo, a corrente se anula, mas não se inverte.\n\n**IV, verdadeira.** Com $V_2=0$, alguns elétrons têm energia cinética suficiente para chegar a $E_2$. A quantidade deles depende da temperatura do filamento, controlada por $V_1$. **Alternativa C.**"
  },
  {
   "id": "ita19-f12",
@@ -259,7 +270,8 @@
    "$\\dfrac{\\mu_0nK\\omega t\\theta_{max}\\pi b^2}{R}|\\cos(\\omega t)|$.",
    "0."
   ],
-  "g": 1
+  "g": 1,
+  "res": "O campo do solenoide longo existe apenas no seu interior e vale $B=\\mu_0nKt$.\n\n**Fluxo na espira.** Todas as linhas de campo do solenoide atravessam a espira, que o envolve, qualquer que seja a inclinação. O fluxo depende só da área da seção do solenoide:\n\n$$\\Phi=\\mu_0nKt\\,\\pi b^2$$\n\n**Corrente induzida:**\n\n$$i=\\frac1R\\,\\frac{\\Delta\\Phi}{\\Delta t}=\\frac{\\mu_0nK\\pi b^2}{R}$$\n\nA oscilação da espira não influi. **Alternativa B.**"
  },
  {
   "id": "ita19-d01",
