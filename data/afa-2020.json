@@ -18,7 +18,8 @@
    "$2\\cdot v_0 + t$",
    "$v_0 + 5t$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Comprimentos dos planos.** O ângulo em C é reto, e\n\n$$\\frac{AC}{BC}=\\mathrm{tg}\\,60^\\circ=\\sqrt3$$\n\n**Partícula 2**, com desaceleração $g\\,\\mathrm{sen}\\,60^\\circ$:\n\n$$BC=v_0t-\\frac{\\sqrt3}{4}gt^2$$\n\n**Partícula 1**, com desaceleração $g\\,\\mathrm{sen}\\,30^\\circ$, no mesmo tempo $t$:\n\n$$AC=v_1t-\\frac14gt^2$$\n\n**Igualando** $AC=\\sqrt3\\,BC$:\n\n$$v_1-\\frac{gt}{4}=\\sqrt3v_0-\\frac{3gt}{4}\\ \\Rightarrow\\ v_1=\\sqrt3v_0-\\frac{gt}{2}$$\n\nCom $g=10\\ \\mathrm{m/s^2}$, $v_1=\\sqrt3\\cdot v_0-5t$. **Alternativa A.**"
  },
  {
   "id": "afa20-f50",
@@ -39,7 +40,8 @@
    "$\\dfrac{2g}{3a}$",
    "$\\dfrac{3a}{2g}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Seja $m$ a massa de A, B e D. O bloco C tem massa $3m$ e desliza para a esquerda, enquanto B vai para a direita.\n\n**Atritos:**\n\n- entre C e B: $\\mu\\cdot3mg$;\n- entre B e a mesa: $\\mu\\cdot4mg$.\n\n**Conjunto A e B**, com aceleração $a$. O atrito de C e o da mesa se opõem ao movimento de B:\n\n$$mg-7\\mu mg=2ma$$\n\n**Conjunto D e C**, com aceleração $2a$:\n\n$$mg-3\\mu mg=4m\\cdot2a=8ma$$\n\n**Subtraindo:**\n\n$$4\\mu g=6a\\ \\Rightarrow\\ \\mu=\\frac{3a}{2g}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa20-f51",
@@ -61,7 +63,8 @@
    "$12$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** os dados são incompatíveis entre si.\n\n**Constante do elástico.** A partícula parte do repouso em A e para em C, com deformação $10\\sqrt2\\ \\mathrm{m}$:\n\n$$mgH=\\frac{kx^2}{2}\\ \\Rightarrow\\ \\frac km=\\frac{2\\cdot10\\cdot15}{200}=1{,}5\\ \\mathrm{s^{-2}}$$\n\n**Velocidade máxima.** Ela ocorre onde a força elástica equilibra a componente do peso:\n\n$$x_B=\\frac{g\\,\\mathrm{sen}\\,60^\\circ}{k/m}\\approx5{,}8\\ \\mathrm{m}$$\n\nO toboágua mede $\\dfrac{15}{\\mathrm{sen}\\,60^\\circ}\\approx17{,}3\\ \\mathrm{m}$, e o comprimento natural do elástico é $17{,}3-14{,}1\\approx3{,}2\\ \\mathrm{m}$. O ponto de velocidade máxima fica, então, a $3{,}2+5{,}8\\approx9{,}0\\ \\mathrm{m}$ de A, e não na metade do percurso ($8{,}7\\ \\mathrm{m}$), como afirma o enunciado.\n\nPor energia, a velocidade máxima é próxima de $10\\ \\mathrm{m/s}$ nos dois pontos."
  },
  {
   "id": "afa20-f52",
@@ -83,7 +86,8 @@
    "$5{,}0$",
    "$6{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $m$ a massa da partícula 2. As partículas 1 e 3 têm massa $2m$.\n\n**Primeira colisão** (elástica, alvo em repouso):\n\n$$v_2=\\frac{2\\cdot2m}{3m}\\cdot6{,}0=8{,}0\\ \\mathrm{m/s}$$\n\n**Ponto M.** Na iminência de perder o contato, $v_M^2=gR=10\\ \\mathrm{m^2/s^2}$. Pela figura, a altura de M é $2R=2{,}0\\ \\mathrm{m}$.\n\n**Energia por unidade de massa:**\n\n- em A: $\\dfrac{64}{2}=32$;\n- em M: $\\dfrac{10}{2}+10\\cdot2{,}0=25$.\n\nA perda em ABM é $7$, e a perda em MCD também:\n\n$$\\frac{v_D^2}{2}=32-14=18\\ \\Rightarrow\\ v_D=6{,}0\\ \\mathrm{m/s}$$\n\n**Segunda colisão:**\n\n$$v_3=\\frac{2m}{3m}\\cdot6{,}0=4{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa20-f53",
@@ -104,7 +108,8 @@
    "$44$",
    "$74$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Acelerações**, a partir do repouso, com $d=0{,}60\\ \\mathrm{m}$ e $a=\\dfrac{2d}{t^2}$:\n\n$$a_1=\\frac{1{,}2}{1{,}0^2}=1{,}2\\ \\mathrm{m/s^2}\\qquad a_2=\\frac{1{,}2}{0{,}5^2}=4{,}8\\ \\mathrm{m/s^2}$$\n\n**Forças.** A água dentro do tubo tem o mesmo peso da água que desloca, e o empuxo útil vem da bolha. Desprezamos o volume do vidro e a inércia da água interna.\n\n- Descida: $mg-\\rho V_0g=ma_1$, logo $\\rho V_0=50\\left(1-\\dfrac{1{,}2}{10}\\right)=44\\ \\mathrm{g}$.\n- Subida: $\\rho Vg-mg=ma_2$, logo $\\rho V=50\\left(1+\\dfrac{4{,}8}{10}\\right)=74\\ \\mathrm{g}$.\n\nCom $\\rho=1\\ \\mathrm{g/cm^3}$:\n\n$$\\Delta V=74-44=30\\ \\mathrm{cm^3}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa20-f54",
@@ -127,7 +132,8 @@
    "opção (c) da figura: $G = F\\cos\\theta$",
    "opção (d) da figura: $G = F\\,\\mathrm{tg}\\,\\theta$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Torque de $\\vec F$.** O braço é a projeção horizontal de $d$:\n\n$$M=Fd\\cos\\theta$$\n\n**Menor força.** Para o mesmo torque, o módulo é mínimo quando o braço é máximo, isto é, quando $\\vec G$ é perpendicular à alavanca, com braço $d$:\n\n$$Gd=Fd\\cos\\theta\\ \\Rightarrow\\ G=F\\cos\\theta$$\n\nO sentido é o que produz a mesma rotação (horária), como na opção (c). **Alternativa C.**"
  },
  {
   "id": "afa20-f55",
@@ -148,7 +154,8 @@
    "$x_2$ e $x_4$",
    "$x_3$ e $x_5$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A força é o oposto da inclinação da curva: $F=-\\dfrac{\\Delta E_p}{\\Delta x}$.\n\n- **$x_2$ e $x_4$** são mínimos de energia potencial. Um pequeno deslocamento gera força de volta ao equilíbrio (estável), e a partícula oscila. Para pequenas amplitudes, a curva é aproximadamente uma parábola, e o movimento é harmônico simples.\n- **$x_3$** é um máximo: equilíbrio instável.\n- **$x_1$ e $x_5$** estão em regiões planas: equilíbrio indiferente, sem força restauradora.\n\n**Alternativa C.**"
  },
  {
   "id": "afa20-f56",
@@ -173,7 +180,8 @@
    "A e D"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** só uma das máquinas seria possível, e as alternativas trazem pares.\n\n**Máquina M.** Entre $T$ e $\\dfrac T2$, $\\eta=0{,}5$. Portanto, $\\tau=\\dfrac Q2$ e $Q_2=\\dfrac Q2$.\n\nCada máquina deve respeitar a conservação da energia, com $\\tau=\\dfrac Q2$, e ter rendimento de até $0{,}5$:\n\n- **A:** $\\dfrac{5Q}{6}-\\dfrac23\\cdot\\dfrac Q2=\\dfrac Q2$, com $\\eta=0{,}6$. Viola a segunda lei.\n- **B:** $2Q-\\dfrac32\\cdot\\dfrac Q2=\\dfrac{5Q}{4}\\ne\\tau$. Viola a primeira lei.\n- **C:** $\\dfrac{3Q}{2}-2\\cdot\\dfrac Q2=\\dfrac Q2$, com $\\eta=\\dfrac13$. É possível.\n- **D:** $\\dfrac{5Q}{8}-\\dfrac14\\cdot\\dfrac Q2=\\dfrac Q2$, com $\\eta=0{,}8$. Viola a segunda lei."
  },
  {
   "id": "afa20-f57",
@@ -198,7 +206,8 @@
    "$\\dfrac{3}{2}$",
    "$\\dfrac{1}{2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "A amplitude da imagem é a do objeto multiplicada pelo aumento, $\\dfrac{f}{f-p}$, com $p=3A$.\n\n**Espelho**, com $f=\\dfrac{8A}{2}=4A$:\n\n$$\\frac{A_1}{A}=\\left|\\frac{4A}{4A-3A}\\right|=4$$\n\n**Lente**, com $f=A$:\n\n$$\\frac{A_2}{A}=\\left|\\frac{A}{A-3A}\\right|=\\frac12$$\n\n**Razão:**\n\n$$\\frac{A_2}{A_1}=\\frac{1/2}{4}=\\frac18$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa20-f58",
@@ -219,7 +228,8 @@
    "$\\dfrac{5}{4}$",
    "$\\dfrac{7}{4}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Comprimento de onda.** Cinco nós, dois deles nas fontes, delimitam 4 trechos de $\\dfrac\\lambda2$ em $2\\ \\mathrm{m}$:\n\n$$4\\cdot\\frac\\lambda2=2\\ \\Rightarrow\\ \\lambda=1\\ \\mathrm{m}$$\n\n**Ponto P.** A linha central é nodal, e as fontes vibram em oposição de fase. Na linha nodal seguinte, a diferença de caminhos é $\\lambda$:\n\n$$d_1-d_2=1$$\n\n**Triângulo retângulo em P:**\n\n$$d_1^2+d_2^2=2^2=4$$\n\n**Produto:**\n\n$$(d_1-d_2)^2=d_1^2+d_2^2-2d_1d_2\\ \\Rightarrow\\ 1=4-2d_1d_2\\ \\Rightarrow\\ d_1d_2=\\frac32$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa20-f59",
@@ -240,7 +250,8 @@
    "$\\dfrac{10R}{20n_1 - (n_2 + 3)}$",
    "$\\dfrac{12R}{20n_2 - 5(n_1 + 3)}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Vergência da objetiva.** Na lente convexo-côncava, a face convexa tem raio $2R$ e a côncava, $R$, para se ajustar à biconvexa. Ela é divergente:\n\n$$V_1=(n_1-1)\\left(\\frac{1}{2R}-\\frac1R\\right)=-\\frac{n_1-1}{2R}$$\n\n$$V_2=(n_2-1)\\frac2R$$\n\n$$\\frac{1}{f_{ob}}=\\frac{4(n_2-1)-(n_1-1)}{2R}=\\frac{4n_2-n_1-3}{2R}$$\n\n**Telescópio.** Com imagem final imprópria, o aumento é $\\dfrac{f_{ob}}{f_{oc}}=5$, e a distância entre as lentes é\n\n$$L=f_{ob}+f_{oc}=\\frac65f_{ob}$$\n\n$$L=\\frac65\\cdot\\frac{2R}{4n_2-n_1-3}=\\frac{12R}{20n_2-5(n_1+3)}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa20-f60",
@@ -261,7 +272,8 @@
    "à medida que a partícula se desloca em direção ao centro C do anel, a energia potencial elétrica das cargas $Q$ e $q$ aumenta.",
    "à medida que a partícula se desloca em direção ao centro C do anel, a energia potencial elétrica das cargas $Q$ e $q$ é igual à energia potencial do início do movimento."
   ],
-  "g": 1
+  "g": 1,
+  "res": "A partícula parte do repouso e se move em direção a C, então é atraída pelo anel: $q$ é negativa.\n\n**No centro**, o campo do anel é nulo por simetria, e a força também.\n\n**Fora do centro, sobre o eixo**, a força aponta sempre para C. Qualquer deslocamento ao longo do eixo é corrigido, e o equilíbrio é estável nesse movimento.\n\n**Demais opções.** Na aproximação de C, a energia cinética aumenta e a energia potencial diminui, o que descarta C e D. **Alternativa B.**"
  },
  {
   "id": "afa20-f61",
@@ -285,7 +297,8 @@
    "terão seu brilho aumentado, mas não apagarão.",
    "continuarão a brilhar com a mesma intensidade, mas não apagarão."
   ],
-  "g": 1
+  "g": 0,
+  "res": "**Chave aberta.** As duas lâmpadas $L_F$ estão em série:\n\n$$i_F=\\frac{12}{6+6}=1\\ \\mathrm{A}$$\n\nEssa corrente é menor que $2\\ \\mathrm{A}$ e não derrete o fusível.\n\n**Chave fechada.** O ramo das lâmpadas $L_M$ também recebe $12\\ \\mathrm{V}$:\n\n$$i_M=\\frac{12}{3+3}=2\\ \\mathrm{A}$$\n\nA corrente no fusível passa a $1+2=3\\ \\mathrm{A}$.\n\n**Fusível.** Pelo gráfico, com $3\\ \\mathrm{A}$, ele derrete em $1{,}0\\ \\mathrm{s}$. A bateria é desligada do circuito, e todas as lâmpadas se apagam. **Alternativa A.**"
  },
  {
   "id": "afa20-f62",
@@ -306,7 +319,8 @@
    "igual a 1, somente se $\\dfrac{R}{C} = 1$",
    "igual a 1, independentemente da razão $\\dfrac{R}{C}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Energia fornecida pela bateria.** Ela faz passar a carga $Q=C\\varepsilon$ sob tensão constante $\\varepsilon$:\n\n$$E_B=Q\\varepsilon=C\\varepsilon^2$$\n\n**Energia no capacitor:**\n\n$$E_C=\\frac{C\\varepsilon^2}{2}$$\n\n**Energia dissipada no resistor:**\n\n$$E_R=E_B-E_C=\\frac{C\\varepsilon^2}{2}$$\n\nA razão é $1$ para quaisquer valores de $R$ e $C$. A resistência só altera o tempo de carga. **Alternativa D.**"
  },
  {
   "id": "afa20-f63",
@@ -327,7 +341,8 @@
    "$100$",
    "$150$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Altura máxima por energia.** A força magnética não realiza trabalho:\n\n$$\\frac{mv^2}{2}=|q|EH$$\n\n**Velocidade no ponto mais alto.** Na direção $x$, a força magnética é $|q|Bv_z$. O impulso acumulado até a altura $H$ é $|q|BH$:\n\n$$mv=|q|BH$$\n\n**Combinando:**\n\n$$\\frac{(|q|BH)^2}{2m}=|q|EH\\ \\Rightarrow\\ H=\\frac{2mE}{|q|B^2}=\\frac{2\\cdot10^{-3}\\cdot2}{4\\cdot10^{-3}\\cdot1^2}=1\\ \\mathrm{m}=100\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa20-f64",
@@ -351,6 +366,7 @@
    "é nula quando o centro C do ímã está na posição $x = \\pm1\\ \\mathrm{m}$.",
    "é mínima nos instantes $t = \\dfrac{m}{4}T$, onde $T$ é o período do movimento e $m$ é um número par."
   ],
-  "g": 2
+  "g": 2,
+  "res": "A lâmpada só acende quando o fluxo na espira varia, o que exige que o ímã esteja em movimento.\n\nNas posições $x=\\pm1\\ \\mathrm{m}$, extremos do MHS, a velocidade é nula. O fluxo não varia nesse instante, a corrente induzida é zero e a luminosidade é nula.\n\n**Demais opções.** Entre $x=-1$ e $x=+1\\ \\mathrm{m}$, o brilho parte de zero, aumenta e volta a zero (A falsa). Entre dois instantes separados por meio período a partir do centro, ele também não varia em um só sentido (B falsa). Nos instantes $\\dfrac m4T$, com $m$ par, o ímã passa pelo centro com velocidade máxima, e a corrente não é mínima (D falsa). **Alternativa C.**"
  }
 ]

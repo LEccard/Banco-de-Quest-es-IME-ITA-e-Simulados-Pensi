@@ -17,7 +17,8 @@
    "$\\dfrac{y - x}{3x}$",
    "$\\dfrac{3y}{y - x}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Encontros de A**, com velocidades $v_A$, $v_B$ e $v_C$:\n\n$$v_A-v_B=\\frac x2\\qquad v_A-v_C=\\frac{x+y}{3}$$\n\n**Subtraindo:**\n\n$$v_B-v_C=\\frac{x+y}{3}-\\frac x2=\\frac{2y-x}{6}$$\n\n**Encontro entre B e C**, separadas inicialmente por $y$:\n\n$$t=\\frac{y}{v_B-v_C}=\\frac{6y}{2y-x}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa19-f50",
@@ -38,7 +39,8 @@
    "9",
    "12"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Aceleração tangencial:** $a_t=\\dfrac{6-0}{2}=3\\ \\mathrm{m/s^2}$.\n\n**Em $t=1\\ \\mathrm{s}$:** $v=3\\ \\mathrm{m/s}$, e a aceleração centrípeta é\n\n$$a_c=\\frac{v^2}{R}=\\frac{9}{2{,}25}=4\\ \\mathrm{m/s^2}$$\n\n**Resultante:**\n\n$$F=m\\sqrt{a_t^2+a_c^2}=1\\cdot\\sqrt{9+16}=5\\ \\mathrm{N}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa19-f51",
@@ -58,7 +60,8 @@
    "3",
    "4"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Capacidades térmicas**, em $\\mathrm{cal/{}^\\circ C}$:\n\n- sistema A (água): $1$, $2$, $4$ e $8$, com soma $15$;\n- sistema B, com $C=\\rho Vc=2{,}5\\cdot0{,}2\\,V=0{,}5V$: $2$, $2{,}5$, $3{,}5$ e $8$, com soma $16$.\n\n**Permuta.** O número de esferas trocadas e a soma das capacidades devem ser iguais nos dois lados.\n\n- Quatro esferas: $15\\ne16$, impossível.\n- Três esferas: $2+4+8=14$ e $2{,}5+3{,}5+8=14$, possível.\n\nO número máximo é 3. **Alternativa C.**"
  },
  {
   "id": "afa19-f52",
@@ -82,7 +85,8 @@
    "$\\dfrac{x\\,\\mathrm{sen}\\,\\theta}{x + y\\cos\\theta}$",
    "$\\dfrac{y\\cos\\theta}{x\\,\\mathrm{sen}\\,\\theta}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Figura 1:** $mg=kx$.\n\n**Figura 2.** A velocidade é constante, e a mola puxa com força $ky$:\n\n- horizontal: $ky\\cos\\theta=\\mu N$;\n- vertical: $N=mg-ky\\,\\mathrm{sen}\\,\\theta=kx-ky\\,\\mathrm{sen}\\,\\theta$.\n\n$$\\mu=\\frac{y\\cos\\theta}{x-y\\,\\mathrm{sen}\\,\\theta}=\\frac{\\cos\\theta}{\\dfrac xy-\\mathrm{sen}\\,\\theta}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa19-f53",
@@ -104,7 +108,8 @@
    "$\\dfrac{H}{16}$",
    "$\\dfrac{H}{18}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Em B:** $v^2=2gH$.\n\n**Ponto mais alto da parábola.** Resta a componente horizontal:\n\n$$v_x=v\\cos45^\\circ\\ \\Rightarrow\\ v_x^2=gH$$\n\n**Colisão inelástica** com a partícula de massa $2m$:\n\n$$mv_x=3mV\\ \\Rightarrow\\ V=\\frac{v_x}{3}$$\n\n**Subida do conjunto:**\n\n$$h=\\frac{V^2}{2g}=\\frac{gH}{9\\cdot2g}=\\frac{H}{18}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa19-f54",
@@ -125,7 +130,8 @@
    "$\\dfrac{h}{2\\mu}$",
    "$\\dfrac{h}{\\mu}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Iminência de escorregar:** $F=\\mu mg$.\n\n**Iminência de tombar.** A normal atua na aresta da base, a uma distância $\\ell$ da linha do peso. Igualamos os momentos em relação a essa aresta:\n\n$$FH=mg\\ell\\ \\Rightarrow\\ \\mu mgH=mg\\ell\\ \\Rightarrow\\ H=\\frac\\ell\\mu$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa19-f55",
@@ -146,7 +152,8 @@
    "II e III"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** A divisão da intensidade entre os feixes depende da polarização da luz e dos índices, que o enunciado não informa.\n\n**Conservação da energia.** Para a potência incidente, a soma da parte refletida com a refratada é constante. Se uma aumenta, a outra diminui, o que elimina a afirmativa II.\n\n**Luz não polarizada**, com $n_2>n_1$ e índices usuais:\n\n- para ângulos menores que $60^\\circ$, a maior parte da luz é refratada (V correta, I e III incorretas);\n- a parte refletida cresce com o ângulo de incidência (IV correta).\n\nEsse raciocínio leva a IV e V, na alternativa C. Para luz polarizada no plano de incidência, porém, a reflexão diminui até o ângulo de Brewster, e a afirmativa IV deixa de valer."
  },
  {
   "id": "afa19-f56",
@@ -170,7 +177,8 @@
    "as imagens (c) da figura",
    "as imagens (d) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**No meio mais refringente ($n>n_1,n_2$):**\n\n- a lente 1 dá imagem invertida, real, e é convergente;\n- a lente 2 dá imagem direita e menor, virtual, e é divergente.\n\n**No meio menos refringente ($n'<n_1,n_2$)**, o comportamento das lentes se inverte:\n\n- a lente 1 passa a ser divergente: imagem direita e menor;\n- a lente 2 passa a ser convergente: imagem direita e maior ou imagem invertida de qualquer tamanho.\n\nO par (a) mostra uma imagem direita e menor e outra invertida e menor. Nos demais pares, a primeira imagem não é direita e reduzida. **Alternativa A.**"
  },
  {
   "id": "afa19-f57",
@@ -191,7 +199,8 @@
    "I e III, apenas.",
    "II e III, apenas."
   ],
-  "g": 2
+  "g": 2,
+  "res": "**I, verdadeira.** Na posição 2, o capacitor se descarrega pelo resistor, e a tensão decai como $U=U_0e^{-t/RC}$.\n\n**II, falsa.** Durante a carga, a corrente diminui exponencialmente, e não linearmente.\n\n**III, verdadeira.**\n\n$$E=\\frac{CU^2}{2}=\\frac{2{,}5\\cdot10^{-3}\\cdot12^2}{2}=0{,}18\\ \\mathrm{J}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa19-f58",
@@ -216,7 +225,8 @@
    "sistemas (c) da figura",
    "sistemas (d) da figura"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Constante elástica.** Com $\\omega=2\\ \\mathrm{rad/s}$ e $m=1\\ \\mathrm{kg}$:\n\n$$k=m\\omega^2=4\\ \\mathrm{N/m}$$\n\nTodos os sistemas atendem a isso: duas molas de $8\\ \\mathrm{N/m}$ em série e duas de $2\\ \\mathrm{N/m}$ em paralelo também equivalem a $4\\ \\mathrm{N/m}$.\n\n**Sentido horário.** A posição e a velocidade nos dois eixos devem ser compatíveis com esse sentido:\n\n- (a) $x=+A$ e $y=0$ subindo: anti-horário;\n- (b) $x=0$ indo para a esquerda e $y=+A$: anti-horário;\n- (c) $x=-A$ e $y=0$ subindo: **horário**;\n- (d) $x=0$ indo para a direita e $y=-A$: anti-horário.\n\n**Alternativa C.**"
  },
  {
   "id": "afa19-f59",
@@ -240,7 +250,8 @@
    "tubos (c) da figura",
    "tubos (d) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Corda.** O harmônico A tem 2 ventres e o B tem 3. Com a mesma velocidade de onda:\n\n$$\\frac{f_A}{f_B}=\\frac23$$\n\n**Tubos abertos.** As frequências são $\\dfrac{nv}{2L}$, em que $n$ é o número de nós no interior do tubo. A razão $\\dfrac23$ exige 2 nós em A' e 3 nós em B'. É o que mostra a opção (d). **Alternativa D.**"
  },
  {
   "id": "afa19-f60",
@@ -262,7 +273,8 @@
    "0,27",
    "0,36"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Repulsão elétrica.** Com B em repouso, a tração equilibra a força elétrica: $F_e=9\\ \\mathrm{N}$.\n\n**Movimento circular.** A resultante centrípeta é\n\n$$\\frac{mv^2}{\\ell}=15-9=6\\ \\mathrm{N}\\ \\Rightarrow\\ E_c=\\frac{6\\cdot0{,}03}{2}=0{,}09\\ \\mathrm{J}$$\n\n**Energia potencial elétrica:**\n\n$$E_p=\\frac{kq_1q_2}{\\ell}=F_e\\ell=9\\cdot0{,}03=0{,}27\\ \\mathrm{J}$$\n\n**Energia total:** $0{,}09+0{,}27=0{,}36\\ \\mathrm{J}$. **Alternativa D.**"
  },
  {
   "id": "afa19-f61",
@@ -282,7 +294,8 @@
    "$R_3 = R_2 < R_1$",
    "$R_3 > R_2 > R_1$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Com o mesmo material e o mesmo comprimento, $R=\\dfrac{\\rho L}{A}$, e a maior área tem a menor resistência.\n\n- Condutor 1: $A_1=\\pi r^2$.\n- Condutor 2: $A_2=\\pi(2r)^2-\\pi r^2=3\\pi r^2$.\n- Condutor 3: $A_3=\\pi(3r)^2-\\pi(2r)^2=5\\pi r^2$.\n\n$$A_3>A_2>A_1\\ \\Rightarrow\\ R_3<R_2<R_1$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa19-f62",
@@ -306,7 +319,8 @@
    "15",
    "20"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Sem corrente no amperímetro, o circuito é uma ponte de Wheatstone equilibrada. Os outros dois ramos são trechos do cabo, com resistência proporcional ao comprimento:\n\n- de B até o ponto de contato: $d$;\n- de A, passando por C e D, até o ponto de contato: $2L-d$.\n\nO reostato $R_1$ está ligado a A, e $R_2$, a B:\n\n$$R_1\\cdot d=R_2(2L-d)\\ \\Rightarrow\\ 4{,}5d=1{,}5(60-d)\\ \\Rightarrow\\ d=15\\ \\mathrm{km}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa19-f63",
@@ -327,7 +341,8 @@
    "sempre atraída pelo fio AB independentemente de a resistência elétrica do reostato aumentar ou diminuir.",
    "deslocada paralelamente ao fio AB independentemente de a resistência elétrica do reostato aumentar ou diminuir."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Resistência do reostato aumentando.** A corrente no fio diminui, e o fluxo na espira também. A corrente induzida se opõe a essa diminuição e tende a manter o fluxo.\n\n**Força.** Pela lei de Lenz, a espira é puxada para a região de campo mais intenso, isto é, para perto do fio. A corrente no lado mais próximo tem o mesmo sentido da corrente do fio, e os dois se atraem.\n\nSe a resistência diminuísse, o efeito seria o contrário, a repulsão. **Alternativa B.**"
  },
  {
   "id": "afa19-f64",
@@ -348,6 +363,7 @@
    "diminui um pouco, pois a energia dos fótons da luz vermelha é capaz de arrancar apenas alguns prótons da placa.",
    "não se altera, pois a energia dos fótons da luz vermelha é insuficiente para arrancar elétrons da placa."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Efeito fotoelétrico.** A função trabalho do zinco é cerca de $4{,}3\\ \\mathrm{eV}$. Um fóton de luz vermelha tem cerca de $1{,}8\\ \\mathrm{eV}$, insuficiente para arrancar um elétron, qualquer que seja a intensidade da luz.\n\nA carga do eletroscópio não muda, e a abertura das lâminas permanece a mesma. **Alternativa D.**"
  }
 ]
