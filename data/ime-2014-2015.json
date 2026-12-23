@@ -21,7 +21,8 @@
    "$8\\sqrt5$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado do cálculo não aparece entre as alternativas.\n\n**Ponto C.** A menor velocidade com contato ocorre quando a normal se anula:\n\n$$mg=\\frac{mv_C^2}{R}\\ \\Rightarrow\\ v_C^2=gR=20\\ \\mathrm{m^2/s^2}$$\n\n**De B a C**, subindo $2R$:\n\n$$v_B'^2=v_C^2+4gR=5gR=100\\ \\Rightarrow\\ v_B'=10\\ \\mathrm{m/s}$$\n\n**Choque inelástico em B**, com massas iguais:\n\n$$v_B=2v_B'=20\\ \\mathrm{m/s}$$\n\n**De A a B**, descendo $R$:\n\n$$v_A^2=v_B^2-2gR=400-40=360\\ \\Rightarrow\\ v_A=6\\sqrt{10}\\approx19\\ \\mathrm{m/s}$$"
  },
  {
   "id": "ime15-f17",
@@ -43,7 +44,8 @@
    "15,25"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Na figura, os rótulos dos eixos $x$ e $y$ estão trocados em relação ao enunciado. Segue a resolução pelo texto do enunciado.\n\nUm pulso que se propaga no sentido positivo com velocidade $v$ é obtido trocando $x$ por $x-vt$:\n\n$$y(x,t)=\\frac{1}{(x-0{,}5t)^2+4}$$\n\nPara $x=3\\ \\mathrm{m}$ e $t=2\\ \\mathrm{s}$:\n\n$$y=\\frac{1}{(3-1)^2+4}=\\frac18\\ \\mathrm{m}=12{,}5\\ \\mathrm{cm}$$\n\nEsse é o valor da alternativa D."
  },
  {
   "id": "ime15-f18",
@@ -64,7 +66,8 @@
    "12,5975",
    "13,5975"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Para haver equilíbrio, o centro de massa da chapa precisa estar na vertical do apoio, que fica a $4a+2a=6a$ da borda esquerda. A chapa é homogênea, então trabalhamos com áreas. Tomamos $a=1$ e medimos as posições horizontais a partir do apoio.\n\n| Parte | Área | Centro | Momento |\n|---|---|---|---|\n| Bloco esquerdo ($4\\times6$) | 24 | $-4$ | $-96$ |\n| Faixa superior ($6\\times1$) | 6 | $+1$ | $+6$ |\n| Braço sobre o apoio ($4\\times1$) | 4 | $0$ | $0$ |\n| Coluna direita ($2\\times x$) | $2x$ | $+5$ | $+10x$ |\n| Faixa inferior ($10\\times2{,}5975$) | 25,975 | $-1$ | $-25{,}975$ |\n\n$$10x-96+6-25{,}975=0\\ \\Rightarrow\\ x=11{,}5975$$\n\nLogo $\\dfrac xa=11{,}5975$. **Alternativa B.**"
  },
  {
   "id": "ime15-f19",
@@ -86,7 +89,8 @@
    "12,05",
    "22,35"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Os quatro vértices externos estão ligados por fios ideais, então têm o mesmo potencial, que adotamos como zero. Seja $V$ o potencial do nó central. Cada fonte tem o polo positivo voltado para o centro.\n\n**Lei dos nós no centro:**\n\n$$\\frac{15-V}{10}+\\frac{5-V}{15}+\\frac{10-V}{5}+\\frac{0-V}{5}=0$$\n\n$$\\frac{23}{6}=\\frac{17}{30}V\\ \\Rightarrow\\ V=\\frac{115}{17}\\approx6{,}76\\ \\mathrm{V}$$\n\n**Resistor de $10\\ \\Omega$:**\n\n$$i=\\frac{15-6{,}76}{10}\\approx0{,}824\\ \\mathrm{A}\\qquad P=10\\cdot0{,}824^2\\approx6{,}78\\ \\mathrm{W}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime15-f20",
@@ -108,7 +112,8 @@
    "$\\dfrac{2\\pi}{5}$",
    "$\\dfrac{4\\pi}{5}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O campo gravitacional é desprezível, e a força elétrica constante faz o papel do peso. A \"gravidade\" equivalente é\n\n$$g_{ef}=\\frac{qE}{m}=\\frac{50\\cdot10^{-6}\\cdot128\\cdot10^3}{4\\cdot10^{-3}}=1600\\ \\mathrm{m/s^2}$$\n\n**Período para pequenas oscilações:**\n\n$$T=2\\pi\\sqrt{\\frac{L}{g_{ef}}}=2\\pi\\sqrt{\\frac{1}{1600}}=\\frac{2\\pi}{40}=\\frac{\\pi}{20}\\ \\mathrm{s}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime15-f21",
@@ -124,13 +129,14 @@
   "fig": null,
   "st": "Uma partícula eletricamente carregada está presa a um carrinho que se move com velocidade de módulo constante por uma trajetória no plano $XY$ definida pela parábola\n\n$$y=x^2-9x+3$$\n\nSabe-se que, em $XY$, um campo magnético uniforme paralelo ao vetor $(3B,B)$ provoca força sobre a partícula. O ponto onde a partícula é submetida ao maior módulo de força magnética é",
   "alts": [
-   "$(-6,;93)$",
-   "$(-3,;39)$",
-   "$(1,;-5)$",
-   "$(2,;-2)$",
-   "$(3,;-15)$"
+   "$(-6,\\;93)$",
+   "$(-3,\\;39)$",
+   "$(1,\\;-5)$",
+   "$(2,\\;-2)$",
+   "$(3,\\;-15)$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A força magnética tem módulo $F=|q|vB'\\,\\mathrm{sen}\\,\\phi$. A velocidade e o campo têm módulos constantes, então $F$ é máxima quando $\\vec v\\perp\\vec B$.\n\nO campo tem a direção $(3,\\,1)$, com inclinação $\\dfrac13$. A direção perpendicular tem inclinação $-3$. A velocidade é tangente à trajetória:\n\n$$\\frac{dy}{dx}=2x-9=-3\\ \\Rightarrow\\ x=3$$\n\n$$y=9-27+3=-15$$\n\nO ponto é $(3,\\,-15)$. **Alternativa E.**"
  },
  {
   "id": "ime15-f22",
@@ -151,7 +157,8 @@
    "$2N$",
    "infinitos"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Em um ponto do eixo $x$ à direita de B, a diferença de percurso até as duas fontes é\n\n$$\\Delta=\\sqrt{x^2+d^2}-x$$\n\n- em $x=0$ (no próprio ponto B), $\\Delta=d=N\\lambda$;\n- quando $x\\to\\infty$, $\\Delta\\to0$.\n\nA diferença diminui continuamente de $N\\lambda$ até $0$, sem atingir esses extremos à direita de B. Os máximos ocorrem para\n\n$$\\Delta=\\lambda,\\ 2\\lambda,\\ \\ldots,\\ (N-1)\\lambda$$\n\nSão $N-1$ pontos. **Alternativa A.**"
  },
  {
   "id": "ime15-f23",
@@ -173,7 +180,8 @@
    "20",
    "80"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Tração no fio.** Momentos em relação à articulação de uma haste de comprimento $\\ell$:\n\n$$T\\,\\ell\\,\\mathrm{sen}\\,45^\\circ=200\\cdot\\frac\\ell2\\cos45^\\circ\\ \\Rightarrow\\ T=100\\ \\mathrm{N}$$\n\nO peso do fio foi desprezado diante da tração, com o fio praticamente horizontal.\n\n**Velocidade da onda:**\n\n$$\\mu=\\frac{2{,}5}{10}=0{,}25\\ \\mathrm{kg/m}\\qquad v=\\sqrt{\\frac{100}{0{,}25}}=20\\ \\mathrm{m/s}$$\n\n**Quinto harmônico:**\n\n$$f_5=\\frac{5v}{2L}=\\frac{5\\cdot20}{2\\cdot10}=5\\ \\mathrm{Hz}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime15-f24",
@@ -195,7 +203,8 @@
    "10,0",
    "15,0"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Volume do tronco de cone**, com raios de $5\\ \\mathrm{cm}$ e $10\\ \\mathrm{cm}$ e altura de $30\\ \\mathrm{cm}$:\n\n$$V=\\frac{\\pi h}{3}(R^2+Rr+r^2)=\\frac{\\pi\\cdot30}{3}(100+50+25)=1750\\pi\\approx5500\\ \\mathrm{cm^3}$$\n\n**Peso do fluido:**\n\n$$P=3000\\cdot5{,}5\\cdot10^{-3}\\cdot10=165\\ \\mathrm{N}$$\n\nO enchimento é lento, então o sistema está em equilíbrio, e a força da mola iguala o peso:\n\n$$kx=165\\ \\Rightarrow\\ x=\\frac{165}{3300}=0{,}05\\ \\mathrm{m}=5{,}0\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime15-f25",
@@ -217,7 +226,8 @@
    "$(x-h)^2$",
    "$xh$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Pressão do gás.** O sistema está no vácuo e o êmbolo não tem massa, então só a mola equilibra o gás. Sendo $A$ a área do êmbolo:\n\n$$pA=kx$$\n\n**Temperatura**, pela equação de Clapeyron, com $V=Ah$:\n\n$$nRT=pV=\\frac{kx}{A}\\cdot Ah=kxh$$\n\nA temperatura é proporcional ao produto $xh$.\n\n**Calor.** Interpretando $c$ como o calor específico do gás no processo descrito, $Q=mc(T-T_0)$:\n\n$$Q=\\frac{mck}{nR}(xh-x_0h_0)$$\n\nAssim, $xh$ varia linearmente com $Q$. **Alternativa E.**"
  },
  {
   "id": "ime15-f26",
@@ -238,7 +248,8 @@
    "$\\dfrac{4}{3\\pi-4}$",
    "$\\dfrac{4}{4-\\pi}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O semicírculo é formado por duas metades simétricas, então o centro de massa de cada quarto de círculo está à mesma distância $\\dfrac{4a}{3\\pi}$ da reta $DB$. Por simetria do quarto de círculo, ele também está a $\\dfrac{4a}{3\\pi}$ da reta $AC$.\n\n**Equilíbrio.** O centro de massa fica na vertical que passa por A. No triângulo formado por A, pelo centro de massa e por sua projeção sobre AC:\n\n- cateto perpendicular a AC: $\\dfrac{4a}{3\\pi}$;\n- cateto ao longo de AC, a partir de A: $a-\\dfrac{4a}{3\\pi}$.\n\n$$\\mathrm{tg}\\,\\alpha=\\frac{\\dfrac{4a}{3\\pi}}{a-\\dfrac{4a}{3\\pi}}=\\frac{4}{3\\pi-4}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime15-f27",
@@ -260,7 +271,8 @@
    "30,0",
    "40,0"
   ],
-  "g": 1
+  "g": 1,
+  "res": "No estado estacionário, a barra desce com velocidade constante e a resultante vertical é nula.\n\n- Peso da barra: $10\\ \\mathrm{N}$.\n- Empuxo no balão: $1{,}2\\cdot0{,}5\\cdot10=6\\ \\mathrm{N}$.\n- Força magnética vertical: gerada pela componente horizontal do campo, $B\\cos60^\\circ=2\\ \\mathrm{T}$.\n\nA força magnética se opõe à descida:\n\n$$6+2\\cdot i\\cdot0{,}2=10\\ \\Rightarrow\\ i=\\frac{4}{0{,}4}=10{,}0\\ \\mathrm{A}$$\n\nA componente vertical do campo gera uma força horizontal na barra, equilibrada pelos trilhos. **Alternativa B.**"
  },
  {
   "id": "ime15-f28",
@@ -283,7 +295,8 @@
    "0,75"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** o resultado correto não aparece entre as alternativas.\n\n**Aceleração do bloco:** $a=\\dfrac{4}{10}=0{,}4\\ \\mathrm{m/s^2}$. Isso é compatível apenas com o tempo e a velocidade final dados.\n\n**Massa específica da mistura.** Massas iguais $m$ de cada óleo ocupam volumes diferentes:\n\n$$\\rho=\\frac{2m}{\\dfrac{m}{0{,}3}+\\dfrac{m}{0{,}9}}=0{,}45\\ \\mathrm{g/cm^3}$$\n\n**Gravidade local**, pelo manômetro:\n\n$$g=\\frac{\\Delta p}{\\rho h}=\\frac{180}{450\\cdot0{,}30}=\\frac43\\ \\mathrm{m/s^2}$$\n\n**Coeficiente de atrito**, com $\\mathrm{sen}\\,\\theta=0{,}6$ e $\\cos\\theta=0{,}8$:\n\n$$0{,}4=\\frac43(0{,}6-0{,}8\\mu)\\ \\Rightarrow\\ \\mu=0{,}375$$\n\nO valor $0{,}25$ (alternativa A) só aparece quando se usa, incorretamente, a média aritmética das massas específicas ($0{,}6\\ \\mathrm{g/cm^3}$). Os próprios dados cinemáticos também são inconsistentes: do repouso a $4\\ \\mathrm{m/s}$ em $10\\ \\mathrm{s}$, o bloco percorreria $20\\ \\mathrm{m}$, e não $10\\ \\mathrm{m}$."
  },
  {
   "id": "ime15-f29",
@@ -305,7 +318,8 @@
    "$10\\ \\mu\\mathrm F$ e $10\\ \\mathrm J$",
    "$10\\ \\mu\\mathrm F$ e $20\\ \\mathrm J$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tempo de enchimento.** O balde equilibra o bloco com $0{,}8\\ \\mathrm{kg}$ de água, ou seja, $800\\ \\mathrm{mL}$:\n\n$$t=\\frac{800}{200}=4\\ \\mathrm{s}=5RC$$\n\n**Resistência vista pelo capacitor.** Cada lado do quadrado tem $8\\ \\mathrm{k\\Omega}$. Com a fonte em curto, o vértice direito se liga aos terminais dela por:\n\n- dois lados em paralelo: $4\\ \\mathrm{k\\Omega}$;\n- o resistor de $8\\ \\mathrm{k\\Omega}$ em série com os outros dois lados em paralelo: $8+4=12\\ \\mathrm{k\\Omega}$.\n\nO paralelo desses caminhos dá $3\\ \\mathrm{k\\Omega}$. Os quatro resistores de $97\\ \\mathrm{k\\Omega}$ equivalem a $97\\ \\mathrm{k\\Omega}$, em série. Logo $R=100\\ \\mathrm{k\\Omega}$:\n\n$$C=\\frac{4}{5\\cdot10^5}=8\\ \\mu\\mathrm{F}$$\n\n**Energia no fio.** Com o capacitor carregado, a ponte está equilibrada e o resistor central não conduz. O fio equivale a dois ramos de $16\\ \\mathrm{k\\Omega}$ em paralelo, $8\\ \\mathrm{k\\Omega}$. De $t=4\\ \\mathrm{s}$ a $t=20\\ \\mathrm{s}$:\n\n$$E=\\frac{100^2}{8000}\\cdot16=20\\ \\mathrm{J}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime15-f30",
@@ -327,7 +341,8 @@
    "circunferência.",
    "parábola."
   ],
-  "g": 0
+  "g": 0,
+  "res": "O campo gira com o capacitor. No instante inicial ele aponta no sentido de $X$ e, depois de um tempo $t$, forma ângulo $\\omega t$ com esse eixo. Com $a_0=\\dfrac{QE}{m}$:\n\n$$a_x=a_0\\cos\\omega t\\qquad a_y=a_0\\,\\mathrm{sen}\\,\\omega t$$\n\n**Integrando a partir do repouso:**\n\n$$v_x=\\frac{a_0}{\\omega}\\,\\mathrm{sen}\\,\\omega t\\qquad v_y=\\frac{a_0}{\\omega}(1-\\cos\\omega t)$$\n\n**Integrando de novo:**\n\n$$x=x_0+\\frac{a_0}{\\omega^2}(1-\\cos\\omega t)\\qquad y=y_0+\\frac{a_0}{\\omega}t-\\frac{a_0}{\\omega^2}\\,\\mathrm{sen}\\,\\omega t$$\n\nOs termos em seno e cosseno descrevem uma circunferência de raio $\\dfrac{a_0}{\\omega^2}$, percorrida com velocidade angular $\\omega$. O termo $\\dfrac{a_0}{\\omega}t$ é um movimento uniforme no eixo Y. **Alternativa A.**"
  },
  {
   "id": "ime15-d01",
