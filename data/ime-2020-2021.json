@@ -18,7 +18,8 @@
    "$8{,}4$",
    "$8{,}7$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Volumes.** Os oito cubos formam um cubo de aresta $9{,}0\\ \\mathrm{cm}$, com $729\\ \\mathrm{cm^3}$. As cavidades somam $8\\cdot50=400\\ \\mathrm{cm^3}$ de ar.\n\n- resina: $729-400=329\\ \\mathrm{cm^3}$, massa $0{,}8\\cdot329=263{,}2\\ \\mathrm{g}$;\n- liga metálica: $1000-729=271\\ \\mathrm{cm^3}$, massa $2{,}0\\cdot271=542\\ \\mathrm{g}$.\n\nA massa total é $805{,}2\\ \\mathrm{g}$, desprezando a do ar.\n\n**Equilíbrio.** A massa de água deslocada é igual à do cubo:\n\n$$1{,}0\\cdot10^2\\cdot L=805{,}2\\ \\Rightarrow\\ L\\approx8{,}1\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime21-f17",
@@ -40,7 +41,8 @@
    "$3$, $1$ e $1$",
    "$3$, $1$ e $-1$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Dimensões.** As grandezas $y$, $D$ e $d$ são comprimentos e $n$ é adimensional. Logo $v^xf^z$ precisa ser um comprimento:\n\n$$(LT^{-1})^x(T^{-1})^z=L\\ \\Rightarrow\\ x=1\\quad\\text{e}\\quad-x-z=0\\ \\Rightarrow\\ z=-1$$\n\nDe fato, $\\dfrac vf=\\lambda$ e a equação fica $y=\\dfrac{n}{2}\\cdot\\dfrac{\\lambda D}{d}$.\n\n**Ordem $n$.** A diferença de caminho é $\\dfrac{yd}{D}=n\\dfrac\\lambda2$. Valores pares de $n$ dão franjas claras; ímpares, escuras.\n\nNa figura, o ponto P coincide com um mínimo da intensidade. Entre o máximo central O e P há um mínimo ($n=1$) e um máximo ($n=2$), então P é o segundo mínimo: $n=3$. **Alternativa E.**"
  },
  {
   "id": "ime21-f18",
@@ -63,7 +65,8 @@
    "$\\dfrac{x}{y}-\\dfrac{y}{x}$",
    "$\\dfrac{1+x+y}{1-x+y}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Por simetria, as quatro partículas ocupam sempre os vértices de um quadrado de centro na origem, que gira e encolhe. A posição de B é, portanto, a de A girada de $90^\\circ$ no sentido anti-horário em torno da origem.\n\nSe A está em $(x,\\,y)$, então B está em $(-y,\\,x)$. Isso confere com o início: A em $(-\\tfrac12,-\\tfrac12)$ e B em $(\\tfrac12,-\\tfrac12)$.\n\n$$\\overrightarrow{AB}=(-y-x,\\ x-y)$$\n\nA tangente do ângulo com o sentido positivo do eixo $x$ é\n\n$$\\mathrm{tg}\\,\\theta=\\frac{x-y}{-(x+y)}=-\\frac{x-y}{x+y}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime21-f19",
@@ -85,7 +88,8 @@
    "$3{,}5$",
    "$4{,}5$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Resistência do fio por metro:** $\\dfrac{0{,}4}{2}=0{,}2\\ \\Omega/\\mathrm{m}$. Os trechos de $25\\ \\mathrm{m}$ têm $5\\ \\Omega$ e os de $10\\ \\mathrm{m}$ têm $2\\ \\Omega$.\n\n**Resistência equivalente.** O ramo da direita vale $2+116+2=120\\ \\Omega$ e está em paralelo com $40\\ \\Omega$:\n\n$$\\frac{120\\cdot40}{160}=30\\ \\Omega\\qquad R_{eq}=5+30+5=40\\ \\Omega$$\n\n**Correntes:**\n\n$$i=\\frac{200}{40}=5\\ \\mathrm{A}\\qquad i_{AB}=5\\cdot\\frac{40}{160}=1{,}25\\ \\mathrm{A}$$\n\n**Tensão entre A e B:**\n\n$$V_{AB}=2\\cdot1{,}25=2{,}5\\ \\mathrm{V}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime21-f20",
@@ -108,7 +112,8 @@
    "1 e 3, apenas.",
    "1, 2 e 3."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Afirmativa 1, correta.** O rendimento do motor é $1-\\dfrac{300}{600}=0{,}5$, e sua potência é $\\dfrac{1200}{67}\\ \\mathrm{kJ/min}$. Com 80%:\n\n$$W=0{,}8\\cdot\\frac{1200}{67}=\\frac{960}{67}\\ \\mathrm{kJ/min}$$\n\nA eficiência do refrigerador é $\\dfrac{268}{300-268}=\\dfrac{67}{8}$:\n\n$$Q_f=\\frac{67}{8}\\cdot\\frac{960}{67}=120\\ \\mathrm{kJ/min}$$\n\n**Afirmativa 2, incorreta.** Com a fonte fria a $600\\ \\mathrm{K}$ e a quente a $2400\\ \\mathrm{K}$, o rendimento é $1-\\dfrac{600}{2400}=0{,}75$. É menor que 1 e não viola a Segunda Lei.\n\n**Afirmativa 3, correta.** Com a fonte quente a $500\\ \\mathrm{K}$, o rendimento é $0{,}4$. Usando toda a potência:\n\n$$W=0{,}4\\cdot\\frac{2400}{67}=\\frac{960}{67}\\ \\mathrm{kJ/min}\\ \\Rightarrow\\ Q_f=120\\ \\mathrm{kJ/min}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime21-f21",
@@ -131,7 +136,8 @@
    "$\\dfrac{11mL_f}{2Ri^2}$",
    "$\\dfrac{2mL_f}{Ri^2}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "O gelo está a $0{,}2C$ do apoio. O centro de massa da barra está a $0{,}5C-0{,}2C=0{,}3C$ do apoio, do outro lado.\n\nA barra começa a girar quando a massa de gelo $m_g$ deixa de equilibrar o peso dela:\n\n$$m_g\\cdot0{,}2C=m\\cdot0{,}3C\\ \\Rightarrow\\ m_g=1{,}5m$$\n\nA massa que precisa derreter é $4m-1{,}5m=\\dfrac52m$. Pelo efeito Joule:\n\n$$Ri^2t=\\frac52mL_f\\ \\Rightarrow\\ t=\\frac{5mL_f}{2Ri^2}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime21-f22",
@@ -153,7 +159,8 @@
    "$\\dfrac{v}{3\\cdot10^6gd}$",
    "$\\dfrac{v^2}{3\\cdot10^6gd}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Choque.** O projetil fica alojado em A e o conjunto tem massa $m+800m+199m=1000m$:\n\n$$mv=1000m\\,v'\\ \\Rightarrow\\ v'=\\frac{v}{1000}$$\n\n**Frenagem.** O conjunto para após percorrer $d$, com aceleração de módulo constante:\n\n$$v'^2=2ad\\ \\Rightarrow\\ a=\\frac{v^2}{2\\cdot10^6d}$$\n\n**Bloco B.** A única força horizontal sobre ele é o atrito estático de A:\n\n$$M_Ba\\le\\mu_eM_Bg\\ \\Rightarrow\\ \\mu_e=\\frac ag=\\frac{v^2}{2\\cdot10^6gd}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime21-f23",
@@ -175,7 +182,8 @@
    "$\\dfrac{4\\pi m}{q\\left(\\frac{2v_0\\,\\mathrm{sen}(\\alpha)}{g}-t_1\\right)}$",
    "$\\dfrac{\\pi m}{q\\left(\\frac{v_0\\,\\mathrm{sen}(\\alpha)}{2g}-t_1\\right)}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O campo é vertical, então a força magnética é horizontal e não altera o movimento vertical. O tempo que falta para chegar ao solo é\n\n$$\\Delta t=\\frac{2v_0\\,\\mathrm{sen}\\,\\alpha}{g}-t_1$$\n\nNa horizontal, a partícula passa a descrever um movimento circular uniforme de período $T=\\dfrac{2\\pi m}{qB}$. Para cair em $(x_1,\\,0)$, precisa completar um número inteiro de voltas durante $\\Delta t$.\n\nO menor campo corresponde ao maior período, isto é, a uma única volta:\n\n$$\\frac{2\\pi m}{qB}=\\Delta t\\ \\Rightarrow\\ B=\\frac{2\\pi m}{q\\left(\\dfrac{2v_0\\,\\mathrm{sen}(\\alpha)}{g}-t_1\\right)}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime21-f24",
@@ -197,7 +205,8 @@
    "$\\dfrac{\\varepsilon_0A\\cos\\theta}{\\lambda}$",
    "$\\dfrac{\\varepsilon_0A\\,\\mathrm{sen}2\\theta}{2\\lambda}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O espaço entre as placas funciona como uma fenda de largura $d$. O primeiro mínimo da difração de fenda única obedece a\n\n$$d\\,\\mathrm{sen}\\,\\theta=\\lambda\\ \\Rightarrow\\ d=\\frac{\\lambda}{\\mathrm{sen}\\,\\theta}$$\n\nA capacitância é\n\n$$C=\\frac{\\varepsilon_0A}{d}=\\frac{\\varepsilon_0A\\,\\mathrm{sen}\\,\\theta}{\\lambda}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime21-f25",
@@ -219,7 +228,8 @@
    "$0{,}1$ e $0{,}001$",
    "$0{,}001$ e $0{,}1$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tempo até parar:**\n\n$$0=250-5\\cdot10^6t\\ \\Rightarrow\\ t=5\\cdot10^{-5}\\ \\mathrm{s}$$\n\n**Penetração do projetil** (movimento uniformemente retardado):\n\n$$h=\\frac{250}{2}\\cdot5\\cdot10^{-5}=6{,}25\\cdot10^{-3}\\ \\mathrm{m}$$\n\n**Raio da depressão.** Pelo ângulo $\\theta$ do cone, medido a partir do eixo:\n\n$$r=h\\,\\mathrm{tg}\\,60^\\circ\\approx1{,}1\\cdot10^{-2}\\approx0{,}01\\ \\mathrm{m}$$\n\n**Raio do pulso longitudinal:**\n\n$$R=2000\\cdot5\\cdot10^{-5}=0{,}1\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime21-f26",
@@ -241,7 +251,8 @@
    "módulo $3\\mu g$, ponto de aplicação C, sentido $\\rightarrow$",
    "módulo $6\\mu g$, ponto de aplicação C, sentido $\\leftarrow$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Geometria.** O ângulo reto está em A. A altura relativa a BC é $\\dfrac{3\\cdot4}{5}=2{,}4\\ \\mathrm{m}$. Na horizontal, B está $\\dfrac{3^2}{5}=1{,}8\\ \\mathrm{m}$ à esquerda de A, e C está $\\dfrac{4^2}{5}=3{,}2\\ \\mathrm{m}$ à direita.\n\n**Momentos dos pesos em relação a A** (positivos à direita, sentido horário):\n\n- AB, peso $3\\mu g$, em $-0{,}9\\ \\mathrm{m}$: $-2{,}7\\mu g$;\n- AC, peso $4\\mu g$, em $+1{,}6\\ \\mathrm{m}$: $+6{,}4\\mu g$;\n- BC, peso $5\\mu g$, em $+0{,}7\\ \\mathrm{m}$: $+3{,}5\\mu g$.\n\nA soma é $7{,}2\\mu g$, no sentido horário.\n\n**Força horizontal.** Aplicada em BC, tem braço de $2{,}4\\ \\mathrm{m}$ e precisa gerar momento anti-horário, então aponta para a esquerda:\n\n$$F\\cdot2{,}4=7{,}2\\mu g\\ \\Rightarrow\\ F=3\\mu g$$\n\nEntre as opções, isso corresponde à aplicação em B com sentido $\\leftarrow$. **Alternativa B.**"
  },
  {
   "id": "ime21-f27",
@@ -262,7 +273,8 @@
    "$2500$",
    "$3900$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**1ª etapa.** O bloco de $1\\ \\mathrm{kg}$ vai de $20\\ {}^\\circ\\mathrm{C}$ a $60\\ {}^\\circ\\mathrm{C}$ sem fundir:\n\n$$c=\\frac{16}{1\\cdot40}=0{,}4\\ \\mathrm{kcal/(kg\\cdot{}^\\circ C)}$$\n\n**2ª etapa.** Restam $0{,}92\\ \\mathrm{kg}$ sólidos em equilíbrio a $90\\ {}^\\circ\\mathrm{C}$. Essa é a temperatura de fusão, e $0{,}08\\ \\mathrm{kg}$ fundiram:\n\n$$16=1\\cdot0{,}4\\cdot30+0{,}08\\,L\\ \\Rightarrow\\ L=\\frac{4}{0{,}08}=50\\ \\mathrm{kcal/kg}$$\n\n**Fusão de $50\\ \\mathrm{kg}$ a partir de $20\\ {}^\\circ\\mathrm{C}$:**\n\n$$Q=50\\,(0{,}4\\cdot70+50)=50\\cdot78=3900\\ \\mathrm{kcal}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime21-f28",
@@ -284,7 +296,8 @@
    "I e V",
    "II e V"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Afirmativa 1.** O gelo flutua, então desloca uma massa de água igual à sua própria massa. Ao fundir, vira exatamente essa massa de água e ocupa o volume que antes estava submerso. O nível permanece constante (II).\n\n**Afirmativa 2.** Com o elevador acelerado para cima, tudo se passa como se a gravidade fosse $g'=g+a$. O peso aparente e o empuxo crescem na mesma proporção:\n\n$$\\rho_gV_gg'=\\rho_aV_{sub}\\,g'\\ \\Rightarrow\\ V_{sub}=\\frac{\\rho_g}{\\rho_a}V_g$$\n\nO volume submerso não depende de $g'$, e o nível permanece constante (V). **Alternativa E.**"
  },
  {
   "id": "ime21-f29",
@@ -305,7 +318,8 @@
    "$2{,}00$",
    "$4{,}00$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A velocidade de escape é $v_e=\\sqrt{\\dfrac{2GM}{R}}$. Para o planeta X:\n\n$$\\left(\\frac{v_X}{v_T}\\right)^2=\\frac{M_X}{M_T}\\cdot\\frac{R_T}{R_X}\\ \\Rightarrow\\ 4=4\\cdot\\frac{R_T}{R_X}\\ \\Rightarrow\\ R_X=R_T$$\n\nCom raios iguais, os volumes são iguais e a razão das densidades é a razão das massas:\n\n$$\\frac{\\rho_X}{\\rho_T}=\\frac{4M_T}{M_T}=4{,}00$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime21-f30",
@@ -328,7 +342,8 @@
    "circuito (D) da figura",
    "circuito (E) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Regime permanente** ($t\\to\\infty$): o capacitor não conduz e o indutor equivale a um fio.\n\nA corrente no resistor de $8\\ \\Omega$ é $\\dfrac{80}{8}=10\\ \\mathrm{A}$, igual a $I_A$. Toda a corrente da fonte passa por ele. A resistência em série na caixa é\n\n$$R=\\frac{100-80}{10}=2\\ \\Omega$$\n\nIsso elimina (A) e (B), em que o capacitor em série anularia a corrente da fonte, e (C), com $4\\ \\Omega$.\n\n**Energia armazenada.** Nos circuitos (D) e (E), o indutor de $1\\ \\mathrm{H}$ conduz $10\\ \\mathrm{A}$ e guarda $\\dfrac{1\\cdot10^2}{2}=50\\ \\mathrm{J}$. Restam $320\\ \\mathrm{J}$ no capacitor de $0{,}1\\ \\mathrm{F}$:\n\n$$\\frac{0{,}1\\,V_C^2}{2}=320\\ \\Rightarrow\\ V_C=80\\ \\mathrm{V}$$\n\n- Em (D), o capacitor vem depois do resistor de $2\\ \\Omega$ e tem $80\\ \\mathrm{V}$, como exigido.\n- Em (E), ele teria $100\\ \\mathrm{V}$ e a energia seria $550\\ \\mathrm{J}$.\n\n**Alternativa D.**"
  },
  {
   "id": "ime21-d01",

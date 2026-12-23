@@ -19,7 +19,8 @@
    "$30^\\circ$",
    "$15^\\circ$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Forças verticais.** A carga é negativa e o campo aponta para cima, então a força elétrica aponta para baixo, com módulo $10\\cdot0{,}07=0{,}7\\ \\mathrm{N}$. O peso é $0{,}5\\ \\mathrm{N}$:\n\n$$T\\cos\\theta=0{,}5+0{,}7=1{,}2\\ \\mathrm{N}$$\n\n**Força centrípeta.** O raio é $L\\,\\mathrm{sen}\\,\\theta$ e $\\omega=120\\ \\mathrm{rpm}=4\\pi\\ \\mathrm{rad/s}$:\n\n$$T\\,\\mathrm{sen}\\,\\theta=m\\omega^2L\\,\\mathrm{sen}\\,\\theta\\ \\Rightarrow\\ T=0{,}05\\cdot16\\cdot10\\cdot0{,}30=2{,}4\\ \\mathrm{N}$$\n\n**Ângulo:**\n\n$$\\cos\\theta=\\frac{1{,}2}{2{,}4}=0{,}5\\ \\Rightarrow\\ \\theta=60^\\circ$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime22-f17",
@@ -40,7 +41,8 @@
    "$21\\le N<27$",
    "$27\\le N$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Seja $\\varphi$ o ângulo central entre a fonte e um ponto do anteparo ($0\\le\\varphi\\le\\pi$).\n\n- Raio direto: corda de comprimento $2R\\,\\mathrm{sen}\\dfrac\\varphi2$.\n- Raio refletido: a reflexão ocorre no ponto médio do arco (ângulos de incidência e reflexão iguais), e o percurso são duas cordas: $4R\\,\\mathrm{sen}\\dfrac\\varphi4$.\n\n**Diferença de caminho:**\n\n$$\\Delta=4R\\,\\mathrm{sen}\\frac\\varphi4-2R\\,\\mathrm{sen}\\frac\\varphi2$$\n\nEla cresce com $\\varphi$, de $0$ até o valor máximo em $\\varphi=\\pi$:\n\n$$\\Delta_{max}=2R(\\sqrt2-1)\\approx0{,}828\\cdot30\\lambda\\approx24{,}9\\,\\lambda$$\n\n**Máximos.** Como há inversão de fase na reflexão, a condição é $\\Delta=\\left(m+\\dfrac12\\right)\\lambda$:\n\n$$m+\\frac12\\le24{,}9\\ \\Rightarrow\\ m=0,\\,1,\\,\\ldots,\\,24$$\n\nSão 25 máximos, e $21\\le25<27$. **Alternativa D.**"
  },
  {
   "id": "ime22-f18",
@@ -62,7 +64,8 @@
    "$3\\pi/4$",
    "$\\pi$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Não há efeito Doppler quando a velocidade relativa não tem componente na reta que une A e B, ou seja, quando a distância entre eles tem derivada nula.\n\n$$X_A-X_B=\\cos t+\\mathrm{sen}\\,t\\qquad Y_A-Y_B=4$$\n\n$$D^2=(\\cos t+\\mathrm{sen}\\,t)^2+16=17+\\mathrm{sen}(2t)$$\n\n$$\\frac{d(D^2)}{dt}=2\\cos(2t)=0\\ \\Rightarrow\\ 2t=\\frac\\pi2,\\ \\frac{3\\pi}{2},\\ldots\\ \\Rightarrow\\ t=\\frac\\pi4,\\ \\frac{3\\pi}{4},\\ldots$$\n\nEntre as opções, está $t=\\dfrac{3\\pi}{4}$. **Alternativa D.**"
  },
  {
   "id": "ime22-f19",
@@ -84,7 +87,8 @@
    "$\\dfrac{\\theta_0B(\\lambda_2^2-\\lambda_1^2)}{(\\lambda_1\\lambda_2)^2}$",
    "$\\dfrac{\\alpha B(\\lambda_2^2-\\lambda_1^2)}{(\\lambda_1\\lambda_2)^2}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Para ângulos pequenos, a lei de Snell fica $n_1\\theta_1=n_2\\theta_2$.\n\n**Primeira face:** $\\theta_0=n\\,\\theta_1$, com $\\theta_1$ o ângulo de refração.\n\n**Segunda face.** O ângulo de incidência é $\\alpha-\\theta_1$ (em módulo, conforme a geometria), e o de saída é\n\n$$\\theta_s=n(\\alpha-\\theta_1)=n\\alpha-\\theta_0$$\n\nComo $\\theta_0$ e $\\alpha$ são os mesmos para todas as cores, a abertura vem só da variação de $n$:\n\n$$\\Delta\\theta=\\alpha\\,[n(\\lambda_1)-n(\\lambda_2)]=\\alpha B\\left(\\frac{1}{\\lambda_1^2}-\\frac{1}{\\lambda_2^2}\\right)=\\frac{\\alpha B(\\lambda_2^2-\\lambda_1^2)}{(\\lambda_1\\lambda_2)^2}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime22-f20",
@@ -106,7 +110,8 @@
    "hidrogênio",
    "xenônio"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Em um tubo aberto em apenas uma extremidade, só existem harmônicos ímpares, com $f_n=\\dfrac{nv}{4L}$.\n\n**Com oxigênio**, primeiro harmônico:\n\n$$163=\\frac{326}{4L}\\ \\Rightarrow\\ 4L=2\\ \\mathrm{m}$$\n\n**Com o outro gás**, quinto harmônico:\n\n$$2517{,}5=\\frac{5v}{2}\\ \\Rightarrow\\ v=1007\\ \\mathrm{m/s}$$\n\nPela tabela, o gás é o hélio. **Alternativa C.**"
  },
  {
   "id": "ime22-f21",
@@ -128,7 +133,8 @@
    "$\\gamma\\tau(1-v/c)/(1+v/c)$",
    "$\\gamma\\tau(1+v/c)/(1-v/c)$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**No referencial da nave (S).** O professor se afasta com velocidade $v$ e, em $t=\\tau$, está à distância $v\\tau$. O pulso o alcança após um tempo $t_1$:\n\n$$ct_1=v\\tau+vt_1\\ \\Rightarrow\\ t_1=\\frac{v\\tau}{c-v}$$\n\nA volta percorre a mesma distância e leva o mesmo tempo. A duração da prova na nave é\n\n$$\\Delta t=\\tau+\\frac{2v\\tau}{c-v}=\\tau\\,\\frac{c+v}{c-v}=\\tau\\,\\frac{1+v/c}{1-v/c}$$\n\n**No referencial do professor (S').** O início e o fim da prova ocorrem no mesmo lugar da nave, então $\\Delta t$ é tempo próprio e se dilata:\n\n$$\\Delta t'=\\gamma\\Delta t=\\frac{\\gamma\\tau(1+v/c)}{1-v/c}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime22-f22",
@@ -151,7 +157,8 @@
    "$\\sqrt{\\dfrac{2hL}{\\mu}}$",
    "$\\dfrac{h}{\\mu}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Trecho de entrada** ($0\\le x\\le L$). Só a parte do bloco que já passou de $x=0$ sofre atrito. Como o bloco é homogêneo, a força cresce linearmente de $0$ a $\\mu mg$, e o trabalho é a área do gráfico:\n\n$$W_1=-\\frac{\\mu mgL}{2}$$\n\n**Trecho com o bloco todo na região áspera** ($L\\le x\\le x_P$):\n\n$$W_2=-\\mu mg(x_P-L)$$\n\n**Energia do início ao fim:**\n\n$$mgh=\\frac{\\mu mgL}{2}+\\mu mg(x_P-L)\\ \\Rightarrow\\ x_P=\\frac h\\mu+\\frac L2$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime22-f23",
@@ -174,7 +181,8 @@
    "$26$",
    "$30$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Geometria.** O trecho vertical do fio, de R a $O_2$, mede $6+15=21\\ \\mathrm{m}$. Restam $31-21=10\\ \\mathrm{m}$ de R a $O_1$, com desnível de $6\\ \\mathrm{m}$ e afastamento horizontal de $8\\ \\mathrm{m}$. A distância entre as cargas é\n\n$$\\sqrt{8^2+15^2}=17\\ \\mathrm{m}$$\n\nAs barras têm massa desprezível e são articuladas, então exercem apenas forças horizontais. Basta equilibrar as forças verticais. A força elétrica $F$ é de atração e sua componente vertical é $\\dfrac{15}{17}F$.\n\n- $O_1$: $0{,}6\\,T=40+\\dfrac{15}{17}F$.\n- $O_2$: $T+\\dfrac{15}{17}F=120$.\n\nSubstituindo $T$ da segunda na primeira:\n\n$$72-\\frac{9}{17}F=40+\\frac{15}{17}F\\ \\Rightarrow\\ F=\\frac{32\\cdot17}{24}\\approx23\\ \\mathrm{N}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime22-f24",
@@ -197,7 +205,8 @@
    "$6625$",
    "$6750$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Potência do motor.** A massa total é $6+4+2=12\\ \\mathrm{kg}$. Com velocidade constante, a força motriz iguala o atrito:\n\n$$F=0{,}2\\cdot12\\cdot10=24\\ \\mathrm{N}\\qquad P_m=24\\cdot0{,}5=12\\ \\mathrm{W}$$\n\n**Potência total:** $12+96=108\\ \\mathrm{W}$.\n\n**Corrente da bateria:**\n\n$$i=\\frac{108}{24}=4{,}5\\ \\mathrm{A}$$\n\n**Capacidade para $1{,}5\\ \\mathrm{h}$:**\n\n$$Q=4{,}5\\cdot1{,}5=6{,}75\\ \\mathrm{Ah}=6750\\ \\mathrm{mAh}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime22-f25",
@@ -219,7 +228,8 @@
    "$57$",
    "$60$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Pelos gráficos, em $t=3\\ \\mathrm{s}$: $V_{carga}=1\\ \\mathrm{V}$ e $i_{carga}=-6\\ \\mathrm{A}$.\n\n**Resistor de $1\\ \\Omega$**, em paralelo com a carga: $i_1=\\dfrac{1}{1}=1\\ \\mathrm{A}$.\n\n**Corrente da fonte**, pela lei dos nós:\n\n$$i_F=i_1+i_{carga}=1-6=-5\\ \\mathrm{A}$$\n\n**Tensão da fonte**, pela lei das malhas:\n\n$$V_F=2i_F+V_{carga}=-10+1=-9\\ \\mathrm{V}$$\n\n**Potência fornecida:**\n\n$$P=V_Fi_F=(-9)(-5)=45\\ \\mathrm{W}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime22-f26",
@@ -241,7 +251,8 @@
    "$7{,}0$",
    "$8{,}5$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Condição de início do movimento.** O empuxo sobre o balão e o objeto iguala o peso total:\n\n$$1000\\,(V+1)=2850+50+100=3000\\ \\Rightarrow\\ V=2\\ \\mathrm{m^3}$$\n\n**Diferença de pressão para esse volume:**\n\n$$\\Delta p=1{,}4\\cdot4-1{,}2\\cdot2+1{,}8=5{,}0\\ \\mathrm{atm}$$\n\n**Pressão externa a $10\\ \\mathrm{m}$ de profundidade:**\n\n$$p_{ext}=1+\\frac{1000\\cdot10\\cdot10}{10^5}=2\\ \\mathrm{atm}$$\n\n**Pressão interna:** $p=2+5=7{,}0\\ \\mathrm{atm}$. **Alternativa D.**"
  },
  {
   "id": "ime22-f27",
@@ -263,7 +274,8 @@
    "$3/7$",
    "$3/5$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Movimentos**, pelos gráficos:\n\n$$v_1=t-1\\ \\Rightarrow\\ x_1=\\frac{t^2}{2}-t\\qquad v_2=3-3t\\ \\Rightarrow\\ x_2=30+3t-\\frac{3t^2}{2}$$\n\n**Encontro:**\n\n$$\\frac{t^2}{2}-t=30+3t-\\frac{3t^2}{2}\\ \\Rightarrow\\ t^2-2t-15=0\\ \\Rightarrow\\ t=5\\ \\mathrm{s}$$\n\nNesse instante $v_1=4\\ \\mathrm{m/s}$ e $v_2=-12\\ \\mathrm{m/s}$.\n\n**Choque perfeitamente inelástico.** Para voltarem à origem, a velocidade final é $-2\\ \\mathrm{m/s}$:\n\n$$4m_1-12m_2=-2(m_1+m_2)\\ \\Rightarrow\\ 6m_1=10m_2\\ \\Rightarrow\\ \\frac{m_2}{m_1}=\\frac35$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime22-f28",
@@ -285,7 +297,8 @@
    "I e II, apenas.",
    "I, II e III."
   ],
-  "g": 4
+  "g": 4,
+  "res": "**Afirmativa I, correta.** O rendimento de Carnot é $\\dfrac{0{,}45}{0{,}75}=0{,}60$:\n\n$$1-\\frac{300}{T_q}=0{,}60\\ \\Rightarrow\\ T_q=750\\ \\mathrm{K}$$\n\n**Afirmativa II, correta.** O calor recebido por segundo é $\\dfrac{15}{0{,}45}=\\dfrac{100}{3}\\ \\mathrm{MW}$, e o rejeitado é\n\n$$\\frac{100}{3}-15=\\frac{55}{3}\\ \\mathrm{MW}$$\n\n**Afirmativa III, correta.** Uma semana tem $604800\\ \\mathrm{s}$, e $36\\ \\mathrm{kJ/g}=36\\ \\mathrm{MJ/kg}$:\n\n$$m=\\frac{\\frac{100}{3}\\cdot604800}{36}=5{,}6\\cdot10^5\\ \\mathrm{kg}=560\\ \\mathrm{t}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime22-f29",
@@ -309,7 +322,8 @@
    "não haverá órbita $O_3$, pois o planeta $P_3$ escapará de sua órbita em torno de $S_2$."
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Segue a resolução pela leitura mais usual, em que \"frontalmente\" significa sentidos opostos.\n\nAs massas de $P_1$ e $P_2$ são iguais a $m$. Tomando como positivo o sentido de $P_1$:\n\n$$m\\cdot3v_2-m\\cdot v_2=2m\\,v_3\\ \\Rightarrow\\ v_3=v_2$$\n\nLogo após o choque, $P_3$ está na mesma posição (o afélio de $O_2$) e com velocidade de mesmo módulo e mesma direção que $P_2$ tinha, mas em sentido contrário. A massa do planeta, desprezível diante da massa da estrela, não influi na órbita.\n\nA energia por unidade de massa é a mesma, assim como o semieixo maior. Pela terceira lei de Kepler, o período de $O_3$ seria igual ao de $O_2$, percorrida no sentido oposto. Isso corresponderia à afirmação da alternativa A."
  },
  {
   "id": "ime22-f30",
@@ -331,7 +345,8 @@
    "IV",
    "V"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Desvio em cada camada.** Na camada 1, o feixe descreve $1/8$ de circunferência ($45^\\circ$) e avança $d$ na vertical:\n\n$$r\\,\\mathrm{sen}\\,45^\\circ=d\\ \\Rightarrow\\ r=\\sqrt2\\,d$$\n\nO desvio lateral é $r(1-\\cos45^\\circ)=(\\sqrt2-1)d=u$. Assim, cada camada com campo perpendicular ao plano muda a direção em $45^\\circ$ e desloca o feixe de $u$ para o lado.\n\n**Regras para o elétron subindo:** campo entrando na página desvia para a direita; campo saindo desvia para a esquerda; campo paralelo à velocidade não desvia.\n\n**Percurso**, com a posição lateral medida em $u$ para a direita:\n\n| Camada | Campo | Saída | Direção |\n|---|---|---|---|\n| 1 | entrando | 1 | $45^\\circ$ à direita |\n| 2 | saindo | 2 | vertical |\n| 3 | para cima | 2 | vertical |\n| 4 | entrando | 3 | $45^\\circ$ à direita |\n| 5 (altura $u$) | nulo | 4 | $45^\\circ$ à direita |\n| 6 | saindo | 5 | vertical |\n| 7 | saindo | 4 | $45^\\circ$ à esquerda |\n| 8 | entrando | 3 | vertical |\n| 9 | para baixo | 3 | vertical |\n| 10 | entrando | 4 | $45^\\circ$ à direita |\n\nO feixe sai a $4u$ do centro, no ponto IV. **Alternativa D.**"
  },
  {
   "id": "ime22-d01",
