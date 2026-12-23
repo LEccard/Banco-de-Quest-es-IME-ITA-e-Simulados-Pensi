@@ -18,7 +18,8 @@
    "$3mg$",
    "$4mg$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Lançamento horizontal**, da altura $2R$ e com alcance $4R$:\n\n$$t=\\sqrt{\\frac{2\\cdot2R}{g}}=2\\sqrt{\\frac Rg}\\qquad v=\\frac{4R}{t}=2\\sqrt{gR}$$\n\n**Ponto mais alto.** A tensão e o peso apontam para o centro:\n\n$$T+mg=\\frac{mv^2}{R}=4mg\\ \\Rightarrow\\ T=3mg$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa17-f50",
@@ -39,7 +40,8 @@
    "$\\dfrac{\\mathrm{sen}\\,\\theta_A}{\\mathrm{sen}\\,\\theta_B}\\cdot\\sqrt{\\dfrac{\\cos\\theta_A}{\\cos\\theta_B}}$",
    "$4\\cdot\\dfrac{\\cos\\theta_A}{\\mathrm{sen}\\,\\theta_A}\\cdot\\dfrac{\\cos\\theta_B}{\\mathrm{sen}\\,\\theta_B}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Para cada corpo, com o fio inclinado de $\\theta$ em relação à horizontal e raio $\\ell\\cos\\theta$:\n\n$$T\\,\\mathrm{sen}\\,\\theta=mg\\qquad T\\cos\\theta=\\frac{mv^2}{\\ell\\cos\\theta}$$\n\n$$v^2=\\frac{g\\ell\\cos^2\\theta}{\\mathrm{sen}\\,\\theta}$$\n\n**Razão**, com $\\ell_A=4\\ell_B$:\n\n$$\\frac{v_A}{v_B}=2\\cdot\\frac{\\cos\\theta_A}{\\cos\\theta_B}\\sqrt{\\frac{\\mathrm{sen}\\,\\theta_B}{\\mathrm{sen}\\,\\theta_A}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa17-f51",
@@ -60,7 +62,8 @@
    "10",
    "16"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Bloco B.** Só o atrito o acelera, e a aceleração máxima é\n\n$$a=\\mu_eg=0{,}4\\cdot10=4\\ \\mathrm{m/s^2}$$\n\n**Conjunto**, na deformação máxima:\n\n$$Kx=(m_A+m_B)a\\ \\Rightarrow\\ x=\\frac{4\\cdot4}{160}=0{,}10\\ \\mathrm{m}=10\\ \\mathrm{cm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa17-f52",
@@ -81,7 +84,8 @@
    "$\\sqrt{3}$",
    "$2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O bloco parte do repouso em A e para em C. O trabalho do peso é igual à energia dissipada em BC, cujo comprimento é $\\dfrac{h_2}{\\mathrm{sen}\\,30^\\circ}=2h_2$:\n\n$$mg(h_1+h_2)=\\mu mg\\cos30^\\circ\\cdot2h_2=\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt3}{2}\\cdot2mgh_2=\\frac32mgh_2$$\n\n$$h_1=\\frac{h_2}{2}\\ \\Rightarrow\\ \\frac{h_1}{h_2}=\\frac12$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa17-f53",
@@ -101,7 +105,8 @@
    "22",
    "24"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Prato vazio.** Equilíbrio dos momentos em relação ao apoio:\n\n$$m_p\\cdot10=0{,}5\\cdot4\\ \\Rightarrow\\ m_p=0{,}2\\ \\mathrm{kg}$$\n\n**Com $1\\ \\mathrm{kg}$ no prato:**\n\n$$(0{,}2+1)\\cdot10=0{,}5\\,d\\ \\Rightarrow\\ d=24\\ \\mathrm{cm}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa17-f54",
@@ -121,7 +126,8 @@
    "16,5",
    "22,0"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Dilatação do álcool**, desprezada a do vidro:\n\n$$\\Delta V=V_0\\gamma\\Delta\\theta=2{,}0\\cdot11\\cdot10^{-4}\\cdot50=0{,}11\\ \\mathrm{cm^3}$$\n\n**Altura no tubo:**\n\n$$h=\\frac{\\Delta V}{A}=\\frac{0{,}11}{1{,}0\\cdot10^{-2}}=11{,}0\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa17-f55",
@@ -143,7 +149,8 @@
    "a energia interna do sistema é máxima no ponto D e mínima no ponto B.",
    "em cada ciclo o sistema libera $800\\ \\mathrm{J}$ de calor para o meio ambiente."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Trabalho no ciclo.** É a área do retângulo:\n\n$$|\\tau|=(3{,}0-1{,}0)\\cdot10^5\\cdot(6{,}0-2{,}0)\\cdot10^{-3}=800\\ \\mathrm{J}$$\n\nO ciclo é anti-horário, e o trabalho é realizado **sobre** o gás.\n\n**Calor.** No ciclo, $\\Delta U=0$ e $Q=\\tau=-800\\ \\mathrm{J}$. O sistema libera $800\\ \\mathrm{J}$ de calor para o meio.\n\n**Demais opções:**\n\n- A: o trabalho não é realizado pelo sistema.\n- B: o sentido anti-horário é justamente o de uma máquina frigorífica.\n- C: a energia interna é proporcional a $pV$, máxima em C e mínima em A.\n\n**Alternativa D.**"
  },
  {
   "id": "afa17-f56",
@@ -167,7 +174,8 @@
    "III e IV",
    "II e IV"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O movimento é harmônico simples quando a força restauradora é proporcional ao deslocamento.\n\n- **II e IV (massa e mola):** $F=-kx$ para qualquer amplitude dentro do regime elástico. O peso, em IV, só desloca a posição de equilíbrio. São MHS.\n- **I e III (arco de circunferência):** a força restauradora é $mg\\,\\mathrm{sen}\\,\\theta$, proporcional ao deslocamento apenas para pequenas amplitudes. Não se pode garantir o MHS.\n\n**Alternativa D.**"
  },
  {
   "id": "afa17-f57",
@@ -188,7 +196,8 @@
    "3",
    "4"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Conservação da quantidade de movimento:**\n\n$$2m\\,v_A=m\\cdot80\\ \\Rightarrow\\ v_A=40\\ \\mathrm{m/s}$$\n\nO bloco B se aproxima do observador, e A se afasta.\n\n**Frequências percebidas:**\n\n$$f_2'=390\\cdot\\frac{340}{340-80}=510\\ \\mathrm{Hz}\\qquad f_1'=570\\cdot\\frac{340}{340+40}=510\\ \\mathrm{Hz}$$\n\nA razão é $\\dfrac{f_2'}{f_1'}=1$. **Alternativa A.**"
  },
  {
   "id": "afa17-f58",
@@ -208,7 +217,8 @@
    "I e III",
    "II e IV"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Uma lente de bordas finas é convergente em meio menos refringente que ela e divergente em meio mais refringente.\n\n**Experimento 1.** Comporta-se como lente côncavo-convexa (bordas finas) no ar: convergente, com $n>n_1$.\n\n**Experimento 2.** Comporta-se como lente convexo-côncava (bordas grossas) no ar: divergente, com $n_2>n$.\n\n**Afirmativas:**\n\n- **I, verdadeira:** $n_2>n>n_1$.\n- **II, falsa:** a lente plano-côncava tem bordas grossas, e S tem bordas finas.\n- **III, verdadeira:** as vergências têm sinais opostos, e a razão é negativa.\n- **IV, falsa:** uma distância focal é positiva e a outra, negativa.\n\n**Alternativa C.**"
  },
  {
   "id": "afa17-f59",
@@ -229,7 +239,8 @@
    "4",
    "5"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Geometria.** O ângulo $A\\hat CB$ é reto. Seja $\\alpha=C\\hat AB$: $AC=2R\\cos\\alpha$ e $BC=2R\\,\\mathrm{sen}\\,\\alpha$, com $2R=5\\ \\mathrm{m}$.\n\n**Equilíbrio na direção tangente ao aro:**\n\n$$F_A\\,\\mathrm{sen}\\,\\alpha=F_B\\cos\\alpha\\ \\Rightarrow\\ \\frac{8\\,\\mathrm{sen}\\,\\alpha}{\\cos^2\\alpha}=\\frac{\\cos\\alpha}{\\mathrm{sen}^2\\alpha}\\ \\Rightarrow\\ \\mathrm{tg}\\,\\alpha=\\frac12$$\n\nAssim, $\\cos\\alpha=\\dfrac{2}{\\sqrt5}$, $\\mathrm{sen}\\,\\alpha=\\dfrac{1}{\\sqrt5}$, $AC^2=20\\ \\mathrm{m^2}$ e $BC^2=5\\ \\mathrm{m^2}$.\n\n**Forças elétricas:**\n\n$$F_A=\\frac{4\\sqrt5\\cdot10^9\\cdot5\\cdot10^{-4}\\cdot8\\cdot10^{-6}}{20}=0{,}8\\sqrt5\\ \\mathrm{N}$$\n\n$$F_B=\\frac{4\\sqrt5\\cdot10^9\\cdot5\\cdot10^{-4}\\cdot1\\cdot10^{-6}}{5}=0{,}4\\sqrt5\\ \\mathrm{N}$$\n\n**Equilíbrio na direção radial:**\n\n$$N=F_A\\cos\\alpha+F_B\\,\\mathrm{sen}\\,\\alpha=1{,}6+0{,}4=2\\ \\mathrm{N}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa17-f60",
@@ -250,7 +261,8 @@
    "é nulo.",
    "pode ser positivo."
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Diagonal de $-Q$ e $q_1$.** O campo resultante não tem componente nessa direção. Os campos das duas cargas se cancelam, e $q_1=-Q$.\n\n**Diagonal de $+Q$ e $q_2$.** O campo resultante aponta para $q_2$. O campo de $+Q$ supera o de $q_2$, isto é, $q_2<Q$.\n\n**Potencial em O**, com $d$ igual a meia diagonal:\n\n$$V=\\frac kd(Q-Q-Q+q_2)=\\frac kd(q_2-Q)<0$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa17-f61",
@@ -271,7 +283,8 @@
    "18",
    "36"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Ponte.** Os resistores de $10$, $5$, $20$ e $10\\ \\Omega$ formam uma ponte equilibrada, pois $\\dfrac{10}{5}=\\dfrac{20}{10}$. Não há corrente no resistor de $15\\ \\Omega$.\n\n**Resistência externa:** $(10+5)$ em paralelo com $(20+10)$, isto é, $10\\ \\Omega$.\n\n**Baterias.** As duas, em paralelo e com $4\\ \\Omega$ em série cada uma, equivalem a uma fem $\\varepsilon$ com $2\\ \\Omega$:\n\n$$I=\\frac{\\varepsilon}{12}$$\n\n**Correntes e potências:**\n\n- ramo de $10$ e $5\\ \\Omega$: $\\dfrac23I=\\dfrac{\\varepsilon}{18}$;\n- ramo de $20$ e $10\\ \\Omega$: $\\dfrac13I=\\dfrac{\\varepsilon}{36}$;\n- cada resistor de $4\\ \\Omega$: $\\dfrac I2=\\dfrac{\\varepsilon}{24}$.\n\nA maior potência é a do resistor de $10\\ \\Omega$ do primeiro ramo:\n\n$$10\\left(\\frac{\\varepsilon}{18}\\right)^2\\le10\\ \\Rightarrow\\ \\varepsilon\\le18\\ \\mathrm{V}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa17-f62",
@@ -294,7 +307,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Em P, cada fio produz um campo $B_1=\\dfrac{\\mu_0i}{2\\pi r}$, em que $r=\\sqrt{x^2+\\ell^2/4}$.\n\nAs correntes têm sentidos opostos. As componentes paralelas ao plano dos fios se cancelam, e as perpendiculares, na direção $x$, se somam:\n\n$$B=2B_1\\cdot\\frac{\\ell/2}{r}=\\frac{\\mu_0i\\ell}{2\\pi\\left(x^2+\\dfrac{\\ell^2}{4}\\right)}$$\n\nO campo é máximo em $x=0$, simétrico em relação à origem, e tende a zero para $|x|$ grande. É o gráfico (a). **Alternativa A.**"
  },
  {
   "id": "afa17-f63",
@@ -318,7 +332,8 @@
    "III",
    "IV"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A energia do fóton é proporcional à frequência, e a ordem crescente das cores é vermelho, azul, anil e violeta.\n\n**Transições.** Quanto maior o salto entre os níveis, maior a energia emitida. Na ordem crescente:\n\n- IV: vermelho;\n- III: azul;\n- II: anil;\n- I: violeta.\n\n**Observação:** no átomo real, as linhas visíveis do hidrogênio correspondem a transições que terminam no nível 2. A questão usa a figura apenas de forma esquemática. **Alternativa B.**"
  },
  {
   "id": "afa17-f64",
@@ -343,6 +358,7 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O fio passa por $x=2\\ \\mathrm{m}$ e $y=2\\ \\mathrm{m}$. A espira está no plano $x=0$, com $y$ de $1$ a $3\\ \\mathrm{m}$, isto é, simétrica em relação ao fio.\n\n**Fluxo.** As linhas de campo são circunferências em torno do fio. Elas entram por uma metade da espira e saem pela outra, e o fluxo total é nulo para qualquer valor da corrente.\n\n**Fem induzida.** Sem variação de fluxo, $\\varepsilon=0$ em todo o intervalo, como no gráfico (b). **Alternativa B.**"
  }
 ]
