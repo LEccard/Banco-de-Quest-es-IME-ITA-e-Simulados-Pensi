@@ -19,7 +19,8 @@
    "200"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada pela banca.** Com os dados do texto, o cálculo leva a $170\\ \\mathrm{Hz}$ (opção A), mas o gráfico é incoerente com ele.\n\n**Velocidade na ponte.** O caminhão percorre $1000\\ \\mathrm{m}$ a partir do repouso até $t_1$, chegando com $v=\\dfrac{2000}{t_1}$. Para atravessar a ponte, ele percorre $380+20=400\\ \\mathrm{m}$:\n\n$$400=\\frac{2000}{t_1}(120-t_1)\\ \\Rightarrow\\ t_1=100\\ \\mathrm{s}\\ \\Rightarrow\\ v=20\\ \\mathrm{m/s}$$\n\n**Efeito Doppler:**\n\n$$f'=160\\cdot\\frac{340}{340-20}=170\\ \\mathrm{Hz}$$\n\n**Incoerência do gráfico.** Em $t_1$ a velocidade não muda, e a reta deveria ser tangente à parábola. A figura mostra uma quebra de inclinação nesse instante, como se a velocidade diminuísse bruscamente."
  },
  {
   "id": "afa15-f50",
@@ -40,7 +41,8 @@
    "18,0",
    "21,5"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A caixa acompanha a curva sem escorregar, e o atrito é estático. Na velocidade máxima:\n\n$$\\mu_emg=\\frac{mv^2}{R}\\ \\Rightarrow\\ v=\\sqrt{\\mu_egR}=\\sqrt{0{,}5\\cdot10\\cdot51{,}2}=16{,}0\\ \\mathrm{m/s}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa15-f51",
@@ -60,7 +62,8 @@
    "$\\dfrac{4}{c}\\left(\\sqrt[3]{\\dfrac{TGM}{4\\pi^2}} - R_T\\right)$",
    "$\\dfrac{1}{c}\\left(\\sqrt{\\dfrac{TGM}{2\\pi}} + R_T\\right)$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Raio da órbita geoestacionária**, com período $T$:\n\n$$\\frac{GMm}{r^2}=m\\frac{4\\pi^2}{T^2}r\\ \\Rightarrow\\ r=\\sqrt[3]{\\frac{T^2GM}{4\\pi^2}}$$\n\n**Trajeto do sinal.** São quatro percursos entre a superfície e o satélite, cada um de comprimento $r-R_T$:\n\n$$\\Delta t=\\frac4c\\left(\\sqrt[3]{\\frac{T^2GM}{4\\pi^2}}-R_T\\right)$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa15-f52",
@@ -85,7 +88,8 @@
    "$2$",
    "$\\dfrac{3}{2}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Velocidade das rampas.** Pelo gráfico, as duas têm o mesmo módulo de velocidade:\n\n$$V=\\frac{5}{\\sqrt3/2}=\\frac{10}{\\sqrt3}\\ \\mathrm{m/s}\\ \\Rightarrow\\ V^2=\\frac{100}{3}$$\n\n**Para cada par**, com esfera $m$ e rampa $M$:\n\n- quantidade de movimento: $mv=MV$;\n- energia: $mgR=\\dfrac{mv^2}{2}+\\dfrac{MV^2}{2}$.\n\nSubstituindo $v$, com $gR=100$:\n\n$$100m=\\frac{50}{3}\\left(\\frac{M^2}{m}+M\\right)\\ \\Rightarrow\\ 6m^2=M^2+Mm$$\n\n**Rampa A**, $M=1\\ \\mathrm{kg}$: $6m_1^2-m_1-1=0$, logo $m_1=0{,}5\\ \\mathrm{kg}$.\n\n**Rampa B**, $M=2\\ \\mathrm{kg}$: $6m_2^2-2m_2-4=0$, logo $m_2=1\\ \\mathrm{kg}$.\n\n$$\\frac{m_1}{m_2}=\\frac12$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa15-f53",
@@ -105,7 +109,8 @@
    "16 e $2{,}0\\cdot 10^{4}$",
    "16 e $1{,}25\\cdot 10^{3}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Fator de multiplicação.** É a razão entre as áreas dos pistões:\n\n$$\\frac{A_B}{A_A}=\\left(\\frac{240}{60}\\right)^2=16$$\n\n**Trabalho.** Sem perdas, o trabalho de $\\vec F$ é igual ao aumento de energia potencial do veículo:\n\n$$\\tau=mgh=1000\\cdot10\\cdot2=2{,}0\\cdot10^4\\ \\mathrm{J}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa15-f54",
@@ -126,7 +131,8 @@
    "11",
    "12"
   ],
-  "g": 3
+  "g": 3,
+  "res": "- **(01) Falsa.** De $1$ a $4\\ {}^\\circ\\mathrm{C}$ o volume da água diminui, e de $4$ a $7\\ {}^\\circ\\mathrm{C}$ aumenta.\n- **(02) Verdadeira.** O orifício se dilata como se fosse feito do material da placa.\n- **(03) Falsa.** O frasco também se dilata, e o volume transbordado mede a dilatação aparente.\n- **(04) Verdadeira.** Com menor dilatação, surgem tensões internas menores.\n- **(05) Falsa.** A densidade aumenta até $4\\ {}^\\circ\\mathrm{C}$ e depois diminui.\n- **(06) Verdadeira.** Barras idênticas se dilatam igualmente, e o triângulo mantém a forma.\n\nA soma é $2+4+6=12$. **Alternativa D.**"
  },
  {
   "id": "afa15-f55",
@@ -146,7 +152,8 @@
    "$3{,}0$",
    "$5{,}0$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Calor cedido** pelo refrigerante e pelo recipiente até $0\\ {}^\\circ\\mathrm{C}$:\n\n$$Q_1=(2000\\cdot1{,}0+40)\\cdot25=51\\,000\\ \\mathrm{cal}$$\n\n**Calor necessário para o gelo:**\n\n- aquecer de $-10$ a $0\\ {}^\\circ\\mathrm{C}$: $600\\cdot0{,}5\\cdot10=3\\,000\\ \\mathrm{cal}$;\n- fundir: $600\\cdot80=48\\,000\\ \\mathrm{cal}$.\n\nO total é $51\\,000\\ \\mathrm{cal}$, exatamente o calor disponível. Todo o gelo derrete, e o equilíbrio ocorre a $0{,}0\\ {}^\\circ\\mathrm{C}$. **Alternativa B.**"
  },
  {
   "id": "afa15-f56",
@@ -166,7 +173,8 @@
    "628",
    "927"
   ],
-  "g": 3
+  "g": 3,
+  "res": "A transformação CD é isotérmica, e $T_D=T_C$. Entre A e C:\n\n$$\\frac{p_AV_A}{T_A}=\\frac{p_CV_C}{T_C}\\ \\Rightarrow\\ \\frac{2{,}0\\cdot4{,}0}{300}=\\frac{4{,}0\\cdot8{,}0}{T_C}\\ \\Rightarrow\\ T_C=1200\\ \\mathrm{K}$$\n\n$$\\theta_D=1200-273=927\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa15-f57",
@@ -191,7 +199,8 @@
    "sistema (c) da figura",
    "sistema (d) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Velocidade da onda na corda:**\n\n$$v=\\sqrt{\\frac T\\mu}=\\sqrt{\\frac{10}{0{,}1}}=10\\ \\mathrm{m/s}$$\n\n**Frequência.** A corda tem dois ventres, e $\\lambda=2\\pi\\ \\mathrm{m}$:\n\n$$f=\\frac{10}{2\\pi}\\ \\Rightarrow\\ \\omega=2\\pi f=10\\ \\mathrm{rad/s}$$\n\n**Sistema massa-mola:**\n\n$$\\frac km=\\omega^2=100\\ \\mathrm{s^{-2}}$$\n\nAs opções (a), (b) e (c) têm $\\dfrac km=10\\ \\mathrm{s^{-2}}$. Só a (d) atende, com $\\dfrac{200}{2}=100\\ \\mathrm{s^{-2}}$. **Alternativa D.**"
  },
  {
   "id": "afa15-f58",
@@ -214,7 +223,8 @@
    "$1{,}5\\cos(10t + \\pi)$ e $1{,}5\\cos(10t + \\pi)$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** nenhuma alternativa corresponde aos dados.\n\n**Pulsação:** $\\omega=\\sqrt{\\dfrac{100}{1}}=10\\ \\mathrm{rad/s}$.\n\n**Posições.** O centro de curvatura do espelho está a $2\\cdot60=120\\ \\mathrm{cm}$ dele, e a lente, a $40\\ \\mathrm{cm}$ desse centro. A distância entre o espelho e a lente é $160\\ \\mathrm{cm}$ ou $80\\ \\mathrm{cm}$, e o corpo fica no meio.\n\n**Aumentos**, com $A=\\dfrac{f}{f-p}$:\n\n| | $p$ | lente | espelho |\n|---|---|---|---|\n| distância de $160\\ \\mathrm{cm}$ | $80\\ \\mathrm{cm}$ | $-\\dfrac17$ | $-3$ |\n| distância de $80\\ \\mathrm{cm}$ | $40\\ \\mathrm{cm}$ | $-\\dfrac13$ | $+3$ |\n\nAs amplitudes não coincidem com as das alternativas em nenhum dos casos. Além disso, a amplitude do corpo, de $1\\ \\mathrm{cm}$, vale $0{,}01\\ \\mathrm{m}$ no SI."
  },
  {
   "id": "afa15-f59",
@@ -236,7 +246,8 @@
    "0,50",
    "0,60"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Velocidade em D.** A distância até a carga central não muda, e a força elétrica não realiza trabalho:\n\n$$v^2=2gR=2\\cdot10\\cdot0{,}60=12\\ \\mathrm{m^2/s^2}$$\n\n**Força elétrica**, repulsiva e para baixo em D:\n\n$$F_e=\\frac{9\\cdot10^9\\cdot1\\cdot10^{-6}\\cdot4\\cdot10^{-6}}{0{,}60^2}=0{,}10\\ \\mathrm{N}$$\n\n**Resultante centrípeta em D:**\n\n$$N-mg-F_e=\\frac{mv^2}{R}\\ \\Rightarrow\\ N=0{,}10+0{,}10+\\frac{0{,}010\\cdot12}{0{,}60}=0{,}40\\ \\mathrm{N}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa15-f60",
@@ -258,7 +269,8 @@
    "30",
    "35"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Circuito.** O fio da diagonal liga dois vértices ao mesmo potencial. Os resistores da direita e de baixo ficam com os terminais extremos em curto e não funcionam. Os outros dois ficam em paralelo:\n\n$$R=\\frac{11}{2}=5{,}5\\ \\Omega$$\n\n**Potência:**\n\n$$P=\\frac{110^2}{5{,}5}=2200\\ \\mathrm{W}$$\n\n**Aquecimento**, com vazão de $\\dfrac{1320}{60}=22\\ \\mathrm{g/s}$ e $c=4\\ \\mathrm{J/(g\\cdot{}^\\circ C)}$:\n\n$$2200=22\\cdot4\\cdot\\Delta\\theta\\ \\Rightarrow\\ \\Delta\\theta=25\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa15-f61",
@@ -282,7 +294,8 @@
    "gráfico (c) da figura",
    "gráfico (d) da figura"
   ],
-  "g": 0
+  "g": 0,
+  "res": "As placas estão isoladas, e a carga $Q$ não muda. O campo entre elas, $E=\\dfrac{Q}{\\varepsilon_0A}$, é constante, e a ddp é proporcional à distância: $U=Ed$.\n\n**Movimento.** As placas têm cargas opostas e se atraem com força constante. Os carrinhos se afastam em movimento uniformemente retardado, param e voltam:\n\n$$d=d_0+2v_0t-at^2$$\n\nO gráfico de $U$ é uma parábola com concavidade para baixo, que começa em um valor positivo, cresce e depois diminui. É o gráfico (a). **Alternativa A.**"
  },
  {
   "id": "afa15-f62",
@@ -304,7 +317,8 @@
    "$\\dfrac{mg(d_1 + d_2)}{i\\ell^2 d_2}$",
    "$\\dfrac{mgd_1}{i\\ell^2}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "O campo do solenoide é horizontal, ao longo do braço da balança. Só os dois lados da espira perpendiculares a ele sofrem força, de módulo $Bi\\ell$, vertical e em sentidos opostos.\n\n**Torque magnético** em relação ao apoio, com braços $d_2+\\ell$ e $d_2$:\n\n$$M=Bi\\ell(d_2+\\ell)-Bi\\ell d_2=Bi\\ell^2$$\n\n**Equilíbrio com a massa $m$:**\n\n$$mgd_1=Bi\\ell^2\\ \\Rightarrow\\ B=\\frac{mgd_1}{i\\ell^2}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa15-f63",
@@ -325,7 +339,8 @@
    "20",
    "25"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tensão máxima:**\n\n$$\\varepsilon_{max}=\\sqrt2\\cdot10\\ \\mathrm{V}$$\n\n**Velocidade angular da espira**, que gira com a polia:\n\n$$\\varepsilon_{max}=BA\\omega_p\\ \\Rightarrow\\ \\omega_p=\\frac{10\\sqrt2}{1{,}0\\cdot0{,}5}=20\\sqrt2\\ \\mathrm{rad/s}$$\n\n**Roda.** Sem deslizamento, $\\omega R=\\omega_pr$:\n\n$$\\omega=\\frac{20\\sqrt2}{\\sqrt2}=20\\ \\mathrm{rad/s}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa15-f64",
@@ -345,6 +360,7 @@
    "$\\dfrac{E_3 - E_2}{E_3 - E_1}$",
    "$\\dfrac{E_2}{E_1}$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Na emissão, $\\Delta E=\\dfrac{hc}{\\lambda}$. O menor comprimento de onda corresponde ao maior salto, e o maior, ao menor salto.\n\n- $\\lambda_A$: do nível 3 ao 1, com $\\dfrac{hc}{\\lambda_A}=E_3-E_1$.\n- $\\lambda_C$: do nível 3 ao 2, o menor salto do diagrama, com $\\dfrac{hc}{\\lambda_C}=E_3-E_2$.\n\n$$\\frac{\\lambda_A}{\\lambda_C}=\\frac{E_3-E_2}{E_3-E_1}$$\n\n**Alternativa C.**"
  }
 ]
