@@ -18,7 +18,8 @@
    "52",
    "12"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Partícula A**, em movimento uniforme: passa de $12\\ \\mathrm{m}$ a $0$ em $2{,}0\\ \\mathrm{s}$, com $v=-6{,}0\\ \\mathrm{m/s}$.\n\n$$x_A(8)=12-6{,}0\\cdot8{,}0=-36\\ \\mathrm{m}$$\n\n**Partícula B**, a partir do repouso em $t=2{,}0\\ \\mathrm{s}$. Em $t=5\\ \\mathrm{s}$, ela está em $12\\ \\mathrm{m}$:\n\n$$12=\\frac{a\\cdot3^2}{2}\\ \\Rightarrow\\ a=\\frac83\\ \\mathrm{m/s^2}$$\n\n$$x_B(8)=\\frac12\\cdot\\frac83\\cdot6^2=48\\ \\mathrm{m}$$\n\n**Distância:** $48-(-36)=84\\ \\mathrm{m}$. **Alternativa A.**"
  },
  {
   "id": "afa25-f50",
@@ -40,7 +41,8 @@
    "1,80",
    "2,25"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Instante e posição da colisão:**\n\n$$-2+6t-2{,}5t^2=4-2{,}5t^2\\ \\Rightarrow\\ t=1\\ \\mathrm{s}\\qquad S=1{,}5\\ \\mathrm{m}$$\n\n**Velocidades.** Com massas iguais e choque elástico, as partículas trocam de velocidade. B passa a ter a velocidade que A tinha:\n\n$$v_A=6-5\\cdot1=1\\ \\mathrm{m/s}$$\n\nno sentido da subida.\n\n**Subida de B**, com desaceleração de $5\\ \\mathrm{m/s^2}$:\n\n$$\\Delta S=\\frac{1^2}{2\\cdot5}=0{,}1\\ \\mathrm{m}\\ \\Rightarrow\\ S_{max}=1{,}6\\ \\mathrm{m}$$\n\n**Altura.** A base está em $S=-2\\ \\mathrm{m}$, e B fica a $3{,}6\\ \\mathrm{m}$ dela ao longo do plano. Como $g\\,\\mathrm{sen}\\,\\beta=5$, temos $\\mathrm{sen}\\,\\beta=0{,}5$:\n\n$$h=3{,}6\\cdot0{,}5=1{,}80\\ \\mathrm{m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa25-f51",
@@ -61,7 +63,8 @@
    "$3\\sqrt{3}\\ \\mathrm{u}$"
   ],
   "g": null,
-  "gab": "Questão anulada"
+  "gab": "Questão anulada",
+  "res": "**Questão anulada:** os dados levam a duas respostas possíveis.\n\n**Módulos.** Como os vetores têm sentidos opostos:\n\n$$\\big||\\vec A|-|\\vec B|\\big|=1{,}0\\qquad|\\vec A|+|\\vec B|=5{,}0$$\n\nOs módulos são $3{,}0\\ \\mathrm{u}$ e $2{,}0\\ \\mathrm{u}$, mas o enunciado não diz qual vetor é o maior.\n\n**Soma.** $\\vec C$ forma $120^\\circ$ com $\\vec B$ e, portanto, $60^\\circ$ com $\\vec A$. Com $|\\vec C|=|\\vec A|$:\n\n$$|\\vec A+\\vec C|=\\sqrt{A^2+A^2+2A^2\\cos60^\\circ}=A\\sqrt3$$\n\nO resultado é $3\\sqrt3\\ \\mathrm{u}$ se $|\\vec A|=3{,}0\\ \\mathrm{u}$, ou $2\\sqrt3\\ \\mathrm{u}$ se $|\\vec A|=2{,}0\\ \\mathrm{u}$. Os dois valores aparecem nas alternativas, em D e B."
  },
  {
   "id": "afa25-f52",
@@ -87,7 +90,8 @@
    "100",
    "200"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Iminência de descer**, sem mola:\n\n$$f_{max}=mg\\,\\mathrm{sen}\\,30^\\circ=1\\cdot10\\cdot0{,}5=5\\ \\mathrm{N}$$\n\n**Iminência de subir**, com a mola puxando para cima do plano. O atrito máximo agora aponta para baixo:\n\n$$kx=mg\\,\\mathrm{sen}\\,30^\\circ+f_{max}=10\\ \\mathrm{N}$$\n\n$$k=\\frac{10}{0{,}05}=200\\ \\mathrm{N/m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "afa25-f53",
@@ -111,7 +115,8 @@
    "$\\dfrac{1}{2}$",
    "$\\dfrac{7}{3}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Massas.** A densidade de cada esfera é proporcional à fração submersa. Com volumes iguais:\n\n$$\\frac{m_A}{m_B}=\\frac{2/3}{1/2}=\\frac43$$\n\n**Colisão.** Tomamos $m_A=4$, $m_B=3$, $V_A=+1$ e $V_B=-2$:\n\n- quantidade de movimento: $4\\cdot1-3\\cdot2=4V'_A+3V'_B$, isto é, $4V'_A+3V'_B=-2$;\n- restituição: $V'_B-V'_A=\\dfrac13\\cdot(1+2)=1$.\n\nResolvendo:\n\n$$V'_A=-\\frac57\\qquad V'_B=\\frac27$$\n\n**Razão entre os módulos:**\n\n$$\\frac{V'_B}{V'_A}=\\frac25$$\n\nAs esferas saem em sentidos opostos. **Alternativa B.**"
  },
  {
   "id": "afa25-f54",
@@ -132,7 +137,8 @@
    "3000",
    "15000"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Trabalho do gás**, com pressão constante. Usamos $\\pi\\approx3$:\n\n$$\\Delta V=\\pi R^2\\,\\Delta h=3\\cdot(0{,}10)^2\\cdot0{,}10=3{,}0\\cdot10^{-3}\\ \\mathrm{m^3}$$\n\n$$W=p\\,\\Delta V=1\\cdot10^5\\cdot3{,}0\\cdot10^{-3}=300\\ \\mathrm{J}$$\n\n**Calor fornecido**, para gás monoatômico em transformação isobárica:\n\n$$Q=\\frac52p\\,\\Delta V=\\frac52\\cdot300=750\\ \\mathrm{J}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa25-f55",
@@ -153,7 +159,8 @@
    "há apenas uma assertiva correta.",
    "todas as assertivas estão incorretas."
   ],
-  "g": 2
+  "g": 2,
+  "res": "No ciclo de Carnot, AB e CD são isotermas ($T_2$ e $T_1$), e BC e DA são adiabáticas.\n\n**I, incorreta.** Nos dois ciclos, o calor é rejeitado no trecho isocórico (FC ou ED), com a mesma variação de temperatura. A quantidade é a mesma: $nC_v(T_2-T_1)$.\n\n**II, incorreta.** O ciclo que passa por G envolve uma área maior no diagrama, e seu trabalho é maior.\n\n**III, incorreta.** O ciclo de Carnot tem o maior rendimento, não necessariamente o maior trabalho. O ciclo que passa por G, por exemplo, realiza mais trabalho.\n\n**IV, correta.** O trabalho recebido ocorre nas compressões adiabáticas DA e CB. Nas duas, a temperatura vai de $T_1$ a $T_2$:\n\n$$|W|=nC_v(T_2-T_1)$$\n\nSó uma assertiva está correta. **Alternativa C.**"
  },
  {
   "id": "afa25-f56",
@@ -173,7 +180,8 @@
    "$20\\,\\mathrm{sen}\\,[5x + 10\\pi t + \\pi]$",
    "$10\\,\\mathrm{sen}\\,[10x - 20\\pi t + \\pi]$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "A amplitude resultante é constante e igual a $20=10+10$. Isso ocorre quando a segunda onda tem a mesma amplitude, a mesma frequência, o mesmo sentido de propagação e a mesma fase da primeira, em interferência construtiva em todos os pontos:\n\n$$Y_2(x,t)=10\\,\\mathrm{sen}\\,[10x-20\\pi t]$$\n\n**Demais opções.** Em D, a defasagem de $\\pi$ anularia a onda resultante. Em A e C, as frequências são diferentes, e a amplitude resultante não seria constante. **Alternativa B.**"
  },
  {
   "id": "afa25-f57",
@@ -193,7 +201,8 @@
    "285",
    "287"
   ],
-  "g": 2
+  "g": 2,
+  "res": "No regime estacionário, o fluxo de calor é o mesmo no vidro e no isopor, que têm a mesma área e a mesma espessura:\n\n$$K_v(T-T_{ext})=K_{ISO}(T_{int}-T)$$\n\n$$0{,}8(T-5)=0{,}4(26-T)\\ \\Rightarrow\\ 3T=36\\ \\Rightarrow\\ T=12\\ {}^\\circ\\mathrm{C}$$\n\n$$T=12+273=285\\ \\mathrm{K}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa25-f58",
@@ -214,7 +223,8 @@
    "III",
    "IV"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I.** A emissão de ondas por cargas aceleradas, com a frequência do movimento e velocidade $c$ no vácuo, é prevista pelas equações de Maxwell.\n\n**II.** A radiação do corpo negro exige a quantização da energia, proposta por Planck.\n\n**III.** No efeito fotoelétrico, a dependência da energia cinética com a frequência, e não com a intensidade, exige o fóton de Einstein.\n\n**IV.** Os estados estacionários e as transições com energia discreta vêm do modelo de Bohr.\n\nSó o fenômeno I é explicado pela teoria clássica. **Alternativa A.**"
  },
  {
   "id": "afa25-f59",
@@ -237,7 +247,8 @@
    "figura (c)",
    "figura (d)"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Tipo de lente.** Com os óculos, os olhos parecem menores. A imagem é direita e reduzida, o que caracteriza uma lente divergente.\n\n**Defeito.** Lentes divergentes corrigem a miopia. Sem os óculos, os raios que vêm de um objeto distante convergem antes da retina, como mostra a figura (d).\n\nA figura (c) representa a hipermetropia, com convergência depois da retina, corrigida com lente convergente. **Alternativa D.**"
  },
  {
   "id": "afa25-f60",
@@ -259,7 +270,8 @@
    "$2{,}0\\cdot 10^{8}$ e $4{,}0$",
    "$2{,}0\\cdot 10^{8}$ e $3{,}6$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Campo entre as placas**, com $\\sigma=3\\cdot10^{-6}\\ \\mathrm{C/cm^2}=3\\cdot10^{-2}\\ \\mathrm{C/m^2}$:\n\n$$E=\\frac\\sigma\\varepsilon=\\frac{3\\cdot10^{-2}}{9{,}0\\cdot10^{-12}}=\\frac13\\cdot10^{10}\\ \\mathrm{V/m}$$\n\n**Potencial da placa A**, já que B está aterrada:\n\n$$V_A=Ed=\\frac13\\cdot10^{10}\\cdot6{,}0\\cdot10^{-2}=2{,}0\\cdot10^8\\ \\mathrm{V}$$\n\n**Massa.** A força elétrica equilibra o peso:\n\n$$m=\\frac{|q|E}{g}=\\frac{12\\cdot10^{-12}\\cdot\\frac13\\cdot10^{10}}{10}=4{,}0\\cdot10^{-3}\\ \\mathrm{kg}=4{,}0\\ \\mathrm{g}$$\n\n**Alternativa C.**"
  },
  {
   "id": "afa25-f61",
@@ -283,7 +295,8 @@
    "50",
    "100"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O bloco toca os terminais uma vez por oscilação, na extremidade direita. A frequência dos pulsos é a do oscilador, $f=0{,}1\\ \\mathrm{Hz}$:\n\n$$\\omega=2\\pi f=0{,}2\\pi\\ \\mathrm{rad/s}$$\n\n$$M=\\frac{k}{\\omega^2}=\\frac{0{,}4\\pi^2}{0{,}04\\pi^2}=10\\ \\mathrm{kg}$$\n\n**Alternativa B.**"
  },
  {
   "id": "afa25-f62",
@@ -303,7 +316,8 @@
    "II e III, somente.",
    "I e II, somente."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**I, correta.** A massa relativística é $m=\\gamma m_0$, com $\\gamma=\\dfrac{1}{\\sqrt{1-v^2/c^2}}$.\n\n**II, correta.** Para $v>0$, $\\gamma>1$ e $m>m_0$, como mostra o gráfico.\n\n**III, correta.** O aumento de $m$ representa maior dificuldade para alterar a velocidade do corpo, isto é, maior inércia.\n\n**IV, correta.** Quando $v\\to c$, $\\gamma\\to\\infty$, e um corpo com $m_0\\ne0$ precisaria de energia infinita. Só partículas sem massa de repouso viajam a $c$. **Alternativa A.**"
  },
  {
   "id": "afa25-f63",
@@ -324,7 +338,8 @@
    "3 e 6",
    "3 e 3"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Ponte equilibrada.** Sem corrente em $A_2$, os resistores formam uma ponte de Wheatstone em equilíbrio. Os ramos são $2\\ \\Omega$ com $R$ e $1\\ \\Omega$ com $3\\ \\Omega$:\n\n$$2\\cdot3=1\\cdot R\\ \\Rightarrow\\ R=6\\ \\Omega$$\n\n**Resistência equivalente.** O resistor de $10\\ \\Omega$ não conduz:\n\n$$R_{eq}=\\frac{(2+6)(1+3)}{8+4}=\\frac83\\ \\Omega$$\n\n**Corrente em $A_1$:**\n\n$$i=\\frac{22}{\\frac83+1}=6\\ \\mathrm{A}$$\n\n**Alternativa A.**"
  },
  {
   "id": "afa25-f64",
@@ -345,6 +360,7 @@
    "$\\dfrac{1}{2}$",
    "$\\dfrac{6}{5}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Corrente inicial.** A força magnética equilibra as duas molas:\n\n$$BiL=2kx\\ \\Rightarrow\\ i=\\frac{2\\cdot50\\cdot0{,}020}{1{,}0\\cdot1}=2\\ \\mathrm{A}$$\n\n**Resistência da barra:**\n\n$$24=2\\,(R_b+2)\\ \\Rightarrow\\ R_b=10\\ \\Omega$$\n\n**Campo duplicado.** Para manter a mesma força, a corrente na barra deve ser $1\\ \\mathrm{A}$. A tensão nela, e no resistor em paralelo, é $10\\ \\mathrm{V}$.\n\n**Corrente do gerador:**\n\n$$I=\\frac{24-10}{2}=7\\ \\mathrm{A}$$\n\nPelo resistor passam $7-1=6\\ \\mathrm{A}$:\n\n$$R=\\frac{10}{6}=\\frac53\\ \\Omega$$\n\n**Alternativa B.**"
  }
 ]
