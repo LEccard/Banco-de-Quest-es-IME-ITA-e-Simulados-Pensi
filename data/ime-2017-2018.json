@@ -19,7 +19,8 @@
    "$\\mathrm{arc\\,sen}\\left(\\dfrac{\\sqrt{n_2^2-n_0^2}}{n_1}\\right)$",
    "$\\mathrm{arc\\,cos}\\left(\\dfrac{\\sqrt{n_1^2-n_2^2}}{n_0}\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Reflexão total na interface núcleo–casca.** No limite, o ângulo de incidência $\\phi$ obedece a\n\n$$n_1\\,\\mathrm{sen}\\,\\phi=n_2$$\n\n**Entrada na fibra.** O ângulo de refração no núcleo é $\\theta_r=90^\\circ-\\phi$:\n\n$$n_0\\,\\mathrm{sen}\\,\\theta_a=n_1\\,\\mathrm{sen}\\,\\theta_r=n_1\\cos\\phi$$\n\nComo $\\cos\\phi=\\sqrt{1-\\dfrac{n_2^2}{n_1^2}}$:\n\n$$\\mathrm{sen}\\,\\theta_a=\\frac{\\sqrt{n_1^2-n_2^2}}{n_0}\\ \\Rightarrow\\ \\theta_a=\\mathrm{arc\\,sen}\\left(\\frac{\\sqrt{n_1^2-n_2^2}}{n_0}\\right)$$\n\nÂngulos de entrada maiores reduzem $\\phi$, e a luz escapa para a casca. **Alternativa C.**"
  },
  {
   "id": "ime18-f17",
@@ -43,7 +44,8 @@
    "$10\\sqrt{\\dfrac{3Rg}{5}}$",
    "$10\\sqrt{\\dfrac{2Rg}{3}}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**De B a C.** O conjunto sai de B na horizontal, cai uma altura $R$ e avança $2R-R=R$:\n\n$$R=\\frac{gt^2}{2}\\ \\Rightarrow\\ t=\\sqrt{\\frac{2R}{g}}\\qquad v_B=\\frac Rt\\ \\Rightarrow\\ v_B^2=\\frac{gR}{2}$$\n\n**De A a B**, sem atrito, subindo $R$:\n\n$$v_A^2=v_B^2+2gR=\\frac{5gR}{2}$$\n\n**Choque em A**, perfeitamente inelástico:\n\n$$mv=(m+9m)v_A\\ \\Rightarrow\\ v=10\\sqrt{\\frac{5Rg}{2}}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime18-f18",
@@ -65,7 +67,8 @@
    "gráfico (D) da figura",
    "gráfico (E) da figura"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Como $r\\ll d$, a partícula só é influenciada pela carga fixa mais próxima. Ao se afastar, recupera a velocidade que tinha.\n\n**Leitura da Figura 2:**\n\n- em A, a velocidade aumenta e volta ao valor inicial: A é negativa (atrai);\n- em B, a velocidade diminui e volta ao valor inicial: B é positiva (repele);\n- em C, a velocidade cai a zero e muda de sinal: C é positiva e forte o bastante para inverter o movimento.\n\n**Volta.** A partícula retorna com velocidade negativa, de mesmo módulo, e nunca chega a D.\n\n- Ao passar por B, o módulo diminui: a curva se aproxima de zero, formando uma pequena elevação.\n- Ao passar por A, o módulo aumenta: a curva fica mais negativa, formando um vale maior.\n\nO gráfico que mostra primeiro a elevação e depois o vale é o (D). **Alternativa D.**"
  },
  {
   "id": "ime18-f19",
@@ -89,7 +92,8 @@
    "$\\dfrac{\\cos(\\alpha)}{\\mathrm{sen}(\\beta)}\\left(1-\\dfrac{\\mu V}{m}\\right)^{-1}$",
    "$\\cos(\\alpha+\\beta)\\left(1-\\dfrac{\\mu V}{m}\\right)$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Corpo no plano inclinado.** Equilíbrio na direção do plano, com o fio formando ângulo $\\beta$ com ele:\n\n$$T_1\\cos\\beta=mg\\,\\mathrm{sen}\\,\\alpha\\ \\Rightarrow\\ T_1=\\frac{mg\\,\\mathrm{sen}\\,\\alpha}{\\cos\\beta}$$\n\n**Corpo imerso:**\n\n$$T_2=mg-\\mu Vg=mg\\left(1-\\frac{\\mu V}{m}\\right)$$\n\n**Polias solidárias.** O fio 1 está na polia de raio $r$, e o fio 2, na de raio $R$. Equilíbrio dos momentos:\n\n$$T_1r=T_2R\\ \\Rightarrow\\ \\frac Rr=\\frac{T_1}{T_2}=\\frac{\\mathrm{sen}(\\alpha)}{\\cos(\\beta)}\\left(1-\\frac{\\mu V}{m}\\right)^{-1}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime18-f20",
@@ -112,7 +116,8 @@
    "$f\\left[1+\\dfrac{d}{v_s}\\sqrt{\\dfrac{2k}{m}}\\right]$",
    "$f\\left[1-\\dfrac{d}{v_s}\\sqrt{\\dfrac{k}{2m}}\\right]$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "O microfone é solto abaixo da posição de equilíbrio e oscila com amplitude $d$. Na primeira passagem pelo equilíbrio, ele está subindo; na segunda, está descendo, isto é, aproximando-se do alto-falante.\n\nNo equilíbrio a velocidade é máxima:\n\n$$v=\\omega d=d\\sqrt{\\frac km}$$\n\nCom observador se aproximando da fonte parada:\n\n$$f'=f\\,\\frac{v_s+v}{v_s}=f\\left[1+\\frac{d}{v_s}\\sqrt{\\frac km}\\right]$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime18-f21",
@@ -134,7 +139,8 @@
    "I e III, apenas.",
    "III, apenas."
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Afirmação I, correta.** Com $300\\ \\mathrm{K}$ e $700\\ \\mathrm{K}$, o rendimento máximo é $1-\\dfrac{300}{700}\\approx57\\%$. Um rendimento de 40% é possível.\n\n**Afirmação II, incorreta.** O rendimento ideal entre $300\\ \\mathrm{K}$ e $600\\ \\mathrm{K}$ é 50%, e o da máquina, $0{,}4\\cdot50\\%=20\\%$. O calor rejeitado é 80% do recebido:\n\n$$Q_q=\\frac{0{,}8}{0{,}8}=1\\ \\mathrm{kJ}\\ \\Rightarrow\\ W=0{,}2\\ \\mathrm{kJ}$$\n\n**Afirmação III, correta.** O rendimento é $1-0{,}4=0{,}6$, e o ideal é $\\dfrac{0{,}6}{0{,}8}=0{,}75$. Com a fonte quente a $1000\\ \\mathrm{K}$:\n\n$$1-\\frac{T_f}{1000}=0{,}75\\ \\Rightarrow\\ T_f=250\\ \\mathrm{K}=-23\\ {}^\\circ\\mathrm{C}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime18-f22",
@@ -156,7 +162,8 @@
    "$\\dfrac{2}{3}\\sqrt{\\dfrac{L}{g}}$",
    "$2\\sqrt{\\dfrac{L}{g}}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "A uma distância $y$ da extremidade inferior, a tração sustenta o peso do trecho abaixo: $T=\\mu gy$. A velocidade do pulso é\n\n$$v=\\sqrt{\\frac T\\mu}=\\sqrt{gy}\\ \\Rightarrow\\ v^2=gy$$\n\nComparando com $v^2=2ay$, o pulso tem aceleração constante $a=\\dfrac g2$ e parte com velocidade nula na extremidade inferior. O tempo para percorrer $L$ é\n\n$$L=\\frac12\\cdot\\frac g2\\,t^2\\ \\Rightarrow\\ t=2\\sqrt{\\frac Lg}$$\n\nO tempo é o mesmo no percurso contrário. **Alternativa E.**"
  },
  {
   "id": "ime18-f23",
@@ -177,7 +184,8 @@
    "1.580",
    "1.680"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Seja $M_0$ a massa total inicial (veículo mais 50 projéteis). Consideramos $800\\ \\mathrm{m/s}$ como a velocidade dos projéteis em relação ao solo.\n\nApós 10 disparos, saíram $20\\ \\mathrm{kg}$ de projéteis e o veículo tem $10\\ \\mathrm{m/s}$. Não há força externa horizontal:\n\n$$M_0\\cdot20=(M_0-20)\\cdot10+20\\cdot800$$\n\n$$10M_0=15800\\ \\Rightarrow\\ M_0=1580\\ \\mathrm{kg}$$\n\nDescontando os 50 projéteis ($100\\ \\mathrm{kg}$), a massa do veículo é\n\n$$M=1580-100=1480\\ \\mathrm{kg}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime18-f24",
@@ -198,7 +206,8 @@
    "$10$",
    "$154/30$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Chamamos os nós de T (superior), L (esquerdo), R (direito) e D (inferior). A tensão no resistor de $1\\ \\Omega$ é nula, então $V_T=V_L$. Adotamos esse valor como zero. Pela bateria de $10\\ \\mathrm{V}$, $V_D=-10\\ \\mathrm{V}$.\n\n**Nó L.** O resistor de $1\\ \\Omega$ não conduz. A corrente que sai de L pelo resistor de $3\\ \\Omega$ vem toda da bateria $U$:\n\n$$i=\\frac{0-(-10)}{3}=\\frac{10}{3}\\ \\mathrm{A}$$\n\n**Nó R.** Essa mesma corrente chega a R pelos resistores de $2\\ \\Omega$ e $4\\ \\Omega$:\n\n$$\\frac{0-V_R}{2}+\\frac{-10-V_R}{4}=\\frac{10}{3}\\ \\Rightarrow\\ -\\frac34V_R=\\frac{35}{6}\\ \\Rightarrow\\ V_R=-\\frac{70}{9}\\ \\mathrm{V}$$\n\n**Tensão da bateria:**\n\n$$U=V_L-V_R=\\frac{70}{9}\\ \\mathrm{V}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime18-f25",
@@ -220,7 +229,8 @@
    "15",
    "18"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Calculamos o raio da mancha de luz de cada lanterna no anteparo, com $D/2=2\\ \\mathrm{cm}$, por semelhança de triângulos.\n\n**Lente convergente.** O feixe cruza o foco a $3\\ \\mathrm{cm}$ e depois se abre:\n\n$$\\frac{r_1}{2}=\\frac{x-3}{3}\\ \\Rightarrow\\ r_1=\\frac{2(x-3)}{3}$$\n\n**Lente divergente.** O feixe parece sair do foco virtual, $3\\ \\mathrm{cm}$ antes da lente:\n\n$$\\frac{r_2}{2}=\\frac{x+3}{3}\\ \\Rightarrow\\ r_2=\\frac{2(x+3)}{3}$$\n\n**Sem sobreposição**, a soma dos raios não pode passar de $12\\ \\mathrm{cm}$:\n\n$$r_1+r_2=\\frac{4x}{3}\\le12\\ \\Rightarrow\\ x_{max}=9\\ \\mathrm{cm}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime18-f26",
@@ -243,7 +253,8 @@
    "$\\dfrac{3}{4}\\pi$",
    "$\\pi$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Integramos duas vezes a **aceleração relativa** $\\vec a_A-\\vec a_B$, com posição e velocidade relativas iniciais nulas:\n\n$$\\Delta a_x=2\\cos t\\ \\Rightarrow\\ \\Delta v_x=2\\,\\mathrm{sen}\\,t\\ \\Rightarrow\\ \\Delta x=2(1-\\cos t)$$\n\n$$\\Delta a_y=\\cos t\\ \\Rightarrow\\ \\Delta v_y=\\mathrm{sen}\\,t\\ \\Rightarrow\\ \\Delta y=1-\\cos t$$\n\n**Distância entre as partículas:**\n\n$$r=\\sqrt{\\Delta x^2+\\Delta y^2}=\\sqrt5\\,(1-\\cos t)$$\n\nA repulsão é mínima quando a distância é máxima, isto é, quando $\\cos t=-1$:\n\n$$t_{min}=\\pi$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime18-f27",
@@ -265,7 +276,8 @@
    "$\\dfrac{15}{4}a$",
    "$\\dfrac{17}{4}a$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Os cubos têm pesos iguais $P$. Medimos as posições dos centros a partir do apoio, positivas para a direita. A borda esquerda do cubo inferior da pilha está sobre o apoio.\n\n- cubo inferior: $\\dfrac a2$;\n- segunda camada, deslocada $\\dfrac a2$ para a esquerda: $0$ e $a$;\n- terceira camada: $\\dfrac a2$;\n- cubo do topo, deslocado $\\dfrac a4$ para a esquerda: $\\dfrac a4$.\n\nA soma dos momentos à direita é\n\n$$P\\left(\\frac a2+0+a+\\frac a2+\\frac a4\\right)=\\frac94Pa$$\n\nO cubo da ponta esquerda tem centro a $L-a-\\dfrac a2$ do apoio:\n\n$$P\\left(L-\\frac{3a}{2}\\right)=\\frac94Pa\\ \\Rightarrow\\ L=\\frac{15}{4}a$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime18-f28",
@@ -288,7 +300,8 @@
    "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mathrm{sen}(\\theta)-\\mu\\cos(\\theta)}{\\cos(\\theta)+\\mu\\,\\mathrm{sen}(\\theta)}\\right)\\right]^{\\frac{1}{2}}$",
    "$\\left[\\dfrac{g}{r}\\left(\\dfrac{\\mathrm{sen}(\\theta)-\\mu\\cos(\\theta)}{\\mathrm{sen}(\\theta)+\\mu\\cos(\\theta)}\\right)\\right]^{\\frac{1}{2}}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "Na menor velocidade angular, o cubo está prestes a escorregar para baixo, e o atrito máximo $\\mu N$ aponta para cima ao longo da superfície.\n\n**Vertical:**\n\n$$N\\cos\\theta+\\mu N\\,\\mathrm{sen}\\,\\theta=mg$$\n\n**Horizontal**, na direção do eixo:\n\n$$N\\,\\mathrm{sen}\\,\\theta-\\mu N\\cos\\theta=m\\omega^2r$$\n\nDividindo a segunda pela primeira:\n\n$$\\omega=\\left[\\frac gr\\left(\\frac{\\mathrm{sen}(\\theta)-\\mu\\cos(\\theta)}{\\cos(\\theta)+\\mu\\,\\mathrm{sen}(\\theta)}\\right)\\right]^{\\frac12}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime18-f29",
@@ -311,7 +324,8 @@
    "3,00",
    "4,00"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Velocidade da partícula:**\n\n$$v_x=6\\cos(2t)\\qquad v_y=8\\qquad v_z=-6\\,\\mathrm{sen}(2t)$$\n\n$$v=\\sqrt{6^2+8^2}=10\\ \\mathrm{m/s}$$\n\n**Massa.** A partícula partiu do repouso, então o impulso é igual à quantidade de movimento:\n\n$$10=m\\cdot10\\ \\Rightarrow\\ m=1\\ \\mathrm{kg}$$\n\n**Campo magnético.** A trajetória é uma hélice de eixo $y$. No plano $xz$, a velocidade angular é $\\omega=2\\ \\mathrm{rad/s}$:\n\n$$\\omega=\\frac{qB}{m}\\ \\Rightarrow\\ B=\\frac{2\\cdot1}{1}=2{,}00\\ \\mathrm{T}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime18-f30",
@@ -334,7 +348,8 @@
    "$2{,}0\\,\\dfrac{A^2R_2}{\\rho Q}$",
    "$2{,}5\\,\\dfrac{A^2R_2}{\\rho Q}$"
   ],
-  "g": 4
+  "g": 4,
+  "res": "Os dois geradores têm a mesma tensão induzida $E$ e a mesma tensão nos terminais, então as quedas internas são iguais:\n\n$$i_1R_1=i_2R_2$$\n\nSe $G_1$ fornece 40% da corrente, $G_2$ fornece 60%:\n\n$$0{,}4R_1=0{,}6R_2\\ \\Rightarrow\\ R_1=1{,}5R_2$$\n\n**Variação de $R_1$.** A resistência do líquido é $R_1=\\dfrac{\\rho h}{A}$. Em um tempo $t$, o nível desce $\\Delta h=\\dfrac{Qt}{A}$:\n\n$$4R_2-\\frac{\\rho Qt}{A^2}=1{,}5R_2\\ \\Rightarrow\\ t=2{,}5\\,\\frac{A^2R_2}{\\rho Q}$$\n\n**Alternativa E.**"
  },
  {
   "id": "ime18-d01",

@@ -19,7 +19,8 @@
    "II e III apenas.",
    "I e III, apenas."
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Afirmação I, verdadeira.** O som é uma onda mecânica e, no ar, longitudinal: as partículas vibram na direção de propagação, formando as compressões e expansões da Figura 1. Ele precisa de um meio material.\n\n**Afirmação II, falsa.** No tubo, as partículas do ar também vibram na direção longitudinal. As curvas da Figura 2 são apenas a representação gráfica das amplitudes de deslocamento.\n\n**Afirmação III, falsa.** Em um tubo com uma extremidade fechada, há um nó na extremidade fechada e um ventre na aberta. Só cabem números ímpares de $\\lambda/4$, então existem apenas os harmônicos ímpares. **Alternativa A.**"
  },
  {
   "id": "ime19-f17",
@@ -41,7 +42,8 @@
    "$\\sqrt{3}$",
    "$2\\sqrt{3}$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Distância focal da lente plano-côncava:**\n\n$$\\frac1f=(1{,}5-1)\\left(-\\frac{1}{2{,}5\\sqrt3}\\right)\\ \\Rightarrow\\ |f|=5\\sqrt3\\ \\mathrm{cm}$$\n\n**Abertura do cone.** Os raios que saem da lente parecem vir de F. A semiabertura $\\beta$ do cone é dada pelo raio da lanterna, $5\\ \\mathrm{cm}$:\n\n$$\\mathrm{tg}\\,\\beta=\\frac{5}{5\\sqrt3}=\\frac{1}{\\sqrt3}\\ \\Rightarrow\\ \\beta=30^\\circ$$\n\n**Seção no anteparo.** O eixo do cone faz $45^\\circ$ com a horizontal, então os raios extremos, no plano vertical, fazem $75^\\circ$ e $15^\\circ$. O anteparo está a $1\\ \\mathrm{m}$ de F na horizontal. As alturas em que esses raios o atingem são\n\n$$\\mathrm{tg}\\,75^\\circ=2+\\sqrt3\\qquad\\mathrm{tg}\\,15^\\circ=2-\\sqrt3$$\n\nA distância entre esses pontos é o eixo maior da elipse:\n\n$$2a=2\\sqrt3\\ \\Rightarrow\\ a=\\sqrt3\\ \\mathrm{m}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime19-f18",
@@ -65,7 +67,8 @@
    "$\\dfrac{g}{k}\\left(\\dfrac{mg}{2}-\\dfrac{4\\rho V}{3}\\right)+\\dfrac{qE}{2k}$",
    "$\\dfrac{mg}{k}\\left(\\dfrac{qE}{d}-\\dfrac{2\\rho V}{3}\\right)$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Carga elétrica.** O campo aponta para baixo e a carga é positiva, então o peso e a força elétrica somam $mg+qE$. A roldana móvel que a sustenta tem dois ramos da corda:\n\n$$2T=mg+qE\\ \\Rightarrow\\ T=\\frac{mg+qE}{2}$$\n\n**Corpo.** A roldana presa a ele é sustentada por três ramos da mesma corda, com força total $3T$ para cima. Agem ainda o empuxo $\\dfrac23\\rho Vg$, para cima, o peso $2\\rho Vg$ e a força da mola distendida $kx$, para baixo:\n\n$$3T+\\frac23\\rho Vg=2\\rho Vg+kx$$\n\n$$x=\\frac gk\\left(\\frac{3m}{2}-\\frac{4\\rho V}{3}\\right)+\\frac{3qE}{2k}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime19-f19",
@@ -87,7 +90,8 @@
    "$2\\sqrt{5}$",
    "$2$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Grandezas angulares** a partir de $\\theta=t^2$:\n\n$$\\omega=2t=2\\ \\mathrm{rad/s}\\qquad\\alpha=2\\ \\mathrm{rad/s^2}\\qquad(t=1\\ \\mathrm{s})$$\n\n**Componentes da aceleração**, com $R=0{,}5\\ \\mathrm{m}$:\n\n$$a_t=\\alpha R=1\\ \\mathrm{m/s^2}\\qquad a_c=\\omega^2R=2\\ \\mathrm{m/s^2}$$\n\n**Módulo:**\n\n$$a=\\sqrt{1^2+2^2}=\\sqrt5\\ \\mathrm{m/s^2}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime19-f20",
@@ -109,7 +113,8 @@
    "$n_1<n_3<n_2$",
    "$n_2<n_1<n_3$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Interface 3–2.** Ao passar do meio 3 para o meio 2, o raio se aproxima da normal. Logo $n_2>n_3$.\n\n**Interface 2–1.** O raio sofre reflexão total. Isso exige $n_2>n_1$ e ângulo de incidência $\\theta_2$ maior ou igual ao limite:\n\n$$n_2\\,\\mathrm{sen}\\,\\theta_2\\ge n_1$$\n\n**Comparação entre $n_1$ e $n_3$.** As interfaces são paralelas, então $n_3\\,\\mathrm{sen}\\,\\theta_3=n_2\\,\\mathrm{sen}\\,\\theta_2$:\n\n$$n_3\\,\\mathrm{sen}\\,\\theta_3\\ge n_1\\ \\Rightarrow\\ n_3>n_1$$\n\npois $\\mathrm{sen}\\,\\theta_3<1$. Assim, $n_1<n_3<n_2$. **Alternativa D.**"
  },
  {
   "id": "ime19-f21",
@@ -131,7 +136,8 @@
    "$\\dfrac{3\\pi mv}{2QB}$",
    "$\\dfrac{\\sqrt{2}\\pi mv}{2QB}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "**Choque.** A tem quantidade de movimento $2mv$ na direção $x$, e B tem $m\\cdot2v$ na direção $y$:\n\n$$p=\\sqrt{(2mv)^2+(2mv)^2}=2\\sqrt2\\,mv$$\n\nO conjunto entra na região a $45^\\circ$ com a borda, para a direita e para cima.\n\n**Raio da trajetória**, com carga total $2Q$:\n\n$$r=\\frac{p}{2QB}=\\frac{\\sqrt2\\,mv}{QB}$$\n\n**Arco dentro da região.** Com $\\vec B$ saindo do plano e carga positiva, o giro é no sentido horário. O centro fica na direção perpendicular à velocidade, para a direita e para baixo, dentro da região. A corda sobre a borda corresponde a um ângulo central de $90^\\circ$, e a partícula percorre o arco maior, de $270^\\circ$:\n\n$$s=\\frac{3\\pi}{2}r=\\frac{3\\sqrt2\\,\\pi mv}{2QB}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime19-f22",
@@ -155,7 +161,8 @@
    "$62$",
    "$120$"
   ],
-  "g": 3
+  "g": 3,
+  "res": "**Instantes de passagem.** A aceleração é $g\\,\\mathrm{sen}\\,30^\\circ=5\\ \\mathrm{m/s^2}$, e $t=\\sqrt{2x/5}$, com $x$ medido a partir de A:\n\n| Ponto | $x$ (m) | $t$ (s) |\n|---|---|---|\n| 1 | 10,0 | 2,0 |\n| 2 | 16,9 | 2,6 |\n| 3 | 22,5 | 3,0 |\n| 4 | 28,9 | 3,4 |\n| B | 36,1 | 3,8 |\n\n**Potência em cada trecho.** Os resistores são ligados em paralelo à fonte de $10\\ \\mathrm{V}$. Eles dissipam $10\\ \\mathrm{W}$ ($R_1$), $10\\ \\mathrm{W}$ ($R_2$), $20\\ \\mathrm{W}$ ($R_3$) e $40\\ \\mathrm{W}$ ($R_4$).\n\n$$E=10\\cdot0{,}6+20\\cdot0{,}4+40\\cdot0{,}4+80\\cdot0{,}4=6+8+16+32=62\\ \\mathrm{J}$$\n\n**Alternativa D.**"
  },
  {
   "id": "ime19-f23",
@@ -176,7 +183,8 @@
    "$[c][\\alpha]^{-2}[k][\\mu]^{-2}$",
    "$[c][\\alpha]^{-2}[k]^{-1}[\\mu]^{-2}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "**Calor específico e dilatação:**\n\n$$[c]=\\frac{\\mathrm{J}}{\\mathrm{kg\\cdot K}}=L^2T^{-2}\\Theta^{-1}\\qquad[\\alpha]=\\Theta^{-1}\\ \\Rightarrow\\ [c][\\alpha]^{-1}=L^2T^{-2}$$\n\nÉ a dimensão do quadrado de uma velocidade.\n\n**Constantes elétrica e magnética.** Como $k=\\dfrac{1}{4\\pi\\varepsilon}$ e $\\mu\\varepsilon=\\dfrac{1}{v_{luz}^2}$:\n\n$$[k]^{-1}[\\mu]=[\\varepsilon][\\mu]=L^{-2}T^{2}$$\n\n**Produto:**\n\n$$[c][\\alpha]^{-1}[k]^{-1}[\\mu]=L^2T^{-2}\\cdot L^{-2}T^2=1$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime19-f24",
@@ -199,7 +207,8 @@
    "$3400$",
    "$12900$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Lançamento horizontal.** Com a haste na vertical, a bola sai de $1\\ \\mathrm{m}$ de altura e precisa alcançar $5\\ \\mathrm{m}$:\n\n$$1=\\frac{10t^2}{2}\\ \\Rightarrow\\ t^2=0{,}2\\ \\mathrm{s^2}\\qquad v^2=\\frac{5^2}{0{,}2}=125\\ \\mathrm{m^2/s^2}$$\n\n**Conservação da energia**, do corte do fio até o lançamento:\n\n$$\\frac{kx^2}{2}=mgh+\\frac{mv^2}{2}$$\n\n$$\\frac{k\\,(0{,}1)^2}{2}=0{,}2\\cdot10\\cdot1+\\frac{0{,}2\\cdot125}{2}=14{,}5\\ \\Rightarrow\\ k=2900\\ \\mathrm{N/m}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime19-f25",
@@ -221,7 +230,8 @@
    "$4$",
    "$10$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "A pressão de $12\\ \\mathrm{mm}$ de água equivale, no fluido de densidade relativa $1{,}2$, a um desnível de\n\n$$\\Delta h=\\frac{12}{1{,}2}=10\\ \\mathrm{mm}$$\n\nO fluido é incompressível, então o volume que desce no tubo esquerdo sobe no direito. A razão entre as áreas é $(20/10)^2=4$. Se o nível esquerdo desce $x$, o direito sobe $4x$:\n\n$$x+4x=10\\ \\Rightarrow\\ x=2\\ \\mathrm{mm}\\ \\Rightarrow\\ 4x=8\\ \\mathrm{mm}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime19-f26",
@@ -242,7 +252,8 @@
    "$\\dfrac{\\omega^2R^2}{g}$",
    "$\\dfrac{\\omega^2R^2}{2g}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "O enunciado não diz se o cilindro é maciço. As alternativas são compatíveis com um cilindro oco de paredes finas, com momento de inércia $I=mR^2$, hipótese adotada aqui.\n\n**Energia cinética no plano**, com $v=\\omega R$:\n\n$$E_c=\\frac{mv^2}{2}+\\frac{I\\omega^2}{2}=\\frac{m\\omega^2R^2}{2}+\\frac{m\\omega^2R^2}{2}=m\\omega^2R^2$$\n\n**Conservação da energia.** No rolamento sem deslizamento, o atrito não realiza trabalho. O eixo parte da altura $R$ e chega à altura $h$ em repouso:\n\n$$m\\omega^2R^2=mg(h-R)\\ \\Rightarrow\\ h=R+\\frac{\\omega^2R^2}{g}$$\n\nPara um cilindro maciço ($I=mR^2/2$), o resultado seria $R+\\dfrac{3\\omega^2R^2}{4g}$, que não está entre as opções. **Alternativa A.**"
  },
  {
   "id": "ime19-f27",
@@ -264,7 +275,8 @@
    "$h\\,\\mathrm{cosec}\\left(2\\pi\\frac{\\Delta t}{T}\\right)$",
    "$\\dfrac{h\\,\\mathrm{sen}\\left(2\\pi\\frac{\\Delta t}{T}\\right)}{1-\\cos\\left(2\\pi\\frac{\\Delta t}{T}\\right)}$"
   ],
-  "g": 1
+  "g": 1,
+  "res": "Para a pessoa deitada, o Sol se põe quando os raios são tangentes à superfície no ponto em que ela está. Para a pessoa em pé, a linha de visada tangente à Terra parte de uma altura $h$.\n\nEntre os dois instantes, a Terra gira um ângulo\n\n$$\\varphi=2\\pi\\frac{\\Delta t}{T}$$\n\nNo triângulo retângulo formado pelo centro da Terra, o ponto de tangência e os olhos da segunda pessoa:\n\n$$\\cos\\varphi=\\frac{R}{R+h}\\ \\Rightarrow\\ R\\sec\\varphi=R+h\\ \\Rightarrow\\ R=\\frac{h}{\\sec\\left(2\\pi\\frac{\\Delta t}{T}\\right)-1}$$\n\n**Alternativa B.**"
  },
  {
   "id": "ime19-f28",
@@ -287,7 +299,8 @@
    "$90$",
    "$98$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "**Tensão da fonte.** Em operação normal, a corrente é $I=\\dfrac{10^4}{100}=100\\ \\mathrm{A}$. Os dois cabos de $100\\ \\mathrm{m}$ somam $0{,}2\\ \\Omega$:\n\n$$E=100+100\\,(0{,}05+0{,}2)=125\\ \\mathrm{V}$$\n\n**Corrente de curto**, pela reta do fusível, que passa por $(150\\ \\mathrm{A},\\ 25\\ \\mathrm{ms})$ e $(650\\ \\mathrm{A},\\ 0)$. Para $1{,}25\\ \\mathrm{ms}$:\n\n$$I_c=650-\\frac{500}{25}\\cdot1{,}25=625\\ \\mathrm{A}$$\n\n**Resistência dos cabos no trecho percorrido.** O curto ocorreu em um ponto intermediário:\n\n$$R_{total}=\\frac{125}{625}=0{,}2\\ \\Omega\\ \\Rightarrow\\ R_{cabos}=0{,}2-0{,}05=0{,}15\\ \\Omega$$\n\n**Energia dissipada nos cabos:**\n\n$$W=0{,}15\\cdot625^2\\cdot1{,}25\\cdot10^{-3}\\approx73\\ \\mathrm{J}$$\n\n**Alternativa C.**"
  },
  {
   "id": "ime19-f29",
@@ -310,7 +323,8 @@
    "$\\dfrac{1250}{k}$",
    "$\\dfrac{k}{1250}$"
   ],
-  "g": 0
+  "g": 0,
+  "res": "Tratamos a estrutura como um corpo rígido e tomamos os momentos em relação ao apoio A. Com reação nula em C, só restam a força de $10\\ \\mathrm{N}$ e a força elétrica em D.\n\n**Força elétrica.** De Q a $q$ são $4\\ \\mathrm{m}$ na horizontal e $3\\ \\mathrm{m}$ na vertical, ou seja, $5\\ \\mathrm{m}$. A força é repulsiva, sobre D, para a esquerda e para baixo:\n\n$$F=\\frac{kqQ}{25}\\qquad F_x=\\frac45F\\qquad F_y=\\frac35F$$\n\n**Momentos em relação a A.** O ponto D está $6\\ \\mathrm{m}$ à direita e $6\\ \\mathrm{m}$ abaixo de A. As duas componentes giram a estrutura no sentido horário:\n\n$$10\\cdot6=\\frac45F\\cdot6+\\frac35F\\cdot6=8{,}4F\\ \\Rightarrow\\ F=\\frac{50}{7}\\ \\mathrm{N}$$\n\n**Produto das cargas:**\n\n$$qQ=\\frac{25F}{k}=\\frac{1250}{7k}$$\n\n**Alternativa A.**"
  },
  {
   "id": "ime19-f30",
@@ -332,7 +346,8 @@
    "$70{,}0$ e $30{,}0$",
    "$90{,}0$ e $10{,}0$"
   ],
-  "g": 2
+  "g": 2,
+  "res": "Cada câmara é um tubo aberto em uma ponta e fechado na outra pela parede. A ressonância exige um número ímpar de quartos de comprimento de onda.\n\n**Câmara 2:** $\\lambda_2=\\dfrac{340}{850}=0{,}40\\ \\mathrm{m}$ e $\\dfrac{\\lambda_2}{4}=10\\ \\mathrm{cm}$. Logo $L_2=10,\\ 30,\\ 50,\\ 70$ ou $90\\ \\mathrm{cm}$. Restam as alternativas C, D e E.\n\n**Câmara 1:** $\\lambda_1=\\dfrac{340}{2890}=\\dfrac{2}{17}\\ \\mathrm{m}$ e $\\dfrac{\\lambda_1}{4}=\\dfrac{50}{17}\\approx2{,}94\\ \\mathrm{cm}$.\n\n- $L_1=50\\ \\mathrm{cm}$: $50\\div\\dfrac{50}{17}=17$, ímpar. Há ressonância.\n- $L_1=70\\ \\mathrm{cm}$: $23{,}8$, não é inteiro.\n- $L_1=90\\ \\mathrm{cm}$: $30{,}6$, não é inteiro.\n\nPortanto, $L_1=L_2=50{,}0\\ \\mathrm{cm}$. **Alternativa C.**"
  },
  {
   "id": "ime19-d01",
